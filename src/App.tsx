@@ -13,6 +13,7 @@ const VedicLesson =lazy(() => import('./pages/vedic/VedicLesson'))
 const VedicPractice = lazy(() => import('./pages/vedic/VedicPractice'))
 const SquareCubeRoots =lazy(() => import('./pages/games/SquareCubeRoots'))
 const QuadraticEquations = lazy(() => import('./pages/games/QuadraticEquations'))
+const ChapterPractice = lazy(() => import('./pages/arithmetic/ChapterPractice'))
 const QuadraticBank = lazy(() => import('./pages/quant/QuadraticBank'))
 const QuantityComparison = lazy(() => import('./pages/games/QuantityComparison'))
 const SeriesWarmup = lazy(() => import('./pages/games/SeriesWarmup'))
@@ -148,6 +149,8 @@ export default function App() {
           <Route path="/maths/square-cube-roots" element={<SquareCubeRoots />} />
           <Route path="/maths/quadratic-equations" element={<QuadraticEquations />} />
           <Route path="/maths/quadratic-bank" element={<QuadraticBank />} />
+          <Route path="/maths/arithmetic" element={<Navigate to="/maths" replace />} />
+          <Route path="/maths/arithmetic/:chapter" element={<ChapterPractice />} />
           <Route path="/maths/quantity-comparison" element={<QuantityComparison />} />
           <Route path="/maths/series-warmup" element={<SeriesWarmup />} />
           <Route path="/maths/flash-chain" element={<FlashChain />} />

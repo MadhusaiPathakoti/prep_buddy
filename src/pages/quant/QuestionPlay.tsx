@@ -156,7 +156,7 @@ function QuestionCard({ question, number, isFavourite, onToggleFavourite, onAnsw
               {tips.map((tip, i) => (
                 <li key={i} className="flex gap-2">
                   <span aria-hidden="true">•</span>
-                  <span>{tip}</span>
+                  <span className="whitespace-pre-wrap">{tip}</span>
                 </li>
               ))}
             </ul>

@@ -1,3 +1,4 @@
+import { CHAPTERS } from './arithmetic/chapters'
 import { VEDIC_GROUP_LABELS, VEDIC_META, vedicGameId } from './vedicCatalog'
 
 export interface MathGame {
@@ -258,12 +259,29 @@ export const VEDIC_GAMES: MathGame[] = VEDIC_META.map((m) => ({
   tag: VEDIC_GROUP_LABELS[m.group],
 }))
 
+/** The Arithmetic syllabus: one card per chapter. A chapter has easy / medium / hard practice with a 20-second shortcut for every question. */
+export const ARITHMETIC_GAMES: MathGame[] = CHAPTERS.map((c) => ({
+  id: `arith-${c.id}`,
+  title: c.title,
+  description: c.blurb,
+  to: `/maths/arithmetic/${c.id}`,
+  icon: c.icon,
+  cta: 'Practise',
+  tag: 'Chapter',
+}))
+
 export const MATH_SECTIONS: MathSection[] = [
   {
     id: 'vedic',
     title: 'Vedic Maths',
     blurb: 'Classic Vedic shortcuts for lightning-fast mental calculation. Each trick is taught step by step first, then drilled in a practice game.',
     games: VEDIC_GAMES,
+  },
+  {
+    id: 'arithmetic',
+    title: 'Arithmetic syllabus',
+    blurb: 'Practise the arithmetic chapters at easy, medium or hard level. Every question ends with a shortcut to solve it in 20 seconds, and you can keep any of them in the Question Bank and your favourites.',
+    games: ARITHMETIC_GAMES,
   },
   {
     id: 'quadratic',

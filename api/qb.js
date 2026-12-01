@@ -8,6 +8,7 @@
 //                                 learned words, game history and bests, grammar mastery)
 //   POST /api/qb?action=add        add a question: duplicate checks, AI solve + verify, publish   (_lib/qbAdd.js)
 //   POST /api/qb?action=addquad    add a quadratic-equations question from its two equations: exact solver, no AI  (_lib/qbAddQuadratic.js)
+//   POST /api/qb?action=addpractice  add arithmetic practice questions to the bank: the server re-creates them, no browser text stored  (_lib/qbAddPractice.js)
 //   POST /api/qb?action=ocr        read a screenshot of a question into text (nothing is stored)  (_lib/qbOcr.js)
 //   POST /api/qb?action=options    suggest 5 answer options for a question typed without any       (_lib/qbOptions.js)
 //   POST /api/qb?action=delete-start / delete   delete a question you added, after a small sum  (_lib/qbDelete.js)
@@ -15,6 +16,7 @@
 //   GET  /api/qb?action=question   one added question in full                                    (_lib/qbRead.js)
 
 import handleAdd from './_lib/qbAdd.js'
+import handleAddPractice from './_lib/qbAddPractice.js'
 import handleAddQuadratic from './_lib/qbAddQuadratic.js'
 import handleDelete from './_lib/qbDelete.js'
 import handleOcr from './_lib/qbOcr.js'
@@ -23,7 +25,7 @@ import { handleIndex, handleQuestion } from './_lib/qbRead.js'
 import handleSync from './_lib/qbSync.js'
 import handleUserSync from './_lib/userSync.js'
 
-const ACTIONS = { sync: handleSync, usersync: handleUserSync, add: handleAdd, addquad: handleAddQuadratic, ocr: handleOcr, options: handleSuggestOptions, index: handleIndex, question: handleQuestion, 'delete-start': handleDelete, delete: handleDelete }
+const ACTIONS = { sync: handleSync, usersync: handleUserSync, add: handleAdd, addquad: handleAddQuadratic, addpractice: handleAddPractice, ocr: handleOcr, options: handleSuggestOptions, index: handleIndex, question: handleQuestion, 'delete-start': handleDelete, delete: handleDelete }
 
 export default async function handler(req, res) {
   const action = typeof req.query?.action === 'string' ? req.query.action : ''
