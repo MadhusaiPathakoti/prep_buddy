@@ -79,12 +79,14 @@ export default function MCQQuizRunner({ gameId, questions, onExit, onRestart, sh
   const current = questions[index]
 
   const reviewPrompt = current.instruction ? `${current.instruction}: ${current.term}` : current.term
+  // a question with a map (Direction Sense) is reviewed with its story and the drawing
+  const reviewMap = current.map ? { map: current.map, context: current.context } : {}
 
   function recordMiss(skipped: boolean) {
     setReviewItems((items) =>
       items.some((i) => i.id === current.id)
         ? items
-        : [...items, { id: current.id, prompt: reviewPrompt, displayAnswer: current.correctMeaning, skipped, note: current.explanation }],
+        : [...items, { id: current.id, prompt: reviewPrompt, displayAnswer: current.correctMeaning, skipped, note: current.explanation, ...reviewMap }],
     )
   }
 
@@ -94,7 +96,7 @@ export default function MCQQuizRunner({ gameId, questions, onExit, onRestart, sh
     setCorrectItems((items) =>
       items.some((i) => i.id === current.id)
         ? items
-        : [...items, { id: current.id, prompt: reviewPrompt, displayAnswer: current.correctMeaning, skipped: false, correct: true, note: current.explanation }],
+        : [...items, { id: current.id, prompt: reviewPrompt, displayAnswer: current.correctMeaning, skipped: false, correct: true, note: current.explanation, ...reviewMap }],
     )
   }
 

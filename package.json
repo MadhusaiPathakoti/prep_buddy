@@ -33,6 +33,8 @@
     "verify:family": "tsx scripts/verify-family-tree.ts",
     "verify:family-game": "tsx scripts/verify-family-game.ts",
     "verify:family-steps": "tsx scripts/verify-family-steps.ts",
+    "verify:statement": "tsx scripts/verify-statement-conclusions.ts",
+    "verify:direction-map": "tsx scripts/verify-direction-map.ts",
     "verify:syllogism": "tsx scripts/verify-syllogism-solver.ts",
     "preview": "vite preview",
     "verify:qbank-delete": "tsx scripts/verify-qb-delete.ts"

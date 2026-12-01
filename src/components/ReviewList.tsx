@@ -1,3 +1,6 @@
+import type { DirectionMapSpec } from '../lib/directionMap'
+import DirectionMap from './DirectionMap'
+
 export interface ReviewItem {
   id: string
   prompt: string
@@ -9,6 +12,10 @@ export interface ReviewItem {
   note?: string
   /** Text between the prompt and the answer in the list. Defaults to " = ". */
   joiner?: string
+  /** The situation the prompt refers to (e.g. a walk described in words), shown in small type above the drawing. */
+  context?: string
+  /** A map of the walk / points, drawn under the entry. */
+  map?: DirectionMapSpec
 }
 
 export default function ReviewList({ items }: { items: ReviewItem[] }) {
@@ -20,16 +27,18 @@ export default function ReviewList({ items }: { items: ReviewItem[] }) {
         className={[
           'mt-2 divide-y divide-slate-100 dark:divide-slate-700 overflow-y-auto rounded-2xl bg-slate-50 dark:bg-slate-800',
           // Entries with a worked explanation need more room than a one-line "prompt = answer".
-          items.some((i) => i.note) ? 'max-h-96' : 'max-h-56',
+          items.some((i) => i.map) ? 'max-h-[34rem]' : items.some((i) => i.note) ? 'max-h-96' : 'max-h-56',
         ].join(' ')}
       >
         {items.map((item) => (
-          <div key={item.id} className="flex items-center justify-between gap-3 px-4 py-2.5">
+          <div key={item.id} className="px-4 py-2.5">
+          <div className={['flex justify-between gap-3', item.map ? 'items-start' : 'items-center'].join(' ')}>
             <div className="min-w-0">
+              {item.context && <p className="mb-1 text-xs italic text-slate-500 dark:text-slate-400">{item.context}</p>}
               <span className="text-sm font-semibold text-slate-800 dark:text-slate-200">
                 {item.prompt}{item.joiner ?? ' = '}{item.displayAnswer}
               </span>
-              {item.note && <p className="mt-0.5 whitespace-pre-line text-xs text-slate-500 dark:text-slate-400">{item.note}</p>}
+              {!item.map && item.note && <p className="mt-0.5 whitespace-pre-line text-xs text-slate-500 dark:text-slate-400">{item.note}</p>}
             </div>
             <span
               className={[
@@ -39,6 +48,14 @@ export default function ReviewList({ items }: { items: ReviewItem[] }) {
             >
               {item.correct ? 'Correct' : item.skipped ? 'Skipped' : 'Wrong'}
             </span>
+          </div>
+          {/* a map is drawn the full width of the list, with the working under it */}
+          {item.map && (
+            <>
+              <DirectionMap spec={item.map} />
+              {item.note && <p className="mt-2 whitespace-pre-line text-xs text-slate-500 dark:text-slate-400">{item.note}</p>}
+            </>
+          )}
           </div>
         ))}
       </div>

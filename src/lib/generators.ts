@@ -1,3 +1,4 @@
+import type { DirectionMapSpec } from './directionMap'
 import type { BankEntry, Difficulty, Question, WordEntry } from './types'
 
 export function shuffle<T>(arr: T[]): T[] {
@@ -270,6 +271,8 @@ export interface MCQQuestion {
   termSmall?: boolean
   /** Never show a speaker/phonetics for this term, even when the runner has `pronounce.term` on (e.g. it is a sentence or Hindi). Optional. */
   noPronounce?: boolean
+  /** A drawing of the walk / points the question is about, shown with the question in the final review. Optional. */
+  map?: DirectionMapSpec
 }
 
 /** MCQ questions: pick an entry from a bank (vocabulary, idioms, ...) at the chosen difficulty (or 'mixed' for all difficulties), with 3 wrong meanings as distractors. */
@@ -660,11 +663,25 @@ function resolveStatementAnswer(relations: InequalityRelation[], I: ConclusionSp
   const samePair = (I.a === II.a && I.b === II.b) || (I.a === II.b && I.b === II.a)
   if (samePair) {
     const relIINormalized = I.a === II.a ? II.relation : flipRelation(II.relation)
-    const pairSet = new Set([I.relation, relIINormalized])
-    if (derivedI === '≥' && pairSet.size === 2 && pairSet.has('>') && pairSet.has('=')) return ANSWER_OPTIONS[2]
-    if (derivedI === '≤' && pairSet.size === 2 && pairSet.has('<') && pairSet.has('=')) return ANSWER_OPTIONS[2]
+    if (coversEveryCase(derivedI, I.relation, relIINormalized)) return ANSWER_OPTIONS[2]
   }
   return ANSWER_OPTIONS[3]
+}
+
+type Order = '<' | '=' | '>'
+const ORDERS_OF: Record<InequalityRelation, Order[]> = { '>': ['>'], '≥': ['>', '='], '=': ['='], '≤': ['<', '='], '<': ['<'] }
+
+/** Which of "a < b", "a = b", "a > b" the statements still allow, given the certain relation (or 'none') between a and b. */
+const possibleOrders = (derived: InequalityRelation | 'none'): Order[] => (derived === 'none' ? ['<', '=', '>'] : ORDERS_OF[derived])
+
+/**
+ * Two conclusions about the same pair (both written the same way round) cover every case the statements allow, so one of them is
+ * bound to be true even though neither is certain on its own: "≥" with "<" (or "≤" with ">") when the chain says nothing about the
+ * pair, or ">" with "=" when it gives "≥".
+ */
+function coversEveryCase(derived: InequalityRelation | 'none', rel1: InequalityRelation, rel2: InequalityRelation): boolean {
+  const covered = new Set<Order>([...ORDERS_OF[rel1], ...ORDERS_OF[rel2]])
+  return possibleOrders(derived).every((o) => covered.has(o))
 }
 
 function relationClause(elements: string[], relations: InequalityRelation[], a: number, b: number): string {
@@ -673,69 +690,105 @@ function relationClause(elements: string[], relations: InequalityRelation[], a: 
   return `${elements[a]} vs ${elements[b]}: the chain gives ${elements[a]} ${derived} ${elements[b]}.`
 }
 
-function randomPair(length: number): { a: number; b: number } {
-  const a = randomInt(0, length - 1)
-  let b = randomInt(0, length - 1)
-  while (b === a) b = randomInt(0, length - 1)
-  return { a, b }
+/** A pair of chain positions in a random order, with the relation the chain certainly gives between them ('none' when it changes direction). */
+interface OrientedPair {
+  a: number
+  b: number
+  derived: InequalityRelation | 'none'
 }
 
-/** A pair with one element from each of two distinct clauses of a broken chain, so the conclusion actually exercises a shared link rather than staying within one clause. */
-function randomCrossBlockPair(blocks: { start: number; end: number }[]): { a: number; b: number } {
-  const i = randomInt(0, blocks.length - 1)
-  let j = randomInt(0, blocks.length - 1)
-  while (j === i) j = randomInt(0, blocks.length - 1)
-  const a = randomInt(blocks[i].start, blocks[i].end - 1)
-  const b = randomInt(blocks[j].start, blocks[j].end - 1)
-  return { a, b }
+function allPairs(chain: ChainDescriptor): OrientedPair[] {
+  const out: OrientedPair[] = []
+  const n = chain.elements.length
+  for (let i = 0; i < n; i++)
+    for (let j = i + 1; j < n; j++) {
+      const [a, b] = Math.random() < 0.5 ? [i, j] : [j, i]
+      out.push({ a, b, derived: deriveChainRelation(chain.relations, a, b) })
+    }
+  return out
 }
 
-function generateOneStatementQuestion(chain: ChainDescriptor, uniqueSuffix: number): MCQQuestion {
-  const { elements, relations, statementsText, blocks } = chain
-  const chainLength = elements.length
-  const pickPair = () => (blocks && Math.random() < 0.7 ? randomCrossBlockPair(blocks) : randomPair(chainLength))
+const randomOf = <T,>(items: readonly T[]): T => items[randomInt(0, items.length - 1)]
+const followingRelations = (d: InequalityRelation | 'none') => RELATION_SYMBOLS.filter((s) => conclusionFollows(d, s))
+const nonFollowingRelations = (d: InequalityRelation | 'none') => RELATION_SYMBOLS.filter((s) => !conclusionFollows(d, s))
 
-  const posI = pickPair()
-  const useSamePair = Math.random() < 0.55
-  const posII = useSamePair ? (Math.random() < 0.5 ? { a: posI.a, b: posI.b } : { a: posI.b, b: posI.a }) : pickPair()
+/** A pair that satisfies `want`; in a broken statement, mostly one that spans two different clauses so the conclusion really uses a shared link. */
+function pickPair(chain: ChainDescriptor, pairs: OrientedPair[], want: (p: OrientedPair) => boolean): OrientedPair | null {
+  const ok = pairs.filter(want)
+  if (!ok.length) return null
+  const { blocks } = chain
+  if (blocks && Math.random() < 0.7) {
+    const inBlock = (i: number, bl: { start: number; end: number }) => i >= bl.start && i < bl.end
+    const across = ok.filter((p) => !blocks.some((bl) => inBlock(p.a, bl) && inBlock(p.b, bl)))
+    if (across.length) return randomOf(across)
+  }
+  return randomOf(ok)
+}
 
-  const derivedI = deriveChainRelation(relations, posI.a, posI.b)
-  let relI: InequalityRelation
-  let relII: InequalityRelation
+/**
+ * Two conclusions whose correct answer is exactly `target`, built on purpose rather than drawn at random (random conclusions
+ * almost never follow, so "Neither" would be the answer far too often). Returns null when this chain cannot give that answer,
+ * and the caller tries another chain.
+ *   - a conclusion that follows: a pair with a certain relation, stated with a relation that relation implies;
+ *   - one that does not follow: any pair, stated with a relation the chain does not guarantee;
+ *   - "either": one pair, stated twice with relations that together cover every case the chain allows (> and = when it gives ≥,
+ *     < and = when it gives ≤, or e.g. ≥ and < when it says nothing about the pair).
+ */
+function conclusionsFor(target: (typeof ANSWER_OPTIONS)[number], chain: ChainDescriptor): [ConclusionSpec, ConclusionSpec] | null {
+  const pairs = allPairs(chain)
+  const known = (p: OrientedPair) => p.derived !== 'none'
+  const any = () => true
+  const spec = (p: OrientedPair, relation: InequalityRelation): ConclusionSpec => ({ a: p.a, b: p.b, relation })
+  const follows = (p: OrientedPair) => spec(p, randomOf(followingRelations(p.derived)))
+  const fails = (p: OrientedPair) => spec(p, randomOf(nonFollowingRelations(p.derived)))
+  let result: [ConclusionSpec, ConclusionSpec] | null = null
 
-  if (useSamePair && (derivedI === '≥' || derivedI === '≤') && Math.random() < 0.6) {
-    // Deliberately bait the classic "either follows" case fairly often, since it's rare by pure chance.
-    const pair = shuffle<InequalityRelation>(derivedI === '≥' ? ['>', '='] : ['<', '='])
-    relI = pair[0]
-    relII = posII.a === posI.a ? pair[1] : flipRelation(pair[1])
+  if (target === ANSWER_OPTIONS[4]) {
+    const p = pickPair(chain, pairs, known)
+    const q = pickPair(chain, pairs, known)
+    result = p && q ? [follows(p), follows(q)] : null
+  } else if (target === ANSWER_OPTIONS[0] || target === ANSWER_OPTIONS[1]) {
+    const p = pickPair(chain, pairs, known)
+    const q = pickPair(chain, pairs, any)
+    if (p && q) result = target === ANSWER_OPTIONS[0] ? [follows(p), fails(q)] : [fails(q), follows(p)]
+  } else if (target === ANSWER_OPTIONS[3]) {
+    const p = pickPair(chain, pairs, any)
+    const q = pickPair(chain, pairs, any)
+    result = p && q ? [fails(p), fails(q)] : null
   } else {
-    relI = RELATION_SYMBOLS[randomInt(0, RELATION_SYMBOLS.length - 1)]
-    relII = RELATION_SYMBOLS[randomInt(0, RELATION_SYMBOLS.length - 1)]
-    if (useSamePair) {
-      const normalizedRelII = posII.a === posI.a ? relII : flipRelation(relII)
-      if (normalizedRelII === relI) {
-        const alt = RELATION_SYMBOLS.filter((r) => r !== normalizedRelII)
-        const picked = alt[randomInt(0, alt.length - 1)]
-        relII = posII.a === posI.a ? picked : flipRelation(picked)
-      }
+    // two relations that together cover every case the chain allows, though neither is certain alone
+    const splits = (p: OrientedPair) =>
+      RELATION_SYMBOLS.flatMap((r1) =>
+        RELATION_SYMBOLS.filter((r2) => r1 !== r2 && !conclusionFollows(p.derived, r1) && !conclusionFollows(p.derived, r2) && coversEveryCase(p.derived, r1, r2)).map((r2): [InequalityRelation, InequalityRelation] => [r1, r2]),
+      )
+    const p = pickPair(chain, pairs, (x) => splits(x).length > 0)
+    if (p) {
+      const rels = randomOf(splits(p))
+      const swap = Math.random() < 0.5
+      result = [spec(p, rels[0]), swap ? { a: p.b, b: p.a, relation: flipRelation(rels[1]) } : spec(p, rels[1])]
     }
   }
+  if (!result) return null
+  const [I, II] = result
+  if (I.a === II.a && I.b === II.b && I.relation === II.relation) return null // the same conclusion twice
+  // the finished pair must really give the wanted answer
+  return resolveStatementAnswer(chain.relations, I, II) === target ? [I, II] : null
+}
 
-  const conclusionI: ConclusionSpec = { a: posI.a, b: posI.b, relation: relI }
-  const conclusionII: ConclusionSpec = { a: posII.a, b: posII.b, relation: relII }
-  const answer = resolveStatementAnswer(relations, conclusionI, conclusionII)
-
+function questionFor(chain: ChainDescriptor, I: ConclusionSpec, II: ConclusionSpec, uniqueSuffix: number): MCQQuestion {
+  const { elements, relations, statementsText } = chain
+  const answer = resolveStatementAnswer(relations, I, II)
   const term =
     `Statements:\n${statementsText}\n\n` +
-    `Conclusions:\nI. ${elements[conclusionI.a]} ${conclusionI.relation} ${elements[conclusionI.b]}` +
-    `\nII. ${elements[conclusionII.a]} ${conclusionII.relation} ${elements[conclusionII.b]}`
+    `Conclusions:\nI. ${elements[I.a]} ${I.relation} ${elements[I.b]}` +
+    `\nII. ${elements[II.a]} ${II.relation} ${elements[II.b]}`
 
   return {
     id: `stmt-${uniqueSuffix}-${elements.join('')}`,
     term,
     correctMeaning: answer,
     options: [...ANSWER_OPTIONS],
-    hint: `${relationClause(elements, relations, conclusionI.a, conclusionI.b)} ${relationClause(elements, relations, conclusionII.a, conclusionII.b)}`,
+    hint: `${relationClause(elements, relations, I.a, I.b)} ${relationClause(elements, relations, II.a, II.b)}`,
   }
 }
 
@@ -762,30 +815,47 @@ function brokenBlockSizesFor(tier: StatementTier): number[] {
 const STATEMENT_TIERS: StatementTier[] = ['easy', 'medium', 'hard']
 
 /**
+ * The correct answer for each of `count` questions, shuffled so that every one of the five options is correct equally often
+ * (the counts differ by at most one when `count` is not a multiple of five, the extra ones going to randomly chosen options).
+ */
+function balancedAnswers(count: number): (typeof ANSWER_OPTIONS)[number][] {
+  const out: (typeof ANSWER_OPTIONS)[number][] = []
+  for (let i = 0; i < count - (count % ANSWER_OPTIONS.length); i++) out.push(ANSWER_OPTIONS[i % ANSWER_OPTIONS.length])
+  out.push(...shuffle([...ANSWER_OPTIONS]).slice(0, count % ANSWER_OPTIONS.length))
+  return shuffle(out)
+}
+
+/**
  * "Statements & Conclusions" (coded inequality) questions: a chain of elements linked by >,
  * ≥, =, ≤, < is given, followed by two conclusions comparing some pair of elements from it.
  * About two-thirds of questions instead give a "broken" statement — several separate clauses
  * each sharing one linking element with the next, e.g. "L ≤ M < N; O ≥ P = N" — which must be
  * spliced together before the same transitivity rules apply. The answer is always one of the
  * five standard options (only I / only II / either / neither / both), matching the fixed
- * answer key used for this question type in exams like SBI PO Mains. 'mixed' picks a tier
+ * answer key used for this question type in exams like SBI PO Mains, and the five options are
+ * correct equally often in a session (see `balancedAnswers`). 'mixed' picks a tier
  * independently for each question rather than blending the ranges together.
  */
 export function generateStatementConclusionQuestions(difficulty: StatementConclusionDifficulty, count: number): MCQQuestion[] {
   const seen = new Set<string>()
   const questions: MCQQuestion[] = []
   let attempts = 0
-  const maxAttempts = count * 30
-  while (questions.length < count && attempts < maxAttempts) {
-    attempts++
-    const tier = difficulty === 'mixed' ? STATEMENT_TIERS[randomInt(0, STATEMENT_TIERS.length - 1)] : difficulty
-    const chain = Math.random() < 2 / 3 ? buildBrokenChain(brokenBlockSizesFor(tier)) : buildSimpleChain(simpleChainLengthFor(tier))
-    const question = generateOneStatementQuestion(chain, attempts)
-    if (seen.has(question.term)) continue
-    seen.add(question.term)
-    questions.push(question)
+  for (const target of balancedAnswers(count)) {
+    // a chain that cannot give this answer (e.g. no ≥ link for "either") is simply replaced by another
+    for (let tries = 0; tries < 200; tries++) {
+      attempts++
+      const tier = difficulty === 'mixed' ? STATEMENT_TIERS[randomInt(0, STATEMENT_TIERS.length - 1)] : difficulty
+      const chain = Math.random() < 2 / 3 ? buildBrokenChain(brokenBlockSizesFor(tier)) : buildSimpleChain(simpleChainLengthFor(tier))
+      const conclusions = conclusionsFor(target, chain)
+      if (!conclusions) continue
+      const question = questionFor(chain, conclusions[0], conclusions[1], attempts)
+      if (seen.has(question.term)) continue
+      seen.add(question.term)
+      questions.push(question)
+      break
+    }
   }
-  return questions
+  return shuffle(questions)
 }
 
 export type PercentDegreeDirection = 'percent-to-degree' | 'degree-to-percent' | 'mixed'

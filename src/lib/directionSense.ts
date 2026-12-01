@@ -1,3 +1,4 @@
+import { mapLabels, type DirectionMapSpec } from './directionMap'
 import { shuffle, type MCQQuestion } from './generators'
 
 /**
@@ -32,6 +33,9 @@ interface Sim {
   y: number
   heading: number
   trace: string[]
+  /** every position visited, starting at the origin, and the length of each leg (for the map) */
+  pts: [number, number][]
+  legs: number[]
 }
 
 const pos = (x: number, y: number) => `${x >= 0 ? 'E' : 'W'} ${Math.abs(x)}, ${y >= 0 ? 'N' : 'S'} ${Math.abs(y)}`
@@ -49,6 +53,8 @@ function simulate(start: number, ops: Op[], unit: string): Sim {
   let y = 0
   let heading = start
   const trace: string[] = []
+  const pts: [number, number][] = [[0, 0]]
+  const legs: number[] = []
   let leg = 0
   for (const op of ops) {
     if (op.t === 'turn') {
@@ -59,9 +65,11 @@ function simulate(start: number, ops: Op[], unit: string): Sim {
     x += vx * op.d
     y += vy * op.d
     leg++
+    pts.push([x, y])
+    legs.push(op.d)
     trace.push(`Leg ${leg}: facing ${lower(dirName(heading))}, walks ${op.d} ${unit} → (${pos(x, y)})`)
   }
-  return { x, y, heading, trace }
+  return { x, y, heading, trace, pts, legs }
 }
 
 const turnText = (deg: number) => {
@@ -219,6 +227,7 @@ function buildWalk(level: Level, ask: WalkAsk): MCQQuestion | null {
   let answer = ''
   let options: string[] = []
   let why = ''
+  let link: DirectionMapSpec['link']
   if (ask === 'facing') {
     if (!ops.some((o) => o.t === 'turn' && Math.abs(o.deg) % 90 === 45) && level === 'hard') return null
     answer = dirName(sim.heading)
@@ -229,6 +238,7 @@ function buildWalk(level: Level, ask: WalkAsk): MCQQuestion | null {
     const dist = distanceOf(sim.x, sim.y, unit, level === 'hard')
     const dir = directionOf(sim.x, sim.y)
     if (!dist || !dir) return null
+    link = { from: [0, 0], to: [sim.x, sim.y], label: ask === 'direction' ? undefined : dist.text }
     if (level !== 'easy' && (sim.x === 0 || sim.y === 0) && ask !== 'direction' && chance(0.8)) return null // want a diagonal result
     const calc = sim.x === 0 || sim.y === 0 ? `distance = ${dist.text}` : `distance = √(${Math.abs(sim.x)}² + ${Math.abs(sim.y)}²) = ${dist.text}`
     if (ask === 'direction') {
@@ -271,6 +281,7 @@ function buildWalk(level: Level, ask: WalkAsk): MCQQuestion | null {
     options,
     hint: 'Sketch the walk on a grid: north is up, east is right. Update which way you are facing after every turn.',
     explanation: why,
+    map: { kind: 'walk', paths: [{ pts: sim.pts, labels: mapLabels(sim.pts.length), legs: sim.legs.map((d) => `${d} ${unit}`) }], facing: sim.heading, link },
   }
 }
 
@@ -303,6 +314,14 @@ function buildTwoPeople(level: Level): MCQQuestion | null {
   if (!dist || !dir) return null
   const story = `${a} and ${b} start from ${place} at the same time. ${opsText(a, a, A.start, A.ops, unit, place).replace(/^.*? starts from [^.]*? and walks/, `${a} walks`)} ${opsText(b, b, B.start, B.ops, unit, place).replace(/^.*? starts from [^.]*? and walks/, `${b} walks`)}`
   const askDist = chance(0.5)
+  const map: DirectionMapSpec = {
+    kind: 'walk',
+    paths: [
+      { name: a, pts: A.sim.pts, labels: mapLabels(A.sim.pts.length), legs: A.sim.legs.map((d) => `${d} ${unit}`) },
+      { name: b, pts: B.sim.pts, labels: ['A', ...mapLabels(B.sim.pts.length - 1, A.sim.pts.length)], legs: B.sim.legs.map((d) => `${d} ${unit}`) },
+    ],
+    link: { from: [B.sim.x, B.sim.y], to: [A.sim.x, A.sim.y], label: askDist ? dist.text : undefined },
+  }
   const lines = [`${a}: ${A.sim.trace.join(' | ')}`, `${b}: ${B.sim.trace.join(' | ')}`, `${a} ends at (${pos(A.sim.x, A.sim.y)}), ${b} at (${pos(B.sim.x, B.sim.y)}); difference = ${Math.abs(dx)} ${unit} ${dx >= 0 ? 'east' : 'west'}, ${Math.abs(dy)} ${unit} ${dy >= 0 ? 'north' : 'south'}.`]
   const total = (o: Op[]) => o.reduce((s, x) => s + (x.t === 'walk' ? x.d : 0), 0)
   if (askDist) {
@@ -316,6 +335,7 @@ function buildTwoPeople(level: Level): MCQQuestion | null {
       options,
       hint: 'Find each person’s final position from the common start, then compare the two positions.',
       explanation: `${lines.join('\n')}\n→ distance = ${dx === 0 || dy === 0 ? dist.text : `√(${Math.abs(dx)}² + ${Math.abs(dy)}²) = ${dist.text}`}.`,
+      map,
     }
   }
   return {
@@ -327,6 +347,7 @@ function buildTwoPeople(level: Level): MCQQuestion | null {
     options: directionOptions(dir),
     hint: 'Find each person’s final position from the common start, then compare the two positions.',
     explanation: `${lines.join('\n')}\n→ ${a} is to the ${lower(dir)} of ${b}.`,
+    map,
   }
 }
 
@@ -339,6 +360,7 @@ function buildPoints(level: Level): MCQQuestion | null {
   const vec: Record<string, [number, number]> = { north: [0, 1], south: [0, -1], east: [1, 0], west: [-1, 0] }
   const opp: Record<string, string> = { north: 'south', south: 'north', east: 'west', west: 'east' }
   const direct = new Set<string>()
+  const edges: { from: number; to: number; d: number }[] = []
   for (let i = 1; i < count; i++) {
     const j = rnd(i)
     const dir = pick(Object.keys(vec))
@@ -346,6 +368,7 @@ function buildPoints(level: Level): MCQQuestion | null {
     pts.push({ x: pts[j].x + vec[dir][0] * d, y: pts[j].y + vec[dir][1] * d })
     direct.add(`${i}-${j}`)
     direct.add(`${j}-${i}`)
+    edges.push({ from: j, to: i, d })
     lines.push(chance(0.5) ? `${letters[i]} is ${d} ${unit} to the ${dir} of ${letters[j]}.` : `${letters[j]} is ${d} ${unit} to the ${opp[dir]} of ${letters[i]}.`)
   }
   // no two points may coincide
@@ -357,6 +380,18 @@ function buildPoints(level: Level): MCQQuestion | null {
   const dy = pts[p].y - pts[q].y
   const askDist = chance(0.45)
   const story = shuffle(lines).join(' ')
+  const map = (label?: string): DirectionMapSpec => ({
+    kind: 'points',
+    paths: edges.map((e) => ({
+      pts: [
+        [pts[e.from].x, pts[e.from].y],
+        [pts[e.to].x, pts[e.to].y],
+      ],
+      labels: [letters[e.from], letters[e.to]],
+      legs: [`${e.d} ${unit}`],
+    })),
+    link: { from: [pts[q].x, pts[q].y], to: [pts[p].x, pts[p].y], label },
+  })
   const grid = `Positions (taking ${letters[0]} as the origin): ${letters.map((l, i) => `${l} (${pos(pts[i].x, pts[i].y)})`).join(', ')}.`
   if (askDist) {
     const dist = distanceOf(dx, dy, unit, level === 'hard')
@@ -370,6 +405,7 @@ function buildPoints(level: Level): MCQQuestion | null {
       options: distanceOptions(dist, dx, dy, Math.abs(dx) + Math.abs(dy) + 2, unit),
       hint: 'Place the points on a grid one by one, starting from the point that appears in most statements.',
       explanation: `${grid}\n${letters[p]} is ${Math.abs(dx)} ${unit} ${dx >= 0 ? 'east' : 'west'} and ${Math.abs(dy)} ${unit} ${dy >= 0 ? 'north' : 'south'} of ${letters[q]} → distance = ${dx === 0 || dy === 0 ? dist.text : `√(${Math.abs(dx)}² + ${Math.abs(dy)}²) = ${dist.text}`}.`,
+      map: map(dist.text),
     }
   }
   const dir = directionOf(dx, dy)
@@ -383,6 +419,7 @@ function buildPoints(level: Level): MCQQuestion | null {
     options: directionOptions(dir),
     hint: 'Place the points on a grid one by one, starting from the point that appears in most statements.',
     explanation: `${grid}\n${letters[p]} is ${Math.abs(dx)} ${unit} ${dx >= 0 ? 'east' : 'west'} and ${Math.abs(dy)} ${unit} ${dy >= 0 ? 'north' : 'south'} of ${letters[q]} → ${letters[p]} is to the ${lower(dir)} of ${letters[q]}.`,
+    map: map(),
   }
 }
 

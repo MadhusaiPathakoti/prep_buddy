@@ -6,6 +6,8 @@ export default function DirectionSense() {
     <ReasoningSetup
       gameId="direction-sense"
       title="Direction Sense"
+      counts={[3, 5, 8, 12, 16, 20, 24]}
+      defaultCount={12}
       intro={
         <p>
           Follow a walk, work out where the person ends up and which way they face. Harder levels add 45° and 135° turns, U-turns,
