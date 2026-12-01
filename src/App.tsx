@@ -8,6 +8,7 @@ import UserDataSync, { SyncRefresh } from './components/UserDataSync'
 const Home = lazy(() => import('./pages/Home'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 const Maths = lazy(() => import('./pages/Maths'))
+const MathsSection = lazy(() => import('./pages/MathsSection'))
 const SurdsGame = lazy(() => import('./pages/games/SurdsGame'))
 const VedicLesson =lazy(() => import('./pages/vedic/VedicLesson'))
 const VedicPractice = lazy(() => import('./pages/vedic/VedicPractice'))
@@ -136,6 +137,7 @@ export default function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
           <Route path="/maths" element={<Maths />} />
+          <Route path="/maths/section/:section" element={<MathsSection />} />
           <Route path="/maths/vedic/:trick" element={<VedicLesson />} />
           <Route path="/maths/vedic/:trick/practice" element={<VedicPractice />} />
           <Route path="/maths/surds" element={<SurdsGame />} />

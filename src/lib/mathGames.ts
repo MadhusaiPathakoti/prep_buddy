@@ -19,6 +19,8 @@ export interface MathSection {
   id: string
   title: string
   blurb: string
+  /** Shown on the section's card on the Maths page. */
+  icon: string
   games: MathGame[]
 }
 
@@ -275,38 +277,49 @@ export const MATH_SECTIONS: MathSection[] = [
     id: 'vedic',
     title: 'Vedic Maths',
     blurb: 'Classic Vedic shortcuts for lightning-fast mental calculation. Each trick is taught step by step first, then drilled in a practice game.',
+    icon: '🕉',
     games: VEDIC_GAMES,
   },
   {
     id: 'arithmetic',
     title: 'Arithmetic syllabus',
     blurb: 'Practise the arithmetic chapters at easy, medium or hard level. Every question ends with a shortcut to solve it in 20 seconds, and you can keep any of them in the Question Bank and your favourites.',
+    icon: '🧮',
     games: ARITHMETIC_GAMES,
   },
   {
     id: 'quadratic',
     title: 'Quadratic Equations',
     blurb: 'Solve two equations and compare x and y: practise in the game, and build a bank of questions with exact worked solutions.',
+    icon: 'x²',
     games: QUADRATIC_GAMES,
   },
   {
     id: 'shortcuts',
     title: 'Mental-math shortcuts',
     blurb: 'Techniques that let you calculate in your head — no pen and paper.',
+    icon: '⚡',
     games: SHORTCUT_GAMES,
   },
   {
     id: 'pace',
     title: 'Pace & memory',
     blurb: 'Hold numbers in your head and keep up with the clock.',
+    icon: '⏱',
     games: PACE_GAMES,
   },
   {
     id: 'drills',
     title: 'Basic drills',
     blurb: 'Tables, squares, conversions and quick checks that every shortcut builds on.',
+    icon: '✖',
     games: [...SPEED_DRILLS, ...QUICK_CHECKS],
   },
 ].filter((s) => s.games.length > 0)
 
 export const ALL_MATH_GAMES: MathGame[] = MATH_SECTIONS.flatMap((s) => s.games)
+
+export const sectionById = (id: string): MathSection | undefined => MATH_SECTIONS.find((s) => s.id === id)
+
+/** The page that lists a section's games (opened from its card on the Maths page). */
+export const sectionPath = (id: string): string => `/maths/section/${id}`
