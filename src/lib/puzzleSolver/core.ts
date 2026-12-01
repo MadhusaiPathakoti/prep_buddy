@@ -101,6 +101,10 @@ export class Ctx {
   isDir(c: number): boolean {
     return c === this.dirK
   }
+  /** the many-valued category is the direction people face (not an attribute several people share, such as an activity) */
+  facing(c: number): boolean {
+    return c === this.dirK && this.p.cats[c - 2].name === 'direction'
+  }
   /** category index of the dates when some dates stay vacant (more dates than people), or -1 */
   get slotK(): number {
     return this.p.slotCat === undefined ? -1 : 2 + this.p.slotCat
@@ -122,7 +126,7 @@ export class Ctx {
   }
   /** number of values of every category (a direction has two, the dates are as many as there are slots; everything else one per person) */
   get sizes(): number[] {
-    return Array.from({ length: this.K }, (_, c) => (c === this.dirK ? 2 : c === this.slotK ? this.p.cats[c - 2].values.length : this.n))
+    return Array.from({ length: this.K }, (_, c) => (c === this.dirK ? this.p.cats[c - 2].values.length : c === this.slotK ? this.p.cats[c - 2].values.length : this.n))
   }
 
   /** what the people are: "person" or, say, "box" */
@@ -290,8 +294,8 @@ export class Ctx {
   pair(a: number, i: number, b: number, j: number): string {
     if (a > b) return this.pair(b, j, a, i)
     if (a === 0 && b === 1) return this.whereIs(i, j, false)
-    if (a === 0 && this.isDir(b)) return `${this.lab(0, i)} faces ${this.lab(b, j)}`
-    if (a === 1 && this.isDir(b)) return `the person in ${this.posLab(i)} faces ${this.lab(b, j)}`
+    if (a === 0 && this.facing(b)) return `${this.lab(0, i)} faces ${this.lab(b, j)}`
+    if (a === 1 && this.facing(b)) return `the person in ${this.posLab(i)} faces ${this.lab(b, j)}`
     if (a === 0) return `${this.lab(0, i)}'s ${this.catName(b)} is ${this.lab(b, j)}`
     if (a === 1) return `${this.ofPersonAt(b, i)} is ${this.lab(b, j)}`
     return `the ${this.lab(a, i)} ${this.noun}'s ${this.catName(b)} is ${this.lab(b, j)}`
@@ -306,8 +310,8 @@ export class Ctx {
   notPair(a: number, i: number, b: number, j: number): string {
     if (a > b) return this.notPair(b, j, a, i)
     if (a === 0 && b === 1) return this.whereIs(i, j, true)
-    if (a === 0 && this.isDir(b)) return `${this.lab(0, i)} does not face ${this.lab(b, j)}`
-    if (a === 1 && this.isDir(b)) return `the person in ${this.posLab(i)} does not face ${this.lab(b, j)}`
+    if (a === 0 && this.facing(b)) return `${this.lab(0, i)} does not face ${this.lab(b, j)}`
+    if (a === 1 && this.facing(b)) return `the person in ${this.posLab(i)} does not face ${this.lab(b, j)}`
     if (a === 0) return `${this.lab(0, i)}'s ${this.catName(b)} is not ${this.lab(b, j)}`
     if (a === 1) return `${this.ofPersonAt(b, i)} is not ${this.lab(b, j)}`
     return `the ${this.lab(a, i)} ${this.noun}'s ${this.catName(b)} is not ${this.lab(b, j)}`
@@ -524,6 +528,7 @@ export class Ctx {
       case 'rank':
         return `${L(a.x)} is${not} somewhere ${dir(a.hi)} ${L(a.y)}${a.ref ? `, as seen by ${L(a.y)}` : ''}`
       case 'sdir':
+        if (!this.facing(this.dirK)) return a.neg ? `${L(a.x)} and ${L(a.y)} do not share the same ${this.catName(this.dirK)}` : `${L(a.x)} and ${L(a.y)} share the same ${this.catName(this.dirK)}`
         return `${L(a.x)} and ${L(a.y)} ${a.neg ? 'face different directions' : 'face the same direction'}`
       case 'adj':
         if (a.on === 'slot') return `${L(a.x)} and ${L(a.y)} are${not} on consecutive ${this.p.slotUnit ?? 'date'}s`

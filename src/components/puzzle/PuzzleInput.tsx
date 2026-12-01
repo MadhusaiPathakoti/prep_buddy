@@ -229,7 +229,7 @@ export default function PuzzleInput({ text, onText, onSolve, busy, error, onBack
                       <span className="mt-0.5 flex h-5 min-w-[1.25rem] items-center justify-center rounded-full bg-slate-200 px-1 text-[10px] font-bold text-slate-600 dark:bg-slate-700 dark:text-slate-300">{c.id}</span>
                       <div>
                         <div className="text-slate-600 dark:text-slate-300">{c.text}</div>
-                        <div className="text-xs text-indigo-600 dark:text-indigo-300">→ {c.atoms.map((a) => ctx.describeAtom(a)).join(' · ')}</div>
+                        <div className="text-xs text-indigo-600 dark:text-indigo-300">→ {c.atoms.length ? c.atoms.map((a) => ctx.describeAtom(a)).join(' · ') : 'a limit on how many people share a value (applied throughout)'}</div>
                       </div>
                     </li>
                   ))}

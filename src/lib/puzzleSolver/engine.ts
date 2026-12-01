@@ -162,7 +162,8 @@ export class Engine {
       this.events.push({ op: 'fix', a: A, i: I, b: B, j: J, why, gid: this.curGid })
     }
     const taken: Why = takenWhy ?? { kind: 'taken', text: this.ctx.pair(a, i, b, j), clue: undefined }
-    for (let j2 = 0; j2 < this.ctx.sizes[b]; j2++) if (j2 !== j) this.clear(a, i, b, j2, taken)
+    // a value many people share (a direction, an activity) belongs to several people, so it is not crossed out of the others
+    if (!this.ctx.isDir(a)) for (let j2 = 0; j2 < this.ctx.sizes[b]; j2++) if (j2 !== j) this.clear(a, i, b, j2, taken)
     if (!this.ctx.isDir(b)) for (let i2 = 0; i2 < this.ctx.n; i2++) if (i2 !== i) this.clear(a, i2, b, j, taken)
   }
 
@@ -474,53 +475,60 @@ export class Engine {
     }
   }
 
-  /** "Not more than four persons are facing inside the centre": limits how many people have one direction. */
-  private facingRule(): void {
+  /** Limits on how many people have one value of the many-valued category ("not more than four are facing inside the centre", "only two like painting", "cooking is liked by the most"). */
+  private countRules(): void {
     const c = this.ctx
-    const r = c.p.facingCount
-    if (!r || c.dirK < 0) return
-    const d = r.dir
-    const bit = 1 << d
-    let sure = 0
-    let possible = 0
-    for (let i = 0; i < c.n; i++) {
-      const row = this.grid.row(0, i, c.dirK)
-      if (row & bit) {
-        possible++
-        if (row === bit) sure++
-      }
+    const rules = c.p.countRules
+    if (!rules || c.dirK < 0) return
+    const K = c.dirK
+    const catWord = c.facing(K) ? 'face' : `have the ${c.catName(K)}`
+    const sure = (d: number) => {
+      let k = 0
+      for (let i = 0; i < c.n; i++) if (this.grid.row(0, i, K) === 1 << d) k++
+      return k
     }
-    const name = c.lab(c.dirK, d)
-    if (r.max !== undefined) {
-      if (sure > r.max) {
-        this.setContra(`${sure} people face ${name}, but at most ${r.max} may`)
-        return
-      }
-      if (sure === r.max) {
-        for (let i = 0; i < c.n; i++) {
-          const row = this.grid.row(0, i, c.dirK)
-          if (!(row & bit) || row === bit) continue
-          this.newGroup()
-          this.clear(0, i, c.dirK, d, { kind: 'trans', text: this.quiet ? '' : `${r.max} people already face ${name}, and at most ${r.max} may` })
-          if (this.contra) return
-        }
-      }
+    const possible = (d: number) => {
+      let k = 0
+      for (let i = 0; i < c.n; i++) if (this.grid.row(0, i, K) & (1 << d)) k++
+      return k
     }
-    if (r.min !== undefined) {
-      if (possible < r.min) {
-        this.setContra(`only ${possible} people can still face ${name}, but at least ${r.min} must`)
-        return
-      }
-      if (possible === r.min) {
-        for (let i = 0; i < c.n; i++) {
-          const row = this.grid.row(0, i, c.dirK)
-          if (!(row & bit) || row === bit) continue
-          this.newGroup()
-          const other = row & ~bit
-          for (const j of bits(other)) {
-            this.clear(0, i, c.dirK, j, { kind: 'trans', text: this.quiet ? '' : `exactly ${r.min} people can still face ${name}, so all of them must` })
+    for (const r of rules) {
+      const d = r.value
+      const bit = 1 << d
+      const name = c.lab(K, d)
+      const phrase = c.facing(K) ? `face ${name}` : `${catWord} ${name}`
+      const lo = sure(d)
+      const hi = possible(d)
+      if (r.max !== undefined) {
+        if (lo > r.max) return this.setContra(`${lo} people ${phrase}, but at most ${r.max} may`)
+        if (lo === r.max) {
+          for (let i = 0; i < c.n; i++) {
+            const row = this.grid.row(0, i, K)
+            if (!(row & bit) || row === bit) continue
+            this.newGroup()
+            this.clear(0, i, K, d, { kind: 'trans', text: this.quiet ? '' : `${r.max} people already ${phrase}, and at most ${r.max} may` })
             if (this.contra) return
           }
+        }
+      }
+      if (r.min !== undefined) {
+        if (hi < r.min) return this.setContra(`only ${hi} people can still ${phrase}, but at least ${r.min} must`)
+        if (hi === r.min) {
+          for (let i = 0; i < c.n; i++) {
+            const row = this.grid.row(0, i, K)
+            if (!(row & bit) || row === bit) continue
+            this.newGroup()
+            for (const j of bits(row & ~bit)) {
+              this.clear(0, i, K, j, { kind: 'trans', text: this.quiet ? '' : `exactly ${r.min} people can still ${phrase}, so all of them must` })
+              if (this.contra) return
+            }
+          }
+        }
+      }
+      if (r.most) {
+        // at least as many people as any other value: impossible when another value is certain to have more than this one can reach
+        for (let o = 0; o < c.sizes[K]; o++) {
+          if (o !== d && sure(o) > hi) return this.setContra(`${c.lab(K, o)} already has ${sure(o)} people, more than ${name} can still reach (${hi}), but ${name} must have the most`)
         }
       }
     }
@@ -664,7 +672,7 @@ export class Engine {
       if (this.contra) return false
       this.runRule()
       if (this.contra) return false
-      this.facingRule()
+      this.countRules()
       if (this.contra) return false
     } while (this.changed && ++guard < 1000)
     return !this.contra
@@ -728,9 +736,9 @@ export function failedClues(puzzle: Puzzle, sol: Solution): number[] {
         // a direction is shared by many people: "L faces south" means L's own direction is south
         const dirVal = (t: VarTerm) => (puzzle.dirCat !== undefined && t.k === 'v' && t.c === puzzle.dirCat ? t.i : -1)
         const same =
-          dirVal(atom.y) >= 0 && atom.x.k !== 'f'
+          dirVal(atom.y) >= 0
             ? sol.val[puzzle.dirCat as number][personOf(atom.x)] === dirVal(atom.y)
-            : dirVal(atom.x) >= 0 && atom.y.k !== 'f'
+            : dirVal(atom.x) >= 0
               ? sol.val[puzzle.dirCat as number][personOf(atom.y)] === dirVal(atom.x)
               : personOf(atom.x) === personOf(atom.y) && personOf(atom.x) >= 0
         if (atom.neg ? same : !same) ok = false

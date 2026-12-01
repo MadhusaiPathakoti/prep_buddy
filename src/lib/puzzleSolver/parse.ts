@@ -5,7 +5,7 @@
 // Anything it cannot read is returned in `unparsed` rather than guessed at, so the solver never works from a wrong clue silently.
 import { sameTerm } from './core'
 import { enumerate } from './engine'
-import { MAX_N, type Atom, type Axis, type Category, type Clue, type Puzzle, type Term, type VarTerm } from './types'
+import { MAX_N, type Atom, type Axis, type Category, type CountRule, type Clue, type Puzzle, type Term, type VarTerm } from './types'
 
 export interface ParseSummary {
   people: string[]
@@ -753,6 +753,14 @@ function interpretClauseRaw(s: string, ments: Term[], lex: Lexicon): Atom[] | nu
   // people who face north or south: "B and I face the same direction", "L faces towards south"
   if (lex.dirCat !== undefined) {
     m = s.match(new RegExp(`${ENT}\\s+and\\s+${ENT}\\s+(?:[a-z]+\\s+){0,3}?(?:faces?|facing)\\s+(?:towards?\\s+)?(?:the\\s+)?(same|opposite|different)\\s+(?:direction|way)`))
+    if (m) {
+      const x = M(m[1])
+      const y = M(m[2])
+      if (!isVar(x) || !isVar(y)) return null
+      return [{ t: 'sdir', x, y, neg: (m[3] !== 'same') !== !!neg ? true : undefined }]
+    }
+    // "Both C and E like same activities", "one who likes Guava and one who likes Banana like the same activities"
+    m = s.match(new RegExp(`^(?:both\\s+)?${ENT}\\s+and\\s+${ENT}\\s+(?:[a-z]+\\s+){0,2}?(?:likes?|prefers?|chooses?|plays?|has|have)\\s+(?:the\\s+)?(same|different)\\s+[a-z]+$`))
     if (m) {
       const x = M(m[1])
       const y = M(m[2])
@@ -1675,6 +1683,8 @@ function parsePuzzleFixed(raw: string): ParseResult {
   let yearValues = null as number[] | null // birth years when the positions are years
   const cats: Category[] = []
   const used = new Set<number>([headerIdx])
+  let manyIdx: number | undefined // a category with fewer values than people (activities, …): several people share a value
+  const manyRules: CountRule[] = []
   const padClue = new Map<number, Atom[]>() // sentence index → the atoms of a sentence that only says who has no value of a category
   // "Seven persons A, B … live in different cities among Agra, Bhopal, …": the people and the first category share one sentence
   const headCat = tworow ? null : parseCategorySentence(sentences[headerIdx])
@@ -1720,6 +1730,15 @@ function parsePuzzleFixed(raw: string): ParseResult {
       }
     }
     if (cs.values.length !== n) {
+      // "They also like three different activities i.e. Cooking, Dancing and Painting": fewer values than people — several people share one
+      const stated = s.match(/\b(one|two|three|four|five|six|seven|eight|nine|ten|\d+)\s+(?:different|distinct)\b/i)
+      if (stated && (NUM[stated[1].toLowerCase()] ?? Number(stated[1])) === cs.values.length && cs.values.length >= 2 && cs.values.length < n && manyIdx === undefined && !mixedLine && !mixedCircle && new Set(cs.values.map((v) => v.toLowerCase())).size === cs.values.length) {
+        manyIdx = cats.length
+        cats.push({ name: cs.name, values: cs.values })
+        cs.values.forEach((_, v) => manyRules.push({ value: v, min: 1 })) // each of the different ones is liked by somebody
+        result.warnings.push(`There are only ${cs.values.length} different values for the ${cs.name} but ${n} people, so several people share the same ${cs.name} (each of the ${cs.values.length} is liked by at least one).`)
+        return
+      }
       result.errors.push(`"${cs.name}" lists ${cs.values.length} values but there are ${n} people — they must match.`)
       return
     }
@@ -1779,8 +1798,11 @@ function parsePuzzleFixed(raw: string): ParseResult {
   // no seating, floors or order anywhere ("live in different cities … like different bikes"): the first attribute stands in for the positions
   const arranged = /\b(?:floors?|storeys?|rows?|line|queue|seats?|table|left|right|above|below|before|after|north|south|east|west|corners?|stacks?|bench|topmost|top|bottom|lowest|highest|adjacent|between|opposite|neighbou?rs?|born|months?|days?|weeks?|ranks?)\b/i.test(text)
   let unordered = false
-  if (!arranged && cats.length >= 2 && !order && !circle && !tworow && !building && !bday && dirCat === undefined) {
-    const first = cats.shift() as Category
+  if (manyIdx !== undefined && dirCat === undefined) dirCat = manyIdx
+  if (!arranged && cats.length >= 2 && !order && !circle && !tworow && !building && !bday && (dirCat === undefined || dirCat === manyIdx)) {
+    const at = cats.findIndex((_c, i) => i !== manyIdx)
+    const first = cats.splice(at, 1)[0] as Category
+    if (dirCat !== undefined && at < dirCat) dirCat--
     order = { labels: first.values, unit: first.name, on: 'in' }
     unordered = true
     result.warnings.push(`There is no seating or order in this puzzle, so I matched the people with the ${first.name.replace(/y$/, 'ie')}s and the other attributes.`)
@@ -1838,7 +1860,7 @@ function parsePuzzleFixed(raw: string): ParseResult {
     lex.posRe = null
   }
   const clues: Clue[] = []
-  let facingCount: { dir: number; max?: number; min?: number } | undefined
+  const countRules: CountRule[] = [...manyRules]
   sentences.forEach((s, k) => {
     const listed = rowSentence.get(k)
     if (listed !== undefined && rowLen) {
@@ -1860,18 +1882,33 @@ function parsePuzzleFixed(raw: string): ParseResult {
     }
     if (/^\(?[a-e]\)\s/i.test(s)) return // answer options
     if (isFiller(s) || (building && isGridFiller(s))) return
-    // "Not more than four persons are facing inside the centre": a limit on how many people face one way
-    const fc = lex.dirCat !== undefined ? s.match(/^(not more than|no more than|at most|at least|not less than|exactly|only)\s+(\w+)\s+(?:persons?|people)\s+(?:are\s+)?facing\s+(.+)$/i) : null
-    if (fc) {
-      const k = NUM[fc[2].toLowerCase()] ?? Number(fc[2])
-      const cat = cats[lex.dirCat as number]
-      const idxDir = cat.aliases ? cat.aliases.findIndex((al) => al.some((x) => fc[3].toLowerCase().includes(x))) : cat.values.findIndex((v) => fc[3].toLowerCase().includes(v))
-      if (Number.isFinite(k) && idxDir >= 0) {
-        const q = fc[1].toLowerCase()
-        const bound = /^(?:at least|not less than)$/.test(q) ? { min: k } : /^(?:exactly|only)$/.test(q) ? { min: k, max: k } : { max: k }
-        facingCount = { dir: idxDir, ...bound }
-        clues.push({ id: clues.length + 1, text: s, atoms: [] }) // applied by the engine itself (no atom)
-        return
+    // "Not more than four persons are facing inside the centre", "Only two people like painting", "Cooking is liked by the maximum number of persons": limits on how many people share a value
+    if (lex.dirCat !== undefined) {
+      const cat = cats[lex.dirCat]
+      const valueIn = (text: string): number => {
+        const t = text.toLowerCase().replace(/[.,]+$/, '').trim()
+        return cat.aliases ? cat.aliases.findIndex((al) => al.some((x) => t.includes(x))) : cat.values.findIndex((v) => t.includes(v.toLowerCase()))
+      }
+      const fc = s.match(/^(not more than|no more than|at most|at least|not less than|exactly|only)\s+(\w+)\s+(?:persons?|people)\s+(?:are\s+)?(?:facing|likes?|prefers?|chooses?|plays?|has|have)\s+(.+)$/i)
+      if (fc) {
+        const k = NUM[fc[2].toLowerCase()] ?? Number(fc[2])
+        const idxDir = valueIn(fc[3])
+        if (Number.isFinite(k) && idxDir >= 0) {
+          const q = fc[1].toLowerCase()
+          const bound = /^(?:at least|not less than)$/.test(q) ? { min: k } : /^(?:exactly|only)$/.test(q) ? { min: k, max: k } : { max: k }
+          countRules.push({ value: idxDir, ...bound })
+          clues.push({ id: clues.length + 1, text: s, atoms: [] }) // applied by the engine itself (no atom)
+          return
+        }
+      }
+      const most = s.match(/^(.+?)\s+(?:is|are)\s+(?:liked|preferred|chosen|played|done)\s+by\s+the\s+(?:maximum|highest|largest|most)\s+number\s+of\s+(?:persons?|people)\.?$/i)
+      if (most) {
+        const idxDir = valueIn(most[1])
+        if (idxDir >= 0) {
+          countRules.push({ value: idxDir, most: true })
+          clues.push({ id: clues.length + 1, text: s, atoms: [] })
+          return
+        }
       }
     }
     const atoms = parseClueText(s, lex)
@@ -1888,7 +1925,7 @@ function parsePuzzleFixed(raw: string): ParseResult {
   const extra = order ? { labels: order.labels, unit: order.unit, on: order.on, verb: slotCat !== undefined ? undefined : verbWord ? `was ${verbWord[1].toLowerCase()}` : bday ? 'was born' : unordered ? unorderedVerb : undefined, ...(bday ? { cols: bday.dates.length } : {}), ...(unordered ? { unordered: true } : {}), ...(weekSlots ? { slotUnit: 'day' } : floorSlots ? { slotUnit: 'floor' } : {}) } : {}
   const stack = boxes && axis === 'floor' ? { noun: 'box', place: 'place' } : boxes ? { noun: 'box' } : {}
   result.summary = { people, axis, topDown, cats, labels: order?.labels, unit: order?.unit, facing, cols: building?.cols, flats: building?.flats, rowLen, hierarchy: numbered ? { unit: numbered.noun, up: /\bsenior\b/i.test(text) ? 'senior to' : `in a higher ${numbered.noun} than`, down: /\bjunior\b/i.test(text) ? 'junior to' : `in a lower ${numbered.noun} than` } : undefined, mirror: mirror || undefined, unordered: unordered || undefined, dates: slotCat !== undefined ? (bday ? bday.labels : weekSlots ?? floorSlots ?? undefined) : undefined, slotUnit: weekSlots ? 'day' : floorSlots ? 'floor' : bday ? 'date' : undefined, mixed: dirCat !== undefined || undefined, square: square || undefined, shape: shape?.name, cornersIn: square ? cornersIn : undefined, ...stack }
-  result.puzzle = { n, axis, topDown, people, cats, clues, ...extra, ...(dirCat !== undefined ? { dirCat } : {}), ...(facingCount ? { facingCount } : {}), ...(mirror ? { mirror: true } : {}), ...(calValues ? { values: calValues, ...(yearValues && baseYear ? { baseYear: Number(baseYear[1]) } : {}) } : {}), ...(numbered ? { hierarchy: { unit: numbered.noun, up: /\bsenior\b/i.test(text) ? 'senior to' : `in a higher ${numbered.noun} than`, down: /\bjunior\b/i.test(text) ? 'junior to' : `in a lower ${numbered.noun} than` } } : {}), ...(slotCat !== undefined ? { slotCat } : {}), ...(circle ? { facing } : {}), ...(square ? { square: true, shape: shape?.name, cornersIn } : {}), ...(building ? { cols: building.cols, flats: building.flats } : {}), ...(rowLen ? { rowLen } : {}), ...stack }
+  result.puzzle = { n, axis, topDown, people, cats, clues, ...extra, ...(dirCat !== undefined ? { dirCat } : {}), ...(countRules.length ? { countRules } : {}), ...(mirror ? { mirror: true } : {}), ...(calValues ? { values: calValues, ...(yearValues && baseYear ? { baseYear: Number(baseYear[1]) } : {}) } : {}), ...(numbered ? { hierarchy: { unit: numbered.noun, up: /\bsenior\b/i.test(text) ? 'senior to' : `in a higher ${numbered.noun} than`, down: /\bjunior\b/i.test(text) ? 'junior to' : `in a lower ${numbered.noun} than` } } : {}), ...(slotCat !== undefined ? { slotCat } : {}), ...(circle ? { facing } : {}), ...(square ? { square: true, shape: shape?.name, cornersIn } : {}), ...(building ? { cols: building.cols, flats: building.flats } : {}), ...(rowLen ? { rowLen } : {}), ...stack }
   return result
 }
 

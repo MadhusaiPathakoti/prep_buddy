@@ -67,6 +67,14 @@ export interface Category {
   padFrom?: number
 }
 
+/** how many people have one value of the many-valued category (`dirCat`): bounds, or `most` = at least as many as any other value */
+export interface CountRule {
+  value: number
+  min?: number
+  max?: number
+  most?: boolean
+}
+
 export interface Puzzle {
   /** people from this index on are unnamed (the table is bigger than the people the text names): interchangeable, so the engine takes them in seat order */
   anon?: number
@@ -116,8 +124,8 @@ export interface Puzzle {
    * "to the left of" means a higher position. (The parser swaps left and right; this flag swaps them back when the clues are shown.)
    */
   mirror?: boolean
-  /** with `dirCat`: how many people may face one way ("not more than four persons are facing inside the centre"): value index in the direction category, and the bounds */
-  facingCount?: { dir: number; max?: number; min?: number }
+  /** with `dirCat`: how many people may have one value ("not more than four persons are facing inside the centre", "only two people like painting") */
+  countRules?: CountRule[]
   /** a line of people some of whom face north and some south: index (within `cats`) of the category 'direction' (values north, south) */
   dirCat?: number
   /**

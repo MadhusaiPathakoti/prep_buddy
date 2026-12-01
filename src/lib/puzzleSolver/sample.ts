@@ -482,4 +482,11 @@ O stands second to the right of T, who faces U.
 U stands adjacent to W.
 R stands third to the left of S, who faces X.`,
   },
+  {
+    id: 'fruits-activities',
+    title: 'Fruits & activities (shared)',
+    text: `Seven persons A, B, C, D, E, F and G like different fruits i.e. Apple, Banana, Grapes, Guava, Litchi, Mango and Orange but not necessarily in the same order. They also like three different activities i.e. Cooking, Dancing and Painting.
+Only two people like painting. Cooking is liked by the maximum number of persons. E likes Apple.
+Both C and E like same activities. The one who likes Mango like dancing. One who likes Orange and one who likes Litchi like the same activities but do not like cooking. E likes dancing. One who likes grapes likes cooking. F likes Litchi. One who likes Guava and one who likes Banana like the same activities. G likes banana and C like dancing. D likes grapes. One who likes grapes and B does not like the same activities.`,
+  },
 ]

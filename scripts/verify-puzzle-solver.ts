@@ -941,13 +941,13 @@ for (const s of SAMPLES.filter((x) => !x.family)) {
   const r = sample ? parsePuzzle(sample.text) : null
   const e = r?.puzzle ? enumerate(r.puzzle, 50) : null
   if (!r?.puzzle || r.unparsed.length || !e) fail('square table, mixed facing: not understood')
-  else if (e.sols.length !== 1 || r.puzzle.dirCat === undefined || r.puzzle.facingCount?.max !== 4) fail(`square table, mixed facing: expected one arrangement, got ${e.sols.length}`)
+  else if (e.sols.length !== 1 || r.puzzle.dirCat === undefined || r.puzzle.countRules?.[0]?.max !== 4) fail(`square table, mixed facing: expected one arrangement, got ${e.sols.length}`)
   else {
     const s0 = e.sols[0]
     const line = r.puzzle.people.map((nm, i) => ({ nm, pos: s0.pos[i], d: s0.val[r.puzzle!.dirCat as number][i] })).sort((a, b) => a.pos - b.pos).map((o) => `${o.nm}${o.d === 0 ? 'i' : 'o'}`).join(' ')
     // the figure read anticlockwise from corner A: A, D, B, C, F, H, G, E (A, B, C, D, H face away; E, F, G face the centre)
     if (line !== 'Ao Do Bo Co Fi Ho Gi Ei') fail(`square table, mixed facing: wrong arrangement ${line}`)
-    const loose = { ...r.puzzle, facingCount: { dir: 0, max: 2 } }
+    const loose = { ...r.puzzle, countRules: [{ value: 0, max: 2 }] }
     if (enumerate(loose, 5).sols.length !== 0) fail('square table, mixed facing: "not more than two facing inside" should leave no arrangement')
   }
 }
@@ -964,6 +964,21 @@ for (const s of SAMPLES.filter((x) => !x.family)) {
     const row = (k: number) => r.puzzle!.people.map((nm, i) => ({ nm, p: e.sols[0].pos[i] })).filter((o) => Math.floor(o.p / m) === k).sort((a, b) => a.p - b.p).map((o) => o.nm).join('')
     // figure: top row (facing south) V S W U R P from the west, bottom row (facing north) Y X N T Q O; seat 1 is each person's own left end
     if (row(0) !== 'PRUWSV' || row(1) !== 'YXNTQO') fail(`two rows by facing: wrong arrangement ${row(0)} / ${row(1)}`)
+  }
+}
+
+// fruits (one each) and three activities shared by several people: "only two like painting", "cooking is liked by the most", "like the same activities"
+{
+  const sample = SAMPLES.find((x) => x.id === 'fruits-activities')
+  const r = sample ? parsePuzzle(sample.text) : null
+  const e = r?.puzzle ? enumerate(r.puzzle, 50) : null
+  if (!r?.puzzle || r.unparsed.length || !e) fail('fruits and activities: not understood')
+  else if (e.sols.length !== 1 || r.puzzle.dirCat === undefined) fail(`fruits and activities: expected one arrangement, got ${e.sols.length}`)
+  else {
+    const pz = r.puzzle
+    const line = pz.people.map((nm, i) => `${nm}${(pz.labels as string[])[e.sols[0].pos[i]][0]}${pz.cats[pz.dirCat as number].values[e.sols[0].val[pz.dirCat as number][i]][0]}`).join(' ')
+    // A Guava/Cooking, B Orange/Painting, C Mango/Dancing, D Grapes/Cooking, E Apple/Dancing, F Litchi/Painting, G Banana/Cooking
+    if (line !== 'AGC BOP CMD DGC EAD FLP GBC') fail(`fruits and activities: wrong arrangement ${line}`)
   }
 }
 

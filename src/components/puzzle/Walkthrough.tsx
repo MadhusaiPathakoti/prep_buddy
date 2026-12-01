@@ -128,7 +128,7 @@ function Outcome({ trace, step, onEdit, onResolve }: { trace: Trace; step: Step;
             <li key={c.id} className="flex gap-2">
               <span className={bad.has(c.id) ? 'text-rose-500' : 'text-emerald-500'}>{bad.has(c.id) ? '✗' : '✓'}</span>
               <span>
-                <span className="font-semibold">Clue {c.id}:</span> {c.atoms.map((a) => ctx.describeAtom(a)).join(' · ')}
+                <span className="font-semibold">Clue {c.id}:</span> {c.atoms.length ? c.atoms.map((a) => ctx.describeAtom(a)).join(' · ') : 'a limit that holds throughout'}
                 {trace.unusedClues.includes(c.id) && <span className="ml-1 text-slate-400">(not needed to find the answer, but it holds)</span>}
               </span>
             </li>
