@@ -24,7 +24,7 @@ export default function RankingOrder() {
           options: [
             { id: 'easy', label: 'Easy', description: 'total / gap formulas · 5 people to order' },
             { id: 'medium', label: 'Medium', description: 'swaps, rank gaps · 6 people with "exactly k between"' },
-            { id: 'hard', label: 'Hard', description: 'joins, chains of gaps · 7-8 people, tight clues' },
+            { id: 'hard', label: 'Hard', description: 'people join / leave at both ends, double swaps, chains of gaps · 8 people with "midway", "not next to", "either … or" clues' },
             { id: 'mixed', label: 'Mixed', description: 'a blend of all three' },
           ],
         },

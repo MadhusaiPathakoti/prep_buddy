@@ -49,6 +49,9 @@ type Fact =
   | { t: 'SWAP'; a: number; b: number; k: number } // after a and b swap, a is k-th from the left
   | { t: 'ENDS'; p: number; k: number } // after the first and last leave, p is k-th from the right
   | { t: 'JOINR'; j: number; p: number; k: number } // after j join on the right, p is k-th from the right
+  | { t: 'JOINLR'; p: number; jl: number; jr: number; kl: number; kr: number } // after jl join on the left and jr on the right, p is kl-th from the left and kr-th from the right
+  | { t: 'SWAPB'; a: number; b: number; ka: number; kb: number } // after a and b swap, a is ka-th from the left and b is kb-th from the right
+  | { t: 'LEAVE'; p: number; x: number; y: number; k: number } // after the first x and the last y leave, p is k-th from the right
 
 type Ask = { t: 'N' } | { t: 'BETWEEN'; a: number; b: number } | { t: 'POS'; p: number; side: 'L' | 'R' }
 
@@ -125,6 +128,15 @@ function holds(spec: Spec, N: number, pos: number[]): boolean {
         break
       case 'JOINR':
         if (N + f.j + 1 - pos[f.p] !== f.k) return false
+        break
+      case 'JOINLR':
+        if (N + f.jl + f.jr !== f.kl + f.kr - 1 || pos[f.p] + f.jl !== f.kl) return false
+        break
+      case 'SWAPB':
+        if (pos[f.b] !== f.ka || N + 1 - pos[f.a] !== f.kb) return false // a takes b's old place, b takes a's
+        break
+      case 'LEAVE':
+        if (pos[f.p] <= f.x || N + 1 - pos[f.p] <= f.y || N + 1 - pos[f.p] - f.y !== f.k) return false
         break
     }
   }
@@ -266,6 +278,80 @@ function swapRuler(skin: Skin, A: string, B: string, pa: number, pb: number, N: 
   }
 }
 
+/** after people join on both ends, the new line is longer: the original size is the new size minus the newcomers */
+function famJoinBoth(skin: Skin): Built {
+  const pa = between(5, 30)
+  const jl = between(3, 12)
+  const jr = between(3, 12)
+  const N = between(pa + 8, pa + 40)
+  const kl = pa + jl
+  const kr = N + 1 - pa + jr
+  const tot = kl + kr - 1
+  const [A] = names(1)
+  const w = words(skin)
+  return {
+    spec: { skin, persons: [A], facts: [{ t: 'JOINLR', p: 0, jl, jr, kl, kr }], ask: { t: 'N' } },
+    answer: N,
+    why: `After the newcomers join, ${A} is ${ord(kl)} from the ${w.L} and ${ord(kr)} from the ${w.R}, so the new line has ${kl} + ${kr} − 1 = ${tot} people. ${jl} + ${jr} = ${jl + jr} of them are newcomers, so there were ${tot} − ${jl + jr} = ${N} originally.`,
+    traps: [tot, tot - jl, tot - jr, tot - jl - jr + 1, tot - jl - jr - 1],
+    ruler: {
+      blocks: [{ t: 'people', n: jl, label: `join the ${w.L}`, dashed: true }, gapBlock(pa - 1, w.before), personBlock(A), gapBlock(N - pa, w.after), { t: 'people', n: jr, label: `join the ${w.R}`, dashed: true }],
+      braces: [brace(0, 2, `after they join: ${ord(kl)} from the ${w.L}`, 'top'), brace(2, 4, `after they join: ${ord(kr)} from the ${w.R}`, 'bottom')],
+    },
+  }
+}
+
+/** two people swap: the first is placed from the left, and the swap tells where the second stood and how far from the other end the first stood */
+function famSwapBoth(skin: Skin): Built {
+  const N = between(40, 95)
+  const pa = between(6, N - 12)
+  let pb = pa
+  for (let t = 0; t < 60 && Math.abs(pb - pa) < 5; t++) pb = between(4, N - 3)
+  const kb = N + 1 - pa
+  const [A, B] = names(2)
+  const askTotal = chance(0.55)
+  const w = words(skin)
+  const facts: Fact[] = [{ t: 'L', p: 0, k: pa }, { t: 'SWAPB', a: 0, b: 1, ka: pb, kb }]
+  if (askTotal) {
+    return {
+      spec: { skin, persons: [A, B], facts, ask: { t: 'N' } },
+      answer: N,
+      why: `${A} takes ${B}'s old place (${ord(pb)}), and ${B} takes ${A}'s old place, which is ${ord(kb)} from the ${w.R}. ${A} was ${ord(pa)} from the ${w.L}, so the total is ${pa} + ${kb} − 1 = ${N}.`,
+      traps: [pa + kb, pa + kb - 2, pb + kb - 1, pb + pa - 1],
+      ruler: swapRuler(skin, A, B, pa, pb, N, true),
+    }
+  }
+  const gap = Math.abs(pb - pa) - 1
+  return {
+    spec: { skin, persons: [A, B], facts, ask: { t: 'BETWEEN', a: 0, b: 1 } },
+    answer: gap,
+    why: `${A} becomes ${ord(pb)} by taking ${B}'s place, so ${B} stood ${ord(pb)}; ${A} stood ${ord(pa)}. Between = |${pb} − ${pa}| − 1 = ${gap}. (The size of the line, ${pa} + ${kb} − 1 = ${N}, is not needed.)`,
+    traps: [gap + 1, gap + 2, Math.abs(pb - pa) + 1, gap - 1, pa + kb - 1],
+    ruler: swapRuler(skin, A, B, pa, pb, N, false),
+  }
+}
+
+/** people leave from both ends: the right-hand count after they go is smaller than it was */
+function famLeave(skin: Skin): Built {
+  const pa = between(14, 40)
+  const x = between(4, 12)
+  const y = between(4, 12)
+  const k = between(5, 25)
+  const N = pa + k + y - 1
+  const [A] = names(1)
+  const w = words(skin)
+  return {
+    spec: { skin, persons: [A], facts: [{ t: 'L', p: 0, k: pa }, { t: 'LEAVE', p: 0, x, y, k }], ask: { t: 'N' } },
+    answer: N,
+    why: `After the first ${x} and the last ${y} leave, ${A} is ${ord(k)} from the ${w.R}. The ${y} who left were behind ${A}, so originally ${A} was ${k} + ${y} = ${ord(k + y)} from the ${w.R}. ${A} is ${ord(pa)} from the ${w.L}, so the total is ${pa} + ${k + y} − 1 = ${N}.`,
+    traps: [pa + k - 1, pa + k + y, pa + k + y + x - 1, pa + k + y - 2, pa + k - x + y - 1],
+    ruler: {
+      blocks: [{ t: 'people', n: x, label: `the first ${x} leave`, dashed: true }, gapBlock(pa - 1 - x, w.before), personBlock(A), gapBlock(k - 1, w.after), { t: 'people', n: y, label: `the last ${y} leave`, dashed: true }],
+      braces: [brace(0, 2, `${A} is ${ord(pa)} from the ${w.L}`, 'top'), brace(2, 3, `after they leave: ${ord(k)} from the ${w.R}`, 'bottom'), brace(2, 4, `so before: ${ord(k + y)} from the ${w.R}`, 'bottom')],
+    },
+  }
+}
+
 function famRankGap(): Built {
   const r = between(5, 25)
   const d = between(3, 14)
@@ -369,7 +455,7 @@ function famChain(skin: Skin): Built {
 const FAMILIES: Record<Level, ((skin: Skin, level: Level) => Built)[]> = {
   easy: [famTotal, famTotal, famBetween],
   medium: [famBetween, famGapTotal, famSwap, famRankGap, famEnds],
-  hard: [famSwap, famJoin, famChain, famGapTotal, famEnds, famChain],
+  hard: [famJoinBoth, famSwapBoth, famLeave, famChain, famSwap, famJoin, famJoinBoth, famLeave],
 }
 
 // ----- text -----
@@ -402,6 +488,18 @@ function factText(f: Fact, s: Spec): string {
       return row
         ? `After ${f.j} more people join at the right end, ${P[f.p]} becomes ${ord(f.k)} from the right.`
         : `After ${f.j} more students join below the last rank, ${P[f.p]} ranks ${ord(f.k)} from the bottom.`
+    case 'JOINLR':
+      return row
+        ? `After ${f.jl} more people join at the left end and ${f.jr} at the right end, ${P[f.p]} becomes ${ord(f.kl)} from the left and ${ord(f.kr)} from the right.`
+        : `After ${f.jl} new students are ranked above everyone and ${f.jr} below the last rank, ${P[f.p]} ranks ${ord(f.kl)} from the top and ${ord(f.kr)} from the bottom.`
+    case 'SWAPB':
+      return row
+        ? `After ${P[f.a]} and ${P[f.b]} interchange their positions, ${P[f.a]} becomes ${ord(f.ka)} from the left and ${P[f.b]} becomes ${ord(f.kb)} from the right.`
+        : `After ${P[f.a]} and ${P[f.b]} exchange ranks, ${P[f.a]} ranks ${ord(f.ka)} from the top and ${P[f.b]} ranks ${ord(f.kb)} from the bottom.`
+    case 'LEAVE':
+      return row
+        ? `If the first ${f.x} and the last ${f.y} people leave, ${P[f.p]} becomes ${ord(f.k)} from the right.`
+        : `If the top ${f.x} and the bottom ${f.y} students are removed, ${P[f.p]} ranks ${ord(f.k)} from the bottom.`
   }
 }
 
@@ -476,6 +574,10 @@ type Stmt =
   | { t: 'BETWEEN'; a: number; b: number; k: number }
   | { t: 'ADJ'; a: number; b: number } // b is directly below a
   | { t: 'ONLY'; a: number; k: number; more: boolean } // exactly k people are more / less than a
+  | { t: 'DIRB'; a: number; b: number; k: number } // a is above b, with exactly k people between them
+  | { t: 'NOTADJ'; a: number; b: number } // a and b are not next to each other
+  | { t: 'EITHER'; a: number; b: number; top: boolean } // one of a, b is at the top (or the bottom)
+  | { t: 'MID'; a: number; b: number; c: number } // c is exactly midway between a and b
 
 /** pos[i] = 0 for the top person. */
 function stmtHolds(s: Stmt, pos: number[] | Int8Array, n: number): boolean {
@@ -498,6 +600,14 @@ function stmtHolds(s: Stmt, pos: number[] | Int8Array, n: number): boolean {
       return pos[s.b] === pos[s.a] + 1
     case 'ONLY':
       return s.more ? pos[s.a] === s.k : n - 1 - pos[s.a] === s.k
+    case 'DIRB':
+      return pos[s.a] < pos[s.b] && pos[s.b] - pos[s.a] - 1 === s.k
+    case 'NOTADJ':
+      return Math.abs(pos[s.a] - pos[s.b]) !== 1
+    case 'EITHER':
+      return s.top ? pos[s.a] === 0 || pos[s.b] === 0 : pos[s.a] === n - 1 || pos[s.b] === n - 1
+    case 'MID':
+      return pos[s.a] + pos[s.b] === 2 * pos[s.c]
   }
 }
 
@@ -524,13 +634,21 @@ function stmtText(s: Stmt, who: string[], at: Attr): string {
       return `${w(s.a)} ${at.isMore} ${w(s.b)}, and nobody is between them in ${at.measure}.`
     case 'ONLY':
       return `Exactly ${numWord(s.k)} ${s.k === 1 ? `person ${s.more ? at.isMore : at.isLess}` : `people ${s.more ? at.areMore : at.areLess}`} ${w(s.a)}.`
+    case 'DIRB':
+      return `${w(s.a)} ${at.isMore} ${w(s.b)}, with exactly ${numWord(s.k)} ${s.k === 1 ? 'person' : 'people'} between them in ${at.measure}.`
+    case 'NOTADJ':
+      return `${w(s.a)} and ${w(s.b)} are not next to each other in ${at.measure}.`
+    case 'EITHER':
+      return `Either ${w(s.a)} or ${w(s.b)} is the ${s.top ? at.topWord : at.bottomWord}.`
+    case 'MID':
+      return `${w(s.c)} is exactly midway between ${w(s.a)} and ${w(s.b)} in ${at.measure}.`
   }
 }
 
 const WEIGHTS: Record<Level, [Stmt['t'], number][]> = {
   easy: [['GT', 50], ['COMP', 30], ['NOTTOP', 6], ['NOTBOT', 6], ['TOP', 4], ['BOT', 4]],
   medium: [['GT', 28], ['COMP', 22], ['NOTTOP', 7], ['NOTBOT', 7], ['ADJ', 12], ['BETWEEN', 12], ['ONLY', 12]],
-  hard: [['GT', 10], ['COMP', 14], ['NOTTOP', 8], ['NOTBOT', 8], ['ADJ', 16], ['BETWEEN', 24], ['ONLY', 20]],
+  hard: [['GT', 5], ['COMP', 9], ['NOTTOP', 5], ['NOTBOT', 5], ['ADJ', 9], ['BETWEEN', 14], ['ONLY', 12], ['DIRB', 14], ['NOTADJ', 9], ['EITHER', 9], ['MID', 9]],
 }
 
 function randomStmt(kind: Stmt['t'], n: number): Stmt {
@@ -559,6 +677,22 @@ function randomStmt(kind: Stmt['t'], n: number): Stmt {
     }
     case 'ONLY':
       return { t: 'ONLY', a: pickN(1)[0], k: rnd(Math.min(4, n - 1)) + 1, more: chance(0.5) }
+    case 'DIRB': {
+      const [a, b] = pickN(2)
+      return { t: 'DIRB', a, b, k: rnd(Math.min(4, n - 2)) + 1 }
+    }
+    case 'NOTADJ': {
+      const [a, b] = pickN(2)
+      return { t: 'NOTADJ', a, b }
+    }
+    case 'EITHER': {
+      const [a, b] = pickN(2)
+      return { t: 'EITHER', a, b, top: chance(0.5) }
+    }
+    case 'MID': {
+      const [a, b, c] = pickN(3)
+      return { t: 'MID', a, b, c }
+    }
   }
 }
 
@@ -603,7 +737,10 @@ const ordersFor = (n: number) => {
   return o
 }
 
-const SIZES: Record<Level, [number, number]> = { easy: [5, 5], medium: [6, 6], hard: [7, 8] }
+const SIZES: Record<Level, [number, number]> = { easy: [5, 5], medium: [6, 6], hard: [8, 8] }
+
+/** clues that need real thinking (not just "A is taller than B") */
+const DEEP = new Set<Stmt['t']>(['BETWEEN', 'ONLY', 'ADJ', 'DIRB', 'NOTADJ', 'EITHER', 'MID'])
 
 interface OrderPuzzle {
   who: string[]
@@ -638,7 +775,9 @@ function makeOrderPuzzle(level: Level): OrderPuzzle | null {
     const count = ordersFor(n).filter((o) => rest.every((s) => stmtHolds(s, o, n))).length
     if (count === 1) stmts.splice(i, 1)
   }
-  if (stmts.length < (level === 'easy' ? 3 : level === 'medium' ? 4 : 5)) return null
+  if (stmts.length < (level === 'easy' ? 3 : level === 'medium' ? 4 : 6)) return null
+  // a hard set must lean on the harder kinds of clue, not on plain comparisons
+  if (level === 'hard' && stmts.filter((x) => DEEP.has(x.t)).length < 4) return null
   return { who, attr, order: truth, pos, stmts }
 }
 
@@ -646,10 +785,14 @@ function makeOrderPuzzle(level: Level): OrderPuzzle | null {
 function stmtPeople(s: Stmt): number[] {
   switch (s.t) {
     case 'COMP':
+    case 'MID':
       return [s.a, s.b, s.c]
     case 'GT':
     case 'BETWEEN':
     case 'ADJ':
+    case 'DIRB':
+    case 'NOTADJ':
+    case 'EITHER':
       return [s.a, s.b]
     default:
       return [s.a]
@@ -736,7 +879,8 @@ function orderQuestions(level: Level, count: number): MCQQuestion[] | null {
       const [a, b] = pick(candidates)
       const mid = order[(pos[a] + pos[b]) / 2]
       focus = [a, mid, b]
-      const options = shuffle([mid, ...shuffle(order.filter((x) => x !== mid)).slice(0, 4)])
+      const others = order.filter((x) => x !== mid && x !== a && x !== b)
+      const options = shuffle([mid, ...shuffle(others.length >= 4 ? others : order.filter((x) => x !== mid)).slice(0, 4)])
       if (options.length < 5) continue
       q = { ...base, term: `Who is exactly between ${who[a]} and ${who[b]} in ${attr.measure}?`, correctMeaning: who[mid], options: options.map((i) => who[i]), explanation: `Order (${attr.topWord} → ${attr.bottomWord}): ${fullOrder}\n${who[mid]} stands between ${who[a]} and ${who[b]}.` }
     } else if (kind === 'adjacent') {
@@ -744,14 +888,16 @@ function orderQuestions(level: Level, count: number): MCQQuestion[] | null {
       const person = order[place]
       const target = order[place + 1]
       focus = [person, target]
-      const options = shuffle([target, ...shuffle(order.filter((x) => x !== target)).slice(0, 4)])
+      // the person named in the question is left out of the options when there are enough others
+      const others = order.filter((x) => x !== target && x !== person)
+      const options = shuffle([target, ...shuffle(others.length >= 4 ? others : order.filter((x) => x !== target)).slice(0, 4)])
       q = { ...base, term: `Who ${attr.isLess} ${who[person]} with nobody in between?`, correctMeaning: who[target], options: options.map((i) => who[i]), explanation: `Order (${attr.topWord} → ${attr.bottomWord}): ${fullOrder}\n${who[target]} comes straight after ${who[person]}.` }
     } else {
       // "which statement is true": one true, four false
       const truths: Stmt[] = []
       const falses: Stmt[] = []
       for (let t = 0; t < 300 && (truths.length < 3 || falses.length < 12); t++) {
-        const s = randomStmt(pick(['GT', 'COMP', 'BETWEEN', 'ONLY', 'ADJ', 'NOTTOP', 'NOTBOT'] as const), n)
+        const s = randomStmt(pick(level === 'hard' ? (['GT', 'COMP', 'BETWEEN', 'ONLY', 'ADJ', 'NOTTOP', 'NOTBOT', 'DIRB', 'NOTADJ', 'EITHER', 'MID'] as const) : (['GT', 'COMP', 'BETWEEN', 'ONLY', 'ADJ', 'NOTTOP', 'NOTBOT'] as const)), n)
         ;(stmtHolds(s, pos, n) ? truths : falses).push(s)
       }
       if (truths.length < 1 || falses.length < 4) continue

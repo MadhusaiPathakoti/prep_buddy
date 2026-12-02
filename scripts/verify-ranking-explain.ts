@@ -38,6 +38,23 @@ function readClue(text: string, who: string[], at: (typeof ATTRS)[number]): Test
     const [a, b, c] = [id(m[1]), id(m[2]), id(m[3])]
     return (p) => p[c] < p[a] && p[a] < p[b]
   }
+  if ((m = text.match(new RegExp(`^${nm} ${esc(at.isMore)} ${nm}, with exactly (\\w+) (?:person|people) between them in ${at.measure}\\.$`)))) {
+    const [a, b, k] = [id(m[1]), id(m[2]), NUM[m[3]]]
+    return (p) => p[a] < p[b] && p[b] - p[a] - 1 === k
+  }
+  if ((m = text.match(new RegExp(`^${nm} and ${nm} are not next to each other in ${at.measure}\\.$`)))) {
+    const [a, b] = [id(m[1]), id(m[2])]
+    return (p) => Math.abs(p[a] - p[b]) !== 1
+  }
+  if ((m = text.match(new RegExp(`^Either ${nm} or ${nm} is the (${at.top}|${at.bottom})\\.$`)))) {
+    const [a, b] = [id(m[1]), id(m[2])]
+    const top = m[3] === at.top
+    return (p) => (top ? p[a] === 0 || p[b] === 0 : p[a] === N - 1 || p[b] === N - 1)
+  }
+  if ((m = text.match(new RegExp(`^${nm} is exactly midway between ${nm} and ${nm} in ${at.measure}\\.$`)))) {
+    const [c, a, b] = [id(m[1]), id(m[2]), id(m[3])]
+    return (p) => p[a] + p[b] === 2 * p[c]
+  }
   if ((m = text.match(new RegExp(`^${nm} ${esc(at.isMore)} ${nm}, and nobody is between them in ${at.measure}\\.$`)))) {
     const [a, b] = [id(m[1]), id(m[2])]
     return (p) => p[b] === p[a] + 1
@@ -148,6 +165,30 @@ function checkRuler(tag: string, q: { term: string; correctMeaning: string }, ex
       const i = nameAt(m[1])
       const pos = ex.blocks.slice(i + 1).reduce((s, b) => s + (joined(b) ? 0 : size(b)), 0) + 1
       if (i < 0 || pos !== Number(m[2])) fail(`${tag}: ${m[1]} is ${pos} from the right on the ruler, the clue says ${m[2]}`)
+    } else if ((m = c.match(/^After (\d+) (?:more people join at the left end and|new students are ranked above everyone and) (\d+) (?:at the right end|below the last rank), ([A-Z][a-z]+) (?:becomes|ranks) (\d+)(?:st|nd|rd|th) from the (?:left|top) and (\d+)(?:st|nd|rd|th) from the (?:right|bottom)\.$/))) {
+      const i = nameAt(m[3])
+      const fromLeft = ex.blocks.slice(0, i).reduce((acc, b) => acc + size(b), 0) + 1
+      const fromRight = ex.blocks.slice(i + 1).reduce((acc, b) => acc + size(b), 0) + 1
+      if (i < 0 || fromLeft !== Number(m[4]) || fromRight !== Number(m[5])) fail(`${tag}: after joining, ${m[3]} is ${fromLeft} / ${fromRight} on the ruler, the clue says ${m[4]} / ${m[5]}`)
+      const dashed = ex.blocks.filter((b) => b.dashed).map((b) => b.n)
+      if (dashed.join() !== `${m[1]},${m[2]}`) fail(`${tag}: the newcomers on the ruler are ${dashed.join('+')}, the clue says ${m[1]}+${m[2]}`)
+    } else if ((m = c.match(/^If the (?:first|top) (\d+) and the (?:last|bottom) (\d+) (?:people leave|students are removed), ([A-Z][a-z]+) (?:becomes|ranks) (\d+)(?:st|nd|rd|th) from the (?:right|bottom)\.$/))) {
+      const i = nameAt(m[3])
+      const after = ex.blocks.slice(i + 1).reduce((acc, b) => acc + (b.dashed ? 0 : size(b)), 0) + 1
+      const dashed = ex.blocks.filter((b) => b.dashed).map((b) => b.n)
+      if (i < 0 || after !== Number(m[4])) fail(`${tag}: after they leave, ${m[3]} is ${after} from the right on the ruler, the clue says ${m[4]}`)
+      if (dashed.join() !== `${m[1]},${m[2]}`) fail(`${tag}: the people leaving on the ruler are ${dashed.join('+')}, the clue says ${m[1]}+${m[2]}`)
+    } else if ((m = c.match(/^After ([A-Z][a-z]+) and ([A-Z][a-z]+) (?:interchange their positions|exchange ranks), ([A-Z][a-z]+) (?:becomes|ranks) (\d+)(?:st|nd|rd|th) from the (?:left|top) and ([A-Z][a-z]+) (?:becomes|ranks) (\d+)(?:st|nd|rd|th) from the (?:right|bottom)\.$/))) {
+      // the first takes the second's old place, so the second's old place from the left is what the clue calls the first's new place
+      const j = nameAt(m[2])
+      const bPlace = ex.blocks.slice(0, j).reduce((acc, b) => acc + size(b), 0) + 1
+      if (j < 0 || bPlace !== Number(m[4])) fail(`${tag}: ${m[2]} stood ${bPlace} from the left on the ruler, the clue says ${m[1]} becomes ${m[4]}`)
+      // the second takes the first's old place: its distance from the right end is that of the first's old place
+      const i = nameAt(m[1])
+      const total = ex.blocks.reduce((acc, b) => acc + size(b), 0)
+      const aPlace = ex.blocks.slice(0, i).reduce((acc, b) => acc + size(b), 0) + 1
+      const lastBlockIsTail = ex.blocks[ex.blocks.length - 1].t === 'people' && ex.blocks[ex.blocks.length - 1].label !== 'between them'
+      if (i >= 0 && lastBlockIsTail && total + 1 - aPlace !== Number(m[6])) fail(`${tag}: ${m[5]} should become ${total + 1 - aPlace} from the right, the clue says ${m[6]}`)
     } else if ((m = c.match(/^Exactly (\d+) (?:people stand|students are ranked) between ([A-Z][a-z]+) and ([A-Z][a-z]+)\.$/))) {
       const [i, j] = [nameAt(m[2]), nameAt(m[3])]
       const between = ex.blocks.slice(Math.min(i, j) + 1, Math.max(i, j)).reduce((s, b) => s + size(b), 0)
