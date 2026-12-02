@@ -33,13 +33,20 @@ function Card({ tone = 'plain', children }: { tone?: 'plain' | 'good' | 'warn' |
   return <div className={`rounded-2xl p-5 shadow-sm ring-1 ${tones[tone]}`}>{children}</div>
 }
 
-/** Why the form cannot be sent yet, in words, or null when it can. Mirrors what the server checks. */
-function problemWith(stem: string, options: string[]): string | null {
+/** Why the question text cannot be sent yet, in words, or null when it can. */
+function stemProblem(stem: string): string | null {
   const s = stem.trim()
   if (s.length < STEM_MIN) return `Type the whole question (at least ${STEM_MIN} characters).`
   if (s.length > STEM_MAX) return `The question is too long (${STEM_MAX} characters at most).`
+  return null
+}
+
+/** Why the form cannot be sent yet, in words, or null when it can. Mirrors what the server checks. */
+function problemWith(stem: string, options: string[]): string | null {
+  const bad = stemProblem(stem)
+  if (bad) return bad
   const cleaned = options.map((o) => o.trim())
-  if (cleaned.some((o) => !o)) return 'Fill in every option, or remove the empty one.'
+  if (cleaned.some((o) => !o)) return 'Fill in the empty options, or clear them all and press Add question: the options are then written for you.'
   if (cleaned.some((o) => o.length > OPTION_MAX)) return `An option is too long (${OPTION_MAX} characters at most).`
   if (new Set(cleaned.map((o) => o.toLowerCase().replace(/\s+/g, ''))).size !== cleaned.length) return 'Two options are the same.'
   return null
@@ -132,27 +139,70 @@ export default function AddQuestion() {
     return () => window.removeEventListener('paste', onPaste)
   })
 
+  /**
+   * Adds the question. When no option has been typed, five are written automatically first (nothing for the person to do), and if the
+   * solvers' answer is then not among them it is put in place of the last option and the question is sent once more.
+   */
   async function submit(extra: { allowSimilar?: boolean; answerOverride?: number } = {}) {
-    const problem = problemWith(stem, options)
+    let opts = options
+    let marked = extra.answerOverride ?? answer
+    let generated = false
+    if (opts.every((o) => !o.trim())) {
+      const bad = stemProblem(stem)
+      if (bad) {
+        setResult({ kind: 'invalid', message: bad })
+        return
+      }
+      setBusy('suggesting')
+      setResult(null)
+      setExisting(null)
+      setOptionsNote(null)
+      const made = await suggestOptions(stem.trim())
+      if (!made.ok) {
+        setBusy(null)
+        setOptionsNote({ ok: false, text: made.error })
+        setResult({ kind: 'invalid', message: `The options could not be written automatically. ${made.error}` })
+        return
+      }
+      opts = made.options.slice(0, 5)
+      marked = null
+      generated = true
+      setOptions(opts)
+      setAnswer(null)
+      setOptionsNote({ ok: true, text: 'You did not type any options, so five were written for you. None is marked as correct: the two solvers work out the answer on their own.' })
+    }
+    const problem = problemWith(stem, opts)
     if (problem) {
       setResult({ kind: 'invalid', message: problem })
+      setBusy(null)
       return
     }
-    const marked = extra.answerOverride ?? answer
     if (extra.answerOverride !== undefined) setAnswer(extra.answerOverride)
+    await send(opts, marked, extra.allowSimilar, generated)
+  }
+
+  async function send(opts: string[], marked: number | null, allowSimilar: boolean | undefined, retryWithComputed: boolean) {
     setBusy('adding')
     setResult(null)
     setExisting(null)
     const yearNumber = year.trim() ? Number(year) : null
     const out = await submitQuestion({
       stem: stem.trim(),
-      options: options.map((o) => o.trim()),
+      options: opts.map((o) => o.trim()),
       answer: marked,
       examName: examName.trim(),
       examType,
       year: yearNumber !== null && Number.isFinite(yearNumber) ? yearNumber : null,
-      allowSimilar: extra.allowSimilar,
+      allowSimilar,
     })
+    // written-for-you options that missed the right answer: use the solvers' answer as the last option and try again, once
+    if (out.kind === 'no-matching-option' && retryWithComputed && out.computed) {
+      const fixed = opts.map((o, k) => (k === opts.length - 1 ? out.computed : o))
+      setOptions(fixed)
+      setOptionsNote({ ok: true, text: `The solvers' answer (${out.computed}) was not among the written options, so it was put in as option ${letter(opts.length - 1)}. Check the other options.` })
+      await send(fixed, null, allowSimilar, false)
+      return
+    }
     if (out.kind === 'added') rememberAddedQuestion(out.entry, out.question)
     if (out.kind === 'duplicate' || out.kind === 'similar') {
       const list = await loadIndex().catch(() => [])
@@ -264,7 +314,9 @@ export default function AddQuestion() {
             </p>
 
             <div className="mt-3 space-y-2" role="group" aria-label="Answer options">
-              <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">Options</p>
+              <p className="text-sm font-semibold text-slate-700 dark:text-slate-200">
+                Options <span className="font-normal text-slate-400 dark:text-slate-500">— optional: leave them empty and press Add question, and five are written for you</span>
+              </p>
               {options.map((option, i) => (
                 <div key={i} className="flex items-center gap-2">
                   <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-100 text-xs font-bold text-slate-600 dark:bg-slate-700 dark:text-slate-300">{letter(i)}</span>
@@ -341,8 +393,9 @@ export default function AddQuestion() {
 
           <div className="flex flex-wrap items-center gap-3">
             <button type="button" disabled={busy !== null} onClick={() => void submit()} className={primaryButton}>
-              {busy === 'adding' ? 'Checking…' : 'Add question'}
+              {busy === 'suggesting' ? 'Writing options…' : busy === 'adding' ? 'Checking…' : 'Add question'}
             </button>
+            {busy === 'suggesting' && <span className="text-sm text-slate-500 dark:text-slate-400">No options typed, so five are being written for you…</span>}
             {busy === 'adding' && <span className="text-sm text-slate-500 dark:text-slate-400">Checking for duplicates, solving and cross-checking. This can take up to a minute.</span>}
           </div>
 
