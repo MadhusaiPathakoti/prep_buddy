@@ -6,6 +6,8 @@ export default function Syllogism() {
     <ReasoningSetup
       gameId="syllogism"
       title="Syllogism"
+      counts={[3, 5, 8, 12, 16, 20, 24]}
+      defaultCount={12}
       intro={
         <p>
           Judge which conclusions follow from the statements. A conclusion follows only if it holds in <em>every</em>{' '}

@@ -1,4 +1,5 @@
 import type { DirectionMapSpec } from './directionMap'
+import type { StatementExplain } from './statementExplain'
 import type { BankEntry, Difficulty, Question, WordEntry } from './types'
 
 export function shuffle<T>(arr: T[]): T[] {
@@ -273,6 +274,8 @@ export interface MCQQuestion {
   noPronounce?: boolean
   /** A drawing of the walk / points the question is about, shown with the question in the final review. Optional. */
   map?: DirectionMapSpec
+  /** Statement & Conclusions: the data for the animated step-by-step explanation shown in the final review. Optional. */
+  explain?: StatementExplain
 }
 
 /** MCQ questions: pick an entry from a bank (vocabulary, idioms, ...) at the chosen difficulty (or 'mixed' for all difficulties), with 3 wrong meanings as distractors. */
@@ -535,7 +538,7 @@ const ANSWER_OPTIONS = [
   'Both conclusions I and II follow',
 ] as const
 
-function flipRelation(r: InequalityRelation): InequalityRelation {
+export function flipRelation(r: InequalityRelation): InequalityRelation {
   if (r === '>') return '<'
   if (r === '<') return '>'
   if (r === '≥') return '≤'
@@ -612,7 +615,7 @@ function buildBrokenChain(blockSizes: number[]): ChainDescriptor {
  * b), nothing can be inferred — this is the classic trap in these questions. Returns 'none'
  * for that indeterminate case.
  */
-function deriveChainRelation(relations: InequalityRelation[], a: number, b: number): InequalityRelation | 'none' {
+export function deriveChainRelation(relations: InequalityRelation[], a: number, b: number): InequalityRelation | 'none' {
   if (a === b) return '='
   const lo = Math.min(a, b)
   const hi = Math.max(a, b)
@@ -628,7 +631,7 @@ function deriveChainRelation(relations: InequalityRelation[], a: number, b: numb
 }
 
 /** Whether a stated conclusion is guaranteed true given the certain derived relation between the same two elements. */
-function conclusionFollows(derived: InequalityRelation | 'none', stated: InequalityRelation): boolean {
+export function conclusionFollows(derived: InequalityRelation | 'none', stated: InequalityRelation): boolean {
   if (derived === 'none') return false
   if (derived === stated) return true
   if (derived === '>' && stated === '≥') return true
@@ -637,7 +640,7 @@ function conclusionFollows(derived: InequalityRelation | 'none', stated: Inequal
   return false
 }
 
-interface ConclusionSpec {
+export interface ConclusionSpec {
   a: number
   b: number
   relation: InequalityRelation
@@ -668,11 +671,11 @@ function resolveStatementAnswer(relations: InequalityRelation[], I: ConclusionSp
   return ANSWER_OPTIONS[3]
 }
 
-type Order = '<' | '=' | '>'
+export type Order = '<' | '=' | '>'
 const ORDERS_OF: Record<InequalityRelation, Order[]> = { '>': ['>'], '≥': ['>', '='], '=': ['='], '≤': ['<', '='], '<': ['<'] }
 
 /** Which of "a < b", "a = b", "a > b" the statements still allow, given the certain relation (or 'none') between a and b. */
-const possibleOrders = (derived: InequalityRelation | 'none'): Order[] => (derived === 'none' ? ['<', '=', '>'] : ORDERS_OF[derived])
+export const possibleOrders = (derived: InequalityRelation | 'none'): Order[] => (derived === 'none' ? ['<', '=', '>'] : ORDERS_OF[derived])
 
 /**
  * Two conclusions about the same pair (both written the same way round) cover every case the statements allow, so one of them is
@@ -775,6 +778,13 @@ function conclusionsFor(target: (typeof ANSWER_OPTIONS)[number], chain: ChainDes
   return resolveStatementAnswer(chain.relations, I, II) === target ? [I, II] : null
 }
 
+/** One line of the written explanation: what the chain gives for the pair, and whether the conclusion follows. */
+function verdictLine(name: string, elements: string[], relations: InequalityRelation[], c: ConclusionSpec): string {
+  const d = deriveChainRelation(relations, c.a, c.b)
+  const what = d === 'none' ? 'the symbols between them point both ways, so nothing certain can be said' : `the chain gives ${elements[c.a]} ${d} ${elements[c.b]}`
+  return `${name}. ${elements[c.a]} ${c.relation} ${elements[c.b]}: ${what} → ${conclusionFollows(d, c.relation) ? 'follows' : 'does not follow'}.`
+}
+
 function questionFor(chain: ChainDescriptor, I: ConclusionSpec, II: ConclusionSpec, uniqueSuffix: number): MCQQuestion {
   const { elements, relations, statementsText } = chain
   const answer = resolveStatementAnswer(relations, I, II)
@@ -789,6 +799,17 @@ function questionFor(chain: ChainDescriptor, I: ConclusionSpec, II: ConclusionSp
     correctMeaning: answer,
     options: [...ANSWER_OPTIONS],
     hint: `${relationClause(elements, relations, I.a, I.b)} ${relationClause(elements, relations, II.a, II.b)}`,
+    explanation: `${verdictLine('I', elements, relations, I)}
+${verdictLine('II', elements, relations, II)}
+Answer: ${answer}.`,
+    explain: {
+      clauses: statementsText.split('; '),
+      elements,
+      relations,
+      shared: (chain.blocks ?? []).slice(1).map((b) => b.start),
+      conclusions: [I, II].map((c) => ({ a: c.a, b: c.b, relation: c.relation })),
+      answer,
+    },
   }
 }
 

@@ -6,6 +6,7 @@
 //    separately into a graph of "≥ / >" links, closed under transitivity, and each conclusion is judged by which of < = > the
 //    statements still allow between its two elements. (The generator instead splices the clauses into one chain.)
 import { generateStatementConclusionQuestions, type StatementConclusionDifficulty } from '../src/lib/generators'
+import { buildFrames } from '../src/lib/statementExplain'
 
 const RUNS = Number(process.env.RUNS ?? 60)
 let failures = 0
@@ -85,6 +86,42 @@ function expected(term: string): string | null {
   return OPTIONS[3]
 }
 
+/** the animated explanation must agree with the question text and with the independently derived verdicts */
+function checkExplain(tag: string, q: { term: string; correctMeaning: string; explain?: import('../src/lib/statementExplain').StatementExplain }) {
+  const ex = q.explain
+  if (!ex) return fail(`${tag}: no explanation data`)
+  const m = q.term.match(/^Statements:\n(.+)\n\nConclusions:\nI\. ([A-Z]) ([>≥=≤<]) ([A-Z])\nII\. ([A-Z]) ([>≥=≤<]) ([A-Z])$/)
+  if (!m) return
+  if (ex.clauses.join('; ') !== m[1]) fail(`${tag}: clauses differ from the statement`)
+  // the joined chain must say nothing the clauses do not say
+  const clauses: { x: string; rel: Rel; y: string }[] = []
+  for (const text of m[1].split('; ')) {
+    const parts = text.split(' ')
+    for (let k = 0; k + 2 < parts.length; k += 2) clauses.push({ x: parts[k], rel: parts[k + 1] as Rel, y: parts[k + 2] })
+  }
+  ex.relations.forEach((rel, i) => {
+    if (!subset(allowed(clauses, ex.elements[i], ex.elements[i + 1]), truth(rel))) fail(`${tag}: chain link ${ex.elements[i]} ${rel} ${ex.elements[i + 1]} is not given by the statement`)
+  })
+  const want = [{ a: m[2], r: m[3], b: m[4] }, { a: m[5], r: m[6], b: m[7] }]
+  ex.conclusions.forEach((c, k) => {
+    if (ex.elements[c.a] !== want[k].a || ex.elements[c.b] !== want[k].b || c.relation !== want[k].r) fail(`${tag}: conclusion ${k + 1} differs from the question`)
+  })
+  if (ex.answer !== q.correctMeaning) fail(`${tag}: explanation answer differs`)
+  // frames: each conclusion's verdict frame must match the independently derived truth, and the walk must run from the first letter to the last
+  const frames = buildFrames(ex)
+  ex.conclusions.forEach((c, k) => {
+    const truthOf = subset(allowed(clauses, want[k].a, want[k].b), truth(want[k].r as Rel))
+    const mine = frames.filter((f) => f.conclusion === k)
+    const verdict = mine[mine.length - 1]
+    if (!verdict || (verdict.tone === 'yes') !== truthOf) fail(`${tag}: verdict frame for conclusion ${k + 1} says ${verdict?.tone}, truth is ${truthOf}`)
+    const walk = mine.filter((f) => f.tone === 'info' && f.lit.length > 2 || (f.tone === 'info' && f.lit.length === 2 && Math.abs(c.a - c.b) === 1))
+    const lastWalk = mine.length >= 2 ? mine[mine.length - 2] : null
+    if (!lastWalk || lastWalk.lit[0] !== c.a || lastWalk.lit[lastWalk.lit.length - 1] !== c.b || lastWalk.lit.length !== Math.abs(c.a - c.b) + 1) fail(`${tag}: the walk for conclusion ${k + 1} does not reach the last letter`)
+    void walk
+  })
+  if (!frames[frames.length - 1].caption.includes(q.correctMeaning)) fail(`${tag}: the last frame does not state the answer`)
+}
+
 const LEVELS: StatementConclusionDifficulty[] = ['easy', 'medium', 'hard', 'mixed']
 const COUNTS = [10, 15, 20, 30, 12, 7]
 const totals = new Map<string, number>()
@@ -103,6 +140,7 @@ for (let r = 0; r < RUNS; r++) {
     tally.set(q.correctMeaning, (tally.get(q.correctMeaning) ?? 0) + 1)
     totals.set(q.correctMeaning, (totals.get(q.correctMeaning) ?? 0) + 1)
     if (JSON.stringify(q.options) !== JSON.stringify(OPTIONS)) fail(`${tag}: options changed: ${q.options.join(' | ')}`)
+    checkExplain(tag, q)
     const want = expected(q.term)
     if (want === null) fail(`${tag}: could not read\n${q.term}`)
     else if (want !== q.correctMeaning) fail(`${tag}: game says "${q.correctMeaning}", recount says "${want}"\n${q.term}`)

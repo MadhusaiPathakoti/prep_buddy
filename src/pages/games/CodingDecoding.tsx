@@ -4,7 +4,7 @@ import MCQQuizRunner from '../../components/MCQQuizRunner'
 import { generateCodingDecodingQuestions, type CodingDifficulty, type CodingDirection } from '../../lib/codingDecoding'
 import type { MCQQuestion } from '../../lib/generators'
 
-const QUESTION_COUNTS = [8, 12, 16, 20, 24]
+const QUESTION_COUNTS = [3, 5, 8, 12, 16, 20, 24]
 
 const DIFFICULTIES: { id: CodingDifficulty; label: string; description: string }[] = [
   { id: 'easy', label: 'Easy', description: '3 statements of 3 words · 1-2 step deductions' },
