@@ -114,10 +114,28 @@ function checkExplain(tag: string, q: { term: string; correctMeaning: string; ex
     const mine = frames.filter((f) => f.conclusion === k)
     const verdict = mine[mine.length - 1]
     if (!verdict || (verdict.tone === 'yes') !== truthOf) fail(`${tag}: verdict frame for conclusion ${k + 1} says ${verdict?.tone}, truth is ${truthOf}`)
-    const walk = mine.filter((f) => f.tone === 'info' && f.lit.length > 2 || (f.tone === 'info' && f.lit.length === 2 && Math.abs(c.a - c.b) === 1))
-    const lastWalk = mine.length >= 2 ? mine[mine.length - 2] : null
-    if (!lastWalk || lastWalk.lit[0] !== c.a || lastWalk.lit[lastWalk.lit.length - 1] !== c.b || lastWalk.lit.length !== Math.abs(c.a - c.b) + 1) fail(`${tag}: the walk for conclusion ${k + 1} does not reach the last letter`)
-    void walk
+    // the walk, checked on the statements as written: it must stop at the first letter where nothing certain is left, or reach the last letter
+    const path: number[] = []
+    for (let i = c.a; i !== c.b + (c.b > c.a ? 1 : -1); i += c.b > c.a ? 1 : -1) path.push(i)
+    const firstBlocked = path.slice(1).find((i) => allowed(clauses, want[k].a, ex.elements[i]).size === 3)
+    const reds = mine.filter((f) => (f.red?.length ?? 0) > 0 && f.redLink)
+    if (mine[0].cur !== c.a || mine[0].lit.join() !== String(c.a)) fail(`${tag}: the walk for conclusion ${k + 1} does not start at the first letter`)
+    if (firstBlocked !== undefined) {
+      // blocked: the first red letter is the first one with no certain relation to the start; nothing after it is visited
+      if (!reds.length || reds[0].red![0] !== firstBlocked) fail(`${tag}: conclusion ${k + 1} should be blocked at ${ex.elements[firstBlocked]}, frames say ${reds[0] ? ex.elements[reds[0].red![0]] : 'nowhere'}`)
+      if (mine.some((f) => f.lit.includes(firstBlocked) || f.lit.includes(c.b))) fail(`${tag}: the walk for conclusion ${k + 1} goes past the blocked letter`)
+    } else {
+      const before = mine[mine.length - 2]
+      if (!before || before.lit.join() !== path.join()) fail(`${tag}: the walk for conclusion ${k + 1} does not reach the last letter`)
+      if (mine.some((f) => f.redLink)) fail(`${tag}: conclusion ${k + 1} is not blocked anywhere but a frame says so`)
+    }
+    // every step happens inside a statement that really contains the letters involved
+    for (const f of mine) {
+      if (f.active === undefined) continue
+      const letters = m[1].split('; ')[f.active].split(' ').filter((_, i) => i % 2 === 0)
+      const need = f.redLink ? [ex.elements[f.redLink[0]], ex.elements[f.redLink[1]]] : f.cur !== undefined ? [ex.elements[f.cur]] : []
+      if (need.some((l) => !letters.includes(l))) fail(`${tag}: a step is shown in statement ${f.active + 1}, which lacks ${need.join(',')}`)
+    }
   })
   if (!frames[frames.length - 1].caption.includes(q.correctMeaning)) fail(`${tag}: the last frame does not state the answer`)
 }

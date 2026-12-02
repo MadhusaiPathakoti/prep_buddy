@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import MCQQuizRunner from '../../components/MCQQuizRunner'
 import { generateStatementConclusionQuestions, type MCQQuestion, type StatementConclusionDifficulty } from '../../lib/generators'
 
-const QUESTION_COUNTS = [10, 15, 20, 30]
+const QUESTION_COUNTS = [3, 5, 8, 10, 15, 20, 30]
 
 const DIFFICULTIES: { id: StatementConclusionDifficulty; label: string; description: string }[] = [
   { id: 'easy', label: 'Easy', description: '3-4 element chains, or two 3-letter broken clauses' },
