@@ -1,4 +1,5 @@
 import { shuffle, type MCQQuestion } from './generators'
+import type { OrderExplain, OrderStep, RulerBlock, RulerBrace } from './rankingExplain'
 
 /**
  * Ranking & Order (SBI PO Prelims + Mains style).
@@ -141,7 +142,15 @@ interface Built {
   answer: number
   why: string
   traps: number[]
+  /** the picture of the counts: people before, between and after the named people */
+  ruler: { blocks: RulerBlock[]; braces: RulerBrace[] }
 }
+
+/** words for a row or a class list */
+const words = (skin: Skin) => ({ before: skin === 'row' ? 'to the left' : 'ranked above', after: skin === 'row' ? 'to the right' : 'ranked below', L: skin === 'row' ? 'left' : 'top', R: skin === 'row' ? 'right' : 'bottom' })
+const gapBlock = (n: number, label: string, answer = false): RulerBlock => ({ t: 'people', n, label, ...(answer ? { answer: true } : {}) })
+const personBlock = (name: string, label = ''): RulerBlock => ({ t: 'person', name, label })
+const brace = (from: number, to: number, label: string, side: 'top' | 'bottom'): RulerBrace => ({ from, to, label, side })
 
 function names(count: number): string[] {
   return shuffle(NAMES).slice(0, count)
@@ -159,6 +168,10 @@ function famTotal(skin: Skin, level: Level): Built {
     answer: N,
     why: `${P} is ${ord(a)} ${unit} and ${ord(b)} ${unit2}. Total = ${a} + ${b} − 1 = ${N} (${P} is counted in both).`,
     traps: [a + b, a + b - 2, a + b + 1],
+    ruler: {
+      blocks: [gapBlock(a - 1, words(skin).before), personBlock(P), gapBlock(b - 1, words(skin).after)],
+      braces: [brace(0, 1, `${P} is ${ord(a)} from the ${words(skin).L}`, 'top'), brace(1, 2, `${P} is ${ord(b)} from the ${words(skin).R}`, 'bottom')],
+    },
   }
 }
 
@@ -174,6 +187,10 @@ function famBetween(skin: Skin, level: Level): Built {
     answer: gap,
     why: `${B} is ${ord(qb)} from the ${skin === 'row' ? 'right' : 'bottom'}, so ${B} is ${N} + 1 − ${qb} = ${ord(pb)} from the ${skin === 'row' ? 'left' : 'top'}. Between = ${pb} − ${pa} − 1 = ${gap}.`,
     traps: [pb - pa, pb - pa + 1, N - pa - qb, N - pa - qb + 2],
+    ruler: {
+      blocks: [gapBlock(pa - 1, `${words(skin).before}`), personBlock(A), gapBlock(gap, 'between them', true), personBlock(B), gapBlock(qb - 1, words(skin).after)],
+      braces: [brace(0, 1, `${A} is ${ord(pa)} from the ${words(skin).L}`, 'top'), brace(3, 4, `${B} is ${ord(qb)} from the ${words(skin).R}`, 'bottom')],
+    },
   }
 }
 
@@ -196,6 +213,10 @@ function famGapTotal(skin: Skin): Built {
     answer: N,
     why: `${B} is ${pa} + ${m} + 1 = ${ord(pb)} from the ${left}. Total = ${pb} + ${qb} − 1 = ${N}, since ${B} is also ${ord(qb)} from the ${right}.`,
     traps: [pa + m + qb, pb + qb, pb + qb - 2, pa + m + qb + 1],
+    ruler: {
+      blocks: [gapBlock(pa - 1, words(skin).before), personBlock(A), gapBlock(m, 'between them'), personBlock(B), gapBlock(qb - 1, words(skin).after)],
+      braces: [brace(0, 1, `${A} is ${ord(pa)} from the ${left}`, 'top'), brace(3, 4, `${B} is ${ord(qb)} from the ${right}`, 'bottom')],
+    },
   }
 }
 
@@ -215,6 +236,7 @@ function famSwap(skin: Skin, level: Level): Built {
       answer: N,
       why: `After swapping, ${A} stands where ${B} stood, so ${B} was ${ord(pb)} from the ${left}. ${B} is ${ord(qb)} from the ${right}, so total = ${pb} + ${qb} − 1 = ${N}.`,
       traps: [pb + qb, pa + qb - 1, pb + qb - 2, pb + qb + 1],
+      ruler: swapRuler(skin, A, B, pa, pb, N, true),
     }
   }
   const gap = Math.abs(pb - pa) - 1
@@ -223,6 +245,24 @@ function famSwap(skin: Skin, level: Level): Built {
     answer: gap,
     why: `${A} moves from ${ord(pa)} to ${ord(pb)} (${B}'s place), so ${B} was ${ord(pb)}. Between = |${pb} − ${pa}| − 1 = ${gap}.`,
     traps: [gap + 1, gap + 2, Math.abs(pb - pa) + 1, gap - 1],
+    ruler: swapRuler(skin, A, B, pa, pb, N, false),
+  }
+}
+
+/** The row as it was before the two swapped: people before, between and (when the total is asked) after the pair. */
+function swapRuler(skin: Skin, A: string, B: string, pa: number, pb: number, N: number, total: boolean): Built['ruler'] {
+  const w = words(skin)
+  const aFirst = pa < pb
+  const first = aFirst ? A : B
+  const second = aFirst ? B : A
+  const lo = Math.min(pa, pb)
+  const hi = Math.max(pa, pb)
+  const blocks: RulerBlock[] = [gapBlock(lo - 1, w.before), personBlock(first, aFirst ? 'starts here' : 'swap place'), gapBlock(hi - lo - 1, 'between them', !total), personBlock(second, aFirst ? 'swap place' : 'starts here')]
+  if (total) blocks.push(gapBlock(N - hi, w.after))
+  const bPos = aFirst ? 3 : 1
+  return {
+    blocks,
+    braces: [brace(aFirst ? 0 : 0, aFirst ? 1 : 1, `${A} is ${ord(pa)} from the ${w.L}`, 'top'), brace(bPos, bPos, `swap: ${A} takes this place (${ord(pb)})`, 'bottom')],
   }
 }
 
@@ -237,6 +277,10 @@ function famRankGap(): Built {
     answer: N,
     why: `${Q} ranks ${r} + ${d} = ${ord(r + d)} from the top and ${ord(q)} from the bottom. Total = ${r + d} + ${q} − 1 = ${N}.`,
     traps: [r + d + q, r + d + q - 2, r + q + d - 1 + 1, r + q - 1],
+    ruler: {
+      blocks: [gapBlock(r - 1, 'ranked above'), personBlock(P), gapBlock(d - 1, 'between them'), personBlock(Q), gapBlock(q - 1, 'ranked below')],
+      braces: [brace(0, 1, `${P} ranks ${ord(r)} from the top`, 'top'), brace(1, 3, `${Q} is ${d} ranks below ${P}`, 'top'), brace(3, 4, `${Q} ranks ${ord(q)} from the bottom`, 'bottom')],
+    },
   }
 }
 
@@ -252,6 +296,10 @@ function famEnds(skin: Skin): Built {
     answer: N,
     why: `With both ends removed, ${A} is ${ord(k)} from the ${right}, so before that ${A} was ${k} + 1 = ${ord(k + 1)} from the ${right}. Total = ${pa} + ${k + 1} − 1 = ${N} (${A} is ${ord(pa)} from the ${left}).`,
     traps: [pa + k + 1, pa + k - 1, pa + k + 2, pa + k - 2],
+    ruler: {
+      blocks: [{ t: 'people', n: 1, label: 'the first leaves', dashed: true }, gapBlock(pa - 2, words(skin).before), personBlock(A), gapBlock(k - 1, words(skin).after), { t: 'people', n: 1, label: 'the last leaves', dashed: true }],
+      braces: [brace(0, 2, `${A} is ${ord(pa)} from the ${left}`, 'top'), brace(2, 3, `after they leave: ${ord(k)} from the ${right}`, 'bottom'), brace(2, 4, `so before: ${ord(k + 1)} from the ${right}`, 'bottom')],
+    },
   }
 }
 
@@ -268,6 +316,10 @@ function famJoin(skin: Skin): Built {
     answer: N,
     why: `${A} is ${ord(k)} from the ${right} in the longer line, so originally ${ord(k - j)} from the ${right} (the ${j} newcomers are behind). Total = ${pa} + ${k - j} − 1 = ${N} (${A} is ${ord(pa)} from the ${left}).`,
     traps: [pa + k - 1, pa + k + j - 1, pa + k - j + 1, pa + k - j],
+    ruler: {
+      blocks: [gapBlock(pa - 1, words(skin).before), personBlock(A), gapBlock(k - j - 1, words(skin).after), { t: 'people', n: j, label: 'join at the end', dashed: true }],
+      braces: [brace(0, 1, `${A} is ${ord(pa)} from the ${left}`, 'top'), brace(1, 2, `before they join: ${ord(k - j)} from the ${right}`, 'bottom'), brace(1, 3, `after they join: ${ord(k)} from the ${right}`, 'bottom')],
+    },
   }
 }
 
@@ -295,6 +347,10 @@ function famChain(skin: Skin): Built {
       answer: ans,
       why: `${m1} people between ${A} and ${B}, ${B} counted once, and ${m2} between ${B} and ${C}: ${m1} + 1 + ${m2} = ${ans} people between ${A} and ${C}.`,
       traps: [ans + 1, ans - 1, m1 + m2, m1 + m2 + 2],
+      ruler: {
+        blocks: [gapBlock(pa - 1, words(skin).before), personBlock(A), gapBlock(m1, `between ${A} and ${B}`, true), { ...personBlock(B), answer: true }, gapBlock(m2, `between ${B} and ${C}`, true), personBlock(C)],
+        braces: [brace(0, 1, `${A} is ${ord(pa)} from the ${words(skin).L}`, 'top')],
+      },
     }
   }
   facts.push({ t: 'R', p: 2, k: qc })
@@ -303,6 +359,10 @@ function famChain(skin: Skin): Built {
     answer: N,
     why: `${B} is ${pa} + ${m1} + 1 = ${ord(pb)} and ${C} is ${pb} + ${m2} + 1 = ${ord(pc)} from the ${skin === 'row' ? 'left' : 'top'}. Total = ${pc} + ${qc} − 1 = ${N}.`,
     traps: [pc + qc, pc + qc - 2, pa + m1 + m2 + qc, pc + qc + 1],
+    ruler: {
+      blocks: [gapBlock(pa - 1, words(skin).before), personBlock(A), gapBlock(m1, `between ${A} and ${B}`), personBlock(B), gapBlock(m2, `between ${B} and ${C}`), personBlock(C), gapBlock(qc - 1, words(skin).after)],
+      braces: [brace(0, 1, `${A} is ${ord(pa)} from the ${words(skin).L}`, 'top'), brace(5, 6, `${C} is ${ord(qc)} from the ${words(skin).R}`, 'bottom')],
+    },
   }
 }
 
@@ -379,6 +439,7 @@ function buildPositions(level: Level): MCQQuestion | null {
     options: numberOptions(answer, built.traps),
     hint: 'Draw the line of people with the given positions marked on it. A person counted from both ends is counted twice, so subtract 1.',
     explanation: built.why,
+    rankExplain: { kind: 'ruler', skin, clues: ordered.map((f) => factText(f, spec)), blocks: built.ruler.blocks, braces: built.ruler.braces },
   }
 }
 
@@ -581,6 +642,45 @@ function makeOrderPuzzle(level: Level): OrderPuzzle | null {
   return { who, attr, order: truth, pos, stmts }
 }
 
+/** the people a clue names */
+function stmtPeople(s: Stmt): number[] {
+  switch (s.t) {
+    case 'COMP':
+      return [s.a, s.b, s.c]
+    case 'GT':
+    case 'BETWEEN':
+    case 'ADJ':
+      return [s.a, s.b]
+    default:
+      return [s.a]
+  }
+}
+
+/**
+ * What is known after each clue, for the picture in the review: the places each person can still take and the "above" facts that
+ * are certain (found by keeping every order that fits the clues so far, so nothing here is a guess).
+ */
+function buildOrderSteps(n: number, stmts: Stmt[]): OrderStep[] {
+  let alive = ordersFor(n)
+  const steps: OrderStep[] = []
+  for (let k = 0; k <= stmts.length; k++) {
+    if (k > 0) alive = alive.filter((o) => stmtHolds(stmts[k - 1], o, n))
+    const possible = Array.from({ length: n }, () => Array<boolean>(n).fill(false))
+    for (const o of alive) for (let p = 0; p < n; p++) possible[p][o[p]] = true
+    const above = Array.from({ length: n }, (_, a) => Array.from({ length: n }, (_, b) => a !== b && alive.every((o) => o[a] < o[b])))
+    const links: [number, number][] = []
+    for (let a = 0; a < n; a++)
+      for (let b = 0; b < n; b++) {
+        if (!above[a][b]) continue
+        // "a is above b" that follows from a chain through someone else is not drawn
+        if (Array.from({ length: n }, (_, c) => c).some((c) => c !== a && c !== b && above[a][c] && above[c][b])) continue
+        links.push([a, b])
+      }
+    steps.push({ possible, orders: alive.length, links })
+  }
+  return steps
+}
+
 function orderQuestions(level: Level, count: number): MCQQuestion[] | null {
   const p = makeOrderPuzzle(level)
   if (!p) return null
@@ -589,6 +689,17 @@ function orderQuestions(level: Level, count: number): MCQQuestion[] | null {
   const setId = Math.random().toString(36).slice(2, 7)
   const context = `${n} people (${who.join(', ')}) are compared on ${attr.measure}:\n${stmts.map((s) => stmtText(s, who, attr)).join('\n')}`
   const fullOrder = order.map((i) => who[i]).join(' > ')
+  const explainBase: OrderExplain = {
+    kind: 'order',
+    who,
+    measure: attr.measure,
+    topWord: attr.topWord,
+    bottomWord: attr.bottomWord,
+    order,
+    clues: stmts.map((s) => ({ text: stmtText(s, who, attr), people: stmtPeople(s) })),
+    steps: buildOrderSteps(n, stmts),
+    focus: [],
+  }
   const placeWord = (place: number, fromTop: boolean) => {
     const k = fromTop ? place : n - 1 - place
     return k === 0 ? (fromTop ? attr.topWord : attr.bottomWord) : `${ORDINAL_WORDS[k]} ${fromTop ? attr.topWord : attr.bottomWord}`
@@ -600,18 +711,21 @@ function orderQuestions(level: Level, count: number): MCQQuestion[] | null {
     const kind = pick(['kth', 'kth', 'count', 'between', 'true', 'adjacent'] as const)
     if (usedKinds.has(kind) && guard < 30) continue
     let q: MCQQuestion | null = null
+    let focus: number[] = []
     const base = { id: `rk-o-${setId}-${out.length}`, instruction: `Ranking · ordering · ${level}`, context, hint: 'Combine the clues into one line from the top to the bottom, then answer from that line.' }
     if (kind === 'kth') {
       const fromTop = chance(0.5)
       const place = rnd(n)
       const person = order[place]
       if (level !== 'easy' && (place === 0 || place === n - 1) && chance(0.6)) continue
+      focus = [person]
       const options = shuffle([person, ...shuffle(order.filter((x) => x !== person)).slice(0, 4)]).map((i) => who[i])
       q = { ...base, term: `Who is the ${placeWord(place, fromTop)}?`, correctMeaning: who[person], options, explanation: `Order (${attr.topWord} → ${attr.bottomWord}): ${fullOrder}\n${who[person]} is the ${placeWord(place, fromTop)}.` }
     } else if (kind === 'count') {
       const person = rnd(n)
       const more = chance(0.5)
       const answer = more ? pos[person] : n - 1 - pos[person]
+      focus = [person]
       const opts = shuffle(Array.from({ length: n }, (_, i) => i)).slice(0, 5)
       if (!opts.includes(answer)) opts[0] = answer
       if (new Set(opts).size !== 5) continue
@@ -621,6 +735,7 @@ function orderQuestions(level: Level, count: number): MCQQuestion[] | null {
       for (let i = 0; i + 2 < n; i++) candidates.push([order[i], order[i + 2]])
       const [a, b] = pick(candidates)
       const mid = order[(pos[a] + pos[b]) / 2]
+      focus = [a, mid, b]
       const options = shuffle([mid, ...shuffle(order.filter((x) => x !== mid)).slice(0, 4)])
       if (options.length < 5) continue
       q = { ...base, term: `Who is exactly between ${who[a]} and ${who[b]} in ${attr.measure}?`, correctMeaning: who[mid], options: options.map((i) => who[i]), explanation: `Order (${attr.topWord} → ${attr.bottomWord}): ${fullOrder}\n${who[mid]} stands between ${who[a]} and ${who[b]}.` }
@@ -628,6 +743,7 @@ function orderQuestions(level: Level, count: number): MCQQuestion[] | null {
       const place = rnd(n - 1)
       const person = order[place]
       const target = order[place + 1]
+      focus = [person, target]
       const options = shuffle([target, ...shuffle(order.filter((x) => x !== target)).slice(0, 4)])
       q = { ...base, term: `Who ${attr.isLess} ${who[person]} with nobody in between?`, correctMeaning: who[target], options: options.map((i) => who[i]), explanation: `Order (${attr.topWord} → ${attr.bottomWord}): ${fullOrder}\n${who[target]} comes straight after ${who[person]}.` }
     } else {
@@ -646,6 +762,7 @@ function orderQuestions(level: Level, count: number): MCQQuestion[] | null {
     }
     if (q) {
       usedKinds.add(kind)
+      q.rankExplain = { ...explainBase, focus }
       out.push(q)
     }
   }

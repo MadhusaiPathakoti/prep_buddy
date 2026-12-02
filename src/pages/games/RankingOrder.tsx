@@ -6,6 +6,8 @@ export default function RankingOrder() {
     <ReasoningSetup
       gameId="ranking-order"
       title="Ranking & Order"
+      counts={[3, 5, 8, 12, 16, 20, 24]}
+      defaultCount={12}
       intro={
         <p>
           Two kinds of puzzle. <em>Positions</em>: people in a row or students in a class, with clues like "12th from the left",

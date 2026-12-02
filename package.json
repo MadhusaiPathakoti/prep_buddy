@@ -39,6 +39,8 @@
     "verify:family-steps": "tsx scripts/verify-family-steps.ts",
     "verify:statement": "tsx scripts/verify-statement-conclusions.ts",
     "verify:direction-map": "tsx scripts/verify-direction-map.ts",
+    "verify:ranking-explain": "tsx scripts/verify-ranking-explain.ts",
+    "verify:io-explain": "tsx scripts/verify-input-output-explain.ts",
     "verify:syllogism": "tsx scripts/verify-syllogism-solver.ts",
     "preview": "vite preview",
     "verify:qbank-delete": "tsx scripts/verify-qb-delete.ts"

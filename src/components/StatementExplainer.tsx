@@ -10,12 +10,16 @@ const TONE = {
 } as const
 
 /**
- * Walks through a Statement & Conclusions question: how separate parts join into one chain, then, for each conclusion, how the two
- * letters are connected — the walk from the first letter to the last lights up one link at a time, with what is certain so far.
- * Starts by itself when it scrolls into view; can be paused and stepped.
+ * Walks through a Statement & Conclusions question on the statements as written. A button for each conclusion (and one for the
+ * answer) picks what to watch: the walk from the conclusion's first letter to its last, one link at a time, moving into the next
+ * statement at shared letters, turning red where it is blocked. Starts by itself when it scrolls into view; can be paused and stepped.
  */
 export default function StatementExplainer({ spec }: { spec: StatementExplain }) {
-  const frames = useMemo(() => buildFrames(spec), [spec])
+  const all = useMemo(() => buildFrames(spec), [spec])
+  // 0 = conclusion I, 1 = conclusion II, 2 = the answer
+  const [view, setView] = useState<0 | 1 | 2>(0)
+  const frames = useMemo(() => (view === 2 ? [all[all.length - 1]] : all.filter((x) => x.conclusion === view)), [all, view])
+  const verdicts = [0, 1].map((k) => all.filter((x) => x.conclusion === k).at(-1)?.tone ?? 'info')
   const [at, setAt] = useState(0)
   const [playing, setPlaying] = useState(false)
   const root = useRef<HTMLDivElement>(null)
@@ -69,11 +73,39 @@ export default function StatementExplainer({ spec }: { spec: StatementExplain })
     <div ref={root} className="mt-2 rounded-xl bg-white p-3 ring-1 ring-slate-200 dark:bg-slate-900/60 dark:ring-slate-600">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <span className="text-[11px] font-bold uppercase tracking-wide text-slate-400 dark:text-slate-500">
-          Follow the statements{f.conclusion !== undefined ? ` · conclusion ${f.conclusion === 0 ? 'I' : 'II'}` : ''}
+          Follow the statements
         </span>
         <span className="text-[11px] text-slate-400 dark:text-slate-500">
           step {at + 1} / {frames.length}
         </span>
+      </div>
+
+      {/* which conclusion to watch */}
+      <div className="mt-2 flex flex-wrap gap-1.5" role="tablist" aria-label="Choose what to explain">
+        {([0, 1] as const).map((k) => {
+          const c = spec.conclusions[k]
+          const active = view === k
+          return (
+            <button
+              key={k}
+              role="tab"
+              aria-selected={active}
+              onClick={() => { setView(k); setAt(0); setPlaying(true) }}
+              className={['rounded-lg px-2.5 py-1.5 text-xs font-bold transition active:scale-95', active ? 'bg-indigo-600 text-white shadow-sm' : 'bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-200'].join(' ')}
+            >
+              Conclusion {k === 0 ? 'I' : 'II'}: <span className="font-mono">{E[c.a]} {c.relation} {E[c.b]}</span>
+              <span className={['ml-1.5', active ? 'text-white' : verdicts[k] === 'yes' ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'].join(' ')}>{verdicts[k] === 'yes' ? '✓' : '✕'}</span>
+            </button>
+          )
+        })}
+        <button
+          role="tab"
+          aria-selected={view === 2}
+          onClick={() => { setView(2); setAt(0); setPlaying(false) }}
+          className={['rounded-lg px-2.5 py-1.5 text-xs font-bold transition active:scale-95', view === 2 ? 'bg-indigo-600 text-white shadow-sm' : 'bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-200'].join(' ')}
+        >
+          Answer
+        </button>
       </div>
 
       {/* the statements exactly as written */}

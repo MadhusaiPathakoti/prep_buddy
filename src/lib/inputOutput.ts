@@ -1,4 +1,5 @@
 import { shuffle, type MCQQuestion } from './generators'
+import type { IOCandidate, IOExplain, IOStep } from './ioExplain'
 
 /**
  * Input–Output (SBI PO Mains style machine arrangement).
@@ -139,6 +140,75 @@ function ruleText(h: Hyp): string {
   return `Odd steps: ${first}. Even steps: ${second}. Items already moved to an end stay put. ${how}`
 }
 
+const capital = (t: string) => t.charAt(0).toUpperCase() + t.slice(1)
+
+/** what matters about an item for the selector in use ("even", "3 vowels", "digit sum 9" …), and whether the rule looks at it at all */
+function candidateOf(kind: 'num' | 'word', sel: NumSel | WordSel, t: string): IOCandidate {
+  if (kind === 'num') {
+    if (sel === 'maxOdd' || sel === 'minOdd') return { item: t, note: +t % 2 === 1 ? 'odd' : 'even — ignored', eligible: +t % 2 === 1 }
+    if (sel === 'maxEven' || sel === 'minEven') return { item: t, note: +t % 2 === 0 ? 'even' : 'odd — ignored', eligible: +t % 2 === 0 }
+    if (sel === 'maxDigit' || sel === 'minDigit') return { item: t, note: `digit sum ${digitSum(t)}`, eligible: true }
+    return { item: t, eligible: true }
+  }
+  if (sel === 'longest' || sel === 'shortest') return { item: t, note: `${t.length} letters`, eligible: true }
+  if (sel === 'mostVowels' || sel === 'fewestVowels') return { item: t, note: `${vowels(t)} vowel${vowels(t) === 1 ? '' : 's'}`, eligible: true }
+  if (sel === 'lastLetter') return { item: t, note: `ends in "${t[t.length - 1]}"`, eligible: true }
+  return { item: t, eligible: true }
+}
+
+/** The same walk as `simulate`, with the reason for every pick written out. Null if the rule cannot run on these tokens. */
+function walkSteps(h: Hyp, tokens: string[]): IOStep[] | null {
+  const n = tokens.length
+  const arr = tokens.slice()
+  const placed = new Set<string>()
+  let left = 0
+  let right = 0
+  const out: IOStep[] = []
+  for (let s = 0; s < n - 1; s++) {
+    const kind: 'num' | 'word' = (h.start === 'num') === (s % 2 === 0) ? 'num' : 'word'
+    const sel = kind === 'num' ? h.num : h.word
+    const remaining = tokens.filter((t) => !placed.has(t))
+    const chosen = select(kind, sel, remaining)
+    if (chosen === null) return null
+    const side = kind === 'num' ? h.numSide : h.numSide === 'L' ? 'R' : 'L'
+    const slot = side === 'L' ? left : n - 1 - right
+    let how: string
+    if (h.mode === 'swap') {
+      const i = arr.indexOf(chosen)
+      const displaced = arr[slot]
+      ;[arr[i], arr[slot]] = [arr[slot], arr[i]]
+      how = displaced === chosen ? 'It is already in that spot, so nothing else moves.' : `It swaps places with ${displaced}, the item that was in that spot.`
+    } else {
+      arr.splice(arr.indexOf(chosen), 1)
+      arr.splice(slot, 0, chosen)
+      how = 'The other items slide along, keeping their order.'
+    }
+    if (side === 'L') left++
+    else right++
+    placed.add(chosen)
+    const candidates = remaining.filter((t) => (kind === 'num') === isNum(t)).map((t) => candidateOf(kind, sel, t))
+    const list = candidates.map((c) => (c.note ? `${c.item} (${c.note})` : c.item)).join(', ')
+    const why = `Step ${ROMAN[s]} is an ${s % 2 === 0 ? 'odd' : 'even'} step, so the machine works on the ${kind === 'num' ? 'numbers' : 'words'} that are not at an end yet: ${list}. ${capital(kind === 'num' ? NUM_TEXT[h.num] : WORD_TEXT[h.word])} is ${chosen}. It goes to the ${side === 'L' ? 'left' : 'right'} end.`
+    out.push({ kind, chosen, side, candidates, why, how, row: arr.slice(), left, right })
+  }
+  return out
+}
+
+const ruleParts = (h: Hyp) => {
+  const numEnd = h.numSide === 'L' ? 'left' : 'right'
+  const wordEnd = h.numSide === 'L' ? 'right' : 'left'
+  const numPart = `${NUM_TEXT[h.num]} goes to the ${numEnd} end`
+  const wordPart = `${WORD_TEXT[h.word]} goes to the ${wordEnd} end`
+  return { odd: h.start === 'num' ? numPart : wordPart, even: h.start === 'num' ? wordPart : numPart, how: h.mode === 'shift' ? 'The other items slide along in their original order.' : 'It swaps places with the item sitting in that spot.' }
+}
+
+/** a fixed puzzle for the tips card on the setup page, worked out by the game's own engine */
+export function workedExample(): { rule: ReturnType<typeof ruleParts>; input: string[]; steps: IOStep[] } {
+  const h: Hyp = { num: 'minEven', word: 'first', numSide: 'R', mode: 'shift', start: 'word' }
+  const input = ['26', '54', 'helmet', 'candle', '10', 'wallet']
+  return { rule: ruleParts(h), input, steps: walkSteps(h, input) as IOStep[] }
+}
+
 const ordn = (k: number) => `${k}${k % 100 >= 11 && k % 100 <= 13 ? 'th' : (['th', 'st', 'nd', 'rd'][k % 10] ?? 'th')}`
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII']
 const line = (a: string[]) => a.join(' ')
@@ -240,6 +310,10 @@ function buildSet(level: Level, count: number): MCQQuestion[] | null {
     `\n(Step ${ROMAN[p.exampleSteps.length - 1]} is the last step.)\n\nNow the machine is given a new input:\nInput: ${line(p.input)}`
   const why = (extra: string) =>
     `Rule: ${ruleText(p.truth)}\nNew input: ${line(p.input)}\n${p.steps.map((s, i) => `Step ${ROMAN[i]}: ${line(s)}`).join('\n')}\n${extra}`
+  const exampleSteps = walkSteps(p.truth, p.example)
+  const newSteps = walkSteps(p.truth, p.input)
+  const explainFor = (focus: number): IOExplain | undefined =>
+    exampleSteps && newSteps ? { rule: ruleParts(p.truth), example: { input: p.example, steps: exampleSteps }, input: p.input, steps: newSteps, focus } : undefined
   const out: MCQQuestion[] = []
   const kinds = shuffle(['step', ...shuffle(['element', 'which', 'between'] as const).slice(0, 2), 'step'] as const)
   for (const kind of kinds) {
@@ -247,7 +321,7 @@ function buildSet(level: Level, count: number): MCQQuestion[] | null {
     const base = { id: `io-${setId}-${out.length}`, instruction: `Input–output · ${level}`, context, hint: 'Compare each step with the one before: which item moved, to which end, and what makes it the one chosen (largest, first alphabetically, …)?' }
     if (kind === 'step') {
       const idx = 1 + rnd(n - 2) // steps II … last-but-one
-      out.push({ ...base, term: `What will be Step ${ROMAN[idx]} for the new input?`, correctMeaning: line(p.steps[idx]), options: arrangementOptions(p, idx), explanation: why(`Step ${ROMAN[idx]} is: ${line(p.steps[idx])}`) })
+      out.push({ ...base, ioExplain: explainFor(idx), term: `What will be Step ${ROMAN[idx]} for the new input?`, correctMeaning: line(p.steps[idx]), options: arrangementOptions(p, idx), explanation: why(`Step ${ROMAN[idx]} is: ${line(p.steps[idx])}`) })
     } else if (kind === 'element') {
       const idx = 1 + rnd(n - 2)
       const fromLeft = chance(0.5)
@@ -255,7 +329,7 @@ function buildSet(level: Level, count: number): MCQQuestion[] | null {
       const arr = p.steps[idx]
       const answer = fromLeft ? arr[pos - 1] : arr[n - pos]
       const options = shuffle([answer, ...shuffle(arr.filter((t) => t !== answer)).slice(0, 4)])
-      out.push({ ...base, term: `In Step ${ROMAN[idx]} of the new input, which item is ${ordn(pos)} from the ${fromLeft ? 'left' : 'right'}?`, correctMeaning: answer, options, explanation: why(`In Step ${ROMAN[idx]} (${line(arr)}), the item ${pos} from the ${fromLeft ? 'left' : 'right'} is ${answer}.`) })
+      out.push({ ...base, ioExplain: explainFor(idx), term: `In Step ${ROMAN[idx]} of the new input, which item is ${ordn(pos)} from the ${fromLeft ? 'left' : 'right'}?`, correctMeaning: answer, options, explanation: why(`In Step ${ROMAN[idx]} (${line(arr)}), the item ${pos} from the ${fromLeft ? 'left' : 'right'} is ${answer}.`) })
     } else if (kind === 'which') {
       const lines = p.steps.map(line)
       const idx = rnd(n - 1)
@@ -264,7 +338,7 @@ function buildSet(level: Level, count: number): MCQQuestion[] | null {
       const opts = nums.slice(0, 5)
       if (!opts.includes(idx)) opts[0] = idx
       if (new Set(opts).size < Math.min(5, n - 1)) continue
-      out.push({ ...base, term: `In which step of the new input does this arrangement appear?\n${lines[idx]}`, correctMeaning: ROMAN[idx], options: shuffle(opts).map((i) => ROMAN[i]), explanation: why(`That arrangement is Step ${ROMAN[idx]}.`) })
+      out.push({ ...base, ioExplain: explainFor(idx), term: `In which step of the new input does this arrangement appear?\n${lines[idx]}`, correctMeaning: ROMAN[idx], options: shuffle(opts).map((i) => ROMAN[i]), explanation: why(`That arrangement is Step ${ROMAN[idx]}.`) })
     } else {
       const idx = 1 + rnd(n - 2)
       const arr = p.steps[idx]
@@ -275,7 +349,7 @@ function buildSet(level: Level, count: number): MCQQuestion[] | null {
       const opts = new Set<number>([answer])
       for (const d of shuffle([1, -1, 2, -2, 3])) if (opts.size < 5 && answer + d >= 0 && answer + d <= n - 2) opts.add(answer + d)
       for (let v = 0; opts.size < 5 && v <= n - 2; v++) opts.add(v)
-      out.push({ ...base, term: `How many items are between ${arr[i]} and ${arr[j]} in Step ${ROMAN[idx]} of the new input?`, correctMeaning: String(answer), options: shuffle([...opts]).slice(0, 5).map(String), explanation: why(`In Step ${ROMAN[idx]} (${line(arr)}) there ${answer === 1 ? 'is 1 item' : `are ${answer} items`} between ${arr[i]} and ${arr[j]}.`) })
+      out.push({ ...base, ioExplain: explainFor(idx), term: `How many items are between ${arr[i]} and ${arr[j]} in Step ${ROMAN[idx]} of the new input?`, correctMeaning: String(answer), options: shuffle([...opts]).slice(0, 5).map(String), explanation: why(`In Step ${ROMAN[idx]} (${line(arr)}) there ${answer === 1 ? 'is 1 item' : `are ${answer} items`} between ${arr[i]} and ${arr[j]}.`) })
     }
   }
   const uniq = out.filter((q) => new Set(q.options).size === 5 && q.options.includes(q.correctMeaning))
