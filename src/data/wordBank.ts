@@ -1,4 +1,5 @@
 import type { WordEntry } from '../lib/types'
+import { WORD_BANK_BLACKBOOK } from './wordBankBlackbook'
 
 /**
  * The shared word bank backing both the Synonyms and Antonyms games — one entry per word
@@ -6,7 +7,7 @@ import type { WordEntry } from '../lib/types'
  * synonyms/antonyms banks (each of which stored only one synonym or antonym per word);
  * words that appeared in both are merged into a single entry here.
  */
-export const WORD_BANK: WordEntry[] = [
+const WORD_BANK_CORE: WordEntry[] = [
   { id: 'abandon', word: 'Abandon', partOfSpeech: 'v', meaning: 'To cease to support or look after someone; to desert or give up completely.', example: 'He decided to abandon his car after it broke down in the middle of the desert.', synonyms: ['Dereliction'], antonyms: [], difficulty: 'medium', createdAt: '2026-09-15T00:00:00.000Z' },
   { id: 'abase', word: 'Abase', partOfSpeech: 'v', meaning: 'To behave in a way that belittles, degrades, or lowers someone\'s rank, status, or self-esteem.', example: 'He refused to abase himself before the corrupt officials, choosing to maintain his dignity instead.', synonyms: [], antonyms: ['Compliment'], difficulty: 'medium', createdAt: '2026-09-15T00:00:00.000Z' },
   { id: 'abate', word: 'Abate', partOfSpeech: 'v', meaning: 'To become less intense', example: 'The storm began to abate by evening.', synonyms: ['Subside'], antonyms: ['Intensify'], difficulty: 'hard', createdAt: '2026-09-15T00:00:00.000Z' },
@@ -140,3 +141,6 @@ export const WORD_BANK: WordEntry[] = [
   { id: 'young', word: 'Young', partOfSpeech: 'adj', meaning: 'Having lived only a short time', example: 'The young puppy loved to play.', synonyms: [], antonyms: ['Old'], difficulty: 'easy', createdAt: '2026-09-15T00:00:00.000Z' },
   { id: 'zealous', word: 'Zealous', partOfSpeech: 'adj', meaning: 'Having great energy for a cause', example: 'He was a zealous supporter of the campaign.', synonyms: ['Passionate'], antonyms: ['Indifferent'], difficulty: 'hard', createdAt: '2026-09-15T00:00:00.000Z' },
 ]
+
+/** The bundled entries: the hand-picked set above, then everything transcribed from the Blackbook pages (de-duplicated against it). */
+export const WORD_BANK: WordEntry[] = [...WORD_BANK_CORE, ...WORD_BANK_BLACKBOOK]

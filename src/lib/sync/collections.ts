@@ -11,7 +11,7 @@
 //   prepbuddy:<bank>:learn                 learn:<bank>          word number -> ISO time marked learned
 //   prepbuddy:<game>:history               hist:<game>           session date -> the session record (newest 30 kept)
 //   prepbuddy:<game>:best:<seconds>        best:<game>-<seconds> 'v' -> best score (the highest wins)
-//   prepbuddy:mnemonic:stats               stats:mnemonic        word number -> revise stats
+//   prepbuddy:<bank>:stats                 stats:<bank>          word number / entry id -> revise stats (Mnemonic, Idioms, One Word, Phrasal Verbs)
 //   prepbuddy:grammar-rules:progress       grammar:rules         rule number -> mastery box / due date
 
 export interface Entry {
@@ -31,7 +31,7 @@ const FAV_KEY = /^prepbuddy:favorites:([a-z0-9-]{1,60})$/
 const LEARN_KEY = /^prepbuddy:([a-z0-9-]{1,60}):learn$/
 const HIST_KEY = /^prepbuddy:([a-z0-9-]{1,60}):history$/
 const BEST_KEY = /^prepbuddy:([a-z0-9-]{1,50}):best:(\d{1,6})$/
-const STATS_KEY = 'prepbuddy:mnemonic:stats'
+const STATS_KEY = /^prepbuddy:([a-z0-9-]{1,60}):stats$/
 const GRAMMAR_KEY = 'prepbuddy:grammar-rules:progress'
 /** Banks whose favourites have their own sync. */
 const OWN_SYNC_BANKS = new Set(['quant-bank'])
@@ -41,7 +41,7 @@ export function collectionForKey(key: string | null): string | null {
   if (!key) return null
   let m = FAV_KEY.exec(key)
   if (m) return OWN_SYNC_BANKS.has(m[1]) ? null : `fav:${m[1]}`
-  if (key === STATS_KEY) return 'stats:mnemonic'
+  if ((m = STATS_KEY.exec(key))) return `stats:${m[1]}`
   if (key === GRAMMAR_KEY) return 'grammar:rules'
   if ((m = BEST_KEY.exec(key))) return `best:${m[1]}-${m[2]}`
   if ((m = HIST_KEY.exec(key))) return `hist:${m[1]}`
@@ -58,7 +58,7 @@ export function keyForCollection(collection: string): string | null {
   if (kind === 'fav' && /^[a-z0-9-]{1,60}$/.test(rest) && !OWN_SYNC_BANKS.has(rest)) return `prepbuddy:favorites:${rest}`
   if (kind === 'learn' && /^[a-z0-9-]{1,60}$/.test(rest)) return `prepbuddy:${rest}:learn`
   if (kind === 'hist' && /^[a-z0-9-]{1,60}$/.test(rest)) return `prepbuddy:${rest}:history`
-  if (kind === 'stats' && rest === 'mnemonic') return STATS_KEY
+  if (kind === 'stats' && /^[a-z0-9-]{1,60}$/.test(rest)) return `prepbuddy:${rest}:stats`
   if (kind === 'grammar' && rest === 'rules') return GRAMMAR_KEY
   if (kind === 'best') {
     const m = /^([a-z0-9-]{1,50})-(\d{1,6})$/.exec(rest)

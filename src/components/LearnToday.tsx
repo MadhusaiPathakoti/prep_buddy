@@ -1,11 +1,13 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { getFavorites, toggleFavorite, type FavoriteMap } from '../lib/favorites'
-import { DAILY_SIZES, type LearnProgress, type LearnStore } from '../lib/dailyLearn'
+import { DAILY_SIZES, type LearnKey, type LearnProgress, type LearnStore } from '../lib/dailyLearn'
 
 export interface LearnItem {
-  n: number
+  /** What the word is filed under in the learned list: its number, or (for the shared banks) its entry id. */
+  n: LearnKey
   id: string
+  /** The headword (its first letter files it under A–Z). */
   word: string
 }
 
@@ -27,6 +29,9 @@ interface LearnTodayProps<T extends LearnItem> {
   renderCard: (item: T, favorite: FavoriteControl) => ReactNode
   /** Where to go after a set (first one is the primary button), e.g. the revision game and the library. */
   nextLinks: { to: string; label: string }[]
+  /** What the items are called, singular and plural ("word" / "words" unless the bank is of idioms, phrasal verbs, ...). */
+  noun?: string
+  nounPlural?: string
 }
 
 const chip = (on: boolean) =>
@@ -81,9 +86,9 @@ function AlphabetCoverage({ items, learned }: { items: LearnItem[]; learned: Rec
  * "Learn today": a few random not-yet-learned words from across the whole alphabet, one card at a time. The player marks each
  * word learned once they know it; unmarked words stay in the pool and may be picked again on another day.
  */
-export default function LearnToday<T extends LearnItem>({ items, store, favoritesKey, backTo, backLabel, renderCard, nextLinks }: LearnTodayProps<T>) {
+export default function LearnToday<T extends LearnItem>({ items, store, favoritesKey, backTo, backLabel, renderCard, nextLinks, noun = 'word', nounPlural = 'words' }: LearnTodayProps<T>) {
   const byNumber = useMemo(() => new Map(items.map((w) => [w.n, w])), [items])
-  const allIds = useMemo(() => items.map((w) => w.n), [items])
+  const allIds = useMemo<LearnKey[]>(() => items.map((w) => w.n), [items])
 
   const [init] = useState(() => {
     const progress = store.getProgress()
@@ -91,7 +96,7 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
     return { progress, ids }
   })
   const [progress, setProgress] = useState<LearnProgress>(init.progress)
-  const [ids, setIds] = useState<number[]>(init.ids)
+  const [ids, setIds] = useState<LearnKey[]>(init.ids)
   const words = ids.map((n) => byNumber.get(n)).filter((w): w is T => !!w)
   const setDone = (p: LearnProgress) => words.length > 0 && words.every((w) => p.learned[w.n])
   // Pick up where the player left off: the first word of the set not learned yet.
@@ -100,7 +105,8 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
   const [favorites, setFavorites] = useState<FavoriteMap>(() => getFavorites(favoritesKey))
 
   const current = words[index]
-  const learnedTotal = Object.keys(progress.learned).length
+  // counted over the bank as it is now: an entry deleted since it was marked learned must not count as a learned word
+  const learnedTotal = useMemo(() => items.filter((w) => progress.learned[w.n]).length, [items, progress.learned])
   const allLearned = learnedTotal >= items.length
   const learnedInSet = words.filter((w) => progress.learned[w.n]).length
 
@@ -108,7 +114,7 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
     setFavorites((prev) => toggleFavorite(favoritesKey, id, prev))
   }
 
-  function toggleLearned(n: number) {
+  function toggleLearned(n: LearnKey) {
     setProgress(progress.learned[n] ? store.unmarkLearned(n) : store.markLearned(n))
   }
 
@@ -146,7 +152,7 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
       </div>
       <AlphabetCoverage items={items} learned={progress.learned} />
       <div className="mt-4 flex flex-wrap items-center gap-2">
-        <span className="text-sm font-semibold text-slate-800 dark:text-slate-200">New words per day</span>
+        <span className="text-sm font-semibold text-slate-800 dark:text-slate-200">New {nounPlural} per day</span>
         {DAILY_SIZES.map((s) => (
           <button key={s} onClick={() => changeSize(s)} className={chip(progress.size === s)}>
             {s}
@@ -162,8 +168,8 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
         {header}
         <div className="mt-8 rounded-3xl bg-white dark:bg-slate-800 p-8 text-center shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
           <div className="text-4xl">🎓</div>
-          <h2 className="mt-3 text-xl font-bold text-slate-900 dark:text-slate-100">{allLearned ? 'You have learned every word!' : 'No new words right now'}</h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Keep them fresh with a revision game, or browse the library to look any word up again.</p>
+          <h2 className="mt-3 text-xl font-bold text-slate-900 dark:text-slate-100">{allLearned ? `You have learned every ${noun}!` : `No new ${nounPlural} right now`}</h2>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Keep them fresh with a revision game, or browse the library to look any {noun} up again.</p>
           <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:justify-center">
             {nextLinks.map((l, i) => (
               <Link
@@ -189,8 +195,8 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
           <h2 className="text-xl font-bold text-slate-900 dark:text-slate-100">{left === 0 ? 'Set complete 🎉' : 'End of today\'s set'}</h2>
           <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
             {learnedInSet} of {words.length} marked learned.{' '}
-            {left > 0 && 'Words you did not mark stay in the pool and may come back on another day. '}
-            Tap ✓ to mark (or un-mark) a word and ★ to save it for revision.
+            {left > 0 && '{nounPlural.charAt(0).toUpperCase() + nounPlural.slice(1)} you did not mark stay in the pool and may come back on another day. '}
+            Tap ✓ to mark (or un-mark) a {noun} and ★ to save it for revision.
           </p>
           <div className="mt-4 divide-y divide-slate-100 dark:divide-slate-700 rounded-2xl bg-slate-50 dark:bg-slate-900/40">
             {words.map((w) => {
@@ -227,7 +233,7 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
               disabled={allLearned}
               className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 disabled:cursor-not-allowed disabled:opacity-40"
             >
-              {allLearned ? 'No new words left' : `Get ${progress.size} more random words`}
+              {allLearned ? `No new ${nounPlural} left` : `Get ${progress.size} more random ${nounPlural}`}
             </button>
             {nextLinks.map((l) => (
               <Link
@@ -260,7 +266,7 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
       {header}
       <div className="mt-6 flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">
         <span>
-          Word <span className="font-semibold text-slate-700 dark:text-slate-300">{index + 1}</span> of {words.length}
+          {noun.charAt(0).toUpperCase() + noun.slice(1)} <span className="font-semibold text-slate-700 dark:text-slate-300">{index + 1}</span> of {words.length}
         </span>
         <span className="text-emerald-600 dark:text-emerald-400">✓ {learnedInSet} learned in this set</span>
       </div>
@@ -282,7 +288,7 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
             : 'border-emerald-500 bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-50 dark:hover:bg-emerald-500/10',
         ].join(' ')}
       >
-        {isLearned ? '✓ Learned — tap to undo' : '✓ I have learned this word'}
+        {isLearned ? '✓ Learned — tap to undo' : `✓ I have learned this ${noun}`}
       </button>
 
       <div className="mt-3 flex gap-3">

@@ -29,6 +29,7 @@ type Status = 'idle' | 'loading' | 'error' | 'success'
 export default function AddPhrasalVerb() {
   const [phrasalVerb, setPhrasalVerb] = useState('')
   const [difficulty, setDifficulty] = useState<Difficulty>('medium')
+  const [example2, setExample2] = useState('')
   const [status, setStatus] = useState<Status>('idle')
   const [errorMessage, setErrorMessage] = useState('')
   const [added, setAdded] = useState<BankEntry | null>(null)
@@ -70,6 +71,8 @@ export default function AddPhrasalVerb() {
         term: trimmed.charAt(0).toUpperCase() + trimmed.slice(1),
         meaning,
         example,
+        // the optional second sentence is only sent when written, so a bank without the field still accepts the entry
+        ...(example2.trim() ? { example2: example2.trim() } : {}),
         hint,
         difficulty,
         createdAt: new Date().toISOString(),
@@ -123,6 +126,19 @@ export default function AddPhrasalVerb() {
           />
         </div>
 
+        <label htmlFor="new-example2" className="mt-6 block text-sm font-semibold text-slate-800 dark:text-slate-200">
+          Your own example sentence <span className="font-normal text-slate-400 dark:text-slate-500">(optional — shown as the second example)</span>
+        </label>
+        <input
+          id="new-example2"
+          value={example2}
+          onChange={(e) => setExample2(e.target.value)}
+          maxLength={300}
+          placeholder="Use the phrasal verb in a sentence of your own"
+          autoComplete="off"
+          className="mt-2 w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-4 py-2.5 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-indigo-400"
+        />
+
         <h2 className="mt-6 text-sm font-semibold text-slate-800 dark:text-slate-200">Difficulty</h2>
         <div className="mt-3 flex flex-wrap gap-2">
           {DIFFICULTIES.map((d) => (
@@ -175,7 +191,10 @@ export default function AddPhrasalVerb() {
           </div>
           <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{added.meaning}</p>
           {added.example ? (
-            <p className="mt-2 text-xs italic text-slate-400 dark:text-slate-500">"{added.example}"</p>
+            <>
+              <p className="mt-2 text-xs italic text-slate-400 dark:text-slate-500">"{added.example}"</p>
+              {added.example2 && <p className="mt-1 text-xs italic text-slate-400 dark:text-slate-500">"{added.example2}"</p>}
+            </>
           ) : (
             <p className="mt-2 text-xs text-slate-400 dark:text-slate-500">No example sentence found for this one — feel free to add your own when studying it.</p>
           )}

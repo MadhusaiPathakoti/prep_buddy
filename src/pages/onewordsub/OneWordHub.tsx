@@ -1,40 +1,16 @@
-import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import FeatureHub from '../../components/FeatureHub'
-import { getOneWordCount } from '../../lib/oneWordStore'
+import BankStudyHub from '../../components/BankStudyHub'
+import { countOneWord, oneWordStudy } from '../../lib/bankStudies'
+
+const libraryDescription = (n: number | null) => (n === null ? 'Phrases with their one-word substitutes, hints and two examples each, easy to hard.' : `${n} phrases with their one-word substitutes, hints and two examples each, easy to hard.`)
 
 export default function OneWordHub() {
-  const [count, setCount] = useState<number | null>(null)
-
-  useEffect(() => {
-    let cancelled = false
-    getOneWordCount()
-      .then((total) => {
-        if (!cancelled) setCount(total)
-      })
-      .catch(() => {
-        // Leave count as null; the description falls back to a generic line below.
-      })
-    return () => {
-      cancelled = true
-    }
-  }, [])
-
   return (
-    <FeatureHub
-      backTo="/english"
-      backLabel="English"
-      title="One Word Substitution"
-      description="Learn phrases and their one-word replacements, then test yourself with a quiz at your chosen difficulty."
-      libraryTo="/english/one-word-substitution/library"
-      libraryTitle="Study the phrase bank"
-      libraryDescription={
-        count === null
-          ? 'Phrases with their one-word substitutes and examples, easy to hard.'
-          : `${count} phrases with their one-word substitutes and examples, easy to hard.`
-      }
-      quizTo="/english/one-word-substitution/quiz"
-      quizTitle="Play the quiz"
+    <BankStudyHub
+      study={oneWordStudy}
+      description="Learn phrases and their one-word replacements a few a day, revise your favourites, and test yourself with a quiz at your chosen difficulty."
+      count={countOneWord}
+      libraryDescription={libraryDescription}
       quizDescription="Pick easy, medium, or hard and test what you know. Hints included."
     >
       <div className="mt-6 text-center">
@@ -42,6 +18,6 @@ export default function OneWordHub() {
           + Add your own word to the bank
         </Link>
       </div>
-    </FeatureHub>
+    </BankStudyHub>
   )
 }

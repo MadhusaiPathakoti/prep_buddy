@@ -22,11 +22,12 @@ service cloud.firestore {
     // (One Word Substitution stores the long descriptive phrase as `term` and the single word as `meaning`).
     function validBankEntry(d, id, termMax, meaningMin, meaningMax) {
       return d.keys().hasAll(['id', 'term', 'meaning', 'difficulty', 'hint', 'example'])
-          && d.keys().hasOnly(['id', 'term', 'meaning', 'difficulty', 'hint', 'example', 'createdAt', 'partOfSpeech', 'definition'])
+          && d.keys().hasOnly(['id', 'term', 'meaning', 'difficulty', 'hint', 'example', 'example2', 'createdAt', 'partOfSpeech', 'definition'])
           && d.id == id
           && d.term is string && d.term.size() > 0 && d.term.size() < termMax
           && d.meaning is string && d.meaning.size() >= meaningMin && d.meaning.size() < meaningMax
           && d.example is string && d.example.size() < 2000
+          && (!('example2' in d) || (d.example2 is string && d.example2.size() < 2000))
           && d.hint is string && d.hint.size() < 300
           && d.difficulty in ['easy', 'medium', 'hard']
           && (!('createdAt' in d) || (d.createdAt is string && d.createdAt.size() < 40))

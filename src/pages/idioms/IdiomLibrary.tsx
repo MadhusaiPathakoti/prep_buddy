@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import BankLibrary from '../../components/BankLibrary'
+import { idiomsStudy } from '../../lib/bankStudies'
 import { deleteIdiom, getFullIdiomsBank, updateIdiomDifficulty } from '../../lib/idiomsStore'
 import type { BankEntry, Difficulty } from '../../lib/types'
 
@@ -65,6 +66,7 @@ export default function IdiomLibrary() {
       addAction={{ to: '/english/idioms/add', label: '+ Add an idiom' }}
       onDelete={handleDelete}
       onChangeDifficulty={handleChangeDifficulty}
+      learn={idiomsStudy.learn}
     />
   )
 }

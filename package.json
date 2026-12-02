@@ -18,6 +18,7 @@
     "verify:awareness": "tsx scripts/verify-awareness.ts",
     "verify:daily": "tsx scripts/verify-daily.ts",
     "verify:mnemonic": "tsx scripts/verify-mnemonic.ts",
+    "verify:bank-study": "tsx scripts/verify-bank-study.ts",
     "verify:hindu": "tsx scripts/verify-hindu-vocab.ts",
     "verify:learn": "tsx scripts/verify-daily-learn.ts",
     "verify:usersync": "tsx scripts/verify-user-sync.ts",

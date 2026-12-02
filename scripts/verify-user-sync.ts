@@ -49,6 +49,16 @@ section('what is synced')
     ['prepbuddy:mnemonic-vocab:history', 'hist:mnemonic-vocab'],
     ['prepbuddy:flash-chain:best:60', 'best:flash-chain-60'],
     ['prepbuddy:mnemonic:stats', 'stats:mnemonic'],
+    ['prepbuddy:favorites:idioms', 'fav:idioms'],
+    ['prepbuddy:favorites:one-word-substitution', 'fav:one-word-substitution'],
+    ['prepbuddy:favorites:phrasal-verbs', 'fav:phrasal-verbs'],
+    ['prepbuddy:idioms:learn', 'learn:idioms'],
+    ['prepbuddy:one-word-substitution:learn', 'learn:one-word-substitution'],
+    ['prepbuddy:phrasal-verbs:learn', 'learn:phrasal-verbs'],
+    ['prepbuddy:idioms:stats', 'stats:idioms'],
+    ['prepbuddy:one-word-substitution:stats', 'stats:one-word-substitution'],
+    ['prepbuddy:phrasal-verbs:stats', 'stats:phrasal-verbs'],
+    ['prepbuddy:idioms-revise:history', 'hist:idioms-revise'],
     ['prepbuddy:grammar-rules:progress', 'grammar:rules'],
   ]
   for (const [key, col] of synced) {
@@ -509,6 +519,51 @@ section('engine: a big first upload is split into batches')
   check('all 1500 favourites reached the server', serverStore.hashes.get('usd:gina')!.size === 1500)
   check('sent in several requests, each within the limit', mine.length >= 4 && mine.every((r) => r.fields <= 600), JSON.stringify(mine))
   check('only the last one asks for the full reply', mine.filter((r) => r.full).length === 1 && mine[mine.length - 1].full)
+}
+
+section('engine: Idioms / One Word / Phrasal Verbs - words kept while signed out are saved to the account at first sign-in')
+{
+  // what a visitor who never registered has in this browser: favourites (old list format AND dated format), learned entries
+  // filed under entry ids (seed ids and user-added custom ids), revise stats and a revise session
+  const anon = device('anon-banks')
+  const FAV_I = 'prepbuddy:favorites:idioms'
+  const FAV_O = 'prepbuddy:favorites:one-word-substitution'
+  const FAV_P = 'prepbuddy:favorites:phrasal-verbs'
+  const LEARN_I = 'prepbuddy:idioms:learn'
+  const LEARN_P = 'prepbuddy:phrasal-verbs:learn'
+  const STATS_O = 'prepbuddy:one-word-substitution:stats'
+  const HIST_R = 'prepbuddy:phrasal-verbs-revise:history'
+  const before: Record<string, string> = {
+    [FAV_I]: JSON.stringify(['break-the-ice', 'piece-of-cake']), // the oldest format: a plain list of ids
+    [FAV_O]: JSON.stringify({ bibliophile: iso(30), 'custom-zealot': iso(2) }),
+    [FAV_P]: JSON.stringify({ 'give-up': iso(5) }),
+    [LEARN_I]: JSON.stringify({ size: 15, learned: { 'break-the-ice': iso(20), 'custom-my-idiom': iso(3) } }),
+    [LEARN_P]: JSON.stringify({ learned: { 'give-up': iso(4) } }),
+    [STATS_O]: JSON.stringify({ bibliophile: { right: 2, wrong: 1, last: 'right', at: iso(6) } }),
+    [HIST_R]: JSON.stringify([{ date: iso(7), correct: 4, wrongAttempts: 1, skipped: 0, total: 5, timeMs: 20000 }]),
+  }
+  // written by the app before any account existed (nothing watching)
+  for (const [k, v] of Object.entries(before)) anon.storage.setItem(k, v)
+  await signIn(anon, 'iris')
+  const held = serverStore.hashes.get('usd:iris')!
+  const want = ['fav:idioms|break-the-ice', 'fav:idioms|piece-of-cake', 'fav:one-word-substitution|bibliophile', 'fav:one-word-substitution|custom-zealot', 'fav:phrasal-verbs|give-up', 'learn:idioms|break-the-ice', 'learn:idioms|custom-my-idiom', 'learn:phrasal-verbs|give-up', 'stats:one-word-substitution|bibliophile', `hist:phrasal-verbs-revise|${iso(7)}`]
+  check('every favourite, learned entry, stat and session the visitor already had is on the server', want.every((f) => held.has(f)), [...held.keys()].join(', '))
+  check('nothing was moved or rewritten locally: the visitor keeps exactly what they had', Object.entries(before).every(([k, v]) => read(anon, k) === v))
+  check('the old list format of favourites is still readable and stays undated', held.get('fav:idioms|piece-of-cake') === '1:""')
+
+  // a new device then receives all of it, and the words are never lost on either side
+  const other = device('other-banks')
+  other.storage.setItem(FAV_I, JSON.stringify({ 'hit-the-books': iso(1) }))
+  await signIn(other, 'iris')
+  check('a second device gets the saved words and keeps its own', Object.keys(json(other, FAV_I)).sort().join() === 'break-the-ice,hit-the-books,piece-of-cake')
+  check('learned entries and stats come across', Object.keys(json(other, LEARN_I).learned).sort().join() === 'break-the-ice,custom-my-idiom' && json(other, STATS_O).bibliophile.right === 2)
+
+  // marking learned later still syncs
+  const learn = json(anon, LEARN_I)
+  learn.learned['hit-the-books'] = new Date().toISOString()
+  write(anon, LEARN_I, learn)
+  await anon.sync.syncNow(false)
+  check('a later "mark as learned" is sent', serverStore.hashes.get('usd:iris')!.has('learn:idioms|hit-the-books'))
 }
 
 console.log(failures === 0 ? `\nAll ${passed} user-data sync checks passed.` : `\n${failures} check(s) FAILED (${passed} passed).`)

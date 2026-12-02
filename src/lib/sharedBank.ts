@@ -181,7 +181,15 @@ export function createSharedBank<T extends { id: string; difficulty: Difficulty 
 
   async function addCustomEntry(entry: T): Promise<void> {
     if (!customCollection) throw new Error('Adding entries is not supported for this bank.')
-    await withTimeout(setDoc(doc(db, customCollection, entry.id), entry), 'Timed out saving your entry.')
+    try {
+      await withTimeout(setDoc(doc(db, customCollection, entry.id), entry), 'Timed out saving your entry.')
+    } catch (err) {
+      // `example2` (the optional second example) needs the updated firestore.rules; until those are published the entry is
+      // still saved, just without it, rather than the whole add failing.
+      const { example2, ...rest } = entry as T & { example2?: string }
+      if (example2 === undefined || (err as { code?: string }).code !== 'permission-denied') throw err
+      await withTimeout(setDoc(doc(db, customCollection, entry.id), rest), 'Timed out saving your entry.')
+    }
     forget(customCollection)
     stampWrite(customCollection)
   }

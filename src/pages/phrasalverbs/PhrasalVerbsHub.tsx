@@ -1,38 +1,16 @@
-import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import FeatureHub from '../../components/FeatureHub'
-import { getPhrasalVerbsCount } from '../../lib/phrasalVerbsStore'
+import BankStudyHub from '../../components/BankStudyHub'
+import { countPhrasal, phrasalStudy } from '../../lib/bankStudies'
+
+const libraryDescription = (n: number | null) => (n === null ? 'Phrasal verbs with meanings, hints and two examples each, easy to hard.' : `${n} phrasal verbs with meanings, hints and two examples each, easy to hard.`)
 
 export default function PhrasalVerbsHub() {
-  const [count, setCount] = useState<number | null>(null)
-
-  useEffect(() => {
-    let cancelled = false
-    getPhrasalVerbsCount()
-      .then((total) => {
-        if (!cancelled) setCount(total)
-      })
-      .catch(() => {
-        // Leave count as null; the description falls back to a generic line below.
-      })
-    return () => {
-      cancelled = true
-    }
-  }, [])
-
   return (
-    <FeatureHub
-      backTo="/english"
-      backLabel="English"
-      title="Phrasal Verbs"
-      description="Learn common phrasal verbs, then test yourself with a quiz at your chosen difficulty."
-      libraryTo="/english/phrasal-verbs/library"
-      libraryTitle="Study the phrasal verb bank"
-      libraryDescription={
-        count === null ? 'Phrasal verbs with meanings and examples, easy to hard.' : `${count} phrasal verbs with meanings and examples, easy to hard.`
-      }
-      quizTo="/english/phrasal-verbs/quiz"
-      quizTitle="Play the quiz"
+    <BankStudyHub
+      study={phrasalStudy}
+      description="Learn common phrasal verbs a few a day, revise your favourites, and test yourself with a quiz at your chosen difficulty."
+      count={countPhrasal}
+      libraryDescription={libraryDescription}
       quizDescription="Pick easy, medium, or hard and test what you know. Hints included."
     >
       <div className="mt-6 text-center">
@@ -40,6 +18,6 @@ export default function PhrasalVerbsHub() {
           + Add your own phrasal verb to the bank
         </Link>
       </div>
-    </FeatureHub>
+    </BankStudyHub>
   )
 }

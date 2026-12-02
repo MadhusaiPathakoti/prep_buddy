@@ -2,11 +2,15 @@ import { useMemo, useState } from 'react'
 import DegradedNotice from './DegradedNotice'
 import { Link } from 'react-router-dom'
 import FavoriteRecencyChips from './FavoriteRecencyChips'
+import LearnedButton from './LearnedButton'
 import { Phonetic, SpeakerButton } from './Pronounce'
+import { highlightPhrase } from './highlightWord'
+import type { LearnStore } from '../lib/dailyLearn'
+import { examplesOf } from '../lib/bankStudy'
 import { formatFavoritedDate, getFavorites, isFavoritedWithin, toggleFavorite, type FavoriteMap } from '../lib/favorites'
 import type { BankEntry, Difficulty } from '../lib/types'
 
-type FilterId = Difficulty | 'all' | 'favorites' | 'yours'
+type FilterId = Difficulty | 'all' | 'favorites' | 'yours' | 'new' | 'learned'
 
 const DIFFICULTIES: Difficulty[] = ['easy', 'medium', 'hard']
 
@@ -68,11 +72,13 @@ interface BankLibraryProps {
    * word (one word substitution). Leave unset for phrase banks (idioms, phrasal verbs).
    */
   pronounce?: 'term' | 'meaning'
+  /** When given, entries can be marked learned ("Learn today" progress): adds a button on each card and the Not learned yet / Learned filters. */
+  learn?: LearnStore
 }
 
 const PAGE_SIZE = 60
 
-export default function BankLibrary({ bank, bankKey, backTo, backLabel, title, nounPlural, addAction, onDelete, onChangeDifficulty, answerLabel, pronounce }: BankLibraryProps) {
+export default function BankLibrary({ bank, bankKey, backTo, backLabel, title, nounPlural, addAction, onDelete, onChangeDifficulty, answerLabel, pronounce, learn }: BankLibraryProps) {
   const [filter, setFilter] = useState<FilterId>('all')
   const [query, setQuery] = useState('')
   const [sortField, setSortField] = useState<SortField>('alphabetical')
@@ -80,6 +86,8 @@ export default function BankLibrary({ bank, bankKey, backTo, backLabel, title, n
   const [confirmingId, setConfirmingId] = useState<string | null>(null)
   const [favorites, setFavorites] = useState<FavoriteMap>(() => getFavorites(bankKey))
   const [favoriteRecency, setFavoriteRecency] = useState<number | null>(null)
+  const [progress, setProgress] = useState(() => learn?.getProgress())
+  const learnedIds = progress?.learned
   const [savingDifficultyId, setSavingDifficultyId] = useState<string | null>(null)
   const [difficultyError, setDifficultyError] = useState('')
   // captured once when the library opens: set when only the built-in entries could be loaded
@@ -115,7 +123,11 @@ export default function BankLibrary({ bank, bankKey, backTo, backLabel, title, n
   }
 
   const sortFields = filter === 'favorites' ? [...SORT_FIELDS, FAVORITED_SORT_FIELD] : SORT_FIELDS
-  const filters = addAction ? [...BASE_FILTERS, { id: 'yours' as const, label: 'Yours' }] : BASE_FILTERS
+  const filters: { id: FilterId; label: string }[] = [
+    ...BASE_FILTERS,
+    ...(learn ? [{ id: 'new' as const, label: 'Not learned yet' }, { id: 'learned' as const, label: 'Learned' }] : []),
+    ...(addAction ? [{ id: 'yours' as const, label: 'Yours' }] : []),
+  ]
 
   const entries = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -124,6 +136,8 @@ export default function BankLibrary({ bank, bankKey, backTo, backLabel, title, n
         if (filter === 'all') return true
         if (filter === 'favorites') return isFavoritedWithin(favorites, w.id, favoriteRecency)
         if (filter === 'yours') return w.id.startsWith('custom-')
+        if (filter === 'new') return !learnedIds?.[w.id]
+        if (filter === 'learned') return !!learnedIds?.[w.id]
         return w.difficulty === filter
       })
       .filter((w) => q === '' || w.term.toLowerCase().includes(q) || w.meaning.toLowerCase().includes(q))
@@ -131,7 +145,7 @@ export default function BankLibrary({ bank, bankKey, backTo, backLabel, title, n
         const cmp = compareEntries(a, b, sortField, favorites)
         return sortDirection === 'asc' ? cmp : -cmp
       })
-  }, [bank, filter, query, favorites, favoriteRecency, sortField, sortDirection])
+  }, [bank, filter, query, favorites, favoriteRecency, sortField, sortDirection, learnedIds])
 
   // Render the list in pages: thousands of cards at once means tens of thousands of DOM nodes, which janks on phones.
   const listKey = `${filter}|${query}|${sortField}|${sortDirection}|${favoriteRecency}`
@@ -156,7 +170,7 @@ export default function BankLibrary({ bank, bankKey, backTo, backLabel, title, n
       <h1 className="mt-2 text-3xl font-extrabold text-slate-900 dark:text-slate-100">{title}</h1>
       <p className="mt-2 text-slate-500 dark:text-slate-400">
         Browse and learn before you play. {bank.length} {nounPlural} across three difficulty levels. Star any {nounPlural.replace(/s$/, '')} to
-        save it for daily revision.
+        save it for daily revision{learn ? ', and mark the ones you have learned' : ''}.
       </p>
       {degraded && <DegradedNotice />}
 
@@ -290,10 +304,26 @@ export default function BankLibrary({ bank, bankKey, backTo, backLabel, title, n
               ) : (
                 <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{w.meaning}</p>
               )}
-              {w.example ? (
-                <p className="mt-2 text-xs italic text-slate-400 dark:text-slate-500">"{w.example}"</p>
-              ) : (
-                <p className="mt-2 text-xs text-slate-300 dark:text-slate-600">No example sentence yet — try writing your own.</p>
+              {(() => {
+                const examples = examplesOf(w)
+                const keyWord = pronounce === 'meaning' ? w.meaning : w.term
+                if (examples.length === 0) return <p className="mt-2 text-xs text-slate-300 dark:text-slate-600">No example sentence yet — try writing your own.</p>
+                return (
+                  <div className="mt-2 space-y-1">
+                    {examples.map((s, i) => (
+                      <p key={i} className="text-xs italic text-slate-500 dark:text-slate-400">
+                        "{highlightPhrase(s, keyWord)}"
+                      </p>
+                    ))}
+                  </div>
+                )
+              })()}
+              {learn && (
+                <LearnedButton
+                  learned={!!learnedIds?.[w.id]}
+                  word={pronounce === 'meaning' ? w.meaning : w.term}
+                  onToggle={() => setProgress(learnedIds?.[w.id] ? learn.unmarkLearned(w.id) : learn.markLearned(w.id))}
+                />
               )}
               {onDelete && (
                 <div className="mt-3 flex items-center justify-end gap-3">

@@ -57,6 +57,19 @@ There are no accounts in this app, so with no login system these rules intention
 
 Favourites (key `mnemonic-vocab`, same store and timestamps as the other banks), learned words and per-word revision stats are kept in this browser's localStorage. `npm run verify:mnemonic` checks the data and the game logic.
 
+### Idioms, One Word Substitution and Phrasal Verbs: the same study flow as Mnemonic Vocabulary
+
+Each of these three banks (still the shared Firestore banks described above) now has the hub of Mnemonic Vocabulary: progress tallies (learned today / learned in total / favourites) and cards for **Learn today**, **Study the bank**, **Revise favourites** and the existing **quiz** (`/english/<bank>/learn`, `/library`, `/revise`, `/quiz`; code in `src/lib/bankStudy.ts`, `src/lib/bankStudies.ts` and `src/components/BankStudyHub.tsx`, `BankLearn.tsx`, `BankRevise.tsx`, `BankEntryCard.tsx`).
+
+- **Learn today** — the shared `LearnToday` screen: 5/10/15/20 random not-yet-learned entries a day, marked learned by the player, an A–Z strip, "Get N more". Learned entries are filed under their **entry id**, so entries other visitors add or delete never shift anyone's progress.
+- **Library** — gains the *Not learned yet* / *Learned* filters and a mark-as-learned button on every card (Vocabulary's library is unchanged: it simply does not pass the learn store).
+- **Revise favourites** — pick a freshness window, a direction (idiom → meaning, meaning → idiom, or mixed; One Word Substitution is phrase ↔ word), what to ask first (freshest, weakest, random) and 5–20 questions. Wrong options are never near-copies of the right one (`tooSimilar`). After each answer the full card is shown (meaning, memory hint, two examples); un-starring drops an entry from revision. Per-entry stats are kept for "weakest first".
+- **Two example sentences** — every entry in the three banks carries `example` and `example2` (`BankEntry.example2`, shown by the library, the learn card and the revise card). The Add forms take an optional second sentence; it is sent only when written. `firestore.rules` now allows the optional `example2` field — **publish the updated rules**; until then an entry added with a second sentence is still saved, just without it (`sharedBank.addCustomEntry` retries once without the field).
+- **Bundled content** — the three seed banks were extended from the "Blackbook" pages (now 1,112 idioms, 1,119 one-word substitutions, 1,064 phrasal verbs; the Synonyms/Antonyms word bank grew to 1,088 words): see `scripts/blackbook/README.md`.
+- **Nothing is lost by users who never registered** — favourites stay where they always were (`prepbuddy:favorites:<bank>`, untouched, old list format included); learned entries are `prepbuddy:<bank>:learn`, revise stats `prepbuddy:<bank>:stats`, revise sessions `prepbuddy:<bank>-revise:history`. All of these are in the account sync (`stats:<bank>` is new in `src/lib/sync/collections.ts` and `api/_lib/userSync.js`), so the first time any account signs in on a browser **everything already stored there is uploaded to that account automatically**, with no migration step and no change to local data.
+
+`npm run verify:bank-study` checks the data and the logic; `npm run verify:usersync` includes the signed-out → first sign-in case for these banks.
+
 ### The Hindu Vocabulary (static bank, no backend)
 
 `/english/hindu-vocab` is a second static bank: 1,787 "power words" from The Hindu editorials, each with a Hindi and an English meaning, five synonyms, five antonyms and two example sentences (the book has one; the second was written for every word). Data lives in `src/data/hinduVocab.json` (its own lazily-loaded chunk); see `scripts/hindu-vocab/README.md` for how it was extracted.

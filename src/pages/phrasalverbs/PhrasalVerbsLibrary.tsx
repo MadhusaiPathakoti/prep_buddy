@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import BankLibrary from '../../components/BankLibrary'
+import { phrasalStudy } from '../../lib/bankStudies'
 import { deletePhrasalVerb, getFullPhrasalVerbsBank } from '../../lib/phrasalVerbsStore'
 import type { BankEntry } from '../../lib/types'
 
@@ -59,6 +60,7 @@ export default function PhrasalVerbsLibrary() {
       nounPlural="phrasal verbs"
       addAction={{ to: '/english/phrasal-verbs/add', label: '+ Add a phrasal verb' }}
       onDelete={handleDelete}
+      learn={phrasalStudy.learn}
     />
   )
 }

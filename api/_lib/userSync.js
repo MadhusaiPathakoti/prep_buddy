@@ -35,7 +35,7 @@ class TooLarge extends Error {}
 
 const isPlainObject = (v) => v !== null && typeof v === 'object' && !Array.isArray(v)
 
-const COLLECTION_RE = /^(?:(?:fav|learn|hist|best):[a-z0-9-]{1,60}|stats:mnemonic|grammar:rules)$/
+const COLLECTION_RE = /^(?:(?:fav|learn|hist|best|stats):[a-z0-9-]{1,60}|grammar:rules)$/
 const ID_RE = /^[A-Za-z0-9._:-]{1,128}$/
 const VALUE_RE = /^(\d{1,15}):([\s\S]*)$/
 

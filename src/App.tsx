@@ -69,14 +69,20 @@ const IdiomsHub = lazy(() => import('./pages/idioms/IdiomsHub'))
 const IdiomLibrary = lazy(() => import('./pages/idioms/IdiomLibrary'))
 const IdiomQuiz = lazy(() => import('./pages/idioms/IdiomQuiz'))
 const AddIdiom = lazy(() => import('./pages/idioms/AddIdiom'))
+const IdiomsLearn = lazy(() => import('./pages/idioms/IdiomsLearn'))
+const IdiomsRevise = lazy(() => import('./pages/idioms/IdiomsRevise'))
 const OneWordHub = lazy(() => import('./pages/onewordsub/OneWordHub'))
 const OneWordLibrary = lazy(() => import('./pages/onewordsub/OneWordLibrary'))
 const OneWordQuiz = lazy(() => import('./pages/onewordsub/OneWordQuiz'))
 const AddOneWord = lazy(() => import('./pages/onewordsub/AddOneWord'))
+const OneWordLearn = lazy(() => import('./pages/onewordsub/OneWordLearn'))
+const OneWordRevise = lazy(() => import('./pages/onewordsub/OneWordRevise'))
 const PhrasalVerbsHub = lazy(() => import('./pages/phrasalverbs/PhrasalVerbsHub'))
 const PhrasalVerbsLibrary = lazy(() => import('./pages/phrasalverbs/PhrasalVerbsLibrary'))
 const PhrasalVerbsQuiz = lazy(() => import('./pages/phrasalverbs/PhrasalVerbsQuiz'))
 const AddPhrasalVerb = lazy(() => import('./pages/phrasalverbs/AddPhrasalVerb'))
+const PhrasalVerbsLearn = lazy(() => import('./pages/phrasalverbs/PhrasalVerbsLearn'))
+const PhrasalVerbsRevise = lazy(() => import('./pages/phrasalverbs/PhrasalVerbsRevise'))
 const SynonymsHub = lazy(() => import('./pages/synonyms/SynonymsHub'))
 const SynonymsQuiz = lazy(() => import('./pages/synonyms/SynonymsQuiz'))
 const AntonymsHub = lazy(() => import('./pages/antonyms/AntonymsHub'))
@@ -203,14 +209,20 @@ export default function App() {
           <Route path="/english/idioms/library" element={<IdiomLibrary />} />
           <Route path="/english/idioms/quiz" element={<IdiomQuiz />} />
           <Route path="/english/idioms/add" element={<AddIdiom />} />
+          <Route path="/english/idioms/learn" element={<IdiomsLearn />} />
+          <Route path="/english/idioms/revise" element={<IdiomsRevise />} />
           <Route path="/english/one-word-substitution" element={<OneWordHub />} />
           <Route path="/english/one-word-substitution/library" element={<OneWordLibrary />} />
           <Route path="/english/one-word-substitution/quiz" element={<OneWordQuiz />} />
           <Route path="/english/one-word-substitution/add" element={<AddOneWord />} />
+          <Route path="/english/one-word-substitution/learn" element={<OneWordLearn />} />
+          <Route path="/english/one-word-substitution/revise" element={<OneWordRevise />} />
           <Route path="/english/phrasal-verbs" element={<PhrasalVerbsHub />} />
           <Route path="/english/phrasal-verbs/library" element={<PhrasalVerbsLibrary />} />
           <Route path="/english/phrasal-verbs/quiz" element={<PhrasalVerbsQuiz />} />
           <Route path="/english/phrasal-verbs/add" element={<AddPhrasalVerb />} />
+          <Route path="/english/phrasal-verbs/learn" element={<PhrasalVerbsLearn />} />
+          <Route path="/english/phrasal-verbs/revise" element={<PhrasalVerbsRevise />} />
           <Route path="/english/synonyms" element={<SynonymsHub />} />
           <Route path="/english/synonyms/quiz" element={<SynonymsQuiz />} />
           <Route path="/english/antonyms" element={<AntonymsHub />} />

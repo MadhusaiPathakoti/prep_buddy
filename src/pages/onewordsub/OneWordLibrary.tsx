@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import BankLibrary from '../../components/BankLibrary'
+import { oneWordStudy } from '../../lib/bankStudies'
 import { deleteOneWordEntry, getFullOneWordBank, updateOneWordDifficulty } from '../../lib/oneWordStore'
 import type { BankEntry, Difficulty } from '../../lib/types'
 
@@ -66,6 +67,7 @@ export default function OneWordLibrary() {
       onDelete={handleDelete}
       onChangeDifficulty={handleChangeDifficulty}
       pronounce="meaning"
+      learn={oneWordStudy.learn}
     />
   )
 }

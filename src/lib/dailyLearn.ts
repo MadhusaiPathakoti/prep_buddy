@@ -5,16 +5,19 @@
 export const DAILY_SIZES = [5, 10, 15, 20]
 const DEFAULT_DAILY_SIZE = 10
 
+/** What a learned word is filed under: the word's number (Mnemonic, The Hindu) or its entry id (Idioms, One Word Substitution, Phrasal Verbs). */
+export type LearnKey = number | string
+
 export interface LearnProgress {
   /** How many new words make up a day's set. */
   size: number
-  /** Word number -> ISO time the player marked it learned. */
+  /** Word number (or entry id) -> ISO time the player marked it learned. */
   learned: Record<string, string>
 }
 
 interface TodaySet {
   date: string
-  ids: number[]
+  ids: LearnKey[]
 }
 
 /** The local calendar date, e.g. "2026-11-20" — a new "day" starts at the user's midnight. */
@@ -25,8 +28,8 @@ export function localDateKey(d = new Date()): string {
 }
 
 /** `count` distinct ids chosen uniformly at random from `ids` that are not in `learned` (fewer if not enough are left). */
-export function pickRandomUnlearned(ids: readonly number[], learned: Record<string, string>, count: number): number[] {
-  const pool = ids.filter((n) => !learned[n])
+export function pickRandomUnlearned<K extends LearnKey>(ids: readonly K[], learned: Record<string, string>, count: number): K[] {
+  const pool = ids.filter((n) => !learned[String(n)])
   for (let i = pool.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1))
     ;[pool[i], pool[j]] = [pool[j], pool[i]]
@@ -55,15 +58,15 @@ export interface LearnStore {
   getProgress(): LearnProgress
   setDailySize(size: number): LearnProgress
   /** Marks a word learned (keeps the original time if it already was). */
-  markLearned(n: number): LearnProgress
+  markLearned(n: LearnKey): LearnProgress
   /** Takes a word back out of "learned" (e.g. a mis-tap, or it needs another look). */
-  unmarkLearned(n: number): LearnProgress
+  unmarkLearned(n: LearnKey): LearnProgress
   /** How many words were marked learned on the given local date. */
   learnedOn(progress: LearnProgress, dateKey?: string): number
   /** Today's words: the same set all day (so a reload doesn't change it), a fresh random set on a new day. */
-  getTodaySet(allIds: readonly number[], progress?: LearnProgress): number[]
+  getTodaySet<K extends LearnKey>(allIds: readonly K[], progress?: LearnProgress): K[]
   /** Replaces today's set with `size` new random unlearned words and remembers it. */
-  buildTodaySet(allIds: readonly number[], progress: LearnProgress, size: number): number[]
+  buildTodaySet<K extends LearnKey>(allIds: readonly K[], progress: LearnProgress, size: number): K[]
 }
 
 export function createLearnStore(prefix: string): LearnStore {
@@ -82,7 +85,7 @@ export function createLearnStore(prefix: string): LearnStore {
     return p
   }
 
-  function buildTodaySet(allIds: readonly number[], progress: LearnProgress, size: number): number[] {
+  function buildTodaySet<K extends LearnKey>(allIds: readonly K[], progress: LearnProgress, size: number): K[] {
     const ids = pickRandomUnlearned(allIds, progress.learned, size)
     writeJson(TODAY_KEY, { date: localDateKey(), ids } satisfies TodaySet)
     return ids
@@ -104,11 +107,11 @@ export function createLearnStore(prefix: string): LearnStore {
       return save({ ...p, learned })
     },
     learnedOn: (progress, dateKey = localDateKey()) => Object.values(progress.learned).filter((iso) => localDateKey(new Date(iso)) === dateKey).length,
-    getTodaySet(allIds, progress = getProgress()) {
+    getTodaySet<K extends LearnKey>(allIds: readonly K[], progress = getProgress()): K[] {
       const stored = readJson<TodaySet | null>(TODAY_KEY, null)
       if (stored && stored.date === localDateKey() && Array.isArray(stored.ids) && stored.ids.length > 0) {
-        const valid = new Set(allIds)
-        const ids = stored.ids.filter((n) => valid.has(n))
+        const valid = new Set<LearnKey>(allIds)
+        const ids = stored.ids.filter((n): n is K => valid.has(n))
         if (ids.length > 0) return ids
       }
       return buildTodaySet(allIds, progress, progress.size)

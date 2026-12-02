@@ -33,6 +33,8 @@ export interface BankEntry {
   difficulty: Difficulty
   hint: string
   example: string
+  /** A second example sentence, in a different situation from `example` (Idioms, One Word Substitution, Phrasal Verbs). */
+  example2?: string
   /** Abbreviated part of speech (e.g. "v", "n", "adj", "adv"), shown after the word. Vocabulary only. */
   partOfSpeech?: string
   /**

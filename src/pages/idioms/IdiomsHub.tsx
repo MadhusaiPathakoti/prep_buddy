@@ -1,36 +1,16 @@
-import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import FeatureHub from '../../components/FeatureHub'
-import { getIdiomsCount } from '../../lib/idiomsStore'
+import BankStudyHub from '../../components/BankStudyHub'
+import { countIdioms, idiomsStudy } from '../../lib/bankStudies'
+
+const libraryDescription = (n: number | null) => (n === null ? 'Idioms with meanings, hints and two examples each, easy to hard.' : `${n} idioms with meanings, hints and two examples each, easy to hard.`)
 
 export default function IdiomsHub() {
-  const [count, setCount] = useState<number | null>(null)
-
-  useEffect(() => {
-    let cancelled = false
-    getIdiomsCount()
-      .then((total) => {
-        if (!cancelled) setCount(total)
-      })
-      .catch(() => {
-        // Leave count as null; the description falls back to a generic line below.
-      })
-    return () => {
-      cancelled = true
-    }
-  }, [])
-
   return (
-    <FeatureHub
-      backTo="/english"
-      backLabel="English"
-      title="Idioms"
-      description="Learn common idioms and phrases, then test yourself with a quiz at your chosen difficulty."
-      libraryTo="/english/idioms/library"
-      libraryTitle="Study the idiom bank"
-      libraryDescription={count === null ? 'Idioms with meanings and examples, easy to hard.' : `${count} idioms with meanings and examples, easy to hard.`}
-      quizTo="/english/idioms/quiz"
-      quizTitle="Play the quiz"
+    <BankStudyHub
+      study={idiomsStudy}
+      description="Learn common idioms and phrases a few a day, revise your favourites, and test yourself with a quiz at your chosen difficulty."
+      count={countIdioms}
+      libraryDescription={libraryDescription}
       quizDescription="Pick easy, medium, or hard and test what you know. Hints included."
     >
       <div className="mt-6 text-center">
@@ -38,6 +18,6 @@ export default function IdiomsHub() {
           + Add your own idiom to the bank
         </Link>
       </div>
-    </FeatureHub>
+    </BankStudyHub>
   )
 }
