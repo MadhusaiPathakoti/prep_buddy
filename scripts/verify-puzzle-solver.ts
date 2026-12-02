@@ -456,6 +456,7 @@ const SEVEN_CASES: [string, string][] = [
   ['M or K sits at an extreme end.', 'M is at either the leftmost or the rightmost seat, or K is at either the leftmost or the rightmost seat, or both'],
   ['M does not sit adjacent to K or J.', 'M and K are not on neighbouring seats ; M and J are not on neighbouring seats'],
   ['K sits 4 th to the right of M.', 'K is exactly 4 seats to the right of M'],
+  ['K sits to the right M.', 'K is somewhere to the right of M'],
 ]
 
 const GAPMONTH_HEADER = `Four persons A, B, C, D were born in four different months viz. August, January, May and March of the same year.
@@ -979,6 +980,20 @@ for (const s of SAMPLES.filter((x) => !x.family)) {
     const line = pz.people.map((nm, i) => `${nm}${(pz.labels as string[])[e.sols[0].pos[i]][0]}${pz.cats[pz.dirCat as number].values[e.sols[0].val[pz.dirCat as number][i]][0]}`).join(' ')
     // A Guava/Cooking, B Orange/Painting, C Mango/Dancing, D Grapes/Cooking, E Apple/Dancing, F Litchi/Painting, G Banana/Cooking
     if (line !== 'AGC BOP CMD DGC EAD FLP GBC') fail(`fruits and activities: wrong arrangement ${line}`)
+  }
+}
+
+// two rows with the members of each row listed ("In Row 1, six persons A … sit facing south"), a missing "of" in "sits to the right O"
+{
+  const text = `Twelve persons are seated in two parallel rows with equal spacing. In Row 1, six persons A, B, C, D, E, and F sit facing south. In row 2, six persons K, L, M, N, O, and P sit directly opposite them, facing north. Each person in row 1 faces exactly one person in row 2. C faces the one who sits on the immediate left of O. 2 persons sit between C and E. P sits second to the left of the one who faces D. B faces N. N sits to the right O. L sits second to the right of the one who faces D. D sits on the immediate left of A. C is not adjacent to D. O sits on the immediate left of K. Neither O nor K sits at an extreme end.`
+  const r = parsePuzzle(text)
+  const e = r.puzzle ? enumerate(r.puzzle, 50) : null
+  if (!r.puzzle || r.unparsed.length || !e) fail(`two rows, members listed: ${r.errors.join('; ') || r.unparsed.join(' | ')}`)
+  else if (e.sols.length !== 1) fail(`two rows, members listed: expected one arrangement, got ${e.sols.length}`)
+  else {
+    const m = r.puzzle.rowLen as number
+    const row = (k: number) => r.puzzle!.people.map((nm, i) => ({ nm, p: e.sols[0].pos[i] })).filter((o) => Math.floor(o.p / m) === k).sort((a, b) => a.p - b.p).map((o) => o.nm).join('')
+    if (row(0) !== 'BFEDAC' || row(1) !== 'POKMLN') fail(`two rows, members listed: wrong arrangement ${row(0)} / ${row(1)}`)
   }
 }
 

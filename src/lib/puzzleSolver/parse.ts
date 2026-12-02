@@ -381,6 +381,7 @@ function norm(t: string, ments?: Term[], axis?: Axis, mirror?: boolean): string 
   s = s.replace(/\b(higher|lower|taller|shorter)\s+(?:floor|seat|position)\s+than\b/g, '$1 than')
   s = s.replace(/\b(?:on|to|at) the immediately (left|right) of\b/g, 'immediately $1 of')
   s = s.replace(/\bimmediately (?:on|to|at) the (left|right) of\b/g, 'immediately $1 of')
+  s = s.replace(/\b(?:on|to|at) the (left|right) (?=@\d)/g, '$1 of ') // "sits to the right O": the "of" was left out
   s = s.replace(/\b(?:on|to|at) the (left|right) of\b/g, '$1 of')
   s = s.replace(/\b(?:exactly )?opposite(?: to)?\b/g, 'opposite')
   s = s.replace(/[^a-z0-9@#' ]+/g, ' ')
