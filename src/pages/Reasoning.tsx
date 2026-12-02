@@ -38,6 +38,13 @@ export const REASONING_GAMES = [
     icon: '±7',
   },
   {
+    id: 'digit-positions',
+    title: 'Digit Positions',
+    description: 'Arrange the digits of a number in ascending or descending order, then form the smallest or largest number from the digits at chosen places — or count the digits that stay put. Quick-solve tips included.',
+    to: '/reasoning/digit-positions',
+    icon: '1st',
+  },
+  {
     id: 'family-tree',
     title: 'Family Tree',
     description: 'A family of seven in two generations — "N is the brother-in-law of A, who has only one daughter…". Work out how people are related; open the Puzzle Solver to see the tree, then come back. Easy, medium and hard.',

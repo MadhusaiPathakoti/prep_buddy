@@ -32,6 +32,7 @@
     "verify:letter-pairs": "tsx scripts/verify-letter-pairs.ts",
     "verify:number-arrangement": "tsx scripts/verify-number-arrangement.ts",
     "verify:digit-operations": "tsx scripts/verify-digit-operations.ts",
+    "verify:digit-positions": "tsx scripts/verify-digit-positions.ts",
     "verify:puzzle":"tsx scripts/verify-puzzle-solver.ts",
     "verify:family": "tsx scripts/verify-family-tree.ts",
     "verify:family-game": "tsx scripts/verify-family-game.ts",

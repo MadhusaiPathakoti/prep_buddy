@@ -44,6 +44,7 @@ const AlphaNumSeries = lazy(() => import('./pages/games/AlphaNumSeries'))
 const LetterPairs = lazy(() => import('./pages/games/LetterPairs'))
 const NumberArrangement = lazy(() => import('./pages/games/NumberArrangement'))
 const DigitOperations = lazy(() => import('./pages/games/DigitOperations'))
+const DigitPositions = lazy(() => import('./pages/games/DigitPositions'))
 const FamilyTree = lazy(() => import('./pages/games/FamilyTree'))
 const StatementConclusions = lazy(() => import('./pages/games/StatementConclusions'))
 const NumberLetterSeries = lazy(() => import('./pages/games/NumberLetterSeries'))
@@ -184,6 +185,7 @@ export default function App() {
           <Route path="/reasoning/letter-pairs" element={<LetterPairs />} />
           <Route path="/reasoning/number-arrangement" element={<NumberArrangement />} />
           <Route path="/reasoning/digit-operations" element={<DigitOperations />} />
+          <Route path="/reasoning/digit-positions" element={<DigitPositions />} />
           <Route path="/reasoning/family-tree" element={<FamilyTree />} />
           <Route path="/reasoning/statement-conclusions" element={<StatementConclusions />} />
           <Route path="/reasoning/number-letter-series" element={<NumberLetterSeries />} />
