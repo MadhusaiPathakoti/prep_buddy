@@ -43,6 +43,7 @@
     "verify:ranking-explain": "tsx scripts/verify-ranking-explain.ts",
     "verify:io-explain": "tsx scripts/verify-input-output-explain.ts",
     "verify:syllogism": "tsx scripts/verify-syllogism-solver.ts",
+    "verify:syllogism-guide": "tsx scripts/verify-syllogism-guide.ts",
     "preview": "vite preview",
     "verify:qbank-delete": "tsx scripts/verify-qb-delete.ts"
   },

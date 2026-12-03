@@ -1,4 +1,5 @@
 import ReasoningSetup from '../../components/ReasoningSetup'
+import SyllogismGuide from '../../components/SyllogismGuide'
 import { generateSyllogismQuestions, syllogismQuestionText, type SyllogismDifficulty, type SyllogismFormat } from '../../lib/syllogism'
 
 export default function Syllogism() {
@@ -16,6 +17,7 @@ export default function Syllogism() {
           review afterward, with the chain of statements or a counter-diagram.
         </p>
       }
+      tips={<SyllogismGuide />}
       groups={[
         {
           key: 'difficulty',
