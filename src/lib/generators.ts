@@ -1,5 +1,6 @@
 import type { DirectionMapSpec } from './directionMap'
 import type { IOExplain } from './ioExplain'
+import type { WordExplain } from './wordExplain'
 import type { RankingExplain } from './rankingExplain'
 import type { StatementExplain } from './statementExplain'
 import type { BankEntry, Difficulty, Question, WordEntry } from './types'
@@ -282,6 +283,8 @@ export interface MCQQuestion {
   rankExplain?: RankingExplain
   /** Input–Output: the data for the step-by-step explanation (finding the rule, applying it) shown in the final review. Optional. */
   ioExplain?: IOExplain
+  /** Word Rearrangement: the data for the step-by-step explanation (rearranging the word, answering) shown in the final review. Optional. */
+  wordExplain?: WordExplain
 }
 
 /** MCQ questions: pick an entry from a bank (vocabulary, idioms, ...) at the chosen difficulty (or 'mixed' for all difficulties), with 3 wrong meanings as distractors. */

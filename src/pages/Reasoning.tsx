@@ -24,6 +24,13 @@ export const REASONING_GAMES = [
     icon: 'A·C',
   },
   {
+    id: 'word-rearrangement',
+    title: 'Word Rearrangement',
+    description: 'Swap the letters of a word end to end, in pairs or in halves, sort or rotate them — then count the consonants or vowels beside each other, find a letter, or count the letters that stayed put. Step-by-step explanations.',
+    to: '/reasoning/word-rearrangement',
+    icon: 'ABC',
+  },
+  {
     id: 'number-arrangement',
     title: 'Number Arrangement',
     description: 'Five three-digit numbers: the third lowest, the one beside it, digit tests, "if 3 is added to each…", swapped digits — with quick-solve tips.',

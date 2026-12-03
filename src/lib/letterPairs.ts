@@ -46,7 +46,7 @@ RESPONSIBLE SIGNIFICANT SUBSCRIPTION TELEVISION TRANSACTION TRANSFERRED UNIVERSI
   .split(/\s+/)
   .filter((w) => /^[A-Z]{5,12}$/.test(w))
 
-const BANK = [...new Set(WORD_BANK)]
+export const BANK = [...new Set(WORD_BANK)]
 
 const LENGTHS: Record<Level, [number, number]> = { easy: [5, 6], medium: [7, 8], hard: [9, 11] }
 

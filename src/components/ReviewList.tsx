@@ -3,9 +3,11 @@ import type { StatementExplain } from '../lib/statementExplain'
 import DirectionMap from './DirectionMap'
 import type { RankingExplain } from '../lib/rankingExplain'
 import type { IOExplain } from '../lib/ioExplain'
+import type { WordExplain } from '../lib/wordExplain'
 import InputOutputExplainer from './InputOutputExplainer'
 import RankingExplainer from './RankingExplainer'
 import StatementExplainer from './StatementExplainer'
+import WordExplainer from './WordExplainer'
 
 export interface ReviewItem {
   id: string
@@ -28,6 +30,8 @@ export interface ReviewItem {
   rankExplain?: RankingExplain
   /** A step-by-step explanation of an input–output puzzle, shown under the entry. */
   ioExplain?: IOExplain
+  /** A step-by-step explanation of a word-rearrangement question, shown under the entry. */
+  wordExplain?: WordExplain
 }
 
 export default function ReviewList({ items }: { items: ReviewItem[] }) {
@@ -39,18 +43,18 @@ export default function ReviewList({ items }: { items: ReviewItem[] }) {
         className={[
           'mt-2 divide-y divide-slate-100 dark:divide-slate-700 overflow-y-auto rounded-2xl bg-slate-50 dark:bg-slate-800',
           // Entries with a worked explanation need more room than a one-line "prompt = answer".
-          items.some((i) => i.map || i.explain || i.rankExplain || i.ioExplain) ? 'max-h-[34rem]' : items.some((i) => i.note) ? 'max-h-96' : 'max-h-56',
+          items.some((i) => i.map || i.explain || i.rankExplain || i.ioExplain || i.wordExplain) ? 'max-h-[34rem]' : items.some((i) => i.note) ? 'max-h-96' : 'max-h-56',
         ].join(' ')}
       >
         {items.map((item) => (
           <div key={item.id} className="px-4 py-2.5">
-          <div className={['flex justify-between gap-3', item.map || item.explain || item.rankExplain || item.ioExplain ? 'items-start' : 'items-center'].join(' ')}>
+          <div className={['flex justify-between gap-3', item.map || item.explain || item.rankExplain || item.ioExplain || item.wordExplain ? 'items-start' : 'items-center'].join(' ')}>
             <div className="min-w-0">
               {item.context && <p className="mb-1 text-xs italic text-slate-500 dark:text-slate-400">{item.context}</p>}
               <span className={['text-sm font-semibold text-slate-800 dark:text-slate-200', item.explain ? 'block whitespace-pre-line' : ''].join(' ')}>
                 {item.prompt}{item.explain ? '\n\nCorrect answer: ' : (item.joiner ?? ' = ')}{item.displayAnswer}
               </span>
-              {!item.map && !item.explain && !item.rankExplain && !item.ioExplain && item.note && <p className="mt-0.5 whitespace-pre-line text-xs text-slate-500 dark:text-slate-400">{item.note}</p>}
+              {!item.map && !item.explain && !item.rankExplain && !item.ioExplain && !item.wordExplain && item.note && <p className="mt-0.5 whitespace-pre-line text-xs text-slate-500 dark:text-slate-400">{item.note}</p>}
             </div>
             <span
               className={[
@@ -62,12 +66,13 @@ export default function ReviewList({ items }: { items: ReviewItem[] }) {
             </span>
           </div>
           {/* a map is drawn the full width of the list, with the working under it */}
-          {(item.map || item.explain || item.rankExplain || item.ioExplain) && (
+          {(item.map || item.explain || item.rankExplain || item.ioExplain || item.wordExplain) && (
             <>
               {item.map && <DirectionMap spec={item.map} />}
               {item.explain && <StatementExplainer spec={item.explain} />}
               {item.rankExplain && <RankingExplainer spec={item.rankExplain} />}
               {item.ioExplain && <InputOutputExplainer spec={item.ioExplain} />}
+              {item.wordExplain && <WordExplainer spec={item.wordExplain} />}
               {item.note && <p className="mt-2 whitespace-pre-line text-xs text-slate-500 dark:text-slate-400">{item.note}</p>}
             </>
           )}
