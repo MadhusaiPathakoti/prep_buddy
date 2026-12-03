@@ -546,6 +546,8 @@ export class Ctx {
         return a.neg
           ? `there are not exactly ${a.k} ${this.units} between ${L(a.x)} and ${L(a.y)}`
           : `exactly ${a.k} ${a.k === 1 ? this.noun : this.nouns} between ${L(a.x)} and ${L(a.y)}${this.circular ? ' (on one side or the other)' : ''}`
+      case 'gapdir':
+        return `exactly 2 people between ${L(a.x)} and ${L(a.y)}, and those two face ${a.same ? 'the same direction' : 'opposite directions'}`
       case 'btw':
         return `${L(a.x)} is${not} between ${L(a.y)} and ${L(a.z)}`
       case 'vsame':
@@ -782,6 +784,16 @@ export function atomTest(a: Atom, n = 0, circ = false, cols = 1, m = 0, sq = 0, 
         if (circ) return [...Array(hi - a.k + 1).keys()].some((q) => md(x - y) === a.k + q + 1 || md(x - y) === n - (a.k + q) - 1)
         const between = Math.abs(idx(x) - idx(y)) - 1
         return grp(x) === grp(y) && between >= a.k && between <= hi
+      }
+      break
+    case 'gapdir':
+      // the place of the two: exactly two seats between; whether they face opposite ways is the engine's own rule
+      f = (v) => {
+        const x = (gx as (v: number[]) => number)(v)
+        const y = (gy as (v: number[]) => number)(v)
+        if (x < 0 || y < 0) return false
+        if (circ) return md(x - y) === 3 || md(y - x) === 3
+        return grp(x) === grp(y) && Math.abs(idx(x) - idx(y)) === 3
       }
       break
     case 'btw':

@@ -777,6 +777,12 @@ function interpretClauseRaw(s: string, ments: Term[], lex: Lexicon): Atom[] | nu
       if (!isVar(x) || !isVar(y)) return null
       return [{ t: 'sdir', x, y, neg: (m[3] !== 'same') !== !!neg ? true : undefined }]
     }
+    // "Two persons facing opposite directions are sitting between T and Q"
+    m = s.match(new RegExp(`^(\\d+)\\s+(?:persons?|people)\\s+facing\\s+(opposite|different|same)\\s+directions?\\s+(?:are\\s+)?(?:[a-z]+\\s+){0,2}?between\\s+${ENT}\\s+and\\s+${ENT}$`))
+    if (m && Number(m[1]) === 2 && lex.axis === 'row') return [{ t: 'gapdir', x: M(m[3]), y: M(m[4]), k: 2, same: m[2] === 'same' ? true : undefined, neg }]
+    // "The persons sitting at the corners are facing opposite directions": the two ends of the row
+    m = s.match(/^(?:the\s+)?(?:persons?|people)\s+(?:[a-z]+\s+){0,2}?(?:at|on)\s+(?:the\s+)?(?:corners?|ends?|extreme ends?)(?:\s+of\s+the\s+row)?\s+(?:are|is)\s+facing\s+(opposite|different|same)\s+directions?$/)
+    if (m && lex.axis === 'row' && lex.n >= 2) return [{ t: 'sdir', x: { k: 'f', f: 0 }, y: { k: 'f', f: lex.n - 1 }, neg: m[1] === 'same' ? neg : true }]
     // "Both C and E like same activities", "one who likes Guava and one who likes Banana like the same activities"
     m = s.match(new RegExp(`^(?:both\\s+)?${ENT}\\s+and\\s+${ENT}\\s+(?:[a-z]+\\s+){0,2}?(?:likes?|prefers?|chooses?|plays?|has|have)\\s+(?:the\\s+)?(same|different)\\s+[a-z]+$`))
     if (m) {
@@ -1128,7 +1134,7 @@ function positionSet(sIn: string, lex: Lexicon): number[] | 'bad' | null {
   } else {
     if (/\b(?:leftmost|left end|left most)\b/.test(s)) add(0)
     if (/\b(?:rightmost|right end|right most)\b/.test(s)) add(n - 1)
-    if (/\b(?:either end|both ends|one of the ends|extreme ends?|any end|one end|an end|the ends)\b/.test(s)) {
+    if (/\b(?:either end|both ends|one of the ends|extreme ends?|any end|one end|an end|the ends|the corners?|a corner|corners?)\b/.test(s)) {
       add(0)
       add(n - 1)
     }
@@ -1240,6 +1246,9 @@ function compoundClause(s: string, ments: Term[], lex: Lexicon): Atom[] | null {
 function parseClueText(sentence: string, lex: Lexicon): Atom[] | null {
   const { text, ments } = extract(sentence.replace(/[.]+$/, ''), lex)
   if (ments.length === 0) {
+    // "The persons sitting at the corners are facing opposite directions": the two ends of a row of people who face either way
+    const cornersFace = lex.dirCat !== undefined && lex.axis === 'row' ? norm(text, [], lex.axis, lex.mirror).match(/^(?:the\s+)?(?:persons?|people)\s+(?:[a-z]+\s+){0,2}?(?:at|on)\s+(?:the\s+)?(?:corners?|ends?|extreme ends?)(?:\s+of\s+the\s+row)?\s+(?:are|is)\s+facing\s+(opposite|different|same)\s+directions?$/) : null
+    if (cornersFace && lex.n >= 2) return [{ t: 'sdir', x: { k: 'f', f: 0 }, y: { k: 'f', f: lex.n - 1 }, neg: cornersFace[1] === 'same' ? undefined : true }]
     // "No bike is purchased on the day in the middle of the week": nobody has that day
     if (lex.daySlots || lex.floorSlots || lex.birth?.slotMode) {
       const s0 = norm(text, [], lex.axis, lex.mirror)
@@ -1448,8 +1457,8 @@ function orderFromList(values: string[]): OrderInfo | null {
 
 /** statements that only restate the setup ("Each person was born in one month only.") — nothing to solve, so nothing to warn about */
 const isFiller = (s: string): boolean =>
-  /^each corner\b/i.test(s) || /^the base year\b/i.test(s) || /\bon which no (?:one|person|candidate|friend)\b/i.test(s) || /^only one (?:person|friend|candidate|student)\b[^.]*\b(?:given|each|one) day\b/i.test(s) || /^(?:they|all of them|each of them)\b[^.]*\b\d+(?:st|nd|rd|th)\b[^.]*\b(?:each|every) month\b/i.test(s) || /^the week (?:is )?(?:start|begin)/i.test(s) || /^(?:all of them|everyone|everybody|each of them|they all)\s+(?:are\s+)?fac(?:e|es|ing)\b/i.test(s) || /^(?:one|two|three|four|only|exactly|no|any)\b[^.]*\b(?:dates?|days?)\b[^.]*\b(?:vacant|empty|free|unoccupied)\b/i.test(s) || /^(?:each|every)\s+(?:day|date)\b[^.]*\bonly one\b/i.test(s) || /^the distance between\b/i.test(s) || /^the (?:persons?|people),? who (?:sit|sits|are sitting) at the (?:side|corner)s?\b/i.test(s) || /^\w+\s+(?:people|persons)\s+(?:are\s+)?sitting\s+at\s+the\s+corners\b/i.test(s) || /^no seat is\b/i.test(s) || /^(?:the\s+)?(?:people|persons)\s+(?:sitting|seated)\s+(?:at|on)\s+the\s+corners\b/i.test(s) ||
-  /^some of them (?:are )?facing\b/i.test(s) || /^some clues\b/i.test(s) || /^(?:\w+)\s+(?:persons?|people)\s+(?:are\s+)?facing\s+(?:north|south)\b[^.]*\b(?:remaining|rest|others?)\b[^.]*\bfacing\s+(?:north|south)/i.test(s) || /^each of them (?:likes?|has|have|owns?|plays?|drinks?|eats?|prefers?)\s+(?:one|a|an)\s+[a-z]+\s*\.?$/i.test(s) ||
+  /^each corner\b/i.test(s) || /^the base year\b/i.test(s) || /\bon which no (?:one|person|candidate|friend)\b/i.test(s) || /^only one (?:person|friend|candidate|student)\b[^.]*\b(?:given|each|one) day\b/i.test(s) || /^(?:they|all of them|each of them)\b[^.]*\b\d+(?:st|nd|rd|th)\b[^.]*\b(?:each|every) month\b/i.test(s) || /^the week (?:is )?(?:start|begin)/i.test(s) || /^(?:all of them|everyone|everybody|each of them|they all)\s+(?:are\s+)?fac(?:e|es|ing)\b/i.test(s) || /^(?:one|two|three|four|only|exactly|no|any)\b[^.]*\b(?:dates?|days?)\b[^.]*\b(?:vacant|empty|free|unoccupied)\b/i.test(s) || /^(?:each|every)\s+(?:day|date)\b[^.]*\bonly one\b/i.test(s) || /^the distance between\b/i.test(s) || /^the (?:persons?|people),? who (?:sit|sits|are sitting) at the (?:side|corner)s?\b/i.test(s) || /^(?![^.]*\bfacing\s+(?:opposite|different|same)\b)\w+\s+(?:people|persons)\s+(?:are\s+)?sitting\s+at\s+the\s+corners\b/i.test(s) || /^no seat is\b/i.test(s) || (/^(?:the\s+)?(?:people|persons)\s+(?:sitting|seated)\s+(?:at|on)\s+the\s+corners\b/i.test(s) && !/\bfacing\s+(?:opposite|different|same)\b/i.test(s)) ||
+  /^some (?:of them |persons |people )?(?:are )?facing\b/i.test(s) || /^some clues\b/i.test(s) || /^(?:\w+)\s+(?:persons?|people)\s+(?:are\s+)?facing\s+(?:north|south)\b[^.]*\b(?:remaining|rest|others?)\b[^.]*\bfacing\s+(?:north|south)/i.test(s) || /^each of them (?:likes?|has|have|owns?|plays?|drinks?|eats?|prefers?)\s+(?:one|a|an)\s+[a-z]+\s*\.?$/i.test(s) ||
   /^(?:not more than|at most|only) one (?:person|box|friend|student)\b[^.]*\bsame\b/i.test(s) || /^(?:each|every)\s+(?:person|one|of them|friend|student)\b[^.]*\b(?:only|exactly one)\b/i.test(s) || /^no\s+two\b/i.test(s) || /\bwith respect to\b[^.]*\bfacing\b/i.test(s) || /^\(?\s*left and right\b/i.test(s) || /^\(?\s*(?:the\s+)?(?:bottommost|lowermost|lowest|ground|topmost|position 1)\b[^.]*\b(?:numbered|is the bottom)\b/i.test(s)
 
 /** sentences that only describe how the building is laid out ("Flat A is to the west of Flat B", "All the flats are of same size") */

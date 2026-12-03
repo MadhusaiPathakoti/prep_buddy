@@ -475,6 +475,68 @@ export class Engine {
     }
   }
 
+  /** "Two persons facing opposite directions are sitting between T and Q": the two seats between them hold people with different (or the same) directions. */
+  private gapDirRule(): void {
+    const c = this.ctx
+    if (c.dirK < 0 || c.circular) return
+    for (const clue of c.p.clues) {
+      if (!this.active.has(clue.id)) continue
+      for (const a of clue.atoms) {
+        if (a.t !== 'gapdir' || a.x.k === 'r' || a.y.k === 'r') continue
+        const [ax, ix] = [c.termCat(a.x), c.termIdx(a.x)]
+        const [ay, iy] = [c.termCat(a.y), c.termIdx(a.y)]
+        const px = this.grid.row(ax, ix, 1)
+        const py = this.grid.row(ay, iy, 1)
+        const dirs = (q: number) => this.grid.row(1, q, c.dirK)
+        let keepX = 0
+        let keepY = 0
+        for (const p of bits(px))
+          for (const q of bits(py)) {
+            if (Math.abs(p - q) !== 3) continue
+            const m1 = Math.min(p, q) + 1
+            const m2 = m1 + 1
+            const d1 = dirs(m1)
+            const d2 = dirs(m2)
+            let ok = false
+            for (let u = 0; u < 2 && !ok; u++) for (let v = 0; v < 2; v++) if (d1 & (1 << u) && d2 & (1 << v) && (u === v) === !!a.same) ok = true
+            if (ok) {
+              keepX |= 1 << p
+              keepY |= 1 << q
+            }
+          }
+        const why = (who: string) => ({ kind: 'trans' as const, text: this.quiet ? '' : `${who} there would leave the two people between them facing ${a.same ? 'the same' : 'opposite'} directions impossible (${c.describeAtom(a)})`, clue: clue.id })
+        if (px & ~keepX) {
+          this.newGroup()
+          for (const p of bits(px & ~keepX)) this.clear(ax, ix, 1, p, why(`${c.termLabel(a.x)} in ${c.posLab(p)}`))
+          if (this.contra) return
+        }
+        if (py & ~keepY) {
+          this.newGroup()
+          for (const q of bits(py & ~keepY)) this.clear(ay, iy, 1, q, why(`${c.termLabel(a.y)} in ${c.posLab(q)}`))
+          if (this.contra) return
+        }
+        // both places known: the directions of the two between must differ (or match)
+        if (pop(keepX) === 1 && pop(keepY) === 1) {
+          const p = ctz(keepX)
+          const q = ctz(keepY)
+          const m1 = Math.min(p, q) + 1
+          const d1 = dirs(m1)
+          const d2 = dirs(m1 + 1)
+          const need = (from: number, to: number) => {
+            if (pop(from) !== 1) return
+            const want = a.same ? ctz(from) : 1 - ctz(from)
+            if (to & ~(1 << want)) {
+              this.newGroup()
+              for (const j of bits(to & ~(1 << want))) this.clear(1, to === d2 ? m1 + 1 : m1, c.dirK, j, why(`the two between ${c.termLabel(a.x)} and ${c.termLabel(a.y)}`))
+            }
+          }
+          need(d1, d2)
+          need(d2, d1)
+        }
+      }
+    }
+  }
+
   /** Limits on how many people have one value of the many-valued category ("not more than four are facing inside the centre", "only two like painting", "cooking is liked by the most"). */
   private countRules(): void {
     const c = this.ctx
@@ -674,6 +736,8 @@ export class Engine {
       if (this.contra) return false
       this.countRules()
       if (this.contra) return false
+      this.gapDirRule()
+      if (this.contra) return false
     } while (this.changed && ++guard < 1000)
     return !this.contra
   }
@@ -732,7 +796,13 @@ export function failedClues(puzzle: Puzzle, sol: Solution): number[] {
   for (const clue of puzzle.clues) {
     let ok = true
     for (const atom of clue.atoms) {
-      if (atom.t === 'link') {
+      if (atom.t === 'gapdir') {
+        const dirOfPos = (q: number) => sol.val[puzzle.dirCat as number][sol.pos.indexOf(q)]
+        const p = posOf(atom.x as VarTerm)
+        const q = posOf(atom.y as VarTerm)
+        const lo = Math.min(p, q)
+        if (Math.abs(p - q) !== 3 || (dirOfPos(lo + 1) === dirOfPos(lo + 2)) !== !!atom.same) ok = false
+      } else if (atom.t === 'link') {
         // a direction is shared by many people: "L faces south" means L's own direction is south
         const dirVal = (t: VarTerm) => (puzzle.dirCat !== undefined && t.k === 'v' && t.c === puzzle.dirCat ? t.i : -1)
         const same =

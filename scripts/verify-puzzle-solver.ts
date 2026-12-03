@@ -1011,6 +1011,23 @@ for (const s of SAMPLES.filter((x) => !x.family)) {
   }
 }
 
+// a row where some face north and some south: "two persons facing opposite directions between T and Q", "the persons at the corners face opposite directions", "neither R nor W at the corner"
+{
+  const sample = SAMPLES.find((x) => x.id === 'row-mixed-directions')
+  const r = sample ? parsePuzzle(sample.text) : null
+  const e = r?.puzzle ? enumerate(r.puzzle, 50) : null
+  if (!r?.puzzle || r.unparsed.length || !e) fail('row, mixed directions: not understood')
+  else {
+    const pz = r.puzzle
+    const seats = (i: number) => pz.people.map((nm, k) => ({ nm, p: e.sols[i].pos[k] })).sort((a, b) => a.p - b.p).map((o) => o.nm).join('')
+    if (e.sols.length !== 2 || seats(0) !== 'PWVQRSTU' || seats(1) !== 'PWVQRSTU') fail(`row, mixed directions: expected two arrangements with the places PWVQRSTU, got ${e.sols.length} (${e.sols.map((_, i) => seats(i)).join(', ')})`)
+    // only Q's direction is left open; everyone else faces the same way in both
+    const dirs = e.sols.map((s0) => pz.people.map((_, k) => s0.val[pz.dirCat as number][k]))
+    const open = pz.people.filter((_, k) => dirs[0][k] !== dirs[1][k])
+    if (open.join('') !== 'Q') fail(`row, mixed directions: only Q should be open, got ${open.join('')}`)
+  }
+}
+
 // mistakes in the input are reported, not guessed at
 for (const [label, text, needle] of [
   ['no people', 'Hello there. A lives above B.', 'list of people'],

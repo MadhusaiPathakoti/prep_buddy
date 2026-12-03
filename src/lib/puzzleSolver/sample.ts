@@ -489,4 +489,10 @@ R stands third to the left of S, who faces X.`,
 Only two people like painting. Cooking is liked by the maximum number of persons. E likes Apple.
 Both C and E like same activities. The one who likes Mango like dancing. One who likes Orange and one who likes Litchi like the same activities but do not like cooking. E likes dancing. One who likes grapes likes cooking. F likes Litchi. One who likes Guava and one who likes Banana like the same activities. G likes banana and C like dancing. D likes grapes. One who likes grapes and B does not like the same activities.`,
   },
+  {
+    id: 'row-mixed-directions',
+    title: 'A row, some face north / some south',
+    multi: true,
+    text: `Eight persons are sitting in a linear row. Some are facing north while some are facing south. R is a neighbour of Q. U is sitting to the immediate right of T. S is sitting second to the right of U. R and W are facing opposite directions. T is a neighbour of S. P is sitting second to the left of V. Two persons facing opposite directions are sitting between T and Q. Neither R nor W is sitting at the corner. U is facing south. The persons sitting at the corners are facing opposite directions. R is sitting third to the left of W.`,
+  },
 ]

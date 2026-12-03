@@ -49,6 +49,8 @@ export type Atom =
   | { t: 'vsame'; x: Term; y: Term; z: Term; w: Term; neg?: boolean }
   // x and y face the same direction (north / south)
   | { t: 'sdir'; x: VarTerm; y: VarTerm; neg?: boolean }
+  // exactly two people sit between x and y, and those two face opposite directions (or, with `same`, the same direction): "Two persons facing opposite directions are sitting between T and Q"
+  | { t: 'gapdir'; x: Term; y: Term; k: 2; same?: boolean; neg?: boolean }
 
 export type GridRel = 'gt' | 'lt' | 'eq' | 'ne'
 
