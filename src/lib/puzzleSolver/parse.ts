@@ -220,6 +220,8 @@ interface Lexicon {
   valueRe: RegExp | null
   valueIndex: Map<string, { c: number; i: number }>
   personRe: RegExp
+  /** round table: everyone faces the centre ('in') or away from it ('out'), which decides what clockwise means */
+  facing?: 'in' | 'out'
   /** axis 'order' with named positions ("July"): the names, matched like values but standing for a fixed position */
   labels?: string[]
   posRe: RegExp | null
@@ -285,6 +287,27 @@ function buildLexicon(people: string[], cats: Category[], axis: Axis, topDown: b
       for (const f of forms) {
         if (f.length < 4 || valueIndex.has(f)) continue
         valueIndex.set(f, { c, i })
+        all.push(f)
+      }
+    }),
+  )
+  // the list says "VicePresident" but a clue says "the Vice-President" / "Vice President": the same value in another spelling
+  cats.forEach((cat, c) =>
+    cat.values.forEach((v, i) => {
+      const parts = v.match(/[A-Z][a-z]+|[a-z]+|\d+/g)
+      const joined = v.replace(/[\s-]+/g, '')
+      const variants = new Set<string>()
+      if (/^[A-Z][a-z]+(?:[A-Z][a-z]+)+$/.test(v) && parts && parts.length === 2) {
+        variants.add(parts.join('-'))
+        variants.add(parts.join(' '))
+      } else if (/^[A-Za-z]+[\s-][A-Za-z]+$/.test(v)) {
+        variants.add(v.replace(/[\s-]+/, '-'))
+        variants.add(v.replace(/[\s-]+/, ' '))
+        variants.add(joined)
+      }
+      for (const f of variants) {
+        if (valueIndex.has(f.toLowerCase())) continue
+        valueIndex.set(f.toLowerCase(), { c, i })
         all.push(f)
       }
     }),
@@ -381,6 +404,7 @@ function norm(t: string, ments?: Term[], axis?: Axis, mirror?: boolean): string 
   s = s.replace(/\b(?:immediate(?:ly)?|directly|just) (?:before or after|after or before)\b/g, 'adjacent to') // "born immediately before or after X" = right next to X
   s = s.replace(/\b(?:does not|doesn't|do not|don't|is not|isn't|are not|aren't|cannot|can't|never|was not|wasn't)\b/g, ' not ')
   s = s.replace(/\bimmediate(?:ly)?\b/g, 'immediately').replace(/\b(?:directly|just)\b/g, 'immediately')
+  s = s.replace(/(?<!\bnot\s+)\b(?:holds?|holding)\s+the\s+(?:designation|post|profession|rank|role|job)\s+of\b/g, 'is') // "neither P nor W holds the designation of HR or Manager"
   s = s.replace(/\b(higher|lower|taller|shorter)\s+(?:floor|seat|position)\s+than\b/g, '$1 than')
   s = s.replace(/\b(?:on|to|at) the immediately (left|right) of\b/g, 'immediately $1 of')
   s = s.replace(/\bimmediately (?:on|to|at) the (left|right) of\b/g, 'immediately $1 of')
@@ -670,6 +694,15 @@ function interpretClauseRaw(s: string, ments: Term[], lex: Lexicon): Atom[] | nu
   // "The number of persons between x and y is (not) the same as the number of persons between z and w"
   let m = s.match(new RegExp(`(?:number of|as many) (?:[a-z]+\\s+){1,3}?between\\s+${ENT}\\s+and\\s+${ENT}\\s+(?:(?:is|are)\\s+)?(not\\s+)?(?:the\\s+)?same as\\s+(?:(?:the\\s+)?number of (?:[a-z]+\\s+){1,3}?)?between\\s+${ENT}\\s+and\\s+${ENT}`))
   if (m) return [{ t: 'same', x: M(m[1]), y: M(m[2]), z: M(m[4]), w: M(m[5]), neg: m[3] ? true : undefined }]
+
+  // "... when counted clockwise from x" on a round table: clockwise is each person's left when everyone faces the centre (right when facing away)
+  if (lex.axis === 'circle' && lex.facing) {
+    s = s.replace(/\bcounted\s+(?:in\s+)?(?:the\s+)?(clockwise|(?:anti|counter)\s*clockwise)(?:\s+direction)?\s+from\s+(?:the\s+)?(@\d+)/, (_m, way: string, ent: string) => {
+      const clockwise = !/anti|counter/.test(way)
+      const left = clockwise === (lex.facing === 'in')
+      return `counted from the ${left ? 'left' : 'right'} of ${ent}`
+    })
+  }
 
   // "Two people sit between x and y when counted from the left / right of x": a direction and a distance
   m = s.match(new RegExp(`((?:not\\s+)?(?:more|less|fewer)\\s+than\\s+|at\\s+(?:most|least)\\s+)?(?:(?:exactly|only)\\s+)?(\\d+|no)\\s+${COUNT_NOUN}\\s+(?:[a-z]+\\s+){0,3}?between\\s+${ENT}\\s+and\\s+${ENT}\\s+(?:when\\s+)?counted\\s+from\\s+(?:the\\s+)?(left|right)\\s+of\\s+${ENT}`))
@@ -1262,6 +1295,13 @@ function compoundClause(s: string, ments: Term[], lex: Lexicon): Atom[] | null {
  * The readings that cannot hold (a neighbour in the other row, a seat that does not exist) are false for every arrangement, so they drop out.
  */
 function parseClueText(sentence: string, lex: Lexicon): Atom[] | null {
+  // "The CEO is an immediate neighbour of both the Clerk and the President": the same statement about each of them
+  const bothTwo = sentence.match(/^(.+?\b(?:neighbou?rs?|next to|adjacent to)\s+(?:of\s+)?)(?:both\s+)?(.+?)\s+and\s+(.+?)(\.?)$/i)
+  if (bothTwo && !/\b(?:not|who|whose|which|that|between)\b|\band\b/i.test(bothTwo[1]) && !/\b(?:who|whose|which|that)\b/i.test(bothTwo[2] + ' ' + bothTwo[3]) && !/\b(?:each other|together)\b/i.test(sentence)) {
+    const a = parseClueText(`${bothTwo[1]}${bothTwo[2]}.`, lex)
+    const b = parseClueText(`${bothTwo[1]}${bothTwo[3]}.`, lex)
+    if (a && b) return [...a, ...b]
+  }
   const split = lex.splitAlt
   const hasNeighbour = lex.axis === 'tworow' && /\bthe\s+immediate\s+neighbou?rs?\s+of\b/i.test(sentence)
   if (!split && !hasNeighbour) return parseClueTextOne(sentence, lex)
@@ -1964,6 +2004,7 @@ function parsePuzzleFixed(raw: string): ParseResult {
 
   const lex = buildLexicon(people, slotCat !== undefined ? cats.slice(0, -1) : cats, axis, topDown, order?.labels, building ? { cols: building.cols, flats: building.flats } : undefined, rowLen)
   lex.dirCat = dirCat
+  lex.facing = circle && !mixedCircle ? facing : undefined
   lex.splitAlt = splitAlt.size ? splitAlt : undefined
   const baseYear = text.match(/\bbase year\b[^.]*?\b(\d{4})\b/i)
   const calValues = yearValues ?? (bday || unordered ? null : calendarValues(order))

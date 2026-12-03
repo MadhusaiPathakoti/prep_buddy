@@ -1050,6 +1050,25 @@ for (const s of SAMPLES.filter((x) => !x.family)) {
   }
 }
 
+// a round table of designations: "Vice-President" for VicePresident, "neighbour of both A and B", "holds the designation of", "counted clockwise from"
+{
+  const sample = SAMPLES.find((x) => x.id === 'table-designations')
+  const r = sample ? parsePuzzle(sample.text) : null
+  const e = r?.puzzle ? enumerate(r.puzzle, 50) : null
+  if (!r?.puzzle || r.unparsed.length || !e) fail(`round table, designations: ${r?.errors.join('; ') || r?.unparsed.join(' | ')}`)
+  else if (e.sols.length !== 1) fail(`round table, designations: expected one arrangement, got ${e.sols.length}`)
+  else {
+    const pz = r.puzzle
+    // seats clockwise-from-the-right: P0 S1 W2 U3 T4 R5 Q6 V7; P COO, Q Manager, R VicePresident, S President, T Director, U Clerk, V HR, W CEO
+    const byPos = pz.people.map((nm, i) => ({ nm, p: e.sols[0].pos[i] })).sort((a, b) => a.p - b.p)
+    const first = byPos.findIndex((o) => o.nm === 'P')
+    const order = byPos.map((_, k) => byPos[(first + k) % 8].nm).join('')
+    if (order !== 'PSWUTRQV') fail(`round table, designations: wrong seating ${order}`)
+    const des = (nm: string) => pz.cats[0].values[e.sols[0].val[0][pz.people.indexOf(nm)]]
+    if (des('W') !== 'CEO' || des('R') !== 'VicePresident' || des('V') !== 'HR') fail('round table, designations: wrong designations')
+  }
+}
+
 // mistakes in the input are reported, not guessed at
 for (const [label, text, needle] of [
   ['no people', 'Hello there. A lives above B.', 'list of people'],

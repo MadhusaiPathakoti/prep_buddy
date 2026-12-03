@@ -502,4 +502,19 @@ Both C and E like same activities. The one who likes Mango like dancing. One who
 No two persons working in the same city are seated in the same row. All eight friends work in different companies, namely Wipro, Infosys, Reliance, Jio, Tata, Birla, Orange, and Caps, though not necessarily in the same order.
 The persons working in Tata and Reliance sit together. S does not work in Delhi. The person sitting at the extreme right end of Row 1 works in Jio. The persons working in Delhi in both rows sit at the extreme ends of their respective rows. P sits second to the right of U. The person facing the immediate neighbour of U works in Reliance. The person facing U works in Delhi. The person working in Wipro faces the person working in Infosys. P works in Wipro. The person working in Kanpur in Row 2 sits second to the left of the person working in Mumbai. T and R sit together, and R faces the person working in Kanpur. The person facing the immediate neighbour of S works in Chandigarh. T sits second to the left of S. The person working in Chandigarh sits immediately to the left of V. Two persons sit between the persons working in Jio and Orange. The person working in Kanpur in Row 2 works in Caps.`,
   },
+  {
+    id: 'table-designations',
+    title: 'Round table, designations (clockwise count)',
+    text: `Eight persons, P, Q, R, S, T, U, V, and W, are sitting around a circular table, all facing
+the centre, but not necessarily in the same order. Each person holds a different
+designation, viz. CEO, Manager, Director, COO, HR, Clerk, President, and VicePresident, though not necessarily in the same order.
+The President sits third to the right of Q. Q is not the HR. R sits to the immediate
+right of the Director. P is not the Director. U is not an immediate neighbour of P. V
+is not an immediate neighbour of the CEO. P sits third to the right of the VicePresident. Only two persons sit between the Vice-President and W when counted
+clockwise from the Vice-President. The HR and the Manager are immediate
+neighbours of each other. Neither P nor W holds the designation of HR or
+Manager. The HR is not an immediate neighbour of the Vice-President. The CEO
+sits second to the left of T. T is not an immediate neighbour of W. The CEO is an
+immediate neighbour of both the Clerk and the President.`,
+  },
 ]
