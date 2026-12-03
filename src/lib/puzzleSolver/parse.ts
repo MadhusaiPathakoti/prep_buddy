@@ -436,6 +436,14 @@ function birthCells(sIn: string, lex: Lexicon): number[] | 'bad' | null {
     hit.forEach((r) => rows.add(r))
     s = s.replace(days[0], ' ')
   }
+  // "a month having even numbered total days": February and April (28 / 30 days), not July or August (31)
+  const mp = s.match(/\b(even|odd)\s*(?:-?numbered\s+)?(?:number\s+of\s+total\s+days|number\s+of\s+days|total\s+days)\b/)
+  if (mp) {
+    const hit = months.map((mo, r) => ((DAYS_IN[mo.toLowerCase()] % 2 === 0) === (mp[1] === 'even') ? r : -1)).filter((r) => r >= 0)
+    if (!hit.length) return 'bad'
+    hit.forEach((r) => rows.add(r))
+    s = s.replace(mp[0], ' ')
+  }
   // "an even-numbered date": the date numbers 16, 20, … (not the position in the list)
   const parity = s.match(/\b(odd|even)\s*(?:numbered\s+)?(?:dates?|days?)\b/)
   if (parity) {
@@ -544,8 +552,13 @@ function interpretBirth(s: string, ments: Term[], lex: Lexicon): Atom[] | null {
   const ids = s.match(/@\d+/g) ?? []
   const neg = /\bnot\b/.test(s) || undefined
   if (ids.length === 2) {
-    const row = /\bsame month\b/.test(s) ? 'eq' : /\bdifferent months?\b/.test(s) ? 'ne' : undefined
-    const col = /\bsame (?:date|day)\b/.test(s) ? 'eq' : /\bdifferent (?:dates?|days?)\b/.test(s) ? 'ne' : undefined
+    // "Birth months of A and D are same", "The birth dates of A and D are different"
+    const mWord = /\bmonths?\b/.test(s)
+    const dWord = /\b(?:dates?|days?)\b/.test(s)
+    const sameWord = /\b(?:are|is)\s+(?:the\s+)?same\b/.test(s)
+    const diffWord = /\b(?:are|is)\s+different\b/.test(s)
+    const row = /\bsame month\b/.test(s) || (mWord && !dWord && sameWord) ? 'eq' : /\bdifferent months?\b/.test(s) || (mWord && !dWord && diffWord) ? 'ne' : undefined
+    const col = /\bsame (?:date|day)\b/.test(s) || (dWord && !mWord && sameWord) ? 'eq' : /\bdifferent (?:dates?|days?)\b/.test(s) || (dWord && !mWord && diffWord) ? 'ne' : undefined
     if (row || col) {
       if (neg && row && col) return null
       return [{ t: 'grid', x: M(ids[0].slice(1)), y: M(ids[1].slice(1)), row, col, neg, ...onSlot(lex) }]
@@ -642,6 +655,10 @@ function interpretClauseRaw(s: string, ments: Term[], lex: Lexicon): Atom[] | nu
     if (g) return g
   }
   if (!grid) {
+
+  // "Birthdays of C and E are on consecutive turns": next to each other in the order
+  const consec = s.match(new RegExp(`${ENT}\\s+and\\s+${ENT}\\s+(?:are|is)\\s+(?:[a-z]+\\s+){0,3}?consecutive\\s+(?:turns?|dates?|days?|places?|positions?|birthdays?)`))
+  if (consec) return [{ t: 'adj', x: M(consec[1]), y: M(consec[2]), neg }]
 
   // "The number of persons between x and y is (not) the same as the number of persons between z and w"
   let m = s.match(new RegExp(`(?:number of|as many) (?:[a-z]+\\s+){1,3}?between\\s+${ENT}\\s+and\\s+${ENT}\\s+(?:(?:is|are)\\s+)?(not\\s+)?(?:the\\s+)?same as\\s+(?:(?:the\\s+)?number of (?:[a-z]+\\s+){1,3}?)?between\\s+${ENT}\\s+and\\s+${ENT}`))
@@ -1250,6 +1267,13 @@ function parseClueText(sentence: string, lex: Lexicon): Atom[] | null {
   const s = norm(rest, ments, lex.dirCat === undefined ? lex.axis : undefined, lex.mirror)
   if (s) {
     // "D was not born immediately before B, who was born in April": a second statement about the person just named
+    // "B is before G, whose birthday is on the 11th of …": a statement about G
+    const whose = s.match(/^(.+@(\d+))\s+whose\s+(?:birthday|birth\s*day|date of birth)\s+(.+)$/)
+    if (whose) {
+      const a1 = interpretClause(whose[1], ments, lex)
+      const a2 = interpretClause(`@${whose[2]} ${whose[3]}`, ments, lex)
+      if (a1 && a2) return [...atoms, ...a1, ...a2]
+    }
     const who = s.match(/^(.+@(\d+))\s+(?:who|which)\s+(.+)$/)
     if (who) {
       const a1 = compoundClause(who[1], ments, lex) ?? interpretClause(who[1], ments, lex)

@@ -997,6 +997,20 @@ for (const s of SAMPLES.filter((x) => !x.family)) {
   }
 }
 
+// birthdays on the 11th / 24th of four months (eight slots): months with an even number of total days, "consecutive turns", "birth months are same", "G, whose birthday is …"
+{
+  const text = `Eight persons A, B, C, D, E, F, G, and H each celebrate their birthday on either the 11th or the 24th of one of the following months in 2025: February, April, July and August. F's birthday is on an odd numbered date of a month having even numbered total days. Birthdays of C and E are on consecutive turns. C's birthday is on an even numbered date. B's birthday is before G, whose birthday is on 11th of the month having even number of total days. Birth months of A and D are same. Only three persons have their birthday between the birthdays of D and B.`
+  const r = parsePuzzle(text)
+  const e = r.puzzle ? enumerate(r.puzzle, 50) : null
+  if (!r.puzzle || r.unparsed.length || !e) fail(`birthdays 11th / 24th: ${r.errors.join('; ') || r.unparsed.join(' | ')}`)
+  else if (e.sols.length !== 1) fail(`birthdays 11th / 24th: expected one arrangement, got ${e.sols.length}`)
+  else {
+    const labels = r.puzzle.labels as string[]
+    const line = r.puzzle.people.map((nm, i) => `${nm}${labels[e.sols[0].pos[i]].slice(0, 3)}${labels[e.sols[0].pos[i]].slice(-2)}`).join(' ')
+    if (line !== 'AJul11 BFeb24 CAug24 DJul24 EAug11 FFeb11 GApr11 HApr24') fail(`birthdays 11th / 24th: wrong arrangement ${line}`)
+  }
+}
+
 // mistakes in the input are reported, not guessed at
 for (const [label, text, needle] of [
   ['no people', 'Hello there. A lives above B.', 'list of people'],
