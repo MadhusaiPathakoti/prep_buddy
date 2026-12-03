@@ -21,6 +21,8 @@ export type Fact =
   | { t: 'single'; x: number; married?: boolean }
   // x is married to the <rel> of y ("V, who is married to B's brother")
   | { t: 'marriedTo'; x: number; rel: string; y: number }
+  // x is the <rel> of the <via> of y ("K is the daughter of J's sister")
+  | { t: 'relVia'; x: number; rel: string; via: string; y: number }
 
 export interface FamilyClue {
   id: number
@@ -84,6 +86,9 @@ export function factHolds(w: World, f: Fact): boolean {
       const z = w.spouse[f.x]
       return z >= 0 && holds(w, f.rel, z, f.y) !== null
     }
+    case 'relVia':
+      for (let z = 0; z < w.n; z++) if (z !== f.x && holds(w, f.via, z, f.y) !== null && holds(w, f.rel, f.x, z) !== null) return true
+      return false
   }
 }
 
@@ -131,6 +136,11 @@ export function solveFamily(p: FamilyPuzzle, opts: Options = {}): FamilySearch {
   const clues = p.clues.filter((c) => !opts.skip?.has(c.id))
   const facts = clues.flatMap((c) => c.facts)
   const relFacts = facts.filter((f): f is Extract<Fact, { t: 'rel' }> => f.t === 'rel' && !f.neg)
+  // generation gap of every pair the clues tie together (a relation through a third person adds its two gaps)
+  const genPairs = [
+    ...relFacts.map((f) => ({ x: f.x, y: f.y, d: RELATIONS[f.rel].genDiff })),
+    ...facts.filter((f): f is Extract<Fact, { t: 'relVia' }> => f.t === 'relVia').map((f) => ({ x: f.x, y: f.y, d: RELATIONS[f.rel].genDiff + RELATIONS[f.via].genDiff })),
+  ]
   const forced: (Gender | null)[] = Array(n).fill(null)
   let impossible = false
   const force = (i: number, g: Gender) => {
@@ -143,6 +153,9 @@ export function solveFamily(p: FamilyPuzzle, opts: Options = {}): FamilySearch {
       const d = RELATIONS[f.rel]
       if (d.gender) force(f.x, d.gender)
       if (f.x === f.y) impossible = true
+    } else if (f.t === 'relVia') {
+      const d = RELATIONS[f.rel]
+      if (d.gender) force(f.x, d.gender)
     }
   }
   if (impossible) return { worlds: [], complete: true }
@@ -323,9 +336,9 @@ export function solveFamily(p: FamilyPuzzle, opts: Options = {}): FamilySearch {
         gen[i] = k
         if (banned.some((b) => b.x === i && b.g === k)) continue
         let ok = true
-        for (const f of relFacts) {
+        for (const f of genPairs) {
           if (f.x > i || f.y > i || (f.x !== i && f.y !== i)) continue
-          if (gen[f.x] - gen[f.y] !== RELATIONS[f.rel].genDiff) {
+          if (gen[f.x] - gen[f.y] !== f.d) {
             ok = false
             break
           }

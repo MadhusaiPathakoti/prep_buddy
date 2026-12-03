@@ -72,6 +72,8 @@ export function describeFact(f: Fact, nm: (i: number) => string): string {
       return `${nm(f.x)} is ${f.married ? 'married' : 'unmarried'}`
     case 'marriedTo':
       return `${nm(f.x)} is married to the ${f.rel} of ${nm(f.y)}`
+    case 'relVia':
+      return `${nm(f.x)} is the ${f.rel} of ${nm(f.y)}'s ${f.via}`
   }
 }
 
@@ -202,6 +204,8 @@ function parseSentence(s: string): Fact[] | null {
   if (m) return [{ t: 'opposite', x: P(m[1]), y: P(m[2]), same: m[3] === 'same' }]
 
   // "@a and @b are married / brothers / the children of @c"
+  m = s.match(/^(@\d+) and (@\d+) (?:are|were) (?:both )?(?:unmarried|single|not married)$/)
+  if (m) return [{ t: 'single', x: P(m[1]) }, { t: 'single', x: P(m[2]) }]
   m = s.match(/^(@\d+) and (@\d+) (?:are|were) (?:a\s+)?(?:married(?: couple)?|husband and wife|couple)$/)
   if (m) return [{ t: 'rel', rel: 'spouse', x: P(m[1]), y: P(m[2]) }]
   m = s.match(/^(@\d+) and (@\d+) (?:are|were) (?:the\s+)?(brothers|sisters|sibling|brother and sister|cousins)$/)
@@ -222,11 +226,11 @@ function parseSentence(s: string): Fact[] | null {
   }
 
   // "@a (, who …) is the REL of @b (, who …) (and the REL of @c)"
-  m = s.match(new RegExp(`^(@\\d+)(.*?)\\b(?:is|was|are|were)\\s+(?:the\\s+|a\\s+|an\\s+)?(only\\s+)?(${RELRE})\\s+of\\s+(@\\d+)(.*)$`))
+  m = s.match(new RegExp(`^(@\\d+)(.*?)\\b(?:is|was|are|were)\\s+(?:the\\s+|a\\s+|an\\s+)?(only\\s+)?(${RELRE})\\s+of\\s+(@\\d+)(?:'s\\s+(${RELRE}))?(.*)$`))
   if (m) {
     const x = P(m[1])
     const y = P(m[5])
-    const facts: Fact[] = relFacts(m[4], !!m[3], x, y)
+    const facts: Fact[] = relFacts(m[4], !!m[3], x, y, m[6])
     const mid = m[2].trim().replace(/^[,;]\s*/, '').replace(/[,;]\s*$/, '')
     if (mid) {
       const clause = mid.replace(/^(?:who|whose|which)\s+/, '')
@@ -234,7 +238,7 @@ function parseSentence(s: string): Fact[] | null {
       if (!f) return null
       facts.push(...f)
     }
-    const tail = tailFacts(x, y, m[6])
+    const tail = tailFacts(x, y, m[7])
     if (!tail) return null
     return [...facts, ...tail]
   }
@@ -263,7 +267,8 @@ function parseSentence(s: string): Fact[] | null {
 }
 
 /** "x is the <rel> of y" (and, for "the only <rel>", y has exactly one such person) */
-function relFacts(rel: string, only: boolean, x: number, y: number): Fact[] {
+function relFacts(rel: string, only: boolean, x: number, y: number, via?: string): Fact[] {
+  if (via) return [{ t: 'relVia', x, rel, via, y }] // "K is the daughter of J's sister"
   const f: Fact[] = [{ t: 'rel', rel, x, y }]
   if (only && (rel === 'son' || rel === 'daughter' || rel === 'brother' || rel === 'sister' || rel === 'child')) f.push({ t: 'count', x: y, what: rel as CountKind, n: 1 })
   return f
@@ -285,11 +290,11 @@ function tailFacts(subject: number, last: number, tailIn: string): Fact[] | null
       facts.push(...f)
       return facts
     }
-    m = rest.match(new RegExp(`^(?:and|but)\\s+(?:is\\s+|was\\s+)?(?:the\\s+|a\\s+|an\\s+)?(only\\s+)?(${RELRE})\\s+of\\s+(@\\d+)(.*)$`))
+    m = rest.match(new RegExp(`^(?:and|but)\\s+(?:is\\s+|was\\s+)?(?:the\\s+|a\\s+|an\\s+)?(only\\s+)?(${RELRE})\\s+of\\s+(@\\d+)(?:'s\\s+(${RELRE}))?(.*)$`))
     if (m) {
-      facts.push(...relFacts(m[2], !!m[1], subject, P(m[3])))
+      facts.push(...relFacts(m[2], !!m[1], subject, P(m[3]), m[4]))
       who = P(m[3])
-      rest = m[4].trim()
+      rest = m[5].trim()
       continue
     }
     m = rest.match(/^(?:and|but)\s+(.+)$/)
@@ -328,9 +333,9 @@ function clauseFacts(p: number, textIn: string): Fact[] | null {
       facts.push({ t: 'rel', rel: 'spouse', x: p, y: P(m[2]), neg: !!m[1] })
       continue
     }
-    if ((m = c.match(new RegExp(`^(?:is|was)\\s+(not\\s+)?(?:the\\s+|a\\s+|an\\s+)?(only\\s+)?(${RELRE})\\s+of\\s+(@\\d+)$`)))) {
+    if ((m = c.match(new RegExp(`^(?:is|was)\\s+(not\\s+)?(?:the\\s+|a\\s+|an\\s+)?(only\\s+)?(${RELRE})\\s+of\\s+(@\\d+)(?:'s\\s+(${RELRE}))?$`)))) {
       if (m[1]) facts.push({ t: 'rel', rel: m[3], x: p, y: P(m[4]), neg: true })
-      else facts.push(...relFacts(m[3], !!m[2], p, P(m[4])))
+      else facts.push(...relFacts(m[3], !!m[2], p, P(m[4]), m[5]))
       continue
     }
     if ((m = c.match(new RegExp(`^(?:has|have)\\s+(?:only\\s+|exactly\\s+)?(one|two|three|four|[1-4])\\s+${COUNT_WORDS}$`)))) {

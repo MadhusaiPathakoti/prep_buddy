@@ -69,6 +69,8 @@ const phr: [string, string][] = [
   ['A and B are of the opposite gender, and C is unmarried.', 'A and B are of opposite gender ; C is unmarried'],
   ['A and B are of the same gender.', 'A and B are of the same gender'],
   ['A is married.', 'A is married'],
+  ['A and B are unmarried.', 'A is unmarried ; B is unmarried'],
+  ["A is only daughter of B and is daughter of C's sister.", "A is the daughter of B ; B has exactly one daughter ; A is the daughter of C's sister"],
   ['A is the brother in law of B.', 'A is the brother-in-law of B'],
 ]
 for (const [s, want] of phr) {
@@ -108,6 +110,24 @@ check(!isFamilyPuzzle('Eight persons A, B, C, D, E, F, G, H live on eight floors
       check(w.gen.every((g) => g === 1 || (w.father[w.gen.indexOf(g)] !== undefined)), 'generation sanity')
       for (let i = 0; i < w.n; i++) check((w.father[i] >= 0) === (w.mother[i] >= 0), 'no single parents')
     }
+  }
+}
+
+// ── no header; "X's sister"; unmarried: K must be T's daughter (a tree where K has no parents would be wrong)
+{
+  const t = `L is mother of A and is sister-in-law of I. E is daughter-in-law of L. I is brother of T. Only two married couple are there in the family. N and K are unmarried. N is daughter of J. P is son of A. J and L are siblings. K is only daughter of T and is daughter of J's sister.`
+  const r = parseFamily(t)
+  const p = r.puzzle
+  if (!p || r.unparsed.length) fail(`relations puzzle not understood: ${r.errors.join('; ')} ${r.unparsed.join(' | ')}`)
+  else {
+    const found = solveFamily(p)
+    check(found.worlds.length === 2 && found.complete, `relations puzzle: expected two trees (J's sex is open), got ${found.worlds.length}`)
+    const I = (c: string) => p.names.indexOf(c)
+    for (const w of found.worlds) {
+      check(w.gender[I('K')] === 'F' && w.father[I('K')] === I('T') && w.mother[I('K')] === I('L'), 'relations puzzle: K is the daughter of T and L')
+      check(w.spouse[I('T')] === I('L') && w.spouse[I('A')] === I('E') && w.spouse[I('K')] === -1 && w.spouse[I('N')] === -1, 'relations puzzle: the two couples T=L and A=E; N and K unmarried')
+    }
+    check(new Set(found.worlds.map((w) => w.gender[I('J')])).size === 2, "relations puzzle: J's sex is the only open question")
   }
 }
 

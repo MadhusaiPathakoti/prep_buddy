@@ -60,6 +60,10 @@ function because(w: World, f: Fact): string {
       const z = w.spouse[f.x]
       return z >= 0 ? `${nm(f.x)} is married to ${nm(z)}` : `${nm(f.x)} has no husband / wife in the tree`
     }
+    case 'relVia': {
+      for (let z = 0; z < w.n; z++) if (z !== f.x && holds(w, f.via, z, f.y) !== null && holds(w, f.rel, f.x, z) !== null) return `${nm(z)} is the ${f.via} of ${nm(f.y)}, and ${nm(f.x)} is the ${f.rel} of ${nm(z)}`
+      return ''
+    }
     case 'marriedTo': {
       const z = w.spouse[f.x]
       return z >= 0 ? `${nm(f.x)} is married to ${nm(z)}, and ${holds(w, f.rel, z, f.y) ?? ''}` : ''
