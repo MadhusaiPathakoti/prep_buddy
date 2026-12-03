@@ -44,6 +44,7 @@ export default function LcmHcfSimplification() {
     return (
       <QuizRunner
         key={sessionKey}
+        replayWrong
         gameId="lcm-hcf-simplification"
         questions={questions}
         validate={validateInteger}

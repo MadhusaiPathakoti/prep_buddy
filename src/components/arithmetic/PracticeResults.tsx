@@ -30,6 +30,10 @@ interface PracticeResultsProps {
   result: RunnerResult
   onRestart: () => void
   onExit: () => void
+  /** True when these are the questions replayed from an earlier round (not a fresh set). */
+  isReplay?: boolean
+  /** Starts a round with only the questions that were answered wrongly or skipped. */
+  onReplayWrong?: () => void
 }
 
 const playLink = (id: string) => `/quant/bank/q/${id}`
@@ -43,7 +47,7 @@ const noticeClass: Record<Tone, string> = {
 const secondaryButton =
   'rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50 disabled:opacity-50 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-700'
 
-export default function PracticeResults({ title, set, questions, result, onRestart, onExit }: PracticeResultsProps) {
+export default function PracticeResults({ title, set, questions, result, onRestart, onExit, isReplay = false, onReplayWrong }: PracticeResultsProps) {
   const { user, loading } = useAuth()
   const needsVerification = !!user && user.usesPassword && !user.emailVerified
   const [showAuth, setShowAuth] = useState(false)
@@ -163,9 +167,9 @@ export default function PracticeResults({ title, set, questions, result, onResta
   return (
     <div className="mx-auto max-w-3xl px-4 py-8">
       <div className="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700 sm:p-8">
-        <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">Results · {title}</h2>
-        <p className="mt-1 text-sm capitalize text-slate-500 dark:text-slate-400">
-          {set.level} level · {questions.length} questions
+        <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">{isReplay ? 'Replay results' : 'Results'} · {title}</h2>
+        <p className={`mt-1 text-sm text-slate-500 dark:text-slate-400${isReplay ? '' : ' capitalize'}`}>
+          {isReplay ? `${questions.length} ${questions.length === 1 ? 'question' : 'questions'} you got wrong, replayed` : `${set.level} level · ${questions.length} questions`}
         </p>
         <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3">
           <Stat label="Correct" value={`${correct} / ${questions.length}`} accent="text-emerald-600 dark:text-emerald-400" />
@@ -175,7 +179,12 @@ export default function PracticeResults({ title, set, questions, result, onResta
           <Stat label="Skipped" value={String(skipped)} accent="text-amber-600 dark:text-amber-400" />
           <Stat label={`Right within ${TARGET_SECONDS}s`} value={`${fast} / ${questions.length}`} accent="text-slate-900 dark:text-slate-100" />
         </div>
-        <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+        {onReplayWrong && wrong + skipped > 0 && (
+          <button onClick={onReplayWrong} className="mt-6 w-full rounded-xl bg-amber-500 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-amber-400 active:scale-[0.99]">
+            ↻ Replay the {wrong + skipped === 1 ? 'wrong answer' : `${wrong + skipped} wrong answers`}
+          </button>
+        )}
+        <div className="mt-3 flex flex-col gap-3 sm:flex-row">
           <button onClick={onRestart} className="flex-1 rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]">
             Practise again
           </button>
@@ -236,7 +245,7 @@ export default function PracticeResults({ title, set, questions, result, onResta
           return (
             <li key={q.id} className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="rounded-md bg-slate-100 px-2 py-0.5 text-xs font-bold text-slate-600 dark:bg-slate-700 dark:text-slate-300">Q{i + 1}</span>
+                <span className="rounded-md bg-slate-100 px-2 py-0.5 text-xs font-bold text-slate-600 dark:bg-slate-700 dark:text-slate-300">Q{q.index + 1}</span>
                 <span
                   className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${
                     outcome === 'correct' ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300' : outcome === 'wrong' ? 'bg-rose-100 text-rose-700 dark:bg-rose-500/15 dark:text-rose-300' : 'bg-amber-100 text-amber-700 dark:bg-amber-500/15 dark:text-amber-300'

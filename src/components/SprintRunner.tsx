@@ -5,6 +5,8 @@ import { addSession } from '../lib/storage'
 import { validateInteger } from '../lib/validators'
 import Stat from './Stat'
 import ReviewList, { type ReviewItem } from './ReviewList'
+import QuizRunner from './QuizRunner'
+import { ReplayWrongButton } from './ReplayWrong'
 
 interface SprintRunnerProps {
   gameId: string
@@ -41,6 +43,9 @@ export default function SprintRunner({ gameId, durationSec, onExit, onRestart }:
   const [correct, setCorrect] = useState(0)
   const [wrong, setWrong] = useState(0)
   const [review, setReview] = useState<ReviewItem[]>([])
+  /** The questions that were answered wrongly, kept so they can be replayed once the sprint is over. */
+  const [missed, setMissed] = useState<Question[]>([])
+  const [replaying, setReplaying] = useState(false)
   const [startedAt] = useState(() => Date.now())
   const [remainingMs, setRemainingMs] = useState(durationSec * 1000)
   const [finished, setFinished] = useState(false)
@@ -104,6 +109,7 @@ export default function SprintRunner({ gameId, durationSec, onExit, onRestart }:
       const newLevel = Math.max(1, level - 1)
       setLevel(newLevel)
       setReview((items) => [...items, { id: question.id, prompt: question.prompt, displayAnswer: question.displayAnswer, skipped: false }])
+      setMissed((list) => [...list, question])
       setTimeout(() => next(newLevel), 800)
     }
   }
@@ -121,6 +127,11 @@ export default function SprintRunner({ gameId, durationSec, onExit, onRestart }:
     if (e.key !== 'Enter' || feedback !== 'idle' || input.trim() === '') return
     e.preventDefault()
     settle(validateInteger(input, question.answer) === 'correct')
+  }
+
+  // The sprint is over: the wrong answers are replayed as a plain round (no clock, not counted in the stats or the best score).
+  if (finished && replaying) {
+    return <QuizRunner gameId={gameId} questions={missed} validate={validateInteger} replayWrong isReplay onExit={onExit} onRestart={onRestart} />
   }
 
   if (finished) {
@@ -146,6 +157,7 @@ export default function SprintRunner({ gameId, durationSec, onExit, onRestart }:
           <p className="mt-3 text-center text-xs text-slate-400 dark:text-slate-500">Highest level reached: {LEVEL_LABELS[peakLevel]}</p>
           <ReviewList items={review} />
           <div className="mt-8 flex flex-col gap-3">
+            <ReplayWrongButton count={missed.length} onClick={() => setReplaying(true)} />
             <button onClick={onRestart} className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]">
               Sprint again
             </button>

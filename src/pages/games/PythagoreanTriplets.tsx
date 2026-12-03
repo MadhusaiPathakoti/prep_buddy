@@ -44,6 +44,7 @@ export default function PythagoreanTriplets() {
     return (
       <QuizRunner
         key={sessionKey}
+        replayWrong
         gameId="pythagorean-triplets"
         questions={questions}
         validate={validateInteger}

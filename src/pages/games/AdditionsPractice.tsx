@@ -32,6 +32,7 @@ export default function AdditionsPractice() {
     return (
       <QuizRunner
         key={sessionKey}
+        replayWrong
         gameId="additions"
         questions={questions}
         validate={validateInteger}

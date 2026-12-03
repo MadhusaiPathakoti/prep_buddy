@@ -54,6 +54,7 @@ export default function TablesPractice() {
     return (
       <QuizRunner
         key={sessionKey}
+        replayWrong
         gameId="tables"
         questions={questions}
         validate={validateInteger}

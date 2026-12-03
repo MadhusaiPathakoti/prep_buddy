@@ -31,6 +31,7 @@ export default function Divisibility() {
     return (
       <MCQQuizRunner
         key={sessionKey}
+        replayWrong
         gameId="divisibility"
         questions={questions}
         onExit={() => setQuestions(null)}

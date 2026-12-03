@@ -5,6 +5,8 @@ import { formatTime } from '../lib/format'
 import Stat from './Stat'
 import { Phonetic, SpeakerButton } from './Pronounce'
 import ReviewList, { type ReviewItem } from './ReviewList'
+import withReplayWrong, { type ReplayProps } from './withReplayWrong'
+import { ReplayBadge, ReplayWrongButton } from './ReplayWrong'
 
 /** Everything needed to put a quiz back exactly where it was (used when the player leaves to look something up and returns). */
 export interface RunnerSnapshot {
@@ -36,7 +38,7 @@ interface MCQQuizRunnerProps {
   solverLabel?: string
 }
 
-export default function MCQQuizRunner({ gameId, questions, onExit, onRestart, showCorrectInReview = false, pronounce, initial, onCheckWithSolver, solverLabel = 'Check with solver' }: MCQQuizRunnerProps) {
+function MCQQuizRunnerBase({ gameId, questions, onExit, onRestart, showCorrectInReview = false, pronounce, initial, onCheckWithSolver, solverLabel = 'Check with solver', isReplay = false, onReplayWrong }: MCQQuizRunnerProps & ReplayProps) {
   const [index, setIndex] = useState(() => Math.max(0, Math.min(initial?.index ?? 0, questions.length - 1)))
   const [eliminated, setEliminated] = useState<Set<string>>(() => new Set(initial?.eliminated ?? []))
   const [justCorrect, setJustCorrect] = useState<string | null>(null)
@@ -64,6 +66,8 @@ export default function MCQQuizRunner({ gameId, questions, onExit, onRestart, sh
   useEffect(() => {
     if (finished && !savedRef.current) {
       savedRef.current = true
+      // a replay of the missed questions is practice, not a new session for the stats
+      if (isReplay) return
       addSession(gameId, {
         date: new Date().toISOString(),
         correct,
@@ -73,7 +77,7 @@ export default function MCQQuizRunner({ gameId, questions, onExit, onRestart, sh
         timeMs: elapsedMs,
       })
     }
-  }, [finished, gameId, correct, wrongAttempts, skipped, questions.length, elapsedMs])
+  }, [finished, gameId, isReplay, correct, wrongAttempts, skipped, questions.length, elapsedMs])
 
   const total = questions.length
   const current = questions[index]
@@ -151,8 +155,8 @@ export default function MCQQuizRunner({ gameId, questions, onExit, onRestart, sh
     return (
       <div className="mx-auto max-w-md px-4 py-10">
         <div className="rounded-3xl bg-white dark:bg-slate-800 p-8 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
-          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">Session complete</h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Here's how you did.</p>
+          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">{isReplay ? 'Replay complete' : 'Session complete'}</h2>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{isReplay ? "Here's how you did on the questions you got wrong." : "Here's how you did."}</p>
 
           <div className="mt-6 grid grid-cols-2 gap-4">
             <Stat label="Accuracy" value={`${accuracy}%`} accent="text-indigo-600 dark:text-indigo-400" />
@@ -166,6 +170,7 @@ export default function MCQQuizRunner({ gameId, questions, onExit, onRestart, sh
           <ReviewList items={[...reviewItems, ...correctItems]} />
 
           <div className="mt-8 flex flex-col gap-3">
+            {onReplayWrong && <ReplayWrongButton count={reviewItems.length} onClick={() => onReplayWrong(reviewItems.map((i) => i.id))} />}
             <button
               onClick={onRestart}
               className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]"
@@ -191,6 +196,7 @@ export default function MCQQuizRunner({ gameId, questions, onExit, onRestart, sh
       <div className="mb-4 flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">
         <span>
           Question <span className="font-semibold text-slate-700 dark:text-slate-300">{index + 1}</span> / {total}
+          <ReplayBadge show={isReplay} />
         </span>
         <span className="font-mono tabular-nums">{formatTime(elapsedMs)}</span>
       </div>
@@ -317,3 +323,7 @@ export default function MCQQuizRunner({ gameId, questions, onExit, onRestart, sh
     </div>
   )
 }
+
+/** Pass `replayWrong` to offer a replay of the wrong answers on the results screen. */
+const MCQQuizRunner = withReplayWrong<MCQQuestion, MCQQuizRunnerProps>(MCQQuizRunnerBase, false)
+export default MCQQuizRunner

@@ -5,6 +5,8 @@ import { addSession } from '../lib/storage'
 import { formatTime } from '../lib/format'
 import Stat from './Stat'
 import ReviewList, { type ReviewItem } from './ReviewList'
+import withReplayWrong, { type ReplayProps } from './withReplayWrong'
+import { ReplayBadge, ReplayWrongButton } from './ReplayWrong'
 
 type Feedback = 'idle' | 'correct' | 'wrong'
 
@@ -34,7 +36,7 @@ function checkRatio(raw: string, question: RatioAnswerQuestion): CheckResult {
   return 'wrong'
 }
 
-export default function RatioQuizRunner({ gameId, questions, onExit, onRestart }: RatioQuizRunnerProps) {
+function RatioQuizRunnerBase({ gameId, questions, onExit, onRestart, isReplay = false, onReplayWrong }: RatioQuizRunnerProps & ReplayProps) {
   const [index, setIndex] = useState(0)
   const [input, setInput] = useState('')
   const [correct, setCorrect] = useState(0)
@@ -65,6 +67,8 @@ export default function RatioQuizRunner({ gameId, questions, onExit, onRestart }
   useEffect(() => {
     if (finished && !savedRef.current) {
       savedRef.current = true
+      // a replay of the missed questions is practice, not a new session for the stats
+      if (isReplay) return
       addSession(gameId, {
         date: new Date().toISOString(),
         correct,
@@ -74,7 +78,7 @@ export default function RatioQuizRunner({ gameId, questions, onExit, onRestart }
         timeMs: elapsedMs,
       })
     }
-  }, [finished, gameId, correct, wrongAttempts, skipped, questions.length, elapsedMs])
+  }, [finished, gameId, isReplay, correct, wrongAttempts, skipped, questions.length, elapsedMs])
 
   const total = questions.length
   const current = questions[index]
@@ -152,8 +156,8 @@ export default function RatioQuizRunner({ gameId, questions, onExit, onRestart }
     return (
       <div className="mx-auto max-w-md px-4 py-10">
         <div className="rounded-3xl bg-white dark:bg-slate-800 p-8 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
-          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">Session complete</h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Here's how you did.</p>
+          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">{isReplay ? 'Replay complete' : 'Session complete'}</h2>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{isReplay ? "Here's how you did on the questions you got wrong." : "Here's how you did."}</p>
 
           <div className="mt-6 grid grid-cols-2 gap-4">
             <Stat label="Accuracy" value={`${accuracy}%`} accent="text-indigo-600 dark:text-indigo-400" />
@@ -167,6 +171,7 @@ export default function RatioQuizRunner({ gameId, questions, onExit, onRestart }
           <ReviewList items={reviewItems} />
 
           <div className="mt-8 flex flex-col gap-3">
+            {onReplayWrong && <ReplayWrongButton count={reviewItems.length} onClick={() => onReplayWrong(reviewItems.map((i) => i.id))} />}
             <button
               onClick={onRestart}
               className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]"
@@ -192,6 +197,7 @@ export default function RatioQuizRunner({ gameId, questions, onExit, onRestart }
       <div className="mb-4 flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">
         <span>
           Question <span className="font-semibold text-slate-700 dark:text-slate-300">{index + 1}</span> / {total}
+          <ReplayBadge show={isReplay} />
         </span>
         <span className="font-mono tabular-nums">{formatTime(elapsedMs)}</span>
       </div>
@@ -262,3 +268,6 @@ export default function RatioQuizRunner({ gameId, questions, onExit, onRestart }
     </div>
   )
 }
+
+const RatioQuizRunner = withReplayWrong<RatioAnswerQuestion, RatioQuizRunnerProps>(RatioQuizRunnerBase)
+export default RatioQuizRunner

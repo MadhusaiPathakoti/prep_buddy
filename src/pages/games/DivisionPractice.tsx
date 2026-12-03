@@ -37,6 +37,7 @@ export default function DivisionPractice() {
     return (
       <QuizRunner
         key={sessionKey}
+        replayWrong
         gameId="division"
         questions={questions}
         validate={validateInteger}

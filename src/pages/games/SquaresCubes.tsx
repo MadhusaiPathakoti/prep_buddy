@@ -50,6 +50,7 @@ export default function SquaresCubes() {
     return (
       <QuizRunner
         key={sessionKey}
+        replayWrong
         gameId="squares-cubes"
         questions={questions}
         validate={validateInteger}

@@ -30,7 +30,11 @@ const chip = (active: boolean) =>
     active ? 'bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-200',
   ].join(' ')
 
-type Phase = { name: 'setup' } | { name: 'run'; set: PracticeSetRef; questions: PracticeQuestion[] } | { name: 'results'; set: PracticeSetRef; questions: PracticeQuestion[]; result: RunnerResult }
+/** `replay` marks a round made only of the questions that were wrong in the one before. */
+type Phase =
+  | { name: 'setup' }
+  | { name: 'run'; set: PracticeSetRef; questions: PracticeQuestion[]; replay: boolean }
+  | { name: 'results'; set: PracticeSetRef; questions: PracticeQuestion[]; result: RunnerResult; replay: boolean }
 
 export default function ChapterPractice() {
   const { chapter: chapterParam = '' } = useParams()
@@ -46,7 +50,7 @@ export default function ChapterPractice() {
         const seed = newSeed()
         const questions = generatePractice(chapter.id, level, count, seed)
         setError(null)
-        setPhase({ name: 'run', set: { chapter: chapter.id, level, count: questions.length, seed }, questions })
+        setPhase({ name: 'run', set: { chapter: chapter.id, level, count: questions.length, seed }, questions, replay: false })
       } catch {
         setError('Could not build that set of questions. Please try again.')
       }
@@ -64,11 +68,14 @@ export default function ChapterPractice() {
   }
 
   const finish = useCallback(
-    (set: PracticeSetRef, questions: PracticeQuestion[], result: RunnerResult) => {
-      const correct = questions.filter((q, i) => result.answers[i] === q.answer).length
-      const skipped = result.answers.filter((a) => a === null).length
-      addSession(`arith-${set.chapter}`, { date: new Date().toISOString(), correct, wrongAttempts: questions.length - correct - skipped, skipped, total: questions.length, timeMs: result.totalMs })
-      setPhase({ name: 'results', set, questions, result })
+    (set: PracticeSetRef, questions: PracticeQuestion[], result: RunnerResult, replay: boolean) => {
+      // a replay of the missed questions is practice, not a new session for the stats
+      if (!replay) {
+        const correct = questions.filter((q, i) => result.answers[i] === q.answer).length
+        const skipped = result.answers.filter((a) => a === null).length
+        addSession(`arith-${set.chapter}`, { date: new Date().toISOString(), correct, wrongAttempts: questions.length - correct - skipped, skipped, total: questions.length, timeMs: result.totalMs })
+      }
+      setPhase({ name: 'results', set, questions, result, replay })
     },
     [],
   )
@@ -86,7 +93,7 @@ export default function ChapterPractice() {
   }
 
   if (phase.name === 'run') {
-    return <PracticeRunner key={phase.set.seed} title={chapter.title} questions={phase.questions} onFinish={(result) => finish(phase.set, phase.questions, result)} onExit={() => setPhase({ name: 'setup' })} />
+    return <PracticeRunner key={phase.set.seed} title={phase.replay ? `${chapter.title} · replay` : chapter.title} questions={phase.questions} onFinish={(result) => finish(phase.set, phase.questions, result, phase.replay)} onExit={() => setPhase({ name: 'setup' })} />
   }
 
   if (phase.name === 'results') {
@@ -99,6 +106,12 @@ export default function ChapterPractice() {
         result={phase.result}
         onRestart={() => begin(phase.set.level, phase.set.count)}
         onExit={() => setPhase({ name: 'setup' })}
+        isReplay={phase.replay}
+        onReplayWrong={() => {
+          // the same questions again (each keeps its place in the set, so the bank still recognises them)
+          const missed = phase.questions.filter((q, i) => phase.result.answers[i] !== q.answer)
+          if (missed.length > 0) setPhase({ name: 'run', set: phase.set, questions: missed, replay: true })
+        }}
       />
     )
   }

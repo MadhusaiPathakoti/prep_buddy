@@ -78,6 +78,7 @@ export default function MathSetup(props: TypedProps | McqProps | FlashProps | Sp
     return (
       <QuizRunner
         key={sessionKey}
+        replayWrong
         gameId={gameId}
         questions={typedQs}
         validate={props.validate}
@@ -90,7 +91,7 @@ export default function MathSetup(props: TypedProps | McqProps | FlashProps | Sp
     )
   }
   if (props.kind === 'mcq' && mcqQs) {
-    return <MCQQuizRunner key={sessionKey} gameId={gameId} questions={mcqQs} showCorrectInReview onExit={exit} onRestart={begin} />
+    return <MCQQuizRunner key={sessionKey} gameId={gameId} questions={mcqQs} showCorrectInReview replayWrong onExit={exit} onRestart={begin} />
   }
 
   if (props.kind === 'flash' && flashQs) {

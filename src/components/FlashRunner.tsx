@@ -5,6 +5,8 @@ import { formatTime } from '../lib/format'
 import { validateInteger } from '../lib/validators'
 import Stat from './Stat'
 import ReviewList, { type ReviewItem } from './ReviewList'
+import withReplayWrong, { type ReplayProps } from './withReplayWrong'
+import { ReplayBadge, ReplayWrongButton } from './ReplayWrong'
 
 interface FlashRunnerProps {
   gameId: string
@@ -25,7 +27,7 @@ const GAP_MS = 160
  * Plays "flash" questions: the frames appear one at a time and vanish, then you type the answer from memory.
  * A wrong answer is final (you cannot see the numbers again), so accuracy = correct / total.
  */
-export default function FlashRunner({ gameId, questions, frameMs, onExit, onRestart }: FlashRunnerProps) {
+function FlashRunnerBase({ gameId, questions, frameMs, onExit, onRestart, isReplay = false, onReplayWrong }: FlashRunnerProps & ReplayProps) {
   const [index, setIndex] = useState(0)
   const [phase, setPhase] = useState<Phase>('ready')
   const [frameIdx, setFrameIdx] = useState(0)
@@ -54,9 +56,11 @@ export default function FlashRunner({ gameId, questions, frameMs, onExit, onRest
   useEffect(() => {
     if (finished && !savedRef.current) {
       savedRef.current = true
+      // a replay of the missed questions is practice, not a new session for the stats
+      if (isReplay) return
       addSession(gameId, { date: new Date().toISOString(), correct, wrongAttempts: wrong, skipped, total, timeMs: elapsedMs })
     }
-  }, [finished, gameId, correct, wrong, skipped, total, elapsedMs])
+  }, [finished, gameId, isReplay, correct, wrong, skipped, total, elapsedMs])
 
   // frame sequencer
   useEffect(() => {
@@ -145,8 +149,8 @@ export default function FlashRunner({ gameId, questions, frameMs, onExit, onRest
     return (
       <div className="mx-auto max-w-md px-4 py-10">
         <div className="rounded-3xl bg-white dark:bg-slate-800 p-8 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
-          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">Session complete</h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Here's how you did.</p>
+          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">{isReplay ? 'Replay complete' : 'Session complete'}</h2>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{isReplay ? "Here's how you did on the questions you got wrong." : "Here's how you did."}</p>
           <div className="mt-6 grid grid-cols-2 gap-4">
             <Stat label="Accuracy" value={`${accuracy}%`} accent="text-indigo-600 dark:text-indigo-400" />
             <Stat label="Time taken" value={formatTime(elapsedMs)} accent="text-slate-900 dark:text-slate-100" />
@@ -157,6 +161,7 @@ export default function FlashRunner({ gameId, questions, frameMs, onExit, onRest
           </div>
           <ReviewList items={review} />
           <div className="mt-8 flex flex-col gap-3">
+            {onReplayWrong && <ReplayWrongButton count={review.length} onClick={() => onReplayWrong(review.map((i) => i.id))} />}
             <button onClick={onRestart} className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]">
               Practice again
             </button>
@@ -178,6 +183,7 @@ export default function FlashRunner({ gameId, questions, frameMs, onExit, onRest
       <div className="mb-4 flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">
         <span>
           Question <span className="font-semibold text-slate-700 dark:text-slate-300">{index + 1}</span> / {total}
+          <ReplayBadge show={isReplay} />
         </span>
         <span className="font-mono tabular-nums">{formatTime(elapsedMs)}</span>
       </div>
@@ -238,3 +244,6 @@ export default function FlashRunner({ gameId, questions, frameMs, onExit, onRest
     </div>
   )
 }
+
+const FlashRunner = withReplayWrong<FlashQuestion, FlashRunnerProps>(FlashRunnerBase)
+export default FlashRunner

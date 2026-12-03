@@ -5,6 +5,8 @@ import { RELATION_CHOICES, exprText, fmtValue, judge, type RelationChoice, type 
 import Stat from './Stat'
 import ReviewList, { type ReviewItem } from './ReviewList'
 import { ExprView } from './SurdText'
+import withReplayWrong, { type ReplayProps } from './withReplayWrong'
+import { ReplayBadge, ReplayWrongButton } from './ReplayWrong'
 
 interface Result {
   question: SurdQuestion
@@ -23,7 +25,7 @@ interface SurdsRunnerProps {
 const CHOICE_LABEL: Record<RelationChoice, string> = { '<': 'less than', '>': 'greater than', '≤': 'less than or equal', '≥': 'greater than or equal', '=': 'equal' }
 
 /** One comparison at a time: pick a relation, submit, then see both decimal values and the verdict. */
-export default function SurdsRunner({ gameId, questions, onExit, onRestart, onViewTable }: SurdsRunnerProps) {
+function SurdsRunnerBase({ gameId, questions, onExit, onRestart, onViewTable, isReplay = false, onReplayWrong }: SurdsRunnerProps & ReplayProps) {
   const [index, setIndex] = useState(0)
   const [selected, setSelected] = useState<RelationChoice | null>(null)
   const [submitted, setSubmitted] = useState(false)
@@ -46,8 +48,10 @@ export default function SurdsRunner({ gameId, questions, onExit, onRestart, onVi
   useEffect(() => {
     if (!finished || savedRef.current) return
     savedRef.current = true
+    // a replay of the missed questions is practice, not a new session for the stats
+    if (isReplay) return
     addSession(gameId, { date: new Date().toISOString(), correct: correctCount, wrongAttempts: results.length - correctCount, skipped: 0, total: results.length, timeMs: elapsedMs })
-  }, [finished, gameId, correctCount, results.length, elapsedMs])
+  }, [finished, gameId, isReplay, correctCount, results.length, elapsedMs])
 
   function submit() {
     if (!selected || submitted) return
@@ -101,8 +105,8 @@ export default function SurdsRunner({ gameId, questions, onExit, onRestart, onVi
     return (
       <div className="mx-auto max-w-md px-4 py-10">
         <div className="rounded-3xl bg-white dark:bg-slate-800 p-8 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
-          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">Session complete</h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Here's how you did.</p>
+          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">{isReplay ? 'Replay complete' : 'Session complete'}</h2>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{isReplay ? "Here's how you did on the questions you got wrong." : "Here's how you did."}</p>
           <div className="mt-6 grid grid-cols-2 gap-4">
             <Stat label="Accuracy" value={`${accuracy}%`} accent="text-indigo-600 dark:text-indigo-400" />
             <Stat label="Time taken" value={formatTime(elapsedMs)} accent="text-slate-900 dark:text-slate-100" />
@@ -111,6 +115,7 @@ export default function SurdsRunner({ gameId, questions, onExit, onRestart, onVi
           </div>
           <ReviewList items={items} />
           <div className="mt-8 flex flex-col gap-3">
+            {onReplayWrong && <ReplayWrongButton count={results.length - correctCount} onClick={() => onReplayWrong(results.filter((r) => !r.correct).map((r) => r.question.id))} />}
             <button onClick={onRestart} className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]">
               Practice again
             </button>
@@ -134,6 +139,7 @@ export default function SurdsRunner({ gameId, questions, onExit, onRestart, onVi
       <div className="mb-4 flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">
         <span>
           Question <span className="font-semibold text-slate-700 dark:text-slate-300">{index + 1}</span> / {total}
+          <ReplayBadge show={isReplay} />
         </span>
         <span className="font-mono tabular-nums">{formatTime(elapsedMs)}</span>
       </div>
@@ -254,3 +260,6 @@ export default function SurdsRunner({ gameId, questions, onExit, onRestart, onVi
     </div>
   )
 }
+
+const SurdsRunner = withReplayWrong<SurdQuestion, SurdsRunnerProps>(SurdsRunnerBase)
+export default SurdsRunner

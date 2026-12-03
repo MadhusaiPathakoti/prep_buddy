@@ -3,6 +3,8 @@ import { formatAnswer, parseAnswer, powerText, type PowerQuestion } from '../lib
 import { addSession } from '../lib/storage'
 import { formatTime } from '../lib/format'
 import Stat from './Stat'
+import withReplayWrong, { type ReplayProps } from './withReplayWrong'
+import { ReplayBadge, ReplayWrongButton } from './ReplayWrong'
 
 export const POWERS_GAME_ID = 'powers'
 
@@ -21,7 +23,7 @@ interface PowersRunnerProps {
   onRestart: () => void
 }
 
-export default function PowersRunner({ questions, onExit, onRestart }: PowersRunnerProps) {
+function PowersRunnerBase({ questions, onExit, onRestart, isReplay = false, onReplayWrong }: PowersRunnerProps & ReplayProps) {
   const [index, setIndex] = useState(0)
   const [input, setInput] = useState('')
   const [hint, setHint] = useState<string | null>(null)
@@ -53,9 +55,11 @@ export default function PowersRunner({ questions, onExit, onRestart }: PowersRun
   useEffect(() => {
     if (finished && !savedRef.current) {
       savedRef.current = true
+      // a replay of the missed questions is practice, not a new session for the stats
+      if (isReplay) return
       addSession(POWERS_GAME_ID, { date: new Date().toISOString(), correct, wrongAttempts: wrong, skipped, total, timeMs: elapsedMs })
     }
-  }, [finished, correct, wrong, skipped, total, elapsedMs])
+  }, [finished, isReplay, correct, wrong, skipped, total, elapsedMs])
 
   function record(given: number | null, outcome: Outcome) {
     const result: Result = { question: current, given, outcome }
@@ -100,8 +104,8 @@ export default function PowersRunner({ questions, onExit, onRestart }: PowersRun
     return (
       <div className="mx-auto max-w-2xl px-4 py-10">
         <div className="rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700 sm:p-8">
-          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">Session complete</h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Every question, your answer and the correct one.</p>
+          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">{isReplay ? 'Replay complete' : 'Session complete'}</h2>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{isReplay ? 'The questions you got wrong, your answer and the correct one.' : 'Every question, your answer and the correct one.'}</p>
 
           <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3">
             <Stat label="Correct" value={`${correct} / ${total}`} accent="text-emerald-600 dark:text-emerald-400" />
@@ -152,6 +156,7 @@ export default function PowersRunner({ questions, onExit, onRestart }: PowersRun
           </div>
 
           <div className="mt-8 flex flex-col gap-3">
+            {onReplayWrong && <ReplayWrongButton count={wrong + skipped} onClick={() => onReplayWrong(results.filter((r) => r.outcome !== 'correct').map((r) => r.question.id))} />}
             <button
               onClick={onRestart}
               className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]"
@@ -178,6 +183,7 @@ export default function PowersRunner({ questions, onExit, onRestart }: PowersRun
       <div className="mb-4 flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">
         <span>
           Question <span className="font-semibold text-slate-700 dark:text-slate-300">{index + 1}</span> / {total}
+          <ReplayBadge show={isReplay} />
         </span>
         <span className="font-mono tabular-nums">{formatTime(elapsedMs)}</span>
       </div>
@@ -293,3 +299,6 @@ export default function PowersRunner({ questions, onExit, onRestart }: PowersRun
     </div>
   )
 }
+
+const PowersRunner = withReplayWrong<PowerQuestion, PowersRunnerProps>(PowersRunnerBase)
+export default PowersRunner

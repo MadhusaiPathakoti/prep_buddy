@@ -37,6 +37,7 @@ export default function SubtractionPractice() {
     return (
       <QuizRunner
         key={sessionKey}
+        replayWrong
         gameId="subtraction"
         questions={questions}
         validate={validateInteger}

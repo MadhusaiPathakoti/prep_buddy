@@ -39,6 +39,7 @@ export default function PercentDegree() {
     return (
       <QuizRunner
         key={sessionKey}
+        replayWrong
         gameId="percent-degree"
         questions={questions}
         validate={validateDecimal}

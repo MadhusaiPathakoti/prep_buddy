@@ -4,6 +4,8 @@ import { addSession } from '../lib/storage'
 import { formatTime } from '../lib/format'
 import Stat from './Stat'
 import ReviewList, { type ReviewItem } from './ReviewList'
+import withReplayWrong, { type ReplayProps } from './withReplayWrong'
+import { ReplayBadge, ReplayWrongButton } from './ReplayWrong'
 
 export const FACTOR_PAIRS_GAME_ID = 'factor-pairs'
 
@@ -16,7 +18,7 @@ interface FactorPairsRunnerProps {
   onRestart: () => void
 }
 
-export default function FactorPairsRunner({ questions, settings, onExit, onRestart }: FactorPairsRunnerProps) {
+function FactorPairsRunnerBase({ questions, settings, onExit, onRestart, isReplay = false, onReplayWrong }: FactorPairsRunnerProps & ReplayProps) {
   const [index, setIndex] = useState(0)
   /** Pairs entered for the current number, in the order (and orientation) the player typed them. */
   const [entered, setEntered] = useState<Pair[]>([])
@@ -57,6 +59,8 @@ export default function FactorPairsRunner({ questions, settings, onExit, onResta
   useEffect(() => {
     if (finished && !savedRef.current) {
       savedRef.current = true
+      // a replay of the missed questions is practice, not a new session for the stats
+      if (isReplay) return
       addSession(FACTOR_PAIRS_GAME_ID, {
         date: new Date().toISOString(),
         correct: pairsFound,
@@ -66,7 +70,7 @@ export default function FactorPairsRunner({ questions, settings, onExit, onResta
         timeMs: elapsedMs,
       })
     }
-  }, [finished, pairsFound, wrongEntries, pairsMissed, elapsedMs])
+  }, [finished, isReplay, pairsFound, wrongEntries, pairsMissed, elapsedMs])
 
   /** End this number's round: tally what was found and missed, and show the full list. */
   const reveal = useCallback(
@@ -186,8 +190,8 @@ export default function FactorPairsRunner({ questions, settings, onExit, onResta
     return (
       <div className="mx-auto max-w-md px-4 py-10">
         <div className="rounded-3xl bg-white dark:bg-slate-800 p-8 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
-          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">Session complete</h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Here's how you did.</p>
+          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">{isReplay ? 'Replay complete' : 'Session complete'}</h2>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{isReplay ? "Here's how you did on the questions you got wrong." : "Here's how you did."}</p>
 
           <div className="mt-6 grid grid-cols-2 gap-4">
             <Stat label="Pairs found" value={`${pairsFound} / ${totalPairs}`} accent="text-indigo-600 dark:text-indigo-400" />
@@ -201,6 +205,8 @@ export default function FactorPairsRunner({ questions, settings, onExit, onResta
           <ReviewList items={reviewItems} />
 
           <div className="mt-8 flex flex-col gap-3">
+            {/* a number counts as wrong when some of its pairs were missed */}
+            {onReplayWrong && <ReplayWrongButton count={reviewItems.length} onClick={() => onReplayWrong(reviewItems.map((i) => i.id))} />}
             <button
               onClick={onRestart}
               className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]"
@@ -232,6 +238,7 @@ export default function FactorPairsRunner({ questions, settings, onExit, onResta
       <div className="mb-4 flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">
         <span>
           Number <span className="font-semibold text-slate-700 dark:text-slate-300">{index + 1}</span> / {total}
+          <ReplayBadge show={isReplay} />
         </span>
         <span className="font-mono tabular-nums">{formatTime(elapsedMs)}</span>
       </div>
@@ -379,3 +386,6 @@ export default function FactorPairsRunner({ questions, settings, onExit, onResta
     </div>
   )
 }
+
+const FactorPairsRunner = withReplayWrong<FactorQuestion, FactorPairsRunnerProps>(FactorPairsRunnerBase)
+export default FactorPairsRunner

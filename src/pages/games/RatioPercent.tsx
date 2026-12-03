@@ -28,6 +28,7 @@ export default function RatioPercent() {
     return (
       <QuizRunner
         key={sessionKey}
+        replayWrong
         gameId="ratios"
         questions={questions}
         validate={validateDecimal}
