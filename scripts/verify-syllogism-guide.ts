@@ -6,6 +6,7 @@
 import { CHAINS, EITHER, FORMS, ONLY, type GuideExample } from '../src/data/syllogismGuide'
 import { buildModel, isComplementary, verdictOf } from '../src/lib/syllogismSolver/engine'
 import { parseQuestion } from '../src/lib/syllogismSolver/parse'
+import { solve } from '../src/lib/syllogismSolver/solve'
 
 let failures = 0
 let checked = 0
@@ -46,6 +47,29 @@ checkExample('either', EITHER)
     checked++
     if (verdictOf(model, a).follows || verdictOf(model, b).follows) fail('either: one of the conclusions follows alone')
     if (!isComplementary(a, b)) fail('either: the two conclusions are not complementary')
+  }
+}
+
+// the puzzle that started it: a plain "Only … are …" statement is read, and the tie on B decides conclusion I
+{
+  checked++
+  const puzzle = ['Statements:', 'No sofa is a chair.', 'No chair is durable items.', 'Only durable items are tables.', 'Conclusions:', 'I. No sofa is a table.', 'II. Some chairs are durable items.'].join('\n')
+  const q = parseQuestion(puzzle)
+  if (q.errors.length || q.unparsed.length || q.statements.length !== 3 || !q.statements[2].only) fail('the Only puzzle is not read')
+  else {
+    const s = solve(q)
+    if (s.correct !== 0) fail(`the Only puzzle should be answered A (Only conclusion I follows), the solver says option ${s.correct === null ? '?' : 'ABCDE'[s.correct]}`)
+  }
+  // a link the statements force is kept: B is inside A, and A is inside C
+  checked++
+  const forced = ['Statements:', 'Only pens are books.', 'All pens are tables.', 'Conclusions:', 'I. All books are tables.', 'II. Some books are not tables.'].join('\n')
+  const f = parseQuestion(forced)
+  const v = f.conclusions.map((c) => verdictOf(buildModel(f), c).follows)
+  if (v[0] !== true || v[1] !== false) fail(`a link the statements force must survive the tie (All books are tables follows, Some books are not tables does not): ${v.join(',')}`)
+  for (const text of ['Only durable items are tables.', 'Only the durable items are tables', 'only durable items are tables']) {
+    checked++
+    const r = parseQuestion(['Statements:', text, 'Conclusions:', `I. ${text}`].join('\n'))
+    if (!r.statements[0]?.only) fail(`"${text}" is not read as an Only statement`)
   }
 }
 

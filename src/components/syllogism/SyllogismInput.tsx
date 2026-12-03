@@ -16,7 +16,7 @@ interface Props {
 
 type OcrState = { kind: 'idle' } | { kind: 'reading' } | { kind: 'error'; message: string } | { kind: 'done'; previous: string }
 
-const kindLabel = (s: Sentence) => (s.few ? 'Only a few' : s.possibility ? (s.form === 'O' ? 'May not be' : s.form === 'A' ? 'All can be' : 'Can be') : { A: 'All', E: 'No', I: 'Some', O: 'Some … not' }[s.form])
+const kindLabel = (s: Sentence) => (s.only ? 'Only' : s.few ? 'Only a few' : s.possibility ? (s.form === 'O' ? 'May not be' : s.form === 'A' ? 'All can be' : 'Can be') : { A: 'All', E: 'No', I: 'Some', O: 'Some … not' }[s.form])
 
 export default function SyllogismInput({ text, onText, onSolve, busy, error, onBackToGame }: Props) {
   const parsed = useMemo(() => parseQuestion(text), [text])
@@ -238,7 +238,7 @@ export default function SyllogismInput({ text, onText, onSolve, busy, error, onB
                   <li key={u}>{u}</li>
                 ))}
               </ul>
-              <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">Use the forms “All x are y”, “No x is y”, “Some x are y”, “Some x are not y” or “Only a few x are y” (conclusions may also say “Some x can be y”).</p>
+              <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">Use the forms “All x are y”, “No x is y”, “Some x are y”, “Some x are not y” or “Only a few x are y” or “Only x are y” (conclusions may also say “Some x can be y”).</p>
             </div>
           )}
         </div>

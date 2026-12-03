@@ -68,7 +68,19 @@ export function buildModel(q: ParsedQuestion): Model {
     used.add(s.y)
   }
   for (const t of used) base.push({ kind: 'need', set: regionSet(k, (r) => bit(r, t)) })
-  return { k, n: 1 << k, base }
+  const model: Model = { k, n: 1 << k, base }
+  // "Only A are B" (read as "All B are A") also ties B to A alone, as the exam keys use it: B can be linked to no other group, definitely
+  // or even as a possibility, unless the statements force the link (e.g. All A are C puts B inside C). Each tie is added only when the
+  // statements allow it.
+  for (const s of q.statements) {
+    if (!s.only) continue
+    for (let t = 0; t < k; t++) {
+      if (t === s.x || t === s.y) continue
+      const tie = relConstraints(k, s.x, t, 'DJ')
+      if (consistent(model, tie)) model.base.push(...tie)
+    }
+  }
+  return model
 }
 
 export function consistent(model: Model, extra: Constraint[] = []): boolean {

@@ -96,11 +96,11 @@ export default function SyllogismGuide() {
           </p>
           <ExampleBox ex={ONLY.plain} title={'"Only durable items are tables."'} />
           <p>
-            Because B is wholly inside A, <b>B can touch another group only through A</b>. If a second statement keeps that other group completely outside A, B cannot be linked to it in any picture, definite or possible:
+            <b>The tie on B.</b> Besides sitting inside A, <b>B is tied to A alone</b>: B can be linked to no other group — as a certainty <i>or</i> as a possibility — unless the statements force the link (for example, if All A are C, B is inside C too). In this puzzle sofas and chairs have no link to durable items, so tables can never be sofas or chairs:
           </p>
-          <ExampleBox ex={ONLY.locked} title={'"Only durable items are tables." and "No sofa is a durable item."'} />
+          <ExampleBox ex={ONLY.locked} title="Tables tied to durable items" />
           <p className="text-xs text-amber-900/70 dark:text-amber-100/60">
-            Do not mix it up with <b>"Only a few A are B"</b>, which means some A are B <i>and</i> some A are not B (see above). The quiz here uses "Only a few"; the plain "Only A are B" form appears in some exams. In the Syllogism Solver, type it as "All B are A".
+            Do not mix it up with <b>"Only a few A are B"</b>, which means some A are B <i>and</i> some A are not B (see above). The quiz here uses "Only a few"; the plain "Only A are B" form appears in some exams. You can paste it straight into the Syllogism Solver.
           </p>
         </Section>
 

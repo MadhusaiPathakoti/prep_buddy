@@ -168,6 +168,18 @@ const lit = (c: Sentence, truth: boolean): Literal => ({ form: c.form, x: c.x, y
 
 // ---------- the solution ----------
 
+/** When an "Only A are B" statement is what links or separates the two groups of a conclusion, say so. */
+function tieNote(q: ParsedQuestion, c: Sentence): string | null {
+  for (const s of q.statements) {
+    if (!s.only || (c.x !== s.x && c.y !== s.x)) continue
+    const other = c.x === s.x ? c.y : c.x
+    if (other === s.y) continue
+    const B = q.terms[s.x].plural
+    return `“Only ${q.terms[s.y].plural} are ${B}” is read as “All ${B} are ${q.terms[s.y].plural}” and ties ${B} to ${q.terms[s.y].plural} alone: no other group — here ${q.terms[other].plural} — can be linked to ${B} unless the statements force it, not even as a possibility.`
+  }
+  return null
+}
+
 export function solve(q: ParsedQuestion): Solution {
   const model = buildModel(q)
   if (!consistent(model)) throw new Error('The statements contradict each other.')
@@ -231,20 +243,21 @@ export function solve(q: ParsedQuestion): Solution {
       } else {
         const b = blockerOf(rs, c.form, c.x, c.y)
         headline = `${labelText} is not possible`
-        reasons.push(b ? `The statements force “${b.text}”${b.lines.length ? ` (${b.lines.join('; ')})` : ''}, so ${claim} can never be true.` : `No valid picture makes ${claim} true.`)
+        reasons.push(b ? `The statements force “${b.text}”${b.lines.length ? ` (${b.lines.join('; ')})` : ''}, so ${claim} can never be true.` : (tieNote(q, c) ?? `No valid picture makes ${claim} true.`))
         get(false, 2).forEach((w) =>
           pictures.push({ world: w, truth: false, title: 'Every picture looks like this', caption: `In every valid picture, ${falseRegion}. So ${claim} is never true.`, highlights: falseHl }),
         )
       }
     } else if (kind === 'follows') {
       const proof = proofOf(rs, c.form, c.x, c.y)
+      const tie = proof === null ? tieNote(q, c) : null
       headline = `${labelText} follows`
       reasons.push(
         proof && proof.length
           ? `Chain the statements: ${proof.join(' → ')}.`
           : proof
             ? 'It is stated directly.'
-            : 'Every way of drawing the statements gives it — there is no valid picture in which it is false.',
+            : (tie ?? 'Every way of drawing the statements gives it — there is no valid picture in which it is false.'),
       )
       reasons.push('A conclusion follows when it is true in EVERY possible picture — and here it is.')
       get(true, 2).forEach((w, n) =>
@@ -283,7 +296,7 @@ export function solve(q: ParsedQuestion): Solution {
     } else {
       const b = blockerOf(rs, c.form, c.x, c.y)
       headline = `${labelText} does not follow — it is never true`
-      reasons.push(b ? `The statements force “${b.text}”${b.lines.length ? ` (${b.lines.join('; ')})` : ''}, the opposite of ${claim}.` : `In every valid picture the opposite of ${claim} holds.`)
+      reasons.push(b ? `The statements force “${b.text}”${b.lines.length ? ` (${b.lines.join('; ')})` : ''}, the opposite of ${claim}.` : (tieNote(q, c) ?? `In every valid picture the opposite of ${claim} holds.`))
       get(false, 2).forEach((w, n) =>
         pictures.push({
           world: w,

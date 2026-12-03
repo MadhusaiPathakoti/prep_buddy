@@ -67,11 +67,11 @@ export const FORMS: Record<'A' | 'E' | 'I' | 'O' | 'FEW', GuideExample> = {
   },
 }
 
-/** "Only A are B" is turned into "All B are A" before drawing. */
+/** "Only A are B" is turned into "All B are A" before drawing, and B is tied to A alone. */
 export const ONLY: Record<'plain' | 'locked', GuideExample> = {
   plain: {
-    note: '"Only durable items are tables" is the same as "All tables are durable items".',
-    statements: ['All tables are durable items.'],
+    note: '"Only durable items are tables" is read as "All tables are durable items".',
+    statements: ['Only durable items are tables.'],
     conclusions: [
       { text: 'All tables are durable items.', verdict: 'follows', why: 'It is the converted statement.' },
       { text: 'Some durable items are tables.', verdict: 'follows', why: 'Tables exist, and every table is a durable item.' },
@@ -81,11 +81,12 @@ export const ONLY: Record<'plain' | 'locked', GuideExample> = {
     ],
   },
   locked: {
-    note: 'The table circle sits wholly inside durable items. So a table can reach another group only through durable items.',
-    statements: ['All tables are durable items.', 'No sofa is a durable item.'],
+    note: 'The tie: "Only durable items are tables" also locks tables to durable items. No other group can be linked to tables unless the statements force it.',
+    statements: ['No sofa is a chair.', 'No chair is a durable item.', 'Only durable items are tables.'],
     conclusions: [
-      { text: 'No table is a sofa.', verdict: 'follows', why: 'Tables are inside durable items, and sofas are completely outside durable items.' },
-      { text: 'Some tables can be sofas.', verdict: 'not possible', why: 'A table would have to be a durable item and a sofa at once, but no sofa is a durable item. No picture allows it.' },
+      { text: 'No sofa is a table.', verdict: 'follows', why: 'Tables are tied to durable items alone, and nothing in the statements links sofas to durable items, so sofas cannot be tables.' },
+      { text: 'Some chairs are durable items.', verdict: 'does not follow', why: '"No chair is a durable item" says the opposite.' },
+      { text: 'Some tables can be sofas.', verdict: 'not possible', why: 'The tie rules out any link between tables and sofas, even as a possibility.' },
     ],
   },
 }

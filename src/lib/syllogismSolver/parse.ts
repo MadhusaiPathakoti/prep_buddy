@@ -12,6 +12,8 @@ export interface Sentence {
   few: boolean
   /** A possibility ("Some x can be y", "Some x may not be y"): true if ONE valid picture makes it true. */
   possibility: boolean
+  /** Written "Only y are x": read as "All x are y" (x inside y), and x is tied to y alone — see buildModel. */
+  only?: boolean
   /** The sentence as written (cleaned). */
   text: string
 }
@@ -143,6 +145,8 @@ const OF = '(?:of\\s+(?:the\\s+)?)?'
 
 const RE_POSSIBLE = new RegExp(`^(some|all|every)\\s+${OF}(.+?)\\s+(?:can|could|may|might)\\s+(not\\s+)?(?:also\\s+)?be\\s+${ART}(.+)$`)
 const RE_ONLY_FEW = new RegExp(`^only\\s+(?:a\\s+)?few\\s+${OF}(.+?)\\s+(?:are|is)\\s+(not\\s+)?${ART}(.+)$`)
+// "Only durable items are tables" (not "only a few", which is matched first)
+const RE_ONLY = new RegExp(`^only\\s+(?:the\\s+)?(.+?)\\s+(?:are|is)\\s+${ART}(.+)$`)
 const RE_FEW = new RegExp(`^(?:a\\s+)?few\\s+${OF}(.+?)\\s+(?:are|is)\\s+(not\\s+)?${ART}(.+)$`)
 const RE_ALL = new RegExp(`^(?:all|every|each|any)\\s+(?:the\\s+)?(.+?)\\s+(?:are|is)\\s+(not\\s+)?${ART}(.+)$`)
 const RE_NO = new RegExp(`^(?:no|none\\s+of\\s+the)\\s+(.+?)\\s+(?:are|is)\\s+${ART}(.+)$`)
@@ -155,6 +159,7 @@ interface Shape {
   y: string
   few: boolean
   possibility: boolean
+  only?: boolean
   warn?: string
 }
 
@@ -179,6 +184,10 @@ function shapeOf(sentence: string): Shape | null {
     return { form: some ? (not ? 'O' : 'I') : not ? 'E' : 'A', x, y, few: false, possibility: true }
   }
   if ((m = s.match(RE_ONLY_FEW))) return { form: 'I', x: m[1], y: m[3], few: true, possibility: false }
+  if ((m = s.match(RE_ONLY))) {
+    // the group after "Only" is the bigger one: "Only A are B" = "All B are A"
+    return { form: 'A', x: m[2], y: m[1], few: false, possibility: false, only: true, warn: `“${sentence.trim().replace(/[.;]+$/, '')}” was read as “All ${m[2]} are ${m[1]}”, with ${m[2]} tied to ${m[1]} alone: no other group can be linked to ${m[2]} unless the statements force it.` }
+  }
   if ((m = s.match(RE_FEW))) return { form: m[2] ? 'O' : 'I', x: m[1], y: m[3], few: false, possibility: false }
   if ((m = s.match(RE_NOT_ALL))) return { form: 'O', x: m[1], y: m[2], few: false, possibility: false }
   if ((m = s.match(RE_NO))) return { form: 'E', x: m[1], y: m[2], few: false, possibility: false }
@@ -264,7 +273,7 @@ export function parseQuestion(text: string): ParsedQuestion {
     const xi = reg.index(x)
     const yi = reg.index(y)
     if (xi === yi) return null
-    return { form: shape.form, x: xi, y: yi, few: shape.few, possibility: shape.possibility, text: line.replace(/\s+/g, ' ').replace(/[.;]+$/, '').trim() }
+    return { form: shape.form, x: xi, y: yi, few: shape.few, possibility: shape.possibility, ...(shape.only ? { only: true } : {}), text: line.replace(/\s+/g, ' ').replace(/[.;]+$/, '').trim() }
   }
 
   for (const l of stmtLines) {
