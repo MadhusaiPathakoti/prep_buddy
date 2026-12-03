@@ -118,6 +118,7 @@ export default function ReasoningSetup({ gameId, title, intro, groups, counts = 
     return (
       <MCQQuizRunner
         key={sessionKey}
+        replayWrong
         gameId={gameId}
         questions={questions}
         showCorrectInReview

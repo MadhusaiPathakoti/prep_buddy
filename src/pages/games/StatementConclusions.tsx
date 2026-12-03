@@ -31,6 +31,7 @@ export default function StatementConclusions() {
     return (
       <MCQQuizRunner
         key={sessionKey}
+        replayWrong
         gameId="statement-conclusions"
         questions={questions}
         showCorrectInReview

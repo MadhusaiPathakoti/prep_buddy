@@ -42,8 +42,8 @@ export default function withReplayWrong<Q extends { id: string }, P extends Runn
         {...(common as unknown as P & ReplayProps)}
         questions={round.questions}
         isReplay
-        // a replay never resumes a saved snapshot
-        {...({ initial: null } as object)}
+        // a replay never resumes a saved snapshot, and the solver hand-off (which saves the whole session) is not offered in it
+        {...({ initial: null, onCheckWithSolver: undefined } as object)}
         onRestart={() => {
           setRound(null)
           props.onRestart()

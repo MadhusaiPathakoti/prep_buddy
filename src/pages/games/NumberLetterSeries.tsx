@@ -46,6 +46,7 @@ export default function NumberLetterSeries() {
     return (
       <MCQQuizRunner
         key={sessionKey}
+        replayWrong
         gameId="number-letter-series"
         questions={questions}
         showCorrectInReview

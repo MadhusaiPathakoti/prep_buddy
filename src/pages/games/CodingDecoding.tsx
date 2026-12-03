@@ -39,6 +39,7 @@ export default function CodingDecoding() {
     return (
       <MCQQuizRunner
         key={sessionKey}
+        replayWrong
         gameId="coding-decoding"
         questions={questions}
         showCorrectInReview
