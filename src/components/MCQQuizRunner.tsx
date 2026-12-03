@@ -84,7 +84,7 @@ function MCQQuizRunnerBase({ gameId, questions, onExit, onRestart, showCorrectIn
 
   const reviewPrompt = current.instruction ? `${current.instruction}: ${current.term}` : current.term
   // a question with a map (Direction Sense) is reviewed with its story and the drawing
-  const reviewMap = { ...(current.map ? { map: current.map, context: current.context } : {}), ...(current.explain ? { explain: current.explain } : {}), ...(current.rankExplain ? { rankExplain: current.rankExplain } : {}), ...(current.ioExplain ? { ioExplain: current.ioExplain } : {}), ...(current.wordExplain ? { wordExplain: current.wordExplain } : {}) }
+  const reviewMap = { ...(current.map ? { map: current.map, context: current.context } : {}), ...(current.explain ? { explain: current.explain } : {}), ...(current.rankExplain ? { rankExplain: current.rankExplain } : {}), ...(current.ioExplain ? { ioExplain: current.ioExplain } : {}), ...(current.wordExplain ? { wordExplain: current.wordExplain } : {}), ...(current.formExplain ? { formExplain: current.formExplain } : {}) }
 
   function recordMiss(skipped: boolean) {
     setReviewItems((items) =>

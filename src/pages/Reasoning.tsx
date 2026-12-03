@@ -31,6 +31,13 @@ export const REASONING_GAMES = [
     icon: 'ABC',
   },
   {
+    id: 'meaningful-words',
+    title: 'Meaningful Words',
+    description: 'How many meaningful English words can be formed from the letters E, R, A and N, each used once? Or which of five words can be formed? Every arrangement is tried for you, one starting letter at a time.',
+    to: '/reasoning/meaningful-words',
+    icon: 'EARN',
+  },
+  {
     id: 'number-arrangement',
     title: 'Number Arrangement',
     description: 'Five three-digit numbers: the third lowest, the one beside it, digit tests, "if 3 is added to each…", swapped digits — with quick-solve tips.',

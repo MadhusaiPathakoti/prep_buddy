@@ -46,6 +46,7 @@ const NumberArrangement = lazy(() => import('./pages/games/NumberArrangement'))
 const DigitOperations = lazy(() => import('./pages/games/DigitOperations'))
 const DigitPositions = lazy(() => import('./pages/games/DigitPositions'))
 const WordRearrangement = lazy(() => import('./pages/games/WordRearrangement'))
+const MeaningfulWords = lazy(() => import('./pages/games/MeaningfulWords'))
 const FamilyTree = lazy(() => import('./pages/games/FamilyTree'))
 const StatementConclusions = lazy(() => import('./pages/games/StatementConclusions'))
 const NumberLetterSeries = lazy(() => import('./pages/games/NumberLetterSeries'))
@@ -188,6 +189,7 @@ export default function App() {
           <Route path="/reasoning/digit-operations" element={<DigitOperations />} />
           <Route path="/reasoning/digit-positions" element={<DigitPositions />} />
           <Route path="/reasoning/word-rearrangement" element={<WordRearrangement />} />
+          <Route path="/reasoning/meaningful-words" element={<MeaningfulWords />} />
           <Route path="/reasoning/family-tree" element={<FamilyTree />} />
           <Route path="/reasoning/statement-conclusions" element={<StatementConclusions />} />
           <Route path="/reasoning/number-letter-series" element={<NumberLetterSeries />} />

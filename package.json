@@ -31,6 +31,7 @@
     "verify:alpha-series": "tsx scripts/verify-alpha-series.ts",
     "verify:letter-pairs": "tsx scripts/verify-letter-pairs.ts",
     "verify:word-rearrange": "tsx scripts/verify-word-rearrange.ts",
+    "verify:meaningful-words": "tsx scripts/verify-meaningful-words.ts",
     "verify:number-arrangement": "tsx scripts/verify-number-arrangement.ts",
     "verify:digit-operations": "tsx scripts/verify-digit-operations.ts",
     "verify:digit-positions": "tsx scripts/verify-digit-positions.ts",
