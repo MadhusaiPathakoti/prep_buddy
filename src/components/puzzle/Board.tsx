@@ -260,6 +260,9 @@ export default function Board({
       );
     const single = pop(mask) === 1;
     const j = single ? bits(mask)[0] : -1;
+    // a person who has no value of this category (the other row's city): nothing to show
+    const padFrom = cat >= 2 ? p.cats[cat - 2].padFrom : undefined;
+    if (single && padFrom !== undefined && j >= padFrom) return <div className="min-h-[1rem]" />;
     const justFixed =
       single && fixed.has(cat === 0 ? `0.${j}.1.${f}` : `1.${f}.${cat}.${j}`);
     // the table cell behind a chip: person x at position f, or value x of category `cat` at position f

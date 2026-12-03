@@ -1028,6 +1028,28 @@ for (const s of SAMPLES.filter((x) => !x.family)) {
   }
 }
 
+// two rows with a city split by rows (each row has every city once), "the person working in Delhi in both rows", "the immediate neighbour of U"
+{
+  const sample = SAMPLES.find((x) => x.id === 'two-rows-cities-companies')
+  const r = sample ? parsePuzzle(sample.text) : null
+  const e = r?.puzzle ? enumerate(r.puzzle, 50) : null
+  if (!r?.puzzle || r.unparsed.length || !e) fail(`two rows, cities and companies: ${r?.errors.join('; ') || r?.unparsed.join(' | ')}`)
+  else if (e.sols.length !== 1) fail(`two rows, cities and companies: expected one arrangement, got ${e.sols.length}`)
+  else {
+    const pz = r.puzzle
+    const m = pz.rowLen as number
+    const row = (k: number) =>
+      pz.people
+        .map((nm, i) => ({ nm, p: e.sols[0].pos[i], i }))
+        .filter((o) => Math.floor(o.p / m) === k)
+        .sort((a, b) => a.p - b.p)
+        .map((o) => `${o.nm}${pz.cats[k].values[e.sols[0].val[k][o.i]][0]}${pz.cats[2].values[e.sols[0].val[2][o.i]][0]}`)
+        .join(' ')
+    // row 1: U Chandigarh Orange, V Mumbai Birla, P Kanpur Wipro, W Delhi Jio; row 2: T Kanpur Caps, R Chandigarh Infosys, S Mumbai Reliance, Q Delhi Tata
+    if (row(0) !== 'UCO VMB PKW WDJ' || row(1) !== 'TKC RCI SMR QDT') fail(`two rows, cities and companies: wrong arrangement ${row(0)} / ${row(1)}`)
+  }
+}
+
 // mistakes in the input are reported, not guessed at
 for (const [label, text, needle] of [
   ['no people', 'Hello there. A lives above B.', 'list of people'],

@@ -190,11 +190,12 @@ function numberPredicate(txt: string): ((v: number) => boolean) | null {
 }
 
 function parseCategorySentence(s: string): CatSentence | null {
-  const m = s.match(/\bdifferent\s+([a-z][a-z' ]*?)\s*(?:-|:|\(|\bamong\b|\bnamely\b)\s*(.+)$/i)
+  const m = s.match(/\bdifferent\s+([a-z][a-z' ]*?)\s*,?\s*(?:-|:|\(|\bamong\b|\bnamely\b)\s*(.+)$/i)
   if (!m) return null
   let rest = m[2].replace(/\([^)]*\)/g, ' ').replace(/[.)]+\s*$/, '')
   rest = rest.replace(/\s+/g, ' ').trim()
   rest = rest.replace(/[,;]?\s*(?:(?:but|though|although)\s+)?not\s+(?:necessarily\s+)?in\s+the\s+same\s+order\.?\s*$/i, '').trim() // "… but not in the same order"
+  rest = rest.replace(/[,;]?\s*with\s+(?:one|two|three|four|\d+)\s+[a-z ]+?(?:working|living|staying|liking|having)?\s*(?:in|at|for)?\s*(?:each|every|a)\s+[a-z]+\.?\s*$/i, '').trim() // "… with two friends working in each city"
   rest = rest.replace(/[\s-]+(?:in|within|during|over|of)\s+(?:a|an|the|one)\s+(?:same\s+)?(?:week|month|year|day)\b.*$/i, '').trim().replace(/^(?:namely|viz\.?)\s+/i, '') // "… Bajaj and Benelli in a week"
   if (!rest.includes(',') && !/\band\b/i.test(rest)) return null
   // "₹55,000, ₹70,000": a comma between digit groups of three is a thousands separator, not a list separator
@@ -230,6 +231,8 @@ interface Lexicon {
   rowLen?: number
   /** axis 'order' made of (month, date) slots: the months in calendar order and the dates; slot = month * dates + date */
   birth?: { months: string[]; dates: number[]; slotMode?: boolean }
+  /** a category split by rows (two facing rows): category of row 1 → category of row 2; a plain value name means "in either row" */
+  splitAlt?: Map<number, number>
   /** people face north or south: index (within the categories) of the 'direction' category */
   dirCat?: number
   /** axis 'order' made of numbers (birth years) or calendar names (months, weekdays): the number of every position on the calendar, and the base year that turns a year into an age */
@@ -395,7 +398,7 @@ function norm(t: string, ments?: Term[], axis?: Axis, mirror?: boolean): string 
   s = s.replace(/(@\d+)\s+colou?r\b(?:\s+(?:box|one))?/g, '$1')
   s = s.replace(/\b(?:boxes|persons|people|friends|students|members|individuals)\s+(?=@\d)/g, '')
   // "the person from @3" / "the one who likes @3" → "@3";  "@3 person" → "@3"
-  s = s.replace(/\b(?:the\s+)?(?:person|one|man|woman|friend|student|employee|boy|girl|individual|member|box|event)\s+(?:(?:who|that|which)\s+(?:[a-z]+\s+){0,2}?|to be sent to\s+)?(?:from|in|at|of|with)?\s*(?=@\d)/g, '')
+  s = s.replace(/\b(?:the\s+)?(?:persons?|people|ones?|man|woman|friends?|students?|employees?|boys?|girls?|individuals?|members?|box|events?)\s+(?:(?:who|that|which)\s+(?:[a-z]+\s+){0,2}?|to be sent to\s+|(?:working|living|staying|sitting|seated|standing|placed)\s+)?(?:from|in|at|of|with|for)?\s*(?=@\d)/g, '')
   s = s.replace(/(@\d+)\s+(?:person|one|man|woman|friend|student|employee|boy|girl|box|event)\b/g, '$1')
   s = s.replace(/(@\d+)\s+(?:years?\s+)?old\b/g, '$1') // "the person who is 29 years old"
   s = s.replace(/\bthe\s+(?=@)/g, '')
@@ -655,6 +658,10 @@ function interpretClauseRaw(s: string, ments: Term[], lex: Lexicon): Atom[] | nu
     if (g) return g
   }
   if (!grid) {
+
+  // "T and R sit together", "the persons working in Tata and Reliance sit together": next to each other
+  const together = s.match(new RegExp(`^${ENT}\\s+and\\s+${ENT}\\s+(?:are\\s+)?(?:sit|sits|sitting|stand|stands|standing|seated|placed)?\\s*together$`))
+  if (together) return [{ t: 'adj', x: M(together[1]), y: M(together[2]), neg }]
 
   // "Birthdays of C and E are on consecutive turns": next to each other in the order
   const consec = s.match(new RegExp(`${ENT}\\s+and\\s+${ENT}\\s+(?:are|is)\\s+(?:[a-z]+\\s+){0,3}?consecutive\\s+(?:turns?|dates?|days?|places?|positions?|birthdays?)`))
@@ -963,6 +970,11 @@ function interpretClauseRaw(s: string, ments: Term[], lex: Lexicon): Atom[] | nu
     const ids = (s.match(/@(\d+)/g) ?? []).map((t) => M(t.slice(1)))
     const cat = (t: Term) => (t.k === 'p' ? -1 : t.k === 'v' ? t.c : -2)
     const vars = ids.filter(isVar)
+    // "the person facing U works in Delhi": the derived person (across from U) is the one with that value, i.e. the same place
+    if (ids.length === 2 && vars.length === 1 && lex.axis === 'tworow') {
+      const d = ids.find((t) => !isVar(t)) as Term
+      return [{ t: 'diff', x: d, y: vars[0], d: 0, neg }]
+    }
     if (vars.length !== ids.length) return null // "the one who faces E" has no row of its own in the tables, so it cannot be linked directly
     if (/\bneither\b/.test(s) && /\bnor\b/.test(s) && vars.length === 3) {
       const [a, b, c] = vars
@@ -1243,7 +1255,57 @@ function compoundClause(s: string, ments: Term[], lex: Lexicon): Atom[] | null {
   return null
 }
 
+/**
+ * Clues about people in two facing rows where an attribute is split by rows ("the person working in Delhi" is one person in each row;
+ * "the immediate neighbour of U" is the one on the left or the one on the right): every reading is tried, and the clue says
+ * "one of them" (an either-or) when it is positive and "all of them" (every reading is denied) when it is negative.
+ * The readings that cannot hold (a neighbour in the other row, a seat that does not exist) are false for every arrangement, so they drop out.
+ */
 function parseClueText(sentence: string, lex: Lexicon): Atom[] | null {
+  const split = lex.splitAlt
+  const hasNeighbour = lex.axis === 'tworow' && /\bthe\s+immediate\s+neighbou?rs?\s+of\b/i.test(sentence)
+  if (!split && !hasNeighbour) return parseClueTextOne(sentence, lex)
+  const cityNames = split ? lex.cats[[...split.keys()][0]].values.slice(0, lex.rowLen ?? 0) : []
+  const names = cityNames.map(escapeRe).join('|')
+  const cityRe = cityNames.length ? new RegExp(`\\b(${names})\\b(?!\\s+(?:in|of)\\s+(?:the\\s+)?(?:both\\s+rows|row\\s*[12]|first row|second row))`, 'gi') : null
+  const both = cityNames.length ? sentence.match(new RegExp(`^(.*?)\\b(${names})\\s+in\\s+both\\s+rows\\b(.*)$`, 'i')) : null
+  if (both) {
+    // "The persons working in Delhi in both rows sit at the extreme ends of their respective rows": the same statement for each row
+    const one = (row: number) =>
+      `${both[1]}${both[2]} in Row ${row}${both[3].replace(/\s+of\s+their\s+respective\s+rows?/i, ' of the row').replace(/\bsit\b/, 'sits').replace(/\bends\b/, 'end')}`.replace(/\bThe persons\b/, 'The person').replace(/\bthe persons\b/, 'the person')
+    const a = parseClueText(one(1), lex)
+    const b = parseClueText(one(2), lex)
+    return a && b ? [...a, ...b] : null
+  }
+  // two statements in one sentence: "T and R sit together, and R faces the person working in Kanpur"
+  const parts = sentence.split(/,\s+and\s+(?=[A-Z]\b|the\s)/)
+  if (parts.length > 1) {
+    const all: Atom[] = []
+    for (const part of parts) {
+      const r = parseClueText(part, lex)
+      if (!r) return null
+      all.push(...r)
+    }
+    return all
+  }
+  // readings: every plain city name → "in Row 1" / "in Row 2"; "the immediate neighbour of" → the one on the left / on the right
+  let variants: string[] = [sentence]
+  if (cityRe) variants = variants.flatMap((v) => (v.match(cityRe) ? [1, 2].map((row) => v.replace(cityRe, (m) => `${m} in Row ${row}`)) : [v]))
+  if (hasNeighbour) variants = variants.flatMap((v) => ['left', 'right'].map((side) => v.replace(/\bthe\s+immediate\s+neighbou?rs?\s+of\b/i, `the one immediately to the ${side} of`)))
+  if (variants.length === 1) return parseClueTextOne(variants[0], lex)
+  variants = [...new Set(variants)].slice(0, 8)
+  const results = variants.map((v) => parseClueTextOne(v, lex)).filter((r): r is Atom[] => !!r && r.length > 0)
+  if (!results.length) return null
+  const negative = /\b(?:not|neither|nor|never)\b|n't/i.test(sentence)
+  if (negative) {
+    const seen = new Set<string>()
+    return results.flat().filter((a) => !seen.has(JSON.stringify(a)) && !!seen.add(JSON.stringify(a)))
+  }
+  if (results.some((r) => r.length !== 1)) return null
+  return [results.slice(1).reduce<Atom>((acc, r) => ({ t: 'logic', op: 'or', a: acc, b: r[0] }), results[0][0])]
+}
+
+function parseClueTextOne(sentence: string, lex: Lexicon): Atom[] | null {
   const { text, ments } = extract(sentence.replace(/[.]+$/, ''), lex)
   if (ments.length === 0) {
     // "The persons sitting at the corners are facing opposite directions": the two ends of a row of people who face either way
@@ -1458,7 +1520,7 @@ function orderFromList(values: string[]): OrderInfo | null {
 /** statements that only restate the setup ("Each person was born in one month only.") — nothing to solve, so nothing to warn about */
 const isFiller = (s: string): boolean =>
   /^each corner\b/i.test(s) || /^the base year\b/i.test(s) || /\bon which no (?:one|person|candidate|friend)\b/i.test(s) || /^only one (?:person|friend|candidate|student)\b[^.]*\b(?:given|each|one) day\b/i.test(s) || /^(?:they|all of them|each of them)\b[^.]*\b\d+(?:st|nd|rd|th)\b[^.]*\b(?:each|every) month\b/i.test(s) || /^the week (?:is )?(?:start|begin)/i.test(s) || /^(?:all of them|everyone|everybody|each of them|they all)\s+(?:are\s+)?fac(?:e|es|ing)\b/i.test(s) || /^(?:one|two|three|four|only|exactly|no|any)\b[^.]*\b(?:dates?|days?)\b[^.]*\b(?:vacant|empty|free|unoccupied)\b/i.test(s) || /^(?:each|every)\s+(?:day|date)\b[^.]*\bonly one\b/i.test(s) || /^the distance between\b/i.test(s) || /^the (?:persons?|people),? who (?:sit|sits|are sitting) at the (?:side|corner)s?\b/i.test(s) || /^(?![^.]*\bfacing\s+(?:opposite|different|same)\b)\w+\s+(?:people|persons)\s+(?:are\s+)?sitting\s+at\s+the\s+corners\b/i.test(s) || /^no seat is\b/i.test(s) || (/^(?:the\s+)?(?:people|persons)\s+(?:sitting|seated)\s+(?:at|on)\s+the\s+corners\b/i.test(s) && !/\bfacing\s+(?:opposite|different|same)\b/i.test(s)) ||
-  /^some (?:of them |persons |people )?(?:are )?facing\b/i.test(s) || /^some clues\b/i.test(s) || /^(?:\w+)\s+(?:persons?|people)\s+(?:are\s+)?facing\s+(?:north|south)\b[^.]*\b(?:remaining|rest|others?)\b[^.]*\bfacing\s+(?:north|south)/i.test(s) || /^each of them (?:likes?|has|have|owns?|plays?|drinks?|eats?|prefers?)\s+(?:one|a|an)\s+[a-z]+\s*\.?$/i.test(s) ||
+  /^some (?:of them |persons |people )?(?:are )?facing\b/i.test(s) || /^some clues\b/i.test(s) || /^\w+ (?:friends|persons|people|colleagues|students|members)\b[^.]*\bnamely\b[^.]*\b(?:together|lunch|dinner|party|hotel|restaurant)\b/i.test(s) || /^(?:\w+)\s+(?:persons?|people)\s+(?:are\s+)?facing\s+(?:north|south)\b[^.]*\b(?:remaining|rest|others?)\b[^.]*\bfacing\s+(?:north|south)/i.test(s) || /^each of them (?:likes?|has|have|owns?|plays?|drinks?|eats?|prefers?)\s+(?:one|a|an)\s+[a-z]+\s*\.?$/i.test(s) ||
   /^(?:not more than|at most|only) one (?:person|box|friend|student)\b[^.]*\bsame\b/i.test(s) || /^(?:each|every)\s+(?:person|one|of them|friend|student)\b[^.]*\b(?:only|exactly one)\b/i.test(s) || /^no\s+two\b/i.test(s) || /\bwith respect to\b[^.]*\bfacing\b/i.test(s) || /^\(?\s*left and right\b/i.test(s) || /^\(?\s*(?:the\s+)?(?:bottommost|lowermost|lowest|ground|topmost|position 1)\b[^.]*\b(?:numbered|is the bottom)\b/i.test(s)
 
 /** sentences that only describe how the building is laid out ("Flat A is to the west of Flat B", "All the flats are of same size") */
@@ -1717,6 +1779,7 @@ function parsePuzzleFixed(raw: string): ParseResult {
   let yearValues = null as number[] | null // birth years when the positions are years
   const cats: Category[] = []
   const used = new Set<number>([headerIdx])
+  const splitAlt = new Map<number, number>() // a category split by rows: the first row's category → the second row's
   let manyIdx: number | undefined // a category with fewer values than people (activities, …): several people share a value
   const manyRules: CountRule[] = []
   const padClue = new Map<number, Atom[]>() // sentence index → the atoms of a sentence that only says who has no value of a category
@@ -1762,6 +1825,29 @@ function parsePuzzleFixed(raw: string): ParseResult {
         used.delete(k)
         result.warnings.push(`Only ${has.length} of the ${n} ${only[1].toLowerCase() === 'vowel' ? 'events whose name starts with a vowel' : 'events whose name starts with a consonant'} have a ${cs.name}; the other ${lack.length} (${lack.map((i) => people[i]).join(', ')}) have none.`)
       }
+    }
+    // two facing rows, one value of the category in each row ("four cities, two friends in each; no two in the same row are in the same city"):
+    // the values are split into one category per row (the people of the other row get an interchangeable "(none)"), so every value is one person
+    if (tworow && cs.values.length === n / 2 && rowPeople[0].length === n / 2 && rowPeople[1].length === n / 2 && new Set(cs.values.map((v) => v.toLowerCase())).size === cs.values.length) {
+      const real = cs.values
+      const half = n / 2
+      const ca = cats.length
+      const mk = (row: number): Category => ({
+        name: `${cs.name} (row ${row + 1})`,
+        values: [...real, ...Array.from({ length: half }, (_, d) => '(none)' + '​'.repeat(d))],
+        aliases: [...real.map((v) => (row === 0 ? [v, `${v} in row 1`, `${v} of row 1`, `${v} in the first row`] : [`${v} in row 2`, `${v} of row 2`, `${v} in the second row`])), ...Array.from({ length: half }, () => [] as string[])],
+        padFrom: half,
+      })
+      cats.push(mk(0), mk(1))
+      splitAlt.set(ca, ca + 1)
+      const atoms: Atom[] = []
+      rowPeople[1].forEach((nm) => real.forEach((_, v) => atoms.push({ t: 'link', x: { k: 'p', i: people.indexOf(nm) }, y: { k: 'v', c: ca, i: v }, neg: true })))
+      rowPeople[0].forEach((nm) => real.forEach((_, v) => atoms.push({ t: 'link', x: { k: 'p', i: people.indexOf(nm) }, y: { k: 'v', c: ca + 1, i: v }, neg: true })))
+      const same = sentences.findIndex((x) => /^no two (?:persons?|people|friends)\b[^.]*\bsame\b[^.]*\bsame row\b/i.test(x))
+      const at = same >= 0 ? same : k
+      padClue.set(at, atoms)
+      result.warnings.push(`Each row has every ${cs.name} once (${half} values, ${half} people in a row), so the ${cs.name} is read as one ${cs.name} per row.`)
+      return
     }
     if (cs.values.length !== n) {
       // "They also like three different activities i.e. Cooking, Dancing and Painting": fewer values than people — several people share one
@@ -1873,11 +1959,12 @@ function parsePuzzleFixed(raw: string): ParseResult {
   const topDown = axis === 'floor' && topDownText
   axisGuess = axis
   const allValues = cats.flatMap((c) => c.values.map((v) => v.toLowerCase()))
-  if (new Set(allValues).size !== allValues.length) result.warnings.push('Some values appear in more than one category, which can confuse clue reading.')
+  if (!splitAlt.size && new Set(allValues).size !== allValues.length) result.warnings.push('Some values appear in more than one category, which can confuse clue reading.')
   for (const v of allValues) if (people.some((p) => p.toLowerCase() === v)) result.warnings.push(`"${v}" is both a person and a value.`)
 
   const lex = buildLexicon(people, slotCat !== undefined ? cats.slice(0, -1) : cats, axis, topDown, order?.labels, building ? { cols: building.cols, flats: building.flats } : undefined, rowLen)
   lex.dirCat = dirCat
+  lex.splitAlt = splitAlt.size ? splitAlt : undefined
   const baseYear = text.match(/\bbase year\b[^.]*?\b(\d{4})\b/i)
   const calValues = yearValues ?? (bday || unordered ? null : calendarValues(order))
   lex.values = calValues ?? undefined
