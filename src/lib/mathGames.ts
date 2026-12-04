@@ -198,7 +198,7 @@ export const SHORTCUT_GAMES: MathGame[] = [
   {
     id: 'series-warmup',
     title: 'Number Series Warm-up',
-    description: 'Type the next term: squares, cubes, n² ± n, primes, running totals, interleaved series.',
+    description: 'Type the next or the missing term: squares, cubes, n² ± n, primes, running totals, digit sums, interleaved series.',
     to: '/maths/series-warmup',
     icon: '1·4·9',
   },

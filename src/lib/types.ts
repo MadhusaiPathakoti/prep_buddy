@@ -10,6 +10,10 @@ export interface Question {
   reviewPrompt?: string
   /** Text joining prompt and answer in the review list (default " = "); fill-in-the-blank games use " → ". */
   reviewJoiner?: string
+  /** Replaces the game's usual text after the prompt, e.g. "" when the prompt already contains the gap (a series with a "?" in the middle). */
+  promptSuffix?: string
+  /** Replaces the game's usual hint in the empty answer box, e.g. "missing?". */
+  answerHint?: string
 }
 
 export type CheckResult = 'correct' | 'wrong' | 'incomplete'

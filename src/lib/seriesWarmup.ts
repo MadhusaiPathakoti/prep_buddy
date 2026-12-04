@@ -18,6 +18,8 @@ const sum = (n: number, f: (j: number) => number) => {
   return s
 }
 const fact = (k: number): number => (k <= 1 ? 1 : k * fact(k - 1))
+/** 146 -> 1 + 4 + 6 = 11 */
+const digitSum = (n: number): number => [...String(n)].reduce((a, d) => a + Number(d), 0)
 
 interface Family {
   id: string
@@ -103,6 +105,13 @@ function allHypotheses(): Predictor[] {
     out.push((t) => {
       for (let i = 0; i + 1 < t.length; i++) if ((i + 1) * t[i] + c !== t[i + 1]) return null
       return t.length * t[t.length - 1] + c
+    })
+  }
+  // add (or subtract) the sum of the digits of the previous term
+  for (const sign of [1, -1]) {
+    out.push((t) => {
+      for (let i = 0; i + 1 < t.length; i++) if (t[i] + sign * digitSum(t[i]) !== t[i + 1]) return null
+      return t[t.length - 1] + sign * digitSum(t[t.length - 1])
     })
   }
   // polynomials of degree ≤ 3 through every shown term
@@ -226,6 +235,54 @@ function interleaved(): Question | null {
   }
 }
 
+/**
+ * Each term is the previous one plus (or minus) the sum of ITS digits: 124, 131, 136, 146, 157, 170 (124 + 1+2+4 = 131 …).
+ * The gaps (7, 5, 10, 11, 13) look random until you check the digits. Shown either as "type the next term" or, as in the exam,
+ * with one term missing from the middle: 124, 131, 136, ?, 157, 170.
+ */
+function digitSumSeries(level: Level): Question | null {
+  const sign = level === 'hard' && chance(0.35) ? -1 : 1
+  const start = sign === 1 ? between(level === 'hard' ? 120 : 100, level === 'hard' ? 4800 : 700) : between(300, 9000)
+  const terms: number[] = [start]
+  for (let i = 0; i < 6; i++) terms.push(terms[i] + sign * digitSum(terms[i]))
+  if (terms.some((t) => t < 1 || t > 99999)) return null
+  const verb = sign === 1 ? 'plus' : 'minus'
+  const step = (a: number, b: number) => `${a} ${sign === 1 ? '+' : '−'} ${digitSum(a)} = ${b}   (digits of ${a}: ${[...String(a)].join(' + ')} = ${digitSum(a)})`
+  const hint = `The terms ${sign === 1 ? 'grow' : 'fall'} slowly by uneven amounts, so check whether each change is the digit sum of the term before it.`
+
+  if (chance(0.6)) {
+    // one term hidden from the middle of six
+    const shown = terms.slice(0, 6)
+    const hidden = between(2, 3)
+    const answer = shown[hidden]
+    // a different value in the gap must not also fit the series under any other rule we know
+    const lo = Math.min(shown[hidden - 1], shown[hidden + 1])
+    const hi = Math.max(shown[hidden - 1], shown[hidden + 1])
+    for (let v = lo; v <= hi; v++) {
+      if (v === answer) continue
+      const alt = shown.slice(0, hidden).concat([v], shown.slice(hidden + 1, 5))
+      if (predictions(alt).has(shown[5])) return null
+    }
+    if (new Set(shown).size < 6) return null
+    const prompt = shown.map((t, i) => (i === hidden ? '?' : String(t))).join(', ')
+    return {
+      id: qid('sw'),
+      prompt,
+      answer,
+      displayAnswer: String(answer),
+      promptSuffix: '',
+      answerHint: 'missing?',
+      reviewJoiner: ' → missing term ',
+      note: `${hint}\nEach term = previous ${verb} the sum of its digits.\n${shown
+        .slice(0, 5)
+        .map((t, i) => `${step(t, shown[i + 1])}${i + 1 === hidden ? '  ← the missing term' : ''}`)
+        .join('\n')}`,
+    }
+  }
+  const shown = terms.slice(0, 5)
+  return finalise(shown, terms[5], `${hint}\nEach term = previous ${verb} the sum of its digits.\n${shown.map((t, i) => step(t, terms[i + 1])).join('\n')}`)
+}
+
 function finalise(terms: number[], answer: number, note: string): Question | null {
   if (terms.some((t) => !Number.isFinite(t) || t < 1 || t > 99999) || !Number.isFinite(answer) || answer < 1 || answer > 99999) return null
   if (new Set(terms).size < 4) return null
@@ -236,10 +293,15 @@ function finalise(terms: number[], answer: number, note: string): Question | nul
 
 function make(level: Level): Question | null {
   if (level === 'easy') return fromFamily('easy')
-  if (level === 'medium') return chance(0.2) ? fromRecurrence('medium') : fromFamily('medium')
+  if (level === 'medium') {
+    const m = Math.random()
+    if (m < 0.15) return digitSumSeries('medium')
+    return m < 0.35 ? fromRecurrence('medium') : fromFamily('medium')
+  }
   const r = Math.random()
-  if (r < 0.3) return interleaved()
-  if (r < 0.5) return fromRecurrence('hard')
+  if (r < 0.18) return digitSumSeries('hard')
+  if (r < 0.4) return interleaved()
+  if (r < 0.55) return fromRecurrence('hard')
   return fromFamily('hard')
 }
 

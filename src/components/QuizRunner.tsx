@@ -228,7 +228,7 @@ function QuizRunnerBase({
           ].join(' ')}
         >
           {current.prompt}
-          <span className="whitespace-pre text-slate-300 dark:text-slate-600">{promptSuffix}</span>
+          <span className="whitespace-pre text-slate-300 dark:text-slate-600">{current.promptSuffix ?? promptSuffix}</span>
         </div>
 
         {revealAnswer !== null ? (
@@ -243,7 +243,7 @@ function QuizRunnerBase({
             autoComplete="off"
             autoCorrect="off"
             spellCheck={false}
-            placeholder={answerHint ?? '?'}
+            placeholder={current.answerHint ?? answerHint ?? '?'}
             className={[
               'mt-6 w-40 rounded-xl border-2 bg-slate-50 dark:bg-slate-800 px-4 py-3 text-center font-mono text-3xl font-bold text-slate-900 dark:text-slate-100 outline-none transition-colors',
               feedback === 'correct' ? 'border-emerald-400 bg-emerald-50 dark:bg-emerald-500/10' : '',

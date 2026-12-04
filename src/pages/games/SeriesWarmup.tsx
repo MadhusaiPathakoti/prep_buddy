@@ -10,8 +10,9 @@ export default function SeriesWarmup() {
       title="Number Series Warm-up"
       intro={
         <p>
-          Five terms are shown — type the next one. This is about instant recognition of the standard series (squares, cubes, n² ± n, primes,
-          running totals), so the answer is a single number you type, not an option to pick. Each series has exactly one sensible next term.
+          Terms are shown — type the next one, or the one missing from the middle (like 124, 131, 136, ?, 157, 170). This is about instant
+          recognition of the standard series (squares, cubes, n² ± n, primes, running totals, digit sums), so the answer is a single number you
+          type, not an option to pick. Each series has exactly one sensible answer.
         </p>
       }
       learn={
@@ -26,6 +27,10 @@ export default function SeriesWarmup() {
             <strong>Running totals:</strong> 1, 5, 14, 30, 55 add 1², 2², 3² … Check the differences: if they are a famous series (squares, primes), it is a running total.
           </p>
           <p>
+            <strong>Slow growth, uneven gaps:</strong> check the digit sum. 124, 131, 136, 146, 157, 170: each gap is the digit sum of the term before it
+            (124 + 1+2+4 = 131, 131 + 1+3+1 = 136, 136 + 1+3+6 = 146). With a term missing, work forwards from the term before the gap.
+          </p>
+          <p>
             <strong>Two series mixed:</strong> if the terms zig-zag, read the odd positions and the even positions separately.
           </p>
         </>
@@ -37,8 +42,8 @@ export default function SeriesWarmup() {
           defaultId: 'medium',
           options: [
             { id: 'easy', label: 'Easy', description: 'squares, cubes, primes, powers, n² ± n' },
-            { id: 'medium', label: 'Medium', description: 'k³ ± k, running totals, factorials, ×m + c' },
-            { id: 'hard', label: 'Hard', description: 'fourth powers, products of primes, two interleaved series' },
+            { id: 'medium', label: 'Medium', description: 'k³ ± k, running totals, factorials, ×m + c, add the digit sum' },
+            { id: 'hard', label: 'Hard', description: 'fourth powers, products of primes, interleaved series, add or subtract the digit sum' },
             { id: 'mixed', label: 'Mixed', description: 'a blend of all three' },
           ],
         },
