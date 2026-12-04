@@ -517,4 +517,10 @@ Manager. The HR is not an immediate neighbour of the Vice-President. The CEO
 sits second to the left of T. T is not an immediate neighbour of W. The CEO is an
 immediate neighbour of both the Clerk and the President.`,
   },
+  {
+    id: 'flats-no-list',
+    title: 'Two flats per floor, people not listed',
+    text: `Ten persons live in five storied building, which has two flats (Flat X and Flat Y) on each floor. The bottommost floor is numbered as 1 and the floor immediately above it is numbered as 2 and so on. Flat X is towards the west of Flat Y such that the 1st floor of flat X is towards the west of 1st floor of Flat Y and so on. The dimension of each flat is same.
+R lives two floors above T and both live in the same flat. U and R live on the same floor, and U lives to the east of R. M lives three floors above Q but not in same type of flat. Q lives one floor below S. V and N live on the same floor. P lives above O but in different type of flats. P and N live in same type of flat. O live three floors below V and both live in the flat X.`,
+  },
 ]

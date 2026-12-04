@@ -1069,6 +1069,27 @@ for (const s of SAMPLES.filter((x) => !x.family)) {
   }
 }
 
+// a building with two flats per floor described in one sentence ("which has two flats (Flat X and Flat Y) on each floor"), people not listed,
+// "…, but not in same type of flat", "… and both live in the flat X", "U and R live on the same floor, and U lives to the east of R"
+{
+  const sample = SAMPLES.find((x) => x.id === 'flats-no-list')
+  const r = sample ? parsePuzzle(sample.text) : null
+  const e = r?.puzzle ? enumerate(r.puzzle, 50) : null
+  if (!r?.puzzle || r.unparsed.length || !e) fail(`flats, people not listed: ${r?.errors.join('; ') || r?.unparsed.join(' | ')}`)
+  else if (e.sols.length !== 1) fail(`flats, people not listed: expected one arrangement, got ${e.sols.length}`)
+  else {
+    const pz = r.puzzle
+    const flats = r.summary?.flats?.join('')
+    const cell = (nm: string) => {
+      const p = e.sols[0].pos[pz.people.indexOf(nm)]
+      return `${Math.floor(p / 2) + 1}${flats?.[p % 2]}`
+    }
+    // floor 5: V X, N Y; floor 4: M X, P Y; floor 3: R X, U Y; floor 2: O X, S Y; floor 1: T X, Q Y
+    const got = 'VNMPRUOSTQ'.split('').map(cell).join(' ')
+    if (flats !== 'XY' || got !== '5X 5Y 4X 4Y 3X 3Y 2X 2Y 1X 1Y') fail(`flats, people not listed: wrong arrangement ${flats} ${got}`)
+  }
+}
+
 // mistakes in the input are reported, not guessed at
 for (const [label, text, needle] of [
   ['no people', 'Hello there. A lives above B.', 'list of people'],

@@ -39,8 +39,18 @@ export async function readPuzzleImage(file: Blob, kind: OcrKind = 'puzzle'): Pro
   } catch {
     return { ok: false, error: 'That image could not be opened.' }
   }
+  // The AI service is sometimes slow for one request and quick for the next, so a timeout is tried once more before giving up.
+  const first = await requestText(image, kind, 30000)
+  if (first.ok || !first.retry) return first.ok ? first : { ok: false, error: first.error }
+  const second = await requestText(image, kind, REQUEST_TIMEOUT_MS)
+  return second.ok ? second : { ok: false, error: second.error }
+}
+
+type Attempt = { ok: true; text: string } | { ok: false; error: string; retry: boolean }
+
+async function requestText(image: string, kind: OcrKind, timeoutMs: number): Promise<Attempt> {
   const controller = new AbortController()
-  const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS)
+  const timer = setTimeout(() => controller.abort(), timeoutMs)
   try {
     const res = await fetch('/api/puzzleOcr', {
       method: 'POST',
@@ -50,12 +60,14 @@ export async function readPuzzleImage(file: Blob, kind: OcrKind = 'puzzle'): Pro
     })
     const data = await res.json().catch(() => null)
     if (res.ok && data && typeof data.text === 'string') return { ok: true, text: data.text }
-    if (res.status === 429) return { ok: false, error: 'Too many screenshots in a short time — wait a minute, or paste the text instead.' }
-    if (res.status === 404) return { ok: false, error: 'Reading screenshots needs the app server. Paste the puzzle text instead.' }
-    return { ok: false, error: typeof data?.error === 'string' ? data.error : 'Could not read the image. Paste the puzzle text instead.' }
+    if (res.status === 429) return { ok: false, retry: false, error: 'Too many screenshots in a short time — wait a minute, or paste the text instead.' }
+    if (res.status === 404) return { ok: false, retry: false, error: 'Reading screenshots needs the app server. Paste the puzzle text instead.' }
+    // 504 = the AI service did not answer in time, 502 = it failed this once: a second try often works
+    const message = typeof data?.error === 'string' ? data.error : 'Could not read the image. Paste the puzzle text instead.'
+    return { ok: false, retry: res.status === 504 || (res.status === 502 && !/could not find puzzle text/i.test(message)), error: message }
   } catch (err) {
     const timedOut = err instanceof DOMException && err.name === 'AbortError'
-    return { ok: false, error: timedOut ? 'Reading the image took too long. Try a tighter crop, or paste the text.' : 'Could not reach the server. Paste the puzzle text instead.' }
+    return { ok: false, retry: timedOut, error: timedOut ? 'Reading the image took too long. Try a tighter crop, or paste the text.' : 'Could not reach the server. Paste the puzzle text instead.' }
   } finally {
     clearTimeout(timer)
   }

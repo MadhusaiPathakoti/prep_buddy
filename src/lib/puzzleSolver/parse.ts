@@ -59,6 +59,8 @@ function normalizeText(raw: string): string {
     .replace(/[‐-―−]/g, '-')
     .replace(/[‘’]/g, "'")
     .replace(/[“”]/g, '"')
+    .replace(/\$\s*(\d+)\s*\^\s*\{?\s*(?:\\(?:text|mathrm)\s*)?\{?\s*(st|nd|rd|th)\s*\}?\s*\}?\s*\$/g, '$1$2') // a screenshot read as LaTeX: "$1^{\text{st}}$" → "1st"
+    .replace(/\$([^$\n]*)\$/g, '$1')
     .replace(/\bviz\.?\s*,?\s*/gi, ' - ') // "Seven persons viz. A, B, C" / "different profession viz. Dentist, Farmer"
     .replace(/\bi\.\s*e\.\s*,?/gi, ' - ') // "different fruits i.e., Banana, Cherry …" introduces the list like a dash would
     .replace(/(\d)\s+(st|nd|rd|th)\b/gi, '$1$2') // "sits 4 th to the right" copied with a gap
@@ -603,8 +605,38 @@ function interpretBirth(s: string, ments: Term[], lex: Lexicon): Atom[] | null {
 }
 
 /** Clues about a building with several flats per floor: same floor, different lettered flats, north-east of, above in the same flat … */
-function interpretGrid(s: string, ments: Term[]): Atom[] | null {
+function interpretGrid(s: string, ments: Term[], lex?: Lexicon): Atom[] | null {
   const M = (k: string): Term => ments[Number(k)]
+  // two statements in one sentence: "U and R live on the same floor, and U lives to the east of R"
+  const parts = s.split(/(?<=[a-z])\s+and\s+(?=@\d+\s+(?:lives?|stays?|is|are)\b)/)
+  if (parts.length > 1) {
+    const all: Atom[] = []
+    for (const part of parts) {
+      const r = interpretGrid(part, ments, lex)
+      if (!r) return null
+      all.push(...r)
+    }
+    return all
+  }
+  // a trailing statement about the flats: "…, but not in same type of flat", "…, but in different type of flats", "… and both live in the same flat", "… and both live in the flat X"
+  const tail = s.match(/^(.*?)\s*,?\s+(?:but|and)\s+(?:both\s+)?(?:(?:live|lives|are|is|stay|stays)\s+)?(not\s+)?in\s+(?:the\s+)?(?:(same|different)\s+(?:type\s+of\s+|lettered\s+)?flats?(?:\s+type)?|(?:flat\s+)?colx(\d+))\s*$/)
+  if (tail && !/\bnot\b/.test(tail[1])) {
+    const main = interpretGrid(tail[1], ments, lex)
+    const first = main?.[0]
+    if (main && first && first.t === 'grid') {
+      if (tail[3]) {
+        const same = (tail[3] === 'same') !== !!tail[2]
+        return [...main, { t: 'grid', x: first.x, y: first.y, col: same ? 'eq' : 'ne' }]
+      }
+      const cols = lex?.cols ?? 0
+      if (cols) {
+        const col = Number(tail[4])
+        const fs = Array.from({ length: lex ? lex.n : 0 }, (_, f) => f).filter((f) => f % cols === col)
+        const set = (x: Term): Atom => ({ t: 'set', x, fs, neg: tail[2] ? true : undefined })
+        return [...main, set(first.x), ...(isVar(first.y) ? [set(first.y)] : [])]
+      }
+    }
+  }
   const neg = /\bnot\b/.test(s) || undefined
   const sameFlat = /\bsame (?:type of |lettered )?flats?\b|\bsame (?:type of )?(?:lettered )?flat\b/.test(s)
   let m = s.match(new RegExp(`^${ENT}\\s+and\\s+${ENT}\\b.*\\bsame floor\\b`))
@@ -678,7 +710,7 @@ function interpretClauseRaw(s: string, ments: Term[], lex: Lexicon): Atom[] | nu
     if (b) return b
   }
   if (grid) {
-    const g = interpretGrid(s, ments)
+    const g = interpretGrid(s, ments, lex)
     if (g) return g
   }
   if (!grid) {
@@ -1565,7 +1597,7 @@ const isFiller = (s: string): boolean =>
 
 /** sentences that only describe how the building is laid out ("Flat A is to the west of Flat B", "All the flats are of same size") */
 const isGridFiller = (s: string): boolean =>
-  /^each floor\b/i.test(s) || /^(?:all\s+(?:the\s+)?)?flats?\b[^.]*\b(?:same size|west|east)\b/i.test(s) || /^flat\s+[A-Z]\b[^.]*\bfloor\b/i.test(s) || /similarly in case of/i.test(s)
+  /^each floor\b/i.test(s) || /^(?:all\s+(?:the\s+)?)?flats?\b[^.]*\b(?:same size|west|east)\b/i.test(s) || /^flat\s+[A-Z]\b[^.]*\bfloor\b/i.test(s) || /similarly in case of/i.test(s) || /^the dimensions?\b[^.]*\bflats?\b/i.test(s) || /^the bottom(?:most)? floor is numbered\b/i.test(s)
 
 /** sentences that only describe the two-row layout ("… sitting in two parallel rows …", "The persons of row 1 face south …") */
 const ROW_INTRO = /\b(?:two|2)\s+(?:parallel\s+)?rows\b|\bparallel\s+rows\b|\b(?:face|faces|facing)\s+each\s+other\b|\b(?:persons|people)\s+of\s+row\b|\bvice\s+versa\b|\b(?:persons|people)\s+(?:sitting|siting|seated)\s+in\s+row\b/i
@@ -1574,21 +1606,21 @@ const NUMW: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 
 
 /** "a four storeyed building … Each floor has 2 flats, Flat A and Flat B … Flat A is to the west of Flat B" */
 function buildingFromText(text: string, n: number): { rows: number; cols: number; flats: string[] } | { error: string } | null {
-  if (!(/\bstorey(?:ed)?\b|\bstoried\b/i.test(text) && /\bflats?\b/i.test(text) && /\beach\s+floor\s+(?:has|have|contains)\b/i.test(text))) return null
+  if (!(/\bstorey(?:ed)?\b|\bstoried\b/i.test(text) && /\bflats?\b/i.test(text) && (/\beach\s+floor\s+(?:has|have|contains)\b/i.test(text) || /\b(?:has|have|contains?)\s+(?:one|two|three|four|five|\d+)\s+flats?\b[^.]*\b(?:on|in)\s+each\s+floor\b/i.test(text)))) return null
   const num = (w: string) => NUMW[w.toLowerCase()] ?? Number(w)
   const st = text.match(/\b(one|two|three|four|five|six|seven|eight|nine|ten|\d+)[\s-]+(?:storey(?:ed)?|storied)\b/i) ?? text.match(/top floor[^.]*?numbered\s*(?:as\s*)?()(\d+)/i)
-  const fl = text.match(/\beach\s+floor\s+(?:has|have|contains)\s+(one|two|three|four|five|\d+)\s+flats?\b/i)
+  const fl = text.match(/\beach\s+floor\s+(?:has|have|contains)\s+(one|two|three|four|five|\d+)\s+flats?\b/i) ?? text.match(/\b(?:has|have|contains?)\s+(one|two|three|four|five|\d+)\s+flats?\b[^.]*\b(?:on|in)\s+each\s+floor\b/i)
   const rows = st ? num(st[2] && st[1] === '' ? st[2] : st[1]) : 0
   const cols = fl ? num(fl[1]) : 0
   if (!rows || !cols) return { error: 'I could not tell how many floors the building has and how many flats are on each floor.' }
   if (rows * cols !== n) return { error: `${rows} floors with ${cols} flats each is ${rows * cols} flats, but there are ${n} people — every flat must be occupied.` }
-  const sentence = text.split(/(?<=[.])\s+/).find((x) => /\beach\s+floor\b/i.test(x)) ?? ''
+  const sentence = text.split(/(?<=[.])\s+/).find((x) => /\beach\s+floor\b/i.test(x) && /\b[Ff]lats?\s+[A-Z]\b/.test(x)) ?? text.split(/(?<=[.])\s+/).find((x) => /\beach\s+floor\b/i.test(x)) ?? ''
   const letters: string[] = []
-  for (const m of sentence.matchAll(/\bflats?\s+([A-Z])\b/g)) if (!letters.includes(m[1])) letters.push(m[1])
+  for (const m of sentence.matchAll(/\b[Ff]lats?\s+([A-Z])\b/g)) if (!letters.includes(m[1])) letters.push(m[1])
   for (let c = letters.length; c < cols; c++) letters.push(String.fromCharCode(65 + c))
   const flats = letters.slice(0, cols)
   // which letter is the westmost: "Flat A is to the west of Flat B" (default: the letters run west → east)
-  const dir = text.match(/\bflat\s+([A-Z])\s+is\s+(?:to\s+the\s+)?(west|east)\s+of\s+flat\s+([A-Z])\b/i)
+  const dir = text.match(/\bflat\s+([A-Z])\s+is\s+(?:to(?:wards)?\s+the\s+)?(west|east)\s+of\s+flat\s+([A-Z])\b/i)
   if (dir && cols === 2) {
     const [a, , b] = [dir[1].toUpperCase(), dir[2], dir[3].toUpperCase()]
     const westFirst = dir[2].toLowerCase() === 'west' ? a : b
@@ -1610,7 +1642,7 @@ function inferPeople(sentences: string[]): { people: string[]; k: number } | nul
   const letters = new Set<string>()
   sentences.forEach((x, i) => {
     if (i === k || isBoilerplate(x)) return
-    for (const l of x.matchAll(/(?<![A-Za-z0-9'])([A-Z])(?![A-Za-z0-9'])/g)) letters.add(l[1])
+    for (const l of x.replace(/\bflats?\s+[A-Z]\b/gi, ' ').matchAll(/(?<![A-Za-z0-9'])([A-Z])(?![A-Za-z0-9'])/g)) letters.add(l[1]) // "Flat X" names a flat, not a person
   })
   if (letters.size === said) return { people: [...letters].sort(), k }
   // names of two letters such as Aa, Ab, Cc (never the common two-letter words)
