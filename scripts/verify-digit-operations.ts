@@ -3,7 +3,7 @@
 // Each answer is recomputed from the question TEXT: the sentences are parsed back, then every digit is processed as a character
 // with its own digit tables (no shared arithmetic with the generator). Also checks every changed digit stays 0-9.
 import { createRng } from '../src/lib/mocks/rng'
-import { generateDigitQuestions, type DigitDifficulty, type DigitQType } from '../src/lib/digitOperations'
+import { generateDigitQuestions, type DigitDifficulty, type DigitKind, type DigitQType } from '../src/lib/digitOperations'
 
 const RUNS = Number(process.env.RUNS ?? 400)
 let failures = 0
@@ -30,15 +30,10 @@ function member(ch: string, group: string): boolean {
 const delta = (amount: string, how: string) => Number(amount) * (how === 'added to' ? 1 : -1)
 const GROUP = '(odd digits|even digits|prime digits|digits smaller than \\d)'
 
-function parseAndRun(number: string, stem: string): { digits: string[]; tail: string; changed: string[] } | null {
-  const t = stem.match(new RegExp(`^If in the given number, (\\d) is (added to|subtracted from) each of the ${GROUP} and (\\d) is (added to|subtracted from) each of the remaining digits(.*)$`))
-  if (!t) return null
-  const inGroup = delta(t[1], t[2])
-  const rest = delta(t[4], t[5])
-  const group = t[3]
-  const changed = number.split('').map((ch) => String(Number(ch) + (member(ch, group) ? inGroup : rest)))
-  let digits = changed.slice()
-  const parts = t[6].split(', and then ')
+/** the steps after the first change, then the question: ", and then all the digits are arranged …, which digit …?" */
+function runSteps(start: string[], rest: string): { digits: string[]; tail: string } {
+  let digits = start.slice()
+  const parts = rest.split(', and then ')
   const tail = parts.pop() as string // ", which digit …?" — the question itself follows the last comma
   const stepsText = parts.filter((p) => p !== '')
   // the last step sentence is glued to the question: split it at its final ", "
@@ -47,7 +42,7 @@ function parseAndRun(number: string, stem: string): { digits: string[]; tail: st
   if (lastStep) stepsText.push(lastStep)
   for (const s of stepsText) {
     let m: RegExpMatchArrayLike | null
-    if ((m = s.match(/^all the digits are arranged in (ascending|descending) order from left to right$/))) {
+    if ((m = s.match(/^all the (?:remaining )?digits are arranged in (ascending|descending) order from left to right$/))) {
       digits = digits.slice().sort((x, y) => (m![1] === 'ascending' ? Number(x) - Number(y) : Number(y) - Number(x)))
     } else if (s.startsWith('all the repeated digits are deleted')) {
       const seen = new Set<string>()
@@ -58,7 +53,23 @@ function parseAndRun(number: string, stem: string): { digits: string[]; tail: st
       throw new Error(`unknown step: ${s}`)
     }
   }
-  return { digits, tail: question, changed }
+  return { digits, tail: question }
+}
+
+function parseAndRun(number: string, stem: string): { digits: string[]; tail: string; changed: string[]; positional: boolean } | null {
+  const t = stem.match(new RegExp(`^If in the given number, (\\d) is (added to|subtracted from) each of the ${GROUP} and (\\d) is (added to|subtracted from) each of the remaining digits(.*)$`))
+  if (!t) {
+    // no digit is changed: the digits at odd (or even) positions are dropped first — the position of a digit is its number from the left, from 1
+    const p = stem.match(/^If in the given number, the digits at (odd|even) positions \(from left to right\) are dropped(.*)$/)
+    if (!p) return null
+    const kept = number.split('').filter((_, i) => ((i + 1) % 2 === 1) !== (p[1] === 'odd'))
+    return { ...runSteps(kept, p[2]), changed: number.split(''), positional: true }
+  }
+  const inGroup = delta(t[1], t[2])
+  const rest = delta(t[4], t[5])
+  const group = t[3]
+  const changed = number.split('').map((ch) => String(Number(ch) + (member(ch, group) ? inGroup : rest)))
+  return { ...runSteps(changed, t[6]), changed, positional: false }
 }
 type RegExpMatchArrayLike = RegExpMatchArray
 
@@ -85,17 +96,20 @@ function expected(digits: string[], question: string): string | null {
 
 const LEVELS: DigitDifficulty[] = ['easy', 'medium', 'hard', 'mixed']
 const TYPES: DigitQType[] = ['mixed', 'nth', 'calc', 'count']
+const KINDS: DigitKind[] = ['mixed', 'rule', 'position']
 const shapes = new Set<string>()
+let positional = 0
 
 for (let r = 0; r < RUNS; r++) {
   const difficulty = LEVELS[r % 4]
   const type = TYPES[(r >> 2) % 4]
-  const qs = generateDigitQuestions(difficulty, type, 12, createRng(7000 + r))
+  const kind = KINDS[(r >> 4) % 3]
+  const qs = generateDigitQuestions(difficulty, type, 12, createRng(7000 + r), kind)
   const numbers = new Set<string>()
   for (const q of qs) {
     checked++
     const number = q.spec.digits.join('')
-    const tag = `[${difficulty}/${type}] ${number}`
+    const tag = `[${difficulty}/${type}/${kind}] ${number}`
     if (numbers.has(number)) fail(`${tag}: number repeated within a session`)
     numbers.add(number)
     shapes.add(q.stem.replace(/\d+(st|nd|rd|th)?/g, 'N'))
@@ -105,6 +119,12 @@ for (let r = 0; r < RUNS; r++) {
       fail(`${tag}: could not read "${q.stem}"`)
       continue
     }
+    if (run.positional) {
+      positional++
+      if (kind === 'rule') fail(`${tag}: a position-style question in a rule-only session`)
+      if (number.startsWith('0')) fail(`${tag}: the number starts with 0`)
+      if (run.digits.length < 4) fail(`${tag}: only ${run.digits.length} digits are left`)
+    } else if (kind === 'position') fail(`${tag}: a rule-style question in a position-only session`)
     if (run.changed.some((d) => Number(d) < 0 || Number(d) > 9)) fail(`${tag}: a changed digit left 0-9 (${run.changed.join(' ')}) in "${q.stem}"`)
     const want = expected(run.digits, run.tail)
     if (want === null) fail(`${tag}: could not resolve "${run.tail}" on ${run.digits.join('')}`)
@@ -113,7 +133,7 @@ for (let r = 0; r < RUNS; r++) {
   }
 }
 
-console.log(`${checked} questions checked over ${RUNS} rounds; ${shapes.size} wordings.`)
+console.log(`${checked} questions checked over ${RUNS} rounds; ${shapes.size} wordings; ${positional} of them drop digits by position.`)
 if (failures) {
   console.error(`${failures} failure(s)`)
   process.exit(1)

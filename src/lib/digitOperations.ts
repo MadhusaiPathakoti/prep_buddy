@@ -17,6 +17,8 @@ import { createRng, randomSeed, type Rng } from './mocks/rng'
 
 export type DigitDifficulty = 'easy' | 'medium' | 'hard' | 'mixed'
 export type DigitQType = 'mixed' | 'nth' | 'calc' | 'count'
+/** how the number is changed: digits changed by a rule, digits dropped by position, or either */
+export type DigitKind = 'mixed' | 'rule' | 'position'
 type Level = 'easy' | 'medium' | 'hard'
 
 export type DigitClass = { t: 'odd' } | { t: 'even' } | { t: 'prime' } | { t: 'lt'; v: number }
@@ -27,7 +29,7 @@ export interface Transform {
   /** signed change for all the remaining digits */
   b: number
 }
-export type Step = { t: 'arrange'; dir: 'ascending' | 'descending' } | { t: 'dedupe' } | { t: 'delete'; cls: DigitClass }
+export type Step = { t: 'arrange'; dir: 'ascending' | 'descending' } | { t: 'dedupe' } | { t: 'delete'; cls: DigitClass } | { t: 'dropPos'; parity: 'odd' | 'even' }
 export type Ask =
   | { t: 'nth'; from: 'left' | 'right'; n: number }
   | { t: 'calc'; op: 'sum' | 'product' | 'difference'; n: number; m: number }
@@ -35,7 +37,8 @@ export type Ask =
 
 export interface DigitSpec {
   digits: number[]
-  transform: Transform
+  /** null for the "digits dropped by position" questions, where no digit is changed */
+  transform: Transform | null
   steps: Step[]
   ask: Ask
 }
@@ -69,11 +72,14 @@ export function applyStep(digits: number[], s: Step): number[] {
       return digits.filter((d, i) => digits.indexOf(d) === i)
     case 'delete':
       return digits.filter((d) => !inClass(d, s.cls))
+    case 'dropPos':
+      // positions are counted from the left, starting at 1: dropping the odd positions keeps the 2nd, 4th, 6th …
+      return digits.filter((_, i) => (s.parity === 'odd' ? i % 2 === 1 : i % 2 === 0))
   }
 }
 
-export function finalDigits(spec: { digits: number[]; transform: Transform; steps: Step[] }): number[] {
-  return spec.steps.reduce(applyStep, applyTransform(spec.digits, spec.transform))
+export function finalDigits(spec: { digits: number[]; transform: Transform | null; steps: Step[] }): number[] {
+  return spec.steps.reduce(applyStep, spec.transform ? applyTransform(spec.digits, spec.transform) : spec.digits)
 }
 
 // ---------- wording ----------
@@ -101,10 +107,12 @@ const change = (delta: number) => `${Math.abs(delta)} is ${delta > 0 ? 'added to
 
 const transformText = (t: Transform) => `${change(t.a)} each of the ${className(t.cls)} and ${change(t.b)} each of the remaining digits`
 
-const stepText = (s: Step): string => {
+const stepText = (s: Step, remaining = false): string => {
   switch (s.t) {
+    case 'dropPos':
+      return `the digits at ${s.parity} positions (from left to right) are dropped`
     case 'arrange':
-      return `all the digits are arranged in ${s.dir} order from left to right`
+      return `all the ${remaining ? 'remaining ' : ''}digits are arranged in ${s.dir} order from left to right`
     case 'dedupe':
       return 'all the repeated digits are deleted (only the first appearance of each digit is kept)'
     case 'delete':
@@ -124,6 +132,8 @@ const askText = (a: Ask): string => {
 }
 
 export function stemOf(spec: DigitSpec): string {
+  // no digit is changed: the steps themselves are the whole rule ("the digits at odd positions are dropped, and then all the remaining digits are arranged …")
+  if (!spec.transform) return `If in the given number, ${spec.steps.map((s, i) => stepText(s, i > 0)).join(', and then ')}, ${askText(spec.ask)}?`
   const after = spec.steps.map((s) => `, and then ${stepText(s)}`).join('')
   return `If in the given number, ${transformText(spec.transform)}${after}, ${askText(spec.ask)}?`
 }
@@ -208,29 +218,55 @@ function randomAsk(rng: Rng, level: Level, type: DigitQType, len: number): Ask |
   return { t: 'calc', op: rng.pick(['sum', 'sum', 'product', 'difference'] as const), n, m }
 }
 
-function build(rng: Rng, level: Level, type: DigitQType): Built | null {
-  const transform = randomTransform(rng, level)
-  if (!transform) return null
-  const allowed = ALL.filter((d) => d + changeFor(d, transform) >= 0 && d + changeFor(d, transform) <= 9)
-  const digits = Array.from({ length: LENGTH[level] }, () => rng.pick(allowed))
-  const steps = randomSteps(rng, level)
+const LENGTH_POSITION: Record<Level, number> = { easy: 8, medium: 10, hard: 12 }
+
+/** steps for a "digits dropped by position" question: drop the odd (or even) positions first, then tidy what is left */
+function positionSteps(rng: Rng, level: Level): Step[] {
+  const dir = () => rng.pick(['ascending', 'descending'] as const)
+  const drop: Step = { t: 'dropPos', parity: rng.pick(['odd', 'even'] as const) }
+  if (level === 'easy') return [drop, { t: 'arrange', dir: dir() }]
+  if (level === 'medium') return [drop, rng.chance(0.65) ? { t: 'arrange', dir: dir() } : { t: 'dedupe' }]
+  return [drop, { t: 'dedupe' }, { t: 'arrange', dir: dir() }]
+}
+
+function build(rng: Rng, level: Level, type: DigitQType, kind: 'rule' | 'position'): Built | null {
+  const position = kind === 'position'
+  const transform = position ? null : randomTransform(rng, level)
+  if (!position && !transform) return null
+  const allowed = transform ? ALL.filter((d) => d + changeFor(d, transform) >= 0 && d + changeFor(d, transform) <= 9) : ALL
+  const digits = Array.from({ length: position ? LENGTH_POSITION[level] : LENGTH[level] }, () => rng.pick(allowed))
+  if (position && digits[0] === 0) return null // a number does not start with 0
+  const steps = position ? positionSteps(rng, level) : randomSteps(rng, level)
 
   const cur = finalDigits({ digits, transform, steps })
   const len = cur.length
-  if (len < 5) return null
-  if (steps.some((s) => s.t === 'dedupe') && len > digits.length - 2) return null // a "repeat" step that deletes next to nothing is no test
-  if (steps.some((s) => s.t === 'delete') && len > digits.length - 2) return null
+  if (len < (position ? 4 : 5)) return null
+  if (position) {
+    // every step must do something: a repeat step that removes nothing, or an arrangement that changes nothing, is no test
+    let before = transform ? applyTransform(digits, transform) : digits
+    for (const s of steps) {
+      const next = applyStep(before, s)
+      if ((s.t === 'dedupe' || s.t === 'arrange') && next.join('') === before.join('')) return null
+      before = next
+    }
+  } else {
+    if (steps.some((s) => s.t === 'dedupe') && len > digits.length - 2) return null // a "repeat" step that deletes next to nothing is no test
+    if (steps.some((s) => s.t === 'delete') && len > digits.length - 2) return null
+  }
 
   const ask = randomAsk(rng, level, type, len)
   if (!ask) return null
   const spec: DigitSpec = { digits, transform, steps, ask }
 
-  const transformed = applyTransform(digits, transform)
-  const trail = [`Number: ${spaced(digits)}`, `After the change: ${spaced(transformed)}`]
+  const transformed = transform ? applyTransform(digits, transform) : digits
+  const trail = [`Number: ${spaced(digits)}`]
+  if (transform) trail.push(`After the change: ${spaced(transformed)}`)
+  else trail.push(`Places: ${digits.map((_, i) => i + 1).join(' ')}`)
   let walk = transformed
   for (const s of steps) {
     walk = applyStep(walk, s)
-    trail.push(`After ${s.t === 'arrange' ? `arranging (${s.dir})` : s.t === 'dedupe' ? 'deleting repeats' : `deleting the ${className(s.cls)}`}: ${spaced(walk)}`)
+    const dropped = s.t === 'dropPos' ? [...Array(digits.length).keys()].filter((i) => (s.parity === 'odd' ? i % 2 === 0 : i % 2 === 1)).map((i) => ordinal(i + 1)).join(', ') : ''
+    trail.push(`After ${s.t === 'arrange' ? `arranging (${s.dir})` : s.t === 'dedupe' ? 'deleting repeats' : s.t === 'dropPos' ? `dropping the digits at the ${s.parity} positions (${dropped})` : `deleting the ${className(s.cls)}`}: ${spaced(walk)}`)
   }
   const at = (fromLeft: number) => cur[fromLeft - 1]
 
@@ -267,14 +303,16 @@ export interface DigitQuestion extends Built {
   level: Level
 }
 
-export function generateDigitQuestions(difficulty: DigitDifficulty, type: DigitQType, count: number, rng: Rng = createRng(randomSeed())): DigitQuestion[] {
+export function generateDigitQuestions(difficulty: DigitDifficulty, type: DigitQType, count: number, rng: Rng = createRng(randomSeed()), kind: DigitKind = 'mixed'): DigitQuestion[] {
   const out: DigitQuestion[] = []
   const seen = new Set<string>()
   for (let n = 0; n < count; n++) {
     const level: Level = difficulty === 'mixed' ? (['easy', 'medium', 'hard'] as Level[])[n % 3] : difficulty
     let got: Built | null = null
+    // the kind is chosen once per question, so a mixed session mixes the two kinds
+    const how: 'rule' | 'position' = kind === 'mixed' ? (rng.chance(0.4) ? 'position' : 'rule') : kind
     for (let attempt = 0; attempt < 3000 && !got; attempt++) {
-      const b = build(rng, level, type)
+      const b = build(rng, level, type, how)
       if (b && !seen.has(b.spec.digits.join(''))) got = b
     }
     if (!got) throw new Error(`digit operations: could not build a ${level} question`)
@@ -284,9 +322,9 @@ export function generateDigitQuestions(difficulty: DigitDifficulty, type: DigitQ
   return out
 }
 
-export function generateDigitOperationQuestions(difficulty: DigitDifficulty, type: DigitQType, count: number): MCQQuestion[] {
+export function generateDigitOperationQuestions(difficulty: DigitDifficulty, type: DigitQType, count: number, kind: DigitKind = 'mixed'): MCQQuestion[] {
   const run = randomSeed().toString(36)
-  return generateDigitQuestions(difficulty, type, count).map((q, i) => ({
+  return generateDigitQuestions(difficulty, type, count, createRng(randomSeed()), kind).map((q, i) => ({
     id: `digitops-${run}-${i}`,
     instruction: 'Given number',
     context: spaced(q.spec.digits),

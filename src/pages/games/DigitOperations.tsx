@@ -1,6 +1,6 @@
 import ReasoningSetup from '../../components/ReasoningSetup'
 import TipsCard from '../../components/TipsCard'
-import { applyStep, applyTransform, generateDigitOperationQuestions, inClass, type DigitDifficulty, type DigitQType, type Step, type Transform } from '../../lib/digitOperations'
+import { applyStep, applyTransform, finalDigits, generateDigitOperationQuestions, inClass, type DigitDifficulty, type DigitKind, type DigitQType, type Step, type Transform } from '../../lib/digitOperations'
 
 const EXAMPLE = [7, 4, 9, 2, 6, 3, 6, 5, 1, 0]
 const RULE: Transform = { cls: { t: 'odd' }, a: -1, b: 2 }
@@ -55,6 +55,52 @@ function WorkedExample() {
   )
 }
 
+const POSITION_NUMBER = [6, 2, 7, 4, 0, 3, 4, 7, 2, 8]
+const POSITION_STEPS: Step[] = [
+  { t: 'dropPos', parity: 'odd' },
+  { t: 'arrange', dir: 'ascending' },
+]
+
+/** Second worked example: digits dropped by position. Worked out by the same engine as the questions. */
+function PositionExample() {
+  const kept = applyStep(POSITION_NUMBER, POSITION_STEPS[0])
+  const sorted = finalDigits({ digits: POSITION_NUMBER, transform: null, steps: POSITION_STEPS })
+  const cell = 'px-1.5 py-1 text-center font-mono'
+  const label = 'pr-3 text-left text-xs font-medium text-slate-500 dark:text-slate-400'
+  return (
+    <div className="mt-3 rounded-2xl bg-white/70 dark:bg-slate-900/40 p-4">
+      <p className="text-sm font-semibold text-amber-900 dark:text-amber-200">
+        Worked example — "If in the given number '{POSITION_NUMBER.join('')}' the digits at odd positions (from left to right) are dropped and the remaining digits are arranged in ascending order from left to right, which digit is third from the right end?"
+      </p>
+      <div className="mt-3 overflow-x-auto">
+        <table className="mx-auto text-sm">
+          <tbody>
+            <tr>
+              <th className={label}>Position</th>
+              {POSITION_NUMBER.map((_, i) => (
+                <td key={i} className={[cell, 'text-xs', (i + 1) % 2 === 1 ? 'text-rose-400' : 'font-bold text-indigo-500 dark:text-indigo-300'].join(' ')}>
+                  {i + 1}
+                </td>
+              ))}
+            </tr>
+            <tr>
+              <th className={label}>Digit</th>
+              {POSITION_NUMBER.map((d, i) => (
+                <td key={i} className={[cell, 'text-base font-bold', (i + 1) % 2 === 1 ? 'text-slate-300 line-through dark:text-slate-600' : 'rounded bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300'].join(' ')}>
+                  {d}
+                </td>
+              ))}
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="mt-3 text-sm text-slate-700 dark:text-slate-300">
+        Odd positions (1st, 3rd, 5th, 7th, 9th) are dropped, leaving <span className="font-mono font-bold">{kept.join(' ')}</span>. In ascending order: <span className="font-mono font-bold">{sorted.join(' ')}</span>. The number has {sorted.length} digits, so the 3rd from the right is the {sorted.length - 2}rd from the left: <b>{sorted[sorted.length - 3]}</b>.
+      </p>
+    </div>
+  )
+}
+
 export default function DigitOperations() {
   return (
     <ReasoningSetup
@@ -64,14 +110,19 @@ export default function DigitOperations() {
       defaultCount={10}
       intro={
         <p>
-          Take a long number, change its digits by a rule — "1 is added to each prime digit and 2 is subtracted from the rest" — maybe delete repeats or arrange the digits, then find a
+          Take a long number, change its digits by a rule — "1 is added to each prime digit and 2 is subtracted from the rest" — or drop the digits at odd (or even) positions, maybe delete repeats or arrange the digits, then find a
           digit by its place, a sum or product of two digits, or count the digits that fit. Every changed digit stays a single digit, 0 and 1 are never prime, and every answer shows the
           number after each step.
         </p>
       }
       tips={
         <TipsCard
-          example={<WorkedExample />}
+          example={
+            <>
+              <WorkedExample />
+              <PositionExample />
+            </>
+          }
           sections={[
             {
               heading: 'The 3-row method',
@@ -98,6 +149,20 @@ export default function DigitOperations() {
                 </>,
                 <>
                   In this game a changed digit never leaves 0–9. If a real paper shows something like 8 + 2, the question setter has made a mistake or means a two-digit result — skip it.
+                </>,
+              ],
+            },
+            {
+              heading: 'Digits dropped by position',
+              points: [
+                <>
+                  <b>Positions are counted from the left, starting at 1.</b> Odd positions are the 1st, 3rd, 5th …; even positions are the 2nd, 4th, 6th ….
+                </>,
+                <>
+                  <b>Write the place numbers under the digits and cross out the dropped places</b>, then copy out what is left before doing the next step. Dropping the <i>odd</i> positions keeps the 2nd, 4th, 6th … digits; dropping the <i>even</i> ones keeps the 1st, 3rd, 5th ….
+                </>,
+                <>
+                  Positions mean places, not odd or even <i>digits</i>: in 6 2 7 4 …, the 3rd place holds 7, whatever its value. Later steps (arrange, delete repeats) act only on the digits that remain.
                 </>,
               ],
             },
@@ -134,6 +199,16 @@ export default function DigitOperations() {
           ],
         },
         {
+          key: 'kind',
+          title: 'How the number is changed',
+          defaultId: 'mixed',
+          options: [
+            { id: 'mixed', label: 'Both kinds' },
+            { id: 'rule', label: 'Digits changed by a rule', description: 'add / subtract on odd, even or prime digits' },
+            { id: 'position', label: 'Digits dropped by position', description: 'drop the odd or even positions, then arrange' },
+          ],
+        },
+        {
           key: 'type',
           title: 'Question type',
           defaultId: 'mixed',
@@ -145,7 +220,7 @@ export default function DigitOperations() {
           ],
         },
       ]}
-      generate={(c, count) => generateDigitOperationQuestions(c.difficulty as DigitDifficulty, c.type as DigitQType, count)}
+      generate={(c, count) => generateDigitOperationQuestions(c.difficulty as DigitDifficulty, c.type as DigitQType, count, c.kind as DigitKind)}
     />
   )
 }
