@@ -30,6 +30,7 @@
     "verify:series-warmup": "tsx scripts/verify-series-warmup.ts",
     "verify:arithmetic": "tsx scripts/verify-arithmetic.ts",
     "verify:alpha-series": "tsx scripts/verify-alpha-series.ts",
+    "verify:number-sequence": "tsx scripts/verify-number-sequence.ts",
     "verify:letter-pairs": "tsx scripts/verify-letter-pairs.ts",
     "verify:word-rearrange": "tsx scripts/verify-word-rearrange.ts",
     "verify:meaningful-words": "tsx scripts/verify-meaningful-words.ts",
