@@ -893,6 +893,25 @@ export function generateStatementConclusionQuestions(difficulty: StatementConclu
 
 export type PercentDegreeDirection = 'percent-to-degree' | 'degree-to-percent' | 'mixed'
 
+/** Limits the conversions asked: only those whose percentage (or whose degrees) lie between `from` and `to`, both included. */
+export interface PercentDegreeRange {
+  by: 'percent' | 'degrees'
+  /** Leave out, or null, for no lower limit. */
+  from?: number | null
+  /** Leave out, or null, for no upper limit. */
+  to?: number | null
+}
+
+/** True when a conversion falls inside the range (a range of nothing admits everything). */
+export function inPercentDegreeRange(percent: number, degrees: number, range?: PercentDegreeRange): boolean {
+  if (!range) return true
+  const value = range.by === 'percent' ? percent : degrees
+  const eps = 1e-9
+  if (range.from != null && value < range.from - eps) return false
+  if (range.to != null && value > range.to + eps) return false
+  return true
+}
+
 /** 5%-step percentages (5, 10, ..., 100) — every one converts to a whole number of degrees. */
 const WHOLE_DEGREE_PERCENTAGES = Array.from({ length: 20 }, (_, i) => (i + 1) * 5)
 
@@ -932,11 +951,12 @@ export function getPercentDegreeConversions(): { percent: number; degrees: numbe
  * degrees; a smaller set of less-predictable percentages (including a few over 100%) convert
  * to one-decimal-place degrees instead, so answers aren't always a round number.
  */
-export function generatePercentDegreeQuestions(direction: PercentDegreeDirection, count: number): Question[] {
+export function generatePercentDegreeQuestions(direction: PercentDegreeDirection, count: number, range?: PercentDegreeRange): Question[] {
   const directions: ('percent-to-degree' | 'degree-to-percent')[] = direction === 'mixed' ? ['percent-to-degree', 'degree-to-percent'] : [direction]
   const pool: Question[] = []
   for (const percent of PERCENT_DEGREE_VALUES) {
     const degrees = Math.round(percent * 3.6 * 10) / 10
+    if (!inPercentDegreeRange(percent, degrees, range)) continue
     const percentText = formatPercentDegreeNumber(percent)
     const degreesText = formatPercentDegreeNumber(degrees)
     for (const dir of directions) {
@@ -948,6 +968,7 @@ export function generatePercentDegreeQuestions(direction: PercentDegreeDirection
     }
   }
   for (const c of FRACTIONAL_PERCENT_DEGREES) {
+    if (!inPercentDegreeRange(c.percent, c.degrees, range)) continue
     const exact = `1% = 3.6°, so ${c.degrees}° = ${c.degrees} ÷ 3.6 = ${c.percentLabel}% = ${(Math.round(c.percent * 100) / 100).toFixed(2)}%`
     for (const dir of directions) {
       pool.push(
