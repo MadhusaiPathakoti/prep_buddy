@@ -1,7 +1,7 @@
 import ReasoningSetup from '../../components/ReasoningSetup'
 import TipsCard from '../../components/TipsCard'
 import type { MCQQuestion } from '../../lib/generators'
-import { generateAlphaSeriesQuestions, type AlphaDifficulty, type AlphaQType } from '../../lib/alphaNumSeries'
+import { anchorIndex, countMatches, generateAlphaSeriesQuestions, isCls, nthIndex, viewOf, type AlphaDifficulty, type AlphaQType } from '../../lib/alphaNumSeries'
 import { answerOf, applyTransform, generateNumberSequenceQuestions, neighbourMatches, type SeqAsk, type SeqDifficulty, type SeqQType, type SeqTransform } from '../../lib/numberSequence'
 
 const ROW = [7, 8, 6, 5, 4, 4, 1, 2, 4, 8, 7, 5, 5, 4, 3, 8, 8, 6, 7, 7, 2, 3, 5, 4, 5, 6]
@@ -87,6 +87,86 @@ function WorkedExample() {
   )
 }
 
+const LETTER_ROW = 'K T 8 U 6 E Z 4 5 @ J M X R P * ^ % # 2'.split(' ')
+const kindTag = (ch: string) => (isCls(ch, 'vowel') ? 'V' : isCls(ch, 'letter') ? 'C' : isCls(ch, 'digit') ? 'D' : 'S')
+
+/** Worked example for letters / numbers / symbols rows. Every position and answer comes from the game's own engine. */
+function LetterExample() {
+  const L = LETTER_ROW.length
+  const cell = 'px-1 py-0.5 text-center font-mono'
+  const label = 'pr-2 text-left text-xs font-medium text-slate-500 dark:text-slate-400'
+  const p1 = nthIndex(LETTER_ROW, { anchor: { t: 'rank', cls: 'any', n: 6, from: 'R' }, dir: 'L', j: 3 })
+  const sym = anchorIndex(LETTER_ROW, { t: 'rank', cls: 'symbol', n: 1, from: 'R' })
+  const con = anchorIndex(LETTER_ROW, { t: 'rank', cls: 'consonant', n: 2, from: 'R' })
+  const reversed = viewOf(LETTER_ROW, { t: 'reversed' })
+  const r = nthIndex(reversed, { anchor: { t: 'rank', cls: 'any', n: 5, from: 'L' }, dir: 'L', j: 2 })
+  const swapped = nthIndex(LETTER_ROW, { anchor: { t: 'rank', cls: 'any', n: 5, from: 'R' }, dir: 'R', j: 2 })
+  const hits = countMatches(LETTER_ROW, { prev: null, cur: 'consonant', next: 'symbol' })
+  const rows: { name: string; cells: (i: number) => string }[] = [
+    { name: 'From left', cells: (i) => String(i + 1) },
+    { name: 'From right', cells: (i) => String(L - i) },
+    { name: 'Kind', cells: (i) => kindTag(LETTER_ROW[i]) },
+  ]
+  const q = 'mt-1.5'
+  return (
+    <div className="rounded-2xl bg-white/70 p-4 dark:bg-slate-900/40">
+      <p className="text-sm font-semibold text-amber-900 dark:text-amber-200">Worked example — letters, numbers and symbols ({L} elements)</p>
+      <div className="mt-2 overflow-x-auto">
+        <table className="text-xs">
+          <tbody>
+            <tr>
+              <th className={label}>Row</th>
+              {LETTER_ROW.map((ch, i) => (
+                <td key={i} className={[cell, 'text-sm font-bold text-slate-800 dark:text-slate-100'].join(' ')}>
+                  {ch}
+                </td>
+              ))}
+            </tr>
+            {rows.map((row) => (
+              <tr key={row.name}>
+                <th className={label}>{row.name}</th>
+                {LETTER_ROW.map((_, i) => (
+                  <td key={i} className={[cell, 'text-[10px] text-slate-500 dark:text-slate-400'].join(' ')}>
+                    {row.cells(i)}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">V = vowel, C = consonant, D = digit, S = symbol. Number the row once; all five questions reuse it.</p>
+      <ul className="mt-3 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+        <li>
+          <b>"Which element is the 3rd to the left of the 6th element from the right end?"</b>
+          <div className={q}>
+            6th from the right = {L} + 1 − 6 = place {L + 1 - 6}; 3rd to its left = {L + 1 - 6} − 3 = place {p1 + 1} → <b>{LETTER_ROW[p1]}</b>.
+          </div>
+        </li>
+        <li>
+          <b>"How many elements are there between the 1st symbol from the right end and the 2nd consonant from the right end?"</b>
+          <div className={q}>
+            Places {sym + 1} and {con + 1}: {Math.max(sym, con) + 1} − {Math.min(sym, con) + 1} − 1 = <b>{Math.abs(sym - con) - 1}</b>. Never count the two ends.
+          </div>
+        </li>
+        <li>
+          <b>"If the series is reversed, which element is the 2nd to the left of the 5th element from the left end?"</b>
+          <div className={q}>
+            Do not rewrite the row. Swap left and right and read the original: 2nd to the <i>right</i> of the 5th from the <i>right</i> end = place {L + 1 - 5} + 2 = place {swapped + 1} → <b>{LETTER_ROW[swapped]}</b>
+            {reversed[r] === LETTER_ROW[swapped] ? ' (the same as reading the reversed row)' : ''}.
+          </div>
+        </li>
+        <li>
+          <b>"How many consonants are immediately followed by a symbol?"</b>
+          <div className={q}>
+            Look at the C tags and read the next tag: {hits.map((i) => `${LETTER_ROW[i]} ${LETTER_ROW[i + 1]}`).join(', ') || 'none'} → <b>{hits.length}</b>.
+          </div>
+        </li>
+      </ul>
+    </div>
+  )
+}
+
 /** Sets of five questions go together, so the two kinds are mixed set by set, never question by question. */
 function bothKinds(difficulty: string, type: string, count: number): MCQQuestion[] {
   const sets = Math.ceil(count / 5)
@@ -121,10 +201,105 @@ export default function AlphaNumSeries() {
         </p>
       }
       tips={
+        <>
+        <TipsCard
+          title="How to play, and solve each question in 10 seconds — letters, numbers & symbols"
+          example={<LetterExample />}
+          sections={[
+            {
+              heading: 'How the game works',
+              points: [
+                <>
+                  You get <b>one row and five questions on it</b>. Every question is about the same row, so anything you mark or count once helps all five.
+                </>,
+                <>
+                  In letters rows <b>every element appears once</b>: digits are 2–9, the vowels are A E I U (no O), and "symbol" means anything that is not a letter or digit. "Alphabet" means any letter, "number" any digit.
+                </>,
+                <>
+                  Tap an answer. A wrong tap counts as a mistake and you stay on the question, so a lucky guess costs accuracy; the hint button tells you what to look at, and the results screen shows the full working.
+                </>,
+              ],
+            },
+            {
+              heading: 'The 10-second routine',
+              points: [
+                <>
+                  <b>Once per row (about 10–15 seconds, shared by five questions):</b> count the elements (call it L), and tag every element V / C / D / S under the row as in the example. Know that <b>from-left place = L + 1 − from-right place</b>.
+                </>,
+                <>
+                  <b>Per question (under 10 seconds):</b> 2 seconds to read and name the type, 5 seconds to apply its formula below, 2 seconds to tap. If the working takes more than two steps, you are probably counting the hard way.
+                </>,
+                <>
+                  <b>Never recount from the left end when the question starts from the right.</b> Convert to a place number, then move.
+                </>,
+              ],
+            },
+            {
+              heading: 'One formula per question type',
+              points: [
+                <>
+                  <b>"j-th to the left / right of X":</b> find X's place p. The answer is at <b>p − j</b> (left) or <b>p + j</b> (right). "3rd to the left" is three places away; X itself is not counted.
+                </>,
+                <>
+                  <b>"n-th consonant / digit / symbol from an end":</b> run your finger over <b>only that kind</b>, starting from the end named. Do not count the other kinds.
+                </>,
+                <>
+                  <b>"How many elements between P and Q":</b> places p and q give <b>|p − q| − 1</b>. <b>"Exactly between":</b> the place is <b>(p + q) ÷ 2</b>, and p + q must be even.
+                </>,
+                <>
+                  <b>Neighbour counts ("immediately followed by … and preceded by …"):</b> start from the <b>rarest kind in the question</b> (vowels are only 2–4 per row, even digits are few), look at each one's two neighbours, and count the middle element only. "Immediately" means the very next place, and with "and" both sides must fit. 0 ("None") is possible.
+                </>,
+                <>
+                  <b>"If all the digits / symbols / vowels are dropped":</b> copy out the survivors once and count places on the new row. Places before the first dropped element do not change.
+                </>,
+                <>
+                  <b>"If the series is reversed":</b> do not rewrite the row. <b>Swap left and right in the question</b> (left end ↔ right end, to the left ↔ to the right) and read the original row.
+                </>,
+              ],
+            },
+            {
+              heading: 'Traps that cost seconds',
+              points: [
+                <>
+                  A "which element" answer is a letter, digit or symbol from the row, never a count. A "how many" answer is a number from 0 up.
+                </>,
+                <>
+                  Vowels are alphabets too: "alphabets followed by a number" includes vowels. Even and odd apply only to digits.
+                </>,
+                <>
+                  When a question names a kind ("the 2nd consonant"), places are counted among that kind only. When it says "element", count everything.
+                </>,
+                <>
+                  Before you tap, glance once at the neighbours of your answer. The options are close to each other, so one slip lands on a wrong option.
+                </>,
+              ],
+            },
+          ]}
+        />
         <TipsCard
           title="Tips for number sequences"
           example={<WorkedExample />}
           sections={[
+            {
+              heading: 'Solve each number question in 10 seconds',
+              points: [
+                <>
+                  <b>Write the new row once, as O and E letters</b> (and P for prime when asked): the row 7 8 6 5 7 7 becomes O E E O O O. Then every neighbour question is just reading letter patterns.
+                </>,
+                <>
+                  <b>Dropped places:</b> put a tick under places k, 2k, 3k … counted from the end the question names, then copy the rest. Do not drop by eye.
+                </>,
+                <>
+                  <b>Sorted row shortcut:</b> after sorting in ascending order, "an odd number is immediately followed by an even number" happens only at the end of each block of equal odd digits. Count the <b>different</b> digits present: each odd digit whose next digit present is even adds 1. No need to write the sorted row.
+                </>,
+                <>
+                  <b>Know these by heart:</b> primes 2, 3, 5, 7, 11; squares 1, 4, 9, 16, 25; multiples of 3: 3, 6, 9, 12. After a change, judge each number by its <b>new</b> value.
+                </>,
+                <>
+                  <b>"Between the first A and the last B":</b> mark both ends on the row first, then count only inside them.
+                </>,
+              ],
+            },
             {
               heading: 'Write the new row first',
               points: [
@@ -163,6 +338,7 @@ export default function AlphaNumSeries() {
             },
           ]}
         />
+        </>
       }
       groups={[
         {
