@@ -901,6 +901,15 @@ const EXTRA_PERCENTAGES = [1, 2, 1.5, 2.5, 3, 12, 22, 16, 27, 21, 28, 24, 108, 7
 
 const PERCENT_DEGREE_VALUES = [...WHOLE_DEGREE_PERCENTAGES, ...EXTRA_PERCENTAGES]
 
+/**
+ * Conversions that start from a whole number of degrees and do not give a tidy percentage: 42° = 11⅔% and 48° = 13⅓%.
+ * The percentage is kept exact (35/3 and 40/3) and written as a mixed fraction; a typed answer to 2 decimals (11.67, 13.33) is accepted.
+ */
+const FRACTIONAL_PERCENT_DEGREES = [
+  { degrees: 42, percent: 35 / 3, percentLabel: '11⅔' },
+  { degrees: 48, percent: 40 / 3, percentLabel: '13⅓' },
+]
+
 /** Rounds to 1 decimal place and drops a trailing ".0" so whole results print as e.g. "36" rather than "36.0". */
 export function formatPercentDegreeNumber(value: number): string {
   const rounded = Math.round(value * 10) / 10
@@ -908,10 +917,13 @@ export function formatPercentDegreeNumber(value: number): string {
 }
 
 /** Every percentage this game can ask about, paired with its exact degree conversion — the same pool generatePercentDegreeQuestions draws from, sorted for a reference table. */
-export function getPercentDegreeConversions(): { percent: number; degrees: number }[] {
-  return [...PERCENT_DEGREE_VALUES]
-    .sort((a, b) => a - b)
-    .map((percent) => ({ percent, degrees: Math.round(percent * 3.6 * 10) / 10 }))
+export function getPercentDegreeConversions(): { percent: number; degrees: number; percentLabel: string; degreesLabel: string }[] {
+  const tidy = PERCENT_DEGREE_VALUES.map((percent) => {
+    const degrees = Math.round(percent * 3.6 * 10) / 10
+    return { percent, degrees, percentLabel: formatPercentDegreeNumber(percent), degreesLabel: formatPercentDegreeNumber(degrees) }
+  })
+  const fractional = FRACTIONAL_PERCENT_DEGREES.map((c) => ({ percent: c.percent, degrees: c.degrees, percentLabel: c.percentLabel, degreesLabel: String(c.degrees) }))
+  return [...tidy, ...fractional].sort((a, b) => a.percent - b.percent)
 }
 
 /**
@@ -932,6 +944,16 @@ export function generatePercentDegreeQuestions(direction: PercentDegreeDirection
         dir === 'percent-to-degree'
           ? { id: `p2d-${percent}`, prompt: `${percentText}%`, answer: degrees, displayAnswer: `${degreesText}°` }
           : { id: `d2p-${percent}`, prompt: `${degreesText}°`, answer: percent, displayAnswer: `${percentText}%` },
+      )
+    }
+  }
+  for (const c of FRACTIONAL_PERCENT_DEGREES) {
+    const exact = `1% = 3.6°, so ${c.degrees}° = ${c.degrees} ÷ 3.6 = ${c.percentLabel}% = ${(Math.round(c.percent * 100) / 100).toFixed(2)}%`
+    for (const dir of directions) {
+      pool.push(
+        dir === 'percent-to-degree'
+          ? { id: `p2d-${c.degrees}deg`, prompt: `${c.percentLabel}%`, answer: c.degrees, displayAnswer: `${c.degrees}°`, note: exact }
+          : { id: `d2p-${c.degrees}deg`, prompt: `${c.degrees}°`, answer: c.percent, displayAnswer: `${c.percentLabel}% (${(Math.round(c.percent * 100) / 100).toFixed(2)}%)`, note: `${exact}. Type the answer to 2 decimals.` },
       )
     }
   }

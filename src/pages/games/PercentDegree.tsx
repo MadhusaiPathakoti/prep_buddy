@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import QuizRunner from '../../components/QuizRunner'
-import { generatePercentDegreeQuestions, getPercentDegreeConversions, formatPercentDegreeNumber, type PercentDegreeDirection } from '../../lib/generators'
+import { generatePercentDegreeQuestions, getPercentDegreeConversions, type PercentDegreeDirection } from '../../lib/generators'
 import { validateDecimal } from '../../lib/validators'
 import type { Question } from '../../lib/types'
 
@@ -66,13 +66,17 @@ export default function PercentDegree() {
         <div className="mt-8 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
           <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
             {CONVERSIONS.map((c) => (
-              <div key={c.percent} className="rounded-xl bg-slate-50 dark:bg-slate-800 px-3 py-2.5 text-center">
-                <div className="font-mono text-sm font-bold text-slate-800 dark:text-slate-200">{formatPercentDegreeNumber(c.percent)}%</div>
+              <div key={c.percentLabel} className="rounded-xl bg-slate-50 dark:bg-slate-800 px-3 py-2.5 text-center">
+                <div className="font-mono text-sm font-bold text-slate-800 dark:text-slate-200">{c.percentLabel}%</div>
                 <div className="text-xs text-slate-300 dark:text-slate-600">=</div>
-                <div className="font-mono text-sm font-bold text-indigo-600 dark:text-indigo-400">{formatPercentDegreeNumber(c.degrees)}°</div>
+                <div className="font-mono text-sm font-bold text-indigo-600 dark:text-indigo-400">{c.degreesLabel}°</div>
               </div>
             ))}
           </div>
+          <p className="mt-4 text-xs text-slate-400 dark:text-slate-500">
+            42° and 48° are the odd ones out: 42° = 11⅔% and 48° = 13⅓%, which are not whole numbers. When the question gives the degrees, type the percentage to
+            2 decimals (11.67 or 13.33).
+          </p>
 
           <button
             onClick={() => setShowLearn(false)}
@@ -102,7 +106,7 @@ export default function PercentDegree() {
       <p className="mt-2 text-slate-500 dark:text-slate-400">
         A full circle is 360° = 100%, so 1% = 3.6°. Convert between the two, e.g.{' '}
         <span className="font-mono">10% = 36°</span> or <span className="font-mono">108° = 30%</span> — handy for
-        pie-chart data interpretation questions.
+        pie-chart data interpretation questions. Includes 42° = 11⅔% and 48° = 13⅓% (type those to 2 decimals).
       </p>
 
       <div className="mt-8 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
