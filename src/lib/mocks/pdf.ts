@@ -2,7 +2,7 @@ import { jsPDF } from 'jspdf'
 import { autoTable, type CellDef } from 'jspdf-autotable'
 import { COHORT_DISCLAIMER, TIERS } from './cohort'
 import { hasLegacySolutions, kindLabel, LEGACY_SOLUTIONS_NOTE, OPTION_LETTERS, pct, type Report } from './report'
-import { formatHms, formatScore, type QuestionResult } from './scoring'
+import { formatHms, formatMarks, formatScore, hasUniformMarking, markingOf, type QuestionResult } from './scoring'
 import { topicLabel } from './topics'
 import type { MockPaper, MockQuestion, Stimulus, StimulusPart } from './types'
 
@@ -135,7 +135,7 @@ function overviewPages(doc: jsPDF, report: Report) {
   ink(doc, MUTED)
   doc.text(pdfText(`${kindLabel(paper.kind)} · attempt ${attempt.attemptNo} · ${new Date(attempt.finishedAt ?? Date.now()).toLocaleString()}`), M, 22)
   doc.text(pdfText(`Candidate: ${attempt.candidate}`), W - M, 16, { align: 'right' })
-  doc.text(pdfText(`Marking: +${paper.marksPerQuestion} / -${paper.negativeMarks}`), W - M, 22, { align: 'right' })
+  doc.text(pdfText(hasUniformMarking(paper) ? `Marking: +${formatMarks(markingOf(paper, paper.sections[0]).marks)} / -${formatMarks(markingOf(paper, paper.sections[0]).negative)}` : 'Marking: by section, 1/4 negative'), W - M, 22, { align: 'right' })
 
   // Your Results
   heading(doc, 'Your Results', M, 33)
@@ -560,7 +560,7 @@ export function buildQuestionPaperPdf(paper: MockPaper, sectionIndex: number, ca
   f.y += 7
   para(section.name, 11, 'bold', [67, 56, 202], 0, 1)
   const minutes = section.durationSec / 60
-  para(`${section.questionIds.length} questions · ${Number.isInteger(minutes) ? minutes : minutes.toFixed(1)} minutes · +${paper.marksPerQuestion} for each correct answer, -${paper.negativeMarks} for each wrong answer${candidate ? ` · ${candidate}` : ''}`, 8.5, 'normal', MUTED, 0, 0.5)
+  para(`${section.questionIds.length} questions · ${Number.isInteger(minutes) ? minutes : minutes.toFixed(1)} minutes · +${formatMarks(markingOf(paper, section).marks)} for each correct answer, -${formatMarks(markingOf(paper, section).negative)} for each wrong answer${candidate ? ` · ${candidate}` : ''}`, 8.5, 'normal', MUTED, 0, 0.5)
   para('Practice copy: attempt it against the clock, then check your answers in your PrepBuddy result (solution analysis). The answer key is not included.', 8.5, 'italic', MUTED, 0, 4)
 
   const byId = new Map(paper.questions.map((q) => [q.id, q]))

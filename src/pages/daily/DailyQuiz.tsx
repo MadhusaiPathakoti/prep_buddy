@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import StimulusView from '../../components/mocks/StimulusView'
-import { formatDateKey, isDateKey, isSectionId, sectionInfo, todayKey } from '../../lib/daily/compose'
+import { formatDateKey, type DailySectionId, isDateKey, isSectionId, sectionInfo, todayKey } from '../../lib/daily/compose'
 import { clearProgress, dailyStatus, finishDaily, getDailyPaper, loadProgress, saveProgress, startProgress, type DailyProgress } from '../../lib/daily/store'
 import { OPTION_LETTERS } from '../../lib/mocks/report'
 import { emptyResponse, formatClock, formatScore, statusOf, type QResponse, type QStatus } from '../../lib/mocks/scoring'
@@ -29,7 +29,7 @@ export default function DailyQuiz() {
   return <DailyQuizInner key={`${section}:${dateKey}:${params.get('retake') ?? ''}`} section={section} dateKey={dateKey} retake={params.get('retake') === '1'} />
 }
 
-function DailyQuizInner({ section, dateKey, retake }: { section: 'quant' | 'reasoning' | 'english'; dateKey: string; retake: boolean }) {
+function DailyQuizInner({ section, dateKey, retake }: { section: DailySectionId; dateKey: string; retake: boolean }) {
   const navigate = useNavigate()
   const [, setParams] = useSearchParams()
   const info = sectionInfo(section)
@@ -57,7 +57,7 @@ function DailyQuizInner({ section, dateKey, retake }: { section: 'quant' | 'reas
   return <QuizBody paper={built.paper} section={section} dateKey={dateKey} retake={retake} title={info.name} onRetakeStarted={() => setParams({ date: dateKey }, { replace: true })} />
 }
 
-function QuizBody({ paper, section, dateKey, retake, title, onRetakeStarted }: { paper: MockPaper; section: 'quant' | 'reasoning' | 'english'; dateKey: string; retake: boolean; title: string; onRetakeStarted: () => void }) {
+function QuizBody({ paper, section, dateKey, retake, title, onRetakeStarted }: { paper: MockPaper; section: DailySectionId; dateKey: string; retake: boolean; title: string; onRetakeStarted: () => void }) {
   const navigate = useNavigate()
   const questions = useMemo(() => {
     const byId = new Map(paper.questions.map((q) => [q.id, q]))
@@ -98,7 +98,7 @@ function QuizBody({ paper, section, dateKey, retake, title, onRetakeStarted }: {
   return <Quiz paper={paper} questions={questions} initial={progress} title={title} onSubmitted={(id) => navigate(`/mocks/result/${id}`, { replace: true })} />
 }
 
-function Completed({ paper, section, dateKey, title, onRetake }: { paper: MockPaper; section: 'quant' | 'reasoning' | 'english'; dateKey: string; title: string; onRetake: () => void }) {
+function Completed({ paper, section, dateKey, title, onRetake }: { paper: MockPaper; section: DailySectionId; dateKey: string; title: string; onRetake: () => void }) {
   const status = dailyStatus(section, dateKey)
   const [busy, setBusy] = useState(false)
   const [err, setErr] = useState<string | null>(null)

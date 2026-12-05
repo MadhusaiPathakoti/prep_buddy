@@ -1,5 +1,5 @@
 import { topicLabel } from './topics'
-import type { MockPaper, MockQuestion, MockSectionId, MockTopicId } from './types'
+import type { MockPaper, MockQuestion, MockSection, MockSectionId, MockTopicId } from './types'
 
 export interface QResponse {
   /** Chosen option index, or null when unanswered. */
@@ -35,7 +35,18 @@ export interface QuestionResult {
   verdict: Verdict
   marked: boolean
   timeMs: number
+  /** Marks this question carries and the marks a wrong answer costs (they differ by section in Mains papers). */
+  marks: number
+  negative: number
 }
+
+/** Marks for a correct answer and the penalty for a wrong one in a section of the paper. */
+export function markingOf(paper: MockPaper, section: MockSection | undefined): { marks: number; negative: number } {
+  return { marks: section?.marksPerQuestion ?? paper.marksPerQuestion, negative: section?.negativeMarks ?? paper.negativeMarks }
+}
+
+/** Float noise from per-question marks like 60/35 is rounded away. */
+const clean = (n: number) => Math.round(n * 1e6) / 1e6
 
 export interface SectionStats {
   id: MockSectionId | 'overall'
@@ -71,7 +82,7 @@ export interface Scorecard {
   topics: TopicStats[]
 }
 
-function statsFor(id: SectionStats['id'], name: string, rows: QuestionResult[], paper: MockPaper): SectionStats {
+function statsFor(id: SectionStats['id'], name: string, rows: QuestionResult[]): SectionStats {
   const correct = rows.filter((r) => r.verdict === 'correct').length
   const incorrect = rows.filter((r) => r.verdict === 'incorrect').length
   const attempted = correct + incorrect
@@ -83,8 +94,8 @@ function statsFor(id: SectionStats['id'], name: string, rows: QuestionResult[], 
     correct,
     incorrect,
     unattempted: rows.length - attempted,
-    score: correct * paper.marksPerQuestion - incorrect * paper.negativeMarks,
-    maxScore: rows.length * paper.marksPerQuestion,
+    score: clean(rows.reduce((n, r) => n + (r.verdict === 'correct' ? r.marks : r.verdict === 'incorrect' ? -r.negative : 0), 0)),
+    maxScore: clean(rows.reduce((n, r) => n + r.marks, 0)),
     accuracy: attempted > 0 ? (correct / attempted) * 100 : 0,
     timeMs: rows.reduce((n, r) => n + r.timeMs, 0),
   }
@@ -98,6 +109,7 @@ export function evaluate(paper: MockPaper, responses: Record<string, QResponse>)
     section.questionIds.forEach((id, i) => {
       const q = byId.get(id) as MockQuestion
       const r = responses[id] ?? emptyResponse()
+      const { marks, negative } = markingOf(paper, section)
       questions.push({
         q,
         number: ++number,
@@ -107,6 +119,8 @@ export function evaluate(paper: MockPaper, responses: Record<string, QResponse>)
         verdict: r.selected === null ? 'unattempted' : r.selected === q.answer ? 'correct' : 'incorrect',
         marked: r.marked,
         timeMs: r.timeMs,
+        marks,
+        negative,
       })
     })
   })
@@ -116,18 +130,17 @@ export function evaluate(paper: MockPaper, responses: Record<string, QResponse>)
       s.id,
       s.name,
       questions.filter((r) => r.sectionIndex === i),
-      paper,
     ),
   )
 
   const topicMap = new Map<MockTopicId, QuestionResult[]>()
   for (const r of questions) topicMap.set(r.q.topic, [...(topicMap.get(r.q.topic) ?? []), r])
   const topics: TopicStats[] = [...topicMap].map(([topic, rows]) => {
-    const s = statsFor('overall', topicLabel(topic), rows, paper)
+    const s = statsFor('overall', topicLabel(topic), rows)
     return { topic, label: topicLabel(topic), section: rows[0].q.section, total: s.total, attempted: s.attempted, correct: s.correct, incorrect: s.incorrect, accuracy: s.accuracy, timeMs: s.timeMs }
   })
 
-  return { sections, overall: statsFor('overall', 'OVERALL', questions, paper), questions, topics }
+  return { sections, overall: statsFor('overall', 'OVERALL', questions), questions, topics }
 }
 
 export function formatClock(totalSeconds: number): string {
@@ -144,6 +157,20 @@ export function formatHms(ms: number): string {
   const s = Math.max(0, Math.round(ms / 1000))
   const pad = (n: number) => String(n).padStart(2, '0')
   return `${Math.floor(s / 3600)}:${pad(Math.floor((s % 3600) / 60))}:${pad(s % 60)}`
+}
+
+/** Marks per question as shown to the candidate: at most two decimals, no trailing zeros (1, 1.5, 0.29). */
+export function formatMarks(n: number): string {
+  return String(Number(n.toFixed(2)))
+}
+
+/** True when every section of the paper has the same marks per question and penalty (prelims and practice papers). */
+export function hasUniformMarking(paper: MockPaper): boolean {
+  const first = markingOf(paper, paper.sections[0])
+  return paper.sections.every((s) => {
+    const m = markingOf(paper, s)
+    return Math.abs(m.marks - first.marks) < 1e-9 && Math.abs(m.negative - first.negative) < 1e-9
+  })
 }
 
 export function formatScore(n: number): string {

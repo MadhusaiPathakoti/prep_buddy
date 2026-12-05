@@ -42,6 +42,10 @@ export const TOPICS: TopicInfo[] = [
   { id: 'order-ranking', section: 'reasoning', label: 'Order & Ranking', blurb: 'Rank, position and counting questions' },
   { id: 'reasoning-misc', section: 'reasoning', label: 'Pair Formation / Odd One Out', blurb: 'Word-based and pairing miscellany' },
 
+  // Awareness and Computer (Mains)
+  { id: 'banking-awareness', section: 'awareness', label: 'Banking & Economy Awareness', blurb: 'RBI, banks, monetary policy, schemes, financial markets and institutions' },
+  { id: 'computer-aptitude', section: 'computer', label: 'Computer Knowledge', blurb: 'Hardware, software, networks, MS Office, security and shortcuts' },
+
   // English
   { id: 'rc', section: 'english', label: 'Reading Comprehension', blurb: 'Passage with 5+ questions' },
   { id: 'cloze', section: 'english', label: 'Cloze Test', blurb: 'Passage with numbered blanks' },

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { EXAMS } from '../../lib/mocks/blueprints'
+import { EXAM_FAMILIES } from '../../lib/mocks/blueprints'
 import { clearActive, listFinished, loadActive } from '../../lib/mocks/attempts'
 
 export default function MocksHome() {
@@ -15,7 +15,7 @@ export default function MocksHome() {
       </Link>
       <div className="mb-8 mt-3 text-center">
         <h1 className="text-3xl font-extrabold text-slate-900 dark:text-slate-100 sm:text-4xl">Mock Tests</h1>
-        <p className="mt-2 text-slate-500 dark:text-slate-400">Exam-pattern mocks with the real test-software interface. Every paper is freshly generated.</p>
+        <p className="mt-2 text-slate-500 dark:text-slate-400">Separate Prelims and Mains mocks for SBI PO, SBI Clerk, IBPS PO and IBPS RRB, in the real test-software interface. Every paper is freshly generated.</p>
       </div>
 
       {active && active.phase !== 'finished' && (
@@ -44,28 +44,37 @@ export default function MocksHome() {
         </div>
       )}
 
-      <div className="grid gap-5 sm:grid-cols-2">
-        {(['po', 'clerk'] as const).map((id) => {
-          const e = EXAMS[id]
-          const hard = e.difficulty === 'hard'
-          return (
-            <Link
-              key={id}
-              to={`/mocks/${id}`}
-              className="group rounded-3xl bg-white p-6 shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:shadow-md dark:bg-slate-800 dark:ring-slate-700"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-3xl">{hard ? '🎯' : '📝'}</span>
-                <span className={`rounded-full px-3 py-1 text-xs font-bold ${hard ? 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300' : 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300'}`}>
-                  {hard ? 'Hard' : 'Medium'}
-                </span>
-              </div>
-              <h2 className="mt-4 text-xl font-bold text-slate-900 dark:text-slate-100">{e.name}</h2>
-              <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{e.tagline}</p>
-              <p className="mt-4 text-sm font-semibold text-indigo-600 transition group-hover:translate-x-0.5 dark:text-indigo-400">Choose a mock →</p>
-            </Link>
-          )
-        })}
+      <div className="grid gap-5">
+        {EXAM_FAMILIES.map((f) => (
+          <div key={f.id} className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">
+            <div className="mb-4 flex items-baseline justify-between gap-3">
+              <h2 className="text-xl font-bold text-slate-900 dark:text-slate-100">{f.name}</h2>
+              <span className="text-sm text-slate-500 dark:text-slate-400">{f.blurb}</span>
+            </div>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {[f.pre, f.mains].map((e) => {
+                const mains = e.stage === 'mains'
+                return (
+                  <Link
+                    key={e.id}
+                    to={`/mocks/${e.id}`}
+                    className="group rounded-2xl p-4 ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:shadow-md dark:ring-slate-700"
+                  >
+                    <div className="flex items-center justify-between">
+                      <span className="text-2xl">{mains ? '🎯' : '📝'}</span>
+                      <span className={`rounded-full px-3 py-1 text-xs font-bold ${mains ? 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300' : 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300'}`}>
+                        {mains ? 'Mains' : 'Prelims'}
+                      </span>
+                    </div>
+                    <h3 className="mt-3 text-base font-bold text-slate-900 dark:text-slate-100">{e.name}</h3>
+                    <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{e.tagline}</p>
+                    <p className="mt-3 text-sm font-semibold text-indigo-600 transition group-hover:translate-x-0.5 dark:text-indigo-400">Choose a mock →</p>
+                  </Link>
+                )
+              })}
+            </div>
+          </div>
+        ))}
       </div>
 
       <div className="mt-8 flex items-center justify-between rounded-2xl bg-white p-4 shadow-sm ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">

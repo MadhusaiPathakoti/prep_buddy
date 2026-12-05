@@ -52,6 +52,15 @@ export interface CohortEstimate {
 
 // Mean / spread of the simulated cohort as a fraction of the maximum score.
 const PROFILE: Record<MockExamId, { full: [number, number]; part: [number, number] }> = {
+  'sbi-po-pre': { full: [0.36, 0.14], part: [0.38, 0.15] },
+  'sbi-po-mains': { full: [0.3, 0.12], part: [0.32, 0.13] },
+  'sbi-clerk-pre': { full: [0.44, 0.15], part: [0.46, 0.16] },
+  'sbi-clerk-mains': { full: [0.36, 0.14], part: [0.38, 0.15] },
+  'ibps-po-pre': { full: [0.36, 0.14], part: [0.38, 0.15] },
+  'ibps-po-mains': { full: [0.3, 0.12], part: [0.32, 0.13] },
+  'ibps-rrb-pre': { full: [0.44, 0.15], part: [0.46, 0.16] },
+  'ibps-rrb-mains': { full: [0.36, 0.14], part: [0.38, 0.15] },
+  // Saved before the split: the single PO and Clerk prelims mocks.
   po: { full: [0.36, 0.14], part: [0.38, 0.15] },
   clerk: { full: [0.44, 0.15], part: [0.46, 0.16] },
 }

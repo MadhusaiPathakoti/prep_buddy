@@ -16,8 +16,10 @@ import type { Group, MockPaper, MockQuestion, MockSection, MockSectionId, MockTo
 import { buildDailyEnglishGroups, DAILY_ENGLISH_PLAN, hashString } from './english'
 
 /** Bump whenever a daily plan or generator changes the paper for a given date. Cached papers of another version are rebuilt. */
-const DAILY_VERSIONS: Record<MockSectionId, number> = { quant: 2, reasoning: 3, english: 2 }
-export const dailyVersion = (section: MockSectionId): number => DAILY_VERSIONS[section]
+/** The three sections a Daily Dose has (the Mains-only sections exist only in the full mocks). */
+export type DailySectionId = 'quant' | 'reasoning' | 'english'
+const DAILY_VERSIONS: Record<DailySectionId, number> = { quant: 2, reasoning: 3, english: 2 }
+export const dailyVersion = (section: MockSectionId): number => DAILY_VERSIONS[section as DailySectionId] ?? 1
 
 export const DAILY_SECTIONS: { id: MockSectionId; name: string; short: string; icon: string; blurb: string }[] = [
   { id: 'quant', name: 'Quantitative Aptitude', short: 'Quant', icon: '📊', blurb: 'Simplification, approximation, arithmetic, quadratics, number series and a data-interpretation set.' },
@@ -32,7 +34,7 @@ export function dailyQuestionCount(section: MockSectionId): number {
 }
 
 export const sectionInfo = (id: MockSectionId) => DAILY_SECTIONS.find((s) => s.id === id) ?? DAILY_SECTIONS[0]
-export const isSectionId = (s: string | undefined): s is MockSectionId => s === 'quant' || s === 'reasoning' || s === 'english'
+export const isSectionId = (s: string | undefined): s is DailySectionId => s === 'quant' || s === 'reasoning' || s === 'english'
 
 /** Local calendar date as YYYY-MM-DD (the "day" a student sees on their own clock). */
 export function todayKey(now = new Date()): string {

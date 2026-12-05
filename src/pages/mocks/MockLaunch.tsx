@@ -1,14 +1,15 @@
 import { useRef, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
-import { EXAMS, TOPIC_TEST, entryTotal } from '../../lib/mocks/blueprints'
+import { EXAMS, TOPIC_TEST, entryTotal, examTotalMarks, examTotalQuestions, isMockExamId, sectionMarking, sectionTopicIds } from '../../lib/mocks/blueprints'
 import { composePaper, type ComposeRequest } from '../../lib/mocks/compose'
 import { loadActive, newAttempt, saveActive } from '../../lib/mocks/attempts'
 import { getEnglishSource, setEnglishSource, type EnglishSource } from '../../lib/mocks/english'
-import { SET_SIZE, TOPIC_BY_ID, topicLabel, topicsOf } from '../../lib/mocks/topics'
-import type { MockExamId, MockKind, MockSectionId, MockTopicId } from '../../lib/mocks/types'
+import { SET_SIZE, TOPIC_BY_ID, topicLabel } from '../../lib/mocks/topics'
+import { formatMarks } from '../../lib/mocks/scoring'
+import type { MockKind, MockSectionId, MockTopicId } from '../../lib/mocks/types'
 
-const SECTION_ORDER: MockSectionId[] = ['english', 'quant', 'reasoning']
-const SECTION_ICON: Record<MockSectionId, string> = { english: '📚', quant: '📊', reasoning: '🧩' }
+const SECTION_ICON: Record<MockSectionId, string> = { english: '📚', quant: '📊', reasoning: '🧩', di: '📈', awareness: '🏦', computer: '💻' }
+const SECTION_SHORT: Record<MockSectionId, string> = { english: 'English', quant: 'Quant', reasoning: 'Reasoning', di: 'DI', awareness: 'Awareness', computer: 'Computer' }
 
 interface Progress {
   done: number
@@ -19,10 +20,10 @@ interface Progress {
 export default function MockLaunch() {
   const { exam: examParam, kind: kindParam } = useParams()
   const navigate = useNavigate()
-  const examOk = examParam === 'po' || examParam === 'clerk'
+  const examOk = isMockExamId(examParam)
   const kindOk = kindParam === 'full' || kindParam === 'sectional' || kindParam === 'topic'
 
-  const [section, setSection] = useState<MockSectionId>('quant')
+  const [pickedSection, setSection] = useState<MockSectionId | null>(null)
   const [topic, setTopic] = useState<MockTopicId | null>(null)
   const [questionCount, setQuestionCount] = useState(TOPIC_TEST.defaultQuestions)
   const [secPerQ, setSecPerQ] = useState(TOPIC_TEST.defaultSecPerQ)
@@ -32,16 +33,21 @@ export default function MockLaunch() {
   const abortRef = useRef<AbortController | null>(null)
 
   if (!examOk || !kindOk) return <Navigate to="/mocks" replace />
-  const examId = examParam as MockExamId
+  const examId = examParam
   const kind = kindParam as MockKind
   const exam = EXAMS[examId]
+  const sectionIds = exam.sections.map((s) => s.id)
+  // Quant is the usual starting point; otherwise the exam's first section.
+  const section: MockSectionId = pickedSection && sectionIds.includes(pickedSection) ? pickedSection : sectionIds.includes('quant') ? 'quant' : sectionIds[0]
+  const totalQ = examTotalQuestions(exam)
+  const totalMarks = examTotalMarks(exam)
 
   const sectionInfo = (id: MockSectionId) => {
     const sb = exam.sections.find((s) => s.id === id)!
-    return { sb, count: entryTotal(sb.entries), minutes: sb.durationSec / 60 }
+    return { sb, count: entryTotal(sb.entries), minutes: sb.durationSec / 60, marks: sb.marks ?? entryTotal(sb.entries) }
   }
 
-  const topicsInSection = topicsOf(section)
+  const topicsInSection = sectionTopicIds(exam, section).map((id) => TOPIC_BY_ID[id]).filter(Boolean)
   const natural = topic ? SET_SIZE[topic] : undefined
   const topicTotalSec = questionCount * secPerQ
 
@@ -49,7 +55,7 @@ export default function MockLaunch() {
     if (kind === 'full') return { exam: examId, kind }
     if (kind === 'sectional') return { exam: examId, kind, section }
     if (!topic) return null
-    return { exam: examId, kind, section: TOPIC_BY_ID[topic].section, topic, questionCount, secPerQuestion: secPerQ }
+    return { exam: examId, kind, section, topic, questionCount, secPerQuestion: secPerQ }
   }
 
   const start = async () => {
@@ -77,7 +83,7 @@ export default function MockLaunch() {
 
   const title = kind === 'full' ? 'Full-length mock' : kind === 'sectional' ? 'Sectional mock' : 'Topic-wise mock'
   const canStart = kind !== 'topic' || topic !== null
-  const needsEnglish = kind === 'full' || (kind === 'sectional' && section === 'english') || (kind === 'topic' && topic !== null && TOPIC_BY_ID[topic].section === 'english')
+  const needsEnglish = (kind === 'full' && sectionIds.includes('english')) || (kind === 'sectional' && section === 'english') || (kind === 'topic' && topic !== null && TOPIC_BY_ID[topic].section === 'english')
 
   const card = 'rounded-3xl bg-white p-5 shadow-sm ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700'
 
@@ -91,7 +97,8 @@ export default function MockLaunch() {
       {kind === 'full' && (
         <div className={card}>
           <p className="mb-4 text-sm text-slate-600 dark:text-slate-300">
-            Three timed sections, in this order. Each section has its own 20-minute clock and, as in the real exam, you cannot go back to a section once it ends. +1 for every correct answer, −0.25 for every wrong one.
+            {exam.sections.length} timed sections, in this order. Each section has its own clock and, as in the real exam, you cannot go back to a section once it ends.{' '}
+            {exam.stage === 'pre' ? '+1 for every correct answer, −0.25 for every wrong one.' : 'Marks differ by section (see the table); a wrong answer costs a quarter of that question’s marks.'}
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-left text-sm">
@@ -100,6 +107,7 @@ export default function MockLaunch() {
                   <th className="py-2">Section</th>
                   <th className="py-2">Questions</th>
                   <th className="py-2">Time</th>
+                  <th className="py-2">Marks</th>
                   <th className="py-2">What it covers</th>
                 </tr>
               </thead>
@@ -109,6 +117,10 @@ export default function MockLaunch() {
                     <td className="py-2 pr-3 font-semibold">{s.name}</td>
                     <td className="py-2 pr-3">{entryTotal(s.entries)}</td>
                     <td className="py-2 pr-3">{s.durationSec / 60} min</td>
+                    <td className="py-2 pr-3">
+                      {s.marks ?? entryTotal(s.entries)}
+                      {s.marks !== undefined && s.marks !== entryTotal(s.entries) && <span className="block text-xs text-slate-500 dark:text-slate-400">{formatMarks(sectionMarking(s).marksPerQuestion)} each</span>}
+                    </td>
                     <td className="py-2 text-xs text-slate-500 dark:text-slate-400">
                       {s.entries.map((e) => `${e.mode === 'spread' && e.topics.length > 3 ? 'Arithmetic' : e.topics.map(topicLabel).join(' / ')} (${e.count})`).join(' · ')}
                     </td>
@@ -116,8 +128,9 @@ export default function MockLaunch() {
                 ))}
                 <tr className="font-bold">
                   <td className="py-2">Total</td>
-                  <td className="py-2">{exam.sections.reduce((n, s) => n + entryTotal(s.entries), 0)}</td>
+                  <td className="py-2">{totalQ}</td>
                   <td className="py-2">{exam.sections.reduce((n, s) => n + s.durationSec / 60, 0)} min</td>
+                  <td className="py-2">{totalMarks}</td>
                   <td />
                 </tr>
               </tbody>
@@ -128,8 +141,8 @@ export default function MockLaunch() {
 
       {kind === 'sectional' && (
         <div className="grid gap-3">
-          {SECTION_ORDER.map((id) => {
-            const { sb, count, minutes } = sectionInfo(id)
+          {sectionIds.map((id) => {
+            const { sb, count, minutes, marks } = sectionInfo(id)
             const on = section === id
             return (
               <button
@@ -142,7 +155,7 @@ export default function MockLaunch() {
                 <span className="flex-1">
                   <span className="block text-lg font-bold text-slate-900 dark:text-slate-100">{sb.name}</span>
                   <span className="block text-sm text-slate-500 dark:text-slate-400">
-                    {count} questions · {minutes} minutes
+                    {count} questions · {marks} marks · {minutes} minutes
                   </span>
                 </span>
                 <span className={`h-5 w-5 rounded-full border-2 ${on ? 'border-indigo-600 bg-indigo-600 shadow-[inset_0_0_0_3px_white]' : 'border-slate-300 dark:border-slate-600'}`} />
@@ -155,7 +168,7 @@ export default function MockLaunch() {
       {kind === 'topic' && (
         <div className="space-y-5">
           <div className="flex gap-2">
-            {SECTION_ORDER.map((id) => (
+            {sectionIds.map((id) => (
               <button
                 key={id}
                 type="button"
@@ -165,7 +178,7 @@ export default function MockLaunch() {
                 }}
                 className={`flex-1 rounded-2xl px-3 py-2.5 text-sm font-semibold transition ${section === id ? 'bg-indigo-600 text-white' : 'bg-white text-slate-700 ring-1 ring-slate-200 hover:bg-slate-50 dark:bg-slate-800 dark:text-slate-200 dark:ring-slate-700'}`}
               >
-                {SECTION_ICON[id]} {exam.sections.find((s) => s.id === id)?.name.split(' ')[0]}
+                {SECTION_ICON[id]} {SECTION_SHORT[id]}
               </button>
             ))}
           </div>

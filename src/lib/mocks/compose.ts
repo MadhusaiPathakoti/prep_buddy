@@ -1,27 +1,24 @@
-import { EXAMS, MARKS_PER_QUESTION, NEGATIVE_MARKS, SECTION_NAMES, entryTotal, type BlueprintEntry, type SectionBlueprint } from './blueprints'
+import { EXAMS, MARKS_PER_QUESTION, NEGATIVE_MARKS, entryTotal, sectionMarking, sectionName, type BlueprintEntry, type CurrentExamId, type ExamConfig, type SectionBlueprint } from './blueprints'
 import { createRng, randomSeed, type Rng } from './rng'
 import { assertGroup } from './validate'
 import { TOPIC_BY_ID, topicLabel } from './topics'
-import { QUANT_GENERATORS } from './quant'
-import { REASONING_GENERATORS } from './reasoning'
+import { isAwarenessTopic, resolveGenerator } from './levels'
+import { preloadAwarenessBanks, rememberAwarenessQuestions } from './awareness'
 import { fetchEnglishPaper } from './english'
 import type {
   EnglishTopicId,
   Group,
-  MockExamId,
   MockKind,
   MockPaper,
   MockQuestion,
   MockSection,
-  MockDifficulty,
   MockSectionId,
   MockTopicId,
   Stimulus,
-  TopicGenerator,
 } from './types'
 
 export interface ComposeRequest {
-  exam: MockExamId
+  exam: CurrentExamId
   kind: MockKind
   /** Required for 'sectional' and 'topic'. */
   section?: MockSectionId
@@ -39,10 +36,6 @@ export interface ComposeOptions {
 }
 
 const MAX_SYNC_ATTEMPTS = 12
-
-function generatorFor(topic: MockTopicId): TopicGenerator | null {
-  return (QUANT_GENERATORS as Record<string, TopicGenerator>)[topic] ?? (REASONING_GENERATORS as Record<string, TopicGenerator>)[topic] ?? null
-}
 
 /**
  * A signature used to keep the same question (or the same set) from appearing twice in one paper.
@@ -95,14 +88,13 @@ function remember(groups: Group[], seen: Seen) {
   }
 }
 
-async function produce(topic: MockTopicId, rng: Rng, difficulty: MockDifficulty, count: number, seen: Seen, opts: ComposeOptions): Promise<Group[]> {
+async function produce(topic: MockTopicId, rng: Rng, exam: ExamConfig, count: number, seen: Seen, opts: ComposeOptions): Promise<Group[]> {
   const info = TOPIC_BY_ID[topic]
   if (!info) throw new Error(`Unknown topic: ${topic}`)
 
   if (info.section === 'english') throw new Error(`${topic} is an English topic: it is fetched together with the rest of the paper's English questions.`)
 
-  const gen = generatorFor(topic)
-  if (!gen) throw new Error(`No generator for topic: ${topic}`)
+  const { gen, difficulty } = resolveGenerator(topic, exam)
   let lastError: unknown
   let fallback: Group[] | null = null
   for (let attempt = 0; attempt < MAX_SYNC_ATTEMPTS; attempt++) {
@@ -140,10 +132,10 @@ export async function composePaper(req: ComposeRequest, opts: ComposeOptions = {
     count: number
   }
   const jobs: Job[] = []
-  const sectionDefs: { id: MockSectionId; name: string; durationSec: number }[] = []
+  const sectionDefs: { id: MockSectionId; name: string; durationSec: number; marksPerQuestion: number; negativeMarks: number }[] = []
 
   const addSectionBlueprint = (sb: SectionBlueprint) => {
-    sectionDefs.push({ id: sb.id, name: sb.name, durationSec: sb.durationSec })
+    sectionDefs.push({ id: sb.id, name: sb.name, durationSec: sb.durationSec, ...sectionMarking(sb) })
     for (const entry of sb.entries) for (const a of allocate(rng, entry)) jobs.push({ sectionId: sb.id, ...a })
   }
 
@@ -164,8 +156,9 @@ export async function composePaper(req: ComposeRequest, opts: ComposeOptions = {
     const n = Math.round(req.questionCount ?? 10)
     const secPerQ = Math.round(req.secPerQuestion ?? 45)
     if (n < 1 || secPerQ < 1) throw new Error('Invalid topic test settings.')
-    const sectionId = TOPIC_BY_ID[topic].section
-    sectionDefs.push({ id: sectionId, name: SECTION_NAMES[req.exam][sectionId], durationSec: n * secPerQ })
+    // The section the topic sits in for this exam (Computer questions are part of "Reasoning & Computer" where the exam has one; DI has its own section in Mains).
+    const sectionId = exam.sections.find((s) => s.id === req.section)?.id ?? TOPIC_BY_ID[topic].section
+    sectionDefs.push({ id: sectionId, name: sectionName(req.exam, sectionId), durationSec: n * secPerQ, marksPerQuestion: MARKS_PER_QUESTION, negativeMarks: NEGATIVE_MARKS })
     jobs.push({ sectionId, topic, count: n })
     title = `${exam.name} — ${topicLabel(topic)} (${n} Qs)`
   }
@@ -202,8 +195,17 @@ export async function composePaper(req: ComposeRequest, opts: ComposeOptions = {
     englishPending.catch(() => undefined) // if a sync job throws first, don't leave an unhandled rejection behind
   }
 
+  // Awareness and Computer questions come from the question banks, which load on demand.
+  const bankTopics = syncIdx.map((i) => jobs[i].topic).filter(isAwarenessTopic)
+  if (bankTopics.length > 0) {
+    label = 'Loading awareness question banks…'
+    emit()
+    await preloadAwarenessBanks(bankTopics)
+    label = 'Preparing your paper…'
+  }
+
   for (const i of syncIdx) {
-    results[i] = await produce(jobs[i].topic, rng, difficulty, jobs[i].count, seen, opts)
+    results[i] = await produce(jobs[i].topic, rng, exam, jobs[i].count, seen, opts)
     remember(results[i], seen)
     syncDone += jobs[i].count
     emit()
@@ -245,6 +247,8 @@ export async function composePaper(req: ComposeRequest, opts: ComposeOptions = {
   const totalDurationSec = sections.reduce((n, s) => n + s.durationSec, 0)
   const expected = req.kind === 'full' ? exam.sections.reduce((n, s) => n + entryTotal(s.entries), 0) : total
   if (questions.length !== expected) throw new Error(`Paper has ${questions.length} questions, expected ${expected}.`)
+
+  rememberAwarenessQuestions(questions)
 
   return {
     id: makeId(),

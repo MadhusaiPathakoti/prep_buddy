@@ -1,18 +1,21 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
-import { EXAMS, entryTotal } from '../../lib/mocks/blueprints'
-import type { MockExamId } from '../../lib/mocks/types'
+import { EXAMS, EXAM_FAMILIES, examTotalMarks, examTotalQuestions, isMockExamId } from '../../lib/mocks/blueprints'
 
 export default function MockExam() {
   const { exam: examParam } = useParams()
-  if (examParam !== 'po' && examParam !== 'clerk') return <Navigate to="/mocks" replace />
-  const examId: MockExamId = examParam
+  if (!isMockExamId(examParam)) return <Navigate to="/mocks" replace />
+  const examId = examParam
   const exam = EXAMS[examId]
-  const totalQ = exam.sections.reduce((n, s) => n + entryTotal(s.entries), 0)
+  const family = EXAM_FAMILIES.find((f) => f.id === exam.family)
+  const other = family && (exam.stage === 'pre' ? family.mains : family.pre)
+  const totalQ = examTotalQuestions(exam)
   const totalMin = exam.sections.reduce((n, s) => n + s.durationSec / 60, 0)
+  const totalMarks = examTotalMarks(exam)
+  const sectionList = exam.sections.map((s) => s.name).join(', ')
 
   const options = [
-    { to: 'full', icon: '🏁', title: 'Full-length mock', desc: `${totalQ} questions · ${totalMin} minutes · all three sections with sectional timing, exactly like the exam.` },
-    { to: 'sectional', icon: '🧭', title: 'Sectional mock', desc: 'One complete section at its real question count and time limit: Quant, Reasoning or English.' },
+    { to: 'full', icon: '🏁', title: 'Full-length mock', desc: `${totalQ} questions · ${totalMarks} marks · ${totalMin} minutes · all ${exam.sections.length} sections with sectional timing, exactly like the exam.` },
+    { to: 'sectional', icon: '🧭', title: 'Sectional mock', desc: `One complete section at its real question count and time limit: ${sectionList}.` },
     { to: 'topic', icon: '🎯', title: 'Topic-wise mock', desc: 'One topic only. You choose how many questions and the time per question (30–60 seconds).' },
   ]
 
@@ -24,6 +27,11 @@ export default function MockExam() {
       <div className="mb-8 mt-3">
         <h1 className="text-3xl font-extrabold text-slate-900 dark:text-slate-100">{exam.name}</h1>
         <p className="mt-1 text-slate-500 dark:text-slate-400">{exam.tagline}</p>
+        {other && (
+          <Link to={`/mocks/${other.id}`} className="mt-2 inline-block text-sm font-semibold text-indigo-600 dark:text-indigo-400">
+            Switch to {other.name} →
+          </Link>
+        )}
       </div>
       <div className="grid gap-4">
         {options.map((o) => (

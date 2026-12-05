@@ -5,7 +5,7 @@ import StimulusView from '../../components/mocks/StimulusView'
 import { loadAnyAttempt, saveActive, saveFinished, setCandidateName, type Attempt } from '../../lib/mocks/attempts'
 import { advanceSection, answer, begin, clearAnswer, countStatuses, finish, neighbour, remainingMs, sectionQuestionIds, setMarked, tick, totalRemainingMs, visit } from '../../lib/mocks/engine'
 import { questionPaperFileName } from '../../lib/mocks/report'
-import { formatClock, statusOf, type QStatus } from '../../lib/mocks/scoring'
+import { formatClock, formatMarks, hasUniformMarking, markingOf, statusOf, type QStatus } from '../../lib/mocks/scoring'
 import type { MockQuestion } from '../../lib/mocks/types'
 
 const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E']
@@ -68,9 +68,25 @@ function InstructionsBody({ attempt }: { attempt: Attempt }) {
             Each section has its own timer. You can move to the next section only by submitting the current one or when its time ends. <b>You cannot return to a section once it is over</b>, and unused time does not carry forward.
           </li>
         )}
-        <li>
-          Each question carries <b>{p.marksPerQuestion} mark</b>. <b>{p.negativeMarks} mark</b> is deducted for every wrong answer. There is no penalty for questions you leave unanswered.
-        </li>
+        {hasUniformMarking(p) ? (
+          <li>
+            Each question carries <b>{formatMarks(markingOf(p, p.sections[0]).marks)} mark</b>. <b>{formatMarks(markingOf(p, p.sections[0]).negative)} mark</b> is deducted for every wrong answer. There is no penalty for questions you leave unanswered.
+          </li>
+        ) : (
+          <li>
+            Marks differ by section, and a wrong answer costs one quarter of the marks of that question. There is no penalty for questions you leave unanswered.
+            <ul className="mt-1 list-disc space-y-0.5 pl-5">
+              {p.sections.map((s) => {
+                const m = markingOf(p, s)
+                return (
+                  <li key={s.id}>
+                    {s.name}: {s.questionIds.length} questions · <b>{formatMarks(m.marks)}</b> per question · −{formatMarks(m.negative)} for a wrong answer
+                  </li>
+                )
+              })}
+            </ul>
+          </li>
+        )}
         <li>The question palette on the right shows the status of each question:</li>
       </ol>
       <ul className="space-y-1.5 pl-3">
@@ -369,7 +385,7 @@ export default function MockTest() {
             <div className="flex items-center gap-3">
               <span className="text-base font-bold">Question No. {indexInSection}</span>
               <span className="rounded bg-slate-100 px-2 py-0.5 text-xs">
-                Marks: <b className="text-green-700">+{paper.marksPerQuestion}</b> / <b className="text-red-600">−{paper.negativeMarks}</b>
+                Marks: <b className="text-green-700">+{formatMarks(markingOf(paper, section).marks)}</b> / <b className="text-red-600">−{formatMarks(markingOf(paper, section).negative)}</b>
               </span>
             </div>
             <div className="flex items-center gap-2 text-xs">

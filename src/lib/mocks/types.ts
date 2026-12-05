@@ -2,10 +2,16 @@
 // the English pipeline (Gemini + independent verification) all produce `Group`s of `QuestionDraft`s;
 // the paper composer (compose.ts) turns those into a `MockPaper` the test engine runs.
 
-export type MockExamId = 'po' | 'clerk'
-/** po = SBI/IBPS PO (hard), clerk = IBPS/SBI Clerk (medium). */
+/**
+ * One id per real paper: 4 exams (SBI PO, SBI Clerk, IBPS PO, IBPS RRB) x 2 stages (prelims, mains).
+ * 'po' and 'clerk' are the ids of the single prelims mocks that predate the split; they only occur in
+ * attempts saved on a device before then (and 'po' in the Daily Dose papers), and map to the SBI/IBPS PO and Clerk prelims.
+ */
+export type MockExamId = 'sbi-po-pre' | 'sbi-po-mains' | 'sbi-clerk-pre' | 'sbi-clerk-mains' | 'ibps-po-pre' | 'ibps-po-mains' | 'ibps-rrb-pre' | 'ibps-rrb-mains' | 'po' | 'clerk'
+/** hard = PO-level English/prelims generators, medium = Clerk-level. */
 export type MockDifficulty = 'medium' | 'hard'
-export type MockSectionId = 'quant' | 'reasoning' | 'english'
+/** 'di' = a separate Data Analysis & Interpretation section (Mains); 'awareness' = General / Economy / Banking Awareness; 'computer' = Computer Knowledge (RRB Mains). */
+export type MockSectionId = 'quant' | 'reasoning' | 'english' | 'di' | 'awareness' | 'computer'
 
 export type QuantTopicId =
   | 'simplification'
@@ -61,7 +67,10 @@ export type EnglishTopicId =
 /** English topics that exist only in the Daily Dose paper (built from the word banks, not the mock pipeline). */
 export type DailyEnglishTopicId = 'vocab-quiz' | 'idioms' | 'phrasal-verbs' | 'one-word'
 
-export type MockTopicId = QuantTopicId | ReasoningTopicId | EnglishTopicId | DailyEnglishTopicId
+/** Mains-only topics drawn from the Banking and Computer Awareness question banks. */
+export type AwarenessTopicId = 'banking-awareness' | 'computer-aptitude'
+
+export type MockTopicId = QuantTopicId | ReasoningTopicId | EnglishTopicId | DailyEnglishTopicId | AwarenessTopicId
 
 /** One block of shared content shown beside a question (RC passage, DI table/chart, puzzle statement…). */
 export type StimulusPart =
@@ -119,6 +128,10 @@ export interface MockSection {
   /** Seconds. */
   durationSec: number
   questionIds: string[]
+  /** Marks for a correct answer in this section; falls back to MockPaper.marksPerQuestion (Mains sections carry unequal marks, e.g. 60 marks over 40 questions). */
+  marksPerQuestion?: number
+  /** Marks lost for a wrong answer in this section (one quarter of its marks per question); falls back to MockPaper.negativeMarks. */
+  negativeMarks?: number
 }
 
 /** 'daily' = the Daily Dose practice paper: one fixed paper per section per day, no time limit. */
@@ -135,6 +148,7 @@ export interface MockPaper {
   sectionLocked: boolean
   /** Overall duration in seconds (sum of sections when sectionLocked). */
   totalDurationSec: number
+  /** Default marks per question and penalty; a section can override both (see MockSection). */
   marksPerQuestion: number
   negativeMarks: number
   sections: MockSection[]
