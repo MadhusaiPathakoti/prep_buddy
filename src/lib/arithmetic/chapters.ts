@@ -8,11 +8,19 @@
 // which questions), never question text it could have made up (see api/_lib/qbAddPractice.js).
 import { createRng } from '../mocks/rng'
 import type { MockDifficulty, QuestionDraft } from '../mocks/types'
+import { AGES_TPLS, PERCENTAGE_TPLS, PROFIT_TPLS, RATIO_TPLS } from '../mocks/quant/arith1'
 import { INTEREST_TPLS, MIXTURE_TPLS, SPEED_TPLS, TIMEWORK_TPLS } from '../mocks/quant/arith2'
+import { MENSURATION_TPLS, NUMBER_TPLS, PROB_TPLS } from '../mocks/quant/arith3'
 import { Reject, type Tpl } from '../mocks/quant/util'
 import type { BankTopicId } from '../qbank/types'
 import { BOAT_TEMPLATES, type Drafted } from './boats'
-import { shortcutFor } from './shortcuts'
+import { GROUP as PERCENT_PROFIT } from './groups/percentProfit'
+import { GROUP as RATIO_AGES } from './groups/ratioAges'
+import { GROUP as MENS_NUMBER } from './groups/mensNumber'
+import { GROUP as PROBABILITY } from './groups/probability'
+import { GROUP as TRAINS_PIPES_RACES } from './groups/trainsPipesRaces'
+import { GROUP as SURDS_CLOCKS } from './groups/surdsClocks'
+import { shortcutFor, type Rule } from './shortcuts'
 
 export type Level = 'easy' | 'medium' | 'hard'
 export const LEVELS: Level[] = ['easy', 'medium', 'hard']
@@ -20,7 +28,18 @@ export const LEVELS: Level[] = ['easy', 'medium', 'hard']
 export const QUESTION_COUNTS = [5, 10, 15, 20, 30]
 export const MAX_QUESTIONS = 30
 
-export type ChapterId = 'time-work' | 'time-speed-distance' | 'boats-streams' | 'mixtures-alligation' | 'simple-interest' | 'compound-interest'
+export type ChapterId = string
+
+/**
+ * One group of chapters, kept in its own file under ./groups. `templates` are the group's own question templates (each carries its
+ * own shortcut, like the Boats & Streams ones), `rules` are 20-second methods for questions made by the Quant mock generators, by
+ * template name, and `chapters` name the templates each level asks. Template names are unique across every group.
+ */
+export interface ChapterGroup {
+  chapters: Chapter[]
+  templates: { name: string; gen: (rng: import('../mocks/rng').Rng, d: MockDifficulty) => QuestionDraft & Partial<Drafted> }[]
+  rules: Record<string, Rule[]>
+}
 
 export interface Chapter {
   id: ChapterId
@@ -33,7 +52,7 @@ export interface Chapter {
   levels: Record<Level, string[]>
 }
 
-export const CHAPTERS: Chapter[] = [
+const BASE_CHAPTERS: Chapter[] = [
   {
     id: 'time-work',
     title: 'Time & Work',
@@ -108,14 +127,19 @@ export const CHAPTERS: Chapter[] = [
   },
 ]
 
+const GROUPS: ChapterGroup[] = [PERCENT_PROFIT, RATIO_AGES, MENS_NUMBER, PROBABILITY, TRAINS_PIPES_RACES, SURDS_CLOCKS]
+
+export const CHAPTERS: Chapter[] = [...BASE_CHAPTERS, ...GROUPS.flatMap((g) => g.chapters)]
+
 export const CHAPTER_IDS = CHAPTERS.map((c) => c.id)
 export const chapterById = (id: string): Chapter | undefined => CHAPTERS.find((c) => c.id === id)
 export const isLevel = (v: unknown): v is Level => typeof v === 'string' && (LEVELS as string[]).includes(v)
 
 /** Every template a chapter can use, by name. */
 const TEMPLATES = new Map<string, Tpl['gen']>([
-  ...[...INTEREST_TPLS, ...TIMEWORK_TPLS, ...SPEED_TPLS, ...MIXTURE_TPLS].map((t): [string, Tpl['gen']] => [t.name, t.gen]),
+  ...[...INTEREST_TPLS, ...TIMEWORK_TPLS, ...SPEED_TPLS, ...MIXTURE_TPLS, ...PERCENTAGE_TPLS, ...PROFIT_TPLS, ...RATIO_TPLS, ...AGES_TPLS, ...MENSURATION_TPLS, ...NUMBER_TPLS, ...PROB_TPLS].map((t): [string, Tpl['gen']] => [t.name, t.gen]),
   ...BOAT_TEMPLATES.map((t): [string, Tpl['gen']] => [t.name, t.gen as Tpl['gen']]),
+  ...GROUPS.flatMap((g) => g.templates).map((t): [string, Tpl['gen']] => [t.name, t.gen as Tpl['gen']]),
 ])
 
 /** The difficulty the underlying generators know: they have two, medium and hard (easy asks the simplest templates at medium size). */

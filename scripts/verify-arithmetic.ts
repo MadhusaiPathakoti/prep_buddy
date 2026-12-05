@@ -11,9 +11,13 @@ import * as bundled from '../api/_lib/arithGen.generated.js'
 import { questionKey } from '../api/_lib/qbankKey.js'
 import { questionKeyOf } from '../src/lib/arithmetic/bankKey'
 import { bundleArithServer, OUT_FILE } from './arith-server-bundle'
-import { CHAPTERS, LEVELS, MAX_QUESTIONS, generatePractice, type PracticeQuestion } from '../src/lib/arithmetic/chapters'
+import { CHAPTERS as ALL_CHAPTERS, LEVELS, MAX_QUESTIONS, generatePractice, type PracticeQuestion } from '../src/lib/arithmetic/chapters'
 
 const SETS = Number(process.env.SETS ?? 40)
+// CHAPTER=percentage,profit-loss checks only those chapters; SKIP_BUNDLE=1 skips the server-bundle comparison (for work in progress).
+const ONLY = process.env.CHAPTER?.split(',').filter(Boolean)
+const CHAPTERS = ONLY ? ALL_CHAPTERS.filter((c) => ONLY.includes(c.id)) : ALL_CHAPTERS
+if (ONLY && CHAPTERS.length !== ONLY.length) throw new Error(`unknown chapter in CHAPTER=${process.env.CHAPTER}`)
 let failures = 0
 const fail = (msg: string) => {
   failures++
@@ -91,7 +95,7 @@ for (const chapter of CHAPTERS) {
 }
 
 // ------------------------------------------------------------------------------- the server bundle matches the sources
-{
+if (!process.env.SKIP_BUNDLE) {
   const onDisk = readFileSync(OUT_FILE, 'utf8').replace(/\r\n/g, '\n')
   const fresh = (await bundleArithServer()).replace(/\r\n/g, '\n')
   if (onDisk !== fresh) fail('api/_lib/arithGen.generated.js is out of date: run  npm run build:arith-server')

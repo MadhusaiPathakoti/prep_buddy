@@ -7,43 +7,15 @@
 // the final value it reached, so scripts/verify-arithmetic.ts can check that the shortcut ends at the question's real answer, and
 // that every question any chapter can produce is matched by some rule (a reworded template shows up as "no shortcut").
 
-export interface Shortcut {
-  /** The method, one short line per step, ending with the answer. */
-  lines: string[]
-  /** The final answer this shortcut reaches (a number, or a ratio like "3 : 2"), so it can be checked against the real one. */
-  value: number | string
-}
+import { GROUP as PERCENT_PROFIT } from './groups/percentProfit'
+import { GROUP as RATIO_AGES } from './groups/ratioAges'
+import { GROUP as MENS_NUMBER } from './groups/mensNumber'
+import { GROUP as PROBABILITY } from './groups/probability'
+import { GROUP as TRAINS_PIPES_RACES } from './groups/trainsPipesRaces'
+import { GROUP as SURDS_CLOCKS } from './groups/surdsClocks'
+import { chain, f, gcd, lcmAll, numbersIn, ratio, rs, sc, type Rule, type Shortcut } from './shortcutKit'
 
-type Rule = { re: RegExp; make: (n: number[], stem: string) => Shortcut }
-
-const gcd = (a: number, b: number): number => (b === 0 ? Math.abs(a) : gcd(b, a % b))
-const lcm = (a: number, b: number) => (a / gcd(a, b)) * b
-const lcmAll = (xs: number[]) => xs.reduce(lcm, 1)
-
-/** 12000 → "12,000"; at most 2 decimals, no trailing zeros. */
-const f = (x: number): string => {
-  const r = Math.round(x * 100) / 100
-  return r.toLocaleString('en-IN', { maximumFractionDigits: 2 })
-}
-const rs = (x: number) => `₹${f(x)}`
-const ratio = (...xs: number[]) => {
-  const g = xs.reduce(gcd, 0) || 1
-  return xs.map((x) => f(x / g)).join(' : ')
-}
-
-/** Every number in a question's text, in order. "₹12,000" is one number, "12.5%" is 12.5. */
-export function numbersIn(stem: string): number[] {
-  return (stem.replace(/(?<=\d),(?=\d)/g, '').match(/\d+(?:\.\d+)?/g) ?? []).map(Number)
-}
-
-const sc = (value: number | string, ...lines: string[]): Shortcut => ({ lines, value })
-
-/** Percentage chain: "10% each year: 20000 → 22000 → 24200". */
-function chain(start: number, factors: number[]): number[] {
-  const out = [start]
-  for (const k of factors) out.push(out[out.length - 1] * k)
-  return out
-}
+export type { Rule, Shortcut }
 
 // ======================================================================================================== SIMPLE INTEREST
 
@@ -709,6 +681,13 @@ const RULES: Record<string, Rule[]> = {
   'mx-removeadd': MX_REMOVE,
   'mx-weightedprice': MX_PRICE,
   'mx-alloys': MX_ALLOYS,
+  // the later chapters keep their rules in ./groups
+  ...PERCENT_PROFIT.rules,
+  ...RATIO_AGES.rules,
+  ...MENS_NUMBER.rules,
+  ...PROBABILITY.rules,
+  ...TRAINS_PIPES_RACES.rules,
+  ...SURDS_CLOCKS.rules,
 }
 
 /** The 20-second method for a question made by the named template, or null when no rule recognises its wording. */

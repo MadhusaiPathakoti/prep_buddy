@@ -4,7 +4,7 @@
 import type { Rng } from '../mocks/rng'
 import type { MockDifficulty, QuestionDraft } from '../mocks/types'
 import { ensure, need, nq, ratioStr, strQ } from '../mocks/quant/util'
-import { fmt, type Shortcut } from './shortcuts'
+import { f as fmt, type Shortcut } from './shortcutKit'
 
 /** A question together with the method to solve it fast. */
 export type Drafted = QuestionDraft & { shortcut: Shortcut }
