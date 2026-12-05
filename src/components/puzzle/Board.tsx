@@ -243,7 +243,8 @@ export default function Board({
   const suppose = mode === "whatif";
   const order = Array.from({ length: n }, (_, f) => f);
   if (p.axis === "floor") order.reverse();
-  const cols = 1 + p.cats.length; // person + one per extra category
+  const cols = (p.pinned ? 0 : 1) + p.cats.length; // person + one per extra category (nothing to place when people only share a value)
+  const catList = p.pinned ? p.cats.map((_, c) => c + 2) : [0, ...p.cats.map((_, c) => c + 2)]
 
   /** One cell of the building: everyone / every value still possible at position f. */
   function cell(f: number, cat: number) {
@@ -382,7 +383,7 @@ export default function Board({
                   : p.axis === "tworow"
                     ? "The two rows"
                     : p.unordered
-                      ? `Who could be in which ${ctx.unit}`
+                      ? p.pinned ? `Who could have which ${p.cats[0]?.name ?? "value"}` : `Who could be in which ${ctx.unit}`
                       : `The ${ctx.units}, first → last`}
         </span>
         {suppose ? (
@@ -454,7 +455,7 @@ export default function Board({
       ) : vertical ? (
         <div
           role="table"
-          aria-label={`Who could be at which ${ctx.unit}`}
+          aria-label={p.pinned ? `Who could have which ${p.cats[0]?.name ?? "value"}` : `Who could be at which ${ctx.unit}`}
           className="space-y-1"
         >
           <div
@@ -464,7 +465,7 @@ export default function Board({
             }}
           >
             <span>{unitHead}</span>
-            {catHeads.map((h) => (
+            {(p.pinned ? catHeads.slice(1) : catHeads).map((h) => (
               <span key={h}>{h}</span>
             ))}
           </div>
@@ -486,7 +487,7 @@ export default function Board({
                 {ctx.posShort(f)}
                 {ctx.ageAt(f) !== null && <span className="block text-[10px] font-semibold text-slate-400 dark:text-slate-500">age {ctx.ageAt(f)}</span>}
               </span>
-              {[0, ...p.cats.map((_, c) => c + 2)].map((cat) => (
+              {catList.map((cat) => (
                 <div key={cat} role="cell">
                   {cell(f, cat)}
                 </div>
@@ -542,7 +543,7 @@ export function PeopleStrip({
     (x, y) => ctx.posNum(x) - ctx.posNum(y),
   );
   // two facing rows: one line of pips per row
-  const lines = ctx.tworow
+  const lines = p.pinned ? [] : ctx.tworow
     ? [floors.slice(0, ctx.rowLen), floors.slice(ctx.rowLen)]
     : [floors];
   return (
@@ -565,7 +566,7 @@ export function PeopleStrip({
                 {name}
               </span>
               <span className="truncate text-[11px] text-slate-500 dark:text-slate-400">
-                {placed
+                {p.pinned ? "" : placed
                   ? `${ctx.posLab(bits(fm)[0])}${ctx.ageAt(bits(fm)[0]) !== null ? ` · age ${ctx.ageAt(bits(fm)[0])}` : ''}`
                   : `${pop(fm)} ${ctx.units} open`}
               </span>

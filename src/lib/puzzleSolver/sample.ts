@@ -518,6 +518,22 @@ sits second to the left of T. T is not an immediate neighbour of W. The CEO is a
 immediate neighbour of both the Clerk and the President.`,
   },
   {
+    id: 'sports-shared',
+    title: 'Sports shared by ten persons (no seating)',
+    text: `Ten persons L, M, N, O, P, Q, R, S, T and U play three different sports among Badminton, Hockey and Cricket.
+At least two and at most five persons play the same sports.
+T doesn't play same sport as O.
+P plays the same sport as U.
+P doesn't play the same sport as R.
+N plays neither the same sport as U nor Cricket.
+R plays Hockey with two other persons.
+Only two persons play Badminton.
+Q and O play different sports but not Badminton.
+O doesn't play same sport as S and M.
+M and S play the same sport but not Badminton.
+L and T play different sports.`,
+  },
+  {
     id: 'flats-no-list',
     title: 'Two flats per floor, people not listed',
     text: `Ten persons live in five storied building, which has two flats (Flat X and Flat Y) on each floor. The bottommost floor is numbered as 1 and the floor immediately above it is numbered as 2 and so on. Flat X is towards the west of Flat Y such that the 1st floor of flat X is towards the west of 1st floor of Flat Y and so on. The dimension of each flat is same.

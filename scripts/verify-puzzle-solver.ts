@@ -1090,6 +1090,21 @@ for (const s of SAMPLES.filter((x) => !x.family)) {
   }
 }
 
+// ten persons share three sports and nothing is arranged: the header names the shared values, "at least two and at most five play the same sports",
+// "R plays Hockey with two other persons", "plays neither the same sport as U nor Cricket", "different sports but not Badminton"
+{
+  const sample = SAMPLES.find((x) => x.id === 'sports-shared')
+  const r = sample ? parsePuzzle(sample.text) : null
+  const e = r?.puzzle ? enumerate(r.puzzle, 50) : null
+  if (!r?.puzzle || r.unparsed.length || !e) fail(`sports shared: ${r?.errors.join('; ') || r?.unparsed.join(' | ')}`)
+  else if (e.sols.length !== 1) fail(`sports shared: expected one arrangement, got ${e.sols.length}`)
+  else {
+    const pz = r.puzzle
+    const got = pz.people.map((nm, i) => `${nm}${pz.cats[0].values[e.sols[0].val[0][i]][0]}`).join(' ')
+    if (got !== 'LH MC NB OH PC QC RH SC TB UC') fail(`sports shared: wrong answer ${got}`)
+  }
+}
+
 // mistakes in the input are reported, not guessed at
 for (const [label, text, needle] of [
   ['no people', 'Hello there. A lives above B.', 'list of people'],

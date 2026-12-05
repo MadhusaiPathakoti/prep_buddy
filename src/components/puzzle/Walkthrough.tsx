@@ -35,7 +35,7 @@ function SolutionTable({ trace, sol }: { trace: Trace; sol: Solution }) {
       <table className="w-full text-left text-sm">
         <thead>
           <tr className="text-xs uppercase tracking-wide text-slate-400 dark:text-slate-500">
-            <th className="py-1 pr-3 font-semibold">{ctx.unit}</th>
+            {!puzzle.pinned && <th className="py-1 pr-3 font-semibold">{ctx.unit}</th>}
             {puzzle.baseYear !== undefined && <th className="py-1 pr-3 font-semibold">Age</th>}
             <th className="py-1 pr-3 font-semibold">{ctx.noun.replace(/^./, (m) => m.toUpperCase())}</th>
             {puzzle.cats.map((c) => (
@@ -48,7 +48,7 @@ function SolutionTable({ trace, sol }: { trace: Trace; sol: Solution }) {
         <tbody>
           {solutionRows(trace, sol).map((r) => (
             <tr key={r.name} className="border-t border-slate-100 dark:border-slate-700">
-              <td className="py-1.5 pr-3 font-bold text-slate-400 dark:text-slate-500">{r.label}</td>
+              {!puzzle.pinned && <td className="py-1.5 pr-3 font-bold text-slate-400 dark:text-slate-500">{r.label}</td>}
               {puzzle.baseYear !== undefined && <td className="py-1.5 pr-3 font-bold text-slate-500 dark:text-slate-300">{r.age}</td>}
               <td className="py-1.5 pr-3 font-bold text-emerald-600 dark:text-emerald-400">{r.name}</td>
               {r.vals.map((v, i) => (

@@ -96,6 +96,8 @@ export interface Puzzle {
   on?: string
   /** axis 'order' only: the slots have no order — the puzzle only matches people with attributes ("live in different cities", "like different bikes") and the first attribute stands in for the positions */
   unordered?: boolean
+  /** with `unordered`: the only attribute is one that people share (ten persons, three sports), so there is nothing to arrange — person i is simply entry i of the list */
+  pinned?: boolean
   /** axis 'order' only: how the text says it, singular ("was born") */
   verb?: string
   /**

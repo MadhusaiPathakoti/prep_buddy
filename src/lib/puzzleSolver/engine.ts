@@ -103,6 +103,13 @@ export class Engine {
       this.active = new Set()
       this.fixed = new Set()
       this.linked = new Set()
+      // nothing is arranged (people only share a value): person i is entry i of the list from the start
+      if (puzzle.pinned) {
+        for (let i = 0; i < this.ctx.n; i++) {
+          for (let j = 0; j < this.ctx.n; j++) if (j !== i) this.grid.clear(0, i, 1, j)
+          this.fixed.add(cellKey(0, i, 1, i))
+        }
+      }
     }
   }
 
