@@ -28,7 +28,7 @@ function checkAlphaNum(raw: string, question: AlphaNumQuestion): CheckResult {
   const trimmed = raw.trim()
   if (trimmed === '') return 'incomplete'
 
-  if (question.kind === 'num-to-alpha') {
+  if (question.kind !== 'alpha-to-num') {
     return trimmed.toUpperCase() === question.answer ? 'correct' : 'wrong'
   }
 
@@ -125,7 +125,7 @@ function AlphaNumQuizRunnerBase({ gameId, questions, onExit, onRestart, isReplay
 
   function handleChange(raw: string) {
     if (feedback !== 'idle' || revealAnswer !== null) return
-    const cleaned = current.kind === 'num-to-alpha' ? raw.replace(/[^a-zA-Z]/g, '').slice(0, 1).toUpperCase() : raw.replace(/[^0-9-]/g, '')
+    const cleaned = current.kind !== 'alpha-to-num' ? raw.replace(/[^a-zA-Z]/g, '').slice(0, 1).toUpperCase() : raw.replace(/[^0-9-]/g, '')
     setInput(cleaned)
     submit(cleaned)
   }
@@ -220,7 +220,7 @@ function AlphaNumQuizRunnerBase({ gameId, questions, onExit, onRestart, isReplay
       >
         <div className="font-mono text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100 sm:text-4xl">
           {current.prompt}
-          <span className="text-slate-300 dark:text-slate-600"> = </span>
+          {current.kind !== 'opposite' && <span className="text-slate-300 dark:text-slate-600"> = </span>}
         </div>
 
         {revealAnswer !== null ? (
@@ -234,7 +234,7 @@ function AlphaNumQuizRunnerBase({ gameId, questions, onExit, onRestart, isReplay
             autoComplete="off"
             autoCorrect="off"
             spellCheck={false}
-            placeholder={current.kind === 'num-to-alpha' ? 'A-Z' : 'e.g. -24'}
+            placeholder={current.kind !== 'alpha-to-num' ? 'A-Z' : 'e.g. -24'}
             className={[
               'mt-6 w-40 rounded-xl border-2 bg-slate-50 dark:bg-slate-800 px-4 py-3 text-center font-mono text-3xl font-bold uppercase text-slate-900 dark:text-slate-100 outline-none transition-colors',
               feedback === 'correct' ? 'border-emerald-400 bg-emerald-50 dark:bg-emerald-500/10' : '',

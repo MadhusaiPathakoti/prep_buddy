@@ -443,12 +443,13 @@ export function generateDivisibilityQuestions(difficulty: DivisibilityDifficulty
 }
 
 export type AlphaNumSystem = 'forward' | 'reverse' | 'mixed'
-export type AlphaNumDirection = 'alpha-to-num' | 'num-to-alpha' | 'mixed'
+/** 'opposite': the letter at the same place from the other end (A <=> Z); 'all' asks numbers and opposites together. */
+export type AlphaNumDirection = 'alpha-to-num' | 'num-to-alpha' | 'mixed' | 'opposite' | 'all'
 
 export interface AlphaNumQuestion {
   id: string
   prompt: string
-  kind: 'alpha-to-num' | 'num-to-alpha'
+  kind: 'alpha-to-num' | 'num-to-alpha' | 'opposite'
   /** The expected typed answer: a numeric string (e.g. "-24") or a single uppercase letter. */
   answer: string
   displayAnswer: string
@@ -471,9 +472,18 @@ function alphaNumValue(letterPosition: number, system: 'forward' | 'reverse'): n
  */
 export function generateAlphaNumericQuestions(system: AlphaNumSystem, direction: AlphaNumDirection, count: number): AlphaNumQuestion[] {
   const systems: ('forward' | 'reverse')[] = system === 'mixed' ? ['forward', 'reverse'] : [system]
-  const directions: ('alpha-to-num' | 'num-to-alpha')[] = direction === 'mixed' ? ['alpha-to-num', 'num-to-alpha'] : [direction]
+  const directions: ('alpha-to-num' | 'num-to-alpha')[] =
+    direction === 'opposite' ? [] : direction === 'mixed' || direction === 'all' ? ['alpha-to-num', 'num-to-alpha'] : [direction]
 
   const pool: AlphaNumQuestion[] = []
+  if (direction === 'opposite' || direction === 'all') {
+    // every letter in both directions: A <=> Z and Z <=> A, I <=> R and R <=> I … (the two always add up to 27)
+    for (let position = 1; position <= 26; position++) {
+      const letter = ALPHABET[position - 1]
+      const opposite = ALPHABET[26 - position]
+      pool.push({ id: `${letter}-opp`, prompt: `${letter}  <=>`, kind: 'opposite', answer: opposite, displayAnswer: opposite })
+    }
+  }
   for (let position = 1; position <= 26; position++) {
     const letter = ALPHABET[position - 1]
     for (const sys of systems) {

@@ -16,6 +16,8 @@ const DIRECTIONS: { id: AlphaNumDirection; label: string }[] = [
   { id: 'alpha-to-num', label: 'Alphabet → Number' },
   { id: 'num-to-alpha', label: 'Number → Alphabet' },
   { id: 'mixed', label: 'Mixed' },
+  { id: 'opposite', label: 'Opposite pairs (A ⇔ Z)' },
+  { id: 'all', label: 'Numbers + opposites' },
 ]
 
 export default function AlphaNumericTest() {
@@ -66,27 +68,11 @@ export default function AlphaNumericTest() {
       </div>
       {showLearn && <AlphabetLearnDialog onClose={() => setShowLearn(false)} />}
       <p className="mt-2 text-slate-500 dark:text-slate-400">
-        Convert between letters and their position numbers. Forward: A=1 … Z=26. Reverse: Z=-1 … A=-26.
+        Convert between letters and their position numbers, or give the opposite letter (A ⇔ Z). Forward: A=1 … Z=26. Reverse: Z=-1 … A=-26.
       </p>
 
       <div className="mt-8 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
-        <h2 className="font-semibold text-slate-800 dark:text-slate-200">System</h2>
-        <div className="mt-3 flex flex-wrap gap-2">
-          {SYSTEMS.map((s) => (
-            <button
-              key={s.id}
-              onClick={() => setSystem(s.id)}
-              className={[
-                'rounded-lg px-4 py-2 text-sm font-semibold transition',
-                system === s.id ? 'bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-200',
-              ].join(' ')}
-            >
-              {s.label}
-            </button>
-          ))}
-        </div>
-
-        <h2 className="mt-6 font-semibold text-slate-800 dark:text-slate-200">Direction</h2>
+        <h2 className="font-semibold text-slate-800 dark:text-slate-200">Direction</h2>
         <div className="mt-3 flex flex-wrap gap-2">
           {DIRECTIONS.map((d) => (
             <button
@@ -101,6 +87,31 @@ export default function AlphaNumericTest() {
             </button>
           ))}
         </div>
+        {direction === 'opposite' && (
+          <p className="mt-3 text-sm text-slate-500 dark:text-slate-400">
+            You see a letter and type its opposite — the letter at the same place from the other end of the alphabet: A ⇔ Z, I ⇔ R, Q ⇔ J. Both ways round, every letter.
+          </p>
+        )}
+
+        {direction !== 'opposite' && (
+          <>
+        <h2 className="mt-6 font-semibold text-slate-800 dark:text-slate-200">System</h2>
+        <div className="mt-3 flex flex-wrap gap-2">
+          {SYSTEMS.map((s) => (
+            <button
+              key={s.id}
+              onClick={() => setSystem(s.id)}
+              className={[
+                'rounded-lg px-4 py-2 text-sm font-semibold transition',
+                system === s.id ? 'bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-200',
+              ].join(' ')}
+            >
+              {s.label}
+            </button>
+          ))}
+        </div>
+          </>
+        )}
 
         <h2 className="mt-6 font-semibold text-slate-800 dark:text-slate-200">Number of questions</h2>
         <div className="mt-3 flex flex-wrap gap-2">
