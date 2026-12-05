@@ -14,6 +14,15 @@ const modules: { id: string; title: string; description: string; to: string; gam
     icon: '🔥',
   },
   {
+    id: 'study',
+    title: 'Study Center',
+    description: 'Learn and revise before you practise: the Quant Formulae Book with Pythagorean triplets, and a shortcut guide with worked examples for every Reasoning game.',
+    to: '/study',
+    gameCount: 0,
+    meta: 'Math · Reasoning',
+    icon: '📖',
+  },
+  {
     id: 'maths',
     title: 'Maths',
     description: 'Speed Math: mental-math shortcuts, pace and memory games, and the basic drills — tables, squares, percentages, series and more.',

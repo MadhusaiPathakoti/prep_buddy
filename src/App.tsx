@@ -9,6 +9,10 @@ const Home = lazy(() => import('./pages/Home'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 const Maths = lazy(() => import('./pages/Maths'))
 const MathsSection = lazy(() => import('./pages/MathsSection'))
+const StudyHome = lazy(() => import('./pages/study/StudyHome'))
+const StudyIndex = lazy(() => import('./pages/study/StudyIndex'))
+const StudyDocPage = lazy(() => import('./pages/study/StudyDocPage'))
+const StudyHandbook = lazy(() => import('./pages/study/StudyHandbook'))
 const SurdsGame = lazy(() => import('./pages/games/SurdsGame'))
 const VedicLesson =lazy(() => import('./pages/vedic/VedicLesson'))
 const VedicPractice = lazy(() => import('./pages/vedic/VedicPractice'))
@@ -146,6 +150,12 @@ export default function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
+          <Route path="/study" element={<StudyHome />} />
+          <Route path="/study/math" element={<StudyIndex kind="math" />} />
+          <Route path="/study/math/handbook" element={<StudyHandbook />} />
+          <Route path="/study/math/:id" element={<StudyDocPage kind="math" />} />
+          <Route path="/study/reasoning" element={<StudyIndex kind="reasoning" />} />
+          <Route path="/study/reasoning/:id" element={<StudyDocPage kind="reasoning" />} />
           <Route path="/maths" element={<Maths />} />
           <Route path="/maths/section/:section" element={<MathsSection />} />
           <Route path="/maths/vedic/:trick" element={<VedicLesson />} />

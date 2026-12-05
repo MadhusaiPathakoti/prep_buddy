@@ -155,6 +155,9 @@ export default function Reasoning() {
       <div className="mb-8 mt-2">
         <h1 className="text-3xl font-extrabold text-slate-900 dark:text-slate-100">Reasoning</h1>
         <p className="mt-2 text-slate-500 dark:text-slate-400">Choose a game to start practicing.</p>
+        <Link to="/study/reasoning" className="mt-3 inline-block text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-400">
+          📖 New to a game? Read its study guide first →
+        </Link>
       </div>
 
       <div className="grid gap-5 sm:grid-cols-2">

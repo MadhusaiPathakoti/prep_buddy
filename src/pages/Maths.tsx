@@ -16,6 +16,18 @@ export default function Maths() {
       </div>
 
       <Link
+        to="/study/math"
+        className="group mb-4 flex items-center gap-4 rounded-3xl bg-white p-5 shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:shadow-md dark:bg-slate-800 dark:ring-slate-700"
+      >
+        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-indigo-50 text-xl dark:bg-indigo-500/10">📖</div>
+        <div className="min-w-0 flex-1">
+          <h2 className="font-bold text-slate-900 dark:text-slate-100">Study the formulae first</h2>
+          <p className="mt-0.5 text-sm text-slate-500 dark:text-slate-400">Tables, squares, fractions, Vedic tricks, Pythagorean triplets and every topic's shortcuts, with worked examples.</p>
+        </div>
+        <span className="shrink-0 text-sm font-semibold text-indigo-600 transition group-hover:translate-x-0.5 dark:text-indigo-400">Study →</span>
+      </Link>
+
+      <Link
         to="/quant/bank"
         className="group mb-8 flex items-center gap-4 rounded-3xl bg-indigo-600 p-6 text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-indigo-700 hover:shadow-md"
       >

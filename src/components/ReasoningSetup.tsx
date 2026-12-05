@@ -146,6 +146,9 @@ export default function ReasoningSetup({ gameId, title, intro, groups, counts = 
       </Link>
       <h1 className="mt-2 text-3xl font-extrabold text-slate-900 dark:text-slate-100">{title}</h1>
       <div className="mt-2 text-slate-500 dark:text-slate-400">{intro}</div>
+      <Link to={`/study/reasoning/${gameId}`} className="mt-3 inline-block text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-400">
+        📖 Study guide: shortcuts and worked examples →
+      </Link>
       {tips}
 
       <div className="mt-8 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
