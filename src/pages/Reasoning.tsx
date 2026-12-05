@@ -89,7 +89,7 @@ export const REASONING_GAMES = [
   {
     id: 'coding-decoding',
     title: 'Coding–Decoding',
-    description: 'Coded statements share words and codes — work out which code is which, e.g. the code for \'having\'.',
+    description: 'Coded statements share words and codes — work out which code is which — or a word and its letter code, e.g. CASTLE is XZHGOV, so how is SILVER written?',
     to: '/reasoning/coding-decoding',
     icon: '⌗',
   },

@@ -160,9 +160,10 @@ function ruleText(r: RuleSpec, w: string): string {
   }
 }
 
-function pickRule(rng: Rng, hard: boolean): RuleSpec {
+function pickRule(rng: Rng, hard: boolean, easy = false): RuleSpec {
   if (!hard) {
-    const t = rng.pick(['shift', 'shift', 'rev', 'mirror', 'shiftRev', 'posNum', 'swapEnds'])
+    // `easy` (practice game only) leaves out the two-step rules, so the code is one change to each letter, a reversal or a swap
+    const t = rng.pick(easy ? ['shift', 'shift', 'rev', 'mirror', 'shift', 'posNum', 'swapEnds'] : ['shift', 'shift', 'rev', 'mirror', 'shiftRev', 'posNum', 'swapEnds'])
     switch (t) {
       case 'shift':
         return { k: 'shift', s: rng.pick([1, 2, 3, 4, 5, -1, -2, -3]) }
@@ -264,12 +265,13 @@ function distractorsFor(rng: Rng, rule: RuleSpec, word: string, correct: string,
   return [...out]
 }
 
-function buildOne(rng: Rng, difficulty: MockDifficulty): { q: QuestionDraft; proof: CodingProof } {
+function buildOne(rng: Rng, difficulty: MockDifficulty, opts: { easy?: boolean; mode?: 'enc' | 'dec' } = {}): { q: QuestionDraft; proof: CodingProof } {
   const hard = difficulty === 'hard'
   for (let attempt = 0; attempt < 5000; attempt++) {
-    const rule = pickRule(rng, hard)
+    const rule = pickRule(rng, hard, opts.easy)
     const numeric = rule.k === 'posNum' || rule.k === 'posSum'
-    const mode: 'enc' | 'dec' = !numeric && rng.chance(0.3) ? 'dec' : 'enc'
+    let mode: 'enc' | 'dec' = !numeric && rng.chance(0.3) ? 'dec' : 'enc'
+    if (opts.mode) mode = numeric ? 'enc' : opts.mode // a number code cannot be decoded back to a word
     const pool = rule.k === 'posSum' || rule.k === 'posNum' ? SHORT_WORDS : WORDS
     const [w1, w2] = rng.sample(pool, 2)
     if (w1[0] === w2[0] && w1.length === w2.length) continue
@@ -329,6 +331,19 @@ function buildOne(rng: Rng, difficulty: MockDifficulty): { q: QuestionDraft; pro
     return { q, proof: { rule, mode, example: [w1, c1], query, answerText, answer } }
   }
   throw new Error('coding-decoding: generation failed')
+}
+
+/** For the practice game: single letter-code questions at three levels ('easy' = one change per letter; 'medium' adds reverse-after-shift; 'hard' = alternating / growing shifts and sums), optionally all encode or all decode. */
+export function generateLetterCodeDrafts(rng: Rng, level: 'easy' | 'medium' | 'hard', count: number, mode?: 'enc' | 'dec'): { q: QuestionDraft; proof: CodingProof }[] {
+  const out: { q: QuestionDraft; proof: CodingProof }[] = []
+  const seen = new Set<string>()
+  for (let guard = 0; out.length < count && guard < count * 20; guard++) {
+    const one = buildOne(rng, level === 'hard' ? 'hard' : 'medium', { easy: level === 'easy', mode })
+    if (seen.has(one.q.stem)) continue
+    seen.add(one.q.stem)
+    out.push(one)
+  }
+  return out
 }
 
 export function generateCodingWithProof(rng: Rng, difficulty: MockDifficulty, count: number): WithProof<CodingProof> {

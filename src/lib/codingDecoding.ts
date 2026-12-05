@@ -1,7 +1,11 @@
 import { shuffle, type MCQQuestion } from './generators'
+import { generateLetterCodeDrafts } from './mocks/reasoning/coding'
+import { createRng, randomSeed } from './mocks/rng'
 
 export type CodingDifficulty = 'easy' | 'medium' | 'hard' | 'mixed'
 export type CodingDirection = 'word-to-code' | 'code-to-word' | 'mixed'
+/** 'statements': coded sentences to compare; 'letters': one word and its code, work out the rule (CASTLE → XZHGOV); 'both': half and half. */
+export type CodingKind = 'statements' | 'letters' | 'both'
 
 type ConcreteDifficulty = Exclude<CodingDifficulty, 'mixed'>
 
@@ -329,7 +333,43 @@ function buildSet(difficulty: ConcreteDifficulty, direction: CodingDirection, se
   return null
 }
 
-export function generateCodingDecodingQuestions(difficulty: CodingDifficulty, direction: CodingDirection, count: number): MCQQuestion[] {
+const LETTER_HINT = 'Put the word and its code side by side and compare letter by letter: is each letter moved the same number of places, replaced by its opposite (A↔Z), or is the word turned round (or both)? Test the rule on the first and the last letter.'
+
+function generateLetterCodeQuestions(difficulty: CodingDifficulty, direction: CodingDirection, count: number): MCQQuestion[] {
+  const rng = createRng(randomSeed())
+  const run = randomSeed().toString(36)
+  const mode = direction === 'word-to-code' ? 'enc' : direction === 'code-to-word' ? 'dec' : undefined
+  const level = (): 'easy' | 'medium' | 'hard' => (difficulty === 'mixed' ? rng.pick(['easy', 'medium', 'hard'] as const) : difficulty)
+  const out: MCQQuestion[] = []
+  // one draft at a time, so a mixed difficulty can change level from question to question
+  for (let guard = 0; out.length < count && guard < count * 4; guard++) {
+    const [made] = generateLetterCodeDrafts(rng, level(), 1, mode)
+    if (!made || out.some((o) => o.term === made.q.stem)) continue
+    out.push({
+      id: `letter-code-${run}-${out.length}`,
+      instruction: 'Letter code',
+      term: made.q.stem,
+      termSmall: true,
+      noPronounce: true,
+      correctMeaning: made.q.options[made.q.answer],
+      options: made.q.options,
+      hint: LETTER_HINT,
+      explanation: made.q.explanation,
+    })
+  }
+  return out
+}
+
+export function generateCodingDecodingQuestions(difficulty: CodingDifficulty, direction: CodingDirection, count: number, kind: CodingKind = 'statements'): MCQQuestion[] {
+  if (kind === 'letters') return generateLetterCodeQuestions(difficulty, direction, count)
+  if (kind === 'both') {
+    const letters = Math.floor(count / 2)
+    return [...generateStatementQuestions(difficulty, direction, count - letters), ...generateLetterCodeQuestions(difficulty, direction, letters)]
+  }
+  return generateStatementQuestions(difficulty, direction, count)
+}
+
+function generateStatementQuestions(difficulty: CodingDifficulty, direction: CodingDirection, count: number): MCQQuestion[] {
   const out: MCQQuestion[] = []
   let setNumber = 1
   for (let guard = 0; out.length < count && guard < count * 4; guard++) {

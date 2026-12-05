@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import MCQQuizRunner from '../../components/MCQQuizRunner'
-import { generateCodingDecodingQuestions, type CodingDifficulty, type CodingDirection } from '../../lib/codingDecoding'
+import { generateCodingDecodingQuestions, type CodingDifficulty, type CodingDirection, type CodingKind } from '../../lib/codingDecoding'
 import type { MCQQuestion } from '../../lib/generators'
 
 const QUESTION_COUNTS = [3, 5, 8, 12, 16, 20, 24]
@@ -13,6 +13,12 @@ const DIFFICULTIES: { id: CodingDifficulty; label: string; description: string }
   { id: 'mixed', label: 'Mixed', description: 'a blend of all three' },
 ]
 
+const KINDS: { id: CodingKind; label: string; description: string }[] = [
+  { id: 'both', label: 'Both', description: 'half and half' },
+  { id: 'statements', label: 'Coded statements', description: 'compare sentences' },
+  { id: 'letters', label: 'Letter codes', description: "'CASTLE' is 'XZHGOV' — find the rule" },
+]
+
 const DIRECTIONS: { id: CodingDirection; label: string }[] = [
   { id: 'mixed', label: 'Both ways' },
   { id: 'word-to-code', label: "Code for a word" },
@@ -22,12 +28,13 @@ const DIRECTIONS: { id: CodingDirection; label: string }[] = [
 export default function CodingDecoding() {
   const [difficulty, setDifficulty] = useState<CodingDifficulty>('medium')
   const [direction, setDirection] = useState<CodingDirection>('mixed')
+  const [kind, setKind] = useState<CodingKind>('both')
   const [count, setCount] = useState(12)
   const [questions, setQuestions] = useState<MCQQuestion[] | null>(null)
   const [sessionKey, setSessionKey] = useState(0)
 
   function generate() {
-    return generateCodingDecodingQuestions(difficulty, direction, count)
+    return generateCodingDecodingQuestions(difficulty, direction, count, kind)
   }
 
   function start() {
@@ -68,11 +75,24 @@ export default function CodingDecoding() {
         A few statements are written in a made-up code, e.g. <span className="font-mono">He is having chess</span> is
         coded as <span className="font-mono">ent ire aid sil</span> — in scrambled order. A word that appears in two
         statements has its code in both, so the overlaps reveal which code is which. Each set of statements comes
-        with several questions, and every answer is fully worked out in the review afterward.
+        with several questions, and every answer is fully worked out in the review afterward. <b>Letter codes</b> give one
+        word and its code, e.g. <span className="font-mono">CASTLE</span> is written as{' '}
+        <span className="font-mono">XZHGOV</span> (every letter swapped with its opposite) — find the rule, then code or
+        decode another word.
       </p>
 
       <div className="mt-8 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
-        <h2 className="font-semibold text-slate-800 dark:text-slate-200">Difficulty</h2>
+        <h2 className="font-semibold text-slate-800 dark:text-slate-200">Kind of code</h2>
+        <div className="mt-3 flex flex-wrap gap-2">
+          {KINDS.map((k) => (
+            <button key={k.id} onClick={() => setKind(k.id)} className={pill(kind === k.id)}>
+              {k.label}
+              <span className={['ml-1.5 font-normal', kind === k.id ? 'text-indigo-100' : 'text-slate-400 dark:text-slate-500'].join(' ')}>({k.description})</span>
+            </button>
+          ))}
+        </div>
+
+        <h2 className="mt-6 font-semibold text-slate-800 dark:text-slate-200">Difficulty</h2>
         <div className="mt-3 flex flex-wrap gap-2">
           {DIFFICULTIES.map((d) => (
             <button key={d.id} onClick={() => setDifficulty(d.id)} className={pill(difficulty === d.id)}>
