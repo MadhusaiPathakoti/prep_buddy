@@ -2,7 +2,7 @@ import type { MCQQuestion } from './generators'
 import { createRng, randomSeed, type Rng } from './mocks/rng'
 import { RELATIONS, holds, siblings, type Gender, type World } from './familyTree/model'
 import { parseFamily } from './familyTree/parse'
-import { countOf, factHolds, solveFamily, type CountKind, type Fact, type FamilyPuzzle, type FamilyRules } from './familyTree/solve'
+import { bloodRelated, countOf, factHolds, solveFamily, type CountKind, type Fact, type FamilyPuzzle, type FamilyRules } from './familyTree/solve'
 import { treeInWords } from './familyTree/describe'
 
 /**
@@ -46,6 +46,10 @@ interface LevelSpec {
   rules: number
   /** chance that a statement carries a "who …" remark about one of its people */
   decorate: number
+  /** chance that a statement says whether a person is married ("the unmarried uncle of R") */
+  marital: number
+  /** chance that "P is not married to R or L" statements are offered */
+  negMarried: number
   weights: Record<Kind, number>
   /** chance that a "which is true" question is turned into "which is NOT true" */
   negate: number
@@ -60,6 +64,8 @@ const LEVELS: Record<Level, LevelSpec> = {
     single: 0,
     rules: 0.35,
     decorate: 0.35,
+    marital: 0.25,
+    negMarried: 0,
     weights: { relation: 4, who: 3, count: 2, true: 1.5 },
     negate: 0,
   },
@@ -75,6 +81,8 @@ const LEVELS: Record<Level, LevelSpec> = {
     single: 0.2,
     rules: 0.4,
     decorate: 0.5,
+    marital: 0.4,
+    negMarried: 0.5,
     weights: { relation: 3, who: 2.5, count: 2, true: 2.5 },
     negate: 0.2,
   },
@@ -90,6 +98,8 @@ const LEVELS: Record<Level, LevelSpec> = {
     single: 0.3,
     rules: 0.5,
     decorate: 0.65,
+    marital: 0.55,
+    negMarried: 0.85,
     weights: { relation: 2.5, who: 2, count: 2.5, true: 3 },
     negate: 0.35,
   },
@@ -281,8 +291,15 @@ function remarks(w: World, p: number, withGender: boolean, tail: boolean, others
       for (const rel of MARRIED_RELS) if (holds(w, rel, s, q)) out.push(`is married to ${nm(q)}'s ${rel}`)
     }
   }
-  // "is the REL of Z" is understood after the second person only
-  if (tail) for (const q of others) if (q !== p) for (const rel of ['father', 'mother', 'brother', 'sister', 'son', 'daughter', 'uncle', 'aunt', 'nephew', 'niece']) if (holds(w, rel, p, q)) out.push(`is the ${rel} of ${nm(q)}`)
+  // "is the REL of Z" is understood after the second person only (with "unmarried" / "married" before the relation, when it is true)
+  if (tail)
+    for (const q of others)
+      if (q !== p)
+        for (const rel of ['father', 'mother', 'brother', 'sister', 'son', 'daughter', 'uncle', 'aunt', 'nephew', 'niece'])
+          if (holds(w, rel, p, q)) {
+            out.push(`is the ${rel} of ${nm(q)}`)
+            out.push(`is the ${w.spouse[p] < 0 ? 'unmarried' : 'married'} ${rel} of ${nm(q)}`)
+          }
   return out
 }
 
@@ -297,6 +314,7 @@ function candidatePool(rng: Rng, w: World, spec: LevelSpec): Cand[] {
     const Y = nm(b.y)
     texts.add(sentence(`${X} is the ${b.rel} of ${Y}`))
     if (['son', 'daughter', 'brother', 'sister', 'child'].includes(b.rel) && countOf(w, b.y, b.rel as CountKind) === 1) texts.add(sentence(`${X} is the only ${b.rel} of ${Y}`))
+    if (rng.chance(spec.marital)) texts.add(sentence(`${X} is the ${w.spouse[b.x] < 0 ? 'unmarried' : 'married'} ${b.rel} of ${Y}`))
     if (rng.chance(spec.decorate)) {
       const before = remarks(w, b.x, !RELATIONS[b.rel].gender, false, all).filter((r) => !r.startsWith('is married to') || rng.chance(0.5))
       if (before.length) texts.add(sentence(`${X}, who ${rng.pick(before)}, is the ${b.rel} of ${Y}`))
@@ -321,8 +339,24 @@ function candidatePool(rng: Rng, w: World, spec: LevelSpec): Cand[] {
       if (siblings(w, x, z)) {
         texts.add(sentence(`${nm(x)} and ${nm(z)} are ${w.gender[x] === w.gender[z] ? (w.gender[x] === 'M' ? 'brothers' : 'sisters') : 'siblings'}`))
       }
-      if (rng.chance(0.15)) texts.add(sentence(`${nm(x)} and ${nm(z)} are of the ${w.gender[x] === w.gender[z] ? 'same' : 'opposite'} gender`))
+      if (rng.chance(0.2)) {
+        const sameSex = w.gender[x] === w.gender[z]
+        texts.add(sentence(rng.pick([`${nm(x)} and ${nm(z)} are of the ${sameSex ? 'same' : 'opposite'} gender`, `The genders of ${nm(x)} and ${nm(z)} are ${sameSex ? 'the same' : 'different'}`])))
+      }
       for (const p of all) if (p !== x && p !== z && (w.father[x] === p || w.mother[x] === p) && (w.father[z] === p || w.mother[z] === p)) texts.add(sentence(`${nm(x)} and ${nm(z)} are the children of ${nm(p)}`))
+    }
+  }
+  // "P is not married to R" / "P is not married to R or L": true when neither is P's husband or wife (a likelier husband or wife is named more often)
+  if (rng.chance(spec.negMarried)) {
+    for (const x of all) {
+      const others = all.filter((q) => q !== x && w.spouse[x] !== q)
+      const likely = others.filter((q) => w.gen[q] === w.gen[x] && w.gender[q] !== w.gender[x] && !bloodRelated(w, x, q))
+      for (let k = 0; k < 3 && others.length >= 2; k++) {
+        const q = likely.length && rng.chance(0.7) ? rng.pick(likely) : rng.pick(others)
+        const r = rng.pick(others.filter((o) => o !== q))
+        texts.add(sentence(`${nm(x)} is not married to ${nm(q)}`))
+        texts.add(sentence(`${nm(x)} is not married to ${nm(q)} ${rng.pick(['or', 'or', 'and'])} ${nm(r)}`))
+      }
     }
   }
   const out: Cand[] = []
@@ -344,7 +378,7 @@ function ruleStatements(rng: Rng, w: World, spec: LevelSpec): { texts: string[];
   }
   if (rng.chance(spec.rules) && w.father.every((f, i) => (f >= 0) === (w.mother[i] >= 0))) {
     rules.noSingleParents = true
-    texts.push('There are no single parents in the family.')
+    texts.push(rng.pick(['There are no single parents in the family.', 'There is no single parent in the family.']))
   }
   const women = w.gender.filter((g) => g === 'F').length
   if (women !== w.n - women && rng.chance(spec.rules * 0.6)) {
@@ -470,7 +504,7 @@ function makePuzzle(rng: Rng, level: Level): Puzzle | null {
   const clues = readingOrder(rng, prune(rng, w, G, first, rules))
   genStats.prune += Date.now() - t0
   t0 = Date.now()
-  const header = `There is a family of ${NUM_WORD[n]} people spread across ${NUM_WORD[G]} generations.`
+  const header = rng.chance(0.4) ? `There are ${NUM_WORD[n]} members in a family with ${NUM_WORD[G]} generations.` : `There is a family of ${NUM_WORD[n]} people spread across ${NUM_WORD[G]} generations.`
   const text = [[header, ...texts].join(' '), ...clues.map((c) => c.text)].join('\n')
 
   // the real pipeline: parse the finished text, solve it, and compare with what was planted

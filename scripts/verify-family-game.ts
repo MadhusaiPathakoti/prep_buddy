@@ -78,7 +78,10 @@ for (let r = 0; r < RUNS; r++) {
       fail(`${tag}: passage not understood: ${parsed.errors.join('; ')} ${parsed.unparsed.join(' | ')}\n${q.text}`)
       continue
     }
-    const header = q.text.split('\n')[0].match(/family of (\w+) people spread across (\w+) generations/)
+    const first = q.text.split('\n')[0]
+    const a = first.match(/family of (\w+) people spread across (\w+) generations/)
+    const b = first.match(/There are (\w+) members in a family with (\w+) generations/)
+    const header = a ?? b
     if (!header || NUM_WORDS[header[1]] !== p.names.length || NUM_WORDS[header[2]] !== p.gens) fail(`${tag}: header does not match the people named (${p.names.join('')}, ${p.gens})`)
     if (p.names.some((l) => l === 'I' || l === 'O')) fail(`${tag}: a person is called I or O`)
     const found = solveFamily(p, { limit: 5, nodeCap: 6_000_000, deadlineMs: 8000 })

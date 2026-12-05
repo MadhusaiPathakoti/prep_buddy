@@ -199,6 +199,12 @@ function parseSentence(s: string): Fact[] | null {
   s = s.replace(/\s+/g, ' ').replace(/^(?:also|further|moreover),?\s+/, '').trim()
   let m: RegExpMatchArray | null
 
+  // "The genders of @a and @b are different / the same", "@a and @b are not of the same gender"
+  m = s.match(/^(?:the\s+)?genders?\s+of\s+(@\d+)\s+and\s+(@\d+)\s+(?:are|is|were|was)\s+(not the same|opposite|different|the same|same|identical)$/)
+  if (m) return [{ t: 'opposite', x: P(m[1]), y: P(m[2]), same: /^(?:the same|same|identical)$/.test(m[3]) }]
+  m = s.match(/^(@\d+) and (@\d+) (?:are|were) not of (?:the )?same genders?$/)
+  if (m) return [{ t: 'opposite', x: P(m[1]), y: P(m[2]) }]
+
   // "@a and @b are of the opposite gender"
   m = s.match(/^(@\d+) and (@\d+) (?:are|were) (?:of )?(?:the )?(opposite|same|different) genders?$/)
   if (m) return [{ t: 'opposite', x: P(m[1]), y: P(m[2]), same: m[3] === 'same' }]
@@ -226,11 +232,12 @@ function parseSentence(s: string): Fact[] | null {
   }
 
   // "@a (, who …) is the REL of @b (, who …) (and the REL of @c)"
-  m = s.match(new RegExp(`^(@\\d+)(.*?)\\b(?:is|was|are|were)\\s+(?:the\\s+|a\\s+|an\\s+)?(only\\s+)?(${RELRE})\\s+of\\s+(@\\d+)(?:'s\\s+(${RELRE}))?(.*)$`))
+  m = s.match(new RegExp(`^(@\\d+)(.*?)\\b(?:is|was|are|were)\\s+(?:the\\s+|a\\s+|an\\s+)?(only\\s+)?${MARITAL}(${RELRE})\\s+of\\s+(@\\d+)(?:'s\\s+(${RELRE}))?(.*)$`))
   if (m) {
     const x = P(m[1])
-    const y = P(m[5])
-    const facts: Fact[] = relFacts(m[4], !!m[3], x, y, m[6])
+    const y = P(m[6])
+    const facts: Fact[] = relFacts(m[5], !!m[3], x, y, m[7])
+    if (m[4]) facts.push(maritalFact(x, m[4]))
     const mid = m[2].trim().replace(/^[,;]\s*/, '').replace(/[,;]\s*$/, '')
     if (mid) {
       const clause = mid.replace(/^(?:who|whose|which)\s+/, '')
@@ -238,7 +245,7 @@ function parseSentence(s: string): Fact[] | null {
       if (!f) return null
       facts.push(...f)
     }
-    const tail = tailFacts(x, y, m[7])
+    const tail = tailFacts(x, y, m[8])
     if (!tail) return null
     return [...facts, ...tail]
   }
@@ -266,6 +273,10 @@ function parseSentence(s: string): Fact[] | null {
   return null
 }
 
+/** "the unmarried uncle of R": an optional word before the relation that says whether the first person is married */
+const MARITAL = '(?:(unmarried|single|married)\\s+)?'
+const maritalFact = (x: number, word: string): Fact => ({ t: 'single', x, married: word === 'married' })
+
 /** "x is the <rel> of y" (and, for "the only <rel>", y has exactly one such person) */
 function relFacts(rel: string, only: boolean, x: number, y: number, via?: string): Fact[] {
   if (via) return [{ t: 'relVia', x, rel, via, y }] // "K is the daughter of J's sister"
@@ -290,11 +301,12 @@ function tailFacts(subject: number, last: number, tailIn: string): Fact[] | null
       facts.push(...f)
       return facts
     }
-    m = rest.match(new RegExp(`^(?:and|but)\\s+(?:is\\s+|was\\s+)?(?:the\\s+|a\\s+|an\\s+)?(only\\s+)?(${RELRE})\\s+of\\s+(@\\d+)(?:'s\\s+(${RELRE}))?(.*)$`))
+    m = rest.match(new RegExp(`^(?:and|but)\\s+(?:is\\s+|was\\s+)?(?:the\\s+|a\\s+|an\\s+)?(only\\s+)?${MARITAL}(${RELRE})\\s+of\\s+(@\\d+)(?:'s\\s+(${RELRE}))?(.*)$`))
     if (m) {
-      facts.push(...relFacts(m[2], !!m[1], subject, P(m[3]), m[4]))
-      who = P(m[3])
-      rest = m[5].trim()
+      facts.push(...relFacts(m[3], !!m[1], subject, P(m[4]), m[5]))
+      if (m[2]) facts.push(maritalFact(subject, m[2]))
+      who = P(m[4])
+      rest = m[6].trim()
       continue
     }
     m = rest.match(/^(?:and|but)\s+(.+)$/)
@@ -329,13 +341,23 @@ function clauseFacts(p: number, textIn: string): Fact[] | null {
       facts.push({ t: 'single', x: p, married: !!m[3] })
       continue
     }
+    // "is not married to @a or @b" (also "and", "nor", "@a, @b or @c"): not married to any of them; "is married to neither @a nor @b"
+    if ((m = c.match(/^(?:is|was)\s+not\s+married\s+to\s+(@\d+(?:\s*(?:,|,?\s*or|,?\s*and|,?\s*nor)\s*@\d+)+)$/)) || (m = c.match(/^(?:is|was)\s+married\s+to\s+neither\s+(@\d+(?:\s*(?:,|nor|,\s*nor)\s*@\d+)+)$/))) {
+      for (const q of m[1].match(/@\d+/g) as string[]) facts.push({ t: 'rel', rel: 'spouse', x: p, y: P(q), neg: true })
+      continue
+    }
     if ((m = c.match(/^(?:is|was)\s+(not\s+)?married\s+to\s+(@\d+)$/))) {
       facts.push({ t: 'rel', rel: 'spouse', x: p, y: P(m[2]), neg: !!m[1] })
       continue
     }
-    if ((m = c.match(new RegExp(`^(?:is|was)\\s+(not\\s+)?(?:the\\s+|a\\s+|an\\s+)?(only\\s+)?(${RELRE})\\s+of\\s+(@\\d+)(?:'s\\s+(${RELRE}))?$`)))) {
-      if (m[1]) facts.push({ t: 'rel', rel: m[3], x: p, y: P(m[4]), neg: true })
-      else facts.push(...relFacts(m[3], !!m[2], p, P(m[4]), m[5]))
+    if ((m = c.match(new RegExp(`^(?:is|was)\\s+(not\\s+)?(?:the\\s+|a\\s+|an\\s+)?(only\\s+)?${MARITAL}(${RELRE})\\s+of\\s+(@\\d+)(?:'s\\s+(${RELRE}))?$`)))) {
+      if (m[1]) {
+        if (m[3]) return null // "is not the unmarried uncle of …" is not a statement the parser can use
+        facts.push({ t: 'rel', rel: m[4], x: p, y: P(m[5]), neg: true })
+      } else {
+        facts.push(...relFacts(m[4], !!m[2], p, P(m[5]), m[6]))
+        if (m[3]) facts.push(maritalFact(p, m[3]))
+      }
       continue
     }
     if ((m = c.match(new RegExp(`^(?:has|have)\\s+(?:only\\s+|exactly\\s+)?(one|two|three|four|[1-4])\\s+${COUNT_WORDS}$`)))) {
