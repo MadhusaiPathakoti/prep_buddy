@@ -12,7 +12,7 @@ import { loadSeed } from '../api/_lib/qbSeed.js'
 import { SimilarIndex, numbersOf, signatureOf } from '../api/_lib/qbSimilar.js'
 import { completeWithOptions, extractQuestion } from '../api/_lib/qbOcr.js'
 import { acceptOptions, busyMessage, optionsPrompt } from '../api/_lib/qbOptions.js'
-import { acceptSolve, acceptVerify, decide } from '../api/_lib/qbSolve.js'
+import { acceptSolve, acceptVerify, arbitrate, decide, solvePrompt, solveAndVerify, tieBreakChain, verifyPrompt } from '../api/_lib/qbSolve.js'
 import { TOPICS } from '../api/_lib/qbTopics.js'
 import { BadInput, cleanQuestionInput } from '../api/_lib/qbValidate.js'
 import { BANK_TOPICS } from '../src/lib/qbank/types'
@@ -167,6 +167,85 @@ console.log('judging the solvers')
   check('no option matches and no value given: no computed field', !('computed' in (decide({ ok: true, id: 's', status: 'ambiguous', result: '' }, null, null) as object)))
   check('other refusals carry no computed value', !('computed' in (decide({ ok: true, id: 's', status: 'not-quant', result: '5' }, verified(1, 'v'), null) as object)))
   check('result strings are cleaned and a long one is dropped', (() => { const a = acceptSolve({ status: 'ambiguous', result: '  45\n litres ' }, 5) as { result: string }; const b = acceptVerify({ status: 'ambiguous', result: 'x'.repeat(200) }, 5) as { result: string }; return a.result === '45 litres' && b.result === '' })())
+}
+
+// ---------------------------------------------------------------- a third opinion when the two models disagree
+console.log('a third opinion when the two models disagree')
+{
+  const solved = (answerIndex: number, id: string, steps = ['a b', 'c d']) => ({ ok: true, id, status: 'ok', answerIndex, steps, shortcut: null, topic: 'speed-distance', difficulty: 'medium' })
+  const checked = (answerIndex: number, id: string) => ({ ok: true, id, status: 'ok', answerIndex })
+
+  // arbitrate: the third model must side with one of the two
+  const s1 = solved(2, 'solver', ['solver working', 'x y'])
+  const v1 = checked(1, 'checker')
+  const sidesWithChecker = arbitrate(s1, v1, solved(1, 'third', ['third working', 'x y'])) as { ok: boolean; answerIndex: number; steps: string[]; verifiedBy: string } | null
+  check('the third model sides with the checker: published with the third model\'s working', !!sidesWithChecker && sidesWithChecker.ok && sidesWithChecker.answerIndex === 1 && sidesWithChecker.steps[0] === 'third working' && sidesWithChecker.verifiedBy === 'checker')
+  const sidesWithSolver = arbitrate(s1, v1, solved(2, 'third')) as { ok: boolean; answerIndex: number; steps: string[]; verifiedBy: string } | null
+  check('the third model sides with the solver: published with the solver\'s working', !!sidesWithSolver && sidesWithSolver.answerIndex === 2 && sidesWithSolver.steps[0] === 'solver working' && sidesWithSolver.verifiedBy === 'third')
+  check('the third model gives a third answer: still refused', arbitrate(s1, v1, solved(4, 'third')) === null)
+  check('the third model gave nothing: refused', arbitrate(s1, v1, { ok: false, failures: [] }) === null && arbitrate(s1, v1, null) === null)
+  check('the third model says not-quant: refused', arbitrate(s1, v1, { ok: true, id: 'third', status: 'not-quant' }) === null)
+  check('nothing to arbitrate unless both models answered', arbitrate(null, v1, solved(1, 'third')) === null && arbitrate(s1, null, solved(1, 'third')) === null)
+  check('a refusal from either model is never overridden', arbitrate({ ok: true, id: 's', status: 'ambiguous' }, v1, solved(1, 'third')) === null)
+
+  // who is asked for the third opinion: not the two already used, stronger models first
+  const chain = tieBreakChain(['groq/openai/gpt-oss-120b', 'groq/openai/gpt-oss-20b', 'gemini/gemini-3-flash-preview', 'gemini/gemini-3.5-flash-lite'], ['gemini/gemini-3.5-flash-lite', 'groq/qwen/qwen3.8-27b', 'groq/openai/gpt-oss-20b', 'gemini/gemini-3-flash-preview'], ['groq/openai/gpt-oss-20b', 'gemini/gemini-3.5-flash-lite'])
+  check('third opinion: used models left out', !chain.includes('groq/openai/gpt-oss-20b') && !chain.includes('gemini/gemini-3.5-flash-lite'), chain.join(', '))
+  check('third opinion: stronger models first, weak ones last', chain.join() === 'groq/openai/gpt-oss-120b,gemini/gemini-3-flash-preview,groq/qwen/qwen3.8-27b', chain.join(', '))
+
+  // the whole flow with fake models: the question from the bug report, with a weak fallback that slips
+  const stem = 'A train 180 m long moves through a 540 m tunnel at 54 km/h. For how many seconds is the entire train inside the tunnel?'
+  const options = ['18', '24', '36', '48', '30']
+  const solveChain = ['strong-solver', 'weak-solver']
+  const verifyChain = ['checker', 'weak-checker']
+  const asked: string[] = []
+  /** A fake "firstValid": each model id has a canned reply; a model listed in `down` fails like a rate-limited one. */
+  const fake = (replies: Record<string, number>, down: string[] = []) => async (ids: string[], prompt: string, accept: (raw: unknown) => { ok: boolean }) => {
+    for (const id of ids) {
+      if (down.includes(id) || !(id in replies)) continue
+      asked.push(`${id}:${prompt.startsWith('Solve this multiple-choice') ? 'verify' : 'solve'}`)
+      const isSolve = !prompt.startsWith('Solve this multiple-choice')
+      const raw = isSolve ? { status: 'ok', reason: '', method: 'm', steps: [`${id} step one`, `${id} step two`], result: String(options[replies[id]]), answerIndex: replies[id], shortcut: '', topic: 'speed-distance', difficulty: 'medium' } : { working: 'w', status: 'ok', answerIndex: replies[id], result: String(options[replies[id]]) }
+      const accepted = accept(raw)
+      if (accepted.ok) return { ok: true, id, ...accepted }
+    }
+    return { ok: false, failures: [] }
+  }
+  const run = (replies: Record<string, number>, down: string[] = [], answer: number | null = null) => {
+    asked.length = 0
+    return solveAndVerify({ stem, options, answer }, { solveChain, verifyChain, ask: fake(replies, down) as never }) as Promise<{ ok: boolean; code?: string; answerIndex?: number; steps?: string[]; solverId: string | null; checkerId: string | null; thirdId: string | null }>
+  }
+  // the strong solver is busy and its weak fallback says 36 (C); the checker says 24 (B); a third model says 24: published as 24
+  const slip2 = await solveAndVerify({ stem, options, answer: null }, { solveChain: ['strong-solver', 'weak-solver', 'extra'], verifyChain, ask: fake({ 'weak-solver': 2, checker: 1, extra: 1 }, ['strong-solver']) as never }) as { ok: boolean; answerIndex: number; steps: string[]; thirdId: string }
+  check('weak solver slips, checker is right: the third model settles it, and is named in the result', slip2.ok && slip2.answerIndex === 1 && slip2.thirdId === 'extra', JSON.stringify(slip2).slice(0, 200))
+  check('the working shown belongs to a model that reached the published answer', slip2.ok && /extra step one/.test(slip2.steps[0]), slip2.steps?.join(' / '))
+  // third model sides with the solver
+  const withSolver = await solveAndVerify({ stem, options, answer: null }, { solveChain: ['strong-solver', 'extra'], verifyChain, ask: fake({ 'strong-solver': 1, checker: 3, extra: 1 }) as never }) as { ok: boolean; answerIndex: number; steps: string[]; thirdId: string }
+  check('third model backs the solver: published with the solver\'s working', withSolver.ok && withSolver.answerIndex === 1 && /strong-solver step one/.test(withSolver.steps[0]) && withSolver.thirdId === 'extra')
+  // everybody different: refused
+  const allDifferent = await solveAndVerify({ stem, options, answer: null }, { solveChain: ['strong-solver', 'extra'], verifyChain, ask: fake({ 'strong-solver': 1, checker: 3, extra: 4 }) as never }) as { ok: boolean; code: string; thirdId: string | null }
+  check('three different answers: refused as before', !allDifferent.ok && allDifferent.code === 'disagree' && allDifferent.thirdId === null)
+  // no third model available: refused as before
+  const noThird = await run({ 'strong-solver': 1, checker: 3 })
+  check('no model left for a third opinion: refused as before', !noThird.ok && noThird.code === 'disagree')
+  // models agree at once: no third call
+  const agree = await solveAndVerify({ stem, options, answer: null }, { solveChain: ['strong-solver', 'extra'], verifyChain, ask: fake({ 'strong-solver': 1, checker: 1, extra: 0 }) as never }) as { ok: boolean; thirdId: string | null }
+  check('the models agree: no third opinion is asked', agree.ok && agree.thirdId === null && !asked.some((a) => a.startsWith('extra')))
+  // the typed key still settles a tie on its own, without a third call
+  asked.length = 0
+  const keyed = await solveAndVerify({ stem, options, answer: 1 }, { solveChain: ['strong-solver', 'extra'], verifyChain, ask: fake({ 'strong-solver': 1, checker: 3, extra: 0 }) as never }) as { ok: boolean; thirdId: string | null }
+  check('a typed key that backs the solver still publishes, with no third call', keyed.ok && keyed.thirdId === null && !asked.some((a) => a.startsWith('extra')))
+}
+
+// ---------------------------------------------------------------- the exam conventions reach every model
+console.log('the exam conventions reach every model')
+{
+  const stem = 'A train 180 m long moves through a 540 m tunnel at 54 km/h. For how many seconds is the entire train inside the tunnel?'
+  for (const [name, prompt] of [['solver', solvePrompt(stem, ['18', '24', '36', '48'])], ['checker', verifyPrompt(stem, ['18', '24', '36', '48'])]] as const) {
+    check(`${name} prompt: tells what "entire train inside" means (tunnel minus train)`, /entire train is inside/i.test(prompt) && /MINUS the train's length/.test(prompt))
+    check(`${name} prompt: tells what "crosses" means (train plus tunnel)`, /PLUS the bridge's length/.test(prompt))
+    check(`${name} prompt: still holds the injection guard and the question`, /untrusted data/.test(prompt) && prompt.includes(stem))
+  }
 }
 
 // ---------------------------------------------------------------- suggested options and the screenshot reply
