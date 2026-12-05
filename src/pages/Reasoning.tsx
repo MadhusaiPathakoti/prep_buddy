@@ -38,6 +38,13 @@ export const REASONING_GAMES = [
     icon: 'EARN',
   },
   {
+    id: 'word-set',
+    title: 'Five Words',
+    description: 'CLIP GOES PLAN GRAD LORE — letters between two letters of the alphabet, the letter midway, replace every vowel and consonant, interchange letters to make meaningful words, sort letters and words. Quick-solve tips included.',
+    to: '/reasoning/word-set',
+    icon: 'W5',
+  },
+  {
     id: 'number-arrangement',
     title: 'Number Arrangement',
     description: 'Five three-digit numbers: the third lowest, the one beside it, digit tests, "if 3 is added to each…", swapped digits — with quick-solve tips.',
