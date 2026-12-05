@@ -255,6 +255,15 @@ export default function AlphaNumSeries() {
                 <>
                   <b>"If the series is reversed":</b> do not rewrite the row. <b>Swap left and right in the question</b> (left end ↔ right end, to the left ↔ to the right) and read the original row.
                 </>,
+                <>
+                  <b>"If we reverse the first half":</b> the row must have an even length (26 places → halves of 13). Write the row in two lines of 13 and turn <b>only that line</b> round: place <i>k</i> of the first half becomes place <i>13 + 1 − k</i>. Convert "11th from the right" to a place from the left first (26 − 11 + 1 = 16): if it falls in the untouched half, it has not moved.
+                </>,
+                <>
+                  <b>"If all the letters that come before P are removed":</b> only <b>letters</b> A to O go (P stays, and digits and symbols never go). Mark the survivors on the row, copy them out once, then count places on that new row.
+                </>,
+                <>
+                  <b>"How many letters are between '&amp;' and '%'?"</b> find the two symbols, write down what lies between them, then count <b>only the kind asked</b> (letters, not digits or symbols) — and do not count the two end elements.
+                </>,
               ],
             },
             {
@@ -348,7 +357,7 @@ export default function AlphaNumSeries() {
           options: [
             { id: 'easy', label: 'Easy', description: '14-20 elements, simple counts' },
             { id: 'medium', label: 'Medium', description: '18-25 elements, "3rd symbol from the right"' },
-            { id: 'hard', label: 'Hard', description: '26-30 elements, dropped / reversed / changed rows' },
+            { id: 'hard', label: 'Hard', description: '26-30 elements, dropped / reversed / half-reversed rows' },
             { id: 'mixed', label: 'Mixed', description: 'a blend of all three' },
           ],
         },
@@ -371,7 +380,7 @@ export default function AlphaNumSeries() {
             { id: 'count', label: 'How many (neighbours)' },
             { id: 'position', label: 'Which element (position)' },
             { id: 'between', label: 'Between two elements' },
-            { id: 'modified', label: 'Dropped / reversed / changed row' },
+            { id: 'modified', label: 'Dropped / reversed / half-reversed row' },
           ],
         },
       ]}

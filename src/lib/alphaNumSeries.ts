@@ -17,16 +17,24 @@ export type Cls = 'any' | 'letter' | 'vowel' | 'consonant' | 'digit' | 'even' | 
 type End = 'L' | 'R'
 
 /** Which version of the series a question is asked about. */
-export type View = { t: 'plain' } | { t: 'reversed' } | { t: 'drop'; cls: Cls }
+export type View =
+  | { t: 'plain' }
+  | { t: 'reversed' }
+  | { t: 'drop'; cls: Cls }
+  /** one half of the series written backwards (the series always has an even length when this is used) */
+  | { t: 'halfRev'; half: 'first' | 'second' }
+  /** every letter that comes before / after `ch` in the English alphabet is removed (`ch` itself stays) */
+  | { t: 'dropAlpha'; side: 'before' | 'after'; ch: string }
 
 /** A single element of the (viewed) series: the n-th element of a kind counted from one end, or a named element. */
 export type Anchor = { t: 'rank'; cls: Cls; n: number; from: End } | { t: 'el'; ch: string }
 
 export type AlphaSpec =
-  | { k: 'count'; prev: Cls | null; cur: Cls; next: Cls | null }
+  | { k: 'count'; prev: Cls | null; cur: Cls; next: Cls | null; view?: View }
   /** The j-th element to the left/right of the anchor (j = 0: the anchor itself). */
   | { k: 'nth'; view: View; anchor: Anchor; dir: End; j: number }
-  | { k: 'between'; view: View; a: Anchor; b: Anchor; mode: 'count' | 'middle' }
+  /** mode 'count' counts every element between the two; with `of` it counts only the elements of that kind */
+  | { k: 'between'; view: View; a: Anchor; b: Anchor; mode: 'count' | 'middle'; of?: Cls }
 
 export interface AlphaSet {
   series: string[]
@@ -99,6 +107,11 @@ function makeSeries(rng: Rng, level: Level): string[] {
 export function viewOf(series: string[], v: View): string[] {
   if (v.t === 'reversed') return series.slice().reverse()
   if (v.t === 'drop') return series.filter((ch) => !isCls(ch, v.cls))
+  if (v.t === 'halfRev') {
+    const h = series.length / 2
+    return v.half === 'first' ? [...series.slice(0, h).reverse(), ...series.slice(h)] : [...series.slice(0, h), ...series.slice(h).reverse()]
+  }
+  if (v.t === 'dropAlpha') return series.filter((ch) => !(/^[A-Z]$/.test(ch) && (v.side === 'before' ? ch < v.ch : ch > v.ch)))
   return series
 }
 
@@ -135,13 +148,15 @@ export function countMatches(series: string[], s: { prev: Cls | null; cur: Cls; 
 // ---------- wording ----------
 
 function anchorText(a: Anchor): string {
-  if (a.t === 'el') return a.ch
+  if (a.t === 'el') return `'${a.ch}'`
   return `the ${ordinal(a.n)} ${noun(a.cls)} from the ${a.from === 'L' ? 'left' : 'right'} end`
 }
 
 function viewPrefix(v: View): string {
   if (v.t === 'reversed') return 'If the series is reversed (written from right to left), '
   if (v.t === 'drop') return `If all the ${noun(v.cls, true)} are dropped from the series, `
+  if (v.t === 'halfRev') return `If we reverse the ${v.half} half of the series, `
+  if (v.t === 'dropAlpha') return `If all the letters that come ${v.side} ${v.ch} in the English alphabetical series are removed from the given series, `
   return ''
 }
 
@@ -157,6 +172,7 @@ function stemOf(spec: AlphaSpec): string {
     const conds: string[] = []
     if (spec.next) conds.push(`immediately followed by ${art(spec.next)} ${noun(spec.next)}`)
     if (spec.prev) conds.push(`immediately preceded by ${art(spec.prev)} ${noun(spec.prev)}`)
+    if (spec.view && spec.view.t !== 'plain') return sentence(spec.view, `How many ${noun(spec.cur, true)} in the new series are ${conds.join(' and ')}?`)
     return `How many ${noun(spec.cur, true)} are there in the series which are ${conds.join(' and ')}?`
   }
   if (spec.k === 'nth') {
@@ -168,7 +184,8 @@ function stemOf(spec: AlphaSpec): string {
     return sentence(spec.view, body)
   }
   const both = `${anchorText(spec.a)} and ${anchorText(spec.b)}`
-  const body = spec.mode === 'count' ? `How many elements are there between ${both}?` : `Which of the following elements is exactly between ${both}?`
+  const what = spec.of ? (spec.of === 'letter' ? 'letters' : noun(spec.of, true)) : null
+  const body = spec.mode === 'count' ? (what ? `How many ${what} are between ${both}?` : `How many elements are there between ${both}?`) : `Which of the following elements is exactly between ${both}?`
   return sentence(spec.view, body)
 }
 
@@ -213,7 +230,16 @@ const posFromLeft = (idx: number) => `position ${idx + 1} from the left`
 
 function viewLine(series: string[], view: View): string {
   if (view.t === 'plain') return `Series: ${showSeries(series)}`
-  const label = view.t === 'reversed' ? 'Reversed series' : `Series without ${noun(view.cls, true)}`
+  const label =
+    view.t === 'reversed'
+      ? 'Reversed series'
+      : view.t === 'halfRev'
+        ? `Series with the ${view.half} half reversed`
+        : view.t === 'dropAlpha'
+          ? `Series without the letters ${view.side} ${view.ch}`
+          : view.t === 'drop'
+            ? `Series without ${noun(view.cls, true)}`
+            : ''
   return `Series: ${showSeries(series)}\n${label}: ${showSeries(viewOf(series, view))}`
 }
 
@@ -251,7 +277,7 @@ function buildNth(rng: Rng, series: string[], view: View, anchor: Anchor, dir: E
   }
 }
 
-function buildBetween(rng: Rng, series: string[], view: View, a: Anchor, b: Anchor, mode: 'count' | 'middle'): Built | null {
+function buildBetween(rng: Rng, series: string[], view: View, a: Anchor, b: Anchor, mode: 'count' | 'middle', of?: Cls): Built | null {
   const v = viewOf(series, view)
   const ia = anchorIndex(v, a)
   const ib = anchorIndex(v, b)
@@ -261,6 +287,23 @@ function buildBetween(rng: Rng, series: string[], view: View, a: Anchor, b: Anch
   const gap = hi - lo - 1
   const spec: AlphaSpec = { k: 'between', view, a, b, mode }
   const where = `${anchorWork(v, a, ia)}; ${anchorWork(v, b, ib)}.`
+  if (mode === 'count' && of) {
+    if (gap < 3 || gap > 12) return null
+    const inside = v.slice(lo + 1, hi)
+    const hits = inside.filter((ch) => isCls(ch, of))
+    if (hits.length > 6) return null
+    spec.of = of
+    const o = numberOptions(rng, hits.length, Math.max(0, hits.length - 4), hits.length + 4)
+    if (o.answer < 0) return null
+    const what = of === 'letter' ? 'letters' : noun(of, true)
+    return {
+      spec,
+      stem: stemOf(spec),
+      ...o,
+      explanation: `${viewLine(series, view)}\nIn it, ${where} Elements between them: ${inside.join(' ')} → ${what}: ${hits.length ? hits.join(' ') : 'none'} → ${hits.length === 0 ? 'None (0)' : hits.length}.`,
+      hint: `List what lies between the two elements, then count only the ${what} in that list.`,
+    }
+  }
   if (mode === 'count') {
     if (gap < 1 || gap > 12) return null
     const o = numberOptions(rng, gap, Math.max(0, gap - 4), gap + 4)
@@ -286,19 +329,21 @@ function buildBetween(rng: Rng, series: string[], view: View, a: Anchor, b: Anch
   }
 }
 
-function buildCount(rng: Rng, series: string[], cur: Cls, prev: Cls | null, next: Cls | null): Built | null {
+function buildCount(rng: Rng, series: string[], cur: Cls, prev: Cls | null, next: Cls | null, view: View = { t: 'plain' }): Built | null {
   if (!prev && !next) return null
-  const spec: AlphaSpec = { k: 'count', prev, cur, next }
-  const m = countMatches(series, spec)
+  const spec: AlphaSpec = view.t === 'plain' ? { k: 'count', prev, cur, next } : { k: 'count', prev, cur, next, view }
+  const row = viewOf(series, view)
+  if (row.length < 8) return null
+  const m = countMatches(row, spec)
   if (m.length > 5) return null
   const o = numberOptions(rng, m.length, 0, 6)
   if (o.answer < 0) return null
-  const shown = m.length ? m.map((i) => `${series[i - 1] ?? ''} ${series[i]} ${series[i + 1] ?? ''}`.trim()).join(';  ') : 'none'
+  const shown = m.length ? m.map((i) => `${row[i - 1] ?? ''} ${row[i]} ${row[i + 1] ?? ''}`.trim()).join(';  ') : 'none'
   return {
     spec,
     stem: stemOf(spec),
     ...o,
-    explanation: `Series: ${showSeries(series)}\nMatching ${noun(cur, true)} (shown with their neighbours): ${shown}. So the count is ${m.length === 0 ? 'None (0)' : m.length}.`,
+    explanation: `${viewLine(series, view)}\nMatching ${noun(cur, true)}${view.t === 'plain' ? '' : ' in the new series'} (shown with their neighbours): ${shown}. So the count is ${m.length === 0 ? 'None (0)' : m.length}.`,
     hint: 'Check every element of that kind and look at both of its neighbours — a match needs all the conditions together.',
   }
 }
@@ -309,7 +354,7 @@ const CLASSES: Cls[] = ['letter', 'vowel', 'consonant', 'digit', 'even', 'odd', 
 const BIG_CLASSES: Cls[] = ['letter', 'consonant', 'digit', 'symbol'] // plentiful enough to count to the 3rd/4th/5th
 const DROPPABLE: Cls[] = ['digit', 'symbol', 'vowel', 'even', 'odd']
 
-type Kind = 'count' | 'nth' | 'nthClass' | 'nthEl' | 'between' | 'middle' | 'dropNth' | 'reverseNth' | 'dropBetween'
+type Kind = 'count' | 'nth' | 'nthClass' | 'nthEl' | 'between' | 'middle' | 'dropNth' | 'reverseNth' | 'dropBetween' | 'halfNth' | 'alphaNth' | 'alphaCount' | 'betweenOf'
 
 function tryKind(rng: Rng, kind: Kind, series: string[], level: Level): Built | null {
   const n = series.length
@@ -351,6 +396,32 @@ function tryKind(rng: Rng, kind: Kind, series: string[], level: Level): Built | 
     }
     case 'reverseNth':
       return buildNth(rng, series, { t: 'reversed' }, anyRank(n), end(), rng.int(2, jMax))
+    case 'halfNth': {
+      if (n % 2 !== 0) return null
+      const view: View = { t: 'halfRev', half: rng.chance(0.75) ? 'first' : 'second' }
+      return buildNth(rng, series, view, anyRank(n), end(), rng.int(2, jMax))
+    }
+    case 'alphaNth': {
+      const view = alphaView(rng, series)
+      return view ? buildNth(rng, series, view, anyRank(viewOf(series, view).length), end(), rng.int(2, jMax)) : null
+    }
+    case 'alphaCount': {
+      const view = alphaView(rng, series)
+      if (!view) return null
+      const cur = rng.pick<Cls>(['symbol', 'digit', 'consonant', 'vowel', 'even', 'odd'])
+      const twoSided = hard && rng.chance(0.4)
+      const prev = twoSided || rng.chance(0.5) ? rng.pick(CLASSES) : null
+      const next = twoSided || !prev ? rng.pick(CLASSES) : null
+      const b = buildCount(rng, series, cur, prev, next, view)
+      return b && (b.options[b.answer] !== 'None' || rng.chance(0.15)) ? b : null
+    }
+    case 'betweenOf': {
+      const view: View = rng.chance(0.75) ? { t: 'plain' } : rng.pick<View>([{ t: 'reversed' }, { t: 'drop', cls: rng.pick(DROPPABLE) }])
+      const len = viewOf(series, view).length
+      const pick = (): Anchor => (view.t === 'plain' ? { t: 'el', ch: rng.pick(series) } : { t: 'rank', cls: 'any', n: rng.int(2, Math.max(2, len - 2)), from: end() })
+      const b = buildBetween(rng, series, view, pick(), pick(), 'count', rng.pick<Cls>(['letter', 'letter', 'symbol', 'digit', 'vowel', 'consonant']))
+      return b && (b.options[b.answer] !== 'None' || rng.chance(0.2)) ? b : null
+    }
     case 'dropBetween': {
       const view: View = { t: 'drop', cls: rng.pick(DROPPABLE) }
       return buildBetween(rng, series, view, anyRank(viewOf(series, view).length), anyRank(viewOf(series, view).length), rng.pick(['count', 'middle'] as const))
@@ -358,15 +429,33 @@ function tryKind(rng: Rng, kind: Kind, series: string[], level: Level): Built | 
   }
 }
 
+/** A "letters before/after X are removed" view, with a pivot letter that leaves a long enough series (null when the series has no good pivot). */
+function alphaView(rng: Rng, series: string[]): View | null {
+  const letters = series.filter((ch) => /^[A-Z]$/.test(ch)).sort()
+  if (letters.length < 6) return null
+  const side = rng.pick<'before' | 'after'>(['before', 'before', 'after'])
+  // the pivot sits in the middle part of the sorted letters, so about a quarter to a half of the letters go
+  const lo = Math.floor(letters.length * 0.25)
+  const hi = Math.ceil(letters.length * 0.55)
+  const ch = side === 'before' ? letters[rng.int(lo, hi)] : letters[letters.length - 1 - rng.int(lo, hi)]
+  const view: View = { t: 'dropAlpha', side, ch }
+  return viewOf(series, view).length >= 10 ? view : null
+}
+
 /** The five kinds of question a set is made of. */
 function plan(rng: Rng, level: Level, type: AlphaQType): Kind[] {
   const positional: Kind[] = level === 'easy' ? ['nth', 'nthEl'] : ['nth', 'nthClass', 'nthEl']
-  const betweens: Kind[] = level === 'easy' ? ['between'] : ['between', 'middle']
-  const modified: Kind[] = level === 'easy' ? ['dropNth'] : level === 'medium' ? ['dropNth', 'reverseNth'] : ['dropNth', 'reverseNth', 'dropBetween']
+  const betweens: Kind[] = level === 'easy' ? ['between', 'betweenOf'] : ['between', 'middle', 'betweenOf']
+  const modified: Kind[] =
+    level === 'easy'
+      ? ['dropNth', 'halfNth']
+      : level === 'medium'
+        ? ['dropNth', 'reverseNth', 'halfNth', 'alphaNth', 'alphaCount']
+        : ['dropNth', 'reverseNth', 'dropBetween', 'halfNth', 'alphaNth', 'alphaCount']
   const pickN = (pool: Kind[], n: number) => Array.from({ length: n }, () => rng.pick(pool))
   switch (type) {
     case 'count':
-      return pickN(['count'], 5)
+      return pickN(level === 'easy' ? ['count'] : ['count', 'count', 'alphaCount'], 5)
     case 'position':
       return pickN(positional, 5)
     case 'between':

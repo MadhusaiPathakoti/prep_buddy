@@ -23,7 +23,7 @@ const is = (ch: string, noun: string) => noun === 'element' || (noun === 'alphab
 
 const ORD = (s: string) => Number(s.replace(/(st|nd|rd|th)$/, ''))
 const NOUN = '(element|alphabet|vowel|consonant|number|even number|odd number|symbol)'
-const ANCHOR = `(?:the (\\d+(?:st|nd|rd|th)) ${NOUN} from the (left|right) end|([^ ]))`
+const ANCHOR = `(?:the (\\d+(?:st|nd|rd|th)) ${NOUN} from the (left|right) end|'([^ ])')`
 
 /** Resolve "the 3rd symbol from the right end" / a bare element against a row, counting by hand. */
 function resolve(row: string[], m: RegExpMatchArray, at: number): number {
@@ -41,6 +41,19 @@ function resolve(row: string[], m: RegExpMatchArray, at: number): number {
 
 function rowFor(series: string[], stem: string): string[] {
   if (stem.startsWith('If the series is reversed')) return series.slice().reverse()
+  const h = stem.match(/^If we reverse the (first|second) half of the series, /)
+  if (h) {
+    if (series.length % 2) return []
+    const half = series.length / 2
+    const a = series.slice(0, half)
+    const b = series.slice(half)
+    return h[1] === 'first' ? [...a.reverse(), ...b] : [...a, ...b.reverse()]
+  }
+  const al = stem.match(/^If all the letters that come (before|after) ([A-Z]) in the English alphabetical series are removed from the given series, /)
+  if (al) {
+    const rank = (c: string) => 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.indexOf(c)
+    return series.filter((ch) => !(rank(ch) >= 0 && (al[1] === 'before' ? rank(ch) < rank(al[2]) : rank(ch) > rank(al[2]))))
+  }
   const d = stem.match(/^If all the (.+?) are dropped/)
   if (d) {
     const plural = d[1]
@@ -65,6 +78,17 @@ function expected(series: string[], stem: string): string | null {
     return base < 0 || idx < 0 || idx >= row.length ? null : row[idx]
   }
 
+  m = body.match(new RegExp(`^How many (letters|vowels|consonants|numbers|even numbers|odd numbers|symbols) are between ${ANCHOR} and ${ANCHOR}\\?$`))
+  if (m) {
+    const a = resolve(row, m, 2)
+    const b = resolve(row, m, 6)
+    if (a < 0 || b < 0) return null
+    const noun = m[1].replace(/s$/, '').replace(/^letter$/, 'alphabet')
+    let c = 0
+    for (let i = Math.min(a, b) + 1; i < Math.max(a, b); i++) if (is(row[i], noun)) c++
+    return c === 0 ? 'None' : String(c)
+  }
+
   m = body.match(new RegExp(`^How many elements are there between ${ANCHOR} and ${ANCHOR}\\?$`))
   if (m) {
     const a = resolve(row, m, 1)
@@ -80,16 +104,16 @@ function expected(series: string[], stem: string): string | null {
     return row[(a + b) / 2]
   }
 
-  m = stem.match(/^How many (.+?) are there in the series which are (.+)\?$/)
+  m = body.match(/^How many (.+?) (?:are there in the series which are|in the new series are) (.+)\?$/)
   if (m) {
     const cur = m[1].replace(/s$/, '')
     const next = m[2].match(/immediately followed by an? (.+?)(?: and |$)/)?.[1]
     const prev = m[2].match(/immediately preceded by an? (.+?)(?: and |$)/)?.[1]
     let count = 0
-    for (let i = 0; i < series.length; i++) {
-      if (!is(series[i], cur)) continue
-      if (prev && !(i > 0 && is(series[i - 1], prev))) continue
-      if (next && !(i < series.length - 1 && is(series[i + 1], next))) continue
+    for (let i = 0; i < row.length; i++) {
+      if (!is(row[i], cur)) continue
+      if (prev && !(i > 0 && is(row[i - 1], prev))) continue
+      if (next && !(i < row.length - 1 && is(row[i + 1], next))) continue
       count++
     }
     return count === 0 ? 'None' : String(count)
