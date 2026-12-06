@@ -80,6 +80,13 @@ export const REASONING_GAMES = [
     icon: '≥',
   },
   {
+    id: 'coded-inequality',
+    title: 'Coded Inequality',
+    description: 'Symbols like @ # % $ & ^ stand for "greater than", "not less than", "neither greater nor less than"… Decode the statements (clauses sharing a letter) and decide which of two or three conclusions follow.',
+    to: '/reasoning/coded-inequality',
+    icon: '@#%',
+  },
+  {
     id: 'number-letter-series',
     title: 'Number & Letter Series',
     description: 'Find the next term or spot the wrong one, e.g. 3, 6, 12, 24, ? or B, D, G, K, ?',

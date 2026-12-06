@@ -552,7 +552,7 @@ export type StatementConclusionDifficulty = 'easy' | 'medium' | 'hard' | 'mixed'
 
 const RELATION_SYMBOLS: InequalityRelation[] = ['>', '≥', '=', '≤', '<']
 
-const ANSWER_OPTIONS = [
+export const ANSWER_OPTIONS = [
   'Only conclusion I follows',
   'Only conclusion II follows',
   'Either conclusion I or II follows',
@@ -576,18 +576,99 @@ function formatChainText(elements: string[], relations: InequalityRelation[]): s
   return elements.map((el, idx) => (idx < relations.length ? `${el} ${relations[idx]} ` : el)).join('')
 }
 
-interface ChainDescriptor {
+/** One clause of the statements as written: "A > B ≥ C". */
+export interface ChainClause {
   elements: string[]
   relations: InequalityRelation[]
-  statementsText: string
-  /** Present only for a "broken" (multi-clause) chain: the [start, end) index range within `elements` each clause contributes, in display order. Adjacent ranges overlap by one index at their shared linking element. */
-  blocks?: { start: number; end: number }[]
 }
 
-function buildSimpleChain(length: number): ChainDescriptor {
+export interface ChainDescriptor {
+  elements: string[]
+  relations: InequalityRelation[]
+  /** The statements in plain symbols, clauses joined by "; ". */
+  statementsText: string
+  /** The clauses one by one, so they can be written in plain or coded symbols. */
+  clauses: ChainClause[]
+  /** Present only for a "broken" (multi-clause) chain: the [start, end) index range within `elements` each clause contributes, in display order. Adjacent ranges overlap by one index at their shared linking element. */
+  blocks?: { start: number; end: number }[]
+  /** Present only for a "fork": clauses that join at ANY element of what came before (not just its end), so the elements form a tree and `relations` is empty. Each edge reads "elements[a] rel elements[b]". */
+  edges?: { a: number; b: number; rel: InequalityRelation }[]
+  /** Fork only: the element indices in each clause, in the order written. */
+  members?: number[][]
+}
+
+const clausesText = (clauses: ChainClause[]) => clauses.map((c) => formatChainText(c.elements, c.relations)).join('; ')
+
+export function buildSimpleChain(length: number): ChainDescriptor {
   const elements = shuffle(Array.from({ length: 26 }, (_, i) => String.fromCharCode(65 + i))).slice(0, length)
   const relations = randomRelations(length - 1)
-  return { elements, relations, statementsText: formatChainText(elements, relations) }
+  return { elements, relations, statementsText: formatChainText(elements, relations), clauses: [{ elements, relations }] }
+}
+
+/**
+ * A "fork": like "A @ B # C & D % E, F $ C @ G # H" — the second clause shares C, which sits in the MIDDLE of both clauses, so the
+ * clauses cannot simply be laid end to end. The elements form a tree; the relation between two of them is found along the one path
+ * that joins them.
+ */
+export function buildForkChain(blockSizes: number[]): ChainDescriptor {
+  const total = blockSizes.reduce((sum, size) => sum + size, 0) - (blockSizes.length - 1)
+  const pool = shuffle(Array.from({ length: 26 }, (_, i) => String.fromCharCode(65 + i))).slice(0, total)
+  const elements: string[] = []
+  const edges: { a: number; b: number; rel: InequalityRelation }[] = []
+  const members: number[][] = []
+  const clauses: ChainClause[] = []
+  let next = 0
+  for (let i = 0; i < blockSizes.length; i++) {
+    const size = blockSizes[i]
+    const idx: number[] = []
+    const anchor = i === 0 ? -1 : randomInt(0, elements.length - 1)
+    const at = randomInt(0, size - 1) // where the shared element stands in this clause
+    for (let k = 0; k < size; k++) {
+      if (i > 0 && k === at) idx.push(anchor)
+      else {
+        idx.push(elements.length)
+        elements.push(pool[next++])
+      }
+    }
+    const rels = randomRelations(size - 1)
+    for (let k = 0; k < size - 1; k++) edges.push({ a: idx[k], b: idx[k + 1], rel: rels[k] })
+    members.push(idx)
+    clauses.push({ elements: idx.map((j) => elements[j]), relations: rels })
+  }
+  return { elements, relations: [], statementsText: clausesText(clauses), clauses, edges, members }
+}
+
+/** The path from element a to element b through a fork, with each link read in the direction of travel. */
+export function forkPath(edges: { a: number; b: number; rel: InequalityRelation }[], a: number, b: number): { nodes: number[]; rels: InequalityRelation[] } {
+  const via = new Map<number, { from: number; rel: InequalityRelation }>() // how each element was first reached, searching from a
+  const queue = [a]
+  via.set(a, { from: -1, rel: '=' })
+  for (let q = 0; q < queue.length && !via.has(b); q++) {
+    const here = queue[q]
+    for (const e of edges) {
+      const [to, rel] = e.a === here ? [e.b, e.rel] : e.b === here ? [e.a, flipRelation(e.rel)] : [-1, '=' as InequalityRelation]
+      if (to >= 0 && !via.has(to)) {
+        via.set(to, { from: here, rel })
+        queue.push(to)
+      }
+    }
+  }
+  const nodes = [b]
+  const rels: InequalityRelation[] = []
+  for (let at = b; at !== a; ) {
+    const step = via.get(at) as { from: number; rel: InequalityRelation }
+    rels.unshift(step.rel)
+    at = step.from
+    nodes.unshift(at)
+  }
+  return { nodes, rels }
+}
+
+/** The relation the statements certainly give between elements a and b of any chain ('none' when the links point both ways). */
+export function deriveIn(chain: ChainDescriptor, a: number, b: number): InequalityRelation | 'none' {
+  if (!chain.edges) return deriveChainRelation(chain.relations, a, b)
+  const { rels } = forkPath(chain.edges, a, b)
+  return deriveChainRelation(rels, 0, rels.length)
 }
 
 /**
@@ -599,7 +680,7 @@ function buildSimpleChain(length: number): ChainDescriptor {
  * chain L ≤ M < N = P ≤ O ≥ R > Q — and the existing single-chain solver runs on that as
  * usual. Only the display text keeps every clause visually separate.
  */
-function buildBrokenChain(blockSizes: number[]): ChainDescriptor {
+export function buildBrokenChain(blockSizes: number[]): ChainDescriptor {
   const totalUnique = blockSizes.reduce((sum, size) => sum + size, 0) - (blockSizes.length - 1)
   const pool = shuffle(Array.from({ length: 26 }, (_, i) => String.fromCharCode(65 + i))).slice(0, totalUnique)
   let poolIndex = 0
@@ -611,14 +692,14 @@ function buildBrokenChain(blockSizes: number[]): ChainDescriptor {
   let elements = [...firstElements]
   let relations = [...firstRelations]
   const blocks = [{ start: 0, end: firstElements.length }]
-  const clauseTexts = [formatChainText(firstElements, firstRelations)]
+  const clauses: ChainClause[] = [{ elements: firstElements, relations: firstRelations }]
 
   for (let i = 1; i < blockSizes.length; i++) {
     const anchor = elements[elements.length - 1]
     const fresh = takeLetters(blockSizes[i] - 1)
     const blockElements = [...fresh, anchor]
     const blockRelations = randomRelations(blockSizes[i] - 1)
-    clauseTexts.push(formatChainText(blockElements, blockRelations))
+    clauses.push({ elements: blockElements, relations: blockRelations })
 
     const start = elements.length - 1
     elements = elements.concat(blockElements.slice(0, -1).reverse())
@@ -626,7 +707,7 @@ function buildBrokenChain(blockSizes: number[]): ChainDescriptor {
     blocks.push({ start, end: elements.length })
   }
 
-  return { elements, relations, statementsText: clauseTexts.join('; '), blocks }
+  return { elements, relations, statementsText: clausesText(clauses), clauses, blocks }
 }
 
 /**
@@ -675,9 +756,9 @@ export interface ConclusionSpec {
  * split an ambiguous '≥' (i.e. '>' and '=') or '≤' (i.e. '<' and '=') derived relation, one of
  * them must be true even though we can't tell which.
  */
-function resolveStatementAnswer(relations: InequalityRelation[], I: ConclusionSpec, II: ConclusionSpec): string {
-  const derivedI = deriveChainRelation(relations, I.a, I.b)
-  const derivedII = deriveChainRelation(relations, II.a, II.b)
+export function resolveStatementAnswer(chain: ChainDescriptor, I: ConclusionSpec, II: ConclusionSpec): string {
+  const derivedI = deriveIn(chain, I.a, I.b)
+  const derivedII = deriveIn(chain, II.a, II.b)
   const trueI = conclusionFollows(derivedI, I.relation)
   const trueII = conclusionFollows(derivedII, II.relation)
 
@@ -709,42 +790,42 @@ function coversEveryCase(derived: InequalityRelation | 'none', rel1: InequalityR
   return possibleOrders(derived).every((o) => covered.has(o))
 }
 
-function relationClause(elements: string[], relations: InequalityRelation[], a: number, b: number): string {
-  const derived = deriveChainRelation(relations, a, b)
+export function relationClause(chain: ChainDescriptor, a: number, b: number): string {
+  const { elements } = chain
+  const derived = deriveIn(chain, a, b)
   if (derived === 'none') return `${elements[a]} vs ${elements[b]}: the chain changes direction between them, so no certain relationship can be derived.`
   return `${elements[a]} vs ${elements[b]}: the chain gives ${elements[a]} ${derived} ${elements[b]}.`
 }
 
 /** A pair of chain positions in a random order, with the relation the chain certainly gives between them ('none' when it changes direction). */
-interface OrientedPair {
+export interface OrientedPair {
   a: number
   b: number
   derived: InequalityRelation | 'none'
 }
 
-function allPairs(chain: ChainDescriptor): OrientedPair[] {
+export function allPairs(chain: ChainDescriptor): OrientedPair[] {
   const out: OrientedPair[] = []
   const n = chain.elements.length
   for (let i = 0; i < n; i++)
     for (let j = i + 1; j < n; j++) {
       const [a, b] = Math.random() < 0.5 ? [i, j] : [j, i]
-      out.push({ a, b, derived: deriveChainRelation(chain.relations, a, b) })
+      out.push({ a, b, derived: deriveIn(chain, a, b) })
     }
   return out
 }
 
-const randomOf = <T,>(items: readonly T[]): T => items[randomInt(0, items.length - 1)]
-const followingRelations = (d: InequalityRelation | 'none') => RELATION_SYMBOLS.filter((s) => conclusionFollows(d, s))
-const nonFollowingRelations = (d: InequalityRelation | 'none') => RELATION_SYMBOLS.filter((s) => !conclusionFollows(d, s))
+export const randomOf = <T,>(items: readonly T[]): T => items[randomInt(0, items.length - 1)]
+export const followingRelations = (d: InequalityRelation | 'none') => RELATION_SYMBOLS.filter((s) => conclusionFollows(d, s))
+export const nonFollowingRelations = (d: InequalityRelation | 'none') => RELATION_SYMBOLS.filter((s) => !conclusionFollows(d, s))
 
 /** A pair that satisfies `want`; in a broken statement, mostly one that spans two different clauses so the conclusion really uses a shared link. */
-function pickPair(chain: ChainDescriptor, pairs: OrientedPair[], want: (p: OrientedPair) => boolean): OrientedPair | null {
+export function pickPair(chain: ChainDescriptor, pairs: OrientedPair[], want: (p: OrientedPair) => boolean): OrientedPair | null {
   const ok = pairs.filter(want)
   if (!ok.length) return null
-  const { blocks } = chain
-  if (blocks && Math.random() < 0.7) {
-    const inBlock = (i: number, bl: { start: number; end: number }) => i >= bl.start && i < bl.end
-    const across = ok.filter((p) => !blocks.some((bl) => inBlock(p.a, bl) && inBlock(p.b, bl)))
+  const sets = chain.members ?? chain.blocks?.map((bl) => Array.from({ length: bl.end - bl.start }, (_, i) => bl.start + i))
+  if (sets && Math.random() < 0.7) {
+    const across = ok.filter((p) => !sets.some((set) => set.includes(p.a) && set.includes(p.b)))
     if (across.length) return randomOf(across)
   }
   return randomOf(ok)
@@ -759,7 +840,7 @@ function pickPair(chain: ChainDescriptor, pairs: OrientedPair[], want: (p: Orien
  *   - "either": one pair, stated twice with relations that together cover every case the chain allows (> and = when it gives ≥,
  *     < and = when it gives ≤, or e.g. ≥ and < when it says nothing about the pair).
  */
-function conclusionsFor(target: (typeof ANSWER_OPTIONS)[number], chain: ChainDescriptor): [ConclusionSpec, ConclusionSpec] | null {
+export function conclusionsFor(target: (typeof ANSWER_OPTIONS)[number], chain: ChainDescriptor): [ConclusionSpec, ConclusionSpec] | null {
   const pairs = allPairs(chain)
   const known = (p: OrientedPair) => p.derived !== 'none'
   const any = () => true
@@ -797,37 +878,54 @@ function conclusionsFor(target: (typeof ANSWER_OPTIONS)[number], chain: ChainDes
   const [I, II] = result
   if (I.a === II.a && I.b === II.b && I.relation === II.relation) return null // the same conclusion twice
   // the finished pair must really give the wanted answer
-  return resolveStatementAnswer(chain.relations, I, II) === target ? [I, II] : null
+  return resolveStatementAnswer(chain, I, II) === target ? [I, II] : null
 }
 
-/** One line of the written explanation: what the chain gives for the pair, and whether the conclusion follows. */
-function verdictLine(name: string, elements: string[], relations: InequalityRelation[], c: ConclusionSpec): string {
-  const d = deriveChainRelation(relations, c.a, c.b)
-  const what = d === 'none' ? 'the symbols between them point both ways, so nothing certain can be said' : `the chain gives ${elements[c.a]} ${d} ${elements[c.b]}`
-  return `${name}. ${elements[c.a]} ${c.relation} ${elements[c.b]}: ${what} → ${conclusionFollows(d, c.relation) ? 'follows' : 'does not follow'}.`
+/** The chain between two elements of a fork written out with its symbols, e.g. "A > B ≥ C ≥ F". */
+export function pathText(chain: ChainDescriptor, a: number, b: number): string {
+  const edges = chain.edges as { a: number; b: number; rel: InequalityRelation }[]
+  const { nodes, rels } = forkPath(edges, a, b)
+  return nodes.map((n, i) => (i < rels.length ? `${chain.elements[n]} ${rels[i]} ` : chain.elements[n])).join('')
+}
+
+/** One line of the written explanation: what the chain gives for the pair, and whether the conclusion follows. `asked` is the conclusion as the question writes it, when that differs from the plain form. */
+export function verdictLine(name: string, chain: ChainDescriptor, c: ConclusionSpec, asked?: string): string {
+  const { elements } = chain
+  const d = deriveIn(chain, c.a, c.b)
+  const via = chain.edges ? `the statements join them through ${pathText(chain, c.a, c.b)}` : ''
+  const what =
+    d === 'none'
+      ? `${via ? via + ': ' : ''}the symbols between them point both ways, so nothing certain can be said`
+      : `${via ? via + ', so ' : ''}the chain gives ${elements[c.a]} ${d} ${elements[c.b]}`
+  return `${name}. ${asked ?? `${elements[c.a]} ${c.relation} ${elements[c.b]}`}: ${what} → ${conclusionFollows(d, c.relation) ? 'follows' : 'does not follow'}.`
 }
 
 function questionFor(chain: ChainDescriptor, I: ConclusionSpec, II: ConclusionSpec, uniqueSuffix: number): MCQQuestion {
-  const { elements, relations, statementsText } = chain
-  const answer = resolveStatementAnswer(relations, I, II)
+  const { elements, statementsText } = chain
+  const answer = resolveStatementAnswer(chain, I, II)
   const term =
-    `Statements:\n${statementsText}\n\n` +
-    `Conclusions:\nI. ${elements[I.a]} ${I.relation} ${elements[I.b]}` +
-    `\nII. ${elements[II.a]} ${II.relation} ${elements[II.b]}`
+    `Statements:
+${statementsText}
+
+` +
+    `Conclusions:
+I. ${elements[I.a]} ${I.relation} ${elements[I.b]}` +
+    `
+II. ${elements[II.a]} ${II.relation} ${elements[II.b]}`
 
   return {
     id: `stmt-${uniqueSuffix}-${elements.join('')}`,
     term,
     correctMeaning: answer,
     options: [...ANSWER_OPTIONS],
-    hint: `${relationClause(elements, relations, I.a, I.b)} ${relationClause(elements, relations, II.a, II.b)}`,
-    explanation: `${verdictLine('I', elements, relations, I)}
-${verdictLine('II', elements, relations, II)}
+    hint: `${relationClause(chain, I.a, I.b)} ${relationClause(chain, II.a, II.b)}`,
+    explanation: `${verdictLine('I', chain, I)}
+${verdictLine('II', chain, II)}
 Answer: ${answer}.`,
     explain: {
       clauses: statementsText.split('; '),
       elements,
-      relations,
+      relations: chain.relations,
       shared: (chain.blocks ?? []).slice(1).map((b) => b.start),
       conclusions: [I, II].map((c) => ({ a: c.a, b: c.b, relation: c.relation })),
       answer,
@@ -835,10 +933,10 @@ Answer: ${answer}.`,
   }
 }
 
-type StatementTier = 'easy' | 'medium' | 'hard'
+export type StatementTier = 'easy' | 'medium' | 'hard'
 
 /** Chain length for a plain (non-broken) statement: 3-4 elements (easy) up to 8-10 (hard). */
-function simpleChainLengthFor(tier: StatementTier): number {
+export function simpleChainLengthFor(tier: StatementTier): number {
   if (tier === 'easy') return randomInt(3, 4)
   if (tier === 'medium') return randomInt(5, 7)
   return randomInt(8, 10)
@@ -849,19 +947,19 @@ function simpleChainLengthFor(tier: StatementTier): number {
  * simplest real exam form); medium is three clauses each mixing 3-4 elements; hard is four
  * clauses each with more than three elements.
  */
-function brokenBlockSizesFor(tier: StatementTier): number[] {
+export function brokenBlockSizesFor(tier: StatementTier): number[] {
   if (tier === 'easy') return [3, 3]
   if (tier === 'medium') return [randomInt(3, 4), randomInt(3, 4), randomInt(3, 4)]
   return [randomInt(4, 5), randomInt(4, 5), randomInt(4, 5), randomInt(4, 5)]
 }
 
-const STATEMENT_TIERS: StatementTier[] = ['easy', 'medium', 'hard']
+export const STATEMENT_TIERS: StatementTier[] = ['easy', 'medium', 'hard']
 
 /**
  * The correct answer for each of `count` questions, shuffled so that every one of the five options is correct equally often
  * (the counts differ by at most one when `count` is not a multiple of five, the extra ones going to randomly chosen options).
  */
-function balancedAnswers(count: number): (typeof ANSWER_OPTIONS)[number][] {
+export function balancedAnswers(count: number): (typeof ANSWER_OPTIONS)[number][] {
   const out: (typeof ANSWER_OPTIONS)[number][] = []
   for (let i = 0; i < count - (count % ANSWER_OPTIONS.length); i++) out.push(ANSWER_OPTIONS[i % ANSWER_OPTIONS.length])
   out.push(...shuffle([...ANSWER_OPTIONS]).slice(0, count % ANSWER_OPTIONS.length))
