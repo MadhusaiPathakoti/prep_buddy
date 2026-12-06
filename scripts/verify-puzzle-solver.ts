@@ -1105,6 +1105,36 @@ for (const s of SAMPLES.filter((x) => !x.family)) {
   }
 }
 
+// visits on two dates of four months: "immediately before X, but both visited in two different months" keeps both halves,
+// "before Ankur and after Anku" keeps both relations, "was not the first person to visit" is a place in the order
+{
+  const sample = SAMPLES.find((x) => x.id === 'visits-months-dates')
+  const r = sample ? parsePuzzle(sample.text) : null
+  const e = r?.puzzle ? enumerate(r.puzzle, 50) : null
+  if (!r?.puzzle || r.unparsed.length || !e) fail(`visits in months: ${r?.errors.join('; ') || r?.unparsed.join(' | ')}`)
+  else if (e.sols.length !== 1) fail(`visits in months: expected one arrangement, got ${e.sols.length}`)
+  else {
+    const pz = r.puzzle
+    const order = pz.people.map((nm, i) => ({ nm, p: e.sols[0].pos[i] })).sort((a, b) => a.p - b.p).map((o) => o.nm).join(' ')
+    if (order !== 'Ankush Anku Manav Ashish Vaishali Ankur Sujay Swati') fail(`visits in months: wrong order ${order}`)
+  }
+}
+
+// meetings on two dates of four months with no list of people: "just before R, but both do not have meetings in the same month"
+// keeps the relation and makes the months differ
+{
+  const sample = SAMPLES.find((x) => x.id === 'meetings-months-dates')
+  const r = sample ? parsePuzzle(sample.text) : null
+  const e = r?.puzzle ? enumerate(r.puzzle, 50) : null
+  if (!r?.puzzle || r.unparsed.length || !e) fail(`meetings in months: ${r?.errors.join('; ') || r?.unparsed.join(' | ')}`)
+  else if (e.sols.length !== 1) fail(`meetings in months: expected one arrangement, got ${e.sols.length}`)
+  else {
+    const pz = r.puzzle
+    const order = pz.people.map((nm, i) => ({ nm, p: e.sols[0].pos[i] })).sort((a, b) => a.p - b.p).map((o) => o.nm).join(' ')
+    if (order !== 'J N M Q R S P L') fail(`meetings in months: wrong order ${order}`)
+  }
+}
+
 // mistakes in the input are reported, not guessed at
 for (const [label, text, needle] of [
   ['no people', 'Hello there. A lives above B.', 'list of people'],

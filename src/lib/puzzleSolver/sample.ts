@@ -518,6 +518,17 @@ sits second to the left of T. T is not an immediate neighbour of W. The CEO is a
 immediate neighbour of both the Clerk and the President.`,
   },
   {
+    id: 'visits-months-dates',
+    title: 'Visits on two dates in four months',
+    text: `Eight persons, namely Ankush, Vaishali, Manav, Swati, Sujay, Anku, Ashish, and Ankur, visited Mumbai on two different dates, i.e., the 14th and 15th, in four different months, namely May, September, October, and November, of the same year, but not necessarily in the same order.
+Vaishali visited Mumbai in a month having 31 days on an even-numbered date. Only two persons visited Mumbai between Vaishali and Swati. Ankur visited Mumbai immediately before Sujay, but both visited in two different months. Ashish visited Mumbai before Ankur and after Anku. Manav visited Mumbai immediately before Ashish. Anku was not the first person to visit Mumbai`,
+  },
+  {
+    id: 'meetings-months-dates',
+    title: 'Meetings on the 10th or 23rd of four months (no people list)',
+    text: `Eight persons have meetings either on the 10th or 23rd of different months, namely January, March, April and May. P has a meeting on the 10th of a month having 31 days. Three persons have meetings between P and M, who does not have a meeting in May. N has a meeting before L and after J. Q has a meeting just before R, but both do not have meetings in the same month. S has a meeting before P and after N`,
+  },
+  {
     id: 'sports-shared',
     title: 'Sports shared by ten persons (no seating)',
     text: `Ten persons L, M, N, O, P, Q, R, S, T and U play three different sports among Badminton, Hockey and Cricket.

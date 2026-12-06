@@ -484,6 +484,14 @@ function birthCells(sIn: string, lex: Lexicon): number[] | 'bad' | null {
     if (!cols.size) return 'bad'
     s = s.replace(parity[0], ' ')
   }
+  // "Anku was not the first person to visit Mumbai", "the last person to visit": the place in the order, not a month or a date
+  // (the word "first" has already become "#1")
+  if (!lex.birth?.slotMode && !lex.daySlots && !lex.floorSlots && !rows.size) {
+    const firstOne = s.match(/#1\b(?=\s+(?:person|one|man|woman|boy|girl|friend|student|member|candidate|to)\b|\s*$)/)
+    const lastOne = s.match(/\b(?:last|latest|final)\b(?=\s+(?:person|one|man|woman|boy|girl|friend|student|member|candidate|to)\b|\s*$)/)
+    if (firstOne) return [0]
+    if (lastOne) return [months.length * dates.length - 1]
+  }
   for (const m of s.matchAll(/#?(\d+)/g)) {
     const c = dates.indexOf(Number(m[1]))
     if (c < 0) return 'bad'
@@ -590,7 +598,8 @@ function interpretBirth(s: string, ments: Term[], lex: Lexicon): Atom[] | null {
     const diffWord = /\b(?:are|is)\s+different\b/.test(s)
     const row = /\bsame month\b/.test(s) || (mWord && !dWord && sameWord) ? 'eq' : /\bdifferent months?\b/.test(s) || (mWord && !dWord && diffWord) ? 'ne' : undefined
     const col = /\bsame (?:date|day)\b/.test(s) || (dWord && !mWord && sameWord) ? 'eq' : /\bdifferent (?:dates?|days?)\b/.test(s) || (dWord && !mWord && diffWord) ? 'ne' : undefined
-    if (row || col) {
+    // (a sentence that also says "immediately before" is a relation plus a month statement, read by the clause splitter)
+    if ((row || col) && !/\b(?:before|after|between|immediately|than|above|below)\b/.test(s)) {
       if (neg && row && col) return null
       return [{ t: 'grid', x: M(ids[0].slice(1)), y: M(ids[1].slice(1)), row, col, neg, ...onSlot(lex) }]
     }
@@ -1225,6 +1234,13 @@ function positionSet(sIn: string, lex: Lexicon): number[] | 'bad' | null {
     if (/\b(?:earliest|first)\b/.test(s)) {
       add(0)
       s = s.replace(/#1\b/g, ' ') // "first" already counted as position 1
+    } else {
+      // "Anku was not the first person to visit Mumbai": the word "first" has already become "#1" here
+      const firstOne = s.match(/#1\b(?=\s+(?:person|one|man|woman|boy|girl|friend|student|member|candidate|to)\b|\s*$)/)
+      if (firstOne) {
+        add(0)
+        s = s.replace(firstOne[0], ' ')
+      }
     }
   } else {
     if (/\b(?:leftmost|left end|left most)\b/.test(s)) add(0)
@@ -1464,11 +1480,13 @@ function parseClueTextOne(sentence: string, lex: Lexicon): Atom[] | null {
       const a2 = interpretClause(`${e0} and ${e1} face the same direction`, ments, lex)
       if (a1 && a2) return [...atoms, ...a1, ...a2]
     }
-    const monthTail = s.match(/^(.+?)\s+but\s+(?:in|on)\s+(different|the same)\s+months?$/)
+    const monthTail = s.match(/^(.+?)\s+but\s+(?:both\s+)?((?:[a-z]+\s+){0,5}?)(?:in|on)\s+(?:2\s+|two\s+)?(different|(?:the\s+)?same)\s+months?$/)
     if (monthTail && (monthTail[1].match(/@\d+/g) ?? []).length === 2 && !/\b(?:same|different)\b/.test(monthTail[1])) {
       const [e0, e1] = monthTail[1].match(/@\d+/g) as string[]
       const a1 = interpretClause(monthTail[1], ments, lex)
-      const a2 = interpretClause(monthTail[2] === 'different' ? `${e0} is not in the same month as ${e1}` : `${e0} is in the same month as ${e1}`, ments, lex)
+      // "but both do not have meetings in the same month" says the same thing as "… in different months"
+      const differ = (monthTail[3] === 'different') !== /\b(?:not|never)\b/.test(monthTail[2])
+      const a2 = interpretClause(differ ? `${e0} is not in the same month as ${e1}` : `${e0} is in the same month as ${e1}`, ments, lex)
       if (a1 && a2) return [...atoms, ...a1, ...a2]
     }
     // "Kiwi sits at one end immediate left of M": a position and a relation, both about the same person
@@ -1496,7 +1514,7 @@ function parseClueTextOne(sentence: string, lex: Lexicon): Atom[] | null {
       if (a1 && a2) return [...atoms, ...a1, ...a2]
     }
     // "A lives immediately below B and is from Delhi": the second half starts with a verb, so it is a second statement about A
-    const verbSplit = s.split(/\s+and\s+(?=(?:is|are|lives?|stays?|sits?|stands?|likes?|has|have|works?|comes?|belongs?|placed|kept|situated|located|immediately|below|above|somewhere|next|adjacent|between|not|in|on|at|to|(?:more|less|fewer) than|at (?:least|most)|(?:exactly|only) \d+|\d+\s+[a-z]+\s+(?:above|below|before|after)|#\d+\s+(?:left|right) of)\b)/)
+    const verbSplit = s.split(/\s+and\s+(?=(?:is|are|lives?|stays?|sits?|stands?|likes?|has|have|works?|comes?|belongs?|placed|kept|situated|located|immediately|below|above|before|after|somewhere|next|adjacent|between|not|in|on|at|to|(?:more|less|fewer) than|at (?:least|most)|(?:exactly|only) \d+|\d+\s+[a-z]+\s+(?:above|below|before|after)|#\d+\s+(?:left|right) of)\b)/)
     if (verbSplit.length === 2) {
       const subject = verbSplit[0].match(/@\d+/)?.[0]
       const a1 = interpretClause(verbSplit[0], ments, lex)
