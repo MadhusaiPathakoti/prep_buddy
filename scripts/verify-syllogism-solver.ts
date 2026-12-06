@@ -84,6 +84,11 @@ E. Both conclusions I and II follow`
   if (inline.statements.length !== 2 || inline.conclusions.length !== 2) fail('inline statements / conclusions were not split')
   const noHeading = parseQuestion('All pens are books.\nAll books are tables.\nI. All pens are tables.\nII. Some tables are pens.')
   if (noHeading.statements.length !== 2 || noHeading.conclusions.length !== 2) fail('question without headings was not split into statements / conclusions')
+  // "can never be" / "cannot be" are a definite "No ... is ..."; both conclusions of the red clothes question follow
+  const never = parseQuestion('Statements:\nAll Red-coloured clothes are Shirts.\nNo Red-coloured clothes are Jeans.\nConclusions:\nI. All Red-coloured clothes can never be Jeans.\nII. Some Red-coloured clothes are Shirts')
+  const nk = never.unparsed.length ? 'unparsed' : solve(never).conclusions.map((c) => c.kind).join(',')
+  if (never.conclusions.length !== 2 || never.conclusions[0].form !== 'E' || nk !== 'follows,follows') fail(`"can never be" question: ${nk}`)
+  for (const t of ['All pens cannot be books', "Every pen can't be a book", 'No pen can be a book']) if (parseQuestion(`All pens are tables.\nI. ${t}`).conclusions[0]?.form !== 'E') fail(`"${t}" was not read as No pen is a book`)
 }
 
 // "Which of the following conclusions definitely follows?" with five lettered options

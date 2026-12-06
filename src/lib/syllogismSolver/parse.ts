@@ -46,6 +46,7 @@ const IRREGULAR: [string, string][] = [
   ['men', 'man'], ['women', 'woman'], ['children', 'child'], ['people', 'person'], ['mice', 'mouse'], ['feet', 'foot'],
   ['teeth', 'tooth'], ['geese', 'goose'], ['oxen', 'ox'], ['lives', 'life'], ['wives', 'wife'], ['knives', 'knife'],
   ['leaves', 'leaf'], ['wolves', 'wolf'], ['shelves', 'shelf'], ['loaves', 'loaf'], ['halves', 'half'], ['thieves', 'thief'],
+  ['clothes', 'clothes'],
 ]
 const IRREG_PLURAL = new Map(IRREGULAR)
 const IRREG_SINGULAR = new Map(IRREGULAR.map(([p, s]) => [s, p]))
@@ -143,7 +144,11 @@ class TermRegistry {
 const ART = '(?:(?:a|an|the)\\s+)?'
 const OF = '(?:of\\s+(?:the\\s+)?)?'
 
-const RE_POSSIBLE = new RegExp(`^(some|all|every)\\s+${OF}(.+?)\\s+(?:can|could|may|might)\\s+(not\\s+)?(?:also\\s+)?be\\s+${ART}(.+)$`)
+// "All x can never be y", "Every x cannot be y", "No x can be y": a definite "No x is y"
+const RE_NEVER = new RegExp(
+  `^(?:(?:all|every|each|any)\\s+(?:the\\s+)?(.+?)\\s+(?:can\\s+never|could\\s+never|will\\s+never|cannot|can't|never)|no\\s+(?:the\\s+)?(.+?)\\s+(?:can|could|may|might))\\s+be\\s+${ART}(.+)$`,
+)
+const RE_POSSIBLE =new RegExp(`^(some|all|every)\\s+${OF}(.+?)\\s+(?:can|could|may|might)\\s+(not\\s+)?(?:also\\s+)?be\\s+${ART}(.+)$`)
 const RE_ONLY_FEW = new RegExp(`^only\\s+(?:a\\s+)?few\\s+${OF}(.+?)\\s+(?:are|is)\\s+(not\\s+)?${ART}(.+)$`)
 // "Only durable items are tables" (not "only a few", which is matched first)
 const RE_ONLY = new RegExp(`^only\\s+(?:the\\s+)?(.+?)\\s+(?:are|is)\\s+${ART}(.+)$`)
@@ -178,6 +183,7 @@ function shapeOf(sentence: string): Shape | null {
     .replace(/\s+/g, ' ')
     .trim()
   let m: RegExpMatchArray | null
+  if ((m = s.match(RE_NEVER))) return { form: 'E', x: m[1] ?? m[2], y: m[3], few: false, possibility: false }
   if ((m = s.match(RE_POSSIBLE))) {
     const [, q, x, not, y] = m
     const some = q === 'some'
