@@ -540,6 +540,12 @@ P attends the seminar neither in a month having 31 days nor in a month having 30
     text: `Seven persons, namely A, B, C, D, E, F and G, are sitting in a vertical row, all facing west, but not necessarily in the same order.Two persons sit between D and F. Either D or F sits at the extreme right end. Three persons sit between A and C. Only two persons sit between F and C. E sits third to the right of B. Only one person sits between B and C.`,
   },
   {
+    id: 'exam-days-colours',
+    title: 'Exam on seven days, colours (number after / before; neither of them)',
+    text: `Seven persons, namely Anjali, Amit, Manu, Sachin, Ashish, Vaishali and Rina, attend an exam on seven different days of the week, starting from Monday and ending on Sunday. Each person likes a different colour, viz. Red, Blue, Green, Pink, Orange, White and Black, but not necessarily in the same order.
+Anjali attends the exam before Wednesday. Ashish attends the exam after the person who likes Pink. Only one person attends the exam between Ashish and the person who likes Green. The number of persons attending the exam after Manu is the same as the number of persons attending the exam before Vaishali. Neither Manu nor Vaishali attends the exam on Monday or Sunday. Two persons attend the exam between Anjali and the person who likes Pink. Only one person attends the exam between Vaishali and the person who likes Red. Three persons attend the exam between Sachin and the person who likes Black. Rina attends the exam after the person who likes Black. The person who likes White attends the exam immediately after the person who likes Orange, but neither of them attends the exam on Tuesday. Neither Manu nor Anjali likes Red.`,
+  },
+  {
     id: 'sports-shared',
     title: 'Sports shared by ten persons (no seating)',
     text: `Ten persons L, M, N, O, P, Q, R, S, T and U play three different sports among Badminton, Hockey and Cricket.

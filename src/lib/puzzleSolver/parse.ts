@@ -827,7 +827,7 @@ function interpretClauseRaw(s: string, ments: Term[], lex: Lexicon): Atom[] | nu
   // "The number of persons to the left of x is the same as the number of persons to the right of y"
   // ("the number of floors above G is the same as the number of floors below the Fireman")
   const SIDE = '(left of|right of|above|below|before|after)'
-  m = s.match(new RegExp(`(?:number(?:\\s+of)?|as many) (?:[a-z]+\\s+){1,3}?${SIDE}\\s+${ENT}\\s+(?:(?:is|are)\\s+)?(not\\s+)?(?:the\\s+)?(?:same as|equal to)\\s+(?:(?:the\\s+)?number(?:\\s+of)?\\s+(?:[a-z]+\\s+){0,3}?)?${SIDE}\\s+${ENT}`))
+  m = s.match(new RegExp(`(?:number(?:\\s+of)?|as many) (?:[a-z]+\\s+){1,5}?${SIDE}\\s+${ENT}\\s+(?:(?:is|are)\\s+)?(not\\s+)?(?:the\\s+)?(?:same as|equal to)\\s+(?:(?:the\\s+)?number(?:\\s+of)?\\s+(?:[a-z]+\\s+){0,5}?)?${SIDE}\\s+${ENT}`))
   if (m) {
     if (lex.axis === 'circle') return null
     const low = (w: string) => w === 'left of' || w === 'below' || w === 'before'
@@ -1487,6 +1487,14 @@ function parseClueTextOne(sentence: string, lex: Lexicon): Atom[] | null {
       const [e0, e1] = sameDir[1].match(/@\d+/g) as string[]
       const a1 = interpretClause(sameDir[1], ments, lex)
       const a2 = interpretClause(`${e0} and ${e1} face the same direction`, ments, lex)
+      if (a1 && a2) return [...atoms, ...a1, ...a2]
+    }
+    // "White attends the exam immediately after Orange, but neither of them attends the exam on Tuesday": the relation, then the same position denied of both people it names
+    const neitherTail = s.match(/^(.+?)\s*,?\s+but\s+(?:neither|none) of them\s+(.+)$/)
+    if (neitherTail && (neitherTail[1].match(/@\d+/g) ?? []).length === 2) {
+      const [e0, e1] = neitherTail[1].match(/@\d+/g) as string[]
+      const a1 = interpretClause(neitherTail[1], ments, lex)
+      const a2 = interpretClause(`neither ${e0} nor ${e1} ${neitherTail[2]}`, ments, lex)
       if (a1 && a2) return [...atoms, ...a1, ...a2]
     }
     const monthTail = s.match(/^(.+?)\s+but\s+(?:both\s+)?((?:[a-z]+\s+){0,5}?)(?:in|on)\s+(?:2\s+|two\s+)?(different|(?:the\s+)?same)\s+months?$/)
