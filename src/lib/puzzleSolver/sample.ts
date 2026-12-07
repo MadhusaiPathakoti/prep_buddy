@@ -553,6 +553,12 @@ Anjali attends the exam before Wednesday. Ashish attends the exam after the pers
 Two persons sit between C and S. C and S face opposite directions. Y sits second to the right of S, who faces away from the centre. Only one person sits between Y and W. U sits third to the left of X. B sits immediately to the right of U. U and S face the same direction. X and U face the same direction. U and W are not immediate neighbours. The person immediately left of X and C face opposite directions to each other. J sits second to the right of A. C and A are not immediate neighbours. B and A face opposite directions. The immediate neighbours of A face the same direction.`,
   },
   {
+    id: 'states-colours-shared',
+    title: 'States and shared colours (likes the same colour only as)',
+    text: `Seven persons, namely A, B, C, D, E, F and G, are from seven different states of India, namely Punjab, Haryana, Bihar, Goa, Kerala, Karnataka and Odisha. Each person likes one of the three different colours: Red, Green and Yellow. At least two persons like the same colour.
+The person from Karnataka likes neither Green nor Yellow. F neither likes Green nor belongs to Haryana. The person from Odisha likes Yellow. D and F like the same colour. C likes Yellow. G belongs to neither Haryana nor Karnataka. The persons from Punjab and Karnataka do not like the same colour. D belongs to Goa and does not like Yellow. The person from Punjab does not like Yellow. A likes the same colour only as E. The person from Haryana likes Red. C belongs to neither Punjab nor Kerala. A does not belong to Kerala. C does not belong to Odisha.`,
+  },
+  {
     id: 'sports-shared',
     title: 'Sports shared by ten persons (no seating)',
     text: `Ten persons L, M, N, O, P, Q, R, S, T and U play three different sports among Badminton, Hockey and Cricket.

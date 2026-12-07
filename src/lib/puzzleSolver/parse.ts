@@ -906,6 +906,16 @@ function interpretClauseRaw(s: string, ments: Term[], lex: Lexicon): Atom[] | nu
     // "The persons sitting at the corners are facing opposite directions": the two ends of the row
     m = s.match(/^(?:the\s+)?(?:persons?|people)\s+(?:[a-z]+\s+){0,2}?(?:at|on)\s+(?:the\s+)?(?:corners?|ends?|extreme ends?)(?:\s+of\s+the\s+row)?\s+(?:are|is)\s+facing\s+(opposite|different|same)\s+directions?$/)
     if (m && lex.axis === 'row' && lex.n >= 2) return [{ t: 'sdir', x: { k: 'f', f: 0 }, y: { k: 'f', f: lex.n - 1 }, neg: m[1] === 'same' ? neg : true }]
+    // "A likes the same colour only as E": A and E share it, and nobody else has it
+    m = s.match(new RegExp(`^${ENT}\\s+(?:plays?|likes?|prefers?|chooses?|has|have|owns?)\\s+(?:the\\s+)?same\\s+[a-z]+\\s+only\\s+(?:as|with)\\s+${ENT}$`))
+    if (m && !neg) {
+      const x = M(m[1])
+      const y = M(m[2])
+      if (x.k !== 'p' || y.k !== 'p') return null
+      const out: Atom[] = [{ t: 'sdir', x, y }]
+      for (let i = 0; i < lex.n; i++) if (i !== x.i && i !== y.i) out.push({ t: 'sdir', x, y: { k: 'p', i }, neg: true })
+      return out
+    }
     // "T doesn't play same sport as O", "P plays the same sport as U", "O doesn't play same sport as S and M": the same value as each of those
     m = s.match(new RegExp(`^${ENT}\\s+(?:not\\s+)?(?:plays?|likes?|prefers?|chooses?|has|have)\\s+(?:the\\s+)?same\\s+[a-z]+\\s+as\\s+${ENT}((?:\\s+and\\s+${ENT})*)$`))
     if (m) {
@@ -1690,6 +1700,7 @@ function orderFromList(values: string[]): OrderInfo | null {
 
 /** statements that only restate the setup ("Each person was born in one month only.") — nothing to solve, so nothing to warn about */
 const isFiller = (s: string): boolean =>
+  /^at least two (?:persons?|people|friends)\s+(?:like|have|prefer|choose|play|own|drink|eat)\s+the same\s+[a-z]+\s*\.?$/i.test(s) || // "At least two persons like the same colour": three colours for seven people says it already
   /^each corner\b/i.test(s) || /^the base year\b/i.test(s) || /\bon which no (?:one|person|candidate|friend)\b/i.test(s) || /^only one (?:person|friend|candidate|student)\b[^.]*\b(?:given|each|one) day\b/i.test(s) || /^(?:they|all of them|each of them)\b[^.]*\b\d+(?:st|nd|rd|th)\b[^.]*\b(?:each|every) month\b/i.test(s) || /^the week (?:is )?(?:start|begin)/i.test(s) || /^(?:all of them|everyone|everybody|each of them|they all)\s+(?:are\s+)?fac(?:e|es|ing)\b/i.test(s) || /^(?:one|two|three|four|only|exactly|no|any)\b[^.]*\b(?:dates?|days?)\b[^.]*\b(?:vacant|empty|free|unoccupied)\b/i.test(s) || /^(?:each|every)\s+(?:day|date)\b[^.]*\bonly one\b/i.test(s) || /^the distance between\b/i.test(s) || /^the (?:persons?|people),? who (?:sit|sits|are sitting) at the (?:side|corner)s?\b/i.test(s) || /^(?![^.]*\bfacing\s+(?:opposite|different|same)\b)\w+\s+(?:people|persons)\s+(?:are\s+)?sitting\s+at\s+the\s+corners\b/i.test(s) || /^no seat is\b/i.test(s) || (/^(?:the\s+)?(?:people|persons)\s+(?:sitting|seated)\s+(?:at|on)\s+the\s+corners\b/i.test(s) && !/\bfacing\s+(?:opposite|different|same)\b/i.test(s)) ||
   /^some (?:of them |persons |people )?(?:are )?facing\b/i.test(s) || /^some clues\b/i.test(s) || /^\w+ (?:friends|persons|people|colleagues|students|members)\b[^.]*\bnamely\b[^.]*\b(?:together|lunch|dinner|party|hotel|restaurant)\b/i.test(s) || /^(?:\w+)\s+(?:persons?|people)\s+(?:are\s+)?facing\s+(?:north|south)\b[^.]*\b(?:remaining|rest|others?)\b[^.]*\bfacing\s+(?:north|south)/i.test(s) || /^each of them (?:likes?|has|have|owns?|plays?|drinks?|eats?|prefers?)\s+(?:one|a|an)\s+[a-z]+\s*\.?$/i.test(s) ||
   /^(?:not more than|at most|only) one (?:person|box|friend|student)\b[^.]*\bsame\b/i.test(s) || /^(?:each|every)\s+(?:person|one|of them|friend|student)\b[^.]*\b(?:only|exactly one)\b/i.test(s) || /^no\s+two\b/i.test(s) || /\bwith respect to\b[^.]*\bfacing\b/i.test(s) || /^\(?\s*left and right\b/i.test(s) || /^\(?\s*(?:the\s+)?(?:bottommost|lowermost|lowest|ground|topmost|position 1)\b[^.]*\b(?:numbered|is the bottom)\b/i.test(s)
