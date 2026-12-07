@@ -104,6 +104,9 @@ const isQuestion = (s: string): boolean => /\?\s*$/.test(s) || /^(?:who|which|wh
 
 // ─── header: people, axis, categories ────────────────────────────────────────
 
+/** "Some of them face the centre, while the remaining face away from it": a table where each person faces their own way */
+const MIXED_CIRCLE = /\b(?:some|remaining|rest|others?)\b[^.]*?\bfacing\b[^.]*?\b(?:cent(?:re|er)|inside)\b[^.]*?\b(?:some|remaining|rest|others?)\b[^.]*?\bfacing\b[^.]*?\b(?:away|outside)/i
+
 const NAME_LIST = /\b([A-Z][A-Za-z]*(?:\s*(?:,\s*and|,|\band\b|&)\s*[A-Z][A-Za-z]*){2,})\b/
 
 function parseNames(list: string): string[] {
@@ -854,6 +857,42 @@ function interpretClauseRaw(s: string, ments: Term[], lex: Lexicon): Atom[] | nu
 
   // people who face north or south: "B and I face the same direction", "L faces towards south"
   if (lex.dirCat !== undefined) {
+    // "The person immediately left of X and C face opposite directions to each other": whoever that person is, as an if-then for every possible person
+    m = s.match(new RegExp(`^(?:the\\s+)?(?:one|person)\\s+(?:(?:who|that)\\s+(?:sits|is|stands)\\s+)?(?:(?:sitting|seated)\\s+)?(immediately|#?\\d+)\\s+(?:(?:seats?|places?|positions?|persons?)\\s+)?(?:to\\s+the\\s+)?(left|right)\\s+of\\s+${ENT}\\s+and\\s+${ENT}\\s+(?:[a-z]+\\s+){0,3}?(?:faces?|facing)\\s+(?:towards?\\s+)?(?:the\\s+)?(same|opposite|different)\\s+(?:direction|way)s?(?:\\s+to\\s+each\\s+other)?$`))
+    if (m) {
+      const x = M(m[3])
+      const y = M(m[4])
+      if (x.k !== 'p' || !isVar(y)) return null
+      const k = m[1] === 'immediately' ? 1 : Number(m[1].replace('#', ''))
+      const d = m[2] === 'left' ? -k : k
+      const opp = (m[5] !== 'same') !== !!neg
+      const out: Atom[] = []
+      for (let i = 0; i < lex.n; i++) {
+        if (i === x.i) continue
+        const z: VarTerm = { k: 'p', i }
+        const there: Atom = { t: 'diff', x: z, y: x, d }
+        // the person there cannot be C herself: she would be compared with herself
+        if (y.k === 'p' && y.i === i) out.push({ ...there, neg: true })
+        else out.push({ t: 'logic', op: 'imp', a: there, b: { t: 'sdir', x: z, y, neg: opp ? true : undefined } })
+      }
+      return out
+    }
+    // "The immediate neighbours of A face the same direction": for every two people, if both sit next to A they face the same (opposite) way
+    m = s.match(new RegExp(`^(?:the\\s+)?(?:two\\s+)?(?:immediate(?:ly)?\\s+)?(?:neighbou?rs?|persons?\\s+sitting\\s+next\\s+to|persons?\\s+sitting\\s+adjacent\\s+to)\\s+(?:of\\s+)?${ENT}\\s+(?:are\\s+)?(?:[a-z]+\\s+){0,2}?(?:faces?|facing)\\s+(?:towards?\\s+)?(?:the\\s+)?(same|opposite|different)\\s+(?:direction|way)s?$`))
+    if (m && lex.axis === 'circle') {
+      const x = M(m[1])
+      if (x.k !== 'p') return null
+      const opp = (m[2] !== 'same') !== !!neg
+      const out: Atom[] = []
+      for (let i = 0; i < lex.n; i++)
+        for (let j = i + 1; j < lex.n; j++) {
+          if (i === x.i || j === x.i) continue
+          const z1: VarTerm = { k: 'p', i }
+          const z2: VarTerm = { k: 'p', i: j }
+          out.push({ t: 'logic', op: 'imp', a: { t: 'adj', x: z1, y: x }, b: { t: 'logic', op: 'imp', a: { t: 'adj', x: z2, y: x }, b: { t: 'sdir', x: z1, y: z2, neg: opp ? true : undefined } } })
+        }
+      return out
+    }
     m = s.match(new RegExp(`${ENT}\\s+and\\s+${ENT}\\s+(?:[a-z]+\\s+){0,3}?(?:faces?|facing)\\s+(?:towards?\\s+)?(?:the\\s+)?(same|opposite|different)\\s+(?:direction|way)`))
     if (m) {
       const x = M(m[1])
@@ -1873,7 +1912,7 @@ function parsePuzzleFixed(raw: string): ParseResult {
   if (circle && !square) {
     const out = /\bfacing\s+(?:the\s+)?(?:outside|outwards?|away)\b|\bfacing\s+away\b/i.test(text)
     const inn = /\bfacing\s+(?:the\s+)?(?:inside|inwards?|centre|center)\b|\bfacing\s+towards\b/i.test(text)
-    if ((out && inn) || /\b(?:some|few|half|four|three|two|one)\s+of\s+them\s+(?:are\s+)?facing\b/i.test(text)) {
+    if (!MIXED_CIRCLE.test(text) && ((out && inn) || /\b(?:some|few|half|four|three|two|one)\s+of\s+them\s+(?:are\s+)?facing\b/i.test(text))) {
       result.errors.push('A table where some people face the centre and others face outside is not supported yet — everyone must face the same way.')
       return result
     }
@@ -1902,7 +1941,7 @@ function parsePuzzleFixed(raw: string): ParseResult {
     return result
   }
   // a round / square table where some people face the centre and some face away: left and right follow each person's own facing
-  const mixedCircle = circle && !tworow && /\bsome\b[^.]*?\bfacing\b[^.]*?\b(?:cent(?:re|er)|inside)\b[^.]*?\bsome\b[^.]*?\bfacing\b[^.]*?\b(?:away|outside)/i.test(text)
+  const mixedCircle = circle && !tworow && MIXED_CIRCLE.test(text)
   let axisGuess: Axis = rowScore > floorScore || mixedLine ? 'row' : 'floor'
   const topDownText = /(?:topmost|top)\s+floor[^.]*?\bnumbered\s*(?:as\s*)?1\b/i.test(text) ||/numbered\s+(?:from|starting from|beginning from)\s+(?:the\s+)?top/i.test(text)
 

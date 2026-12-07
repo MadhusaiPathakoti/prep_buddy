@@ -962,6 +962,27 @@ for (const s of SAMPLES.filter((x) => !x.family)) {
   }
 }
 
+// a round table where each person faces the centre or away ("some face the centre, the remaining face away"): the seating is the same in every answer
+{
+  const sample = SAMPLES.find((x) => x.id === 'round-mixed-facing')
+  const r = sample ? parsePuzzle(sample.text) : null
+  const e = r?.puzzle ? enumerate(r.puzzle, 50) : null
+  if (!r?.puzzle || r.unparsed.length || r.errors.length || !e) fail('round table, mixed facing: not understood')
+  else {
+    const seating = (s: { pos: number[] }) => r.puzzle!.people.map((nm, i) => ({ nm, pos: s.pos[i] })).sort((a, b) => a.pos - b.pos).map((o) => o.nm).join('')
+    const seatings = new Set(e.sols.map(seating))
+    // anticlockwise from A: A Y X S B U C J W (the first of them faces away, A's neighbours Y and W face the same way)
+    const rot = [...seatings][0] ?? ''
+    const doubled = rot + rot
+    if (e.sols.length < 1 || seatings.size !== 1 || !doubled.includes('AYXSBUCJW')) fail(`round table, mixed facing: expected the one seating AYXSBUCJW, got ${[...seatings].join(' / ')} (${e.sols.length} answers)`)
+    const dir = r.puzzle.dirCat as number
+    const person = (nm: string) => r.puzzle!.people.indexOf(nm)
+    for (const s of e.sols) {
+      if (s.val[dir][person('S')] !== 1 || s.val[dir][person('C')] !== 0 || s.val[dir][person('Y')] !== s.val[dir][person('W')]) fail('round table, mixed facing: S faces away, C faces the centre, and A\'s neighbours Y and W face the same way')
+    }
+  }
+}
+
 // two rows told apart only by the way they face ("Q faces north"; six face north, the rest south): the answer figure
 {
   const sample = SAMPLES.find((x) => x.id === 'two-rows-north-south')

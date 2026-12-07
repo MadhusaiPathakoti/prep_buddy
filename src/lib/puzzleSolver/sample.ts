@@ -546,6 +546,13 @@ P attends the seminar neither in a month having 31 days nor in a month having 30
 Anjali attends the exam before Wednesday. Ashish attends the exam after the person who likes Pink. Only one person attends the exam between Ashish and the person who likes Green. The number of persons attending the exam after Manu is the same as the number of persons attending the exam before Vaishali. Neither Manu nor Vaishali attends the exam on Monday or Sunday. Two persons attend the exam between Anjali and the person who likes Pink. Only one person attends the exam between Vaishali and the person who likes Red. Three persons attend the exam between Sachin and the person who likes Black. Rina attends the exam after the person who likes Black. The person who likes White attends the exam immediately after the person who likes Orange, but neither of them attends the exam on Tuesday. Neither Manu nor Anjali likes Red.`,
   },
   {
+    id: 'round-mixed-facing',
+    title: 'Round table, some face the centre and some away (people not listed)',
+    multi: true,
+    text: `Nine persons are sitting around a circular table. Some of them are facing towards the centre, while the remaining persons are facing away from the centre.
+Two persons sit between C and S. C and S face opposite directions. Y sits second to the right of S, who faces away from the centre. Only one person sits between Y and W. U sits third to the left of X. B sits immediately to the right of U. U and S face the same direction. X and U face the same direction. U and W are not immediate neighbours. The person immediately left of X and C face opposite directions to each other. J sits second to the right of A. C and A are not immediate neighbours. B and A face opposite directions. The immediate neighbours of A face the same direction.`,
+  },
+  {
     id: 'sports-shared',
     title: 'Sports shared by ten persons (no seating)',
     text: `Ten persons L, M, N, O, P, Q, R, S, T and U play three different sports among Badminton, Hockey and Cricket.
