@@ -529,6 +529,17 @@ Vaishali visited Mumbai in a month having 31 days on an even-numbered date. Only
     text: `Eight persons have meetings either on the 10th or 23rd of different months, namely January, March, April and May. P has a meeting on the 10th of a month having 31 days. Three persons have meetings between P and M, who does not have a meeting in May. N has a meeting before L and after J. Q has a meeting just before R, but both do not have meetings in the same month. S has a meeting before P and after N`,
   },
   {
+    id: 'seminars-months',
+    title: 'Seminars in six months (neither 31 nor 30 days)',
+    text: `Six persons, namely P, Q, R, S, T and U, were attending seminars in different months, viz. January, February, May, September, November and December of the same year, but not necessarily in the same order.
+P attends the seminar neither in a month having 31 days nor in a month having 30 days. Only two persons attend the seminar between P and Q. No one attends the seminar between Q and T. T attends the seminar in a month having 31 days. Two persons attend the seminar between S and R, who attends the seminar in a month having 30 days.`,
+  },
+  {
+    id: 'vertical-row-glued',
+    title: 'Vertical row, no space after a full stop',
+    text: `Seven persons, namely A, B, C, D, E, F and G, are sitting in a vertical row, all facing west, but not necessarily in the same order.Two persons sit between D and F. Either D or F sits at the extreme right end. Three persons sit between A and C. Only two persons sit between F and C. E sits third to the right of B. Only one person sits between B and C.`,
+  },
+  {
     id: 'sports-shared',
     title: 'Sports shared by ten persons (no seating)',
     text: `Ten persons L, M, N, O, P, Q, R, S, T and U play three different sports among Badminton, Hockey and Cricket.

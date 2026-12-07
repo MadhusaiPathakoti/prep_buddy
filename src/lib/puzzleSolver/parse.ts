@@ -66,6 +66,7 @@ function normalizeText(raw: string): string {
     .replace(/\bviz\.?\s*,?\s*/gi, ' - ') // "Seven persons viz. A, B, C" / "different profession viz. Dentist, Farmer"
     .replace(/\bi\.\s*e\.\s*,?/gi, ' - ') // "different fruits i.e., Banana, Cherry …" introduces the list like a dash would
     .replace(/(\d)\s+(st|nd|rd|th)\b/gi, '$1$2') // "sits 4 th to the right" copied with a gap
+    .replace(/([a-z]{3,}[.?!])(?=[A-Z][a-z])/g, '$1 ') // "same order.Two persons sit between D and F" (no space after the full stop)
     .replace(/ /g, ' ')
 }
 
@@ -1025,8 +1026,11 @@ function interpretClauseRaw(s: string, ments: Term[], lex: Lexicon): Atom[] | nu
     const others = all.filter((t) => t.k !== 'f')
     const chain = others.every(isVar) && (others.length === 1 || /^(?:neither\s+|both\s+)?@\d+(?:\s+(?:and|nor)\s+@\d+)+\s/.test(s))
     if (named.length >= 1 && others.length >= 1 && chain) {
-      const fs = [...new Set(named.map((t) => t.f))].sort((a, b) => a - b)
-      const either = /\b(?:either|neither)\b/.test(s)
+      // "neither in January nor in a month having 30 days": the named months together with the months of that length
+      const byLength = lex.labels && /\b(?:28|29|30|31)\s+days\b/.test(s) ? positionSet(s, lex) : null
+      if (byLength === 'bad') return null
+      const fs = [...new Set([...named.map((t) => t.f), ...(byLength ?? [])])].sort((a, b) => a - b)
+      const either = /\b(?:either|neither)\b/.test(s) || byLength !== null
       return others.map((x) => (fs.length === 1 && !either ? { t: 'link', x, y: named[0], neg } : { t: 'set', x, fs, neg: neg || (/\bneither\b/.test(s) ? true : undefined) }) as Atom)
     }
     // "Virat buys Honda on Friday": the two are the same person, and that person is on that day
@@ -1149,6 +1153,11 @@ function positionSet(sIn: string, lex: Lexicon): number[] | 'bad' | null {
   if (lex.birth) return birthCells(sIn, lex)
   if (lex.daySlots) return daySlotCells(sIn, lex)
   if (lex.floorSlots) return floorSlotCells(sIn, lex)
+  // "neither in a month having 31 days nor in a month having 30 days": the positions of either part (the clue itself denies them)
+  if (/\bneither\b/.test(sIn) && /\bnor\b/.test(sIn)) {
+    const sets = sIn.replace(/\bneither\b/g, ' ').split(/\bnor\b/).map((part) => positionSet(part, lex))
+    if (sets.every((x) => x !== 'bad' && x !== null)) return [...new Set((sets as number[][]).flat())].sort((a, b) => a - b)
+  }
   const n = lex.n
   let s = sIn.replace(/@\d+/g, ' ') // the @k mention placeholders are not floor numbers
   const set = new Set<number>()

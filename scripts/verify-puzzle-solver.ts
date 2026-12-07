@@ -471,6 +471,15 @@ const GAPMONTH_CASES: [string, string][] = [
   ['A was born three persons before B.', 'A is exactly 3 places before B'],
 ]
 
+// "neither in a month having 31 days nor in a month having 30 days" on an ordered list of months (February is the only one left)
+const NEITHER_MONTH_HEADER = `Six persons, namely P, Q, R, S, T and U, were attending seminars in different months, viz. January, February, May, September, November and December of the same year, but not necessarily in the same order.
+`
+const NEITHER_MONTH_CASES: [string, string][] = [
+  ['P attends the seminar neither in a month having 31 days nor in a month having 30 days.', 'P is not in January, May, September, November or December'],
+  ['P attends the seminar neither in January nor in a month having 30 days.', 'P is not in January, September or November'],
+]
+runParserTable(NEITHER_MONTH_HEADER, NEITHER_MONTH_CASES)
+
 const FLOOR_EXTRA: [string, string][] = [
   ['A lives on a prime-numbered floor.', 'A is on floor 2, 3, 5 or 7'],
   ['A does not live on a prime-numbered floor.', 'A is not on floor 2, 3, 5 or 7'],
