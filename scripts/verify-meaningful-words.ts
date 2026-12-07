@@ -53,7 +53,7 @@ function readLetters(text: string): string[] | null {
 
 const LEVELS: WordFormDifficulty[] = ['easy', 'medium', 'hard', 'mixed']
 const TYPES: WordFormType[] = ['mixed', 'count', 'which']
-const kinds = { count: 0, which: 0 }
+const kinds = { count: 0, which: 0, pick: 0 }
 
 for (let r = 0; r < RUNS; r++) {
   const level = LEVELS[r % 4]
@@ -63,6 +63,7 @@ for (let r = 0; r < RUNS; r++) {
   for (const q of qs) {
     checked++
     kinds[q.kind]++
+    if (q.kind === 'pick') continue // the "letters of a word" questions are checked by scripts/verify-pick-letters.ts
     const tag = `[${level}/${type}] ${q.stem}`
     const letters = readLetters(q.stem)
     if (!letters) {
@@ -87,7 +88,7 @@ for (let r = 0; r < RUNS; r++) {
     }
 
     // the step-by-step groups
-    const ex = q.explain
+    const ex = q.explain as NonNullable<typeof q.explain>
     const all = [...new Set(permutations(letters))].sort()
     if (ex.total !== all.length) fail(`${tag}: ${ex.total} arrangements shown, ${all.length} exist`)
     const flat = ex.groups.flatMap((g) => g.arrangements).sort()
@@ -100,7 +101,7 @@ for (let r = 0; r < RUNS; r++) {
   }
 }
 
-console.log(`${ANAGRAM_FAMILIES.length} sets / ${allWords.size} words in the list; ${checked} questions checked over ${RUNS} rounds (${kinds.count} count, ${kinds.which} which-word).`)
+console.log(`${ANAGRAM_FAMILIES.length} sets / ${allWords.size} words in the list; ${checked} questions checked over ${RUNS} rounds (${kinds.count} count, ${kinds.which} which-word, ${kinds.pick} letters-of-a-word, checked separately).`)
 if (failures) {
   console.error(`${failures} failure(s)`)
   process.exit(1)

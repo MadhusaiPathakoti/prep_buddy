@@ -1,4 +1,7 @@
 import { ANAGRAM_FAMILIES } from '../data/anagramFamilies'
+import { FOUR_LETTER_WORDS } from '../data/fourLetterWords'
+import { PICK_SINGLE_WORDS } from '../data/pickSingleWords'
+import { PICK_SOURCES } from '../data/pickLetterSources'
 import type { MCQQuestion } from './generators'
 import { createRng, randomSeed, type Rng } from './mocks/rng'
 import type { WordFormExplain, WordFormGroup } from './wordFormExplain'
@@ -16,7 +19,7 @@ import type { WordFormExplain, WordFormGroup } from './wordFormExplain'
  */
 
 export type WordFormDifficulty = 'easy' | 'medium' | 'hard' | 'mixed'
-export type WordFormType = 'mixed' | 'count' | 'which'
+export type WordFormType = 'mixed' | 'count' | 'which' | 'pick'
 type Level = 'easy' | 'medium' | 'hard'
 
 export interface Family {
@@ -61,6 +64,152 @@ export function explainFor(letters: string[], target?: string): WordFormExplain 
   return { letters, total: groups.reduce((s, g) => s + g.arrangements.length, 0), groups, words, ...(target ? { target } : {}) }
 }
 
+// ---------- "letters of a word" questions ----------
+//
+//   "If it is possible to make a meaningful English word with the 2nd, 3rd, 5th and 8th letters of the word CATHOLIC, which of the following
+//    will be the fourth letter of that word? If no such word can be made choose X, and if more than one such word can be made choose Y."
+//
+// The letters at the chosen places are taken from the word, and then the game knows for certain which of the three answers applies:
+//   - MORE THAN ONE word: the letters are on a line of the anagram list, or two words of the four-letter list use exactly them (Y);
+//   - EXACTLY ONE word: the letters are those of a word on the short, cautious list in pickSingleWords.ts (the Nth letter of that word);
+//   - NO word: five or fewer letters that include no vowel (not even Y) and are all different, so no ordinary word can use them (X).
+// Any other choice of places is simply not used, since the game could not be sure what the right answer is.
+
+export type PickKind = 'many' | 'single' | 'none'
+
+export interface PickCase {
+  source: string
+  /** 0-based places, in increasing order */
+  places: number[]
+  /** the letters at those places, in the order of the word */
+  letters: string
+  kind: PickKind
+  /** every word the game knows for these letters */
+  words: string[]
+}
+
+const NO_WORD_EXCEPTIONS = new Set(['CHRTW']) // CRWTH, an old musical instrument, is a word with no vowel
+
+let wordClasses: Map<string, Set<string>> | null = null
+function classes(): Map<string, Set<string>> {
+  if (wordClasses) return wordClasses
+  const map = new Map<string, Set<string>>()
+  const add = (w: string) => {
+    const key = sortLetters(w)
+    const set = map.get(key) ?? map.set(key, new Set()).get(key)!
+    set.add(w)
+  }
+  FOUR_LETTER_WORDS.forEach(add)
+  FAMILIES.forEach((f) => f.words.forEach(add))
+  wordClasses = map
+  return map
+}
+
+const SINGLES = new Map(PICK_SINGLE_WORDS.map((w) => [sortLetters(w), w]))
+
+/** What the letters at these places of `source` make: one of the three answers, or null when the game cannot be sure. */
+export function classifyPick(source: string, places: number[]): PickCase | null {
+  const letters = places.map((p) => source[p]).join('')
+  const key = sortLetters(letters)
+  const known = classes().get(key)
+  const base = { source, places, letters }
+  if (known && known.size >= 2) return { ...base, kind: 'many', words: [...known].sort() }
+  const single = SINGLES.get(key)
+  if (single) return { ...base, kind: 'single', words: [single] }
+  if (letters.length >= 4 && letters.length <= 5 && !/[AEIOUY]/.test(letters) && new Set(letters).size === letters.length && !NO_WORD_EXCEPTIONS.has(key)) return { ...base, kind: 'none', words: [] }
+  return null
+}
+
+let pickCases: PickCase[] | null = null
+function allPickCases(): PickCase[] {
+  if (pickCases) return pickCases
+  const out: PickCase[] = []
+  for (const source of PICK_SOURCES) {
+    const n = source.length
+    for (let size = 3; size <= 5; size++) {
+      const places: number[] = []
+      const go = (from: number) => {
+        if (places.length === size) {
+          const c = classifyPick(source, places.slice())
+          if (c) out.push(c)
+          return
+        }
+        for (let p = from; p < n; p++) {
+          places.push(p)
+          go(p + 1)
+          places.pop()
+        }
+      }
+      go(0)
+    }
+  }
+  // the same word and the same places can only come up once
+  const seen = new Set<string>()
+  pickCases = out.filter((c) => {
+    const id = `${c.source}:${c.places.join(',')}`
+    if (seen.has(id)) return false
+    seen.add(id)
+    return true
+  })
+  return pickCases
+}
+
+const NUMBER_WORD = ['', 'first', 'second', 'third', 'fourth', 'fifth']
+const ordinal = (n: number) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'}`
+
+/** "2nd, 3rd, 5th and 8th" */
+export const placesText = (places: number[]) => listLetters(places.map((p) => ordinal(p + 1)))
+
+const PICK_LEVEL: Record<Level, (c: PickCase) => boolean> = {
+  easy: (c) => c.source.length <= 7 && c.letters.length <= 4,
+  medium: (c) => c.source.length >= 7 && c.source.length <= 8 && c.letters.length === 4,
+  hard: (c) => c.source.length >= 8 && c.letters.length >= 4,
+}
+
+function buildPick(rng: Rng, level: Level, used: Set<string>): Built | null {
+  const roll = rng.next()
+  const kind: PickKind = roll < 0.4 ? 'single' : roll < 0.75 ? 'many' : 'none'
+  const all = allPickCases()
+  let pool = all.filter((c) => c.kind === kind && PICK_LEVEL[level](c))
+  if (!pool.length) pool = all.filter((c) => c.kind === kind)
+  const c = rng.pick(pool)
+  const id = `${c.source}:${c.places.join(',')}`
+  if (used.has(`pick:${id}`)) return null
+
+  const k = c.letters.length
+  // the letter asked for: for a one-word answer it must not be X or Y, which are answer options themselves
+  const word = c.words[0]
+  const nth = kind === 'single' ? rng.pick([...Array(k).keys()].filter((i) => !'XY'.includes(word[i]))) + 1 : rng.int(1, k)
+  const letterList = listLetters(c.letters.split(''))
+  const names = listLetters(c.places.map((p) => `${ordinal(p + 1)} = ${c.source[p]}`))
+  const answerLetter = kind === 'single' ? word[nth - 1] : ''
+  // three letter options: the right one (when there is one) and others from the same letters, then the two special answers
+  const distinct = [...new Set(c.letters.split(''))].filter((l) => !'XY'.includes(l))
+  const others = rng.shuffle(distinct.filter((l) => l !== answerLetter))
+  const extra = rng.shuffle([...new Set(c.source.split(''))].filter((l) => !'XY'.includes(l) && !distinct.includes(l)))
+  const letters = [...(answerLetter ? [answerLetter] : []), ...others, ...extra].slice(0, 3).sort()
+  const options = [...letters, 'X', 'Y']
+  const answer = kind === 'single' ? options.indexOf(answerLetter) : kind === 'none' ? 3 : 4
+
+  const explanation =
+    `The ${placesText(c.places)} letters of ${c.source} are ${letterList} (${names}). ` +
+    (kind === 'many'
+      ? `They make more than one word — ${c.words.slice(0, 4).join(', ')} — so the answer is Y.`
+      : kind === 'none'
+        ? `None of them is a vowel, so these letters cannot make a word: the answer is X.`
+        : `${word} is the only word they make, and its ${NUMBER_WORD[nth]} letter is ${answerLetter}.`)
+  return {
+    kind: 'pick',
+    family: { key: id, words: c.words },
+    letters: c.letters.split(''),
+    stem: `If it is possible to make a meaningful English word with the ${placesText(c.places)} letters of the word “${c.source}”, which of the following will be the ${NUMBER_WORD[nth]} letter of that word? If no such word can be made choose X as the answer and if more than one such word can be made choose Y as the answer.`,
+    options,
+    answer,
+    hint: `Count the places in ${c.source} and write the ${k} letters down. Then try to arrange them into words: more than one word means Y, none means X, and exactly one word means you read off its ${NUMBER_WORD[nth]} letter.`,
+    explanation,
+  }
+}
+
 // ---------- questions ----------
 
 const LEVEL_POOL: Record<Level, (f: Family) => boolean> = {
@@ -72,7 +221,7 @@ const LEVEL_POOL: Record<Level, (f: Family) => boolean> = {
 const listLetters = (ls: string[]) => (ls.length === 1 ? ls[0] : `${ls.slice(0, -1).join(', ')} and ${ls[ls.length - 1]}`)
 
 interface Built {
-  kind: 'count' | 'which'
+  kind: 'count' | 'which' | 'pick'
   family: Family
   letters: string[]
   stem: string
@@ -80,7 +229,8 @@ interface Built {
   answer: number
   hint: string
   explanation: string
-  explain: WordFormExplain
+  /** the step-by-step arrangements (not for the "letters of a word" questions) */
+  explain?: WordFormExplain
 }
 
 /** how many letters differ between two words of the same length (as a multiset) */
@@ -96,6 +246,8 @@ function letterGap(a: string, b: string): number {
 }
 
 function build(rng: Rng, level: Level, type: WordFormType, used: Set<string>): Built | null {
+  if (type === 'pick') return buildPick(rng, level, used)
+  if (type === 'mixed' && rng.chance(0.25)) return buildPick(rng, level, used)
   const pool = FAMILIES.filter(LEVEL_POOL[level])
   const family = rng.pick(pool)
   const kind: 'count' | 'which' = type === 'mixed' ? (rng.chance(level === 'easy' ? 0.7 : 0.55) ? 'count' : 'which') : type
@@ -174,6 +326,6 @@ export function generateMeaningfulWordsQuestions(difficulty: WordFormDifficulty,
     hint: q.hint,
     explanation: q.explanation,
     noPronounce: true,
-    formExplain: q.explain,
+    ...(q.explain ? { formExplain: q.explain } : {}),
   }))
 }

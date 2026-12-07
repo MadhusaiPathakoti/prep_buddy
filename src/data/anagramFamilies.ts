@@ -54,6 +54,7 @@ export const ANAGRAM_FAMILIES: string[] = [
   'MEAL MALE LAME',
   'NAME MEAN AMEN MANE',
   'NOTE TONE',
+  'COAT TACO',
   'PART TRAP TARP RAPT',
   'PEST PETS STEP',
   'PIER RIPE',

@@ -1,6 +1,6 @@
 import ReasoningSetup from '../../components/ReasoningSetup'
 import TipsCard from '../../components/TipsCard'
-import { explainFor, generateMeaningfulWordsQuestions, type WordFormDifficulty, type WordFormType } from '../../lib/meaningfulWords'
+import { classifyPick, explainFor, generateMeaningfulWordsQuestions, placesText, type WordFormDifficulty, type WordFormType } from '../../lib/meaningfulWords'
 
 const LETTERS = ['E', 'R', 'A', 'N']
 
@@ -35,6 +35,26 @@ function WorkedExample() {
   )
 }
 
+/** The exam question about CATHOLIC, worked with the game's own word lists. */
+function PickExample() {
+  const places = [1, 2, 4, 7]
+  const c = classifyPick('CATHOLIC', places)
+  if (!c) return null
+  return (
+    <div className="mt-4 rounded-2xl bg-white/70 p-4 dark:bg-slate-900/40">
+      <p className="text-sm font-semibold text-amber-900 dark:text-amber-200">
+        Worked example — "…a meaningful word with the {placesText(places)} letters of CATHOLIC: which is its fourth letter? X if no word, Y if more than one."
+      </p>
+      <p className="mt-2 text-sm text-slate-700 dark:text-slate-300">
+        Count the places: <span className="font-mono">C₁ A₂ T₃ H₄ O₅ L₆ I₇ C₈</span> → 2nd = A, 3rd = T, 5th = O, 8th = C, so the letters are <b className="font-mono">A, T, O, C</b>.
+      </p>
+      <p className="mt-1 text-sm text-slate-700 dark:text-slate-300">
+        They make <b>{c.words.join(' and ')}</b> — more than one word, so the answer is <b>Y</b> (the fourth letter does not matter).
+      </p>
+    </div>
+  )
+}
+
 export default function MeaningfulWords() {
   return (
     <ReasoningSetup
@@ -45,12 +65,17 @@ export default function MeaningfulWords() {
       intro={
         <p>
           You are given a few letters and asked how many meaningful English words can be formed from them — or which of five words can be formed — with <em>every</em> letter used exactly once. A word counts if it is an ordinary dictionary
-          word; names, abbreviations and rare or old-fashioned words never do. The review tries every arrangement for you, one starting letter at a time, and lights up the meaningful words.
+          word; names, abbreviations and rare or old-fashioned words never do. The review tries every arrangement for you, one starting letter at a time, and lights up the meaningful words. A third kind picks letters from a longer word — “the 2nd, 3rd, 5th and 8th letters of CATHOLIC” — and asks for a letter of the word they make, with X if no word can be made and Y if more than one can.
         </p>
       }
       tips={
         <TipsCard
-          example={<WorkedExample />}
+          example={
+            <>
+              <WorkedExample />
+              <PickExample />
+            </>
+          }
           sections={[
             {
               heading: 'Do it in an order, so nothing is missed',
@@ -89,6 +114,26 @@ export default function MeaningfulWords() {
               ],
             },
             {
+              heading: '"Letters of a word" questions (X / Y)',
+              points: [
+                <>
+                  <b>Count the places carefully</b> and write the letters down: <span className="font-mono">C₁ A₂ T₃ H₄ O₅ L₆ I₇ C₈</span>. A letter that appears twice in the word is two different places.
+                </>,
+                <>
+                  Then try to arrange <b>all</b> of those letters into words. <b>More than one word → Y.</b> <b>No word → X.</b> Only <b>exactly one</b> word means you need the letter asked for — read the 1st, 2nd, 3rd… letter of <i>that</i> word.
+                </>,
+                <>
+                  <b>Quick X test:</b> letters with <b>no vowel</b> (A, E, I, O, U) cannot make a word. Check this first — it is the fastest way to X.
+                </>,
+                <>
+                  <b>Do not stop at the first word:</b> COAT hides TACO, SEAL hides SALE. If you find one word, spend a few seconds looking for a second before you pick the letter.
+                </>,
+                <>
+                  The option letters are all from the same set of letters, so a wrong answer looks tempting — only pick one after you have ruled out X and Y.
+                </>,
+              ],
+            },
+            {
               heading: '"Which word can be formed?" questions',
               points: [
                 <>
@@ -122,6 +167,7 @@ export default function MeaningfulWords() {
             { id: 'mixed', label: 'All types' },
             { id: 'count', label: 'How many words?' },
             { id: 'which', label: 'Which word can be formed?' },
+            { id: 'pick', label: 'Letters of a word (X / Y)' },
           ],
         },
       ]}
