@@ -24,6 +24,7 @@
     "verify:usersync": "tsx scripts/verify-user-sync.ts",
     "verify:vedic": "tsx scripts/verify-vedic.ts",
     "verify:surds": "tsx scripts/verify-surds.ts",
+    "verify:sudoku": "tsx scripts/verify-sudoku.ts",
     "verify:quadratic": "tsx scripts/verify-quadratic.ts",
     "verify:quadratic-bank": "tsx scripts/verify-quadratic-bank.ts",
     "verify:powers": "tsx scripts/verify-powers.ts",

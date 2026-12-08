@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { ALL_MATH_GAMES } from '../lib/mathGames'
 import { ENGLISH_GAMES } from './English'
 import { REASONING_GAMES } from './Reasoning'
+import { TIMEPASS_GAMES } from '../lib/timepass/games'
 
 const modules: { id: string; title: string; description: string; to: string; gameCount: number; icon: string; meta?: string }[] = [
   {
@@ -54,6 +55,14 @@ const modules: { id: string; title: string; description: string; to: string; gam
     gameCount: 0,
     meta: 'Computer · Banking',
     icon: '🌍',
+  },
+  {
+    id: 'timepass',
+    title: 'Timepass',
+    description: 'Not in the mood to study? Play Sudoku and other puzzle games that quietly sharpen your logic and number sense.',
+    to: '/timepass',
+    gameCount: TIMEPASS_GAMES.length,
+    icon: '🎮',
   },
   {
     id: 'mocks',
