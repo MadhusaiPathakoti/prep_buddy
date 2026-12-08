@@ -1,5 +1,6 @@
 import { getSolvedCount as sudokuSolved } from './sudokuStore'
 import { getSolvedCount as kakuroSolved } from './kakuroStore'
+import { getSolvedCount as kenkenSolved } from './kenkenStore'
 
 // The games listed on the Timepass hub. Add an entry here (and a route in App.tsx) to put a new game on the page.
 export interface TimepassGame {
@@ -32,5 +33,14 @@ export const TIMEPASS_GAMES: TimepassGame[] = [
     skill: 'Numbers · Sums',
     to: '/timepass/kakuro',
     solved: kakuroSolved,
+  },
+  {
+    id: 'kenken',
+    title: 'KenKen',
+    icon: '🧮',
+    description: 'Also known as Calcudoku: Sudoku with arithmetic. Fill the grid so each cage hits its target using + − × or ÷. 4×4 to 6×6.',
+    skill: 'Arithmetic · Logic',
+    to: '/timepass/kenken',
+    solved: kenkenSolved,
   },
 ]

@@ -26,6 +26,7 @@
     "verify:surds": "tsx scripts/verify-surds.ts",
     "verify:sudoku": "tsx scripts/verify-sudoku.ts",
     "verify:kakuro": "tsx scripts/verify-kakuro.ts",
+    "verify:kenken": "tsx scripts/verify-kenken.ts",
     "verify:quadratic": "tsx scripts/verify-quadratic.ts",
     "verify:quadratic-bank": "tsx scripts/verify-quadratic-bank.ts",
     "verify:powers": "tsx scripts/verify-powers.ts",

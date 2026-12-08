@@ -1,9 +1,9 @@
 // Local-only persistence for Kakuro: the game in progress, best times per size+level and a solved counter.
 // Keys deliberately do not match the patterns in lib/sync/collections.ts, so none of this is synced to the account.
 import { runsOf, type KakuroLevel, type KakuroSize } from './kakuro'
+import { createScoreStore } from './scoreStore'
 
 const GAME_KEY = 'prepbuddy:timepass-kakuro:game'
-const BEST_KEY = 'prepbuddy:timepass-kakuro:besttime'
 
 export interface SavedKakuro {
   size: KakuroSize
@@ -21,11 +21,6 @@ export interface SavedKakuro {
   mistakes: number
   hints: number
   done: boolean
-}
-
-interface BestData {
-  best: Record<string, number>
-  solved: number
 }
 
 function isIntArray(v: unknown, length: number, max: number): v is number[] {
@@ -93,40 +88,11 @@ export function clearGame() {
   }
 }
 
-const bestId = (size: KakuroSize, level: KakuroLevel) => `${size}-${level}`
+const scores = createScoreStore('kakuro')
 
-function loadBest(): BestData {
-  try {
-    const raw = localStorage.getItem(BEST_KEY)
-    if (!raw) return { best: {}, solved: 0 }
-    const d = JSON.parse(raw) as Partial<BestData>
-    const best: Record<string, number> = {}
-    for (const [k, v] of Object.entries(d.best ?? {})) if (typeof v === 'number' && v > 0) best[k] = v
-    return { best, solved: Number.isInteger(d.solved) && (d.solved as number) > 0 ? (d.solved as number) : 0 }
-  } catch {
-    return { best: {}, solved: 0 }
-  }
-}
+export const getBestTime = (size: KakuroSize, level: KakuroLevel): number | null => scores.getBest(size, level)
 
-export function getBestTime(size: KakuroSize, level: KakuroLevel): number | null {
-  return loadBest().best[bestId(size, level)] ?? null
-}
-
-export function getSolvedCount(): number {
-  return loadBest().solved
-}
+export const getSolvedCount = (): number => scores.getSolved()
 
 /** Records a finished puzzle. Returns true when it is a new best time for that size and level. */
-export function recordSolved(size: KakuroSize, level: KakuroLevel, seconds: number): boolean {
-  const data = loadBest()
-  const id = bestId(size, level)
-  const isBest = data.best[id] === undefined || seconds < data.best[id]
-  if (isBest) data.best[id] = seconds
-  data.solved += 1
-  try {
-    localStorage.setItem(BEST_KEY, JSON.stringify(data))
-  } catch {
-    // storage unavailable: skip persistence
-  }
-  return isBest
-}
+export const recordSolved = (size: KakuroSize, level: KakuroLevel, seconds: number): boolean => scores.record(size, level, seconds)
