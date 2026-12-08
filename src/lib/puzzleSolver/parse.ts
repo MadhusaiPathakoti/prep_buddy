@@ -893,6 +893,14 @@ function interpretClauseRaw(s: string, ments: Term[], lex: Lexicon): Atom[] | nu
         }
       return out
     }
+    // "F faces the opposite direction to B", "B faces the same direction as D"
+    m = s.match(new RegExp(`^${ENT}\\s+(?:[a-z]+\\s+){0,2}?(?:faces?|facing)\\s+(?:towards?\\s+)?(?:the\\s+)?(same|opposite|different)\\s+(?:direction|way)s?\\s+(?:to|as|of|than|from)\\s+${ENT}$`))
+    if (m) {
+      const x = M(m[1])
+      const y = M(m[3])
+      if (!isVar(x) || !isVar(y)) return null
+      return [{ t: 'sdir', x, y, neg: (m[2] !== 'same') !== !!neg ? true : undefined }]
+    }
     m = s.match(new RegExp(`${ENT}\\s+and\\s+${ENT}\\s+(?:[a-z]+\\s+){0,3}?(?:faces?|facing)\\s+(?:towards?\\s+)?(?:the\\s+)?(same|opposite|different)\\s+(?:direction|way)`))
     if (m) {
       const x = M(m[1])
@@ -1703,7 +1711,7 @@ const isFiller = (s: string): boolean =>
   /^at least two (?:persons?|people|friends)\s+(?:like|have|prefer|choose|play|own|drink|eat)\s+the same\s+[a-z]+\s*\.?$/i.test(s) || // "At least two persons like the same colour": three colours for seven people says it already
   /^each corner\b/i.test(s) || /^the base year\b/i.test(s) || /\bon which no (?:one|person|candidate|friend)\b/i.test(s) || /^only one (?:person|friend|candidate|student)\b[^.]*\b(?:given|each|one) day\b/i.test(s) || /^(?:they|all of them|each of them)\b[^.]*\b\d+(?:st|nd|rd|th)\b[^.]*\b(?:each|every) month\b/i.test(s) || /^the week (?:is )?(?:start|begin)/i.test(s) || /^(?:all of them|everyone|everybody|each of them|they all)\s+(?:are\s+)?fac(?:e|es|ing)\b/i.test(s) || /^(?:one|two|three|four|only|exactly|no|any)\b[^.]*\b(?:dates?|days?)\b[^.]*\b(?:vacant|empty|free|unoccupied)\b/i.test(s) || /^(?:each|every)\s+(?:day|date)\b[^.]*\bonly one\b/i.test(s) || /^the distance between\b/i.test(s) || /^the (?:persons?|people),? who (?:sit|sits|are sitting) at the (?:side|corner)s?\b/i.test(s) || /^(?![^.]*\bfacing\s+(?:opposite|different|same)\b)\w+\s+(?:people|persons)\s+(?:are\s+)?sitting\s+at\s+the\s+corners\b/i.test(s) || /^no seat is\b/i.test(s) || (/^(?:the\s+)?(?:people|persons)\s+(?:sitting|seated)\s+(?:at|on)\s+the\s+corners\b/i.test(s) && !/\bfacing\s+(?:opposite|different|same)\b/i.test(s)) ||
   /^some (?:of them |persons |people )?(?:are )?facing\b/i.test(s) || /^some clues\b/i.test(s) || /^\w+ (?:friends|persons|people|colleagues|students|members)\b[^.]*\bnamely\b[^.]*\b(?:together|lunch|dinner|party|hotel|restaurant)\b/i.test(s) || /^(?:\w+)\s+(?:persons?|people)\s+(?:are\s+)?facing\s+(?:north|south)\b[^.]*\b(?:remaining|rest|others?)\b[^.]*\bfacing\s+(?:north|south)/i.test(s) || /^each of them (?:likes?|has|have|owns?|plays?|drinks?|eats?|prefers?)\s+(?:one|a|an)\s+[a-z]+\s*\.?$/i.test(s) ||
-  /^(?:not more than|at most|only) one (?:person|box|friend|student)\b[^.]*\bsame\b/i.test(s) || /^(?:each|every)\s+(?:person|one|of them|friend|student)\b[^.]*\b(?:only|exactly one)\b/i.test(s) || /^no\s+two\b/i.test(s) || /\bwith respect to\b[^.]*\bfacing\b/i.test(s) || /^\(?\s*left and right\b/i.test(s) || /^\(?\s*(?:the\s+)?(?:bottommost|lowermost|lowest|ground|topmost|position 1)\b[^.]*\b(?:numbered|is the bottom)\b/i.test(s)
+  /^(?:not more than|at most|only) one (?:person|box|friend|student)\b[^.]*\bsame\b/i.test(s) || /^(?:each|every)\s+(?:person|one|of them|friend|student)\b[^.]*\b(?:only|exactly one)\b/i.test(s) || /^no\s+two\b/i.test(s) || /^(?:all\s+)?(?:the\s+)?information\b[^.]*\bnot\s+necessarily\s+in\s+the\s+same\s+order\.?$/i.test(s) || /\bwith respect to\b[^.]*\bfacing\b/i.test(s) || /^\(?\s*left and right\b/i.test(s) || /^\(?\s*(?:the\s+)?(?:bottommost|lowermost|lowest|ground|topmost|position 1)\b[^.]*\b(?:numbered|is the bottom)\b/i.test(s)
 
 /** sentences that only describe how the building is laid out ("Flat A is to the west of Flat B", "All the flats are of same size") */
 const isGridFiller = (s: string): boolean =>
@@ -2210,7 +2218,7 @@ function parsePuzzleFixed(raw: string): ParseResult {
         const t = text.toLowerCase().replace(/[.,]+$/, '').trim()
         return cat.aliases ? cat.aliases.findIndex((al) => al.some((x) => t.includes(x))) : cat.values.findIndex((v) => t.includes(v.toLowerCase()))
       }
-      const fc = s.match(/^(not more than|no more than|at most|at least|not less than|exactly|only)\s+(\w+)\s+(?:persons?|people)\s+(?:are\s+)?(?:facing|likes?|prefers?|chooses?|plays?|has|have)\s+(.+)$/i)
+      const fc = s.match(/^(not more than|no more than|at most|at least|not less than|exactly|only)\s+(\w+)\s+(?:persons?|people)\s+(?:are\s+)?(?:facing|faces?|likes?|prefers?|chooses?|plays?|has|have)\s+(.+)$/i)
       if (fc) {
         const k = NUM[fc[2].toLowerCase()] ?? Number(fc[2])
         const idxDir = valueIn(fc[3])

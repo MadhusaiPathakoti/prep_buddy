@@ -559,6 +559,12 @@ Two persons sit between C and S. C and S face opposite directions. Y sits second
 The person from Karnataka likes neither Green nor Yellow. F neither likes Green nor belongs to Haryana. The person from Odisha likes Yellow. D and F like the same colour. C likes Yellow. G belongs to neither Haryana nor Karnataka. The persons from Punjab and Karnataka do not like the same colour. D belongs to Goa and does not like Yellow. The person from Punjab does not like Yellow. A likes the same colour only as E. The person from Haryana likes Red. C belongs to neither Punjab nor Kerala. A does not belong to Kerala. C does not belong to Odisha.`,
   },
   {
+    id: 'triangle-facing',
+    title: 'Triangular table (corners and sides, facing either way)',
+    text: `There are six persons, i.e. A, B, C, D, E and F, sitting around a triangular table. Three persons are sitting at the corners of the table, while the other three are sitting at the middle of its sides. Some of them are facing towards the centre of the table, while the rest are facing outside. All the information is not necessarily in the same order.
+E sits third to the right of A. E does not sit at the middle of a side of the table. A sits second to the left of D, who faces the opposite direction to A. C is an immediate neighbour of A but not an immediate neighbour of D. B sits immediately to the right of C but not immediately to the right of E. F faces the opposite direction to B. B and D face the same direction. Not more than three persons face towards the centre of the table.`,
+  },
+  {
     id: 'sports-shared',
     title: 'Sports shared by ten persons (no seating)',
     text: `Ten persons L, M, N, O, P, Q, R, S, T and U play three different sports among Badminton, Hockey and Cricket.

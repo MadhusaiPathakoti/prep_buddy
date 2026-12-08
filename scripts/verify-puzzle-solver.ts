@@ -1165,6 +1165,23 @@ for (const s of SAMPLES.filter((x) => !x.family)) {
   }
 }
 
+// triangular table, people facing either way: "who faces the opposite direction to A", "F faces the opposite direction to B",
+// "Not more than three persons face towards the centre", and the "information is not necessarily in the same order" line
+{
+  const sample = SAMPLES.find((x) => x.id === 'triangle-facing')
+  const r = sample ? parsePuzzle(sample.text) : null
+  const e = r?.puzzle ? enumerate(r.puzzle, 50) : null
+  if (!r?.puzzle || r.unparsed.length || !e) fail(`triangle facing: ${r?.errors.join('; ') || r?.unparsed.join(' | ')}`)
+  else if (e.sols.length !== 1) fail(`triangle facing: expected one arrangement, got ${e.sols.length}`)
+  else {
+    const pz = r.puzzle
+    const seats = pz.people.map((nm, i) => ({ nm, p: e.sols[0].pos[i], d: e.sols[0].val[0][i] })).sort((a, b) => a.p - b.p)
+    const seating = seats.map((o) => o.nm).join('')
+    const faces = seats.map((o) => (o.d === 0 ? 'c' : 'o')).join('')
+    if (seating !== 'CAFDEB' || faces !== 'ooococ') fail(`triangle facing: wrong answer ${seating} ${faces}`)
+  }
+}
+
 // mistakes in the input are reported, not guessed at
 for (const [label, text, needle] of [
   ['no people', 'Hello there. A lives above B.', 'list of people'],
