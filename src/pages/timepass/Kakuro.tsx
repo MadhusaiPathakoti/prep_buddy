@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
+import HowToPlay from '../../components/timepass/HowToPlay'
+import KakuroDemo from '../../components/timepass/demos/KakuroDemo'
 import { KAKURO_LEVELS, KAKURO_LEVEL_LABEL, KAKURO_SIZES, combos, generateKakuro, runsOf, type KakuroLevel, type KakuroRun, type KakuroSize } from '../../lib/timepass/kakuro'
 import { clearGame, getBestTime, loadGame, recordSolved, saveGame, type SavedKakuro } from '../../lib/timepass/kakuroStore'
 
@@ -74,6 +76,11 @@ export default function Kakuro() {
       </Link>
       <h1 className="mb-1 mt-2 text-3xl font-extrabold text-slate-900 dark:text-slate-100">Kakuro</h1>
       <p className="mb-4 text-slate-500 dark:text-slate-400">A crossword of sums. Every puzzle has exactly one solution you can reach by logic alone.</p>
+
+      <div className="mb-6">
+        <h2 className="mb-2 font-bold text-slate-900 dark:text-slate-100">Watch a sample play</h2>
+        <KakuroDemo />
+      </div>
 
       <div className="mb-6 rounded-3xl bg-white p-5 text-sm text-slate-600 shadow-sm ring-1 ring-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:ring-slate-700">
         <h2 className="mb-2 font-bold text-slate-900 dark:text-slate-100">How to play</h2>
@@ -350,8 +357,13 @@ function Board({ initial, onExit }: { initial: SavedKakuro; onExit: () => void }
         <button onClick={onExit} className="text-sm text-slate-400 hover:text-slate-600 dark:text-slate-500">
           ← Kakuro menu
         </button>
-        <span className="text-sm font-semibold text-slate-500 dark:text-slate-400">
-          {n}×{n} · {KAKURO_LEVEL_LABEL[initial.level]}
+        <span className="flex items-center gap-3">
+          <HowToPlay title="How to play Kakuro" onOpenChange={setPaused}>
+            <KakuroDemo />
+          </HowToPlay>
+          <span className="text-sm font-semibold text-slate-500 dark:text-slate-400">
+            {n}×{n} · {KAKURO_LEVEL_LABEL[initial.level]}
+          </span>
         </span>
       </div>
 

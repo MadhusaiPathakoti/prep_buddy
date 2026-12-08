@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
+import HowToPlay from '../../components/timepass/HowToPlay'
+import KnightsDemo from '../../components/timepass/demos/KnightsDemo'
 import { KNIGHTS_LEVELS, KNIGHTS_LEVEL_LABEL, KNIGHTS_SIZES, generateKnights, reasoningTable, type KnightsLevel, type KnightsSize } from '../../lib/timepass/knights'
 import { getBestTime, recordSolved } from '../../lib/timepass/knightsStore'
 
@@ -32,6 +34,11 @@ export default function Knights() {
       </Link>
       <h1 className="mb-1 mt-2 text-3xl font-extrabold text-slate-900 dark:text-slate-100">Knights &amp; Knaves</h1>
       <p className="mb-4 text-slate-500 dark:text-slate-400">The classic truth-teller and liar puzzle. Every puzzle has exactly one answer you can reach by logic alone.</p>
+
+      <div className="mb-6">
+        <h2 className="mb-2 font-bold text-slate-900 dark:text-slate-100">Watch a sample play</h2>
+        <KnightsDemo />
+      </div>
 
       <div className="mb-6 rounded-3xl bg-white p-5 text-sm text-slate-600 shadow-sm ring-1 ring-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:ring-slate-700">
         <h2 className="mb-2 font-bold text-slate-900 dark:text-slate-100">How to play</h2>
@@ -94,14 +101,16 @@ function PuzzleView({ size, level, onNext, onExit }: { size: KnightsSize; level:
   const [message, setMessage] = useState<string | null>(null)
   const [status, setStatus] = useState<'playing' | 'solved' | 'gaveup'>('playing')
   const [newBest, setNewBest] = useState(false)
+  const [helpOpen, setHelpOpen] = useState(false)
 
+  // the clock stands still while the how-to-play dialog is open
   useEffect(() => {
-    if (status !== 'playing') return
+    if (status !== 'playing' || helpOpen) return
     const id = window.setInterval(() => {
       if (!document.hidden) setElapsed((e) => e + 1)
     }, 1000)
     return () => window.clearInterval(id)
-  }, [status])
+  }, [status, helpOpen])
 
   const playing = status === 'playing'
   const allChosen = answers.every((a) => a !== null)
@@ -150,8 +159,13 @@ function PuzzleView({ size, level, onNext, onExit }: { size: KnightsSize; level:
         <button onClick={onExit} className="text-sm text-slate-400 hover:text-slate-600 dark:text-slate-500">
           ← Knights &amp; Knaves menu
         </button>
-        <span className="text-sm font-semibold text-slate-500 dark:text-slate-400">
-          {size} people · {KNIGHTS_LEVEL_LABEL[level]}
+        <span className="flex items-center gap-3">
+          <HowToPlay title="How to play Knights &amp; Knaves" onOpenChange={setHelpOpen}>
+            <KnightsDemo />
+          </HowToPlay>
+          <span className="text-sm font-semibold text-slate-500 dark:text-slate-400">
+            {size} people · {KNIGHTS_LEVEL_LABEL[level]}
+          </span>
         </span>
       </div>
 

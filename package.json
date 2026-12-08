@@ -29,6 +29,7 @@
     "verify:kenken": "tsx scripts/verify-kenken.ts",
     "verify:mastermind": "tsx scripts/verify-mastermind.ts",
     "verify:knights": "tsx scripts/verify-knights.ts",
+    "verify:demos": "tsx scripts/verify-demos.ts",
     "verify:quadratic": "tsx scripts/verify-quadratic.ts",
     "verify:quadratic-bank": "tsx scripts/verify-quadratic-bank.ts",
     "verify:powers": "tsx scripts/verify-powers.ts",

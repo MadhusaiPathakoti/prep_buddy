@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
+import HowToPlay from '../../components/timepass/HowToPlay'
+import MastermindDemo from '../../components/timepass/demos/MastermindDemo'
 import { CONFIGS, MASTERMIND_LEVELS, MASTERMIND_LEVEL_LABEL, PEG_CLASSES, feedback, firstConflict, randomSecret, type Feedback, type MastermindLevel, type PastGuess } from '../../lib/timepass/mastermind'
 import { getBestGuesses, recordCracked } from '../../lib/timepass/mastermindStore'
 
@@ -27,12 +29,17 @@ export default function Mastermind() {
       <h1 className="mb-1 mt-2 text-3xl font-extrabold text-slate-900 dark:text-slate-100">Mastermind</h1>
       <p className="mb-4 text-slate-500 dark:text-slate-400">Crack the secret code. Every guess tells you how close you are, and careful deduction beats lucky guessing.</p>
 
+      <div className="mb-6">
+        <h2 className="mb-2 font-bold text-slate-900 dark:text-slate-100">Watch a sample play</h2>
+        <MastermindDemo />
+      </div>
+
       <div className="mb-6 rounded-3xl bg-white p-5 text-sm text-slate-600 shadow-sm ring-1 ring-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:ring-slate-700">
         <h2 className="mb-2 font-bold text-slate-900 dark:text-slate-100">How to play</h2>
         <ul className="list-disc space-y-1 pl-5">
           <li>The computer hides a code of numbered pegs. Fill a row with your guess and submit it.</li>
           <li className="flex flex-wrap items-center gap-x-1">
-            <span className="inline-block h-3 w-3 rounded-full bg-slate-900 ring-1 ring-slate-400 dark:bg-slate-100" aria-hidden="true" /> <b>black</b> = right number in the right place.
+            <span className="inline-block h-3 w-3 rounded-full bg-slate-900 ring-1 ring-slate-400 dark:bg-black dark:ring-slate-300" aria-hidden="true" /> <b>black</b> = right number in the right place.
           </li>
           <li className="flex flex-wrap items-center gap-x-1">
             <span className="inline-block h-3 w-3 rounded-full bg-white ring-1 ring-slate-400" aria-hidden="true" /> <b>white</b> = a right number, but in the wrong place. The pegs are not in any particular order.
@@ -93,7 +100,7 @@ function Score({ fb, length }: { fb: Feedback | null; length: number }) {
       {dots.map((d, i) => (
         <span
           key={i}
-          className={`h-2.5 w-2.5 rounded-full ${d === 'black' ? 'bg-slate-900 ring-1 ring-slate-500 dark:bg-slate-100' : d === 'white' ? 'bg-white ring-1 ring-slate-400' : 'ring-1 ring-slate-300 dark:ring-slate-600'}`}
+          className={`h-2.5 w-2.5 rounded-full ${d === 'black' ? 'bg-slate-900 ring-1 ring-slate-500 dark:bg-black dark:ring-slate-300' : d === 'white' ? 'bg-white ring-1 ring-slate-400' : 'ring-1 ring-slate-300 dark:ring-slate-600'}`}
         />
       ))}
     </span>
@@ -109,6 +116,7 @@ function Game({ level, onExit }: { level: MastermindLevel; onExit: () => void })
   const [revealed, setRevealed] = useState<Record<number, number>>({})
   const [check, setCheck] = useState(false)
   const [newBest, setNewBest] = useState(false)
+  const [helpOpen, setHelpOpen] = useState(false)
 
   const full = slots.every((v) => v !== 0)
   const playing = status === 'playing'
@@ -172,14 +180,14 @@ function Game({ level, onExit }: { level: MastermindLevel; onExit: () => void })
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.ctrlKey || e.metaKey || e.altKey) return
+      if (helpOpen || e.ctrlKey || e.metaKey || e.altKey) return
       if (/^[1-9]$/.test(e.key) && Number(e.key) <= cfg.symbols) addPeg(Number(e.key))
       else if (e.key === 'Backspace') backspace()
       else if (e.key === 'Enter') submit()
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [cfg.symbols, addPeg, backspace, submit])
+  }, [cfg.symbols, addPeg, backspace, submit, helpOpen])
 
   const conflict = check && full && playing ? firstConflict(slots, guesses) : null
   const hintsUsed = Object.keys(revealed).length
@@ -190,7 +198,12 @@ function Game({ level, onExit }: { level: MastermindLevel; onExit: () => void })
         <button onClick={onExit} className="text-sm text-slate-400 hover:text-slate-600 dark:text-slate-500">
           ← Mastermind menu
         </button>
-        <span className="text-sm font-semibold text-slate-500 dark:text-slate-400">{MASTERMIND_LEVEL_LABEL[level]}</span>
+        <span className="flex items-center gap-3">
+          <HowToPlay title="How to play Mastermind" onOpenChange={setHelpOpen}>
+            <MastermindDemo />
+          </HowToPlay>
+          <span className="text-sm font-semibold text-slate-500 dark:text-slate-400">{MASTERMIND_LEVEL_LABEL[level]}</span>
+        </span>
       </div>
 
       <div className="mb-3 mt-3 flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">

@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
+import HowToPlay from '../../components/timepass/HowToPlay'
+import SudokuDemo from '../../components/timepass/demos/SudokuDemo'
 import { LEVELS, LEVEL_LABEL, SHAPES, SIZES, boxIndex, generatePuzzle, peersOf, type SudokuLevel, type SudokuSize } from '../../lib/timepass/sudoku'
 import { clearGame, getBestTime, loadGame, recordSolved, saveGame, type SavedSudoku } from '../../lib/timepass/sudokuStore'
 
@@ -85,6 +87,11 @@ export default function Sudoku() {
           <span className="font-semibold">Resume →</span>
         </button>
       )}
+
+      <div className="mb-6">
+        <h2 className="mb-2 font-bold text-slate-900 dark:text-slate-100">Watch a sample play</h2>
+        <SudokuDemo />
+      </div>
 
       <div className="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">
         <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-400 dark:text-slate-500">Board size</h2>
@@ -318,8 +325,13 @@ function Board({ initial, onExit }: { initial: SavedSudoku; onExit: () => void }
         <button onClick={onExit} className="text-sm text-slate-400 hover:text-slate-600 dark:text-slate-500">
           ← Sudoku menu
         </button>
-        <span className="text-sm font-semibold text-slate-500 dark:text-slate-400">
-          {n}×{n} · {LEVEL_LABEL[initial.level]}
+        <span className="flex items-center gap-3">
+          <HowToPlay title="How to play Sudoku" onOpenChange={setPaused}>
+            <SudokuDemo />
+          </HowToPlay>
+          <span className="text-sm font-semibold text-slate-500 dark:text-slate-400">
+            {n}×{n} · {LEVEL_LABEL[initial.level]}
+          </span>
         </span>
       </div>
 

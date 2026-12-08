@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
+import HowToPlay from '../../components/timepass/HowToPlay'
+import KenKenDemo from '../../components/timepass/demos/KenKenDemo'
 import { KENKEN_LEVELS, KENKEN_LEVEL_LABEL, KENKEN_SIZES, OP_SYMBOL, generateKenKen, type KenKenLevel, type KenKenSize } from '../../lib/timepass/kenken'
 import { clearGame, getBestTime, loadGame, recordSolved, saveGame, type SavedKenKen } from '../../lib/timepass/kenkenStore'
 
@@ -75,6 +77,11 @@ export default function KenKen() {
       </Link>
       <h1 className="mb-1 mt-2 text-3xl font-extrabold text-slate-900 dark:text-slate-100">KenKen</h1>
       <p className="mb-4 text-slate-500 dark:text-slate-400">Also called Calcudoku: Sudoku with arithmetic. Every puzzle has exactly one solution you can reach by logic alone.</p>
+
+      <div className="mb-6">
+        <h2 className="mb-2 font-bold text-slate-900 dark:text-slate-100">Watch a sample play</h2>
+        <KenKenDemo />
+      </div>
 
       <div className="mb-6 rounded-3xl bg-white p-5 text-sm text-slate-600 shadow-sm ring-1 ring-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:ring-slate-700">
         <h2 className="mb-2 font-bold text-slate-900 dark:text-slate-100">How to play</h2>
@@ -339,8 +346,13 @@ function Board({ initial, onExit }: { initial: SavedKenKen; onExit: () => void }
         <button onClick={onExit} className="text-sm text-slate-400 hover:text-slate-600 dark:text-slate-500">
           ← KenKen menu
         </button>
-        <span className="text-sm font-semibold text-slate-500 dark:text-slate-400">
-          {n}×{n} · {KENKEN_LEVEL_LABEL[initial.level]}
+        <span className="flex items-center gap-3">
+          <HowToPlay title="How to play KenKen" onOpenChange={setPaused}>
+            <KenKenDemo />
+          </HowToPlay>
+          <span className="text-sm font-semibold text-slate-500 dark:text-slate-400">
+            {n}×{n} · {KENKEN_LEVEL_LABEL[initial.level]}
+          </span>
         </span>
       </div>
 

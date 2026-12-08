@@ -140,3 +140,48 @@ input[type="number"] {
   .zone-pulse { animation: none; opacity: 0.55; }
   .gap-dash, .dot-ring { animation: none; }
 }
+
+/* ── Timepass how-to-play demos ── */
+@keyframes demo-pop {
+  0% { transform: scale(0.3); opacity: 0; }
+  60% { transform: scale(1.22); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+.demo-pop {
+  animation: demo-pop 0.45s ease-out both;
+}
+@keyframes demo-fade {
+  0% { opacity: 0; transform: translateY(6px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.demo-fade {
+  animation: demo-fade 0.4s ease-out both;
+}
+@keyframes demo-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7); }
+  70% { box-shadow: 0 0 0 7px rgba(245, 158, 11, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+}
+.demo-pulse {
+  animation: demo-pulse 1.2s ease-out infinite;
+}
+@keyframes demo-strike {
+  0% { transform: scaleX(0); }
+  100% { transform: scaleX(1); }
+}
+.demo-strike::after {
+  content: '';
+  position: absolute;
+  left: -2px;
+  right: -2px;
+  top: 50%;
+  height: 2px;
+  background: #f43f5e;
+  transform-origin: left;
+  animation: demo-strike 0.35s ease-out 0.25s both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .demo-pop, .demo-fade, .demo-pulse, .demo-strike::after {
+    animation: none !important;
+  }
+}
