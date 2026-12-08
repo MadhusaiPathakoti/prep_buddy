@@ -10,6 +10,7 @@ const NotFound = lazy(() => import('./pages/NotFound'))
 const Maths = lazy(() => import('./pages/Maths'))
 const Timepass = lazy(() => import('./pages/Timepass'))
 const Sudoku = lazy(() => import('./pages/timepass/Sudoku'))
+const Kakuro = lazy(() => import('./pages/timepass/Kakuro'))
 const MathsSection = lazy(() => import('./pages/MathsSection'))
 const StudyHome = lazy(() => import('./pages/study/StudyHome'))
 const StudyIndex = lazy(() => import('./pages/study/StudyIndex'))
@@ -284,6 +285,7 @@ export default function App() {
           </Route>
           <Route path="/timepass" element={<Timepass />} />
           <Route path="/timepass/sudoku" element={<Sudoku />} />
+          <Route path="/timepass/kakuro" element={<Kakuro />} />
           <Route path="/daily" element={<DailyHome />} />
           <Route path="/daily/:section" element={<DailyQuiz />} />
           <Route path="/mocks" element={<MocksHome />} />

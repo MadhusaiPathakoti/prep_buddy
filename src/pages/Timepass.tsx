@@ -1,9 +1,7 @@
 import { Link } from 'react-router-dom'
 import { TIMEPASS_GAMES } from '../lib/timepass/games'
-import { getSolvedCount } from '../lib/timepass/sudokuStore'
 
 export default function Timepass() {
-  const sudokuSolved = getSolvedCount()
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
       <Link to="/" className="text-sm text-slate-400 dark:text-slate-500 hover:text-slate-600">
@@ -30,8 +28,8 @@ export default function Timepass() {
             <h2 className="mt-4 text-xl font-bold text-slate-900 dark:text-slate-100">{g.title}</h2>
             <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{g.description}</p>
             <div className="mt-4 flex items-center justify-between text-sm">
-              {g.id === 'sudoku' && sudokuSolved > 0 ? (
-                <span className="font-medium text-emerald-600 dark:text-emerald-400">{sudokuSolved} solved</span>
+              {g.solved() > 0 ? (
+                <span className="font-medium text-emerald-600 dark:text-emerald-400">{g.solved()} solved</span>
               ) : (
                 <span className="font-medium text-slate-400 dark:text-slate-500">Not played yet</span>
               )}
