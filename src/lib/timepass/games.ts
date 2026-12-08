@@ -8,6 +8,9 @@ import { getSolvedCount as logicgridSolved } from './logicgridStore'
 import { getSolvedCount as lightsoutSolved } from './lightsoutStore'
 import { getSolvedCount as hanoiSolved } from './hanoiStore'
 import { getSolvedCount as slidingSolved } from './slidingStore'
+import { getSolvedCount as nonogramSolved } from './nonogramStore'
+import { getSolvedCount as memorymatrixSolved } from './memorymatrixStore'
+import { getSolvedCount as nbackSolved } from './nbackStore'
 
 // The games listed on the Timepass hub. Add an entry here (and a route in App.tsx) to put a new game on the page.
 export interface TimepassGame {
@@ -112,5 +115,32 @@ export const TIMEPASS_GAMES: TimepassGame[] = [
     skill: 'Planning · Spatial',
     to: '/timepass/sliding',
     solved: slidingSolved,
+  },
+  {
+    id: 'nonogram',
+    title: 'Nonograms',
+    icon: '🖼️',
+    description: 'Also called Picross. Use the run-length numbers beside each row and column to fill in a hidden picture. Every puzzle is solvable by logic alone.',
+    skill: 'Logic · Deduction',
+    to: '/timepass/nonogram',
+    solved: nonogramSolved,
+  },
+  {
+    id: 'memorymatrix',
+    title: 'Memory Matrix',
+    icon: '🧠',
+    description: 'A pattern of squares flashes and vanishes. Tap the ones you remember. Each round adds a square, and three lives keep it honest.',
+    skill: 'Visual memory · Focus',
+    to: '/timepass/memorymatrix',
+    solved: memorymatrixSolved,
+  },
+  {
+    id: 'nback',
+    title: 'N-back',
+    icon: '🎯',
+    description: 'Squares or letters appear one by one. Spot when the current one matches the one N steps ago. The classic working-memory workout.',
+    skill: 'Working memory · Attention',
+    to: '/timepass/nback',
+    solved: nbackSolved,
   },
 ]

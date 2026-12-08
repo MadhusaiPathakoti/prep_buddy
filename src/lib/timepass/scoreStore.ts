@@ -1,4 +1,4 @@
-// Best scores (lowest wins: seconds for the puzzle games, guesses for Mastermind) and a solved counter for a Timepass game, kept in localStorage under `prepbuddy:timepass-<game>:besttime`.
+// Best scores (lowest wins by default: seconds for the puzzle games, guesses for Mastermind; the memory games pass higherIsBetter) and a solved counter for a Timepass game, kept in localStorage under `prepbuddy:timepass-<game>:besttime`.
 // The key deliberately does not match the patterns in lib/sync/collections.ts, so none of this is synced to the account.
 
 interface BestData {
@@ -7,14 +7,15 @@ interface BestData {
 }
 
 export interface ScoreStore {
-  /** Best (lowest) score for a size+level, or null if that combination has not been solved yet. */
+  /** Best score (lowest, or highest for a higherIsBetter store) for a size+level, or null if that combination has not been solved yet. */
   getBest: (size: number, level: string) => number | null
   getSolved: () => number
-  /** Records a finished puzzle with its score (lower is better). Returns true when it is a new best for that size and level. */
+  /** Records a finished game with its score (lower is better unless the store is higherIsBetter). Returns true when it is a new best for that size and level. */
   record: (size: number, level: string, seconds: number) => boolean
 }
 
-export function createScoreStore(game: string): ScoreStore {
+export function createScoreStore(game: string, opts: { higherIsBetter?: boolean } = {}): ScoreStore {
+  const better = (a: number, b: number) => (opts.higherIsBetter ? a > b : a < b)
   const key = `prepbuddy:timepass-${game}:besttime`
   const id = (size: number, level: string) => `${size}-${level}`
 
@@ -37,7 +38,7 @@ export function createScoreStore(game: string): ScoreStore {
     record: (size, level, seconds) => {
       const data = load()
       const k = id(size, level)
-      const isBest = data.best[k] === undefined || seconds < data.best[k]
+      const isBest = data.best[k] === undefined || better(seconds, data.best[k])
       if (isBest) data.best[k] = seconds
       data.solved += 1
       try {

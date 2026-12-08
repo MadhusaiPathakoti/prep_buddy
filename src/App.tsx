@@ -19,6 +19,9 @@ const LogicGrid = lazy(() => import('./pages/timepass/LogicGrid'))
 const LightsOut = lazy(() => import('./pages/timepass/LightsOut'))
 const Hanoi = lazy(() => import('./pages/timepass/Hanoi'))
 const Sliding = lazy(() => import('./pages/timepass/Sliding'))
+const Nonogram = lazy(() => import('./pages/timepass/Nonogram'))
+const MemoryMatrix = lazy(() => import('./pages/timepass/MemoryMatrix'))
+const NBack = lazy(() => import('./pages/timepass/NBack'))
 const MathsSection = lazy(() => import('./pages/MathsSection'))
 const StudyHome = lazy(() => import('./pages/study/StudyHome'))
 const StudyIndex = lazy(() => import('./pages/study/StudyIndex'))
@@ -302,6 +305,9 @@ export default function App() {
           <Route path="/timepass/lightsout" element={<LightsOut />} />
           <Route path="/timepass/hanoi" element={<Hanoi />} />
           <Route path="/timepass/sliding" element={<Sliding />} />
+          <Route path="/timepass/nonogram" element={<Nonogram />} />
+          <Route path="/timepass/memorymatrix" element={<MemoryMatrix />} />
+          <Route path="/timepass/nback" element={<NBack />} />
           <Route path="/daily" element={<DailyHome />} />
           <Route path="/daily/:section" element={<DailyQuiz />} />
           <Route path="/mocks" element={<MocksHome />} />
