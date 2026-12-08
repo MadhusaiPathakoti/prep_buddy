@@ -3,6 +3,11 @@ import { getSolvedCount as kakuroSolved } from './kakuroStore'
 import { getSolvedCount as kenkenSolved } from './kenkenStore'
 import { getSolvedCount as mastermindSolved } from './mastermindStore'
 import { getSolvedCount as knightsSolved } from './knightsStore'
+import { getSolvedCount as minesweeperSolved } from './minesweeperStore'
+import { getSolvedCount as logicgridSolved } from './logicgridStore'
+import { getSolvedCount as lightsoutSolved } from './lightsoutStore'
+import { getSolvedCount as hanoiSolved } from './hanoiStore'
+import { getSolvedCount as slidingSolved } from './slidingStore'
 
 // The games listed on the Timepass hub. Add an entry here (and a route in App.tsx) to put a new game on the page.
 export interface TimepassGame {
@@ -62,5 +67,50 @@ export const TIMEPASS_GAMES: TimepassGame[] = [
     skill: 'Reasoning · Truth & lies',
     to: '/timepass/knights',
     solved: knightsSolved,
+  },
+  {
+    id: 'minesweeper',
+    title: 'Minesweeper',
+    icon: '💣',
+    description: 'Clear the field without touching a mine. Every board is solvable by pure logic, with no guessing, and a hint finds a certain move.',
+    skill: 'Logic · Probability',
+    to: '/timepass/minesweeper',
+    solved: minesweeperSolved,
+  },
+  {
+    id: 'logicgrid',
+    title: 'Logic Grid',
+    icon: '🕵️',
+    description: 'Who owns what? Match people with their pets, drinks and more using the clues. The grid-and-elimination puzzle from reasoning exams.',
+    skill: 'Reasoning · Elimination',
+    to: '/timepass/logicgrid',
+    solved: logicgridSolved,
+  },
+  {
+    id: 'lightsout',
+    title: 'Lights Out',
+    icon: '💡',
+    description: 'Pressing a light flips it and its neighbours. Switch them all off in as few presses as possible, with par shown for every puzzle.',
+    skill: 'Patterns · Planning',
+    to: '/timepass/lightsout',
+    solved: lightsoutSolved,
+  },
+  {
+    id: 'hanoi',
+    title: 'Tower of Hanoi',
+    icon: '🗼',
+    description: 'Move the stack to the last peg without ever putting a bigger disc on a smaller one. Discover why n discs need 2ⁿ − 1 moves.',
+    skill: 'Recursion · Patterns',
+    to: '/timepass/hanoi',
+    solved: hanoiSolved,
+  },
+  {
+    id: 'sliding',
+    title: 'Sliding Puzzle',
+    icon: '🔀',
+    description: 'Slide numbered tiles into order using the one empty space. The classic 8-puzzle and 15-puzzle, with the fewest moves shown on 3×3.',
+    skill: 'Planning · Spatial',
+    to: '/timepass/sliding',
+    solved: slidingSolved,
   },
 ]

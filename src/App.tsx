@@ -14,6 +14,11 @@ const Kakuro = lazy(() => import('./pages/timepass/Kakuro'))
 const KenKen = lazy(() => import('./pages/timepass/KenKen'))
 const Mastermind = lazy(() => import('./pages/timepass/Mastermind'))
 const Knights = lazy(() => import('./pages/timepass/Knights'))
+const Minesweeper = lazy(() => import('./pages/timepass/Minesweeper'))
+const LogicGrid = lazy(() => import('./pages/timepass/LogicGrid'))
+const LightsOut = lazy(() => import('./pages/timepass/LightsOut'))
+const Hanoi = lazy(() => import('./pages/timepass/Hanoi'))
+const Sliding = lazy(() => import('./pages/timepass/Sliding'))
 const MathsSection = lazy(() => import('./pages/MathsSection'))
 const StudyHome = lazy(() => import('./pages/study/StudyHome'))
 const StudyIndex = lazy(() => import('./pages/study/StudyIndex'))
@@ -292,6 +297,11 @@ export default function App() {
           <Route path="/timepass/kenken" element={<KenKen />} />
           <Route path="/timepass/mastermind" element={<Mastermind />} />
           <Route path="/timepass/knights" element={<Knights />} />
+          <Route path="/timepass/minesweeper" element={<Minesweeper />} />
+          <Route path="/timepass/logicgrid" element={<LogicGrid />} />
+          <Route path="/timepass/lightsout" element={<LightsOut />} />
+          <Route path="/timepass/hanoi" element={<Hanoi />} />
+          <Route path="/timepass/sliding" element={<Sliding />} />
           <Route path="/daily" element={<DailyHome />} />
           <Route path="/daily/:section" element={<DailyQuiz />} />
           <Route path="/mocks" element={<MocksHome />} />
