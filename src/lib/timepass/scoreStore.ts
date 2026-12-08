@@ -1,4 +1,4 @@
-// Best times and a solved counter for a Timepass game, kept in localStorage under `prepbuddy:timepass-<game>:besttime`.
+// Best scores (lowest wins: seconds for the puzzle games, guesses for Mastermind) and a solved counter for a Timepass game, kept in localStorage under `prepbuddy:timepass-<game>:besttime`.
 // The key deliberately does not match the patterns in lib/sync/collections.ts, so none of this is synced to the account.
 
 interface BestData {
@@ -7,10 +7,10 @@ interface BestData {
 }
 
 export interface ScoreStore {
-  /** Best time in seconds for a size+level, or null if that combination has not been solved yet. */
+  /** Best (lowest) score for a size+level, or null if that combination has not been solved yet. */
   getBest: (size: number, level: string) => number | null
   getSolved: () => number
-  /** Records a finished puzzle. Returns true when it is a new best time for that size and level. */
+  /** Records a finished puzzle with its score (lower is better). Returns true when it is a new best for that size and level. */
   record: (size: number, level: string, seconds: number) => boolean
 }
 

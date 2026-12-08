@@ -1,6 +1,8 @@
 import { getSolvedCount as sudokuSolved } from './sudokuStore'
 import { getSolvedCount as kakuroSolved } from './kakuroStore'
 import { getSolvedCount as kenkenSolved } from './kenkenStore'
+import { getSolvedCount as mastermindSolved } from './mastermindStore'
+import { getSolvedCount as knightsSolved } from './knightsStore'
 
 // The games listed on the Timepass hub. Add an entry here (and a route in App.tsx) to put a new game on the page.
 export interface TimepassGame {
@@ -42,5 +44,23 @@ export const TIMEPASS_GAMES: TimepassGame[] = [
     skill: 'Arithmetic · Logic',
     to: '/timepass/kenken',
     solved: kenkenSolved,
+  },
+  {
+    id: 'mastermind',
+    title: 'Mastermind',
+    icon: '🔐',
+    description: 'Crack the hidden code of numbered pegs. Black and white pegs tell you how close each guess was, so every row narrows the possibilities.',
+    skill: 'Deduction · Logic',
+    to: '/timepass/mastermind',
+    solved: mastermindSolved,
+  },
+  {
+    id: 'knights',
+    title: 'Knights & Knaves',
+    icon: '🛡️',
+    description: 'Knights always tell the truth, knaves always lie. Work out who is who from what they say, just like the truth-teller puzzles in reasoning exams.',
+    skill: 'Reasoning · Truth & lies',
+    to: '/timepass/knights',
+    solved: knightsSolved,
   },
 ]
