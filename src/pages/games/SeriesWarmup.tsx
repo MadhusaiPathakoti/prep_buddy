@@ -31,6 +31,9 @@ export default function SeriesWarmup() {
             (124 + 1+2+4 = 131, 131 + 1+3+1 = 136, 136 + 1+3+6 = 146). With a term missing, work forwards from the term before the gap.
           </p>
           <p>
+            <strong>Two terms back:</strong> 3, 8, 19, 46, 111: each term is 2 × the previous + the one before it (19 = 2 × 8 + 3, 46 = 2 × 19 + 8). Think of it when growth is a little over double each step and the first two terms look unrelated.
+          </p>
+          <p>
             <strong>Two series mixed:</strong> if the terms zig-zag, read the odd positions and the even positions separately.
           </p>
         </>
@@ -43,7 +46,7 @@ export default function SeriesWarmup() {
           options: [
             { id: 'easy', label: 'Easy', description: 'squares, cubes, primes, powers, n² ± n' },
             { id: 'medium', label: 'Medium', description: 'k³ ± k, running totals, factorials, ×m + c, add the digit sum' },
-            { id: 'hard', label: 'Hard', description: 'fourth powers, products of primes, interleaved series, add or subtract the digit sum' },
+            { id: 'hard', label: 'Hard', description: 'fourth powers, products of primes, interleaved series, add or subtract the digit sum, 2 × previous + the one before' },
             { id: 'mixed', label: 'Mixed', description: 'a blend of all three' },
           ],
         },

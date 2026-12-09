@@ -115,7 +115,7 @@ const doc: StudyDoc = {
       rows: [
         { name: 'Standard Fibonacci', formula: 'Tₙ = Tₙ₋₁ + Tₙ₋₂', note: '1, 1, 2, 3, 5, 8, 13 …' },
         { name: 'Scaled Fibonacci (constant added)', formula: 'Tₙ = Tₙ₋₁ + Tₙ₋₂ + k', note: 'k = 2: 2, 3, 7, 12, 21 …' },
-        { name: 'Weighted Fibonacci', formula: 'Tₙ = (Tₙ₋₁ × a) + (Tₙ₋₂ × b)', note: 'a = 2, b = 1: 1, 2, 5, 12, 29 …' },
+        { name: 'Weighted Fibonacci', formula: 'Tₙ = (Tₙ₋₁ × a) + (Tₙ₋₂ × b)', note: 'a = 2, b = 1: 1, 2, 5, 12, 29 …, or 3, 8, 19, 46, 111, 268 (19 = 2 × 8 + 3)' },
         { name: 'Tribonacci', formula: 'Tₙ = Tₙ₋₁ + Tₙ₋₂ + Tₙ₋₃', note: '1, 1, 2, 4, 7, 13, 24 …' },
       ],
     },
@@ -270,6 +270,8 @@ const doc: StudyDoc = {
   ],
   practice: [
     { label: 'Number series warm-up', to: '/maths/series-warmup' },
+    { label: 'Missing number series (MCQ)', to: '/maths/missing-number-series' },
+    { label: 'Wrong number series (MCQ)', to: '/maths/wrong-number-series' },
     { label: 'Quant Question Bank (filter by topic)', to: '/quant/bank' },
   ],
 }

@@ -220,9 +220,12 @@ interface SeriesDef {
   t: number[]
   rule: string
 }
-type Fam = (rng: Rng, d: MockDifficulty, N: number) => SeriesDef
+type Fam = (rng: Rng, d: SeriesLevel, N: number) => SeriesDef
 
 const op = (k: number): string => (k >= 0 ? `+ ${k}` : `− ${-k}`)
+
+/** The mock papers use medium / hard; the Maths games add an easier level below medium. */
+export type SeriesLevel = MockDifficulty | 'easy'
 
 function build(t0: number, N: number, step: (n: number, t: number) => number): number[] {
   const t = [t0]
@@ -345,6 +348,23 @@ const famFib: Fam = (rng, _d, N) => {
   for (let i = 2; i < N; i++) t.push(t[i - 1] + t[i - 2] + k)
   return { t, rule: `each term = sum of the previous two terms${k ? ` ${op(k)}` : ''}` }
 }
+/**
+ * Each term = a × the previous term + b × the term before that (+ k): 3, 8, 19, 46, 111, 268 (each = 2 × previous + the one before it:
+ * 19 = 2 × 8 + 3, 46 = 2 × 19 + 8, 111 = 2 × 46 + 19, 268 = 2 × 111 + 46). The first two terms look unrelated, so the rule only shows from the 3rd term on.
+ */
+const REC2_PAIRS: [number, number][] = [[2, 1], [2, 1], [2, 1], [3, 1], [1, 2], [3, 2], [1, 3]]
+const famRec2: Fam = (rng, d, N) => {
+  const [a, b] = rng.pick(d === 'hard' ? REC2_PAIRS : REC2_PAIRS.slice(0, 5))
+  const k = d === 'hard' ? rng.pick([0, 0, 0, 1, -1, 2]) : 0
+  const t = [rng.int(1, 5), rng.int(2, 9)]
+  for (let i = 2; i < N; i++) t.push(a * t[i - 1] + b * t[i - 2] + k)
+  const part = (m: number, what: string): string => (m === 1 ? what : `${m} × ${what}`)
+  const kk = k ? ` ${op(k)}` : ''
+  return {
+    t,
+    rule: `each term = ${part(a, 'the previous term')} + ${part(b, 'the term before that')}${kk}, e.g. ${t[2]} = ${a} × ${t[1]} + ${b} × ${t[0]}${kk}`,
+  }
+}
 const famFact: Fam = (rng, _d, N) => {
   const u = rng.int(1, 2)
   const k = rng.pick([1, 2, 3, -1])
@@ -357,11 +377,12 @@ const famGP: Fam = (rng, _d, N) => {
   return { t: Array.from({ length: N }, (_, n) => c * m ** n + k), rule: `the terms are ${c}×${m}⁰ ${op(k)}, ${c}×${m}¹ ${op(k)}, ${c}×${m}² ${op(k)}, …` }
 }
 
-const FAMS_MEDIUM: [Fam, number][] = [[famLin, 22], [famAP, 8], [famDiffAP, 18], [famDiffSq, 12], [famSquares, 14], [famAlt, 10], [famDiffPrime, 8], [famNN1, 5], [famCubes, 3]]
-const FAMS_HARD: [Fam, number][] = [[famLin, 10], [famDiffAP, 8], [famDiffSq, 8], [famDiffCube, 6], [famDiffPrime, 6], [famMulInc, 9], [famSquares, 6], [famCubes, 8], [famAlt, 9], [famInterleave, 9], [famLinSq, 7], [famLinN, 6], [famFib, 5], [famFact, 3], [famGP, 3], [famNN1, 3]]
+const FAMS_EASY: [Fam, number][] = [[famAP, 20], [famLin, 18], [famDiffAP, 18], [famSquares, 14], [famCubes, 8], [famGP, 8], [famNN1, 6], [famAlt, 8]]
+const FAMS_MEDIUM: [Fam, number][] = [[famLin, 20], [famAP, 8], [famDiffAP, 16], [famDiffSq, 12], [famSquares, 12], [famAlt, 10], [famDiffPrime, 8], [famNN1, 5], [famCubes, 3], [famRec2, 8]]
+const FAMS_HARD: [Fam, number][] = [[famLin, 10], [famDiffAP, 8], [famDiffSq, 8], [famDiffCube, 6], [famDiffPrime, 6], [famMulInc, 9], [famSquares, 6], [famCubes, 8], [famAlt, 9], [famInterleave, 9], [famLinSq, 7], [famLinN, 6], [famFib, 5], [famFact, 3], [famGP, 3], [famNN1, 3], [famRec2, 9]]
 
-function makeSeries(rng: Rng, d: MockDifficulty, N: number): SeriesDef {
-  const fam = wpick(rng, d === 'hard' ? FAMS_HARD : FAMS_MEDIUM)
+function makeSeries(rng: Rng, d: SeriesLevel, N: number): SeriesDef {
+  const fam = wpick(rng, d === 'hard' ? FAMS_HARD : d === 'easy' ? FAMS_EASY : FAMS_MEDIUM)
   const s = fam(rng, d, N)
   const lim = d === 'hard' ? 9000 : 2000
   need(s.t.length === N && s.t.every((x) => Number.isInteger(x) && x >= 1 && x <= lim), 'series out of range')
@@ -373,7 +394,7 @@ function makeSeries(rng: Rng, d: MockDifficulty, N: number): SeriesDef {
 const diffsOf = (xs: (number | string)[]): string => xs.slice(1).map((x, j) => (typeof x === 'number' && typeof xs[j] === 'number' ? String(x - (xs[j] as number)).replace('-', '−') : '?')).join(', ')
 const fmtSeries = (t: (number | string)[]): string => t.join('   ')
 
-function wrongNumber(rng: Rng, d: MockDifficulty): QuestionDraft {
+export function wrongNumber(rng: Rng, d: SeriesLevel): QuestionDraft {
   const N = d === 'hard' && rng.chance(0.4) ? 7 : 6
   const s = makeSeries(rng, d, N)
   const i = rng.int(0, N - 1)
@@ -396,7 +417,7 @@ function wrongNumber(rng: Rng, d: MockDifficulty): QuestionDraft {
   return strQ(rng, { topic: 'wrong-number-series', stem: `Find the wrong number in the following number series.\n${fmtSeries(shown)}`, correct: String(w), wrong: pick4.map(String), why })
 }
 
-function missingNumber(rng: Rng, d: MockDifficulty): QuestionDraft {
+export function missingNumber(rng: Rng, d: SeriesLevel): QuestionDraft {
   const N = 6
   const s = makeSeries(rng, d, N)
   const b = rng.int(d === 'hard' ? 0 : 1, N - 1)

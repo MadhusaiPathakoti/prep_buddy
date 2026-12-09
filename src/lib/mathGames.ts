@@ -202,6 +202,20 @@ export const SHORTCUT_GAMES: MathGame[] = [
     to: '/maths/series-warmup',
     icon: '1·4·9',
   },
+  {
+    id: 'missing-number-series',
+    title: 'Missing Number Series',
+    description: 'Find the number that replaces the ? in 3, 8, ?, 46, 111, 268 (each term = 2 × previous + the one before). Five options, exam style.',
+    to: '/maths/missing-number-series',
+    icon: '3·?·19',
+  },
+  {
+    id: 'wrong-number-series',
+    title: 'Wrong Number Series',
+    description: 'One term breaks the rule: spot it in 3, 8, 19, 46, 112, 268. Differences, squares, ×a + b and two-before patterns.',
+    to: '/maths/wrong-number-series',
+    icon: '✗ 2·5·9',
+  },
 ]
 
 /** Quadratic Equations: a game to practise on, and a bank of questions that people can add to. */

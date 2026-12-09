@@ -100,6 +100,18 @@ function allHypotheses(): Predictor[] {
       return t[t.length - 1] + t[t.length - 2] + c
     })
   }
+  // each term = a × the previous + b × the one before (+ c): 3, 8, 19, 46, 111, 268 (2 × previous + the one before)
+  for (const a of [1, 2, 3]) {
+    for (const b of [1, 2, 3]) {
+      for (let c = 0; c <= 2; c++) {
+        out.push((t) => {
+          if (t.length < 4) return null
+          for (let i = 2; i < t.length; i++) if (a * t[i - 1] + b * t[i - 2] + c !== t[i]) return null
+          return a * t[t.length - 1] + b * t[t.length - 2] + c
+        })
+      }
+    }
+  }
   // t(n+1) = n·t(n) + c
   for (let c = 0; c <= 3; c++) {
     out.push((t) => {
@@ -164,7 +176,7 @@ function fromFamily(level: Level): Question | null {
 }
 
 function fromRecurrence(level: Level): Question | null {
-  const kind = pick(level === 'hard' ? (['mul', 'fibc', 'nmul'] as const) : (['mul', 'fib'] as const))
+  const kind = pick(level === 'hard' ? (['mul', 'fibc', 'nmul', 'two', 'two'] as const) : (['mul', 'fib', 'two'] as const))
   const terms: number[] = []
   let note = ''
   if (kind === 'mul') {
@@ -176,6 +188,13 @@ function fromRecurrence(level: Level): Question | null {
       t = m * t + c
     }
     note = `Each term = previous × ${m} ${c < 0 ? '−' : '+'} ${Math.abs(c)}: ${terms.slice(0, 5).join(', ')} → next ${terms[5]}.`
+  } else if (kind === 'two') {
+    // a × previous + b × the one before: the first two terms look unrelated, the rule starts from the third
+    const [a, b] = pick([[2, 1], [2, 1], [3, 1], [1, 2], [3, 2]] as const)
+    terms.push(between(1, 5), between(2, 9))
+    for (let i = 2; i < 6; i++) terms.push(a * terms[i - 1] + b * terms[i - 2])
+    const part = (m: number, w: string) => (m === 1 ? w : `${m} × ${w}`)
+    note = `Each term = ${part(a, 'the previous term')} + ${part(b, 'the term before that')}: ${terms[2]} = ${a} × ${terms[1]} + ${b} × ${terms[0]}, ${terms[3]} = ${a} × ${terms[2]} + ${b} × ${terms[1]}, … → next ${terms[5]}.`
   } else if (kind === 'fib' || kind === 'fibc') {
     const c = kind === 'fibc' ? between(1, 3) : 0
     let a = between(1, 6)
