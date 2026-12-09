@@ -33,7 +33,7 @@ export const REASONING_GAMES = [
   {
     id: 'meaningful-words',
     title: 'Meaningful Words',
-    description: 'How many meaningful English words can be formed from the letters E, R, A and N, each used once? Or which of five words can be formed? Every arrangement is tried for you, one starting letter at a time. Also: letters picked from a word (the 2nd, 3rd, 5th and 8th of CATHOLIC) — which letter of the word they make, X if none, Y if more than one.',
+    description: 'How many meaningful English words can be formed from the letters E, R, A and N, each used once? Or which of five words can be formed? Every arrangement is tried for you, one starting letter at a time. Also: letters picked from a word (the 2nd, 3rd, 5th and 8th of CATHOLIC) — which letter of the word they make, X if none, Y if more than one; and which of five words can be formed using only the letters of a long word.',
     to: '/reasoning/meaningful-words',
     icon: 'EARN',
   },

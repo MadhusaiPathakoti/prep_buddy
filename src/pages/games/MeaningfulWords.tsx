@@ -1,6 +1,6 @@
 import ReasoningSetup from '../../components/ReasoningSetup'
 import TipsCard from '../../components/TipsCard'
-import { classifyPick, explainFor, generateMeaningfulWordsQuestions, placesText, type WordFormDifficulty, type WordFormType } from '../../lib/meaningfulWords'
+import { classifyPick, explainFor, generateMeaningfulWordsQuestions, placesText, whyNot, type WordFormDifficulty, type WordFormType } from '../../lib/meaningfulWords'
 
 const LETTERS = ['E', 'R', 'A', 'N']
 
@@ -55,6 +55,28 @@ function PickExample() {
   )
 }
 
+/** The exam question about BACKTICKLES, worked with the same letter check the game uses. */
+function WithinExample() {
+  const source = 'BACKTICKLES'
+  const options = ['CELIBATES', 'CELIBATICS', 'SEATBACK', 'KICKBACK', 'BACKLIST']
+  return (
+    <div className="mt-4 rounded-2xl bg-white/70 p-4 dark:bg-slate-900/40">
+      <p className="text-sm font-semibold text-amber-900 dark:text-amber-200">Worked example — "Which of the following words can be formed using only the letters of the word BACKTICKLES?"</p>
+      <p className="mt-2 text-sm text-slate-700 dark:text-slate-300">
+        First count the letters of BACKTICKLES: <span className="font-mono">B A C×2 K×2 T I L E S</span>. Then check each option against that count:
+      </p>
+      <ul className="mt-2 space-y-1 text-sm text-slate-700 dark:text-slate-300">
+        {options.map((o) => (
+          <li key={o}>
+            <span className="font-mono font-bold">{o}</span> —{' '}
+            {o === 'BACKLIST' ? <b className="text-emerald-700 dark:text-emerald-300">✓ every letter is available, none needed twice (only C and K appear twice, and it needs each once)</b> : <span>✗ {whyNot(o, source)}</span>}
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
 export default function MeaningfulWords() {
   return (
     <ReasoningSetup
@@ -65,7 +87,7 @@ export default function MeaningfulWords() {
       intro={
         <p>
           You are given a few letters and asked how many meaningful English words can be formed from them — or which of five words can be formed — with <em>every</em> letter used exactly once. A word counts if it is an ordinary dictionary
-          word; names, abbreviations and rare or old-fashioned words never do. The review tries every arrangement for you, one starting letter at a time, and lights up the meaningful words. A third kind picks letters from a longer word — “the 2nd, 3rd, 5th and 8th letters of CATHOLIC” — and asks for a letter of the word they make, with X if no word can be made and Y if more than one can.
+          word; names, abbreviations and rare or old-fashioned words never do. The review tries every arrangement for you, one starting letter at a time, and lights up the meaningful words. A third kind picks letters from a longer word — “the 2nd, 3rd, 5th and 8th letters of CATHOLIC” — and asks for a letter of the word they make, with X if no word can be made and Y if more than one can. And a fourth asks which of five words can be formed using only the letters of a long word (BACKTICKLES), where a letter may not be used more often than the word has it.
         </p>
       }
       tips={
@@ -74,6 +96,7 @@ export default function MeaningfulWords() {
             <>
               <WorkedExample />
               <PickExample />
+              <WithinExample />
             </>
           }
           sections={[
@@ -134,6 +157,20 @@ export default function MeaningfulWords() {
               ],
             },
             {
+              heading: '"Using only the letters of a word" questions',
+              points: [
+                <>
+                  <b>Count the long word's letters first</b>, especially the ones that appear <b>twice</b> (here C and K). Write them as <span className="font-mono">B A C×2 K×2 …</span>.
+                </>,
+                <>
+                  An option is wrong as soon as it needs a letter <b>more times than the word has it</b> (a second E, a third K) or a letter that <b>is not in the word at all</b>. You do not have to use every letter of the long word.
+                </>,
+                <>
+                  <b>Scan for the repeated letters first</b>: the wrong options are usually one repeat away (CELIBATES: two E's; SEATBACK: two A's; KICKBACK: three K's). Cross them out quickly and keep the one left.
+                </>,
+              ],
+            },
+            {
               heading: '"Which word can be formed?" questions',
               points: [
                 <>
@@ -168,6 +205,7 @@ export default function MeaningfulWords() {
             { id: 'count', label: 'How many words?' },
             { id: 'which', label: 'Which word can be formed?' },
             { id: 'pick', label: 'Letters of a word (X / Y)' },
+            { id: 'within', label: 'Using only the letters of a word' },
           ],
         },
       ]}

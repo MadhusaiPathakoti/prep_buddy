@@ -1,6 +1,7 @@
 import { ANAGRAM_FAMILIES } from '../data/anagramFamilies'
 import { FOUR_LETTER_WORDS } from '../data/fourLetterWords'
 import { PICK_SINGLE_WORDS } from '../data/pickSingleWords'
+import { WITHIN_WORDS } from '../data/withinWords'
 import { PICK_SOURCES } from '../data/pickLetterSources'
 import type { MCQQuestion } from './generators'
 import { createRng, randomSeed, type Rng } from './mocks/rng'
@@ -19,7 +20,7 @@ import type { WordFormExplain, WordFormGroup } from './wordFormExplain'
  */
 
 export type WordFormDifficulty = 'easy' | 'medium' | 'hard' | 'mixed'
-export type WordFormType = 'mixed' | 'count' | 'which' | 'pick'
+export type WordFormType = 'mixed' | 'count' | 'which' | 'pick' | 'within'
 type Level = 'easy' | 'medium' | 'hard'
 
 export interface Family {
@@ -210,6 +211,84 @@ function buildPick(rng: Rng, level: Level, used: Set<string>): Built | null {
   }
 }
 
+// ---------- "which word can be formed using only the letters of …" questions ----------
+//
+//   "Which of the following words can be formed using only the letters of the word BACKTICKLES?   A. CELIBATES  B. CELIBATICS  C. SEATBACK
+//    D. KICKBACK  E. BACKLIST"
+//
+// A word can be formed when it needs no letter more often than the long word has it (BACKLIST: yes; CELIBATES needs two E's, the word has one).
+// That is worked out from the letters alone. Every option is a real word from the list in withinWords.ts, the right one can be formed and each
+// wrong one cannot: the harder the level, the closer the miss (one letter too many, or one letter that is not there at all).
+
+export function letterCounts(word: string): Record<string, number> {
+  const out: Record<string, number> = {}
+  for (const c of word) out[c] = (out[c] ?? 0) + 1
+  return out
+}
+
+/** How many letters `word` needs that `source` cannot supply (0 = it can be formed using only the letters of `source`). */
+export function shortfall(word: string, source: string): number {
+  const have = letterCounts(source)
+  const need = letterCounts(word)
+  let short = 0
+  for (const c in need) short += Math.max(0, need[c] - (have[c] ?? 0))
+  return short
+}
+
+const NUMBER_WORDS = ['no', 'one', 'two', 'three', 'four', 'five']
+const plural = (n: number, letter: string) => (n === 1 ? `one ${letter}` : `${NUMBER_WORDS[n] ?? n} ${letter}'s`)
+
+/** Why a word cannot be formed, e.g. "CELIBATES needs two E's but BACKTICKLES has one". */
+export function whyNot(word: string, source: string): string {
+  const have = letterCounts(source)
+  const need = letterCounts(word)
+  const letters = Object.keys(need)
+  const missing = letters.filter((c) => !have[c])
+  const tooMany = letters.filter((c) => have[c] && need[c] > have[c])
+  const parts = tooMany.map((c) => `${plural(need[c], c)} but ${source} has ${NUMBER_WORDS[have[c]] ?? have[c]}`)
+  if (missing.length) parts.push(`${missing.length === 1 ? 'the letter' : 'the letters'} ${listLetters(missing)}, which ${source} does not have`)
+  return `${word} needs ${parts.join(' and ')}`
+}
+
+let withinPool: string[] | null = null
+const poolWords = () => (withinPool ??= [...new Set(WITHIN_WORDS)])
+
+const WITHIN_SOURCE: Record<Level, (w: string) => boolean> = {
+  easy: (w) => w.length >= 7 && w.length <= 8,
+  medium: (w) => w.length >= 8,
+  hard: (w) => w.length >= 8,
+}
+
+function buildWithin(rng: Rng, level: Level, used: Set<string>): Built | null {
+  const source = rng.pick(WITHIN_WORDS.filter(WITHIN_SOURCE[level]))
+  const pool = poolWords()
+  const formable = pool.filter((w) => w !== source && w.length >= 5 && shortfall(w, source) === 0)
+  if (!formable.length) return null
+  const right = rng.pick(formable)
+  if (used.has(`within:within:${source}:${right}`)) return null
+  // near misses of about the same length: hard = exactly one letter too many, medium = one or two, easy = any number
+  const maxShort = level === 'hard' ? 1 : level === 'medium' ? 2 : 9
+  const wrong = rng
+    .shuffle(pool.filter((w) => w !== source && w !== right && Math.abs(w.length - right.length) <= 1 && shortfall(w, source) >= 1 && shortfall(w, source) <= maxShort))
+    .slice(0, 4)
+  if (wrong.length < 4) return null
+  const options = rng.shuffle([right, ...wrong])
+  const counts = letterCounts(source)
+  const letterList = Object.keys(counts)
+    .map((c) => `${c}${counts[c] > 1 ? '×' + counts[c] : ''}`)
+    .join(' ')
+  return {
+    kind: 'within',
+    family: { key: `within:${source}:${right}`, words: [right] },
+    letters: source.split(''),
+    stem: `Which of the following words can be formed using only the letters of the word ${source}?`,
+    options,
+    answer: options.indexOf(right),
+    hint: `Count the letters of ${source} first (${letterList}). A word is ruled out as soon as it needs a letter more times than that — or a letter that is not there at all.`,
+    explanation: `${source} has ${letterList}. ${right} uses only those letters, each no more often than it appears. ${wrong.map((w) => whyNot(w, source)).join('; ')}.`,
+  }
+}
+
 // ---------- questions ----------
 
 const LEVEL_POOL: Record<Level, (f: Family) => boolean> = {
@@ -221,7 +300,7 @@ const LEVEL_POOL: Record<Level, (f: Family) => boolean> = {
 const listLetters = (ls: string[]) => (ls.length === 1 ? ls[0] : `${ls.slice(0, -1).join(', ')} and ${ls[ls.length - 1]}`)
 
 interface Built {
-  kind: 'count' | 'which' | 'pick'
+  kind: 'count' | 'which' | 'pick' | 'within'
   family: Family
   letters: string[]
   stem: string
@@ -247,7 +326,12 @@ function letterGap(a: string, b: string): number {
 
 function build(rng: Rng, level: Level, type: WordFormType, used: Set<string>): Built | null {
   if (type === 'pick') return buildPick(rng, level, used)
-  if (type === 'mixed' && rng.chance(0.25)) return buildPick(rng, level, used)
+  if (type === 'within') return buildWithin(rng, level, used)
+  if (type === 'mixed') {
+    const r = rng.next()
+    if (r < 0.2) return buildPick(rng, level, used)
+    if (r < 0.35) return buildWithin(rng, level, used)
+  }
   const pool = FAMILIES.filter(LEVEL_POOL[level])
   const family = rng.pick(pool)
   const kind: 'count' | 'which' = type === 'mixed' ? (rng.chance(level === 'easy' ? 0.7 : 0.55) ? 'count' : 'which') : type

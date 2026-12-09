@@ -53,7 +53,7 @@ function readLetters(text: string): string[] | null {
 
 const LEVELS: WordFormDifficulty[] = ['easy', 'medium', 'hard', 'mixed']
 const TYPES: WordFormType[] = ['mixed', 'count', 'which']
-const kinds = { count: 0, which: 0, pick: 0 }
+const kinds = { count: 0, which: 0, pick: 0, within: 0 }
 
 for (let r = 0; r < RUNS; r++) {
   const level = LEVELS[r % 4]
@@ -63,7 +63,7 @@ for (let r = 0; r < RUNS; r++) {
   for (const q of qs) {
     checked++
     kinds[q.kind]++
-    if (q.kind === 'pick') continue // the "letters of a word" questions are checked by scripts/verify-pick-letters.ts
+    if (q.kind === 'pick' || q.kind === 'within') continue // the "letters of a word" questions are checked by scripts/verify-pick-letters.ts
     const tag = `[${level}/${type}] ${q.stem}`
     const letters = readLetters(q.stem)
     if (!letters) {
