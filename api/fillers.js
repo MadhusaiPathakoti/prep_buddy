@@ -1,4 +1,4 @@
-// Vercel serverless function (Node runtime). Generates "Single Filler" practice questions —
+// Vercel serverless function (Node runtime). Generates "Single Filler" (?type=single, default) and "Double Filler" (?type=double) practice questions —
 // a sentence with one blank and 3 candidate words, where the test-taker must judge which
 // subset of the 3 genuinely fits. The fixed-template answer-option logic lives client-side in
 // src/lib/fillers.ts. Reuses the same GEMINI_API_KEY as api/lookup.js and api/phraseRearrangement.js.
@@ -18,11 +18,29 @@ const GENRE_INSTRUCTIONS = {
 
 const GENRES = Object.keys(GENRE_INSTRUCTIONS)
 
-function buildPrompt(genre, difficulty, count) {
+function buildPrompt(genre, difficulty, count, type) {
   const lengthHint =
     difficulty === 'hard'
       ? '20 to 32 words, using sophisticated vocabulary and testing fine distinctions between near-synonyms or commonly confused words/collocations'
       : '12 to 22 words, using everyday-to-moderate vocabulary for a competitive-exam aspirant at intermediate level'
+
+  if (type === 'double') {
+    return `You write English "Double Filler" practice questions for Indian competitive bank/government exams (like SBI PO/IBPS): a sentence has exactly two blanks, and three candidate PAIRS of words/phrases are given — each pair supplies one word for the first blank and one for the second. The test-taker must judge which of the three pairs actually fit the two blanks together, both grammatically and contextually (zero, one, two, or all three pairs can be correct).
+
+Generate exactly ${count} DIFFERENT standalone questions. Each sentence must be ${GENRE_INSTRUCTIONS[genre]}.
+Each sentence must be ${lengthHint}, grammatically complete apart from the blanks, and in formal written English. Avoid graphic violence, sexual content, or other distressing subject matter.
+
+For each question:
+- Write the sentence with each blank marked as exactly five underscores "_____", appearing exactly twice, in order (first blank, then second blank).
+- Give exactly 3 candidate pairs. Each pair is an array of exactly 2 words/short phrases: [word for blank 1, word for blank 2].
+- Judge which of the 3 pairs are genuinely correct (both words grammatically AND contextually/idiomatically correct, and consistent with each other, in that exact sentence) — this can be 0, 1, 2, or all 3. Vary this across the ${count} questions, weighted mostly toward exactly 1 or exactly 2 correct, with a couple where all 3 work.
+- In most questions, at least one pair should be a close, plausible-looking distractor (e.g. one word fits but the other does not, or the words are individually fine but mismatch each other) that does NOT actually fit.
+
+Respond with ONLY a JSON object (no markdown fences, no extra commentary) in exactly this shape:
+{"questions": [{"topic": "a 2-4 word topic label", "sentence": "The _____ sentence has a second _____ blank.", "options": [["word1","word2"],["word1","word2"],["word1","word2"]], "correctIndices": [0]}]}
+"correctIndices" holds the 0-based indices (into "options") of every pair that is genuinely correct — an empty array if none of the three fit.
+The "questions" array must have exactly ${count} items, each "options" array must have exactly 3 distinct pairs, and no two questions should reuse the same sentence or topic.`
+  }
 
   return `You write English "Single Filler" practice questions for Indian competitive bank/government exams (like SBI PO/IBPS): a sentence has exactly one blank, and three candidate words/phrases are given — the test-taker must judge which of the three actually fit the blank, both grammatically and contextually (zero, one, two, or all three can be correct).
 
@@ -51,7 +69,7 @@ const MODEL_CANDIDATES = process.env.GEMINI_MODEL ? [process.env.GEMINI_MODEL] :
 const GEMINI_TIMEOUT_MS = 7000
 
 /** Calls one Gemini model. Returns {ok:true, questions} on a usable batch, or {ok:false, ...} otherwise. */
-async function callGeminiModel(model, apiKey, prompt, count, parentSignal) {
+async function callGeminiModel(model, apiKey, prompt, count, type, parentSignal) {
   const controller = new AbortController()
   parentSignal?.addEventListener('abort', () => controller.abort(), { once: true })
   const timeoutId = setTimeout(() => controller.abort(), GEMINI_TIMEOUT_MS)
@@ -92,13 +110,22 @@ async function callGeminiModel(model, apiKey, prompt, count, parentSignal) {
     return { ok: false, status: 502, error: 'Gemini returned malformed JSON.' }
   }
 
+  const double = type === 'double'
+  const blanks = double ? 2 : 1
+  const cleanOption = (o) => {
+    if (!double) return typeof o === 'string' && o.trim().length > 0 ? o.trim().slice(0, 60) : null
+    if (!Array.isArray(o) || o.length !== 2) return null
+    if (!o.every((w) => typeof w === 'string' && w.trim().length > 0)) return null
+    return o.map((w) => w.trim().slice(0, 40)).join(' / ')
+  }
+
   const raw = Array.isArray(parsed.questions) ? parsed.questions : []
   const questions = raw
     .filter((q) => {
       if (!q || typeof q.topic !== 'string' || typeof q.sentence !== 'string') return false
-      if ((q.sentence.match(/_+/g) || []).length !== 1) return false
+      if ((q.sentence.match(/_+/g) || []).length !== blanks) return false
       if (!Array.isArray(q.options) || q.options.length !== 3) return false
-      if (!q.options.every((o) => typeof o === 'string' && o.trim().length > 0)) return false
+      if (!q.options.every((o) => cleanOption(o) !== null)) return false
       if (!Array.isArray(q.correctIndices)) return false
       if (!q.correctIndices.every((i) => Number.isInteger(i) && i >= 0 && i <= 2)) return false
       return true
@@ -106,8 +133,8 @@ async function callGeminiModel(model, apiKey, prompt, count, parentSignal) {
     .slice(0, count)
     .map((q) => ({
       topic: q.topic.slice(0, 60),
-      sentence: q.sentence.trim().slice(0, 400),
-      options: q.options.map((o) => o.trim().slice(0, 60)),
+      sentence: q.sentence.trim().slice(0, 500),
+      options: q.options.map(cleanOption),
       correctIndices: [...new Set(q.correctIndices)].sort(),
     }))
 
@@ -168,6 +195,7 @@ export default async function handler(req, res) {
   }
   const difficulty = req.query.difficulty === 'hard' ? 'hard' : 'medium'
   const count = Math.min(Math.max(parseInt(req.query.count, 10) || 1, 1), 6)
+  const type = req.query.type === 'double' ? 'double' : 'single'
 
   const apiKey = process.env.GEMINI_API_KEY
   if (!apiKey) {
@@ -175,8 +203,8 @@ export default async function handler(req, res) {
     return
   }
 
-  const prompt = buildPrompt(genre, difficulty, count)
-  const outcome = await firstSuccessful(MODEL_CANDIDATES.map((model) => (signal) => callGeminiModel(model, apiKey, prompt, count, signal)))
+  const prompt = buildPrompt(genre, difficulty, count, type)
+  const outcome = await firstSuccessful(MODEL_CANDIDATES.map((model) => (signal) => callGeminiModel(model, apiKey, prompt, count, type, signal)))
 
   if (!outcome.ok) {
     const { status, error } = outcome

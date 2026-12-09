@@ -1,5 +1,6 @@
 export type FillersGenre = 'editorial' | 'news' | 'generalKnowledge' | 'scienceNature' | 'biography' | 'fiction' | 'poetry' | 'mixed'
 export type FillersDifficulty = 'medium' | 'hard'
+export type FillersType = 'single' | 'double' | 'both'
 
 export interface FillersRawQuestion {
   topic: string
@@ -35,11 +36,11 @@ function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms))
 }
 
-async function fetchBatch(genre: Exclude<FillersGenre, 'mixed'>, difficulty: FillersDifficulty, count: number): Promise<FillersRawQuestion[]> {
+async function fetchBatch(genre: Exclude<FillersGenre, 'mixed'>, difficulty: FillersDifficulty, count: number, type: 'single' | 'double'): Promise<FillersRawQuestion[]> {
   const controller = new AbortController()
   const timeoutId = setTimeout(() => controller.abort(), BATCH_TIMEOUT_MS)
   try {
-    const res = await fetch(`/api/fillers?genre=${genre}&difficulty=${difficulty}&count=${count}`, { signal: controller.signal })
+    const res = await fetch(`/api/fillers?genre=${genre}&difficulty=${difficulty}&count=${count}&type=${type}`, { signal: controller.signal })
     if (!res.ok) return []
     const data = await res.json()
     const questions = Array.isArray(data.questions) ? data.questions : []
@@ -61,11 +62,11 @@ async function fetchBatch(genre: Exclude<FillersGenre, 'mixed'>, difficulty: Fil
 }
 
 /** A transient rate-limit or timeout is common enough under load that one retry meaningfully improves success rate. */
-async function fetchBatchWithRetry(genre: Exclude<FillersGenre, 'mixed'>, difficulty: FillersDifficulty, count: number): Promise<FillersRawQuestion[]> {
-  const first = await fetchBatch(genre, difficulty, count)
+async function fetchBatchWithRetry(genre: Exclude<FillersGenre, 'mixed'>, difficulty: FillersDifficulty, count: number, type: 'single' | 'double'): Promise<FillersRawQuestion[]> {
+  const first = await fetchBatch(genre, difficulty, count, type)
   if (first.length > 0) return first
   await sleep(RETRY_DELAY_MS)
-  return fetchBatch(genre, difficulty, count)
+  return fetchBatch(genre, difficulty, count, type)
 }
 
 async function runWithConcurrencyLimit<T>(tasks: (() => Promise<T>)[], limit: number): Promise<T[]> {
@@ -82,17 +83,38 @@ async function runWithConcurrencyLimit<T>(tasks: (() => Promise<T>)[], limit: nu
   return results
 }
 
-/** Fetches `totalCount` questions across capped-concurrency batches. May return fewer than requested if some batches fail even after a retry. */
-export async function fetchFillersQuestions(genre: FillersGenre, difficulty: FillersDifficulty, totalCount: number): Promise<FillersRawQuestion[]> {
+/** Fetches `totalCount` questions across capped-concurrency batches. May return fewer than requested if some batches fail even after a retry. For type "both", the count is split between single and double fillers and the result is shuffled. */
+export async function fetchFillersQuestions(
+  genre: FillersGenre,
+  difficulty: FillersDifficulty,
+  totalCount: number,
+  type: FillersType = 'single',
+): Promise<FillersRawQuestion[]> {
   const batchSize = BATCH_SIZE[difficulty]
+  const plan: { type: 'single' | 'double'; count: number }[] =
+    type === 'both'
+      ? [
+          { type: 'single', count: Math.ceil(totalCount / 2) },
+          { type: 'double', count: Math.floor(totalCount / 2) },
+        ]
+      : [{ type, count: totalCount }]
+
   const tasks: (() => Promise<FillersRawQuestion[]>)[] = []
-  let remaining = totalCount
-  while (remaining > 0) {
-    const size = Math.min(batchSize, remaining)
-    const batchGenre = pickGenre(genre)
-    tasks.push(() => fetchBatchWithRetry(batchGenre, difficulty, size))
-    remaining -= size
+  for (const part of plan) {
+    let remaining = part.count
+    while (remaining > 0) {
+      const size = Math.min(batchSize, remaining)
+      const batchGenre = pickGenre(genre)
+      tasks.push(() => fetchBatchWithRetry(batchGenre, difficulty, size, part.type))
+      remaining -= size
+    }
   }
-  const results = await runWithConcurrencyLimit(tasks, MAX_CONCURRENT_BATCHES)
-  return results.flat()
+  const results = (await runWithConcurrencyLimit(tasks, MAX_CONCURRENT_BATCHES)).flat()
+  if (type === 'both') {
+    for (let i = results.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1))
+      ;[results[i], results[j]] = [results[j], results[i]]
+    }
+  }
+  return results
 }

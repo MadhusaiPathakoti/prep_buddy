@@ -7,8 +7,7 @@ import Stat from './Stat'
 interface FillersResult {
   id: string
   topic: string
-  beforeBlank: string
-  afterBlank: string
+  parts: string[]
   candidates: FillersQuestion['candidates']
   correctOption: string
   selectedOption: string | null
@@ -25,6 +24,26 @@ interface FillersRunnerProps {
 
 const TICK_MS = 100
 const OPTION_LABELS = ['a', 'b', 'c', 'd', 'e']
+
+/** Renders the sentence with its blank(s); numbered when there are two. */
+function SentenceWithBlanks({ parts, blankClass }: { parts: string[]; blankClass: string }) {
+  const numbered = parts.length > 2
+  return (
+    <>
+      {parts.map((part, i) => (
+        <span key={i}>
+          {part}
+          {i < parts.length - 1 && (
+            <span className={blankClass}>
+              {' '}
+              {numbered && <sup className="mr-0.5 text-[0.65em]">{i + 1}</sup>}_____{' '}
+            </span>
+          )}
+        </span>
+      ))}
+    </>
+  )
+}
 
 export default function FillersRunner({ questions, onExit, onRestart }: FillersRunnerProps) {
   const [index, setIndex] = useState(0)
@@ -104,8 +123,7 @@ export default function FillersRunner({ questions, onExit, onRestart }: FillersR
       {
         id: current.id,
         topic: current.topic,
-        beforeBlank: current.beforeBlank,
-        afterBlank: current.afterBlank,
+        parts: current.parts,
         candidates: current.candidates,
         correctOption: current.correctOption,
         selectedOption: option,
@@ -171,7 +189,7 @@ export default function FillersRunner({ questions, onExit, onRestart }: FillersR
                       </span>
                     </div>
                     <p className="mt-1.5 text-sm text-slate-700 dark:text-slate-300">
-                      {r.beforeBlank} <span className="font-semibold text-slate-400 dark:text-slate-500">_____</span> {r.afterBlank}
+                      <SentenceWithBlanks parts={r.parts} blankClass="font-semibold text-slate-400 dark:text-slate-500" />
                     </p>
                     <div className="mt-1.5 flex flex-wrap gap-x-3 gap-y-0.5 text-xs">
                       {r.candidates.map((c) => (
@@ -239,7 +257,7 @@ export default function FillersRunner({ questions, onExit, onRestart }: FillersR
       <div className="mt-6 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
         <span className="text-xs font-semibold uppercase tracking-wide text-indigo-500">{current.topic}</span>
         <p className="mt-3 text-base leading-relaxed text-slate-900 dark:text-slate-100">
-          {current.beforeBlank} <span className="font-bold text-indigo-600 dark:text-indigo-400">_____</span> {current.afterBlank}
+          <SentenceWithBlanks parts={current.parts} blankClass="font-bold text-indigo-600 dark:text-indigo-400" />
         </p>
 
         <div className="mt-4 flex flex-wrap gap-x-5 gap-y-1 rounded-xl bg-slate-50 dark:bg-slate-800 px-4 py-3 text-sm text-slate-700 dark:text-slate-300">
@@ -249,7 +267,9 @@ export default function FillersRunner({ questions, onExit, onRestart }: FillersR
             </span>
           ))}
         </div>
-        <p className="mt-2 text-xs text-slate-400 dark:text-slate-500">Which of (a), (b), (c) correctly and naturally fit the blank?</p>
+        <p className="mt-2 text-xs text-slate-400 dark:text-slate-500">{current.parts.length > 2
+            ? 'Each of (a), (b), (c) is a pair: first word for blank 1, second for blank 2. Which pairs correctly and naturally fit?'
+            : 'Which of (a), (b), (c) correctly and naturally fit the blank?'}</p>
 
         <div className="mt-5 flex flex-col gap-2.5">
           {current.options.map((option, i) => {

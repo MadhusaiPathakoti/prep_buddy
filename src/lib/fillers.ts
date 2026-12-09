@@ -12,8 +12,8 @@ export interface FillersCandidate {
 export interface FillersQuestion {
   id: string
   topic: string
-  beforeBlank: string
-  afterBlank: string
+  /** Sentence text around the blanks: parts.length === blankCount + 1. */
+  parts: string[]
   candidates: FillersCandidate[]
   /** 5 fixed-template choices; which 5 depends on how many candidates are correct (see buildQuestion). */
   options: string[]
@@ -21,13 +21,14 @@ export interface FillersQuestion {
   timeLimitSec: number
 }
 
-function splitSentence(sentence: string): { before: string; after: string } {
-  const match = sentence.match(/_+/)
-  if (!match || match.index === undefined) return { before: sentence, after: '' }
-  return {
-    before: sentence.slice(0, match.index).trimEnd(),
-    after: sentence.slice(match.index + match[0].length).trimStart(),
-  }
+/** Splits the sentence on its blank(s): one blank gives 2 parts, two blanks give 3 parts. */
+function splitSentence(sentence: string): string[] {
+  return sentence.split(/_+/).map((part, i, all) => {
+    let t = part
+    if (i > 0) t = t.trimStart()
+    if (i < all.length - 1) t = t.trimEnd()
+    return t
+  })
 }
 
 const ALL_THREE = `All ${LABELS[0]}, ${LABELS[1]} and ${LABELS[2]}`
@@ -43,7 +44,7 @@ function singleTemplate(): string[] {
 }
 
 function buildQuestion(raw: FillersRawQuestion, timeLimitSec: number, index: number): FillersQuestion {
-  const { before, after } = splitSentence(raw.sentence)
+  const parts = splitSentence(raw.sentence)
   const correctSet = new Set(raw.correctIndices)
   const candidates: FillersCandidate[] = raw.options.map((text, i) => ({ label: LABELS[i], text, correct: correctSet.has(i) }))
 
@@ -68,8 +69,7 @@ function buildQuestion(raw: FillersRawQuestion, timeLimitSec: number, index: num
   return {
     id: `fillers-${index}-${Math.random().toString(36).slice(2, 8)}`,
     topic: raw.topic,
-    beforeBlank: before,
-    afterBlank: after,
+    parts,
     candidates,
     options,
     correctOption,
