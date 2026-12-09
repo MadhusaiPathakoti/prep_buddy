@@ -29,7 +29,7 @@ function ranked(nums: number[], word: string | undefined, dir: string): number {
 }
 
 function change(n: number, how: string): number {
-  const s = String(n)
+  const s = String(n).padStart(3, '0') // a first digit lowered to 0 is still a digit of the number being changed
   if (how.startsWith('the first and third')) return Number(s[2] + s[1] + s[0])
   if (how.startsWith('the first and second')) return Number(s[1] + s[0] + s[2])
   if (how.startsWith('the second and third')) return Number(s[0] + s[2] + s[1])
@@ -128,6 +128,59 @@ function expected(nums: number[], stem: string): string | null {
   m = stem.match(new RegExp(`^What is the difference between the ${RANK} number and the ${RANK} number\\?$`))
   if (m) return String(Math.abs(ranked(nums, m[1], m[2]) - ranked(nums, m[3], m[4])))
 
+  m = stem.match(new RegExp(`^What is the (sum of the digits|(first|second|third) digit) of the three-digit number obtained by subtracting the ${RANK} number from the ${RANK} number\\?$`))
+  if (m) {
+    const diff = ranked(nums, m[3], m[4]) !== undefined ? ranked(nums, m[5], m[6]) - ranked(nums, m[3], m[4]) : 0
+    if (diff < 100 || diff > 999) return null // must be a three-digit number
+    return String(m[1] === 'sum of the digits' ? String(diff).split('').reduce((x, ch) => x + Number(ch), 0) : digit(diff, m[2]))
+  }
+
+  // "In which of these numbers is …?": the one number that passes the test (exactly one must)
+  m = stem.match(/^In which of these numbers is (.+)\?$/)
+  if (m) {
+    const rule = m[1]
+    const pass = (x: number): boolean => {
+      const [a, b, d] = String(x).split('').map(Number)
+      const sum = a + b + d
+      let r = rule.match(/^the sum of all three digits an (even|odd) number$/)
+      if (r) return sum % 2 === (r[1] === 'even' ? 0 : 1)
+      r = rule.match(/^the sum of all three digits (more than|less than) (\d+)$/)
+      if (r) return r[1] === 'more than' ? sum > Number(r[2]) : sum < Number(r[2])
+      r = rule.match(/^the difference between the first and third digits (equal to|less than|more than) (\d+)$/)
+      if (r) return r[1] === 'equal to' ? Math.abs(a - d) === Number(r[2]) : r[1] === 'less than' ? Math.abs(a - d) < Number(r[2]) : Math.abs(a - d) > Number(r[2])
+      r = rule.match(/^the middle digit (greater|smaller) than both the first and third digits$/)
+      if (r) return r[1] === 'greater' ? b > a && b > d : b < a && b < d
+      throw new Error('unknown rule: ' + rule)
+    }
+    const hits = nums.filter(pass)
+    return hits.length === 1 ? String(hits[0]) : null
+  }
+
+  // two digits of the same number
+  m = stem.match(new RegExp(`^What is the (sum of|difference between) the (first|second|third) and (first|second|third) digits of the ${RANK} number\\?$`))
+  if (m) {
+    const n = ranked(nums, m[4], m[5])
+    const x = digit(n, m[2])
+    const y = digit(n, m[3])
+    return String(m[1] === 'sum of' ? x + y : Math.abs(x - y))
+  }
+
+  // one digit of every number changed, maybe a swap, then a digit of the Nth new number
+  m = stem.match(new RegExp(`^If (\\d) is (added to|subtracted from) the (first|second|third) digit of each number(?: and then (.+))?, what will be the (first|second|third) digit of the ${RANK} number thus formed\\?$`))
+  if (m) {
+    const k = Number(m[1]) * (m[2] === 'added to' ? 1 : -1)
+    const at = 'first second third'.split(' ').indexOf(m[3])
+    const moved = nums.map((x) => {
+      const ds = String(x).split('').map(Number)
+      ds[at] += k
+      if (ds[at] < 0 || ds[at] > 9) throw new Error('digit left 0-9')
+      return Number(ds.join(''))
+    })
+    const next = m[4] ? moved.map((x) => change(x, m![4].replace('the positions of ', ''))) : moved
+    if (next.some((x) => x < 100)) throw new Error('leading zero')
+    return String(digit(ranked(next, m[6], m[7]), m[5]))
+  }
+
   return null
 }
 
@@ -162,7 +215,7 @@ for (let r = 0; r < RUNS; r++) {
   }
 }
 
-if (kinds.size !== 10) fail(`only saw kinds: ${[...kinds].join(',')}`)
+if (kinds.size !== 14) fail(`only saw kinds: ${[...kinds].join(',')}`)
 console.log(`${checked} questions checked over ${RUNS} runs; ${kinds.size} kinds, ${shapes.size} wordings.`)
 if (failures) {
   console.error(`${failures} failure(s)`)

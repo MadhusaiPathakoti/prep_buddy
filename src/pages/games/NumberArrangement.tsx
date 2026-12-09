@@ -51,6 +51,61 @@ function WorkedExample() {
   )
 }
 
+const DIFF_SEQUENCE = [746, 392, 825, 157, 564]
+
+/** "What is the second digit of the three-digit number obtained by subtracting the lowest number from the highest number?", worked here. */
+function DifferenceExample() {
+  const hi = Math.max(...DIFF_SEQUENCE)
+  const lo = Math.min(...DIFF_SEQUENCE)
+  const diff = hi - lo
+  return (
+    <div className="mt-4 rounded-2xl bg-white/70 dark:bg-slate-900/40 p-4 text-sm text-slate-700 dark:text-slate-300">
+      <p className="font-semibold text-amber-900 dark:text-amber-200">Worked example — the sequence {DIFF_SEQUENCE.join('  ')}</p>
+      <p className="mt-1">
+        "What is the <b>second digit</b> of the three-digit number obtained by subtracting the <b>lowest</b> number from the <b>highest</b> number?"
+      </p>
+      <p className="mt-2">
+        Highest = <b>{hi}</b>, lowest = <b>{lo}</b>. <span className="font-mono">{hi} − {lo} = {diff}</span>. The digits of {diff} are{' '}
+        <span className="font-mono">{String(diff).split('').join(' · ')}</span>, so the second digit is <b>{String(diff)[1]}</b>. Find the two numbers first, subtract with care, and only then read the digit.
+      </p>
+    </div>
+  )
+}
+
+/** "If 1 is added to the first digit of each number and then the first and third digits are interchanged, what is the third digit of the second highest number thus formed?" */
+function ChangeExample() {
+  const raised = DIFF_SEQUENCE.map((n) => n + 100)
+  const swapped = raised.map((n) => Number(String(n).split('').reverse().join('')))
+  const asc = swapped.slice().sort((a, b) => a - b)
+  const second = asc[asc.length - 2]
+  const row = (label: string, nums: number[]) => (
+    <tr>
+      <th className="pr-3 text-left text-xs font-medium text-slate-500 dark:text-slate-400">{label}</th>
+      <td className="font-mono">{nums.join('   ')}</td>
+    </tr>
+  )
+  return (
+    <div className="mt-4 rounded-2xl bg-white/70 dark:bg-slate-900/40 p-4 text-sm text-slate-700 dark:text-slate-300">
+      <p className="font-semibold text-amber-900 dark:text-amber-200">Worked example — the sequence {DIFF_SEQUENCE.join('  ')}</p>
+      <p className="mt-1">
+        "If 1 is added to the <b>first digit</b> of each number and then the positions of the first and third digits are interchanged, what will be the <b>third digit of the second highest</b> number thus formed?"
+      </p>
+      <div className="mt-2 overflow-x-auto">
+        <table className="text-sm">
+          <tbody>
+            {row('start', DIFF_SEQUENCE)}
+            {row('+1 on the first digit', raised)}
+            {row('first ↔ third digit', swapped)}
+          </tbody>
+        </table>
+      </div>
+      <p className="mt-2">
+        In ascending order: <span className="font-mono">{asc.join(' < ')}</span>. The second highest is <b>{second}</b>, and its third digit is <b>{String(second)[2]}</b>.
+      </p>
+    </div>
+  )
+}
+
 export default function NumberArrangement() {
   return (
     <ReasoningSetup
@@ -67,7 +122,13 @@ export default function NumberArrangement() {
       }
       tips={
         <TipsCard
-          example={<WorkedExample />}
+          example={
+            <>
+              <WorkedExample />
+              <DifferenceExample />
+              <ChangeExample />
+            </>
+          }
           sections={[
             {
               heading: 'Ranking questions (lowest, highest, between, next to)',
@@ -100,6 +161,45 @@ export default function NumberArrangement() {
                 </>,
                 <>
                   Sorting the digits in ascending order puts the smallest digit in the hundreds place — a number with a 0 digit would lose its first digit, which is why this game keeps 0 away from the ends.
+                </>,
+              ],
+            },
+            {
+              heading: 'One digit changed in every number, then a digit asked',
+              points: [
+                <>
+                  <b>Do it in two passes and write both rows:</b> first change the named digit of every number (+1 on the first digit: 746 → 846), then do the swap (first ↔ third: 846 → 648). Only then rank the <i>new</i> numbers.
+                </>,
+                <>
+                  The question asks for a <b>digit</b> of the Nth highest or lowest new number — read it from the left (first = hundreds). Do not read it from the old number.
+                </>,
+                <>
+                  Watch the edges: <b>subtracting 1 from a digit that is 0 or adding 1 to a 9 never happens here</b>, and a swap never leaves a leading zero.
+                </>,
+              ],
+            },
+            {
+              heading: '"In which of these numbers…?" and two digits of one number',
+              points: [
+                <>
+                  <b>"In which of these numbers is the sum of all three digits even?"</b> — exactly one of the five numbers qualifies. Add the digits of each number in turn; the answer is that number, not a count.
+                </>,
+                <>
+                  <b>"The sum of the second and third digits of the second lowest number"</b> — find that one number first, then add just those two digits.
+                </>,
+              ],
+            },
+            {
+              heading: 'A digit of a difference (e.g. highest − lowest)',
+              points: [
+                <>
+                  <b>Pick out the two numbers first</b> (highest and lowest, or the ones named), then subtract the smaller from the larger — the question names them in that order: "subtracting the lowest from the highest".
+                </>,
+                <>
+                  Subtract <b>digit by digit from the right</b>, borrowing when the top digit is smaller. Then read the digit asked for from the <b>left</b>: first = hundreds, second = tens, third = units.
+                </>,
+                <>
+                  The result is always a three-digit number here, so there is no leading zero. For "sum of the digits", add the three digits of the answer.
                 </>,
               ],
             },
@@ -145,7 +245,7 @@ export default function NumberArrangement() {
           options: [
             { id: 'mixed', label: 'All types' },
             { id: 'position', label: 'Ranks & positions' },
-            { id: 'count', label: 'How many numbers' },
+            { id: 'count', label: 'How many / which numbers' },
             { id: 'modified', label: 'Digits changed' },
             { id: 'calc', label: 'Sums & differences' },
           ],

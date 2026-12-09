@@ -47,7 +47,7 @@ export const REASONING_GAMES = [
   {
     id: 'number-arrangement',
     title: 'Number Arrangement',
-    description: 'Five three-digit numbers: the third lowest, the one beside it, digit tests, "if 3 is added to each…", swapped digits — with quick-solve tips.',
+    description: 'Five three-digit numbers: the third lowest, the one beside it, digit tests, "if 3 is added to each…", swapped digits, a digit of "highest − lowest" — with quick-solve tips.',
     to: '/reasoning/number-arrangement',
     icon: '123',
   },

@@ -5,9 +5,9 @@ import { createRng, randomSeed, type Rng } from './mocks/rng'
  * Number Arrangement (SBI / IBPS Prelims style): five three-digit numbers, then five questions on them.
  *
  *  - position:  Nth lowest/highest, the number next to it in the sequence, a digit of it, how many numbers lie between two
- *  - count:     how many numbers have a digit property, or satisfy a test after a number is added/subtracted
- *  - modified:  digits rearranged in every number (swap, reverse, sort), then rank or count the new numbers
- *  - calc:      sum/difference of digits or of ranked numbers
+ *  - count:     how many numbers have a digit property (or WHICH number has it), or satisfy a test after a number is added/subtracted
+ *  - modified:  digits rearranged in every number (swap, reverse, sort), then rank or count the new numbers; or one digit of every number raised/lowered by 1 (and then swapped) and a digit of the Nth new number asked
+ *  - calc:      sum/difference of digits or of ranked numbers, or a digit of the number got by subtracting one ranked number from another
  *
  * Numbers never have 0 as first or last digit (so rearranging never leaves a leading zero) and are all different.
  * Every answer is computed from an explicit spec; `scripts/verify-number-arrangement.ts` re-derives each from the question text.
@@ -42,6 +42,14 @@ export type NumSpec =
   | { k: 'opCount2'; op: DigitOp; prop: Prop }
   | { k: 'calc'; a: Term; b: Term; sign: '+' | '-' }
   | { k: 'diffNum'; a: Rank; b: Rank }
+  /** "In which of these numbers is the sum of all three digits an even number?" — exactly one number qualifies */
+  | { k: 'whichNum'; cond: Cond }
+  /** "the sum of the second and third digits of the second lowest number" */
+  | { k: 'digitPair'; rank: Rank; p1: 0 | 1 | 2; p2: 0 | 1 | 2; sign: '+' | '-' }
+  /** "If 1 is added to the first digit of each number and then the first and third digits are interchanged, what is the third digit of the second highest number thus formed?" */
+  | { k: 'modDigit'; delta: number; at: 0 | 1 | 2; op?: DigitOp; rank: Rank; ask: 0 | 1 | 2 }
+  /** a is the larger number: "the second digit of the three-digit number obtained by subtracting the lowest number from the highest number" */
+  | { k: 'diffDigit'; a: Rank; b: Rank; pos: 0 | 1 | 2 | 'sum' }
 
 // ---------- number helpers ----------
 
@@ -118,6 +126,24 @@ const OP_TEXT: Record<DigitOp, string> = {
   desc: 'the digits of each number are arranged in descending order from left to right',
 }
 
+/** how a digit rule reads inside "In which of these numbers is …?" */
+const condPhrase = (c: Cond): string => {
+  if (c.t === 'diff13') return `the difference between the first and third digits ${c.cmp === 'equal' ? 'equal to' : c.cmp === 'less' ? 'less than' : 'more than'} ${c.v}`
+  if (c.t === 'sumParity') return `the sum of all three digits an ${c.parity} number`
+  if (c.t === 'sumCmp') return `the sum of all three digits ${c.cmp === 'more' ? 'more than' : 'less than'} ${c.v}`
+  return `the middle digit ${c.rel} than both the first and third digits`
+}
+
+/** the change that follows "and then" in a modified-digit question, in the exam's wording */
+const THEN_TEXT: Record<DigitOp, string> = {
+  swap13: 'the positions of the first and third digits are interchanged',
+  swap12: 'the positions of the first and second digits are interchanged',
+  swap23: 'the positions of the second and third digits are interchanged',
+  reverse: 'each number is reversed',
+  asc: 'the digits of each number are arranged in ascending order',
+  desc: 'the digits of each number are arranged in descending order',
+}
+
 const propText = (p: Prop): string => {
   switch (p.t) {
     case 'div':
@@ -162,6 +188,14 @@ function stemOf(s: NumSpec): string {
       return `What is the ${s.sign === '+' ? 'sum of' : 'difference between'} ${termText(s.a)} and ${termText(s.b)}?`
     case 'diffNum':
       return `What is the difference between the ${rankPhrase(s.a)} number and the ${rankPhrase(s.b)} number?`
+    case 'whichNum':
+      return `In which of these numbers is ${condPhrase(s.cond)}?`
+    case 'digitPair':
+      return `What is the ${s.sign === '+' ? 'sum of' : 'difference between'} the ${POS[s.p1]} and ${POS[s.p2]} digits of the ${rankPhrase(s.rank)} number?`
+    case 'modDigit':
+      return `If ${Math.abs(s.delta)} is ${s.delta > 0 ? 'added to' : 'subtracted from'} the ${POS[s.at]} digit of each number${s.op ? ` and then ${THEN_TEXT[s.op]}` : ''}, what will be the ${POS[s.ask]} digit of the ${rankPhrase(s.rank)} number thus formed?`
+    case 'diffDigit':
+      return `What is the ${s.pos === 'sum' ? 'sum of the digits' : `${POS[s.pos]} digit`} of the three-digit number obtained by subtracting the ${rankPhrase(s.b)} number from the ${rankPhrase(s.a)} number?`
   }
 }
 
@@ -361,9 +395,95 @@ function buildDiffNum(rng: Rng, nums: number[], a: Rank, b: Rank): Built | null 
   )
 }
 
+/** "In which of these numbers is …?": the answer is the one number of the five that passes the test. */
+function buildWhichNum(nums: number[], cond: Cond): Built | null {
+  const hit = nums.map((n) => condHolds(n, cond))
+  if (hit.filter(Boolean).length !== 1) return null
+  const at = hit.indexOf(true)
+  const work = nums
+    .map((n, i) => {
+      const [a, b, d] = digitsOf(n)
+      const val = cond.t === 'diff13' ? `|${a} − ${d}| = ${Math.abs(a - d)}` : cond.t === 'mid' ? `middle ${b} vs ${a} and ${d}` : `${a} + ${b} + ${d} = ${a + b + d}`
+      return `${n}: ${val} ${tick(hit[i])}`
+    })
+    .join(';  ')
+  return build(
+    { k: 'whichNum', cond },
+    { options: nums.map(String), answer: at },
+    `${work}. Only ${nums[at]} qualifies.`,
+    'Add up the digits of each number in turn (or apply the rule) and tick the one that passes — exactly one of the five does.',
+  )
+}
+
+/** A sum or difference of two digits of the same ranked number. */
+function buildDigitPair(rng: Rng, nums: number[], rank: Rank, p1: 0 | 1 | 2, p2: 0 | 1 | 2, sign: '+' | '-'): Built | null {
+  if (p1 >= p2) return null
+  const n = rankedNumber(nums, rank)
+  const d = digitsOf(n)
+  const ans = sign === '+' ? d[p1] + d[p2] : Math.abs(d[p1] - d[p2])
+  if (sign === '-' && ans === 0) return null
+  return build(
+    { k: 'digitPair', rank, p1, p2, sign },
+    nearOpts(rng, ans, [1, 2, 3, 4]),
+    `${ascLine(nums)}. The ${rankPhrase(rank)} number is ${n}; its ${POS[p1]} digit is ${d[p1]} and its ${POS[p2]} digit is ${d[p2]}: ${sign === '+' ? `${d[p1]} + ${d[p2]}` : `${Math.max(d[p1], d[p2])} − ${Math.min(d[p1], d[p2])}`} = ${ans}.`,
+    'Find which number is meant first, then take the two digits from it and add (or subtract) them.',
+  )
+}
+
+/** One digit of every number raised or lowered, then (maybe) rearranged; rank the new numbers and read a digit of one of them. */
+function buildModDigit(rng: Rng, nums: number[], delta: number, at: 0 | 1 | 2, op: DigitOp | undefined, rank: Rank, ask: 0 | 1 | 2): Built | null {
+  const moved: number[] = []
+  for (const n of nums) {
+    const d = digitsOf(n)
+    d[at] += delta
+    if (d[at] < 0 || d[at] > 9) return null // a digit must stay a digit
+    moved.push(fromDigits(d))
+  }
+  const next = op ? moved.map((n) => applyOp(n, op)) : moved
+  if (next.some((n) => n < 100)) return null // a leading zero would make it a two-digit number
+  if (new Set(next).size !== next.length) return null // ties make "Nth lowest" ambiguous
+  const target = rankedNumber(next, rank)
+  const ans = digitsOf(target)[ask]
+  const pool = [...digitsOf(target), ...next.map((n) => digitsOf(n)[ask])]
+  while (new Set(pool.filter((x) => x !== ans)).size < 4) pool.push(rng.int(0, 9))
+  const sign = delta > 0 ? '+' : '−'
+  return build(
+    { k: 'modDigit', delta, at, op, rank, ask },
+    pickOpts(rng, ans, pool),
+    `${showNums(nums)} → (${sign} ${Math.abs(delta)} on the ${POS[at]} digit) → ${moved.map((n) => String(n).padStart(3, "0")).join(" ")}${op ? ` → (${op === 'reverse' || op === 'asc' || op === 'desc' ? 'digits rearranged' : 'digits interchanged'}) → ${showNums(next)}` : ''}\n${ascLine(next)}. The ${rankPhrase(rank)} new number is ${target}; its ${POS[ask]} digit is ${ans}.`,
+    'Change every number first, one digit at a time, then do the swap, and write the five finished numbers in a row. Rank THOSE numbers and read the digit from the one asked for.',
+  )
+}
+
+/** Subtract one ranked number from another (the larger one first), then ask for a digit of the answer or the sum of its digits. */
+function buildDiffDigit(rng: Rng, nums: number[], r1: Rank, r2: Rank, pos: 0 | 1 | 2 | 'sum'): Built | null {
+  const n1 = rankedNumber(nums, r1)
+  const n2 = rankedNumber(nums, r2)
+  if (n1 === n2) return null
+  const [a, b, na, nb] = n1 > n2 ? [r1, r2, n1, n2] : [r2, r1, n2, n1]
+  const diff = na - nb
+  if (diff < 100) return null // the question says "three-digit number"
+  const d = digitsOf(diff)
+  const sum = d[0] + d[1] + d[2]
+  const o =
+    pos === 'sum'
+      ? nearOpts(rng, sum, [1, 2, 3, 4])
+      : (() => {
+          const pool = [...d, ...nums.map((x) => digitsOf(x)[pos])]
+          while (new Set(pool.filter((x) => x !== d[pos])).size < 4) pool.push(rng.int(0, 9))
+          return pickOpts(rng, d[pos], pool)
+        })()
+  return build(
+    { k: 'diffDigit', a, b, pos },
+    o,
+    `${ascLine(nums)}. The ${rankPhrase(a)} number is ${na} and the ${rankPhrase(b)} number is ${nb}: ${na} − ${nb} = ${diff}. ${pos === 'sum' ? `Its digits add up to ${d.join(' + ')} = ${sum}.` : `Its ${POS[pos]} digit is ${d[pos]}.`}`,
+    'Find the two numbers, subtract the smaller from the larger carefully (borrow where needed), and only then pick out the digit asked for — the first digit is the hundreds digit.',
+  )
+}
+
 // ---------- choosing what to ask ----------
 
-type Kind = 'rank' | 'nbr' | 'digit' | 'between' | 'cond' | 'opCount' | 'opRank' | 'opCount2' | 'calc' | 'diffNum'
+type Kind = 'rank' | 'nbr' | 'digit' | 'between' | 'cond' | 'opCount' | 'opRank' | 'opCount2' | 'calc' | 'diffNum' | 'diffDigit' | 'whichNum' | 'digitPair' | 'modDigit'
 
 const OPS: Record<Level, DigitOp[]> = {
   easy: ['swap13'],
@@ -429,13 +549,41 @@ function tryKind(rng: Rng, kind: Kind, nums: number[], level: Level): Built | nu
     }
     case 'diffNum':
       return buildDiffNum(rng, nums, randRank(rng), randRank(rng))
+    case 'whichNum': {
+      const t = rng.pick(['sumParity', 'sumParity', 'sumCmp', 'diff13', 'mid'] as const)
+      const cond: Cond =
+        t === 'diff13'
+          ? { t, cmp: rng.pick(['less', 'more', 'equal'] as const), v: rng.int(2, 6) }
+          : t === 'sumParity'
+            ? { t, parity: rng.pick(['even', 'odd'] as const) }
+            : t === 'sumCmp'
+              ? { t, cmp: rng.pick(['more', 'less'] as const), v: rng.int(10, 16) }
+              : { t: 'mid', rel: rng.pick(['greater', 'smaller'] as const) }
+      return buildWhichNum(nums, cond)
+    }
+    case 'digitPair': {
+      const p1 = rng.pick<0 | 1>([0, 1])
+      const p2 = rng.pick<1 | 2>(p1 === 0 ? [1, 2] : [2])
+      return buildDigitPair(rng, nums, randRank(rng), p1, p2, rng.pick(['+', '+', '-'] as const))
+    }
+    case 'modDigit': {
+      const delta = (level === 'easy' ? 1 : rng.int(1, 2)) * (rng.chance(0.5) ? 1 : -1)
+      const at = rng.pick<0 | 1 | 2>(level === 'hard' ? [0, 1, 2] : [0, 2])
+      const op = rng.chance(0.8) ? rng.pick(OPS[level]) : undefined
+      return buildModDigit(rng, nums, delta, at, op, randRank(rng), rng.pick<0 | 1 | 2>([0, 1, 2]))
+    }
+    case 'diffDigit': {
+      // mostly the highest and the lowest, as in the exam; sometimes any two ranks. A digit position, or the sum of the digits
+      const ranks: [Rank, Rank] = rng.chance(0.6) ? [{ n: 1, dir: 'highest' }, { n: 1, dir: 'lowest' }] : [randRank(rng), randRank(rng)]
+      return buildDiffDigit(rng, nums, ranks[0], ranks[1], rng.pick<0 | 1 | 2 | 'sum'>([0, 1, 1, 2, 'sum']))
+    }
   }
 }
 
 const POSITION: Kind[] = ['rank', 'nbr', 'digit', 'between']
-const COUNT: Kind[] = ['cond', 'opCount']
-const MODIFIED: Kind[] = ['opRank', 'opCount2']
-const CALC: Kind[] = ['calc', 'diffNum']
+const COUNT: Kind[] = ['cond', 'opCount', 'whichNum']
+const MODIFIED: Kind[] = ['opRank', 'opCount2', 'modDigit']
+const CALC: Kind[] = ['calc', 'diffNum', 'diffDigit', 'digitPair']
 
 function plan(rng: Rng, level: Level, type: NumQType): Kind[] {
   const many = (pool: Kind[]) => Array.from({ length: 5 }, () => rng.pick(pool))
