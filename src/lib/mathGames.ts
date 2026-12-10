@@ -239,6 +239,48 @@ export const QUADRATIC_GAMES: MathGame[] = [
   },
 ]
 
+/** Data Interpretation: practice from the bank of PDF sets or fresh generated ones, keep the sets you like, revisit favourites. */
+export const DI_GAMES: MathGame[] = [
+  {
+    id: 'di-practice',
+    title: 'DI Practice',
+    description: 'Pick the type of data (pie, line, bar, table, caselet or a mix), difficulty, number of sets and questions per set. Practise from the bank or from freshly generated sets.',
+    to: '/maths/di',
+    icon: '📊',
+    cta: 'Practise',
+    stats: false,
+  },
+  {
+    id: 'di-bank',
+    title: 'DI Bank',
+    description: 'Every set from your DI PDFs, tagged by chart type and difficulty. Open any set, practise it or study its solutions.',
+    to: '/maths/di/browse?view=bank',
+    icon: '🗂',
+    cta: 'Browse',
+    tag: 'Bank',
+    stats: false,
+  },
+  {
+    id: 'di-mine',
+    title: 'My DI Bank',
+    description: 'Generated sets you liked and added to your own bank, ready to practise again.',
+    to: '/maths/di/browse?view=mine',
+    icon: '📥',
+    cta: 'Open',
+    tag: 'Bank',
+    stats: false,
+  },
+  {
+    id: 'di-favourites',
+    title: 'Favourite DI Sets',
+    description: 'Sets you starred: go through them one by one with the answers, solutions and shortcuts.',
+    to: '/maths/di/browse?view=favs',
+    icon: '★',
+    cta: 'Open',
+    stats: false,
+  },
+]
+
 /** Pace and memory games: hold numbers in your head and keep up with the clock. */
 export const PACE_GAMES: MathGame[] = [
   {
@@ -307,6 +349,13 @@ export const MATH_SECTIONS: MathSection[] = [
     blurb: 'Solve two equations and compare x and y: practise in the game, and build a bank of questions with exact worked solutions.',
     icon: 'x²',
     games: QUADRATIC_GAMES,
+  },
+  {
+    id: 'di',
+    title: 'Data Interpretation',
+    blurb: 'Pie charts, line charts, bar graphs, tables and caselets: practise from your PDF bank or fresh generated sets, keep the ones you like, and revisit favourites with solutions and shortcuts.',
+    icon: '📊',
+    games: DI_GAMES,
   },
   {
     id: 'shortcuts',

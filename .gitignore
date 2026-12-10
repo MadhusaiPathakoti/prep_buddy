@@ -25,3 +25,6 @@ dist-ssr
 
 # curated English bank: blind reviewer views (generated, contain no keys)
 content/english/_blind/
+
+# DI bank: imported from third-party PDFs, kept out of git
+public/di-bank/

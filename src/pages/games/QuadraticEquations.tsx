@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import MathSetup from '../../components/MathSetup'
 import { generateQuadraticQuestions, type QuadraticDifficulty } from '../../lib/quadratic'
 
@@ -11,13 +12,43 @@ export default function QuadraticEquations() {
         <p>
           Two quadratic equations, one in x and one in y: decide the relation between x and y, exactly as in the Prelims. Medium and hard sessions
           also include the surd type, like 5x² + 10√5x + 25 = 0. Wrong options eliminate themselves. The review shows the factorisation of each equation
-          and the root sets.
+          the root sets, and the signs, sum and product of the roots.
         </p>
       }
       learn={
         <>
           <p>
             <strong>Factorise:</strong> x² − 7x + 12 = 0 → (x − 3)(x − 4) = 0 → x = 3, 4. Find two numbers with product +12 and sum −7.
+          </p>
+          <p>
+            <strong>Signs between the terms (write it with x² positive).</strong> The constant is the product of the roots and the OPPOSITE of the x term is their sum.
+          </p>
+          <ul className="ml-5 list-disc">
+            <li>
+              <strong>+ + +</strong> (x² + 5x + 6): product +, sum − → both roots negative (−2, −3).
+            </li>
+            <li>
+              <strong>+ − +</strong> (x² − 5x + 6): product +, sum + → both roots positive (2, 3).
+            </li>
+            <li>
+              <strong>+ + −</strong> (x² + x − 6): product − → one root of each sign, the negative one larger in size (−3, 2).
+            </li>
+            <li>
+              <strong>+ − −</strong> (x² − x − 6): product − → one root of each sign, the positive one larger in size (3, −2).
+            </li>
+          </ul>
+          <p>
+            <strong>Sum and product:</strong> roots add up to −b/a and multiply to c/a. Use them to find the roots (two numbers with that sum and product) and to check
+            your answer. If both roots of x are positive and both roots of y are negative, x &gt; y without solving. D = b² − 4ac: D &gt; 0 two roots, D = 0 equal
+            roots, D &lt; 0 no real roots (no relation can be established).
+          </p>
+          <p>
+            <strong>Quick checks:</strong> a + b + c = 0 means x = 1 is a root (the other is c/a); a − b + c = 0 means x = −1 is a root. Always compare the smallest and largest
+            root of each variable, never one root against one root. The full list of formulae is in the{' '}
+            <Link to="/study/math/quadratic-equations" className="font-semibold text-indigo-600 dark:text-indigo-400 underline">
+              Quadratic Equations chapter of the Formulae Book
+            </Link>
+            .
           </p>
           <p>
             <strong>Compare the sets:</strong> if every x is bigger than every y → x &gt; y. If the smallest x equals the biggest y → x ≥ y.

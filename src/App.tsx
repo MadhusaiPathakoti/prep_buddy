@@ -36,6 +36,8 @@ const ChapterPractice = lazy(() => import('./pages/arithmetic/ChapterPractice'))
 const QuadraticBank = lazy(() => import('./pages/quant/QuadraticBank'))
 const QuantityComparison = lazy(() => import('./pages/games/QuantityComparison'))
 const SeriesWarmup = lazy(() => import('./pages/games/SeriesWarmup'))
+const DiHome = lazy(() => import('./pages/di/DiHome'))
+const DiBrowse = lazy(() => import('./pages/di/DiBrowse'))
 const MissingNumberSeries = lazy(() => import('./pages/games/MissingNumberSeries'))
 const WrongNumberSeries = lazy(() => import('./pages/games/WrongNumberSeries'))
 const FlashChain = lazy(() => import('./pages/games/FlashChain'))
@@ -192,6 +194,8 @@ export default function App() {
           <Route path="/maths/arithmetic/:chapter" element={<ChapterPractice />} />
           <Route path="/maths/quantity-comparison" element={<QuantityComparison />} />
           <Route path="/maths/series-warmup" element={<SeriesWarmup />} />
+          <Route path="/maths/di" element={<DiHome />} />
+          <Route path="/maths/di/browse" element={<DiBrowse />} />
           <Route path="/maths/missing-number-series" element={<MissingNumberSeries />} />
           <Route path="/maths/wrong-number-series" element={<WrongNumberSeries />} />
           <Route path="/maths/flash-chain" element={<FlashChain />} />

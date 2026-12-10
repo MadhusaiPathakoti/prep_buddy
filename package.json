@@ -25,6 +25,7 @@
     "verify:vedic": "tsx scripts/verify-vedic.ts",
     "verify:surds": "tsx scripts/verify-surds.ts",
     "verify:series-games": "tsx scripts/verify-series-games.ts",
+    "verify:di": "tsx scripts/verify-di.ts",
     "verify:sudoku": "tsx scripts/verify-sudoku.ts",
     "verify:kakuro": "tsx scripts/verify-kakuro.ts",
     "verify:kenken": "tsx scripts/verify-kenken.ts",

@@ -121,6 +121,36 @@ function finish(v: string, sq: string, A: number, B: number, C: number, roots: F
   return { text: standard, roots, work }
 }
 
+
+// ---------- the signs, sum and product of the roots (shown in the review) ----------
+
+/** What the sum and product of two roots say about their signs: how people read "the signs between the terms". */
+function signNature(sumSign: number, prodSign: number, equal: boolean): string {
+  if (equal) return `the two roots are equal (a repeated root, D = 0), ${sumSign > 0 ? 'both positive' : sumSign < 0 ? 'both negative' : 'both zero'}`
+  if (prodSign === 0) return 'the product is 0, so one root is 0 and the other is the sum'
+  if (prodSign > 0) return sumSign > 0 ? 'product + and sum +: both roots are positive' : 'product + and sum −: both roots are negative'
+  if (sumSign === 0) return 'product − and sum 0: equal in size, opposite in sign'
+  return sumSign > 0 ? 'product −: one root of each sign; sum +, so the positive root is larger in size' : 'product −: one root of each sign; sum −, so the negative root is larger in size'
+}
+const signOf = (n: number) => (n > 0 ? 1 : n < 0 ? -1 : 0)
+
+/** "x: sum of roots = 7, product = 12 → product + and sum +: both roots are positive" for a rational-root equation. */
+function factsRational(v: string, roots: Frac[]): string {
+  const [a, b] = roots
+  const sum = frac(a.n * b.d + b.n * a.d, a.d * b.d)
+  const prod = frac(a.n * b.n, a.d * b.d)
+  return `${v}: sum of roots = ${fracText(sum)}, product = ${fracText(prod)} → ${signNature(signOf(sum.n), signOf(prod.n), cmp(a, b) === 0)}`
+}
+
+/** The same for roots p√k and q√k (sum = (p + q)√k, product = pqk). */
+function factsSurd(v: string, k: number, p: number, q: number): string {
+  const s = p + q
+  const prod = p * q * k
+  const sumText = s === 0 ? '0' : `${s === 1 ? '' : s === -1 ? '−' : String(s).replace('-', '−')}√${k}`
+  return `${v}: sum of roots = ${sumText}, product = ${String(prod).replace('-', '−')} → ${signNature(signOf(s), signOf(prod), p === q)}`
+}
+
+
 // ---------- surd-root equations ----------
 
 /** A root of the form c·√k, with k squarefree (2, 3, 5 or 6) so that two different k are never equal. */
@@ -227,7 +257,10 @@ function makeSurd(level: 'medium' | 'hard', target: number): MCQQuestion | null 
     correctMeaning: OPTIONS[rel],
     options: [...OPTIONS],
     hint: 'Divide through by the leading coefficient. The roots are multiples of one surd, p√k and q√k: p + q is minus the coefficient of the √ term, and p × q × k is the constant.',
-    explanation: `I. ${x.work}\nII. ${y.work}\n${rootsText(x, 'x')} and ${rootsText(y, 'y')} → ${OPTIONS[rel]}.`,
+    explanation: `I. ${x.work}\nII. ${y.work}\n${rootsText(x, 'x')} and ${rootsText(y, 'y')} → ${OPTIONS[rel]}.
+Signs, sum and product of the roots:
+${factsSurd('x', x.roots[0].k, x.roots[0].c, x.roots[1].c)}
+${factsSurd('y', y.roots[0].k, y.roots[0].c, y.roots[1].c)}`,
   }
 }
 
@@ -247,8 +280,11 @@ function make(level: Level, target: number): MCQQuestion | null {
     term: 'What is the relation between x and y?',
     correctMeaning: OPTIONS[rel],
     options: [...OPTIONS],
-    hint: 'Factorise each equation to get both roots, then compare the smallest and largest root of x with those of y.',
-    explanation: `I. ${x.work}\nII. ${y.work}\n${rootsText(x, 'x')} and ${rootsText(y, 'y')} → ${OPTIONS[rel]}.`,
+    hint: 'Factorise each equation (find two numbers with the right sum and product), then compare the smallest and largest root of x with those of y. The signs of the terms already tell you the signs of the roots.',
+    explanation: `I. ${x.work}\nII. ${y.work}\n${rootsText(x, 'x')} and ${rootsText(y, 'y')} → ${OPTIONS[rel]}.
+Signs, sum and product of the roots:
+${factsRational('x', x.roots)}
+${factsRational('y', y.roots)}`,
   }
 }
 

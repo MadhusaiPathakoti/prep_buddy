@@ -7,6 +7,7 @@ import vedic from './parts/vedic'
 import pythagorean from './parts/pythagorean'
 import exponents from './chapters/exponents'
 import surds from './chapters/surds'
+import quadraticEquations from './chapters/quadratic-equations'
 import numberSystem from './chapters/number-system'
 import numberSeries from './chapters/number-series'
 import timeSpeedDistance from './chapters/time-speed-distance'
@@ -54,6 +55,7 @@ export const MATH_SECTIONS: MathSection[] = [
     docs: [
       exponents,
       surds,
+      quadraticEquations,
       numberSystem,
       numberSeries,
       timeSpeedDistance,

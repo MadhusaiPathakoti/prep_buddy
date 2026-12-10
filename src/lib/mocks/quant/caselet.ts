@@ -325,11 +325,11 @@ function pop(rng: Rng, d: MockDifficulty): { stimulus: Stimulus; qs: Q[] } {
 }
 
 // ------------------------------------------------------------------ public
-export function genCaselet(rng: Rng, d: MockDifficulty, count: number): Group[] {
+export function genCaselet(rng: Rng, d: MockDifficulty, count: number, perGroup = 5): Group[] {
   const groups: Group[] = []
   let left = count
   while (left > 0) {
-    const n = Math.min(5, left)
+    const n = Math.min(perGroup, left)
     let made: Group | null = null
     for (let tries = 0; tries < 80 && !made; tries++) {
       try {

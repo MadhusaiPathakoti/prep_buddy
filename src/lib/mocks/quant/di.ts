@@ -439,6 +439,8 @@ const tPieSum: Template = (rng, g) => {
 }
 
 export const MEDIUM_TEMPLATES: Template[] = [tDiff, tSumCats, tAvgCats, tSumSer, tAvgSer, tRatio, tPctOf, tPctChange, tPctMore, tAngle]
+/** Beginner level of the DI practice game: the plain read-and-compute questions only. */
+export const EASY_TEMPLATES: Template[] = [tDiff, tSumCats, tAvgCats, tSumSer, tAvgSer, tRatio]
 export const HARD_ONLY: Template[] = [tShareAll, tRatioSums, tDiffSums, tAvgDiff, tShareGrand, tProj, tMixPct, tArgmax]
 export const PIE_EXTRAS: Template[] = [tAngle, tSharePie, tPieSum]
 
@@ -547,8 +549,8 @@ export function finish(rng: Rng, c: Cand, st: Stimulus, topic: DiTopic, grid?: G
 }
 
 /** Draw `n` questions with distinct template ids. */
-export function drawQuestions(rng: Rng, g: Grid, st: Stimulus, topic: 'di-table' | 'di-bar' | 'di-line' | 'di-pie', d: MockDifficulty, n: number, extra: Template[] = []): QuestionDraft[] {
-  const pool: Template[] = d === 'hard' ? [...HARD_ONLY, ...HARD_ONLY, ...MEDIUM_TEMPLATES, ...extra] : [...MEDIUM_TEMPLATES, ...extra]
+export function drawQuestions(rng: Rng, g: Grid, st: Stimulus, topic: 'di-table' | 'di-bar' | 'di-line' | 'di-pie', d: MockDifficulty | 'easy', n: number, extra: Template[] = []): QuestionDraft[] {
+  const pool: Template[] = d === 'easy' ? [...EASY_TEMPLATES, ...extra.filter((t) => t === tAngle)] : d === 'hard' ? [...HARD_ONLY, ...HARD_ONLY, ...MEDIUM_TEMPLATES, ...extra] : [...MEDIUM_TEMPLATES, ...extra]
   const out: QuestionDraft[] = []
   const used = new Set<string>()
   let attempts = 0
@@ -556,7 +558,7 @@ export function drawQuestions(rng: Rng, g: Grid, st: Stimulus, topic: 'di-table'
     const t = rng.pick(pool)
     let c: Cand | null = null
     try {
-      c = t(rng, g, d)
+      c = t(rng, g, d === 'easy' ? 'medium' : d)
     } catch (e) {
       if (!(e instanceof Reject)) throw e
     }
@@ -949,11 +951,11 @@ export function buildPie(rng: Rng, d: MockDifficulty): GridSet {
 }
 
 // ------------------------------------------------------------------ public generators
-function wrapGroups(rng: Rng, d: MockDifficulty, count: number, topic: 'di-table' | 'di-bar' | 'di-line' | 'di-pie', mk: () => GridSet, extra: Template[] = []): Group[] {
+function wrapGroups(rng: Rng, d: MockDifficulty | 'easy', count: number, topic: 'di-table' | 'di-bar' | 'di-line' | 'di-pie', mk: () => GridSet, extra: Template[] = [], perGroup = 5): Group[] {
   const groups: Group[] = []
   let left = count
   while (left > 0) {
-    const n = Math.min(5, left)
+    const n = Math.min(perGroup, left)
     let made: Group | null = null
     for (let i = 0; i < 40 && !made; i++) {
       try {
@@ -971,16 +973,23 @@ function wrapGroups(rng: Rng, d: MockDifficulty, count: number, topic: 'di-table
   return groups
 }
 
-export function genDiTable(rng: Rng, d: MockDifficulty, count: number): Group[] {
-  return wrapGroups(rng, d, count, 'di-table', () => (d === 'hard' && rng.chance(0.55) ? buildDerived(rng, 'di-table') : buildGrid(rng, d, 'di-table')))
+export type DiLevel = MockDifficulty | 'easy'
+/** Builders only know medium and hard; the beginner level uses medium data with the plainer questions. */
+const dataLevel = (d: DiLevel): MockDifficulty => (d === 'easy' ? 'medium' : d)
+
+export function genDiTable(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
+  const dl = dataLevel(d)
+  return wrapGroups(rng, d, count, 'di-table', () => (dl === 'hard' && rng.chance(0.55) ? buildDerived(rng, 'di-table') : buildGrid(rng, dl, 'di-table')), [], perGroup)
 }
-export function genDiBar(rng: Rng, d: MockDifficulty, count: number): Group[] {
-  return wrapGroups(rng, d, count, 'di-bar', () => (d === 'hard' && rng.chance(0.45) ? buildDerived(rng, 'di-bar') : buildGrid(rng, d, 'di-bar')))
+export function genDiBar(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
+  const dl = dataLevel(d)
+  return wrapGroups(rng, d, count, 'di-bar', () => (dl === 'hard' && rng.chance(0.45) ? buildDerived(rng, 'di-bar') : buildGrid(rng, dl, 'di-bar')), [], perGroup)
 }
-export function genDiLine(rng: Rng, d: MockDifficulty, count: number): Group[] {
-  return wrapGroups(rng, d, count, 'di-line', () => (d === 'hard' && rng.chance(0.45) ? buildDerived(rng, 'di-line') : buildGrid(rng, d, 'di-line')))
+export function genDiLine(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
+  const dl = dataLevel(d)
+  return wrapGroups(rng, d, count, 'di-line', () => (dl === 'hard' && rng.chance(0.45) ? buildDerived(rng, 'di-line') : buildGrid(rng, dl, 'di-line')), [], perGroup)
 }
-export function genDiPie(rng: Rng, d: MockDifficulty, count: number): Group[] {
-  return wrapGroups(rng, d, count, 'di-pie', () => buildPie(rng, d), PIE_EXTRAS)
+export function genDiPie(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
+  return wrapGroups(rng, d, count, 'di-pie', () => buildPie(rng, dataLevel(d)), PIE_EXTRAS, perGroup)
 }
 
