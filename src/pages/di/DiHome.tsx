@@ -126,7 +126,7 @@ export default function DiHome() {
           <TagChips value={tags} onChange={setTags} available={source === 'new' ? GENERATABLE_TAGS : undefined} />
         </Section>
 
-        <Section title="Difficulty">
+        <Section title="Difficulty" hint="New sets: easy = percentages, averages and ratios from the data; medium = adds totals across series, shares and comparisons, often on data you must derive first; hard = two-step questions that combine values, apply changes, then compare. Bank sets are graded by the length of their working.">
           {(['mixed', 'easy', 'medium', 'hard'] as Level[]).map((l) => (
             <button key={l} onClick={() => setLevel(l)} className={pill(level === l)}>
               {l === 'mixed' ? 'Any / mixed' : l[0].toUpperCase() + l.slice(1)}

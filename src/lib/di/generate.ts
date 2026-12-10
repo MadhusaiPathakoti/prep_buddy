@@ -12,12 +12,18 @@ import { GENERATABLE_TAGS, type DiDifficulty, type DiQuestion, type DiRecipe, ty
  * (tag, level, questions per set, seed), which is how a saved set can be rebuilt on another device.
  */
 
+/** Version stamped on every newly generated set (see DiRecipe.v). */
+export const ENGINE_VERSION = 2
+
 export const MAX_PER_SET = 8
 export const MIN_PER_SET = 3
 
-function build(tag: DiTag, level: DiDifficulty, perSet: number, seed: number): Group | null {
+/** Engine level for a practice level. v2 is one step tougher at every level; v1 (no version) is how the first sets were built. */
+const ENGINE_V2: Record<DiDifficulty, DiLevel> = { easy: 'medium', medium: 'hard', hard: 'tough' }
+
+function build(tag: DiTag, level: DiDifficulty, perSet: number, seed: number, v: number): Group | null {
   const rng = createRng(seed)
-  const d: DiLevel = level
+  const d: DiLevel = v >= 2 ? ENGINE_V2[level] : level
   const groups =
     tag === 'pie'
       ? genDiPie(rng, d, perSet, perSet)
@@ -27,7 +33,7 @@ function build(tag: DiTag, level: DiDifficulty, perSet: number, seed: number): G
           ? genDiLine(rng, d, perSet, perSet)
           : tag === 'table'
             ? genDiTable(rng, d, perSet, perSet)
-            : genCaselet(rng, level === 'hard' ? 'hard' : 'medium', perSet, perSet)
+            : genCaselet(rng, (v >= 2 ? level !== 'easy' : level === 'hard') ? 'hard' : 'medium', perSet, perSet)
   return groups[0] ?? null
 }
 
@@ -35,12 +41,12 @@ function build(tag: DiTag, level: DiDifficulty, perSet: number, seed: number): G
 export function generateSet(recipe: DiRecipe): DiSet | null {
   let group: Group | null = null
   try {
-    group = build(recipe.tag, recipe.difficulty, recipe.perSet, recipe.seed)
+    group = build(recipe.tag, recipe.difficulty, recipe.perSet, recipe.seed, recipe.v ?? 1)
   } catch {
     return null
   }
   if (!group || !group.stimulus || group.questions.length === 0) return null
-  const id = `gen-${recipe.tag}-${recipe.difficulty[0]}${recipe.perSet}-${recipe.seed.toString(36)}`
+  const id = `gen${(recipe.v ?? 1) >= 2 ? (recipe.v ?? 1) : ''}-${recipe.tag}-${recipe.difficulty[0]}${recipe.perSet}-${recipe.seed.toString(36)}`
   const questions: DiQuestion[] = group.questions.map((q, i) => ({
     id: `${id}-q${i + 1}`,
     stem: q.stem,
@@ -88,7 +94,7 @@ export function generateSets(o: GenerateOptions): DiSet[] {
     let set: DiSet | null = null
     // a seed the engine cannot finish is skipped; if the wanted size keeps failing, a smaller set is better than none
     for (let size = o.perSet; size >= MIN_PER_SET && !set; size--) {
-      for (let tries = 0; tries < 8 && !set; tries++) set = generateSet({ tag, difficulty: level, perSet: size, seed: randomSeed() })
+      for (let tries = 0; tries < 8 && !set; tries++) set = generateSet({ tag, difficulty: level, perSet: size, seed: randomSeed(), v: ENGINE_VERSION })
     }
     if (set) out.push(set)
   }

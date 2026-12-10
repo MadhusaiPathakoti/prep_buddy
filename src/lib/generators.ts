@@ -102,9 +102,10 @@ export function generatePythagoreanQuestions(minA: number, maxA: number, count: 
 export type RatioDifficulty = 'basic' | 'advanced'
 
 /** Fraction -> percentage questions, e.g. 1/9 -> 11.11 */
-export function generateRatioQuestions(maxDenominator: number, difficulty: RatioDifficulty, count: number): Question[] {
+export function generateRatioQuestions(maxDenominator: number, difficulty: RatioDifficulty, count: number, minDenominator = 2): Question[] {
   const pool: Question[] = []
-  for (let d = 2; d <= maxDenominator; d++) {
+  // a fraction below 1 needs a denominator of at least 2, so a minimum of 1 behaves like 2
+  for (let d = Math.max(2, minDenominator); d <= maxDenominator; d++) {
     const numerators = difficulty === 'basic' ? [1] : Array.from({ length: d - 1 }, (_, i) => i + 1)
     for (const n of numerators) {
       if (n >= d) continue

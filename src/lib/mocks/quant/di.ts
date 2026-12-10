@@ -438,11 +438,84 @@ const tPieSum: Template = (rng, g) => {
   return { id: 'pieSum', stem: `What is the total of ${g.cellP(s, c1)} and ${g.cellP(s, c2)}?`, kind: 'int', v, wrong: [vabs(a, b)], used: [[s, c1], [s, c2]], steps: [`Total = ${fv(a)} + ${fv(b)} = {R}`] }
 }
 
+// ---- the tougher "tough" level: two-step questions that combine cells before comparing them
+const cell3 = (rng: Rng, g: Grid, d: MockDifficulty): [number, number][] => {
+  const [x, y] = cells2(rng, g, d)
+  const S = g.series.length
+  const C = g.cats.length
+  let z: [number, number] = [rng.int(0, S - 1), rng.int(0, C - 1)]
+  for (let i = 0; i < 20 && ((z[0] === x[0] && z[1] === x[1]) || (z[0] === y[0] && z[1] === y[1])); i++) z = [rng.int(0, S - 1), rng.int(0, C - 1)]
+  return [x, y, z]
+}
+const tSumPct: Template = (rng, g, d) => {
+  const x = cells2(rng, g, d)
+  const [a, b] = [vv(g, x[0]), vv(g, x[1])]
+  const p = rng.pick([10, 20, 25, 30, 40, 60, 75])
+  const sum = vadd(a, b)
+  const v = vmul(sum, vdiv(lit(p), lit(100)))
+  return { id: 'sumPct', stem: `What is ${p}% of the sum of ${pc(g, x[0])} and ${pc(g, x[1])}?`, kind: 'dec', v, wrong: [vmul(a, vdiv(lit(p), lit(100))), sum], used: [x[0], x[1]], steps: [`Sum = ${fv(a)} + ${fv(b)} = ${fv(sum)}`, `${p}% of the sum = ${p} × ${fv(sum)} ÷ 100 = {R}`] }
+}
+const tSumMinus: Template = (rng, g, d) => {
+  const [x, y, z] = cell3(rng, g, d)
+  if ((x[0] === z[0] && x[1] === z[1]) || (y[0] === z[0] && y[1] === z[1])) return null
+  const [a, b, c] = [vv(g, x), vv(g, y), vv(g, z)]
+  const sum = vadd(a, b)
+  if (feq(sum.val, c.val)) return null
+  const v = vabs(sum, c)
+  const [big, small] = bigSmall(sum, c)
+  return { id: 'sumMinus', stem: `What is the difference between the sum of ${pc(g, x)} and ${pc(g, y)}, and ${pc(g, z)}?`, kind: 'int', v, wrong: [vadd(sum, c)], used: [x, y, z], steps: [`Sum = ${fv(a)} + ${fv(b)} = ${fv(sum)}`, `Difference = ${fv(big)} − ${fv(small)} = {R}`] }
+}
+const tSumPctOf: Template = (rng, g, d) => {
+  const [x, y, z] = cell3(rng, g, d)
+  if ((x[0] === z[0] && x[1] === z[1]) || (y[0] === z[0] && y[1] === z[1])) return null
+  const [a, b, c] = [vv(g, x), vv(g, y), vv(g, z)]
+  const sum = vadd(a, b)
+  const v = pctOf(sum, c)
+  return { id: 'sumPctOf', stem: `The sum of ${pc(g, x)} and ${pc(g, y)} is what percent of ${pc(g, z)}?`, kind: 'pct', v, wrong: [pctOf(c, sum)], used: [x, y, z], steps: [`Sum = ${fv(a)} + ${fv(b)} = ${fv(sum)}`, `Required % = (sum ÷ base) × 100 = (${fv(sum)} ÷ ${fv(c)}) × 100 = {R}`] }
+}
+const tCondRatio: Template = (rng, g, d) => {
+  const x = cells2(rng, g, d)
+  const [a, b] = [vv(g, x[0]), vv(g, x[1])]
+  const p = rng.pick([10, 20, 25, 50])
+  const q = rng.pick([10, 20, 25, 40])
+  const na = vmul(a, vdiv(lit(100 + p), lit(100)))
+  const nb = vmul(b, vdiv(lit(100 - q), lit(100)))
+  return { id: 'condRatio', stem: `If ${pc(g, x[0])} increases by ${p}% and ${pc(g, x[1])} decreases by ${q}%, what will be the new ratio of the first to the second?`, kind: 'ratio', ratio: [na, nb], wrong: [], used: [x[0], x[1]], steps: [`New first = ${fv(a)} × ${100 + p} ÷ 100 = ${fv(na)}`, `New second = ${fv(b)} × ${100 - q} ÷ 100 = ${fv(nb)}`, `Required ratio = ${fv(na)} : ${fv(nb)}`] }
+}
+const tTotalChange: Template = (rng, g) => {
+  if (g.pie || !g.additive || g.trivialSum || g.series.length < 2 || g.cats.length < 3) return null
+  const all = [...Array(g.series.length).keys()]
+  const [c1, c2] = rng.sample([...Array(g.cats.length).keys()], 2).sort((x, y) => x - y)
+  const t1 = vsum(all.map((s) => g.cell(s, c1)))
+  const t2 = vsum(all.map((s) => g.cell(s, c2)))
+  if (feq(t1.val, t2.val)) return null
+  const up = fcmp(t2.val, t1.val) > 0
+  const diff = vabs(t1, t2)
+  const v = pctOf(diff, t1)
+  return { id: 'totalChange', stem: `${cap(g.sumSerP('total', all, c2))} is what percent ${up ? 'more' : 'less'} than ${g.sumSerP('total', all, c1)}?`, kind: 'pct', v, wrong: [pctOf(diff, t2)], used: cellsOf(all, [c1, c2]), steps: [`Total for ${g.cats[c1]} = ${sumStr(all.map((s) => g.cell(s, c1)))} = ${fv(t1)}`, `Total for ${g.cats[c2]} = ${sumStr(all.map((s) => g.cell(s, c2)))} = ${fv(t2)}`, `Difference = ${fv(diff)}; base = ${fv(t1)} (the value after "than")`, `% ${up ? 'more' : 'less'} = (${fv(diff)} ÷ ${fv(t1)}) × 100 = {R}`] }
+}
+const tAvgPctOfAvg: Template = (rng, g) => {
+  if (g.pie || !g.additive || g.series.length < 2) return null
+  const [a, b] = rng.sample([...Array(g.series.length).keys()], 2)
+  const cs = catRange(rng, g, 3)
+  const xa = cs.map((c) => g.cell(a, c))
+  const xb = cs.map((c) => g.cell(b, c))
+  const aa = vavg(xa)
+  const ab = vavg(xb)
+  if (feq(aa.val, ab.val)) return null
+  const v = pctOf(aa, ab)
+  const n = cs.length
+  return { id: 'avgPctOfAvg', stem: `${g.catsPhrase(cs)}, ${aggOf('average', g.serP(a))} is what percent of ${aggOf('average', g.serP(b))}?`, kind: 'pct', v, wrong: [pctOf(ab, aa)], used: cellsOf([a, b], cs), steps: [`Average for ${g.series[a]} = (${sumStr(xa)}) ÷ ${n} = ${fv(aa)}`, `Average for ${g.series[b]} = (${sumStr(xb)}) ÷ ${n} = ${fv(ab)}`, `Required % = (${fv(aa)} ÷ ${fv(ab)}) × 100 = {R}`] }
+}
+
+export type DiLevel = MockDifficulty | 'easy' | 'tough'
 export const MEDIUM_TEMPLATES: Template[] = [tDiff, tSumCats, tAvgCats, tSumSer, tAvgSer, tRatio, tPctOf, tPctChange, tPctMore, tAngle]
 /** Beginner level of the DI practice game: the plain read-and-compute questions only. */
 export const EASY_TEMPLATES: Template[] = [tDiff, tSumCats, tAvgCats, tSumSer, tAvgSer, tRatio]
 export const HARD_ONLY: Template[] = [tShareAll, tRatioSums, tDiffSums, tAvgDiff, tShareGrand, tProj, tMixPct, tArgmax]
 export const PIE_EXTRAS: Template[] = [tAngle, tSharePie, tPieSum]
+/** Two-step questions: the pool of the 'tough' level. */
+export const TOUGH_ONLY: Template[] = [tSumPct, tSumMinus, tSumPctOf, tCondRatio, tTotalChange, tAvgPctOfAvg]
 
 // ------------------------------------------------------------------ finishing a candidate into a question
 /** Reduced, distinct ratio strings that differ from the correct one (a : b is already reduced). */
@@ -549,8 +622,15 @@ export function finish(rng: Rng, c: Cand, st: Stimulus, topic: DiTopic, grid?: G
 }
 
 /** Draw `n` questions with distinct template ids. */
-export function drawQuestions(rng: Rng, g: Grid, st: Stimulus, topic: 'di-table' | 'di-bar' | 'di-line' | 'di-pie', d: MockDifficulty | 'easy', n: number, extra: Template[] = []): QuestionDraft[] {
-  const pool: Template[] = d === 'easy' ? [...EASY_TEMPLATES, ...extra.filter((t) => t === tAngle)] : d === 'hard' ? [...HARD_ONLY, ...HARD_ONLY, ...MEDIUM_TEMPLATES, ...extra] : [...MEDIUM_TEMPLATES, ...extra]
+export function drawQuestions(rng: Rng, g: Grid, st: Stimulus, topic: 'di-table' | 'di-bar' | 'di-line' | 'di-pie', d: DiLevel, n: number, extra: Template[] = []): QuestionDraft[] {
+  const pool: Template[] =
+    d === 'easy'
+      ? [...EASY_TEMPLATES, ...extra.filter((t) => t === tAngle)]
+      : d === 'tough'
+        ? [...TOUGH_ONLY, ...TOUGH_ONLY, ...TOUGH_ONLY, ...HARD_ONLY, ...HARD_ONLY, tPctMore, tPctOf, tPctChange, ...extra.filter((t) => t === tSharePie), ...extra.filter((t) => t === tSharePie)]
+        : d === 'hard'
+          ? [...HARD_ONLY, ...HARD_ONLY, ...MEDIUM_TEMPLATES, ...extra]
+          : [...MEDIUM_TEMPLATES, ...extra]
   const out: QuestionDraft[] = []
   const used = new Set<string>()
   let attempts = 0
@@ -558,7 +638,7 @@ export function drawQuestions(rng: Rng, g: Grid, st: Stimulus, topic: 'di-table'
     const t = rng.pick(pool)
     let c: Cand | null = null
     try {
-      c = t(rng, g, d === 'easy' ? 'medium' : d)
+      c = t(rng, g, d === 'easy' ? 'medium' : d === 'tough' ? 'hard' : d)
     } catch (e) {
       if (!(e instanceof Reject)) throw e
     }
@@ -951,7 +1031,7 @@ export function buildPie(rng: Rng, d: MockDifficulty): GridSet {
 }
 
 // ------------------------------------------------------------------ public generators
-function wrapGroups(rng: Rng, d: MockDifficulty | 'easy', count: number, topic: 'di-table' | 'di-bar' | 'di-line' | 'di-pie', mk: () => GridSet, extra: Template[] = [], perGroup = 5): Group[] {
+function wrapGroups(rng: Rng, d: DiLevel, count: number, topic: 'di-table' | 'di-bar' | 'di-line' | 'di-pie', mk: () => GridSet, extra: Template[] = [], perGroup = 5): Group[] {
   const groups: Group[] = []
   let left = count
   while (left > 0) {
@@ -973,21 +1053,20 @@ function wrapGroups(rng: Rng, d: MockDifficulty | 'easy', count: number, topic: 
   return groups
 }
 
-export type DiLevel = MockDifficulty | 'easy'
-/** Builders only know medium and hard; the beginner level uses medium data with the plainer questions. */
-const dataLevel = (d: DiLevel): MockDifficulty => (d === 'easy' ? 'medium' : d)
+/** 'easy' is the plain read-and-compute level (medium data); 'tough' goes beyond hard: hard data and two-step questions. */
+const dataLevel = (d: DiLevel): MockDifficulty => (d === 'easy' ? 'medium' : d === 'tough' ? 'hard' : d)
 
 export function genDiTable(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
   const dl = dataLevel(d)
-  return wrapGroups(rng, d, count, 'di-table', () => (dl === 'hard' && rng.chance(0.55) ? buildDerived(rng, 'di-table') : buildGrid(rng, dl, 'di-table')), [], perGroup)
+  return wrapGroups(rng, d, count, 'di-table', () => (dl === 'hard' && rng.chance(d === 'tough' ? 0.85 : 0.55) ? buildDerived(rng, 'di-table') : buildGrid(rng, dl, 'di-table')), [], perGroup)
 }
 export function genDiBar(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
   const dl = dataLevel(d)
-  return wrapGroups(rng, d, count, 'di-bar', () => (dl === 'hard' && rng.chance(0.45) ? buildDerived(rng, 'di-bar') : buildGrid(rng, dl, 'di-bar')), [], perGroup)
+  return wrapGroups(rng, d, count, 'di-bar', () => (dl === 'hard' && rng.chance(d === 'tough' ? 0.8 : 0.45) ? buildDerived(rng, 'di-bar') : buildGrid(rng, dl, 'di-bar')), [], perGroup)
 }
 export function genDiLine(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
   const dl = dataLevel(d)
-  return wrapGroups(rng, d, count, 'di-line', () => (dl === 'hard' && rng.chance(0.45) ? buildDerived(rng, 'di-line') : buildGrid(rng, dl, 'di-line')), [], perGroup)
+  return wrapGroups(rng, d, count, 'di-line', () => (dl === 'hard' && rng.chance(d === 'tough' ? 0.8 : 0.45) ? buildDerived(rng, 'di-line') : buildGrid(rng, dl, 'di-line')), [], perGroup)
 }
 export function genDiPie(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
   return wrapGroups(rng, d, count, 'di-pie', () => buildPie(rng, dataLevel(d)), PIE_EXTRAS, perGroup)

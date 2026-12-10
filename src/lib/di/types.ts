@@ -48,6 +48,8 @@ export interface DiRecipe {
   difficulty: DiDifficulty
   perSet: number
   seed: number
+  /** Engine version. 2 = the tougher levels; missing = the first release, rebuilt with its original levels. */
+  v?: number
 }
 
 export interface DiSet {
