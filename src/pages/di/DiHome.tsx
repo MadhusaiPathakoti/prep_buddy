@@ -103,7 +103,7 @@ export default function DiHome() {
       </Link>
       <h1 className="mt-2 text-3xl font-extrabold text-slate-900 dark:text-slate-100">Data Interpretation</h1>
       <p className="mt-2 text-slate-500 dark:text-slate-400">
-        Study the data (pie chart, line graph, bar graph, table or caselet) and answer a set of questions. After each set you get the table worked out from
+        Study the data (pie chart, line graph, bar graph, table, caselet, Venn-style overlapping groups, a table with missing values or a radar chart) and answer a set of questions. After each set you get the table worked out from
         the data, every solution, and a shortcut for each question.
       </p>
       <div className="mt-3 flex flex-wrap gap-4 text-sm font-semibold text-indigo-600 dark:text-indigo-400">
@@ -122,7 +122,7 @@ export default function DiHome() {
         </Section>
         <p className="mt-2 text-xs text-slate-400 dark:text-slate-500">{info.blurb}</p>
 
-        <Section title="Type of data" hint={source === 'new' ? 'Pick one or more, or leave on “All types” for a mix. (Mixed-chart sets exist only in the bank.)' : undefined}>
+        <Section title="Type of data" hint={source === 'new' ? 'Pick one or more, or leave on “All types” for a mix. (Radar and mixed-chart sets exist only in the bank.)' : undefined}>
           <TagChips value={tags} onChange={setTags} available={source === 'new' ? GENERATABLE_TAGS : undefined} />
         </Section>
 

@@ -80,5 +80,8 @@ export const SET_STRATEGY: Record<string, string> = {
   bar: 'Bar graph: note the unit on the axis (and whether bars are stacked, grouped or double). Read exact values from the bar tops and write the few you need as a small table.',
   table: 'Table: look for missing cells or totals first and fill them. Row totals and column totals often unlock several questions at once.',
   caselet: 'Caselet: convert every sentence into a number or a ratio, then fill a small grid (rows × columns) or draw the Venn circles. Check that the cells add up to the total before using it.',
+  venn: 'Overlapping groups: write the given numbers on the regions of a Venn diagram (start from the overlap and the "only" regions), then use Total = Only A + Only B + Both + Neither. Exactly one = Only A + Only B; at least one = Total − Neither.',
+  missing: 'Missing data: every "?" sits in a row or column that has a total, so it equals total − the other values. Fill all the blanks first (the completed table is shown below), then answer from the full table.',
+  radar: 'Radar chart: each axis is one category and each ring a value, so read the point where the line crosses an axis. Treat it like a bar graph: write the few values the questions need and ignore the rest.',
   mixed: 'Mixed data: decide which chart or table each question uses, and combine only those figures. Note the units of each source and convert before you compare.',
 }

@@ -1,5 +1,5 @@
 import { genCaselet } from '../mocks/quant/caselet'
-import { genDiBar, genDiLine, genDiPie, genDiTable } from '../mocks/quant/di'
+import { genDiBar, genDiLine, genDiMissing, genDiPie, genDiTable } from '../mocks/quant/di'
 import type { DiLevel } from '../mocks/quant/di'
 import { createRng, randomSeed } from '../mocks/rng'
 import type { Group } from '../mocks/types'
@@ -13,7 +13,7 @@ import { GENERATABLE_TAGS, type DiDifficulty, type DiQuestion, type DiRecipe, ty
  */
 
 /** Version stamped on every newly generated set (see DiRecipe.v). */
-export const ENGINE_VERSION = 2
+export const ENGINE_VERSION = 3
 
 export const MAX_PER_SET = 8
 export const MIN_PER_SET = 3
@@ -24,6 +24,7 @@ const ENGINE_V2: Record<DiDifficulty, DiLevel> = { easy: 'medium', medium: 'hard
 function build(tag: DiTag, level: DiDifficulty, perSet: number, seed: number, v: number): Group | null {
   const rng = createRng(seed)
   const d: DiLevel = v >= 2 ? ENGINE_V2[level] : level
+  const caseletLevel = (v >= 2 ? level !== 'easy' : level === 'hard') ? 'hard' : 'medium'
   const groups =
     tag === 'pie'
       ? genDiPie(rng, d, perSet, perSet)
@@ -33,7 +34,11 @@ function build(tag: DiTag, level: DiDifficulty, perSet: number, seed: number, v:
           ? genDiLine(rng, d, perSet, perSet)
           : tag === 'table'
             ? genDiTable(rng, d, perSet, perSet)
-            : genCaselet(rng, (v >= 2 ? level !== 'easy' : level === 'hard') ? 'hard' : 'medium', perSet, perSet)
+            : tag === 'missing'
+              ? genDiMissing(rng, d, perSet, perSet)
+              : tag === 'venn'
+                ? genCaselet(rng, caseletLevel, perSet, perSet, 'venn')
+                : genCaselet(rng, caseletLevel, perSet, perSet, v >= 3 ? 'caselet' : 'all')
   return groups[0] ?? null
 }
 

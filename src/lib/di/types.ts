@@ -7,19 +7,22 @@ import type { Stimulus } from '../mocks/types'
  * and `mine` sets the person kept from the generated ones.
  */
 
-export type DiTag = 'table' | 'bar' | 'line' | 'pie' | 'caselet' | 'mixed'
-export const DI_TAGS: DiTag[] = ['pie', 'line', 'bar', 'table', 'caselet', 'mixed']
+export type DiTag = 'table' | 'bar' | 'line' | 'pie' | 'caselet' | 'venn' | 'missing' | 'radar' | 'mixed'
+export const DI_TAGS: DiTag[] = ['pie', 'line', 'bar', 'table', 'caselet', 'venn', 'missing', 'radar', 'mixed']
 export const DI_TAG_LABEL: Record<DiTag, string> = {
   pie: 'Pie charts',
   line: 'Line charts',
   bar: 'Bar graphs',
   table: 'Tables',
   caselet: 'Caselets',
+  venn: 'Venn / overlapping groups',
+  missing: 'Missing data (find the ?)',
+  radar: 'Radar charts',
   mixed: 'Mixed charts',
 }
-export const DI_TAG_ICON: Record<DiTag, string> = { pie: '◔', line: '📈', bar: '📊', table: '▦', caselet: '¶', mixed: '⧉' }
-/** Tags the app can generate fresh sets for (the engine has no combined-chart generator). */
-export const GENERATABLE_TAGS: DiTag[] = ['pie', 'line', 'bar', 'table', 'caselet']
+export const DI_TAG_ICON: Record<DiTag, string> = { pie: '◔', line: '📈', bar: '📊', table: '▦', caselet: '¶', venn: '⚭', missing: '❓', radar: '✳', mixed: '⧉' }
+/** Tags the app can generate fresh sets for (no generator for radar charts or for combined charts; those exist only in the bank). */
+export const GENERATABLE_TAGS: DiTag[] = ['pie', 'line', 'bar', 'table', 'caselet', 'venn', 'missing']
 
 export type DiDifficulty = 'easy' | 'medium' | 'hard'
 export const DI_DIFFICULTIES: DiDifficulty[] = ['easy', 'medium', 'hard']
@@ -48,7 +51,7 @@ export interface DiRecipe {
   difficulty: DiDifficulty
   perSet: number
   seed: number
-  /** Engine version. 2 = the tougher levels; missing = the first release, rebuilt with its original levels. */
+  /** Engine version. 3 = Venn and missing-data tags, caselets are paragraphs only; 2 = the tougher levels; missing = the first release, rebuilt with its original levels. */
   v?: number
 }
 

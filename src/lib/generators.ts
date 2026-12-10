@@ -1063,7 +1063,10 @@ export function getPercentDegreeConversions(): { percent: number; degrees: numbe
 export function generatePercentDegreeQuestions(direction: PercentDegreeDirection, count: number, range?: PercentDegreeRange): Question[] {
   const directions: ('percent-to-degree' | 'degree-to-percent')[] = direction === 'mixed' ? ['percent-to-degree', 'degree-to-percent'] : [direction]
   const pool: Question[] = []
-  for (const percent of PERCENT_DEGREE_VALUES) {
+  // With a range set, every whole and half percentage inside it is asked (1 to 10 gives 1, 1.5, 2, ... 10), not just the fixed list
+  const limited = !!range && (range.from != null || range.to != null)
+  const values = limited ? [...new Set([...PERCENT_DEGREE_VALUES, ...Array.from({ length: 200 }, (_, i) => (i + 1) / 2)])].sort((a, b) => a - b) : PERCENT_DEGREE_VALUES
+  for (const percent of values) {
     const degrees = Math.round(percent * 3.6 * 10) / 10
     if (!inPercentDegreeRange(percent, degrees, range)) continue
     const percentText = formatPercentDegreeNumber(percent)

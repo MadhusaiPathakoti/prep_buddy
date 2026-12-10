@@ -106,6 +106,9 @@ export interface Grid {
     pie: boolean
     pct: boolean
   }
+  /** Missing-data tables: called before / after a candidate question is built, so a set can insist on questions that read a blank cell. */
+  begin?: () => void
+  accept?: () => boolean
   /** Derived grids: the formula head and one derivation line per cell/category the question reads. */
   derive?: (cells: [number, number][]) => { head: string; lines: string[] }
 }
@@ -637,12 +640,14 @@ export function drawQuestions(rng: Rng, g: Grid, st: Stimulus, topic: 'di-table'
   while (out.length < n && attempts++ < 400) {
     const t = rng.pick(pool)
     let c: Cand | null = null
+    g.begin?.()
     try {
       c = t(rng, g, d === 'easy' ? 'medium' : d === 'tough' ? 'hard' : d)
     } catch (e) {
       if (!(e instanceof Reject)) throw e
     }
     if (!c || used.has(c.id)) continue
+    if (g.accept && !g.accept()) continue
     try {
       const q = finish(rng, c, st, topic, g)
       if (q && !out.some((o) => o.stem === q.stem)) {
@@ -1030,6 +1035,89 @@ export function buildPie(rng: Rng, d: MockDifficulty): GridSet {
   return { grid, stimulus }
 }
 
+/**
+ * Missing-data table: a table with row and column totals in which a few cells are shown as "?". Each blank is recovered from its row
+ * (or its column) total, so every question's recipe is built only from numbers the candidate can see. The completed table is the
+ * "worked out" table shown after the set.
+ */
+export function buildMissing(rng: Rng, d: DiLevel): GridSet {
+  const tough = d === 'tough'
+  const nBlank = tough ? 4 : d === 'hard' ? 3 : 2
+  let scn: GridScn
+  for (;;) {
+    scn = rng.pick(GRID_SCNS)
+    if (scn.serLabels.length >= (tough ? 4 : 3)) break
+  }
+  const nSer = tough ? 4 : rng.int(3, Math.min(4, scn.serLabels.length))
+  const nCat = tough ? 5 : rng.int(4, 5)
+  const startAt = scn.time ? rng.int(0, scn.cats.length - nCat) : 0
+  const cats = scn.cats.slice(startAt, startAt + nCat)
+  const labels = scn.style === 'tim' ? rng.sample(scn.serLabels, nSer).sort() : scn.serLabels.slice(0, nSer)
+  const data = matrix(rng, nSer, nCat, scn.lo, scn.hi)
+  const rowTot = data.map((r) => r.reduce((a, b) => a + b, 0))
+  const colTot = cats.map((_, c) => data.reduce((a, r) => a + r[c], 0))
+  const grand = rowTot.reduce((a, b) => a + b, 0)
+  // blanks sit in different rows and different columns, so each one is the only unknown of its row and of its column
+  const rows = rng.sample([...Array(nSer).keys()], nBlank)
+  const colsPick = rng.sample([...Array(nCat).keys()], nBlank)
+  const blanks = rows.map((r, i) => [r, colsPick[i]] as [number, number])
+  const isBlank = (s: number, c: number): boolean => blanks.some(([bs, bc]) => bs === s && bc === c)
+  const viaRow = new Map<string, boolean>(blanks.map(([s, c]) => [`${s},${c}`, rng.chance(0.55)]))
+  const touched = new Set<string>()
+  const refV = (r: number, c: number, val: number): V => ({ val: fdec(val, 2), rc: { t: 'ref', p: 0, r, c } })
+  const ref = (s: number, c: number): V => {
+    if (!isBlank(s, c)) return refV(s, c, data[s][c])
+    touched.add(`${s},${c}`)
+    if (viaRow.get(`${s},${c}`)) {
+      const others = cats.map((_, k) => k).filter((k) => k !== c).map((k) => refV(s, k, data[s][k]))
+      return vsub(refV(s, nCat, rowTot[s]), vsum(others))
+    }
+    const others = labels.map((_, k) => k).filter((k) => k !== s).map((k) => refV(k, c, data[k][c]))
+    return vsub(refV(nSer, c, colTot[c]), vsum(others))
+  }
+  const common = { series: labels, cats, time: scn.time, catWord: scn.catWord, catPlural: scn.catPlural, ref }
+  const grid =
+    scn.style === 'tim'
+      ? styleTim({ ...common, noun: scn.noun, serPlural: scn.serPlural })
+      : styleIn({ ...common, allWord: nSer === scn.serLabels.length ? (scn.allWord as string) : listAnd(labels), suffix: scn.suffix })
+  grid.trivialSum = true
+  grid.begin = () => touched.clear()
+  // at most ~40% of a set's questions may avoid the blanks entirely
+  let plain = 0
+  grid.accept = () => {
+    if (touched.size > 0) return true
+    if (plain >= 2) return false
+    plain++
+    return true
+  }
+  grid.derive = (cells) => ({
+    head: 'Values from the table (a "?" is found from the total of its row or column):',
+    lines: cells.map(([s, c]) => {
+      const v = fv(grid.cell(s, c))
+      touched.clear()
+      if (!isBlank(s, c)) return `${labels[s]}, ${cats[c]} = ${v}`
+      if (viaRow.get(`${s},${c}`)) {
+        const others = cats.map((_, k) => k).filter((k) => k !== c).map((k) => data[s][k])
+        return `${labels[s]}, ${cats[c]} = row total − the other values = ${rowTot[s]} − (${others.join(' + ')}) = ${v}`
+      }
+      const others = labels.map((_, k) => k).filter((k) => k !== s).map((k) => data[k][c])
+      return `${labels[s]}, ${cats[c]} = column total − the other values = ${colTot[c]} − (${others.join(' + ')}) = ${v}`
+    }),
+  })
+  const heading = `${scn.title(nSer, nCat)} (some values are missing)`
+  const columns = [scn.rowHdr, ...cats, 'Total']
+  const shown: (string | number)[][] = labels.map((l, s) => [l, ...cats.map((_, c) => (isBlank(s, c) ? '?' : data[s][c])), rowTot[s]])
+  shown.push(['Total', ...colTot, grand])
+  const full: (string | number)[][] = labels.map((l, s) => [l, ...data[s], rowTot[s]])
+  full.push(['Total', ...colTot, grand])
+  const stimulus: Stimulus = {
+    directions: 'Some values of the following table are missing (shown as ?). Find them using the totals and answer the questions that follow.',
+    parts: [{ kind: 'table', heading, columns, rows: shown }],
+    workings: [{ kind: 'table', heading: `${scn.title(nSer, nCat)} — completed table (each ? found from the totals)`, columns, rows: full }],
+  }
+  return { grid, stimulus }
+}
+
 // ------------------------------------------------------------------ public generators
 function wrapGroups(rng: Rng, d: DiLevel, count: number, topic: 'di-table' | 'di-bar' | 'di-line' | 'di-pie', mk: () => GridSet, extra: Template[] = [], perGroup = 5): Group[] {
   const groups: Group[] = []
@@ -1071,4 +1159,6 @@ export function genDiLine(rng: Rng, d: DiLevel, count: number, perGroup = 5): Gr
 export function genDiPie(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
   return wrapGroups(rng, d, count, 'di-pie', () => buildPie(rng, dataLevel(d)), PIE_EXTRAS, perGroup)
 }
-
+export function genDiMissing(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
+  return wrapGroups(rng, d, count, 'di-table', () => buildMissing(rng, d), [], perGroup)
+}

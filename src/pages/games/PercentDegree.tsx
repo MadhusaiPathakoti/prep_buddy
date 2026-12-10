@@ -190,7 +190,7 @@ export default function PercentDegree() {
         </div>
 
         <h2 className="mt-6 font-semibold text-slate-800 dark:text-slate-200">Range</h2>
-        <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Only conversions inside this range are asked, e.g. 1 to 10 or 5 to 50. Leave a box empty for no limit.</p>
+        <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Only conversions inside this range are asked, e.g. 1 to 10 or 5 to 50. With a range set, every whole and half percentage in it is asked (1 to 10 includes 4%, 7%, 8.5% …). Leave a box empty for no limit.</p>
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <span className="text-sm text-slate-600 dark:text-slate-300">Range of the</span>
           {RANGE_BY.map((r) => (

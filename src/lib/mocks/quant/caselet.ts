@@ -325,7 +325,10 @@ function pop(rng: Rng, d: MockDifficulty): { stimulus: Stimulus; qs: Q[] } {
 }
 
 // ------------------------------------------------------------------ public
-export function genCaselet(rng: Rng, d: MockDifficulty, count: number, perGroup = 5): Group[] {
+/** 'caselet' = the population-percentage paragraphs, 'venn' = overlapping groups (two or three sets), 'all' = both (the original mix). */
+export type CaseletKind = 'caselet' | 'venn' | 'all'
+
+export function genCaselet(rng: Rng, d: MockDifficulty, count: number, perGroup = 5, only: CaseletKind = 'all'): Group[] {
   const groups: Group[] = []
   let left = count
   while (left > 0) {
@@ -333,7 +336,12 @@ export function genCaselet(rng: Rng, d: MockDifficulty, count: number, perGroup 
     let made: Group | null = null
     for (let tries = 0; tries < 80 && !made; tries++) {
       try {
-        const kind = wpick<string>(rng, d === 'hard' ? [['venn3', 40], ['pop', 40], ['venn2', 20]] : [['venn2', 45], ['pop', 55]])
+        const kind =
+          only === 'caselet'
+            ? 'pop'
+            : only === 'venn'
+              ? wpick<string>(rng, d === 'hard' ? [['venn3', 65], ['venn2', 35]] : [['venn2', 100]])
+              : wpick<string>(rng, d === 'hard' ? [['venn3', 40], ['pop', 40], ['venn2', 20]] : [['venn2', 45], ['pop', 55]])
         const { stimulus, qs } = kind === 'venn3' ? venn3(rng) : kind === 'venn2' ? venn2(rng, d) : pop(rng, d)
         const order = rng.shuffle(qs)
         const out = []

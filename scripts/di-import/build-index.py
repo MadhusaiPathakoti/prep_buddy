@@ -7,7 +7,19 @@ Run after any importer:  python scripts/di-import/build-index.py
 import json, os, re, sys
 ROOT = os.path.join(os.path.dirname(__file__), '..', '..', 'public', 'di-bank')
 SETS = os.path.join(ROOT, 'sets')
-TAGS = {'table', 'bar', 'line', 'pie', 'caselet', 'mixed'}
+TAGS = {'table', 'bar', 'line', 'pie', 'caselet', 'venn', 'missing', 'radar', 'mixed'}
+# extra tags worked out from the text (a set keeps its basic tag too): overlapping-group paragraphs, tables with missing values, radar charts
+OVERLAP_WORDS = re.compile(r'\bonly\b|\bboth\b|\bat least one\b|\bneither\b|\ball (the )?(three|four|two)\b|\bnone of the\b|\bvenn\b|\bbut not\b|\bat most\b', re.I)
+MISSING = re.compile(r'\bmissing\b|dash represents|dash marks|incomplete|\bblank\b', re.I)
+RADAR = re.compile(r'radar|web chart|spider', re.I)
+
+def extra_tags(s):
+    text = s.get('directions', '') + ' ' + ' '.join(q['stem'] for q in s['questions'])
+    tags = list(s['tags'])
+    if ('caselet' in tags and (len(OVERLAP_WORDS.findall(text)) >= 4)) or re.search(r'\bvenn\b', text, re.I): tags.append('venn')
+    if MISSING.search(s.get('directions', '')): tags.append('missing')
+    if RADAR.search(s.get('directions', '')): tags.append('radar')
+    return list(dict.fromkeys(tags))
 
 def clean(s):
     if not isinstance(s, str): return s
@@ -25,6 +37,7 @@ for fn in sorted(os.listdir(SETS)):
         for q in s['questions']:
             q['stem'] = clean(q['stem']); q['options'] = [clean(o) for o in q['options']]; q['solution'] = clean(q.get('solution', ''))
         s['tags'] = [t for t in s.get('tags', []) if t in TAGS] or ['caselet']
+        s['tags'] = extra_tags(s)
         if not s['questions']: problems.append(f"{s['id']}: no questions")
         if not (s.get('images') or s.get('directions')): problems.append(f"{s['id']}: nothing to show")
         for i, q in enumerate(s['questions']):
