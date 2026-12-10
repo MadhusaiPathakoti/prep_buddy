@@ -17,6 +17,13 @@ export const REASONING_GAMES = [
     icon: 'D2@',
   },
   {
+    id: 'element-finder',
+    title: 'Element Finder',
+    description: 'A speed drill on one skill: name the element at a place in a row of letters, numbers and symbols — the 8th to the right of the 2nd number from the left end, or the same after the row is reversed. Four options, no counting.',
+    to: '/reasoning/element-finder',
+    icon: '5th',
+  },
+  {
     id: 'letter-pairs',
     title: 'Letter Pairs',
     description: 'In FINANCIAL, how many pairs of letters have the same gap as in the alphabet? Plus alphabetical-order word puzzles, with quick-solve tips.',

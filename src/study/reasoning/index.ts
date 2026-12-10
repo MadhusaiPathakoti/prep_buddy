@@ -1,6 +1,7 @@
 import type { StudyDoc } from '../types'
 import alphaNumericTest from './guides/alpha-numeric-test'
 import alphaNumSeries from './guides/alpha-num-series'
+import elementFinder from './guides/element-finder'
 import letterPairs from './guides/letter-pairs'
 import wordRearrangement from './guides/word-rearrangement'
 import meaningfulWords from './guides/meaningful-words'
@@ -35,7 +36,7 @@ export const REASONING_GROUPS: ReasoningGroup[] = [
     title: 'Letters & words',
     blurb: 'Alphabet positions, letter pairs, rearranged and meaningful words.',
     icon: 'ABC',
-    docs: [alphaNumericTest, alphaNumSeries, letterPairs, wordRearrangement, meaningfulWords, wordSet],
+    docs: [alphaNumericTest, alphaNumSeries, elementFinder, letterPairs, wordRearrangement, meaningfulWords, wordSet],
   },
   {
     id: 'numbers',

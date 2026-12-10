@@ -11,7 +11,7 @@ import { createRng, randomSeed, type Rng } from './mocks/rng'
 export type AlphaDifficulty = 'easy' | 'medium' | 'hard' | 'mixed'
 export type AlphaQType = 'mixed' | 'count' | 'position' | 'between' | 'modified'
 
-type Level = 'easy' | 'medium' | 'hard'
+export type Level = 'easy' | 'medium' | 'hard'
 
 export type Cls = 'any' | 'letter' | 'vowel' | 'consonant' | 'digit' | 'even' | 'odd' | 'symbol'
 type End = 'L' | 'R'
@@ -92,7 +92,7 @@ function ordinal(n: number): string {
 
 const LENGTH: Record<Level, [number, number]> = { easy: [14, 16], medium: [18, 22], hard: [26, 30] }
 
-function makeSeries(rng: Rng, level: Level): string[] {
+export function makeSeries(rng: Rng, level: Level): string[] {
   const n = rng.int(...LENGTH[level])
   const nDigits = Math.min(DIGITS.length, rng.int(Math.round(n * 0.25), Math.round(n * 0.33)))
   const nSymbols = Math.min(SYMBOLS.length, rng.int(Math.round(n * 0.2), Math.round(n * 0.28)))
@@ -191,7 +191,7 @@ function stemOf(spec: AlphaSpec): string {
 
 // ---------- building one question ----------
 
-interface Built {
+export interface Built {
   spec: AlphaSpec
   stem: string
   options: string[]
@@ -249,7 +249,7 @@ function anchorWork(view: string[], a: Anchor, idx: number): string {
   return `the ${what} is ${view[idx]} (${posFromLeft(idx)})`
 }
 
-function buildNth(rng: Rng, series: string[], view: View, anchor: Anchor, dir: End, j: number): Built | null {
+export function buildNth(rng: Rng, series: string[], view: View, anchor: Anchor, dir: End, j: number): Built | null {
   const v = viewOf(series, view)
   if (v.length < 8) return null
   const base = anchorIndex(v, anchor)
