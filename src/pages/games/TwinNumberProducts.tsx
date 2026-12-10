@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
+import LearnShell, { LearnButton, LearnHeading } from '../../components/LearnShell'
 import TwinProductQuizRunner from '../../components/TwinProductQuizRunner'
 import { generateTwinProductQuestions, type TwinProductQuestion } from '../../lib/generators'
 
@@ -12,6 +13,7 @@ export default function TwinNumberProducts() {
   const [count, setCount] = useState(15)
   const [questions, setQuestions] = useState<TwinProductQuestion[] | null>(null)
   const [sessionKey, setSessionKey] = useState(0)
+  const [showLearn, setShowLearn] = useState(false)
 
   const poolSize = useMemo(
     () => generateTwinProductQuestions(rangeFrom, rangeTo, Number.MAX_SAFE_INTEGER).length,
@@ -53,12 +55,56 @@ export default function TwinNumberProducts() {
     )
   }
 
+  if (showLearn) {
+    const rows = Array.from({ length: rangeTo - rangeFrom + 1 }, (_, i) => rangeFrom + i)
+    return (
+      <LearnShell
+        title="Twin Number Products"
+        intro="The product of two consecutive numbers, n × (n + 1). Know them well enough to go from the product back to the pair."
+        onDone={() => setShowLearn(false)}
+      >
+        <LearnHeading>Tricks</LearnHeading>
+        <ul className="mt-2 list-disc space-y-2 pl-5 text-sm text-slate-600 dark:text-slate-300">
+          <li>
+            <strong>Product from the pair:</strong> n × (n + 1) = n² + n. For 12 × 13: 144 + 12 = 156. Or take the square of the smaller number and add the number itself.
+          </li>
+          <li>
+            <strong>Pair from the product:</strong> the product sits between two squares: n² &lt; n(n + 1) &lt; (n + 1)². Take the square root, round down, and that is the starting number. For 156: √156 is about 12.5, so 12 × 13.
+          </li>
+          <li>
+            <strong>Last digit:</strong> a twin product always ends in <strong>0, 2 or 6</strong> (never 4 or 8), and it is always even. Product ending 6: the smaller number ends in 2 or 7 (2 × 3, 7 × 8). Ending 2: it ends in 1, 3, 6 or 8. Ending 0: it ends in 0, 4, 5 or 9.
+          </li>
+          <li>
+            <strong>Check by differences:</strong> consecutive products rise by 2(n + 1): 56 → 72 is +16 = 2 × 8, then 72 → 90 is +18 = 2 × 9.
+          </li>
+          <li>
+            Useful for factorising and for quadratic equations: x² + x − 156 = 0 has roots 12 and −13 because 12 × 13 = 156.
+          </li>
+        </ul>
+
+        <LearnHeading>
+          Your range: {rangeFrom} to {rangeTo} ({rows.length} product{rows.length === 1 ? '' : 's'})
+        </LearnHeading>
+        <div className="mt-3 grid max-h-96 grid-cols-2 gap-2 overflow-y-auto pr-1 sm:grid-cols-3">
+          {rows.map((n) => (
+            <div key={n} className="rounded-lg bg-slate-50 dark:bg-slate-900/40 px-2 py-1.5 text-center font-mono text-xs font-semibold text-slate-700 dark:text-slate-300">
+              {n} × {n + 1} = <span className="text-indigo-600 dark:text-indigo-400">{n * (n + 1)}</span>
+            </div>
+          ))}
+        </div>
+      </LearnShell>
+    )
+  }
+
   return (
     <div className="mx-auto max-w-2xl px-4 py-10">
       <Link to="/maths" className="text-sm text-slate-400 dark:text-slate-500 hover:text-slate-600">
         ← Maths
       </Link>
-      <h1 className="mt-2 text-3xl font-extrabold text-slate-900 dark:text-slate-100">Twin Number Products</h1>
+      <div className="mt-2 flex items-start justify-between gap-3">
+        <h1 className="text-3xl font-extrabold text-slate-900 dark:text-slate-100">Twin Number Products</h1>
+        <LearnButton onClick={() => setShowLearn(true)} />
+      </div>
       <p className="mt-2 text-slate-500 dark:text-slate-400">
         Products of consecutive numbers, e.g. <span className="font-mono">4 × 5 = 20</span>. Some questions give both
         numbers and ask for the product; others give only the product, e.g. <span className="font-mono">_ × _ = 56</span>,
