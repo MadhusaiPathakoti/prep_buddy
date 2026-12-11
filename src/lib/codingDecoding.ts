@@ -1,11 +1,13 @@
 import { shuffle, type MCQQuestion } from './generators'
 import { generateLetterCodeDrafts } from './mocks/reasoning/coding'
 import { createRng, randomSeed } from './mocks/rng'
+import { generateLetterNumberQuestions } from './letterNumberCode'
 
 export type CodingDifficulty = 'easy' | 'medium' | 'hard' | 'mixed'
 export type CodingDirection = 'word-to-code' | 'code-to-word' | 'mixed'
 /** 'statements': coded sentences to compare; 'letters': one word and its code, work out the rule (CASTLE → XZHGOV); 'both': half and half. */
-export type CodingKind = 'statements' | 'letters' | 'both'
+/** 'numbers': sentences written as letter + number codes (V16 I6 X41 H5), work out the rule; 'both': a third of each kind. */
+export type CodingKind = 'statements' | 'letters' | 'numbers' | 'both'
 
 type ConcreteDifficulty = Exclude<CodingDifficulty, 'mixed'>
 
@@ -362,9 +364,14 @@ function generateLetterCodeQuestions(difficulty: CodingDifficulty, direction: Co
 
 export function generateCodingDecodingQuestions(difficulty: CodingDifficulty, direction: CodingDirection, count: number, kind: CodingKind = 'statements'): MCQQuestion[] {
   if (kind === 'letters') return generateLetterCodeQuestions(difficulty, direction, count)
+  if (kind === 'numbers') return generateLetterNumberQuestions(difficulty, direction, count)
   if (kind === 'both') {
-    const letters = Math.floor(count / 2)
-    return [...generateStatementQuestions(difficulty, direction, count - letters), ...generateLetterCodeQuestions(difficulty, direction, letters)]
+    const third = Math.floor(count / 3)
+    return [
+      ...generateStatementQuestions(difficulty, direction, count - 2 * third),
+      ...generateLetterCodeQuestions(difficulty, direction, third),
+      ...generateLetterNumberQuestions(difficulty, direction, third),
+    ]
   }
   return generateStatementQuestions(difficulty, direction, count)
 }

@@ -78,7 +78,7 @@ const doc: StudyDoc = {
     { t: 'heading', text: 'Other kinds of coding you will meet in exams' },
     {
       t: 'bullets',
-      title: 'Letter coding (not in the game, but common)',
+      title: 'Letter coding (the "Letter codes" kind of the game)',
       items: [
         '**Letter shift:** every letter moves the same number of places, e.g. +1. If CAT is coded DBU, DOG is coded EPH. Find the shift from one letter of the first word.',
         '**Opposite letters:** A with Z, B with Y ... The positions add to 27, so the opposite of position p is 27 − p. BAT becomes YZG.',
@@ -86,6 +86,19 @@ const doc: StudyDoc = {
         '**Position sums:** the word is coded as the sum of the letter positions (A = 1 ... Z = 26). BAD = 2 + 1 + 4 = 7.',
         '**Reversal:** the letters are written backwards. TRAIN becomes NIART.',
         'In every letter type: write the positions of one word and its code under each other and look at the differences: constant, changing in a pattern, or sums to 27.',
+      ],
+    },
+    {
+      t: 'bullets',
+      title: 'Letter + number codes (the "Letter + number codes" kind of the game)',
+      items: [
+        'Sentences are written with **one code of a letter and a number for every word**, e.g. "Farmers produce fresh vegetables" is written as "V16 I6 X41 H5". The codes of a sentence are usually in scrambled order, and the words are not repeated across the sentences, so you must find the rule itself.',
+        '**Match the numbers first.** The number is usually the easiest part to spot: try the sum of the alphabet positions of the vowels (A=1, E=5, I=9, O=15, U=21), of the consonants, of all the letters, or the number of letters. FRESH has one vowel, E = 5, and the code H5 has the number 5.',
+        '**Then find the letter.** It comes from one letter of the word: the first, the second, the last, the second-last ... Compare the code letter with those letters: it is the same letter, moved a fixed number of places, or the **opposite letter** (A↔Z, B↔Y ..., positions add to 27). FRESH: second-last letter S, opposite H, so FRESH = H5.',
+        'Y counts as a **consonant** unless the sentences show otherwise: ENJOY has only E and O as vowels (5 + 15 = 20, code L20).',
+        'Test the rule on **every** word of the sentences before using it. A rule that fits two words can still be wrong.',
+        'Questions: "What is the code for ...?" (one word or two: give the codes in the order of the words) and "Which word represents the code ...?" (work backwards: the letter tells you the second-last letter, the number the vowel sum, then test each option).',
+        'The game only asks about words whose code the sentences really force, so a word with a Y is asked only when the sentences show whether Y counts.',
       ],
     },
 
@@ -170,7 +183,43 @@ const doc: StudyDoc = {
     },
     {
       t: 'text',
-      text: '**Letter coding (typical exam style, not asked in this game).**',
+      text: '**Set 4 (letter + number codes).** 1. "Farmers produce fresh vegetables" is written as "V16 I6 X41 H5". 2. "Teachers inspire students" is written as "G26 I11 I23". 3. "Bright children enjoy playing outdoors" is written as "M10 S9 I66 V14 L20". 4. "Ancient temples attract tourists" is written as "G45 M15 V10 X2".',
+    },
+    {
+      t: 'examples',
+      title: 'Questions on Set 4',
+      items: [
+        {
+          q: 'Find the rule.',
+          steps:
+            'Statement 4: ATTRACT has the vowels A, A: 1 + 1 = 2, and the only code with 2 is X2. ANCIENT has A, I, E: 1 + 9 + 5 = 15, so ANCIENT = M15. So the number is the sum of the vowel positions. For the letter: ATTRACT ends ...CT, the second-last letter is C, whose opposite is X; ANCIENT: second-last N, opposite M. So the letter is the opposite of the second-last letter.',
+          a: 'Letter = opposite of the second-last letter; number = sum of the positions of the vowels',
+        },
+        {
+          q: 'What is the code for "Shipments"?',
+          steps: 'Second-last letter T (20), opposite G. Vowels I (9) + E (5) = 14.',
+          a: 'G14',
+        },
+        {
+          q: 'What is the code for "Unanimous"?',
+          steps: 'Second-last letter U (21), opposite F. Vowels U 21 + A 1 + I 9 + O 15 + U 21 = 67.',
+          a: 'F67',
+        },
+        {
+          q: 'What is the code for "Reliable Transport"?',
+          steps: 'RELIABLE: second-last L, opposite O; vowels 5 + 9 + 1 + 5 = 20, so O20. TRANSPORT: second-last R, opposite I; vowels A 1 + O 15 = 16, so I16.',
+          a: 'O20 I16',
+        },
+        {
+          q: 'Which word represents the code "L34"?',
+          steps: 'L (12) is the opposite of O (15), so the second-last letter of the word is O; the vowel positions must add up to 34. Test each option on both.',
+          a: 'The option whose second-last letter is O and whose vowels add up to 34',
+        },
+      ],
+    },
+    {
+      t: 'text',
+      text: '**Letter coding (typical exam style).**',
     },
     {
       t: 'examples',

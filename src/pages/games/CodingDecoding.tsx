@@ -14,9 +14,10 @@ const DIFFICULTIES: { id: CodingDifficulty; label: string; description: string }
 ]
 
 const KINDS: { id: CodingKind; label: string; description: string }[] = [
-  { id: 'both', label: 'Both', description: 'half and half' },
+  { id: 'both', label: 'All kinds', description: 'a third of each' },
   { id: 'statements', label: 'Coded statements', description: 'compare sentences' },
   { id: 'letters', label: 'Letter codes', description: "'CASTLE' is 'XZHGOV' — find the rule" },
+  { id: 'numbers', label: 'Letter + number codes', description: "'Fresh' is 'H5' — find the rule" },
 ]
 
 const DIRECTIONS: { id: CodingDirection; label: string }[] = [
@@ -78,7 +79,10 @@ export default function CodingDecoding() {
         with several questions, and every answer is fully worked out in the review afterward. <b>Letter codes</b> give one
         word and its code, e.g. <span className="font-mono">CASTLE</span> is written as{' '}
         <span className="font-mono">XZHGOV</span> (every letter swapped with its opposite) — find the rule, then code or
-        decode another word.
+        decode another word. <b>Letter + number codes</b> write every word as one letter and one number, e.g.{' '}
+        <span className="font-mono">Farmers produce fresh vegetables</span> is{' '}
+        <span className="font-mono">V16 I6 X41 H5</span> (in scrambled order): work out what the letter and the number
+        come from, then code or decode a new word.
       </p>
 
       <div className="mt-8 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">

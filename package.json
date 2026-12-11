@@ -53,6 +53,7 @@
     "verify:meaningful-words": "tsx scripts/verify-meaningful-words.ts",
     "verify:word-set": "tsx scripts/verify-word-set.ts",
     "verify:coding-letters": "tsx scripts/verify-coding-letters.ts",
+    "verify:coding-numbers": "tsx scripts/verify-coding-numbers.ts",
     "verify:number-arrangement": "tsx scripts/verify-number-arrangement.ts",
     "verify:digit-operations": "tsx scripts/verify-digit-operations.ts",
     "verify:digit-positions": "tsx scripts/verify-digit-positions.ts",
