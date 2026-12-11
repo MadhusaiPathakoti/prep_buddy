@@ -30,6 +30,8 @@ type Cond =
   | { t: 'sumCmp'; cmp: 'more' | 'less'; v: number }
   | { t: 'mid'; rel: 'greater' | 'smaller' }
 type Term = { rank: Rank; pos: 0 | 1 | 2 }
+/** a digit of the n-th number from one end of the row, once the numbers have been arranged in order */
+type Place = { n: number; from: 'left' | 'right'; pos: 0 | 1 | 2 }
 
 export type NumSpec =
   | { k: 'rank'; rank: Rank }
@@ -43,6 +45,8 @@ export type NumSpec =
   | { k: 'opCount2'; op: DigitOp; prop: Prop }
   | { k: 'calc'; a: Term; b: Term; sign: '+' | '-' }
   | { k: 'diffNum'; a: Rank; b: Rank }
+  /** "If all the numbers are arranged in ascending order, what is the product of the 2nd digit of the 3rd number from the right end and the 3rd digit of the 2nd number from the left end?" */
+  | { k: 'sortCalc'; order: 'ascending' | 'descending'; a: Place; b: Place; sign: '+' | '-' | '×' }
   /** "In which of these numbers is the sum of all three digits an even number?" — exactly one number qualifies */
   | { k: 'whichNum'; cond: Cond }
   /** "the sum of the second and third digits of the second lowest number" */
@@ -166,6 +170,8 @@ const propText = (p: Prop): string => {
   }
 }
 
+const NUM_ORD = ['', '1st', '2nd', '3rd', '4th', '5th']
+const placeText = (p: Place) => `the ${NUM_ORD[p.pos + 1]} digit of the ${NUM_ORD[p.n]} number from the ${p.from} end`
 const termText = (t: Term) => `the ${POS[t.pos]} digit of the ${rankPhrase(t.rank)} number`
 
 function stemOf(s: NumSpec): string {
@@ -202,6 +208,8 @@ function stemOf(s: NumSpec): string {
       return `What is the ${s.sign === '+' ? 'sum of' : 'difference between'} the ${POS[s.p1]} and ${POS[s.p2]} digits of the ${rankPhrase(s.rank)} number?`
     case 'modDigit':
       return `If ${Math.abs(s.delta)} is ${s.delta > 0 ? 'added to' : 'subtracted from'} the ${POS[s.at]} digit of each number${s.op ? ` and then ${THEN_TEXT[s.op]}` : ''}, what will be the ${POS[s.ask]} digit of the ${rankPhrase(s.rank)} number thus formed?`
+    case 'sortCalc':
+      return `If all the numbers are arranged in ${s.order} order, then what will be the ${s.sign === '+' ? 'sum of' : s.sign === '-' ? 'difference between' : 'product of'} ${placeText(s.a)} and ${placeText(s.b)}?`
     case 'diffDigit':
       return `What is the ${s.pos === 'sum' ? 'sum of the digits' : `${POS[s.pos]} digit`} of the three-digit number obtained by subtracting the ${rankPhrase(s.b)} number from the ${rankPhrase(s.a)} number?`
   }
@@ -468,6 +476,50 @@ function buildModDigit(rng: Rng, nums: number[], delta: number, at: 0 | 1 | 2, o
   )
 }
 
+/** Slip answers for a product question: the right digit taken from the number next door, or the wrong digit of the right number. */
+function productOpts(rng: Rng, ans: number, slips: number[]): Opts {
+  const own = [...new Set(slips)].filter((x) => x > 0 && x !== ans)
+  const wrong = rng.shuffle(own).slice(0, 2)
+  for (const x of rng.shuffle([ans + 1, ans - 1, ans + 2, ans - 2, ans + 3, ans - 3, ans + 6, ans - 6, ans + 9, ans - 9, ans + 12, ans - 12])) {
+    if (wrong.length >= 4) break
+    if (x > 0 && x !== ans && !wrong.includes(x)) wrong.push(x)
+  }
+  if (wrong.length < 4) return NONE
+  const nums = [...wrong.slice(0, 4), ans].sort((a, b) => a - b)
+  return { options: nums.map(String), answer: nums.indexOf(ans) }
+}
+
+/** The numbers are first arranged in order; digits are then taken from the n-th number from the left or right end. */
+function buildSortCalc(rng: Rng, nums: number[], order: 'ascending' | 'descending', a: Place, b: Place, sign: '+' | '-' | '×'): Built | null {
+  const row = order === 'ascending' ? ascending(nums) : ascending(nums).reverse()
+  const at = (p: Place) => (p.from === 'left' ? p.n - 1 : row.length - p.n)
+  const na = row[at(a)]
+  const nb = row[at(b)]
+  const va = digitsOf(na)[a.pos]
+  const vb = digitsOf(nb)[b.pos]
+  if (at(a) === at(b)) return null // two different numbers, as in the exam
+  const ans = sign === '+' ? va + vb : sign === '-' ? Math.abs(va - vb) : va * vb
+  if (ans === 0) return null // a zero digit makes a product or a difference too easy to guess
+  const slips: number[] = []
+  if (sign === '×') {
+    for (let i = 0; i < 3; i++) {
+      slips.push(digitsOf(na)[i] * vb, va * digitsOf(nb)[i])
+    }
+    // the same two places on the row read from the other end — the usual slip
+    const flip = (p: Place): Place => ({ ...p, from: p.from === 'left' ? 'right' : 'left' })
+    slips.push(digitsOf(row[at(flip(a))])[a.pos] * vb, va * digitsOf(row[at(flip(b))])[b.pos])
+  }
+  const o = sign === '×' ? productOpts(rng, ans, slips) : nearOpts(rng, ans, [1, 2, 3, 4])
+  const sep = order === 'ascending' ? ' < ' : ' > '
+  const work = sign === '+' ? `${va} + ${vb}` : sign === '-' ? `${Math.max(va, vb)} − ${Math.min(va, vb)}` : `${va} × ${vb}`
+  return build(
+    { k: 'sortCalc', order, a, b, sign },
+    o,
+    `In ${order} order: ${row.join(sep)}. The ${NUM_ORD[a.n]} number from the ${a.from} end is ${na}, and its ${NUM_ORD[a.pos + 1]} digit is ${va}. The ${NUM_ORD[b.n]} number from the ${b.from} end is ${nb}, and its ${NUM_ORD[b.pos + 1]} digit is ${vb}. ${work} = ${ans}.`,
+    'Write the five numbers in order first. Then find each number by counting from the end named (the 1st from the right end is the last one written), and take only the digit asked for.',
+  )
+}
+
 /** Subtract one ranked number from another (the larger one first), then ask for a digit of the answer or the sum of its digits. */
 function buildDiffDigit(rng: Rng, nums: number[], r1: Rank, r2: Rank, pos: 0 | 1 | 2 | 'sum'): Built | null {
   const n1 = rankedNumber(nums, r1)
@@ -496,7 +548,7 @@ function buildDiffDigit(rng: Rng, nums: number[], r1: Rank, r2: Rank, pos: 0 | 1
 
 // ---------- choosing what to ask ----------
 
-type Kind = 'rank' | 'opChain' | 'nbr' | 'digit' | 'between' | 'cond' | 'opCount' | 'opRank' | 'opCount2' | 'calc' | 'diffNum' | 'diffDigit' | 'whichNum' | 'digitPair' | 'modDigit'
+type Kind = 'rank' | 'opChain' | 'sortCalc' | 'nbr' | 'digit' | 'between' | 'cond' | 'opCount' | 'opRank' | 'opCount2' | 'calc' | 'diffNum' | 'diffDigit' | 'whichNum' | 'digitPair' | 'modDigit'
 
 const OPS: Record<Level, DigitOp[]> = {
   easy: ['swap13'],
@@ -551,6 +603,10 @@ function tryKind(rng: Rng, kind: Kind, nums: number[], level: Level): Built | nu
     }
     case 'opRank':
       return buildOpRank(rng, nums, rng.pick(OPS[level]), randRank(rng))
+    case 'sortCalc': {
+      const place = (): Place => ({ n: rng.int(1, 4), from: rng.pick(['left', 'right'] as const), pos: rng.pick<0 | 1 | 2>([0, 1, 2]) })
+      return buildSortCalc(rng, nums, rng.pick(['ascending', 'ascending', 'descending'] as const), place(), place(), rng.pick(['×', '×', '+', '-'] as const))
+    }
     case 'opChain':
       return buildOpRank(rng, nums, rng.pick<DigitOp>(['asc', 'asc', 'desc']), randRank(rng), rng.pick<DigitOp>(['swap13', 'swap13', 'swap12', 'swap23']))
     case 'opCount2': {
@@ -600,7 +656,7 @@ const COUNT: Kind[] = ['cond', 'opCount', 'whichNum']
 const MODIFIED: Kind[] = ['opRank', 'opCount2', 'modDigit']
 /** the two-step "sort the digits, then swap two of them" question is for the hard level only */
 const modifiedFor = (level: Level): Kind[] => (level === 'hard' ? [...MODIFIED, 'opChain', 'opChain'] : MODIFIED)
-const CALC: Kind[] = ['calc', 'diffNum', 'diffDigit', 'digitPair']
+const CALC: Kind[] = ['calc', 'diffNum', 'diffDigit', 'digitPair', 'sortCalc', 'sortCalc']
 
 function plan(rng: Rng, level: Level, type: NumQType): Kind[] {
   const many = (pool: Kind[]) => Array.from({ length: 5 }, () => rng.pick(pool))

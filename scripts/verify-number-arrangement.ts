@@ -169,6 +169,18 @@ function expected(nums: number[], stem: string): string | null {
     return hits.length === 1 ? String(hits[0]) : null
   }
 
+  // the numbers arranged in order, then a digit taken from the n-th number from each end
+  const PL = 'the (1st|2nd|3rd) digit of the (1st|2nd|3rd|4th|5th) number from the (left|right) end'
+  m = stem.match(new RegExp(`^If all the numbers are arranged in (ascending|descending) order, then what will be the (sum of|difference between|product of) ${PL} and ${PL}\\?$`))
+  if (m) {
+    sortCalcs++
+    const row = nums.slice().sort((x, y) => (m![1] === 'ascending' ? x - y : y - x))
+    const digitAt = (pos: string, n: string, end: string) => Number(String(end === 'left' ? row[ORD_N(n) - 1] : row[row.length - ORD_N(n)])['1st 2nd 3rd'.split(' ').indexOf(pos)])
+    const a = digitAt(m[3], m[4], m[5])
+    const b = digitAt(m[6], m[7], m[8])
+    return String(m[2] === 'sum of' ? a + b : m[2] === 'product of' ? a * b : Math.abs(a - b))
+  }
+
   // two digits of the same number
   m = stem.match(new RegExp(`^What is the (sum of|difference between) the (first|second|third) and (first|second|third) digits of the ${RANK} number\\?$`))
   if (m) {
@@ -200,6 +212,8 @@ function expected(nums: number[], stem: string): string | null {
 const LEVELS: NumDifficulty[] = ['easy', 'medium', 'hard', 'mixed']
 const TYPES: NumQType[] = ['mixed', 'position', 'count', 'modified', 'calc']
 let chains = 0
+let sortCalcs = 0
+const ORD_N = (s: string) => Number(s.replace(/(st|nd|rd|th)$/, ''))
 const shapes = new Set<string>()
 const kinds = new Set<string>()
 
@@ -230,8 +244,9 @@ for (let r = 0; r < RUNS; r++) {
 }
 
 if (!chains) fail('no sort-then-swap question seen')
-if (kinds.size !== 14) fail(`only saw kinds: ${[...kinds].join(',')}`)
-console.log(`${checked} questions checked over ${RUNS} runs; ${kinds.size} kinds, ${shapes.size} wordings, ${chains} sort-then-swap.`)
+if (!sortCalcs) fail('no sorted-then-digits question seen')
+if (kinds.size !== 15) fail(`only saw kinds: ${[...kinds].join(',')}`)
+console.log(`${checked} questions checked over ${RUNS} runs; ${kinds.size} kinds, ${shapes.size} wordings, ${chains} sort-then-swap, ${sortCalcs} sorted-row digit sums/differences/products.`)
 if (failures) {
   console.error(`${failures} failure(s)`)
   process.exit(1)

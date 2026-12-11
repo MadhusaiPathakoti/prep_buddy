@@ -193,6 +193,20 @@ export default function NumberArrangement() {
               ],
             },
             {
+              heading: 'Arrange in order, then a product or sum of digits',
+              points: [
+                <>
+                  <b>"If all the numbers are arranged in ascending order, what is the product of the 2nd digit of the 3rd number from the right end and the 3rd digit of the 2nd number from the left end?"</b> Write the five numbers in order first (for 746 392 825 157 564: 157 &lt; 392 &lt; 564 &lt; 746 &lt; 825).
+                </>,
+                <>
+                  <b>The 3rd number from the right end</b> is 564 (counting 825, 746, 564), and its 2nd digit is 6. <b>The 2nd number from the left end</b> is 392, and its 3rd digit is 2. The product is 6 × 2 = <b>12</b>.
+                </>,
+                <>
+                  Counting from the left end gives the lowest first, from the right end the highest first — in <i>descending</i> order it is the other way round. Do not mix up the number (3rd from the right) with the digit (2nd).
+                </>,
+              ],
+            },
+            {
               heading: 'A digit of a difference (e.g. highest − lowest)',
               points: [
                 <>
