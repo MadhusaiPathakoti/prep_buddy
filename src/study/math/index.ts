@@ -3,6 +3,7 @@ import tables from './parts/tables'
 import squaresCubes from './parts/squaresCubes'
 import fractions from './parts/fractions'
 import numberFacts from './parts/numberFacts'
+import factorials from './parts/factorials'
 import vedic from './parts/vedic'
 import pythagorean from './parts/pythagorean'
 import exponents from './chapters/exponents'
@@ -36,9 +37,9 @@ export const MATH_SECTIONS: MathSection[] = [
   {
     id: 'memorise',
     title: 'Tables & numbers to memorise',
-    blurb: 'Multiplication tables to 30, squares and cubes, fractions as percentages, primes, powers and consecutive products.',
+    blurb: 'Multiplication tables to 30, squares and cubes, fractions as percentages, primes, powers, consecutive products and factorials to 10.',
     icon: '🧠',
-    docs: [tables, squaresCubes, fractions, numberFacts],
+    docs: [tables, squaresCubes, fractions, numberFacts, factorials],
   },
   {
     id: 'techniques',
