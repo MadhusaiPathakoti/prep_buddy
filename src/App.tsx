@@ -64,6 +64,7 @@ const Reasoning = lazy(() => import('./pages/Reasoning'))
 const AlphaNumericTest = lazy(() => import('./pages/games/AlphaNumericTest'))
 const AlphaNumSeries = lazy(() => import('./pages/games/AlphaNumSeries'))
 const ElementFinder = lazy(() => import('./pages/games/ElementFinder'))
+const LetterArrangement = lazy(() => import('./pages/games/LetterArrangement'))
 const LetterPairs = lazy(() => import('./pages/games/LetterPairs'))
 const NumberArrangement = lazy(() => import('./pages/games/NumberArrangement'))
 const DigitOperations = lazy(() => import('./pages/games/DigitOperations'))
@@ -220,6 +221,7 @@ export default function App() {
           <Route path="/reasoning/alpha-numeric-test" element={<AlphaNumericTest />} />
           <Route path="/reasoning/alpha-num-series" element={<AlphaNumSeries />} />
           <Route path="/reasoning/element-finder" element={<ElementFinder />} />
+          <Route path="/reasoning/letter-arrangement" element={<LetterArrangement />} />
           <Route path="/reasoning/letter-pairs" element={<LetterPairs />} />
           <Route path="/reasoning/number-arrangement" element={<NumberArrangement />} />
           <Route path="/reasoning/digit-operations" element={<DigitOperations />} />

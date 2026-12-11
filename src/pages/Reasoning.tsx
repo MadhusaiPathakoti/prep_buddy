@@ -24,6 +24,13 @@ export const REASONING_GAMES = [
     icon: '5th',
   },
   {
+    id: 'letter-arrangement',
+    title: 'Letter Arrangement',
+    description: 'Type the new word: IMMEDIATE in reverse alphabetical order (Z to A), with neighbours swapped in pairs, or with the first and last letters swapped inwards. No options — build it letter by letter.',
+    to: '/reasoning/letter-arrangement',
+    icon: 'ZYX',
+  },
+  {
     id: 'letter-pairs',
     title: 'Letter Pairs',
     description: 'In FINANCIAL, how many pairs of letters have the same gap as in the alphabet? Plus alphabetical-order word puzzles, with quick-solve tips.',
