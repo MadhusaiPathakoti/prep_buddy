@@ -111,6 +111,19 @@ function expected(nums: number[], stem: string): string | null {
     return COUNT[Math.min(nums.filter((x) => test(x + k, m![3])).length, 4)]
   }
 
+  // two changes in a row: the digits sorted, then two places swapped (hard)
+  m = stem.match(new RegExp(`^If in each number all three digits are arranged in (ascending|descending) order, and then the positions of the (first and third|first and second|second and third) digits within each number are interchanged, which of the following will be the ${RANK}\\?$`))
+  if (m) {
+    chains++
+    const next = nums.map((x) => {
+      const sorted = change(x, `the digits are arranged in ${m![1]} order`)
+      if (sorted < 100) throw new Error('leading zero after sorting')
+      return change(sorted, `the ${m![2]} digits`)
+    })
+    if (next.some((x) => x < 100) || new Set(next).size !== next.length) return null
+    return String(ranked(next, m[3], m[4]))
+  }
+
   m = stem.match(new RegExp(`^If (.+), which of the following will be the ${RANK} number\\?$`))
   if (m) return String(ranked(nums.map((x) => change(x, m![1])), m[2], m[3]))
 
@@ -186,6 +199,7 @@ function expected(nums: number[], stem: string): string | null {
 
 const LEVELS: NumDifficulty[] = ['easy', 'medium', 'hard', 'mixed']
 const TYPES: NumQType[] = ['mixed', 'position', 'count', 'modified', 'calc']
+let chains = 0
 const shapes = new Set<string>()
 const kinds = new Set<string>()
 
@@ -215,8 +229,9 @@ for (let r = 0; r < RUNS; r++) {
   }
 }
 
+if (!chains) fail('no sort-then-swap question seen')
 if (kinds.size !== 14) fail(`only saw kinds: ${[...kinds].join(',')}`)
-console.log(`${checked} questions checked over ${RUNS} runs; ${kinds.size} kinds, ${shapes.size} wordings.`)
+console.log(`${checked} questions checked over ${RUNS} runs; ${kinds.size} kinds, ${shapes.size} wordings, ${chains} sort-then-swap.`)
 if (failures) {
   console.error(`${failures} failure(s)`)
   process.exit(1)

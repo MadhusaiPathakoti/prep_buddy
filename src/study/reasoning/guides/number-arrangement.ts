@@ -23,7 +23,7 @@ const doc: StudyDoc = {
         `**Ranks and positions:** "Which is the third lowest number?", "Which number is to the immediate right (or left) of the second highest number in the sequence?", "Which is the second digit of the third highest number?", and "How many numbers are there between 156 and 584 when the numbers are arranged in ascending order?"`,
         `**How many numbers (digit tests):** the difference between the first and third digits is less than, more than or equal to some value (the middle digit is not used); the sum of all three digits is even, odd, more than or less than some value; or the middle digit is greater (or smaller) than both the first and third digits.`,
         `**How many numbers after adding or subtracting:** "If 3 is added to each number, how many numbers will be divisible by 3?" The change is 1 to 9, added or subtracted, and the test is divisibility (easy: 2, 3, 5; medium: 2, 3, 4, 5, 6; hard: 3, 4, 6, 7, 9), or on hard also "greater than" or "less than" a value like 450 or 650.`,
-        `**Digits changed in every number:** the first and third digits swapped, the first and second swapped, the second and third swapped, the number reversed, or (hard) the digits arranged in ascending or descending order. Then either find the Nth lowest or highest of the new numbers, or count how many new numbers are even, odd, greater than or less than a value like 400 to 600.`,
+        `**Digits changed in every number:** the first and third digits swapped, the first and second swapped, the second and third swapped, the number reversed, or (hard) the digits arranged in ascending or descending order, which on hard can be followed by a second change ("all three digits are arranged in ascending order, and then the positions of the first and third digits within each number are interchanged, which of the following will be the lowest?"). Then either find the Nth lowest or highest of the new numbers, or count how many new numbers are even, odd, greater than or less than a value like 400 to 600.`,
         `**Sums and differences:** the sum of (or difference between) two digits taken from ranked numbers, such as the first digit of the third lowest number and the third digit of the second highest, or the difference between two ranked numbers.`,
       ],
     },
@@ -64,6 +64,7 @@ const doc: StudyDoc = {
         `**Rewrite all five new numbers in a row first**, then rank or count those. Do not rank the old numbers by mistake.`,
         `For a three-digit number, **swapping the first and third digits is the same as reversing it**: 347 becomes 743. Swapping first and second: 347 becomes 437. Swapping second and third: 347 becomes 374.`,
         `Sorting the digits in ascending order puts the smallest digit in the hundreds place. A number with a 0 digit would lose its first digit, which is why this game keeps 0 away from the ends, and never builds a set where sorting would leave a leading 0.`,
+        `**Two changes in a row (hard):** do both to every number and write the finished row before ranking. 746 becomes 467, then 764; 392 becomes 239, then 932; 825 becomes 258, then 852; 157 becomes 157, then 751; 564 becomes 456, then 654. The lowest is 654. Shortcut: ascending order followed by swapping the first and third digits is the same as writing the digits in descending order.`,
       ],
     },
     {

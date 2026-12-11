@@ -38,7 +38,8 @@ export type NumSpec =
   | { k: 'between'; a: number; b: number }
   | { k: 'cond'; cond: Cond }
   | { k: 'opCount'; delta: number; prop: Prop }
-  | { k: 'opRank'; op: DigitOp; rank: Rank }
+  /** `then` chains a second change after the first (hard): "all three digits are arranged in ascending order, and then the first and third digits are interchanged" */
+  | { k: 'opRank'; op: DigitOp; then?: DigitOp; rank: Rank }
   | { k: 'opCount2'; op: DigitOp; prop: Prop }
   | { k: 'calc'; a: Term; b: Term; sign: '+' | '-' }
   | { k: 'diffNum'; a: Rank; b: Rank }
@@ -144,6 +145,12 @@ const THEN_TEXT: Record<DigitOp, string> = {
   desc: 'the digits of each number are arranged in descending order',
 }
 
+/** the first change of a two-step question, in the exam's wording */
+const FIRST_TEXT: Partial<Record<DigitOp, string>> = {
+  asc: 'in each number all three digits are arranged in ascending order',
+  desc: 'in each number all three digits are arranged in descending order',
+}
+
 const propText = (p: Prop): string => {
   switch (p.t) {
     case 'div':
@@ -181,6 +188,7 @@ function stemOf(s: NumSpec): string {
     case 'opCount':
       return `If ${Math.abs(s.delta)} is ${s.delta > 0 ? 'added to' : 'subtracted from'} each number, how many numbers will be ${propText(s.prop)}?`
     case 'opRank':
+      if (s.then) return `If ${FIRST_TEXT[s.op]}, and then ${THEN_TEXT[s.then].replace(' are interchanged', ' within each number are interchanged')}, which of the following will be the ${rankPhrase(s.rank)}?`
       return `If ${OP_TEXT[s.op]}, which of the following will be the ${rankPhrase(s.rank)} number?`
     case 'opCount2':
       return `If ${OP_TEXT[s.op]}, how many of the new numbers will be ${propText(s.prop)}?`
@@ -335,22 +343,27 @@ function buildOpCount(rng: Rng, nums: number[], delta: number, prop: Prop): Buil
   )
 }
 
-function newNumbers(nums: number[], op: DigitOp): number[] | null {
-  const next = nums.map((n) => applyOp(n, op))
+function newNumbers(nums: number[], op: DigitOp, then?: DigitOp): number[] | null {
+  let next = nums.map((n) => applyOp(n, op))
   if (next.some((n) => n < 100)) return null // a leading zero would make it a two-digit number
+  if (then) {
+    next = next.map((n) => applyOp(n, then))
+    if (next.some((n) => n < 100)) return null
+  }
   if (new Set(next).size !== next.length) return null // ties make "Nth lowest" ambiguous
   return next
 }
 
-function buildOpRank(rng: Rng, nums: number[], op: DigitOp, rank: Rank): Built | null {
-  const next = newNumbers(nums, op)
+function buildOpRank(rng: Rng, nums: number[], op: DigitOp, rank: Rank, then?: DigitOp): Built | null {
+  const next = newNumbers(nums, op, then)
   if (!next) return null
   const ans = rankedNumber(next, rank)
+  const mid = then ? nums.map((n) => applyOp(n, op)) : null
   return build(
-    { k: 'opRank', op, rank },
+    then ? { k: 'opRank', op, then, rank } : { k: 'opRank', op, rank },
     pickOpts(rng, ans, next),
-    `${showNums(nums)} → ${showNums(next)}\n${ascLine(next)}. The ${rankPhrase(rank)} new number is ${ans}.`,
-    'Rewrite all five numbers after the change, in a row under the originals, and rank those new numbers — not the old ones.',
+    `${showNums(nums)} → ${mid ? `${showNums(mid)} (digits sorted) → ` : ''}${showNums(next)}\n${ascLine(next)}. The ${rankPhrase(rank)} new number is ${ans}.`,
+    then ? 'Do the two changes one after the other on every number — first sort the digits, then swap the places named — and write the five finished numbers in a row. Rank those, not the old ones.' : 'Rewrite all five numbers after the change, in a row under the originals, and rank those new numbers — not the old ones.',
   )
 }
 
@@ -483,7 +496,7 @@ function buildDiffDigit(rng: Rng, nums: number[], r1: Rank, r2: Rank, pos: 0 | 1
 
 // ---------- choosing what to ask ----------
 
-type Kind = 'rank' | 'nbr' | 'digit' | 'between' | 'cond' | 'opCount' | 'opRank' | 'opCount2' | 'calc' | 'diffNum' | 'diffDigit' | 'whichNum' | 'digitPair' | 'modDigit'
+type Kind = 'rank' | 'opChain' | 'nbr' | 'digit' | 'between' | 'cond' | 'opCount' | 'opRank' | 'opCount2' | 'calc' | 'diffNum' | 'diffDigit' | 'whichNum' | 'digitPair' | 'modDigit'
 
 const OPS: Record<Level, DigitOp[]> = {
   easy: ['swap13'],
@@ -538,6 +551,8 @@ function tryKind(rng: Rng, kind: Kind, nums: number[], level: Level): Built | nu
     }
     case 'opRank':
       return buildOpRank(rng, nums, rng.pick(OPS[level]), randRank(rng))
+    case 'opChain':
+      return buildOpRank(rng, nums, rng.pick<DigitOp>(['asc', 'asc', 'desc']), randRank(rng), rng.pick<DigitOp>(['swap13', 'swap13', 'swap12', 'swap23']))
     case 'opCount2': {
       const pick = rng.int(0, 3)
       const prop: Prop = pick === 0 ? { t: 'even' } : pick === 1 ? { t: 'odd' } : pick === 2 ? { t: 'gt', v: rng.int(4, 6) * 100 } : { t: 'lt', v: rng.int(4, 6) * 100 }
@@ -583,6 +598,8 @@ function tryKind(rng: Rng, kind: Kind, nums: number[], level: Level): Built | nu
 const POSITION: Kind[] = ['rank', 'nbr', 'digit', 'between']
 const COUNT: Kind[] = ['cond', 'opCount', 'whichNum']
 const MODIFIED: Kind[] = ['opRank', 'opCount2', 'modDigit']
+/** the two-step "sort the digits, then swap two of them" question is for the hard level only */
+const modifiedFor = (level: Level): Kind[] => (level === 'hard' ? [...MODIFIED, 'opChain', 'opChain'] : MODIFIED)
 const CALC: Kind[] = ['calc', 'diffNum', 'diffDigit', 'digitPair']
 
 function plan(rng: Rng, level: Level, type: NumQType): Kind[] {
@@ -593,14 +610,14 @@ function plan(rng: Rng, level: Level, type: NumQType): Kind[] {
     case 'count':
       return many(COUNT)
     case 'modified':
-      return many(MODIFIED)
+      return many(modifiedFor(level))
     case 'calc':
       return many(CALC)
     case 'mixed': {
       const pos = rng.sample(POSITION, 3)
       if (level === 'easy') return rng.shuffle<Kind>([pos[0], pos[1], pos[2], 'cond', 'opCount'])
       if (level === 'medium') return rng.shuffle<Kind>([pos[0], pos[1], 'cond', 'opCount', 'opRank'])
-      return rng.shuffle<Kind>([pos[0], 'cond', 'opCount', rng.pick(MODIFIED), rng.pick(CALC)])
+      return rng.shuffle<Kind>([pos[0], 'cond', 'opCount', rng.pick(modifiedFor(level)), rng.pick(CALC)])
     }
   }
 }

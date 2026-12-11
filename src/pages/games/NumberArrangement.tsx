@@ -162,6 +162,9 @@ export default function NumberArrangement() {
                 <>
                   Sorting the digits in ascending order puts the smallest digit in the hundreds place — a number with a 0 digit would lose its first digit, which is why this game keeps 0 away from the ends.
                 </>,
+                <>
+                  <b>Two changes in a row (hard):</b> "If all three digits are arranged in ascending order, and then the first and third digits are interchanged, which will be the lowest?" Do both changes to each number and write the finished row: 746 → 467 → 764, 392 → 239 → 932, 825 → 258 → 852, 157 → 751, 564 → 456 → 654. The lowest is <b>654</b>. Shortcut: sorting ascending and then swapping the first and third digits is just <b>writing the digits in descending order</b>.
+                </>,
               ],
             },
             {
@@ -234,7 +237,7 @@ export default function NumberArrangement() {
           options: [
             { id: 'easy', label: 'Easy', description: 'ranks, digits, simple counts' },
             { id: 'medium', label: 'Medium', description: '+ swapped / reversed digits, more rules' },
-            { id: 'hard', label: 'Hard', description: '+ sorted digits, sums and differences' },
+            { id: 'hard', label: 'Hard', description: '+ sorted digits (also followed by a swap), sums and differences' },
             { id: 'mixed', label: 'Mixed', description: 'a blend of all three' },
           ],
         },
