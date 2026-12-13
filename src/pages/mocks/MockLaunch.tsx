@@ -7,6 +7,7 @@ import { getEnglishSource, setEnglishSource, type EnglishSource } from '../../li
 import { SET_SIZE, TOPIC_BY_ID, topicLabel } from '../../lib/mocks/topics'
 import { formatMarks } from '../../lib/mocks/scoring'
 import type { MockKind, MockSectionId, MockTopicId } from '../../lib/mocks/types'
+import { errorMessage, isChunkError, reloadOnceForChunkError } from '../../lib/chunkReload'
 
 const SECTION_ICON: Record<MockSectionId, string> = { english: '📚', quant: '📊', reasoning: '🧩', di: '📈', awareness: '🏦', computer: '💻' }
 const SECTION_SHORT: Record<MockSectionId, string> = { english: 'English', quant: 'Quant', reasoning: 'Reasoning', di: 'DI', awareness: 'Awareness', computer: 'Computer' }
@@ -74,7 +75,15 @@ export default function MockLaunch() {
       saveActive(attempt)
       navigate(`/mocks/test/${attempt.id}`)
     } catch (e) {
-      if (!(e instanceof DOMException && e.name === 'AbortError')) setError(e instanceof Error ? e.message : 'Something went wrong while preparing the paper.')
+      if (e instanceof DOMException && e.name === 'AbortError') {
+        // cancelled by the visitor
+      } else if (isChunkError(e) && reloadOnceForChunkError()) {
+        // A question bank from an older deploy is gone (tab open across an update): the reload fetches the new files, and nothing is lost
+        // since the paper was not started yet. Only a repeat failure within a few seconds falls through to the message below.
+        return
+      } else {
+        setError(errorMessage(e, 'Something went wrong while preparing the paper.'))
+      }
       setProgress(null)
     } finally {
       abortRef.current = null
@@ -250,6 +259,11 @@ export default function MockLaunch() {
       {error && (
         <div role="alert" className="mt-4 rounded-2xl border border-red-300 bg-red-50 p-3 text-sm text-red-800 dark:border-red-500/40 dark:bg-red-500/10 dark:text-red-200">
           {error}
+          {error.startsWith('Part of PrepBuddy') && (
+            <button type="button" onClick={() => window.location.reload()} className="ml-2 font-semibold underline">
+              Reload
+            </button>
+          )}
         </div>
       )}
 

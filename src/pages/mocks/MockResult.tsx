@@ -6,6 +6,7 @@ import { COHORT_DISCLAIMER, TIERS, type Benchmark } from '../../lib/mocks/cohort
 import { buildReport, hasLegacySolutions, kindLabel, LEGACY_SOLUTIONS_NOTE, pct, pdfFileName } from '../../lib/mocks/report'
 import { formatHms, formatScore, type QuestionResult } from '../../lib/mocks/scoring'
 import { downloadDailyPdf } from '../daily/downloadPdf'
+import { errorMessage } from '../../lib/chunkReload'
 
 type Tab = 'overview' | 'all' | 'correct' | 'incorrect' | 'unattempted' | 'marked' | 'topics'
 
@@ -87,7 +88,7 @@ export default function MockResult() {
       const doc = buildResultPdf(report)
       doc.save(pdfFileName(attempt))
     } catch (e) {
-      setPdfError(e instanceof Error ? e.message : 'Could not build the PDF.')
+      setPdfError(errorMessage(e, 'Could not build the PDF.'))
     } finally {
       setDownloading(false)
     }
@@ -100,7 +101,7 @@ export default function MockResult() {
     try {
       await downloadDailyPdf(paper)
     } catch (e) {
-      setPdfError(e instanceof Error ? e.message : 'Could not build the PDF.')
+      setPdfError(errorMessage(e, 'Could not build the PDF.'))
     } finally {
       setPaperDownloading(false)
     }

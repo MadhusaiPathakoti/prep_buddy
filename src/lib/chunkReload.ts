@@ -24,3 +24,10 @@ export function reloadOnceForChunkError(): boolean {
   window.location.reload()
   return true
 }
+
+/** What to tell the visitor when a part of the app failed to download (caught errors that never reach the ErrorBoundary). */
+export const CHUNK_ERROR_MESSAGE = 'Part of PrepBuddy could not be downloaded. It was probably just updated, or the connection dropped. Reload the page and try again.'
+
+/** A readable message for a caught error, replacing the browser's raw "Failed to fetch dynamically imported module …" text. */
+export const errorMessage = (error: unknown, fallback: string): string =>
+  isChunkError(error) ? CHUNK_ERROR_MESSAGE : error instanceof Error ? error.message : fallback
