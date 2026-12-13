@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import Keyboard from '../../components/typing/Keyboard'
-import { fingerHint, FINGERS, FINGER_SHORT } from '../../lib/typing/keyboard'
+import { fingerHint, FINGERS, FINGER_SHORT, keyFor, shiftSide } from '../../lib/typing/keyboard'
 import { buildDrill, DRILL_CONTENT, lessonById, nextLesson, STAGES, type DrillContent, type TypingMode } from '../../lib/typing/lessons'
 import { analyse, buildReplay, weakKeys, type Keystroke, type SessionMetrics } from '../../lib/typing/metrics'
-import { getKeyTotals, recordSession, starsFor } from '../../lib/typing/store'
+import { getGuidedKeys, getKeyTotals, markGuided, recordSession, resetGuided, starsFor } from '../../lib/typing/store'
 
 interface Spec {
   kind: 'lesson' | 'drill' | 'replay'
@@ -128,6 +128,9 @@ function Session({ spec, onDone }: { spec: Spec; onDone: (m: SessionMetrics) => 
   const [caps, setCaps] = useState(false)
   const [paused, setPaused] = useState(false)
   const [counts, setCounts] = useState({ n: 0, ok: 0 })
+  // Hand guide: in lessons the hands show until each key (and each Shift) has been typed right once; "always" keeps them on.
+  const [learnt, setLearnt] = useState<Set<string>>(() => getGuidedKeys())
+  const [handsMode, setHandsMode] = useState<'auto' | 'always' | 'off'>(() => (spec.kind === 'lesson' ? 'auto' : 'off'))
 
   const log = useRef<Keystroke[]>([])
   const start = useRef<number | null>(null)
@@ -189,14 +192,22 @@ function Session({ spec, onDone }: { spec: Spec; onDone: (m: SessionMetrics) => 
         setWrong(e.key)
         window.setTimeout(() => setWrong((w) => (w === e.key ? null : w)), 250)
         if (mode === 'strict') return
-      } else setWrong(null)
+      } else {
+        setWrong(null)
+        const ids = guideIds(exp)
+        if (spec.kind === 'lesson') setLearnt((l) => {
+          if (ids.every((id) => l.has(id))) return l
+          markGuided(ids)
+          return new Set([...l, ...ids])
+        })
+      }
       typedRef.current = cur + e.key
       setTyped(typedRef.current)
       if (typedRef.current.length >= text.length) end()
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [text, mode, end, paused])
+  }, [text, mode, end, paused, spec.kind])
 
   // Keep the current line in view: the text box shows three lines and scrolls by line.
   const boxRef = useRef<HTMLDivElement>(null)
@@ -221,6 +232,11 @@ function Session({ spec, onDone }: { spec: Spec; onDone: (m: SessionMetrics) => 
   const liveWpm = started ? Math.round(correct / 5 / mins) : 0
   const liveAcc = counts.n ? Math.round((counts.ok / counts.n) * 100) : 100
   const next = text[typed.length]
+  const needsGuide = next !== undefined && guideIds(next).some((id) => !learnt.has(id))
+  const showHands = handsMode === 'always' || (handsMode === 'auto' && next !== undefined && (!started || needsGuide))
+  // Keep room for the hands while this text still has unlearnt keys, so the page does not jump each time they appear.
+  const uniqueChars = useMemo(() => [...new Set(text)], [text])
+  const reserveHands = handsMode === 'always' || (handsMode === 'auto' && (!started || uniqueChars.some((c) => guideIds(c).some((id) => !learnt.has(id)))))
   const progress = seconds ? Math.min(1, elapsed / seconds) : typed.length / text.length
 
   const pauseToggle = () => {
@@ -288,7 +304,27 @@ function Session({ spec, onDone }: { spec: Spec; onDone: (m: SessionMetrics) => 
       </div>
 
       <div className="mt-3 rounded-3xl bg-white p-4 shadow-sm ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">
-        <Keyboard next={next} focus={spec.focus} wrong={wrong} />
+        {showHands && !started && (
+          <p className="mb-3 text-center text-sm font-medium text-indigo-700 dark:text-indigo-300">
+            Rest your fingers on <b>A S D F</b> and <b>J K L ;</b> (feel the bumps on F and J), thumbs on Space. Press the key the blue finger shows.
+          </p>
+        )}
+        <Keyboard next={next} focus={spec.focus} wrong={wrong} hands={reserveHands ? showHands : undefined} />
+        <div className="mt-2 flex items-center justify-end gap-1 text-xs text-slate-500 dark:text-slate-400">
+          <span className="mr-1">Hands:</span>
+          {(['auto', 'always', 'off'] as const).map((m) => (
+            <button key={m} onClick={(e) => { setHandsMode(m); e.currentTarget.blur() }} aria-pressed={handsMode === m}
+              title={m === 'auto' ? 'Show the hands until each key has been typed once' : m === 'always' ? 'Always show the hands' : 'Hide the hands'}
+              className={`rounded-full px-2 py-0.5 ${handsMode === m ? 'bg-indigo-600 text-white' : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-700 dark:hover:bg-slate-600'}`}>
+              {m === 'auto' ? 'Until learnt' : m === 'always' ? 'Always' : 'Off'}
+            </button>
+          ))}
+          {handsMode === 'auto' && learnt.size > 0 && (
+            <button onClick={(e) => { resetGuided(); setLearnt(new Set()); e.currentTarget.blur() }} className="ml-2 underline hover:text-slate-700 dark:hover:text-slate-200" title="Show the hands again for every key">
+              Relearn all
+            </button>
+          )}
+        </div>
       </div>
 
       <div className="mt-4 flex flex-wrap justify-center gap-2">
@@ -298,6 +334,14 @@ function Session({ spec, onDone }: { spec: Spec; onDone: (m: SessionMetrics) => 
       <p className="mt-4 text-center text-xs text-slate-400 dark:text-slate-500">Needs a physical keyboard. Keep your eyes on the screen, not your hands.</p>
     </div>
   )
+}
+
+/** What the hand guide must have seen typed for a character: its key, plus the Shift used for capitals and symbols. */
+function guideIds(ch: string): string[] {
+  const side = shiftSide(ch)
+  const ids = [keyFor(ch).key]
+  if (side) ids.push(side === 'left' ? 'ShiftL' : 'ShiftR')
+  return ids
 }
 
 const ghost =

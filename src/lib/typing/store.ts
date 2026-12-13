@@ -85,3 +85,21 @@ export function recordSession(rec: TypingSessionRecord, m: SessionMetrics, lesso
   }
   return { newBest }
 }
+
+// ---- Hand guide ----
+// Keys the learner has typed correctly at least once with the hand guide on. Once a key is here, lessons stop showing the hands for it.
+const GUIDED = 'prepbuddy:typing:guided'
+
+export const getGuidedKeys = (): Set<string> => {
+  const a = load<string[]>(GUIDED, [])
+  return new Set(Array.isArray(a) ? a : [])
+}
+
+export function markGuided(keys: string[]) {
+  const s = getGuidedKeys()
+  const before = s.size
+  for (const k of keys) s.add(k)
+  if (s.size !== before) save(GUIDED, [...s])
+}
+
+export const resetGuided = () => save(GUIDED, [])

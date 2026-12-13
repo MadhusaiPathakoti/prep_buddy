@@ -1,4 +1,5 @@
-import { FINGER_SHORT, HOME_KEYS, KEYBOARD_ROWS, keyFor, shiftSide, type Finger } from '../../lib/typing/keyboard'
+import { FINGER_SHORT, HOME_KEYS, KEYBOARD_ROWS, fingerFor, keyFor, shiftSide, type Finger } from '../../lib/typing/keyboard'
+import Hands, { type HandTarget } from './Hands'
 import type { KeyStat } from '../../lib/typing/metrics'
 
 /** Mirrored finger colours: little = rose, ring = amber, middle = emerald, index = sky, thumbs = slate. */
@@ -43,17 +44,25 @@ interface Props {
   wrong?: string | null
   /** Heat-map mode: colour keys by error rate instead of by finger. */
   heat?: Record<string, KeyStat>
+  /** Draw the guiding hands over the keyboard (undefined: no hands at all; false: fade them out). */
+  hands?: boolean
 }
 
-export default function Keyboard({ next, focus = '', wrong, heat }: Props) {
+export default function Keyboard({ next, focus = '', wrong, heat, hands }: Props) {
   const target = next !== undefined ? keyFor(next) : null
   const side = next !== undefined ? shiftSide(next) : null
   const wrongKey = wrong ? keyFor(wrong).key : null
   const focusSet = new Set([...focus.toLowerCase()].map((c) => keyFor(c).key))
+  const handTargets: HandTarget[] = []
+  if (next !== undefined && target) {
+    const f = fingerFor(next)
+    if (f) handTargets.push({ finger: f, keyId: target.key })
+    if (side) handTargets.push({ finger: side === 'left' ? 'L5' : 'R5', keyId: side === 'left' ? 'ShiftL' : 'ShiftR' })
+  }
 
   return (
     <div className="select-none">
-      <div className="mx-auto flex w-full max-w-[640px] flex-col gap-1">
+      <div className={`relative mx-auto flex w-full max-w-[640px] flex-col gap-1 transition-[padding] duration-500 ${hands !== undefined ? 'pb-36 sm:pb-40' : ''}`}>
         {KEYBOARD_ROWS.map((row, ri) => (
           <div key={ri} className={`flex gap-1 ${ri === 4 ? 'justify-center' : ''}`}>
             {row.map((k) => {
@@ -68,6 +77,7 @@ export default function Keyboard({ next, focus = '', wrong, heat }: Props) {
               return (
                 <div
                   key={k.key}
+                  data-k={k.key}
                   title={tooltip}
                   style={{ flex: `${k.width} 1 0` }}
                   className={`relative flex h-9 items-center justify-center rounded-md text-xs font-semibold ring-1 ring-slate-200 transition-colors sm:h-10 sm:text-sm dark:ring-slate-700 ${base} ${
@@ -82,6 +92,7 @@ export default function Keyboard({ next, focus = '', wrong, heat }: Props) {
             })}
           </div>
         ))}
+        {hands !== undefined && <Hands targets={handTargets} visible={hands} />}
       </div>
       {!heat && (
         <div className="mt-3 flex flex-wrap justify-center gap-x-3 gap-y-1 text-xs text-slate-500 dark:text-slate-400">
