@@ -3,6 +3,13 @@ import { getSummary } from '../lib/storage'
 
 export const ENGLISH_GAMES = [
   {
+    id: 'descriptive-writing',
+    title: 'Descriptive Writing',
+    description: 'SBI PO Mains level email, report, précis, situation analysis, essay and letter writing: past-paper analysis, a prep guide, timed practice with model answers and AI feedback, and a 30-minute mock.',
+    to: '/english/descriptive',
+    icon: '🖋️',
+  },
+  {
     id: 'grammar-rules',
     title: 'Grammar Rules',
     description: 'Learn all 120 rules one by one, name the rule behind a sentence, and track mastery with spaced-repetition reviews.',

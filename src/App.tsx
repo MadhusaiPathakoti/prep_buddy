@@ -136,6 +136,12 @@ const ParaJumble = lazy(() => import('./pages/games/ParaJumble'))
 const SentenceImprovement = lazy(() => import('./pages/games/SentenceImprovement'))
 const LcmHcfSimplification = lazy(() => import('./pages/games/LcmHcfSimplification'))
 const GrammarHub = lazy(() => import('./pages/grammar/GrammarHub'))
+const DescriptiveHub = lazy(() => import('./pages/descriptive/DescriptiveHub'))
+const DescriptivePyq = lazy(() => import('./pages/descriptive/DescriptivePyq'))
+const DescriptiveGuide = lazy(() => import('./pages/descriptive/DescriptiveGuide'))
+const DescriptivePractice = lazy(() => import('./pages/descriptive/DescriptivePractice'))
+const DescriptiveWrite = lazy(() => import('./pages/descriptive/DescriptiveWrite'))
+const DescriptiveMock = lazy(() => import('./pages/descriptive/DescriptiveMock'))
 const RuleLab = lazy(() => import('./pages/grammar/RuleLab'))
 const RuleCard = lazy(() => import('./pages/grammar/RuleCard'))
 const SpotTheRule = lazy(() => import('./pages/grammar/SpotTheRule'))
@@ -302,6 +308,12 @@ export default function App() {
           <Route path="/english/grammar-rules/sort" element={<RuleSort />} />
           <Route path="/english/grammar-rules/fresh" element={<FreshSentences />} />
           <Route path="/english/grammar-rules/map" element={<MasteryMap />} />
+          <Route path="/english/descriptive" element={<DescriptiveHub />} />
+          <Route path="/english/descriptive/pyq" element={<DescriptivePyq />} />
+          <Route path="/english/descriptive/guide" element={<DescriptiveGuide />} />
+          <Route path="/english/descriptive/practice" element={<DescriptivePractice />} />
+          <Route path="/english/descriptive/practice/:id" element={<DescriptiveWrite />} />
+          <Route path="/english/descriptive/mock" element={<DescriptiveMock />} />
           <Route path="/general-awareness" element={<GeneralAwareness />} />
           <Route path="/general-awareness/:book" element={<BookGate />}>
             <Route index element={<BookHub />} />
