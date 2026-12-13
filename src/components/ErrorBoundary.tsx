@@ -1,4 +1,5 @@
 import { Component, type ErrorInfo, type ReactNode } from 'react'
+import { isChunkError, reloadOnceForChunkError } from '../lib/chunkReload'
 
 interface State {
   failed: boolean
@@ -7,17 +8,18 @@ interface State {
 
 /**
  * Catches a crash anywhere below it so the visitor sees a message and a way back instead of a blank page.
- * A failed lazy-loaded chunk (usually a stale tab after a new deploy) gets a "reload" prompt, since reloading fixes it.
+ * A failed lazy-loaded chunk (a stale tab after a new deploy, or a dropped request) reloads the page once by itself, since that fixes it;
+ * if it fails again straight after, the visitor gets a "reload" prompt.
  */
 export default class ErrorBoundary extends Component<{ children: ReactNode }, State> {
   state: State = { failed: false, chunkError: false }
 
   static getDerivedStateFromError(error: unknown): State {
-    const message = String((error as { message?: string })?.message ?? error)
-    return { failed: true, chunkError: /dynamically imported module|Loading chunk|Importing a module script failed/i.test(message) }
+    return { failed: true, chunkError: isChunkError(error) }
   }
 
   componentDidCatch(error: unknown, info: ErrorInfo) {
+    if (isChunkError(error) && reloadOnceForChunkError()) return
     console.error('Unhandled render error:', error, info.componentStack)
   }
 
@@ -25,9 +27,9 @@ export default class ErrorBoundary extends Component<{ children: ReactNode }, St
     if (!this.state.failed) return this.props.children
     return (
       <div className="mx-auto max-w-md px-4 py-16 text-center">
-        <h1 className="text-2xl font-extrabold text-slate-900 dark:text-slate-100">{this.state.chunkError ? 'A new version is available' : 'Something went wrong'}</h1>
+        <h1 className="text-2xl font-extrabold text-slate-900 dark:text-slate-100">{this.state.chunkError ? 'This page could not load' : 'Something went wrong'}</h1>
         <p className="mt-3 text-slate-500 dark:text-slate-400">
-          {this.state.chunkError ? 'Reload the page to get the latest version.' : 'The page hit an unexpected error. Your saved progress is safe.'}
+          {this.state.chunkError ? 'Check your connection and reload. If PrepBuddy was just updated, reloading fetches the new version.' : 'The page hit an unexpected error. Your saved progress is safe.'}
         </p>
         <div className="mt-6 flex justify-center gap-3">
           <button onClick={() => window.location.reload()} className="rounded-xl bg-indigo-600 px-5 py-2.5 font-semibold text-white transition hover:bg-indigo-500">

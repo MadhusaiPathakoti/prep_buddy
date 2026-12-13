@@ -1,5 +1,5 @@
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ALL_MATH_GAMES } from '../lib/mathGames'
 import { ENGLISH_GAMES } from './English'
 import { REASONING_GAMES } from './Reasoning'
 import { TIMEPASS_GAMES } from '../lib/timepass/games'
@@ -29,7 +29,7 @@ const modules: { id: string; title: string; description: string; to: string; gam
     title: 'Maths',
     description: 'Speed Math: mental-math shortcuts, pace and memory games, and the basic drills — tables, squares, percentages, series and more.',
     to: '/maths',
-    gameCount: ALL_MATH_GAMES.length,
+    gameCount: -1, // filled in after first paint: the maths catalogue pulls in the arithmetic generators (~0.5 MB)
     icon: '⚡',
   },
   {
@@ -85,7 +85,22 @@ const modules: { id: string; title: string; description: string; to: string; gam
   },
 ]
 
+/** Counted once and remembered, so coming back to Home shows it straight away. */
+let mathGameCount: number | null = null
+
 export default function Home() {
+  const [mathCount, setMathCount] = useState(mathGameCount)
+  useEffect(() => {
+    if (mathGameCount !== null) return
+    let live = true
+    import('../lib/mathGames')
+      .then((m) => {
+        mathGameCount = m.ALL_MATH_GAMES.length
+        if (live) setMathCount(mathGameCount)
+      })
+      .catch(() => {}) // the card still works without its count
+    return () => { live = false }
+  }, [])
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
       <div className="mb-10 text-center">
@@ -104,7 +119,7 @@ export default function Home() {
             <h2 className="mt-4 text-xl font-bold text-slate-900 dark:text-slate-100">{m.title}</h2>
             <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{m.description}</p>
             <div className="mt-4 flex items-center justify-between text-sm">
-              <span className="font-medium text-slate-400 dark:text-slate-500">{m.meta ?? `${m.gameCount} games`}</span>
+              <span className="font-medium text-slate-400 dark:text-slate-500">{m.meta ?? (m.gameCount >= 0 ? `${m.gameCount} games` : mathCount !== null ? `${mathCount} games` : 'Games')}</span>
               <span className="font-semibold text-indigo-600 dark:text-indigo-400 group-hover:translate-x-0.5 transition">Start →</span>
             </div>
           </Link>

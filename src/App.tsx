@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react'
+import { lazy, Suspense, useEffect } from 'react'
 import { HashRouter, Routes, Route, Navigate } from 'react-router-dom'
 import ErrorBoundary from './components/ErrorBoundary'
 import Layout from './components/Layout'
@@ -173,6 +173,8 @@ const TypingHub = lazy(() => import('./pages/typing/TypingHub'))
 const TypingPlay = lazy(() => import('./pages/typing/TypingPlay'))
 
 export default function App() {
+  // Tell public/boot.js the app has mounted, so its "taking too long" notice never shows.
+  useEffect(() => { (window as { __prepbuddyBooted?: boolean }).__prepbuddyBooted = true }, [])
   return (
     <HashRouter>
       <AuthProvider>

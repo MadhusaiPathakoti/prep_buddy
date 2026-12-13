@@ -8,9 +8,29 @@
     <meta name="theme-color" content="#4338ca" />
     <title>PrepBuddy — Speed Math Practice</title>
     <script src="/theme-init.js"></script>
+    <style>
+      /* Shown until the app starts (React replaces #root's contents), so a slow connection never looks like a blank page. */
+      .boot { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; background: #f4f5fb; color: #64748b; text-align: center; padding: 24px; }
+      .dark .boot { background: #0f1117; color: #94a3b8; }
+      .boot-logo { width: 44px; height: 44px; border-radius: 12px; background: #4f46e5; color: #fff; font-weight: 800; font-size: 22px; display: flex; align-items: center; justify-content: center; animation: boot-pulse 1.2s ease-in-out infinite; }
+      @keyframes boot-pulse { 50% { opacity: 0.5; transform: scale(0.94); } }
+      .boot-slow { display: none; max-width: 340px; font-size: 14px; }
+      .boot-slow button { margin-top: 10px; border: 0; border-radius: 10px; background: #4f46e5; color: #fff; font-weight: 600; padding: 8px 18px; font-size: 14px; cursor: pointer; }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="boot">
+        <div class="boot-logo">P</div>
+        <div>Loading PrepBuddy…</div>
+        <div class="boot-slow" id="boot-slow">
+          This is taking longer than usual. Check your connection, then reload.
+          <br /><button type="button" id="boot-reload">Reload</button>
+        </div>
+      </div>
+      <noscript>PrepBuddy needs JavaScript turned on.</noscript>
+    </div>
+    <script src="/boot.js"></script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
