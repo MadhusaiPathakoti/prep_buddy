@@ -102,7 +102,7 @@ export async function requestFeedback(input: {
   const controller = new AbortController()
   const timer = setTimeout(() => controller.abort(), 25000)
   try {
-    const res = await fetch('/api/dwEvaluate', {
+    const res = await fetch('/api/qb?action=dwevaluate', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(input),

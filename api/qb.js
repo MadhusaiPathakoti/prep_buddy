@@ -14,7 +14,9 @@
 //   POST /api/qb?action=delete-start / delete   delete a question you added, after a small sum  (_lib/qbDelete.js)
 //   GET  /api/qb?action=index     the list of questions people have added                       (_lib/qbRead.js)
 //   GET  /api/qb?action=question   one added question in full                                    (_lib/qbRead.js)
+//   POST /api/qb?action=dwevaluate score a Descriptive Writing answer out of 10 with feedback      (_lib/dwEvaluate.js)
 
+import handleDwEvaluate from './_lib/dwEvaluate.js'
 import handleAdd from './_lib/qbAdd.js'
 import handleAddPractice from './_lib/qbAddPractice.js'
 import handleAddQuadratic from './_lib/qbAddQuadratic.js'
@@ -25,7 +27,7 @@ import { handleIndex, handleQuestion } from './_lib/qbRead.js'
 import handleSync from './_lib/qbSync.js'
 import handleUserSync from './_lib/userSync.js'
 
-const ACTIONS = { sync: handleSync, usersync: handleUserSync, add: handleAdd, addquad: handleAddQuadratic, addpractice: handleAddPractice, ocr: handleOcr, options: handleSuggestOptions, index: handleIndex, question: handleQuestion, 'delete-start': handleDelete, delete: handleDelete }
+const ACTIONS = { sync: handleSync, usersync: handleUserSync, add: handleAdd, addquad: handleAddQuadratic, addpractice: handleAddPractice, ocr: handleOcr, options: handleSuggestOptions, index: handleIndex, question: handleQuestion, 'delete-start': handleDelete, delete: handleDelete, dwevaluate: handleDwEvaluate }
 
 export default async function handler(req, res) {
   const action = typeof req.query?.action === 'string' ? req.query.action : ''

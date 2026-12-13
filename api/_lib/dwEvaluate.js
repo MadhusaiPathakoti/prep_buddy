@@ -1,9 +1,9 @@
-// Vercel serverless function (Node runtime). Scores one descriptive-writing answer (email, report, précis, situation
+// Served as POST /api/qb?action=dwevaluate (see api/qb.js: the Hobby plan caps the number of functions). Scores one descriptive-writing answer (email, report, précis, situation
 // analysis, essay or letter) the way an SBI PO Mains evaluator would, out of 10, and returns criterion-wise feedback and
 // a few language corrections. Uses the same GEMINI_API_KEY as the other generators.
 
-import { rateLimit } from './_lib/guard.js'
-import { callGeminiJson, firstSuccessful } from './_lib/gemini.js'
+import { rateLimit } from './guard.js'
+import { callGeminiJson, firstSuccessful } from './gemini.js'
 
 const MODEL_CANDIDATES = process.env.GEMINI_MODEL ? [process.env.GEMINI_MODEL] : ['gemini-3.5-flash', 'gemini-3.5-flash-lite']
 const GEMINI_TIMEOUT_MS = 18000
@@ -85,7 +85,7 @@ function extract(parsed) {
   }
 }
 
-export default async function handler(req, res) {
+export default async function handleDwEvaluate(req, res) {
   if (req.method !== 'POST') {
     res.status(405).json({ error: 'Method not allowed' })
     return
