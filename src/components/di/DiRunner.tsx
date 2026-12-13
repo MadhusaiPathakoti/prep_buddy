@@ -150,7 +150,7 @@ export default function DiRunner({ sets, study = false, onExit }: Props) {
         ← Exit
       </button>
       <span className="font-semibold text-slate-700 dark:text-slate-200">
-        Set {setIdx + 1} of {sets.length} · {set.title} · {set.tags.map((t) => DI_TAG_LABEL[t]).join(', ')} · {set.difficulty}
+        Set {setIdx + 1} of {sets.length} · {set.title} · {set.tags.map((t) => DI_TAG_LABEL[t]).join(', ')} · {set.exam === 'mains' ? 'Mains' : set.difficulty}
       </span>
       <span>{phase === 'answering' ? fmtTime(elapsed) : ''}</span>
     </div>

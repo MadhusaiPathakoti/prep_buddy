@@ -100,7 +100,7 @@ export function listMine(): DiSet[] {
   for (const [id, r] of Object.entries(recipes)) {
     let set = sets[id]
     if (!set) {
-      const made = generateSet({ tag: r.tag, difficulty: r.difficulty, perSet: r.perSet, seed: r.seed })
+      const made = generateSet({ tag: r.tag, difficulty: r.difficulty, perSet: r.perSet, seed: r.seed, v: r.v, exam: r.exam })
       if (!made) continue
       set = { ...made, origin: 'mine', addedAt: r.at }
       sets[id] = set

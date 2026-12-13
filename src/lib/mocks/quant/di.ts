@@ -55,7 +55,7 @@ export function evalRc(rc: Rc, st: Stimulus): Frac {
       const part = st.parts[rc.p]
       let x: number
       if (part.kind === 'table') x = Number(part.rows[rc.r][rc.c + 1])
-      else if (part.kind === 'bar' || part.kind === 'line') x = part.series[rc.r].values[rc.c]
+      else if (part.kind === 'bar' || part.kind === 'line' || part.kind === 'radar') x = part.series[rc.r].values[rc.c]
       else if (part.kind === 'pie') x = part.slices[rc.c].value
       else throw new Error('DI: ref into a text part')
       return fdec(x, 2)
@@ -761,7 +761,7 @@ export interface GridSet {
 }
 
 /** Direct (single-source) grid scenario rendered as table / bar / line. */
-export function buildGrid(rng: Rng, d: MockDifficulty, type: 'di-table' | 'di-bar' | 'di-line'): GridSet {
+export function buildGrid(rng: Rng, d: MockDifficulty, type: 'di-table' | 'di-bar' | 'di-line' | 'di-radar'): GridSet {
   let scn: GridScn
   for (;;) {
     scn = rng.pick(GRID_SCNS)
@@ -771,6 +771,7 @@ export function buildGrid(rng: Rng, d: MockDifficulty, type: 'di-table' | 'di-ba
   let nSer: number
   if (type === 'di-table') nSer = scn.style === 'in' ? rng.int(2, 3) : rng.int(4, 5)
   else if (type === 'di-bar') nSer = d === 'hard' ? rng.int(2, 3) : rng.chance(0.3) ? 1 : rng.int(2, 3)
+  else if (type === 'di-radar') nSer = d === 'hard' ? rng.int(2, 3) : rng.int(1, 2)
   else nSer = d === 'hard' ? 3 : rng.int(2, 3)
   nSer = Math.min(nSer, scn.serLabels.length)
   const nCat = type === 'di-table' ? rng.int(5, 6) : rng.int(5, 6)
@@ -794,6 +795,9 @@ export function buildGrid(rng: Rng, d: MockDifficulty, type: 'di-table' | 'di-ba
     const stacked = nSer > 1 && scn.stackable && rng.chance(0.4)
     part = { kind: 'bar', heading: `${heading}${stacked ? ' (stacked)' : ''}`, categories: cats, series: labels.map((l, s) => ({ name: l, values: data[s] })), unit: scn.unit, stacked }
     directions = `Study the following ${nSer === 1 ? 'bar graph' : stacked ? 'stacked bar graph' : 'bar graph'} carefully and answer the questions that follow.`
+  } else if (type === 'di-radar') {
+    part = { kind: 'radar', heading, categories: cats, series: labels.map((l, s) => ({ name: l, values: data[s] })), unit: scn.unit }
+    directions = 'Study the following radar (spider) chart carefully and answer the questions that follow.'
   } else {
     part = { kind: 'line', heading, categories: cats, series: labels.map((l, s) => ({ name: l, values: data[s] })), unit: scn.unit }
     directions = 'Study the following line graph carefully and answer the questions that follow.'
@@ -813,10 +817,25 @@ export function buildGrid(rng: Rng, d: MockDifficulty, type: 'di-table' | 'di-ba
 }
 
 // ------------------------------------------------------------------ derived (two-source) scenarios for PO
-export function buildDerived(rng: Rng, type: 'di-table' | 'di-bar' | 'di-line'): GridSet {
+/** Mixed-chart sets: how the totals (first) and the percentages (second) are drawn. */
+export type MixLayout = readonly ['table' | 'bar' | 'line' | 'pie', 'table' | 'bar' | 'line']
+export const MIX_LAYOUTS: MixLayout[] = [
+  ['bar', 'line'],
+  ['line', 'bar'],
+  ['bar', 'table'],
+  ['table', 'bar'],
+  ['table', 'line'],
+  ['pie', 'table'],
+  ['pie', 'bar'],
+]
+const DESCRIBE: Record<MixLayout[number], string> = { table: 'table', bar: 'bar graph', line: 'line graph', pie: 'pie chart' }
+
+export function buildDerived(rng: Rng, type: 'di-table' | 'di-bar' | 'di-line' | 'di-mixed', layout: MixLayout = ['bar', 'line']): GridSet {
   const kind = rng.int(0, 2)
   const nCat = 5
-  const timeCats = type === 'di-line' || (type !== 'di-table' && rng.chance(0.4))
+  const mixed = type === 'di-mixed'
+  const pieTotals = mixed && layout[0] === 'pie'
+  const timeCats = mixed ? !pieTotals && (layout.includes('line') ? rng.chance(0.6) : rng.chance(0.4)) : type === 'di-line' || (type !== 'di-table' && rng.chance(0.4))
   let cats: string[]
   let catWord: string
   let catPlural: string
@@ -844,14 +863,42 @@ export function buildDerived(rng: Rng, type: 'di-table' | 'di-bar' | 'di-line'):
   let stimulus: Stimulus
   const headingA = kind === 0 ? 'Total number of students' : kind === 1 ? 'Population (in numbers)' : 'Expenditure (₹ in lakh)'
   const headingB = kind === 0 ? 'Percentage of girls' : kind === 1 ? 'Percentage of literate people' : 'Profit percentage'
-  const data0 = kind === 2 ? totals.map((t) => t / 10) : totals
-  if (type === 'di-table') {
+  // pie of totals: the shares of a stated grand total N (a multiple of 400, so every count and every derived value is whole)
+  const shares = pieTotals ? splitPcts(rng, nCat) : []
+  const N = pieTotals ? (kind === 2 ? rng.int(3, 10) : rng.int(10, 40)) * 400 : 0
+  const deg = pieTotals && rng.chance(0.35)
+  const data0 = pieTotals ? shares.map((x) => (x * N) / 100) : kind === 2 ? totals.map((t) => t / 10) : totals
+  let base: (c: number) => V
+  if (mixed) {
+    const catCol = catWord[0].toUpperCase() + catWord.slice(1)
+    const pieHeading = kind === 0 ? `Distribution of ${N} students among five ${catPlural}` : kind === 1 ? `Distribution of the total population of ${N} among five ${catPlural}` : `Distribution of the total expenditure of ₹${N} lakh among five companies`
+    const mkPart = (k: MixLayout[number], heading: string, colName: string, values: number[], unit: string): StimulusPart =>
+      k === 'table'
+        ? { kind: 'table', heading, columns: [catCol, colName], rows: cats.map((c, i) => [c, values[i]]) }
+        : k === 'pie'
+          ? { kind: 'pie', heading: `${pieHeading} ${deg ? '(in degrees)' : '(in %)'}`, slices: cats.map((c, i) => ({ label: c, value: deg ? (values[i] * 18) / 5 : values[i] })), unit: deg ? '°' : '%' }
+          : { kind: k, heading, categories: cats, series: [{ name: heading, values }], unit }
+    const refAt = (k: MixLayout[number], p: number, c: number): Rc => (k === 'table' ? { t: 'ref', p, r: c, c: 0 } : { t: 'ref', p, r: 0, c })
+    const [ka, kb] = layout
+    stimulus = {
+      directions: `Study the following ${DESCRIBE[ka]} and ${DESCRIBE[kb]} carefully and answer the questions that follow.`,
+      parts: [mkPart(ka, headingA, totalName, pieTotals ? shares : data0, kind === 2 ? '₹ in lakh' : 'in numbers'), mkPart(kb, headingB, pctName, pcts, 'in %')],
+    }
+    pctRef = (c) => ({ val: F(pcts[c]), rc: refAt(kb, 1, c) })
+    base = (c) => {
+      if (!pieTotals) return { val: fdec(data0[c], 2), rc: refAt(ka, 0, c) }
+      const shown: V = { val: fdec(deg ? (shares[c] * 18) / 5 : shares[c], 2), rc: { t: 'ref', p: 0, r: 0, c } }
+      const pct = deg ? vdiv(vmul(shown, lit(5)), lit(18)) : shown
+      return vdiv(vmul(pct, txt(N)), lit(100))
+    }
+  } else if (type === 'di-table') {
     const rows = cats.map((c, i) => [c, data0[i], pcts[i]])
     stimulus = {
       directions: 'Study the following table carefully and answer the questions that follow.',
       parts: [{ kind: 'table', heading: `${headingA} and ${headingB.toLowerCase()} in different ${catPlural}`, columns: [catWord[0].toUpperCase() + catWord.slice(1), totalName, pctName], rows }],
     }
     pctRef = (c) => ({ val: F(pcts[c]), rc: { t: 'ref', p: 0, r: c, c: 1 } })
+    base = (c) => ({ val: fdec(data0[c], 2), rc: { t: 'ref', p: 0, r: c, c: 0 } })
   } else {
     const mkPart = (heading: string, values: number[], unit: string): StimulusPart =>
       type === 'di-bar'
@@ -862,8 +909,8 @@ export function buildDerived(rng: Rng, type: 'di-table' | 'di-bar' | 'di-line'):
       parts: [mkPart(headingA, data0, kind === 2 ? '₹ in lakh' : 'in numbers'), mkPart(headingB, pcts, 'in %')],
     }
     pctRef = (c) => ({ val: F(pcts[c]), rc: { t: 'ref', p: 1, r: 0, c } })
+    base = (c) => ({ val: fdec(data0[c], 2), rc: { t: 'ref', p: 0, r: 0, c } })
   }
-  const base = (c: number): V => (type === 'di-table' ? { val: fdec(data0[c], 2), rc: { t: 'ref', p: 0, r: c, c: 0 } } : { val: fdec(data0[c], 2), rc: { t: 'ref', p: 0, r: 0, c } })
   const part = (c: number): V => vdiv(vmul(base(c), pctRef(c)), lit(100))
   const rest = (c: number): V => (kind === 2 ? vdiv(vmul(base(c), vadd(lit(100), pctRef(c))), lit(100)) : vsub(base(c), part(c)))
   const ref = (s: number, c: number): V => (s === 0 ? part(c) : rest(c))
@@ -884,6 +931,8 @@ export function buildDerived(rng: Rng, type: 'di-table' | 'di-bar' | 'di-line'):
       const p = pcts[c]
       const v1 = exactStr(part(c))
       const v2 = exactStr(rest(c))
+      const from = pieTotals ? `${cats[c]}: ${deg ? `${(shares[c] * 18) / 5}° = ${shares[c]}%, ` : ''}${totalName.toLowerCase()} = ${shares[c]} × ${N} ÷ 100 = ${b}; ` : ''
+      if (from) return from + (kind === 2 ? `profit = ${b} × ${p} ÷ 100 = ${v1}; income = ${b} × (100 + ${p}) ÷ 100 = ${v2}` : `${sNames[0]} = ${b} × ${p} ÷ 100 = ${v1}; ${sNames[1]} = ${b} − ${v1} = ${v2}`)
       return kind === 2 ? `${cats[c]}: ${b} × ${p} ÷ 100 = ${v1} profit; ${b} × (100 + ${p}) ÷ 100 = ${v2} income` : `${cats[c]}: ${b} × ${p} ÷ 100 = ${v1} ${sNames[0]}; ${b} − ${v1} = ${v2} ${sNames[1]}`
     })
     return { head, lines }
@@ -893,14 +942,14 @@ export function buildDerived(rng: Rng, type: 'di-table' | 'di-bar' | 'di-line'):
   wrows.push(['Total', data0.reduce((a, b) => a + b, 0), '—', sumV(part), sumV(rest)])
   const wpart: StimulusPart = { kind: 'table', heading: `Complete table (given data and derived values) — ${headingA} and ${headingB.toLowerCase()}`, columns: [catWord[0].toUpperCase() + catWord.slice(1), totalName, pctName, dNames[0], dNames[1]], rows: wrows }
   stimulus.workings = [wpart]
-  WORKINGS_META.set(stimulus, { kind: 'derived', income: kind === 2 })
+  if (!mixed) WORKINGS_META.set(stimulus, { kind: 'derived', income: kind === 2 })
   if (kind === 2) {
     grid = styleOfc(common)
     grid.time = timeCats
   } else {
     grid = styleIn({ ...common, allWord: kind === 0 ? 'students' : 'people' })
     grid.time = timeCats
-    grid.trivialSum = true
+    grid.trivialSum = !pieTotals
     if (timeCats) {
       grid.cellP = (s, c) => `the number of ${sNames[s]} in ${cats[c]}`
     }
@@ -1158,6 +1207,13 @@ export function genDiLine(rng: Rng, d: DiLevel, count: number, perGroup = 5): Gr
 }
 export function genDiPie(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
   return wrapGroups(rng, d, count, 'di-pie', () => buildPie(rng, dataLevel(d)), PIE_EXTRAS, perGroup)
+}
+export function genDiRadar(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
+  return wrapGroups(rng, d, count, 'di-line', () => buildGrid(rng, dataLevel(d), 'di-radar'), [], perGroup)
+}
+/** Two different charts (or a chart and a table) over the same categories: totals in one, percentages in the other. */
+export function genDiMixed(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
+  return wrapGroups(rng, d, count, 'di-bar', () => buildDerived(rng, 'di-mixed', rng.pick(MIX_LAYOUTS)), [], perGroup)
 }
 export function genDiMissing(rng: Rng, d: DiLevel, count: number, perGroup = 5): Group[] {
   return wrapGroups(rng, d, count, 'di-table', () => buildMissing(rng, d), [], perGroup)

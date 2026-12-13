@@ -133,6 +133,69 @@ function LineChart({ part }: { part: Extract<StimulusPart, { kind: 'line' }> }) 
   )
 }
 
+function RadarChart({ part }: { part: Extract<StimulusPart, { kind: 'radar' }> }) {
+  const { categories, series } = part
+  const max = niceMax(Math.max(...series.flatMap((s) => s.values)))
+  const RW = 520
+  const RH = 360
+  const cx = RW / 2
+  const cy = RH / 2 + 4
+  const R = 130
+  const n = categories.length
+  const ang = (i: number) => -Math.PI / 2 + (i / n) * Math.PI * 2
+  const pt = (i: number, v: number) => [cx + ((v / max) * R) * Math.cos(ang(i)), cy + ((v / max) * R) * Math.sin(ang(i))] as const
+  const rings = [0.25, 0.5, 0.75, 1]
+  return (
+    <div>
+      {series.length > 1 && <Legend names={series.map((s) => s.name)} />}
+      <svg viewBox={`0 0 ${RW} ${RH}`} className="mx-auto w-full max-w-xl" role="img" aria-label={part.heading ?? 'Radar chart'}>
+        {rings.map((f) => (
+          <g key={f}>
+            <polygon fill="none" stroke="currentColor" strokeOpacity={0.15} points={categories.map((_, i) => pt(i, f * max).join(',')).join(' ')} />
+            {/* scale on the left of the top spoke; data labels sit to the right of their points */}
+            <text x={cx - 4} y={cy - f * R + 3} textAnchor="end" fontSize={9} fill="currentColor" opacity={0.55}>
+              {fmt(f * max)}
+            </text>
+          </g>
+        ))}
+        {categories.map((c, i) => {
+          const [x, y] = pt(i, max)
+          const [lx, ly] = pt(i, max * 1.13)
+          const anchor = Math.abs(lx - cx) < 8 ? 'middle' : lx > cx ? 'start' : 'end'
+          return (
+            <g key={c}>
+              <line x1={cx} y1={cy} x2={x} y2={y} stroke="currentColor" strokeOpacity={0.2} />
+              <text x={lx} y={ly + 4} textAnchor={anchor} fontSize={11} fontWeight={600} fill="currentColor">
+                {c}
+              </text>
+            </g>
+          )
+        })}
+        {series.map((s, si) => {
+          const color = PALETTE[si % PALETTE.length]
+          return (
+            <g key={s.name}>
+              <polygon fill={color} fillOpacity={0.12} stroke={color} strokeWidth={2} points={s.values.map((v, i) => pt(i, v).join(',')).join(' ')} />
+              {s.values.map((v, i) => {
+                const [x, y] = pt(i, v)
+                return (
+                  <g key={i}>
+                    <circle cx={x} cy={y} r={3.5} fill={color} />
+                    <text x={x + 5} y={y - 5} fontSize={10} fontWeight={600} fill={color}>
+                      {fmt(v)}
+                    </text>
+                  </g>
+                )
+              })}
+            </g>
+          )
+        })}
+      </svg>
+      {part.unit && <p className="text-center text-xs opacity-70">Values {part.unit.startsWith('in ') || part.unit.startsWith('(') ? part.unit : `in ${part.unit}`}</p>}
+    </div>
+  )
+}
+
 function PieChart({ part }: { part: Extract<StimulusPart, { kind: 'pie' }> }) {
   const total = part.slices.reduce((s, x) => s + x.value, 0)
   const R = 95
@@ -215,12 +278,13 @@ function Part({ part }: { part: StimulusPart }) {
         </div>
       )}
       {/* Charts keep a readable minimum width and scroll sideways in a narrow pane rather than shrinking their labels. */}
-      {(part.kind === 'bar' || part.kind === 'line' || part.kind === 'pie') && (
+      {(part.kind === 'bar' || part.kind === 'line' || part.kind === 'pie' || part.kind === 'radar') && (
         <div className="overflow-x-auto">
           <div className="min-w-[460px]">
             {part.kind === 'bar' && <BarChart part={part} />}
             {part.kind === 'line' && <LineChart part={part} />}
             {part.kind === 'pie' && <PieChart part={part} />}
+            {part.kind === 'radar' && <RadarChart part={part} />}
           </div>
         </div>
       )}

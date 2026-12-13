@@ -324,7 +324,7 @@ function diEval(rc: Rc, st: Stimulus, textBlob: string): Q {
       const part = st.parts[rc.p]
       if (!part) throw new Error('ref to missing part')
       if (part.kind === 'table') return Q.of(part.rows[rc.r][rc.c + 1])
-      if (part.kind === 'bar' || part.kind === 'line') return Q.of(part.series[rc.r].values[rc.c])
+      if (part.kind === 'bar' || part.kind === 'line' || part.kind === 'radar') return Q.of(part.series[rc.r].values[rc.c])
       if (part.kind === 'pie') return Q.of(part.slices[rc.c].value)
       throw new Error('ref into text')
     }
@@ -578,7 +578,7 @@ function checkStimulusSanity(g: Group): string | null {
       if (sum !== (p.unit === '°' ? 360 : 100)) return `pie slices sum to ${sum}`
       if (new Set(p.slices.map((x) => x.label)).size !== p.slices.length) return 'duplicate pie labels'
     }
-    if (p.kind === 'bar' || p.kind === 'line') {
+    if (p.kind === 'bar' || p.kind === 'line' || p.kind === 'radar') {
       if (new Set(p.categories).size !== p.categories.length) return 'duplicate categories'
       for (const sr of p.series) if (sr.values.some((v) => !(v > 0))) return 'non-positive chart value'
     }
@@ -865,7 +865,7 @@ function tableOf(p: StimulusPart | undefined): { columns: (string | number)[]; r
 }
 function partMatrix(p: StimulusPart): { cats: string[]; series: string[]; data: Q[][] } {
   if (p.kind === 'table') return { cats: p.columns.slice(1).map(String), series: p.rows.map((r) => String(r[0])), data: p.rows.map((r) => r.slice(1).map((x) => Q.of(x))) }
-  if (p.kind === 'bar' || p.kind === 'line') return { cats: p.categories, series: p.series.map((s) => s.name), data: p.series.map((s) => s.values.map((x) => Q.of(x))) }
+  if (p.kind === 'bar' || p.kind === 'line' || p.kind === 'radar') return { cats: p.categories, series: p.series.map((s) => s.name), data: p.series.map((s) => s.values.map((x) => Q.of(x))) }
   throw new Error('no matrix in this part')
 }
 const sumQ = (xs: Q[]): Q => xs.reduce((a, b) => a.add(b), new Q(0n))
@@ -912,7 +912,7 @@ function checkWorkings(g: Group): string | null {
       cats = p0.rows.map((r) => String(r[0]))
       base = p0.rows.map((r) => Q.of(r[1]))
       pct = p0.rows.map((r) => Q.of(r[2]))
-    } else if (p0.kind === 'bar' || p0.kind === 'line') {
+    } else if (p0.kind === 'bar' || p0.kind === 'line' || p0.kind === 'radar') {
       const p1 = st.parts[1]
       if (!p1 || (p1.kind !== 'bar' && p1.kind !== 'line')) return 'derived set without a second graph'
       cats = p0.categories
@@ -1255,7 +1255,7 @@ function renderStimulus(g: Group): string {
   for (const p of g.stimulus.parts) {
     if (p.kind === 'text') out.push(...p.paragraphs.map((x) => `   ${x}`))
     else if (p.kind === 'table') out.push(`   ${p.heading ?? ''}`, `   ${p.columns.join(' | ')}`, ...p.rows.map((r) => `   ${r.join(' | ')}`))
-    else if (p.kind === 'bar' || p.kind === 'line') out.push(`   ${p.kind}${p.stacked ? ' (stacked)' : ''}: ${p.heading ?? ''} (${p.unit ?? ''})`, `   ${p.categories.join(' | ')}`, ...p.series.map((s) => `   ${s.name}: ${s.values.join(' | ')}`))
+    else if (p.kind === 'bar' || p.kind === 'line' || p.kind === 'radar') out.push(`   ${p.kind}${p.stacked ? ' (stacked)' : ''}: ${p.heading ?? ''} (${p.unit ?? ''})`, `   ${p.categories.join(' | ')}`, ...p.series.map((s) => `   ${s.name}: ${s.values.join(' | ')}`))
     else out.push(`   pie: ${p.heading ?? ''}`, `   ${p.slices.map((s) => `${s.label} ${s.value}`).join(' | ')}`)
   }
   return out.join('\n')

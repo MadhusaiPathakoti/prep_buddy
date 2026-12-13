@@ -6,12 +6,14 @@
 // caselets: the printed statements solved as a linear system), independent of the generator's arithmetic.
 import { createRng } from '../src/lib/mocks/rng'
 import { assertGroup } from '../src/lib/mocks/validate'
-import { MAINS_CASELET_META, MAINS_DI, MAINS_DI_META } from '../src/lib/mocks/quant/mains/di'
+import { MAINS_CASELET_META, MAINS_DI, MAINS_DI_BY_TAG, MAINS_DI_META } from '../src/lib/mocks/quant/mains/di'
 import type { Rc } from '../src/lib/mocks/quant/mains/di'
-import type { Group, QuantTopicId, QuestionDraft, Stimulus } from '../src/lib/mocks/types'
+import type { Group, QuantTopicId, QuestionDraft, Stimulus, TopicGenerator } from '../src/lib/mocks/types'
 
 const SEEDS = Number(process.env.SEEDS ?? 320)
-const TOPICS: QuantTopicId[] = ['di-table', 'di-bar', 'di-pie', 'di-line', 'di-caselet']
+// the Mocks generators, plus the DI section's Mains radar and mixed-chart variants (same scenarios, redrawn)
+const GENS: Record<string, TopicGenerator | undefined> = { ...MAINS_DI, 'di-radar': MAINS_DI_BY_TAG.radar, 'di-mixed': MAINS_DI_BY_TAG.mixed }
+const TOPICS: string[] = ['di-table', 'di-bar', 'di-pie', 'di-line', 'di-caselet', 'di-radar', 'di-mixed'] satisfies (QuantTopicId | 'di-radar' | 'di-mixed')[]
 const COUNTS = [5, 10, 5, 3, 10, 7, 1, 5]
 
 const failures: string[] = []
@@ -88,7 +90,7 @@ function cell(st: Stimulus, rc: Extract<Rc, { t: 'ref' }>): Q {
   const p = st.parts[rc.p]
   let x: number | string
   if (p.kind === 'table') x = p.rows[rc.r][rc.c]
-  else if (p.kind === 'bar' || p.kind === 'line') x = p.series[rc.r].values[rc.c]
+  else if (p.kind === 'bar' || p.kind === 'line' || p.kind === 'radar') x = p.series[rc.r].values[rc.c]
   else if (p.kind === 'pie') x = p.slices[rc.c].value
   else throw new Error('ref into text part')
   const s = String(x).replace('−', '-').replace(/^\+/, '').replace(/%$/, '')
@@ -110,7 +112,7 @@ function allText(st: Stimulus): string[] {
     else if (p.kind === 'table') {
       out.push(...p.columns)
       if (p.note) out.push(p.note)
-    } else if (p.kind === 'bar' || p.kind === 'line') out.push(...p.series.map((s) => s.name))
+    } else if (p.kind === 'bar' || p.kind === 'line' || p.kind === 'radar') out.push(...p.series.map((s) => s.name))
   }
   return out
 }
@@ -273,7 +275,7 @@ const samples: Record<string, { st: Stimulus; q: QuestionDraft }[]> = {}
 const summary: string[] = []
 
 for (const topic of TOPICS) {
-  const gen = MAINS_DI[topic]
+  const gen = GENS[topic]
   if (!gen) {
     fail(`${topic}: generator missing`)
     continue
@@ -318,7 +320,8 @@ for (const topic of TOPICS) {
         checkChars(`${w} stem`, q.stem)
         q.options.forEach((o) => checkChars(`${w} option`, o))
         checkChars(`${w} explanation`, q.explanation)
-        if (q.topic !== topic) fail(`${w}: wrong topic tag ${q.topic}`)
+        const wantTopic = topic === 'di-radar' ? 'di-line' : topic === 'di-mixed' ? 'di-bar' : topic
+        if (q.topic !== wantTopic) fail(`${w}: wrong topic tag ${q.topic}`)
         if (!q.explanation.includes('\n')) fail(`${w}: explanation is not multi-line`)
         if (!q.explanation.trimEnd().endsWith(q.options[q.answer]) && !q.explanation.includes(`Correct answer: (${'ABCDE'[q.answer]})`)) fail(`${w}: explanation does not name the key`)
         if (new Set(q.options).size !== 5) fail(`${w}: duplicate options`)

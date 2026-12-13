@@ -23,7 +23,7 @@ function validateParts(parts: StimulusPart[]): string | null {
       if (!p.paragraphs.length || p.paragraphs.some((x) => typeof x !== 'string' || !x.trim())) return 'empty text paragraph'
     } else if (p.kind === 'table') {
       if (!p.columns.length || !p.rows.length || p.rows.some((r) => r.length !== p.columns.length)) return 'ragged table'
-    } else if (p.kind === 'bar' || p.kind === 'line') {
+    } else if (p.kind === 'bar' || p.kind === 'line' || p.kind === 'radar') {
       if (!p.categories.length || !p.series.length || p.series.some((x) => x.values.length !== p.categories.length || x.values.some((v) => !Number.isFinite(v)))) return 'bad chart series'
     } else if (p.kind === 'pie') {
       if (p.slices.length < 2 || p.slices.some((x) => !Number.isFinite(x.value) || x.value < 0)) return 'bad pie slices'

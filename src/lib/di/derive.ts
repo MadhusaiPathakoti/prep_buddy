@@ -11,7 +11,7 @@ export function deriveTables(stimulus: Stimulus): StimulusPart[] {
   if (stimulus.workings && stimulus.workings.length) return stimulus.workings
   const out: StimulusPart[] = []
   for (const part of stimulus.parts) {
-    if (part.kind === 'bar' || part.kind === 'line') {
+    if (part.kind === 'bar' || part.kind === 'line' || part.kind === 'radar') {
       const cols = [part.heading ? 'Item' : 'Category', ...part.series.map((s) => s.name), ...(part.series.length > 1 ? ['Total'] : [])]
       const rows: (string | number)[][] = part.categories.map((c, i) => {
         const vals = part.series.map((s) => s.values[i])
@@ -19,7 +19,7 @@ export function deriveTables(stimulus: Stimulus): StimulusPart[] {
       })
       const totals = part.series.map((s) => s.values.reduce((a, b) => a + b, 0))
       rows.push(['Total', ...totals.map(fmt), ...(part.series.length > 1 ? [fmt(totals.reduce((a, b) => a + b, 0))] : [])])
-      out.push({ kind: 'table', heading: `Data read from the ${part.kind === 'bar' ? 'bar graph' : 'line graph'}, with totals`, columns: cols, rows })
+      out.push({ kind: 'table', heading: `Data read from the ${part.kind === 'bar' ? 'bar graph' : part.kind === 'radar' ? 'radar chart' : 'line graph'}, with totals`, columns: cols, rows })
     } else if (part.kind === 'pie') {
       const total = part.slices.reduce((a, s) => a + s.value, 0)
       out.push({

@@ -1,10 +1,11 @@
 import { genCaselet } from '../mocks/quant/caselet'
-import { genDiBar, genDiLine, genDiMissing, genDiPie, genDiTable } from '../mocks/quant/di'
+import { genDiBar, genDiLine, genDiMissing, genDiMixed, genDiPie, genDiRadar, genDiTable } from '../mocks/quant/di'
+import { MAINS_DI_BY_TAG } from '../mocks/quant/mains/di'
 import type { DiLevel } from '../mocks/quant/di'
 import { createRng, randomSeed } from '../mocks/rng'
 import type { Group } from '../mocks/types'
 import { shortcutFor } from './shortcuts'
-import { GENERATABLE_TAGS, type DiDifficulty, type DiQuestion, type DiRecipe, type DiSet, type DiTag } from './types'
+import { DI_EXAM_LABEL, GENERATABLE_TAGS, type DiDifficulty, type DiExam, type DiQuestion, type DiRecipe, type DiSet, type DiTag } from './types'
 
 /**
  * Fresh DI sets from the Mocks engine (every question is a small expression over the cells the person sees, checked three
@@ -13,7 +14,7 @@ import { GENERATABLE_TAGS, type DiDifficulty, type DiQuestion, type DiRecipe, ty
  */
 
 /** Version stamped on every newly generated set (see DiRecipe.v). */
-export const ENGINE_VERSION = 3
+export const ENGINE_VERSION = 4
 
 export const MAX_PER_SET = 8
 export const MIN_PER_SET = 3
@@ -21,8 +22,10 @@ export const MIN_PER_SET = 3
 /** Engine level for a practice level. v2 is one step tougher at every level; v1 (no version) is how the first sets were built. */
 const ENGINE_V2: Record<DiDifficulty, DiLevel> = { easy: 'medium', medium: 'hard', hard: 'tough' }
 
-function build(tag: DiTag, level: DiDifficulty, perSet: number, seed: number, v: number): Group | null {
+function build(tag: DiTag, level: DiDifficulty, perSet: number, seed: number, v: number, exam: DiExam): Group | null {
   const rng = createRng(seed)
+  // Mains: one level (the SBI PO Mains engine), whatever the practice level says
+  if (exam === 'mains') return MAINS_DI_BY_TAG[tag](rng, 'hard', perSet, perSet)[0] ?? null
   const d: DiLevel = v >= 2 ? ENGINE_V2[level] : level
   const caseletLevel = (v >= 2 ? level !== 'easy' : level === 'hard') ? 'hard' : 'medium'
   const groups =
@@ -36,6 +39,10 @@ function build(tag: DiTag, level: DiDifficulty, perSet: number, seed: number, v:
             ? genDiTable(rng, d, perSet, perSet)
             : tag === 'missing'
               ? genDiMissing(rng, d, perSet, perSet)
+              : tag === 'radar'
+                ? genDiRadar(rng, d, perSet, perSet)
+                : tag === 'mixed'
+                  ? genDiMixed(rng, d, perSet, perSet)
               : tag === 'venn'
                 ? genCaselet(rng, caseletLevel, perSet, perSet, 'venn')
                 : genCaselet(rng, caseletLevel, perSet, perSet, v >= 3 ? 'caselet' : 'all')
@@ -46,12 +53,13 @@ function build(tag: DiTag, level: DiDifficulty, perSet: number, seed: number, v:
 export function generateSet(recipe: DiRecipe): DiSet | null {
   let group: Group | null = null
   try {
-    group = build(recipe.tag, recipe.difficulty, recipe.perSet, recipe.seed, recipe.v ?? 1)
+    group = build(recipe.tag, recipe.difficulty, recipe.perSet, recipe.seed, recipe.v ?? 1, recipe.exam ?? 'pre')
   } catch {
     return null
   }
   if (!group || !group.stimulus || group.questions.length === 0) return null
-  const id = `gen${(recipe.v ?? 1) >= 2 ? (recipe.v ?? 1) : ''}-${recipe.tag}-${recipe.difficulty[0]}${recipe.perSet}-${recipe.seed.toString(36)}`
+  const exam: DiExam = recipe.exam ?? 'pre'
+  const id = `gen${(recipe.v ?? 1) >= 2 ? (recipe.v ?? 1) : ''}-${exam === 'mains' ? 'mains-' : ''}${recipe.tag}-${recipe.difficulty[0]}${recipe.perSet}-${recipe.seed.toString(36)}`
   const questions: DiQuestion[] = group.questions.map((q, i) => ({
     id: `${id}-q${i + 1}`,
     stem: q.stem,
@@ -64,10 +72,11 @@ export function generateSet(recipe: DiRecipe): DiSet | null {
   return {
     id,
     origin: 'generated',
-    title: 'Generated set',
-    sourceLabel: 'Generated',
+    title: exam === 'mains' ? 'Generated set (Mains)' : 'Generated set (Prelims)',
+    sourceLabel: `Generated · ${DI_EXAM_LABEL[exam]}`,
     tags: [recipe.tag],
     difficulty: recipe.difficulty,
+    exam,
     stimulus: group.stimulus,
     questions,
     recipe,
@@ -77,6 +86,8 @@ export function generateSet(recipe: DiRecipe): DiSet | null {
 export interface GenerateOptions {
   /** Empty = every type the engine can generate, mixed. */
   tags: DiTag[]
+  /** Prelims sets use `difficulty`; Mains sets are one level. 'both' alternates. */
+  exam: DiExam | 'both'
   difficulty: DiDifficulty | 'mixed'
   sets: number
   perSet: number
@@ -95,11 +106,12 @@ export function generateSets(o: GenerateOptions): DiSet[] {
   const out: DiSet[] = []
   for (let i = 0; i < o.sets; i++) {
     const tag = tags[i % tags.length]
-    const level = o.difficulty === 'mixed' ? levels[Math.floor(Math.random() * 3)] : o.difficulty
+    const exam: DiExam = o.exam === 'both' ? (Math.random() < 0.5 ? 'pre' : 'mains') : o.exam
+    const level: DiDifficulty = exam === 'mains' ? 'hard' : o.difficulty === 'mixed' ? levels[Math.floor(Math.random() * 3)] : o.difficulty
     let set: DiSet | null = null
     // a seed the engine cannot finish is skipped; if the wanted size keeps failing, a smaller set is better than none
     for (let size = o.perSet; size >= MIN_PER_SET && !set; size--) {
-      for (let tries = 0; tries < 8 && !set; tries++) set = generateSet({ tag, difficulty: level, perSet: size, seed: randomSeed(), v: ENGINE_VERSION })
+      for (let tries = 0; tries < 8 && !set; tries++) set = generateSet({ tag, difficulty: level, perSet: size, seed: randomSeed(), v: ENGINE_VERSION, ...(exam === 'mains' ? { exam } : {}) })
     }
     if (set) out.push(set)
   }

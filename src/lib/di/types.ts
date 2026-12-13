@@ -21,8 +21,12 @@ export const DI_TAG_LABEL: Record<DiTag, string> = {
   mixed: 'Mixed charts',
 }
 export const DI_TAG_ICON: Record<DiTag, string> = { pie: '◔', line: '📈', bar: '📊', table: '▦', caselet: '¶', venn: '⚭', missing: '❓', radar: '✳', mixed: '⧉' }
-/** Tags the app can generate fresh sets for (no generator for radar charts or for combined charts; those exist only in the bank). */
-export const GENERATABLE_TAGS: DiTag[] = ['pie', 'line', 'bar', 'table', 'caselet', 'venn', 'missing']
+/** Tags the app can generate fresh sets for, at both exam levels. */
+export const GENERATABLE_TAGS: DiTag[] = ['pie', 'line', 'bar', 'table', 'caselet', 'venn', 'missing', 'radar', 'mixed']
+
+/** Exam level of a set: prelims (read-and-compute, with easy / medium / hard) or mains (SBI PO Mains style: data split across charts and text, multi-step). */
+export type DiExam = 'pre' | 'mains'
+export const DI_EXAM_LABEL: Record<DiExam, string> = { pre: 'Prelims', mains: 'Mains' }
 
 export type DiDifficulty = 'easy' | 'medium' | 'hard'
 export const DI_DIFFICULTIES: DiDifficulty[] = ['easy', 'medium', 'hard']
@@ -51,8 +55,10 @@ export interface DiRecipe {
   difficulty: DiDifficulty
   perSet: number
   seed: number
-  /** Engine version. 3 = Venn and missing-data tags, caselets are paragraphs only; 2 = the tougher levels; missing = the first release, rebuilt with its original levels. */
+  /** Engine version. 4 = radar and mixed-chart tags, and Mains-level sets; 3 = Venn and missing-data tags, caselets are paragraphs only; 2 = the tougher levels; missing = the first release, rebuilt with its original levels. */
   v?: number
+  /** Missing = prelims. */
+  exam?: DiExam
 }
 
 export interface DiSet {
@@ -63,6 +69,8 @@ export interface DiSet {
   sourceLabel: string
   tags: DiTag[]
   difficulty: DiDifficulty
+  /** Generated sets: the exam level they were built for (missing = prelims). Bank sets are all prelims. */
+  exam?: DiExam
   examType?: string
   /** Text of the data / directions. Bank sets show the images instead when there are any. */
   directions?: string

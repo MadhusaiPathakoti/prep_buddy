@@ -384,10 +384,10 @@ function stimulusParts(part: StimulusPart): { kind: 'text'; lines: string[]; bol
     const total = part.slices.reduce((n, s) => n + s.value, 0)
     return { kind: 'table', heading: part.heading ?? 'Pie chart data', head: ['Category', `Value${part.unit ? ` (${part.unit})` : ''}`, 'Share'], body: part.slices.map((s) => [s.label, String(s.value), `${((s.value / total) * 100).toFixed(1)}%`]) }
   }
-  // bar / line: chart data as a table (series as rows)
+  // bar / line / radar: chart data as a table (series as rows)
   return {
     kind: 'table',
-    heading: `${part.heading ?? (part.kind === 'bar' ? 'Bar graph' : 'Line graph')} - data${part.unit ? ` (${part.unit})` : ''}`,
+    heading: `${part.heading ?? (part.kind === 'bar' ? 'Bar graph' : part.kind === 'radar' ? 'Radar chart' : 'Line graph')} - data${part.unit ? ` (${part.unit})` : ''}`,
     head: ['', ...part.categories],
     body: part.series.map((s) => [s.name, ...s.values.map(String)]),
   }

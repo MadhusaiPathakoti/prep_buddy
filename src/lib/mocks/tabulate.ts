@@ -4,10 +4,10 @@ const num = (n: number): string => String(Number(n.toFixed(2)))
 
 /** Re-expresses a chart as a table (series as rows, categories as columns); tables and text pass through unchanged. */
 export function partToTable(part: StimulusPart): StimulusPart {
-  if (part.kind === 'bar' || part.kind === 'line') {
+  if (part.kind === 'bar' || part.kind === 'line' || part.kind === 'radar') {
     return {
       kind: 'table',
-      heading: `${part.heading ?? (part.kind === 'bar' ? 'Bar graph' : 'Line graph')} — data in table form${part.unit ? ` (${part.unit})` : ''}`,
+      heading: `${part.heading ?? (part.kind === 'bar' ? 'Bar graph' : part.kind === 'radar' ? 'Radar chart' : 'Line graph')} — data in table form${part.unit ? ` (${part.unit})` : ''}`,
       columns: ['', ...part.categories],
       rows: part.series.map((s) => [s.name, ...s.values.map(num)]),
     }
@@ -34,7 +34,7 @@ export function analysisTables(stimulus: Stimulus): { heading: string; parts: St
   if (stimulus.workings && stimulus.workings.length > 0) {
     return { heading: 'Complete data table (with derived values)', parts: stimulus.workings }
   }
-  const charts = stimulus.parts.filter((p) => p.kind === 'bar' || p.kind === 'line' || p.kind === 'pie')
+  const charts = stimulus.parts.filter((p) => p.kind === 'bar' || p.kind === 'line' || p.kind === 'pie' || p.kind === 'radar')
   if (charts.length === 0) return null
   return { heading: 'Data in table form', parts: charts.map(partToTable) }
 }

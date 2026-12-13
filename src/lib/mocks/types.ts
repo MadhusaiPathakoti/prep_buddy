@@ -78,6 +78,8 @@ export type StimulusPart =
   | { kind: 'table'; heading?: string; columns: string[]; rows: (string | number)[][]; note?: string }
   | { kind: 'bar'; heading?: string; categories: string[]; series: { name: string; values: number[] }[]; unit?: string; stacked?: boolean }
   | { kind: 'line'; heading?: string; categories: string[]; series: { name: string; values: number[] }[]; unit?: string }
+  /** Radar / spider chart: one spoke per category, one closed polygon per series (same data shape as a line graph). */
+  | { kind: 'radar'; heading?: string; categories: string[]; series: { name: string; values: number[] }[]; unit?: string }
   | { kind: 'pie'; heading?: string; slices: { label: string; value: number }[]; unit?: string }
 
 export interface Stimulus {

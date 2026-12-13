@@ -53,7 +53,7 @@ export function readCell(st: Stimulus, p: number, r: number, c: number): Frac {
   const part = st.parts[p]
   let x: number | string
   if (part.kind === 'table') x = part.rows[r][c]
-  else if (part.kind === 'bar' || part.kind === 'line') x = part.series[r].values[c]
+  else if (part.kind === 'bar' || part.kind === 'line' || part.kind === 'radar') x = part.series[r].values[c]
   else if (part.kind === 'pie') x = part.slices[c].value
   else throw new Error('DI: ref into a text part')
   if (typeof x === 'number') return fdec(x, 2)
@@ -403,14 +403,17 @@ function buildSet(rng: Rng, topic: QuantTopicId, n: number, scn: Scn): Group {
   return { stimulus: scn.stimulus, questions: rng.shuffle(chosen) }
 }
 
-export function mkGen(topic: QuantTopicId, scns: ((rng: Rng) => Scn)[]): TopicGenerator {
-  return (rng, _d, count) => {
+/** A generator that can also be asked for bigger sets (the DI section lets a set have up to 8 questions; Mocks use 5). */
+export type SizedGenerator = (rng: Rng, d: Parameters<TopicGenerator>[1], count: number, perGroup?: number) => Group[]
+
+export function mkGen(topic: QuantTopicId, scns: ((rng: Rng) => Scn)[]): SizedGenerator {
+  return (rng, _d, count, perGroup = 5) => {
     const groups: Group[] = []
     let left = count
     const order = rng.shuffle(range(scns.length))
     let k = 0
     while (left > 0) {
-      const n = Math.min(5, left)
+      const n = Math.min(perGroup, left)
       let made: Group | null = null
       for (let tries = 0; tries < 80 && !made; tries++) {
         const which = order[(k + (tries >= 30 ? tries : 0)) % order.length]
@@ -2826,15 +2829,15 @@ function famSetsGender(rng: Rng): Fam {
   return { stimulus: { directions: DIRS.mixed, parts: [{ kind: 'text', paragraphs: [cons.map((c) => c.text).join(' ')] }] }, names, h, cons, legend, pool }
 }
 
-function genCaselets(): TopicGenerator {
+function genCaselets(): SizedGenerator {
   const fams = [famVenn3, famRegionGender, famSetsGender]
-  return (rng, _d, count) => {
+  return (rng, _d, count, perGroup = 5) => {
     const groups: Group[] = []
     let left = count
     const order = rng.shuffle(range(fams.length))
     let k = 0
     while (left > 0) {
-      const n = Math.min(5, left)
+      const n = Math.min(perGroup, left)
       let made: Group | null = null
       for (let tries = 0; tries < 200 && !made; tries++) {
         const fam = fams[order[(k + (tries >= 60 ? tries : 0)) % order.length]]
@@ -2860,3 +2863,63 @@ export const MAINS_DI: Partial<Record<QuantTopicId, TopicGenerator>> = {
   'di-line': mkGen('di-line', [scnProfitLine, scnGrowthLine, scnUnitsPriceLine]),
   'di-caselet': genCaselets(),
 }
+
+// ================================================================== radar and mixed-chart variants (DI section, Mains level)
+const isChart = (p: StimulusPart): boolean => p.kind === 'bar' || p.kind === 'line' || p.kind === 'pie' || p.kind === 'radar'
+
+/**
+ * The same scenario drawn as a radar (spider) chart: every plain bar graph / line graph becomes a radar chart over the same
+ * categories and series. The cells keep their positions, so every recipe still reads the same numbers. Stacked bars are not converted.
+ */
+function asRadar(scn: (rng: Rng) => Scn): (rng: Rng) => Scn {
+  return (rng) => {
+    const s = scn(rng)
+    let n = 0
+    const parts = s.stimulus.parts.map((p): StimulusPart => {
+      if ((p.kind === 'bar' && !p.stacked) || p.kind === 'line') {
+        n++
+        return { kind: 'radar', heading: p.heading, categories: p.categories, series: p.series, unit: p.unit }
+      }
+      return p
+    })
+    need(n > 0, 'radar: nothing to draw as a radar chart')
+    need(!parts.some((p) => p.kind === 'bar' && p.stacked), 'radar: keeps a stacked bar')
+    const directions = parts.every((p) => p.kind === 'radar') ? 'Study the following radar chart(s) carefully and answer the questions given below.' : s.stimulus.directions
+    return { ...s, stimulus: { ...s.stimulus, directions, parts } }
+  }
+}
+
+/**
+ * Mixed charts: the data comes from two different kinds of chart (or a chart and a table). Two linked bar graphs are redrawn as a
+ * bar graph and a line graph; scenarios that already pair a line graph or pie chart with a table pass as they are.
+ */
+function asMixed(scn: (rng: Rng) => Scn): (rng: Rng) => Scn {
+  return (rng) => {
+    const s = scn(rng)
+    let parts = s.stimulus.parts
+    const bars = parts.map((p, i) => (p.kind === 'bar' && !p.stacked ? i : -1)).filter((i) => i >= 0)
+    if (bars.length >= 2) {
+      const last = bars[bars.length - 1]
+      parts = parts.map((p, i): StimulusPart => (i === last && p.kind === 'bar' ? { kind: 'line', heading: p.heading, categories: p.categories, series: p.series, unit: p.unit } : p))
+    }
+    const kinds = new Set(parts.filter((p) => isChart(p) || p.kind === 'table').map((p) => p.kind))
+    need(kinds.size >= 2 && parts.some(isChart), 'mixed: needs two different kinds of chart/table')
+    const name = (k: string): string => (k === 'bar' ? 'bar graph' : k === 'line' ? 'line graph' : k === 'pie' ? 'pie chart' : k === 'radar' ? 'radar chart' : 'table')
+    const seen = [...kinds].map(name)
+    const directions = `Study the following ${seen.join(' and ')}${parts.some((p) => p.kind === 'text') ? ' along with the given information' : ''} carefully and answer the questions given below.`
+    return { ...s, stimulus: { ...s.stimulus, directions, parts } }
+  }
+}
+
+/** Mains-level generators by DI tag, for the DI section. Caselets and Venn sets both come from the set-theory caselet families. */
+export const MAINS_DI_BY_TAG = {
+  table: mkGen('di-table', [scnPopTable, scnShopTable]),
+  missing: mkGen('di-table', [scnMissingTable]),
+  bar: mkGen('di-bar', [scnLinkedBars, scnStackedBar, scnIncExpBar]),
+  line: mkGen('di-line', [scnProfitLine, scnGrowthLine, scnUnitsPriceLine]),
+  pie: mkGen('di-pie', [scnPopPie, scnTwoPies, scnPieChange]),
+  radar: mkGen('di-line', [scnLinkedBars, scnIncExpBar, scnProfitLine, scnGrowthLine, scnUnitsPriceLine].map(asRadar)),
+  mixed: mkGen('di-bar', [scnLinkedBars, scnProfitLine, scnGrowthLine, scnUnitsPriceLine, scnPopPie, scnTwoPies, scnPieChange].map(asMixed)),
+  caselet: genCaselets(),
+  venn: genCaselets(),
+} satisfies Record<string, SizedGenerator>
