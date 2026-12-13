@@ -155,7 +155,7 @@
             ["Opened in India", "29 April 2004", "November 2005"],
             ["Mechanism", "Funds move bank to bank on a **real-time** and **gross** basis", "Nation-wide system letting individuals, firms and corporates transfer funds from any bank branch to any other bank branch"],
             ["Value", "Primarily for **large-value** transactions; limits vary from bank to bank, so check with the bank", "**No minimum or maximum** limit"],
-            ["24x7x365", "From **4 December 2020**", "From **December 2019**, including holidays"],
+            ["24x7x365", "From **14 December 2020**", "From **December 2019**, including holidays"],
             ["Non-bank access", "RBI extended it to non-bank payment operators such as Paytm, Visa, PhonePe and payments banks", "RBI extended it to non-bank operators such as Paytm, Airtel wallet and payments banks"]
           ]
         },
@@ -175,7 +175,7 @@
             ["2004", "RTGS opened on 29 April"],
             ["2005", "NEFT introduced in November"],
             ["2019", "NEFT goes 24x7 (December)"],
-            ["2020", "RTGS goes 24x7 (4 December)"]
+            ["2020", "RTGS goes 24x7 (14 December)"]
           ],
           "note": "NEFT became 24x7 first (2019), RTGS followed a year later (2020)."
         }
