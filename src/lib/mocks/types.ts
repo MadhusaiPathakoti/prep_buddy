@@ -67,8 +67,8 @@ export type EnglishTopicId =
 /** English topics that exist only in the Daily Dose paper (built from the word banks, not the mock pipeline). */
 export type DailyEnglishTopicId = 'vocab-quiz' | 'idioms' | 'phrasal-verbs' | 'one-word'
 
-/** Mains-only topics drawn from the Banking and Computer Awareness question banks. */
-export type AwarenessTopicId = 'banking-awareness' | 'computer-aptitude'
+/** Mains-only topics drawn from the General Awareness question banks (Static GK pools the four static books). */
+export type AwarenessTopicId = 'banking-awareness' | 'static-gk' | 'computer-aptitude'
 
 export type MockTopicId = QuantTopicId | ReasoningTopicId | EnglishTopicId | DailyEnglishTopicId | AwarenessTopicId
 

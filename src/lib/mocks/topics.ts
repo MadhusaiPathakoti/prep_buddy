@@ -44,6 +44,7 @@ export const TOPICS: TopicInfo[] = [
 
   // Awareness and Computer (Mains)
   { id: 'banking-awareness', section: 'awareness', label: 'Banking & Economy Awareness', blurb: 'RBI, banks, monetary policy, schemes, financial markets and institutions' },
+  { id: 'static-gk', section: 'awareness', label: 'Static GK', blurb: 'Geography, polity and schemes, international organisations, days, books, awards and sports' },
   { id: 'computer-aptitude', section: 'computer', label: 'Computer Knowledge', blurb: 'Hardware, software, networks, MS Office, security and shortcuts' },
 
   // English

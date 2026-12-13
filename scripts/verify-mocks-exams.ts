@@ -86,9 +86,11 @@ function loadBank(book: string): AwarenessBankQuestion[] {
 }
 const banking = loadBank('banking')
 const computer = loadBank('computer')
+const staticGk = ['geography', 'polity', 'international', 'static-gk'].flatMap((b) => loadBank(b).map((q) => ({ ...q, chapterId: `${b}/${q.chapterId}` })))
 setAwarenessBank('banking-awareness', banking)
+setAwarenessBank('static-gk', staticGk)
 setAwarenessBank('computer-aptitude', computer)
-for (const [topic, raw, need] of [['banking-awareness', banking, 60], ['computer-aptitude', computer, 40]] as const) {
+for (const [topic, raw, need] of [['banking-awareness', banking, 60], ['static-gk', staticGk, 40], ['computer-aptitude', computer, 40]] as const) {
   const rng = createRng(7)
   const groups = AWARENESS_GENERATORS[topic](rng, 'hard', need)
   groups.forEach((g, i) => assertGroup(g, `${topic} ${i + 1}`))

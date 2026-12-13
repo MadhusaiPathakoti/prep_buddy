@@ -12,7 +12,7 @@ import type { AwarenessTopicId, MockDifficulty, MockTopicId, TopicGenerator } fr
 
 const PUZZLE_TOPICS: MockTopicId[] = ['seating-linear', 'seating-circular', 'puzzle-floor', 'puzzle-schedule', 'puzzle-box', 'puzzle-comparison']
 export const isPuzzleTopic = (t: MockTopicId): boolean => PUZZLE_TOPICS.includes(t)
-export const isAwarenessTopic = (t: MockTopicId): t is AwarenessTopicId => t === 'banking-awareness' || t === 'computer-aptitude'
+export const isAwarenessTopic = (t: MockTopicId): t is AwarenessTopicId => t === 'banking-awareness' || t === 'static-gk' || t === 'computer-aptitude'
 
 const quant = QUANT_GENERATORS as Record<string, TopicGenerator>
 const quantMains = QUANT_MAINS_GENERATORS as Record<string, TopicGenerator | undefined>

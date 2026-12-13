@@ -152,7 +152,7 @@ const EXAM_LIST: ExamConfig[] = [
         marks: 60,
         entries: [one('di-table', 5), one('di-bar', 5), one('di-line', 5), one('di-pie', 5), one('di-caselet', 5), one(['di-table', 'di-bar'], 5)],
       },
-      { id: 'awareness', name: 'General / Economy / Banking Awareness', durationSec: 45 * MIN, marks: 60, entries: [one('banking-awareness', 60)] },
+      { id: 'awareness', name: 'General / Economy / Banking Awareness', durationSec: 45 * MIN, marks: 60, entries: [one('banking-awareness', 40), one('static-gk', 20)] },
       { id: 'english', name: 'English Language', durationSec: 30 * MIN, marks: 20, entries: mainsEnglish(40) },
     ],
   },
@@ -198,7 +198,7 @@ const EXAM_LIST: ExamConfig[] = [
     level: { di: 'prelims', puzzle: 'medium' },
     tagline: '190 questions · 160 min · 200 marks. Awareness, English, Quant and Reasoning & Computer, each with its own clock.',
     sections: [
-      { id: 'awareness', name: 'General / Financial Awareness', durationSec: 35 * MIN, marks: 50, entries: [one('banking-awareness', 50)] },
+      { id: 'awareness', name: 'General / Financial Awareness', durationSec: 35 * MIN, marks: 50, entries: [one('banking-awareness', 35), one('static-gk', 15)] },
       { id: 'english', name: 'General English', durationSec: 35 * MIN, marks: 40, entries: mainsEnglish(40) },
       {
         id: 'quant',
@@ -278,7 +278,7 @@ const EXAM_LIST: ExamConfig[] = [
         marks: 60,
         entries: [one(SEATING, 5), one('puzzle-floor', 5), one('puzzle-schedule', 5), one('puzzle-box', 5), one('syllogism', 3), one('inequality', 3), one('blood-relation', 3), one('direction-distance', 2), one('reasoning-misc', 2), one('order-ranking', 2), one('computer-aptitude', 10)],
       },
-      { id: 'awareness', name: 'General / Economy / Banking Awareness', durationSec: 35 * MIN, marks: 40, entries: [one('banking-awareness', 40)] },
+      { id: 'awareness', name: 'General / Economy / Banking Awareness', durationSec: 35 * MIN, marks: 40, entries: [one('banking-awareness', 28), one('static-gk', 12)] },
       { id: 'english', name: 'English Language', durationSec: 40 * MIN, marks: 40, entries: mainsEnglish(35) },
       {
         id: 'di',
@@ -339,7 +339,7 @@ const EXAM_LIST: ExamConfig[] = [
         marks: 50,
         entries: [one('simplification', 6), one('approximation', 4), one(['wrong-number-series', 'missing-number-series'], 5), spread(QUAD_QC, 5), spread(ARITHMETIC_POOL, 10), one('di-table', 5), one(['di-bar', 'di-line', 'di-pie'], 5)],
       },
-      { id: 'awareness', name: 'General Awareness', durationSec: 15 * MIN, marks: 40, entries: [one('banking-awareness', 40)] },
+      { id: 'awareness', name: 'General Awareness', durationSec: 15 * MIN, marks: 40, entries: [one('banking-awareness', 25), one('static-gk', 15)] },
       { id: 'english', name: 'English Language', durationSec: 30 * MIN, marks: 40, entries: mainsEnglish(40) },
       { id: 'computer', name: 'Computer Knowledge', durationSec: 15 * MIN, marks: 20, entries: [one('computer-aptitude', 40)] },
     ],

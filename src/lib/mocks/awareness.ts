@@ -1,5 +1,6 @@
-// Mains-only awareness questions: General / Economy / Banking Awareness comes from the Banking Awareness
-// question bank and Computer Aptitude / Knowledge from the Computer Awareness bank (the same reviewed
+// Mains-only awareness questions: Banking & Economy Awareness comes from the Banking Awareness question bank,
+// Static GK from the Geography, Polity, International Organisations and Static GK books together, and Computer
+// Aptitude / Knowledge from the Computer Awareness bank (the same reviewed
 // MCQs as the General Awareness books). Mock questions need five options, so each four-option bank
 // question gets "None of these" as option E. Questions whose options depend on their order or on each
 // other ("All of the above", "Both A and B", "I and II only") are left out, since options are shuffled.
@@ -17,9 +18,15 @@ export interface AwarenessBankQuestion {
   chapterId?: string
 }
 
-const BOOK_OF: Record<AwarenessTopicId, 'banking' | 'computer'> = { 'banking-awareness': 'banking', 'computer-aptitude': 'computer' }
+/** The General Awareness books each topic draws from. */
+const BOOKS_OF: Record<AwarenessTopicId, string[]> = {
+  'banking-awareness': ['banking'],
+  'static-gk': ['geography', 'polity', 'international', 'static-gk'],
+  'computer-aptitude': ['computer'],
+}
+const bankName = (topic: AwarenessTopicId) => BOOKS_OF[topic].join(' + ')
 
-export const AWARENESS_TOPICS = Object.keys(BOOK_OF) as AwarenessTopicId[]
+export const AWARENESS_TOPICS = Object.keys(BOOKS_OF) as AwarenessTopicId[]
 
 const banks: Partial<Record<AwarenessTopicId, AwarenessBankQuestion[]>> = {}
 
@@ -35,10 +42,16 @@ export async function preloadAwarenessBanks(topics: AwarenessTopicId[]): Promise
   const [{ getBook }, { loadAllQuestions }] = await Promise.all([import('../awareness/books'), import('../awareness/data')])
   await Promise.all(
     wanted.map(async (t) => {
-      const book = getBook(BOOK_OF[t])
-      if (!book) throw new Error(`No ${BOOK_OF[t]} question bank`)
-      const all = await loadAllQuestions(book)
-      if (all.length === 0) throw new Error(`The ${book.name} question bank is empty`)
+      const lists = await Promise.all(
+        BOOKS_OF[t].map(async (id) => {
+          const book = getBook(id)
+          if (!book) throw new Error(`No ${id} question bank`)
+          // Chapter ids are only unique within a book, so the book is part of the round-robin key.
+          return (await loadAllQuestions(book)).map((q) => ({ ...q, chapterId: `${book.id}/${q.chapterId}` }))
+        }),
+      )
+      const all = lists.flat()
+      if (all.length === 0) throw new Error(`The ${bankName(t)} question bank is empty`)
       banks[t] = all
     }),
   )
@@ -82,7 +95,7 @@ function readSeen(): Set<string> {
 
 /** Records the awareness questions of a finished paper so later papers prefer questions the student has not seen. */
 export function rememberAwarenessQuestions(questions: { stem: string; topic: string }[]): void {
-  const mine = questions.filter((q) => q.topic === 'banking-awareness' || q.topic === 'computer-aptitude')
+  const mine = questions.filter((q) => (AWARENESS_TOPICS as string[]).includes(q.topic))
   if (mine.length === 0) return
   try {
     if (typeof localStorage === 'undefined') return
@@ -107,9 +120,9 @@ function toDraft(q: AwarenessBankQuestion, topic: AwarenessTopicId, rng: Rng): Q
 function make(topic: AwarenessTopicId): TopicGenerator {
   return (rng, _difficulty, count): Group[] => {
     const all = banks[topic]
-    if (!all) throw new Error(`The ${BOOK_OF[topic]} question bank has not been loaded`)
+    if (!all) throw new Error(`The ${bankName(topic)} question bank has not been loaded`)
     const pool = all.filter(usable)
-    if (pool.length < count) throw new Error(`The ${BOOK_OF[topic]} question bank has only ${pool.length} usable questions`)
+    if (pool.length < count) throw new Error(`The ${bankName(topic)} question bank has only ${pool.length} usable questions`)
     const seen = readSeen()
     const chosen: AwarenessBankQuestion[] = []
     const taken = new Set<string>()
@@ -134,5 +147,6 @@ function make(topic: AwarenessTopicId): TopicGenerator {
 
 export const AWARENESS_GENERATORS: Record<AwarenessTopicId, TopicGenerator> = {
   'banking-awareness': make('banking-awareness'),
+  'static-gk': make('static-gk'),
   'computer-aptitude': make('computer-aptitude'),
 }
