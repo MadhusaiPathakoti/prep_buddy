@@ -281,6 +281,46 @@ export const DI_GAMES: MathGame[] = [
   },
 ]
 
+/** Data Analysis (the SBI PO "Data Analysis & Interpretation" extras): sufficiency, comparison, probability DI and P&C cases, at Pre and Mains level. */
+export const DATA_ANALYSIS_GAMES: MathGame[] = [
+  {
+    id: 'data-sufficiency',
+    title: 'Data Sufficiency',
+    description: 'Pre: two statements, the standard five options. Mains: three statements — which smallest groups are enough? Every key is worked out from the equations.',
+    to: '/maths/data-sufficiency',
+    icon: 'I·II',
+    tag: 'Pre + Mains',
+  },
+  {
+    id: 'data-comparison',
+    title: 'Data Comparison',
+    description: 'A production and sales table, then Quantity I vs Quantity II questions worked out from it. Mains adds prices, revenue and percentage changes.',
+    to: '/maths/di?tag=comparison',
+    icon: '⇄',
+    cta: 'Practise',
+    tag: 'DI',
+    stats: false,
+  },
+  {
+    id: 'probability-di',
+    title: 'Probability-based DI',
+    description: 'Bags of coloured balls in a table: one ball, two balls, one from each bag. Mains gives P(green) instead of counts, plus transfers and "at least one".',
+    to: '/maths/di?tag=probability',
+    icon: '🎲',
+    cta: 'Practise',
+    tag: 'DI',
+    stats: false,
+  },
+  {
+    id: 'pnc-cases',
+    title: 'Permutation & Combination Cases',
+    description: 'Committees with conditions, balls, word arrangements, numbers from digits and seating — each answer checked by listing every case.',
+    to: '/maths/pnc-cases',
+    icon: 'ⁿCᵣ',
+    tag: 'Pre + Mains',
+  },
+]
+
 /** Pace and memory games: hold numbers in your head and keep up with the clock. */
 export const PACE_GAMES: MathGame[] = [
   {
@@ -356,6 +396,13 @@ export const MATH_SECTIONS: MathSection[] = [
     blurb: 'Pie charts, line charts, bar graphs, tables and caselets: practise from your PDF bank or fresh generated sets, keep the ones you like, and revisit favourites with solutions and shortcuts.',
     icon: '📊',
     games: DI_GAMES,
+  },
+  {
+    id: 'data-analysis',
+    title: 'Data Analysis',
+    blurb: 'The rest of the SBI PO Data Analysis section, at Prelims and Mains level: data sufficiency, data comparison, probability-based DI and permutation & combination cases.',
+    icon: '🔎',
+    games: DATA_ANALYSIS_GAMES,
   },
   {
     id: 'shortcuts',

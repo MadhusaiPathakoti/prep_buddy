@@ -37,6 +37,8 @@ const QuadraticBank = lazy(() => import('./pages/quant/QuadraticBank'))
 const QuantityComparison = lazy(() => import('./pages/games/QuantityComparison'))
 const SeriesWarmup = lazy(() => import('./pages/games/SeriesWarmup'))
 const DiHome = lazy(() => import('./pages/di/DiHome'))
+const DataSufficiency = lazy(() => import('./pages/dataAnalysis/DataSufficiency'))
+const PncCases = lazy(() => import('./pages/dataAnalysis/PncCases'))
 const DiBrowse = lazy(() => import('./pages/di/DiBrowse'))
 const MissingNumberSeries = lazy(() => import('./pages/games/MissingNumberSeries'))
 const WrongNumberSeries = lazy(() => import('./pages/games/WrongNumberSeries'))
@@ -206,6 +208,8 @@ export default function App() {
           <Route path="/maths/series-warmup" element={<SeriesWarmup />} />
           <Route path="/maths/di" element={<DiHome />} />
           <Route path="/maths/di/browse" element={<DiBrowse />} />
+          <Route path="/maths/data-sufficiency" element={<DataSufficiency />} />
+          <Route path="/maths/pnc-cases" element={<PncCases />} />
           <Route path="/maths/missing-number-series" element={<MissingNumberSeries />} />
           <Route path="/maths/wrong-number-series" element={<WrongNumberSeries />} />
           <Route path="/maths/flash-chain" element={<FlashChain />} />
