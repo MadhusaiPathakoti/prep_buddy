@@ -1,0 +1,310 @@
+{
+  "id": "revolutions",
+  "sections": [
+    {
+      "id": "rev-overview",
+      "title": "All revolutions at a glance",
+      "icon": "🌈",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "In Indian economics a **‘revolution’** means a big, planned jump in the production of one product, brought about by new technology, institutions and government support. Each revolution is named after a **colour** linked to its product: **green** for crops, **white** for milk, **blue** for water and fish, **yellow** for oilseeds. Exams ask three things: the **product**, the **person called its father**, and sometimes the **period**. Some ‘fathers’ are formally recognised (Swaminathan, Kurien); others are names that exam books commonly give, so learn them as they appear in standard lists."
+        },
+        {
+          "type": "table",
+          "title": "Revolution, product and father",
+          "headers": ["Revolution", "Product", "Father / key person", "Period or note"],
+          "rows": [
+            ["Green", "Foodgrains, mainly wheat and rice", "M. S. Swaminathan (India); Norman Borlaug (world)", "From 1966–67"],
+            ["White (Operation Flood)", "Milk and dairy", "Verghese Kurien", "1970–1996"],
+            ["Blue", "Fish and aquaculture", "Hiralal Chaudhuri and Arun Krishnan", "Seventh Plan (1985–90); Neel Kranti Mission 2015–16"],
+            ["Yellow", "Oilseeds (mustard, sunflower, groundnut)", "Sam Pitroda", "1986–87, Technology Mission on Oilseeds"],
+            ["Golden", "Horticulture: fruits, vegetables, honey", "Nirpakh Tutej", "1991–2003"],
+            ["Golden Fibre", "Jute", "—", "Jute is called the golden fibre"],
+            ["Silver", "Eggs and poultry", "Indira Gandhi (as commonly listed)", "—"],
+            ["Silver Fibre", "Cotton", "—", "—"],
+            ["Pink", "Onion, pharmaceuticals, prawns; also meat and poultry processing", "Durgesh Patel", "—"],
+            ["Red", "Meat and tomato", "Vishal Tewari", "—"],
+            ["Brown", "Leather, cocoa and non-conventional energy", "—", "—"],
+            ["Black", "Petroleum (crude oil) production", "—", "Also linked to ethanol blending"],
+            ["Grey", "Fertilisers", "—", "—"],
+            ["Round", "Potato", "—", "—"],
+            ["Sweet", "Honey (beekeeping)", "—", "National Beekeeping and Honey Mission, 2020"],
+            ["Evergreen", "Overall farm productivity, sustainably", "M. S. Swaminathan (coined the idea)", "Talked of from the 2000s (11th Plan)"],
+            ["Rainbow", "All-round growth of all farm sectors together", "—", "National Agriculture Policy, 2000"],
+            ["Protein", "Higher output of protein-rich food (pulses, fish, milk)", "Narendra Modi and Arun Jaitley", "2014"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Golden versus Golden Fibre, Silver versus Silver Fibre",
+          "text": "**Golden Revolution** = horticulture and honey; **Golden Fibre Revolution** = **jute**. **Silver Revolution** = **eggs/poultry**; **Silver Fibre Revolution** = **cotton**. The word ‘fibre’ changes the answer completely."
+        }
+      ]
+    },
+    {
+      "id": "rev-green",
+      "title": "The Green Revolution",
+      "icon": "🌾",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "After the droughts of **1965 and 1966** India depended on food imports under the US **PL-480** scheme. To become self-sufficient, the government brought in a package of **high-yielding variety (HYV) seeds**, assured **irrigation**, **chemical fertilisers**, **pesticides**, farm credit and **minimum support prices**. Dwarf wheat varieties such as **Lerma Rojo 64 and Sonora 64**, bred by **Norman Borlaug** at **CIMMYT in Mexico**, were tested and spread across **Punjab, Haryana and western Uttar Pradesh**. For rice, **IR-8** (‘miracle rice’) came from **IRRI in the Philippines**. The scientist who led the work in India was **M. S. Swaminathan**, and the political push came from Agriculture Minister **C. Subramaniam** under PM **Lal Bahadur Shastri** and then **Indira Gandhi**. The phrase ‘Green Revolution’ was coined in **1968** by **William Gaud** of USAID."
+        },
+        {
+          "type": "timeline",
+          "title": "Green Revolution timeline",
+          "items": [
+            ["1960–61", "Intensive Agricultural District Programme (IADP) begins in selected districts"],
+            ["1963", "Borlaug visits India; National Seeds Corporation set up"],
+            ["1965", "Food Corporation of India and Agricultural Prices Commission (now CACP) set up"],
+            ["1965–66", "Mexican dwarf wheat seeds imported on a large scale"],
+            ["1966–67", "High Yielding Varieties Programme launched; start of the Green Revolution"],
+            ["1968", "Record wheat harvest; term ‘Green Revolution’ coined by William Gaud"],
+            ["1970", "Norman Borlaug wins the Nobel Peace Prize"],
+            ["1987", "M. S. Swaminathan receives the first World Food Prize"],
+            ["2024", "M. S. Swaminathan awarded the Bharat Ratna (posthumously)"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "M. S. Swaminathan and Norman Borlaug",
+          "rows": [
+            ["M. S. Swaminathan (1925–2023)", "Father of the Green Revolution in India; first World Food Prize (1987); Ramon Magsaysay Award (1971); founded the M. S. Swaminathan Research Foundation, Chennai (1988); chaired the National Commission on Farmers (2004), which suggested MSP at 50% above the comprehensive cost (C2); Bharat Ratna 2024"],
+            ["Norman Borlaug (1914–2009)", "American agronomist, father of the Green Revolution worldwide; bred dwarf, disease-resistant wheat in Mexico; Nobel Peace Prize 1970; founded the World Food Prize"],
+            ["C. Subramaniam", "Union Agriculture Minister during the launch; Bharat Ratna 1998"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rev-green-impact",
+      "title": "Results and side effects of the Green Revolution",
+      "icon": "⚖️",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Gains",
+          "items": [
+            "India became **self-sufficient in foodgrains** and stopped relying on PL-480 imports.",
+            "**Wheat** output rose fastest; rice followed later. The revolution is often called a **wheat revolution**.",
+            "Built up **buffer stocks** and made the public distribution system possible.",
+            "Raised farm incomes and demand for tractors, pumps and fertilisers."
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Problems",
+          "items": [
+            "**Regional inequality**: gains were concentrated in Punjab, Haryana and western UP, which had irrigation.",
+            "**Crop imbalance**: pulses, oilseeds and coarse grains were neglected.",
+            "**Inequality among farmers**: big farmers gained more than small ones.",
+            "**Environmental damage**: falling groundwater, soil salinity, loss of soil fertility and pesticide residues.",
+            "Loss of traditional seed varieties and more dependence on chemical inputs."
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "The Green Revolution package",
+          "items": [
+            ["HYV seeds", "Dwarf wheat, IR-8 rice"],
+            ["Irrigation", "Tube wells, canals"],
+            ["Fertilisers and pesticides", "Chemical inputs"],
+            ["Credit and MSP", "FCI and CACP, 1965"],
+            ["Higher yields", "Food self-sufficiency"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Second Green Revolution and Evergreen Revolution",
+          "text": "Because of these problems, Swaminathan called for an **Evergreen Revolution**: higher productivity **without ecological harm**. A **Second Green Revolution** for **eastern India** was also pushed through the **Bringing Green Revolution to Eastern India (BGREI)** programme from 2010–11."
+        }
+      ]
+    },
+    {
+      "id": "rev-white",
+      "title": "The White Revolution and Operation Flood",
+      "icon": "🥛",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **White Revolution** made India the **world’s largest milk producer** (it overtook the USA in **1998**). Its engine was **Operation Flood**, launched on **13 January 1970** by the **National Dairy Development Board (NDDB)**, which had been set up in **1965 at Anand, Gujarat** with **Verghese Kurien** as chairman. Operation Flood linked rural milk producers to cities through **village cooperatives**, collection and chilling centres and a national milk grid. The first phase was funded by selling **skimmed milk powder and butter oil gifted by the European Economic Community** through the World Food Programme. It is often called the **world’s largest dairy development programme**."
+        },
+        {
+          "type": "table",
+          "title": "Phases of Operation Flood",
+          "headers": ["Phase", "Years", "Main work"],
+          "rows": [
+            ["Phase I", "1970–1980", "Linked 18 milk sheds to the four metros: Delhi, Mumbai, Kolkata and Chennai"],
+            ["Phase II", "1981–1985", "Expanded to 136 milk sheds and about 290 urban markets"],
+            ["Phase III", "1985–1996", "Strengthened cooperatives, veterinary care, feed and research"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "layers",
+          "title": "The Anand pattern (three tiers)",
+          "items": [
+            ["State federation", "Markets products, e.g. GCMMF"],
+            ["District milk union", "Processing plants, e.g. Kaira union"],
+            ["Village cooperative society", "Collects milk from farmers"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "NDDB versus Operation Flood dates",
+          "text": "**NDDB** was set up in **1965**; **Operation Flood** was launched in **1970**; it ended in **1996**. **National Milk Day** (26 November) has been celebrated since **2014** on Kurien’s birthday."
+        }
+      ]
+    },
+    {
+      "id": "rev-amul",
+      "title": "Verghese Kurien and Amul",
+      "icon": "🐄",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Amul facts",
+          "rows": [
+            ["Full name", "Kaira District Co-operative Milk Producers’ Union Ltd, Anand, Gujarat"],
+            ["Registered", "14 December 1946, after a farmers’ protest against a private dairy’s low prices"],
+            ["Founder chairman", "Tribhuvandas Patel, guided by Sardar Vallabhbhai Patel and Morarji Desai"],
+            ["Meaning of Amul", "Anand Milk Union Limited; also from the Sanskrit amulya, meaning ‘priceless’"],
+            ["Marketing body", "Gujarat Cooperative Milk Marketing Federation (GCMMF), 1973"],
+            ["Famous mascot", "The Amul girl, from 1966"],
+            ["Film", "Manthan (1976, Shyam Benegal), funded by about five lakh dairy farmers giving ₹2 each"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Verghese Kurien (1921–2012)",
+          "rows": [
+            ["Called", "Father of the White Revolution; the ‘Milkman of India’"],
+            ["Born", "26 November 1921, Kozhikode (Calicut), Kerala"],
+            ["Roles", "General manager of the Kaira union (Amul); first chairman of NDDB (1965); chairman of GCMMF; founder of IRMA, Anand (1979)"],
+            ["Honours", "Ramon Magsaysay Award (1963), World Food Prize (1989), Padma Vibhushan (1999)"],
+            ["Autobiography", "I Too Had a Dream"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Kurien’s milestones",
+          "phrase": "Amul 46, NDDB 65, Flood 70, Federation 73, IRMA 79, Number One 98.",
+          "letters": [
+            ["46", "Kaira union (Amul) registered, 1946"],
+            ["65", "NDDB set up at Anand, 1965"],
+            ["70", "Operation Flood launched, 1970"],
+            ["73", "GCMMF formed, 1973"],
+            ["79", "IRMA founded, 1979"],
+            ["98", "India becomes the largest milk producer, 1998"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rev-others",
+      "title": "Blue, Yellow, Golden and the rest",
+      "icon": "🐟",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "More detail on the other revolutions",
+          "rows": [
+            ["Blue Revolution", "Growth of fisheries and aquaculture. Credited to Hiralal Chaudhuri and Arun Krishnan; the Fish Farmers Development Agencies were set up during the Seventh Plan. The Neel Kranti Mission came in 2015–16 and the PM Matsya Sampada Yojana in 2020. India is the world’s second-largest fish producer."],
+            ["Yellow Revolution", "Oilseeds. The Technology Mission on Oilseeds (1986) is linked with Sam Pitroda, who headed the technology missions of the Rajiv Gandhi government."],
+            ["Golden Revolution", "Horticulture, honey and fruits, 1991–2003; father Nirpakh Tutej. The National Horticulture Mission came in 2005–06."],
+            ["Pink Revolution", "Onion, pharmaceuticals and prawns; also used for modern meat and poultry processing. Father: Durgesh Patel."],
+            ["Red Revolution", "Meat and tomato production; father Vishal Tewari."],
+            ["Round Revolution", "Potato."],
+            ["Grey Revolution", "Fertilisers."],
+            ["Black Revolution", "Petroleum and crude oil."],
+            ["Protein Revolution", "Announced in 2014 to raise protein-rich output; credited to Narendra Modi and Arun Jaitley."],
+            ["Rainbow Revolution", "Holistic growth of all farm sectors together, as set out in the National Agriculture Policy, 2000."]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Use the colour as a clue",
+          "text": "The colour usually hints at the product: **blue** water (fish), **yellow** mustard flowers (oilseeds), **white** milk, **red** meat and tomatoes, **pink** onion and prawns, **black** crude oil, **brown** leather and cocoa, **grey** fertiliser dust, **round** potato."
+        }
+      ]
+    },
+    {
+      "id": "rev-tricks",
+      "title": "Memory tricks",
+      "icon": "🧠",
+      "blocks": [
+        {
+          "type": "mnemonic",
+          "title": "Colour to product",
+          "phrase": "Green Grain, White Milk, Blue Fish, Yellow Oil, Golden Fruit, Silver Eggs, Red Meat, Pink Onion, Black Oil, Round Potato.",
+          "letters": [
+            ["Green", "Foodgrains"],
+            ["White", "Milk"],
+            ["Blue", "Fish"],
+            ["Yellow", "Oilseeds"],
+            ["Golden", "Horticulture and honey"],
+            ["Silver", "Eggs and poultry"],
+            ["Red", "Meat and tomato"],
+            ["Pink", "Onion, prawns, pharma"],
+            ["Black", "Petroleum"],
+            ["Round", "Potato"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Fathers of the revolutions",
+          "phrase": "Swami Greens, Kurien Whitens, Hiralal Blues, Pitroda Yellows, Tutej Golds, Patel Pinks, Tewari Reds.",
+          "letters": [
+            ["Swami", "Green – M. S. Swaminathan"],
+            ["Kurien", "White – Verghese Kurien"],
+            ["Hiralal", "Blue – Hiralal Chaudhuri (with Arun Krishnan)"],
+            ["Pitroda", "Yellow – Sam Pitroda"],
+            ["Tutej", "Golden – Nirpakh Tutej"],
+            ["Patel", "Pink – Durgesh Patel"],
+            ["Tewari", "Red – Vishal Tewari"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "World father versus Indian father",
+          "text": "If the question asks for the father of the **Green Revolution in India**, answer **M. S. Swaminathan**. If it asks for the father of the Green Revolution **in the world**, answer **Norman Borlaug**. **Verghese Kurien** is never the Green Revolution answer; he is the **White Revolution**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Green Revolution (from 1966–67): foodgrains, mainly wheat; father in India M. S. Swaminathan, in the world Norman Borlaug.",
+    "HYV wheat (Lerma Rojo 64, Sonora 64) came from CIMMYT, Mexico; IR-8 rice from IRRI, Philippines.",
+    "Green Revolution was strongest in Punjab, Haryana and western UP; C. Subramaniam was the Agriculture Minister.",
+    "Borlaug won the Nobel Peace Prize in 1970; Swaminathan won the first World Food Prize in 1987 and the Bharat Ratna in 2024.",
+    "White Revolution: milk; Verghese Kurien; Operation Flood launched 13 January 1970 by NDDB, ran till 1996 in three phases.",
+    "NDDB was set up in 1965 at Anand; India became the largest milk producer in 1998.",
+    "Amul: Kaira District Co-operative Milk Producers’ Union, registered 14 December 1946; founder chairman Tribhuvandas Patel.",
+    "National Milk Day is 26 November, Kurien’s birthday.",
+    "Blue: fish (Hiralal Chaudhuri, Arun Krishnan); Yellow: oilseeds (Sam Pitroda); Golden: horticulture and honey (Nirpakh Tutej).",
+    "Golden Fibre: jute; Silver: eggs/poultry; Silver Fibre: cotton.",
+    "Pink: onion, prawns, pharma (Durgesh Patel); Red: meat and tomato (Vishal Tewari).",
+    "Black: petroleum; Grey: fertilisers; Brown: leather and cocoa; Round: potato; Sweet: honey.",
+    "Evergreen Revolution: sustainable productivity (Swaminathan); Rainbow: all-round farm growth (National Agriculture Policy 2000).",
+    "Protein Revolution was announced in 2014."
+  ],
+  "mindmap": {
+    "center": "Revolutions",
+    "branches": [
+      { "label": "Green", "children": ["Foodgrains, wheat", "M. S. Swaminathan", "Borlaug: world father", "HYV, IR-8, from 1966–67"] },
+      { "label": "White", "children": ["Milk", "Verghese Kurien", "Operation Flood 1970–96", "NDDB 1965, Anand"] },
+      { "label": "Amul", "children": ["Kaira union, 1946", "Tribhuvandas Patel", "GCMMF 1973", "Amul = Anand Milk Union Ltd"] },
+      { "label": "Water and oil", "children": ["Blue: fish", "Yellow: oilseeds (Pitroda)", "Black: petroleum"] },
+      { "label": "Fruit and fibre", "children": ["Golden: horticulture, honey", "Golden Fibre: jute", "Silver Fibre: cotton", "Round: potato"] },
+      { "label": "Meat and more", "children": ["Red: meat, tomato", "Pink: onion, prawns", "Silver: eggs", "Grey: fertilisers"] },
+      { "label": "Broad ideas", "children": ["Evergreen: sustainable", "Rainbow: NAP 2000", "Protein: 2014"] }
+    ]
+  }
+}

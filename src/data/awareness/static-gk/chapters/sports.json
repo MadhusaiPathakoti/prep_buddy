@@ -1,0 +1,345 @@
+{
+  "id": "sports",
+  "sections": [
+    {
+      "id": "sports-trophies",
+      "title": "Trophies and the sport they belong to",
+      "icon": "🏆",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The most common sports question asks which **sport a trophy belongs to**. Group trophies by sport rather than learning them one by one. **Football** has the oldest Indian trophy, the **Durand Cup (1888)**, which is also the **oldest football tournament in Asia**. **Cricket** has the domestic set of **Ranji, Irani, Duleep, Vijay Hazare and Syed Mushtaq Ali** trophies. **Badminton** team events are the **Thomas Cup (men), Uber Cup (women) and Sudirman Cup (mixed)**. **Tennis** team events are the **Davis Cup (men)** and the **Billie Jean King Cup (women, formerly the Fed Cup)**."
+        },
+        {
+          "type": "table",
+          "title": "Indian domestic trophies",
+          "headers": ["Trophy", "Sport", "Note"],
+          "rows": [
+            ["Durand Cup", "Football", "Started 1888 at Shimla by Sir Mortimer Durand; oldest football tournament in Asia"],
+            ["Santosh Trophy", "Football", "National championship for state teams, from 1941"],
+            ["Subroto Cup", "Football", "Inter-school tournament, named after Air Marshal Subroto Mukerjee"],
+            ["Rovers Cup / IFA Shield", "Football", "Old club tournaments of Mumbai and Kolkata"],
+            ["Ranji Trophy", "Cricket", "First-class championship from 1934–35, named after K. S. Ranjitsinhji"],
+            ["Irani Cup", "Cricket", "Ranji Trophy champions against Rest of India"],
+            ["Duleep Trophy", "Cricket", "Zonal first-class tournament, named after K. S. Duleepsinhji"],
+            ["Vijay Hazare Trophy", "Cricket", "Domestic one-day championship"],
+            ["Syed Mushtaq Ali Trophy", "Cricket", "Domestic T20 championship"],
+            ["Deodhar Trophy", "Cricket", "Zonal one-day tournament"],
+            ["Beighton Cup", "Hockey", "Kolkata, from 1895; one of the oldest hockey tournaments in the world"],
+            ["Aga Khan Cup / Obaidullah Gold Cup", "Hockey", "Classic hockey tournaments (Mumbai / Bhopal)"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "International trophies",
+          "headers": ["Trophy", "Sport", "Note"],
+          "rows": [
+            ["Thomas Cup", "Badminton (men’s team)", "India won for the first time in 2022 (Bangkok)"],
+            ["Uber Cup", "Badminton (women’s team)", "World women’s team championship"],
+            ["Sudirman Cup", "Badminton (mixed team)", "Named after Dick Sudirman of Indonesia"],
+            ["Davis Cup", "Tennis (men’s team)", "From 1900"],
+            ["Billie Jean King Cup", "Tennis (women’s team)", "Called the Fed Cup until 2020"],
+            ["Swaythling Cup / Corbillon Cup", "Table tennis", "Men’s / women’s world team titles"],
+            ["Ryder Cup", "Golf", "USA against Europe"],
+            ["Stanley Cup", "Ice hockey", "Championship of North America’s NHL"],
+            ["America’s Cup", "Yachting (sailing)", "Oldest trophy in international sport"],
+            ["Border–Gavaskar Trophy", "Cricket", "India–Australia Test series"],
+            ["Anderson–Tendulkar Trophy", "Cricket", "India–England Test series, so named from 2025 (earlier the Pataudi Trophy in England)"],
+            ["The Ashes", "Cricket", "England–Australia Test series"],
+            ["Copa América / UEFA Euro", "Football", "South American / European national-team championships"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Thomas, Uber, Sudirman",
+          "text": "**Thomas Cup** is men’s badminton, **Uber Cup** is women’s badminton, and **Sudirman Cup** is mixed badminton. None of them is tennis or table tennis. In tennis the men play the **Davis Cup** and the women the **Billie Jean King Cup**."
+        }
+      ]
+    },
+    {
+      "id": "sports-terms",
+      "title": "Sports terms",
+      "icon": "📝",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Terms by sport",
+          "headers": ["Sport", "Terms"],
+          "rows": [
+            ["Cricket", "LBW, googly, doosra, yorker, maiden over, duck, hat-trick, silly point, follow-on, DRS"],
+            ["Football", "Offside, penalty kick, corner kick, free kick, hat-trick, dribble, header"],
+            ["Hockey", "Bully, penalty corner (short corner), push, flick, scoop, striking circle"],
+            ["Tennis", "Love (zero), deuce, ace, advantage, let, volley, break point, Grand Slam"],
+            ["Golf", "Par, birdie (one under par), eagle (two under), albatross (three under), bogey (one over), tee, caddie, hole-in-one"],
+            ["Badminton", "Smash, drop shot, shuttlecock, let, service court"],
+            ["Chess", "Checkmate, stalemate, castling, gambit, en passant, grandmaster"],
+            ["Boxing", "Jab, uppercut, hook, knockout, round, bout"],
+            ["Polo", "Chukker (a period of play), mallet"],
+            ["Bridge (cards)", "Grand slam, no trump, rubber"],
+            ["Kabaddi", "Raid, cant, bonus line, super tackle, do-or-die raid"],
+            ["Shooting / Archery", "Bull’s eye, trap, skeet, double trap"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Shared terms",
+          "text": "Some terms belong to **more than one sport**: **hat-trick** (cricket, football, hockey), **let** (tennis, badminton, table tennis), **grand slam** (tennis, bridge). Exams usually ask for the term that is **unique**, such as **chukker** (polo), **bully** (hockey), **googly** (cricket) or **birdie** (golf)."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Golf scores under par",
+          "phrase": "Birds fly higher as you score lower: Birdie –1, Eagle –2, Albatross –3.",
+          "letters": [
+            ["Birdie", "One stroke under par"],
+            ["Eagle", "Two strokes under par"],
+            ["Albatross", "Three strokes under par"],
+            ["Bogey", "One stroke over par (not a bird)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-players",
+      "title": "Number of players",
+      "icon": "👥",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Players per side on the field",
+          "headers": ["Players", "Sports"],
+          "rows": [
+            ["4", "Polo"],
+            ["5", "Basketball"],
+            ["6", "Volleyball, ice hockey"],
+            ["7", "Kabaddi, netball, handball, water polo"],
+            ["9", "Baseball, softball, kho-kho"],
+            ["11", "Cricket, football, hockey"],
+            ["15", "Rugby union"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Players ladder",
+          "phrase": "Polo 4, Basket 5, Volley 6, Kabaddi 7, Kho-kho 9, Cricket 11, Rugby 15.",
+          "letters": [
+            ["4", "Polo"],
+            ["5", "Basketball"],
+            ["6", "Volleyball"],
+            ["7", "Kabaddi"],
+            ["9", "Kho-kho"],
+            ["11", "Cricket, football, hockey"],
+            ["15", "Rugby union"]
+          ],
+          "note": "Rugby league uses 13 players and rugby sevens uses 7, so the question must say which form."
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Squad versus field",
+          "text": "Questions mean players **on the field at one time**. A kho-kho team has **12** in the squad but **9** take the field; a kabaddi squad has up to **12** but **7** play at a time."
+        }
+      ]
+    },
+    {
+      "id": "sports-stadiums",
+      "title": "Famous stadiums and their cities",
+      "icon": "🏟️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Stadiums in India",
+          "headers": ["Stadium", "City", "Note"],
+          "rows": [
+            ["Narendra Modi Stadium (Motera)", "Ahmedabad", "Largest cricket stadium in the world (about 1.3 lakh seats); hosted the 2026 T20 World Cup final"],
+            ["Eden Gardens", "Kolkata", "Oldest major cricket ground in India (1864)"],
+            ["Wankhede Stadium", "Mumbai", "2011 ODI World Cup final"],
+            ["Brabourne Stadium", "Mumbai", "Home of the Cricket Club of India"],
+            ["M. Chinnaswamy Stadium", "Bengaluru", "Cricket"],
+            ["M. A. Chidambaram Stadium (Chepauk)", "Chennai", "Cricket"],
+            ["Arun Jaitley Stadium (Feroz Shah Kotla)", "Delhi", "Cricket"],
+            ["Rajiv Gandhi International Stadium", "Hyderabad", "Cricket"],
+            ["Green Park", "Kanpur", "Cricket"],
+            ["Barabati Stadium", "Cuttack", "Cricket"],
+            ["Dr D. Y. Patil Stadium", "Navi Mumbai", "2025 Women’s ODI World Cup final"],
+            ["Ekana Stadium", "Lucknow", "Cricket"],
+            ["Major Dhyan Chand National Stadium", "Delhi", "Hockey"],
+            ["Kalinga Stadium", "Bhubaneswar", "Hockey World Cups 2018 and 2023"],
+            ["Birsa Munda Hockey Stadium", "Rourkela", "Largest hockey stadium in India"],
+            ["Salt Lake Stadium (Yuva Bharati Krirangan)", "Kolkata", "Football"],
+            ["Jawaharlal Nehru Stadium", "Delhi", "Athletics; 2010 Commonwealth Games"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Stadiums abroad",
+          "rows": [
+            ["Lord’s", "London – called the Home of Cricket; hosted the 2026 Women’s T20 World Cup final"],
+            ["Melbourne Cricket Ground (MCG)", "Melbourne, Australia"],
+            ["Old Trafford", "Manchester, England (cricket and football)"],
+            ["Wembley Stadium", "London (football)"],
+            ["Maracanã", "Rio de Janeiro, Brazil (football)"],
+            ["MetLife Stadium", "East Rutherford, New Jersey, USA – 2026 FIFA World Cup final"],
+            ["Camp Nou / Santiago Bernabéu", "Barcelona / Madrid, Spain (football)"],
+            ["Roland Garros / Flushing Meadows", "Paris (French Open) / New York (US Open)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-events",
+      "title": "Hosts of multi-sport events and World Cups",
+      "icon": "🌍",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Upcoming and recent hosts (as of December 2026)",
+          "headers": ["Event", "Host", "Note"],
+          "rows": [
+            ["Summer Olympics 2024", "Paris, France", "33rd Olympiad"],
+            ["Summer Olympics 2028", "Los Angeles, USA", "LA’s third Games after 1932 and 1984"],
+            ["Summer Olympics 2032", "Brisbane, Australia", "Third Australian Games after Melbourne 1956 and Sydney 2000"],
+            ["Winter Olympics 2026", "Milan–Cortina d’Ampezzo, Italy", "Held in February 2026"],
+            ["Winter Olympics 2030", "French Alps, France", "Awarded in 2024"],
+            ["Asian Games 2026", "Aichi–Nagoya, Japan", "19 September to 4 October 2026"],
+            ["Asian Games 2030 / 2034", "Doha, Qatar / Riyadh, Saudi Arabia", "Already awarded"],
+            ["Commonwealth Games 2026", "Glasgow, Scotland", "23 July to 2 August 2026, a smaller 10-sport Games"],
+            ["Commonwealth Games 2030", "Ahmedabad (Amdavad), India", "Centenary Games (first CWG: Hamilton, Canada, 1930); confirmed on 26 November 2025; India’s second after Delhi 2010"],
+            ["FIFA World Cup 2026", "USA, Canada and Mexico", "First 48-team World Cup; final at MetLife Stadium, New Jersey"],
+            ["FIFA World Cup 2030", "Spain, Portugal and Morocco", "Centenary matches also in Uruguay, Argentina and Paraguay"],
+            ["FIFA World Cup 2034", "Saudi Arabia", "Confirmed in December 2024"],
+            ["ICC Men’s T20 World Cup 2026", "India and Sri Lanka", "Final at Ahmedabad"],
+            ["ICC Women’s T20 World Cup 2026", "England", "Final at Lord’s"],
+            ["ICC Men’s ODI World Cup 2027", "South Africa, Zimbabwe and Namibia", "Next 50-over World Cup"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Olympic hosts in order",
+          "phrase": "Paris, then LA, then Brisbane: P-L-B, ‘Please Leave Bags’.",
+          "letters": [
+            ["P", "Paris 2024"],
+            ["L", "Los Angeles 2028"],
+            ["B", "Brisbane 2032"]
+          ],
+          "note": "For the Winter Games remember Milan–Cortina 2026 and the French Alps 2030."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Glasgow 2026 versus Ahmedabad 2030",
+          "text": "The **2026** Commonwealth Games were held in **Glasgow** (Victoria in Australia pulled out in 2023). The **2030** Games, the **centenary edition**, go to **Ahmedabad**. Do not confuse them with the **Asian Games 2026** in **Aichi–Nagoya, Japan**."
+        }
+      ]
+    },
+    {
+      "id": "sports-india-results",
+      "title": "India’s recent big results",
+      "icon": "🇮🇳",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Paris 2024 Olympics: 6 medals (1 silver, 5 bronze), 71st place",
+          "rows": [
+            ["Neeraj Chopra", "Silver, men’s javelin"],
+            ["Manu Bhaker", "Bronze, women’s 10 m air pistol – India’s first shooting medal for a woman"],
+            ["Manu Bhaker and Sarabjot Singh", "Bronze, 10 m air pistol mixed team – Manu became the first Indian after independence to win two medals at one Games"],
+            ["Swapnil Kusale", "Bronze, men’s 50 m rifle 3 positions"],
+            ["Men’s hockey team", "Bronze, a second straight Olympic bronze after Tokyo"],
+            ["Aman Sehrawat", "Bronze, men’s 57 kg freestyle wrestling – India’s youngest Olympic medallist at 21"],
+            ["Paris 2024 Paralympics", "India’s best ever: 29 medals (7 gold, 9 silver, 13 bronze), 18th place"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Cricket results, 2024 to 2026",
+          "headers": ["Event", "Winner", "Final"],
+          "rows": [
+            ["Men’s T20 World Cup 2024", "India", "Beat South Africa in Barbados"],
+            ["ICC Champions Trophy 2025", "India", "Beat New Zealand in Dubai, 9 March 2025"],
+            ["World Test Championship 2023–25", "South Africa", "Beat Australia at Lord’s, June 2025"],
+            ["Women’s ODI World Cup 2025", "India (first title)", "Beat South Africa by 52 runs at Navi Mumbai, 2 November 2025; Deepti Sharma Player of the Tournament"],
+            ["Men’s T20 World Cup 2026", "India (third title)", "Beat New Zealand by 96 runs at Ahmedabad, 8 March 2026; first team to defend the title and to win at home"],
+            ["Women’s T20 World Cup 2026", "Australia (seventh title)", "Beat England by 7 wickets at Lord’s, July 2026"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Multi-sport Games and football in 2026",
+          "rows": [
+            ["Commonwealth Games 2026, Glasgow", "India 4th with 39 medals (13 gold, 17 silver, 9 bronze); Mirabai Chanu won India’s first gold"],
+            ["Asian Games 2026, Aichi–Nagoya", "India 4th with 85 medals (21 gold, 27 silver, 37 bronze); China topped the table"],
+            ["FIFA World Cup 2026", "Spain beat Argentina 1–0 after extra time at MetLife Stadium on 19 July 2026 (Spain’s second title)"],
+            ["Chess", "D. Gukesh became the youngest world champion in December 2024; India won both open and women’s golds at the 2024 Chess Olympiad"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "T20 World Cup 2026 records",
+          "text": "In the **2026 final** India made **255/5** and bowled New Zealand out for 159. **Jasprit Bumrah** was Player of the Final and **Sanju Samson** Player of the Tournament. India became the first team to win **three** T20 World Cups."
+        }
+      ]
+    },
+    {
+      "id": "sports-days",
+      "title": "Sports days and other facts",
+      "icon": "📅",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Days linked with sport",
+          "rows": [
+            ["29 August", "National Sports Day in India – birth anniversary of Major Dhyan Chand (born 1905); the Fit India Movement was launched on this day in 2019"],
+            ["23 June", "International Olympic Day – the IOC was founded at Paris in 1894"],
+            ["6 April", "International Day of Sport for Development and Peace (UN)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "India’s national game",
+          "text": "India has **no officially declared national game**. The Sports Ministry said so in reply to an RTI query in 2012. **Hockey** is popularly called the national game because of India’s **8 Olympic gold medals** in it, but an option saying ‘hockey is the official national game’ is wrong."
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "India’s individual Olympic highs",
+          "items": [
+            ["Abhinav Bindra 2008", "10 m air rifle, Beijing"],
+            ["Neeraj Chopra 2021", "Javelin, Tokyo"],
+            ["Neeraj Chopra 2024", "Silver in javelin, Paris"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Durand Cup (1888, football) is the oldest football tournament in Asia; Santosh Trophy is the national football championship.",
+    "Ranji Trophy: first-class cricket (1934–35); Vijay Hazare: one-day; Syed Mushtaq Ali: T20.",
+    "Thomas Cup (men), Uber Cup (women), Sudirman Cup (mixed) are badminton; India won the Thomas Cup in 2022.",
+    "Davis Cup is men’s tennis; Billie Jean King Cup (formerly Fed Cup) is women’s tennis.",
+    "India–England Test series is now the Anderson–Tendulkar Trophy (from 2025); India–Australia is the Border–Gavaskar Trophy.",
+    "Players: polo 4, basketball 5, volleyball 6, kabaddi 7, kho-kho 9, cricket/football/hockey 11, rugby union 15.",
+    "Olympics: Paris 2024, Los Angeles 2028, Brisbane 2032; Winter: Milan–Cortina 2026, French Alps 2030.",
+    "Asian Games 2026 in Aichi–Nagoya, Japan: India 4th with 85 medals (21 gold).",
+    "Commonwealth Games 2026 in Glasgow: India 4th with 39 medals; 2030 centenary Games in Ahmedabad.",
+    "FIFA World Cup 2026 (USA, Canada, Mexico; 48 teams): Spain beat Argentina 1–0 in the final.",
+    "Paris 2024: India 6 medals (1 silver, 5 bronze); Neeraj Chopra silver; Manu Bhaker two bronzes.",
+    "India won the Champions Trophy 2025, the Women’s ODI World Cup 2025 and the Men’s T20 World Cup 2026.",
+    "Narendra Modi Stadium, Ahmedabad, is the world’s largest cricket stadium; Lord’s is the Home of Cricket.",
+    "National Sports Day is 29 August (Dhyan Chand); India has no official national game."
+  ],
+  "mindmap": {
+    "center": "Sports",
+    "branches": [
+      { "label": "Trophies", "children": ["Durand Cup: football 1888", "Ranji: cricket", "Thomas/Uber: badminton", "Davis Cup: tennis", "Beighton Cup: hockey"] },
+      { "label": "Players", "children": ["Polo 4", "Basketball 5", "Volleyball 6", "Kabaddi 7", "Kho-kho 9", "Rugby union 15"] },
+      { "label": "Hosts", "children": ["LA 2028, Brisbane 2032", "Asian Games 2026: Aichi–Nagoya", "CWG 2026 Glasgow", "CWG 2030 Ahmedabad", "FIFA 2030: Spain–Portugal–Morocco"] },
+      { "label": "India results", "children": ["Paris 2024: 6 medals", "Women’s ODI WC 2025 won", "T20 WC 2026 won", "Asian Games 2026: 85 medals"] },
+      { "label": "Stadiums", "children": ["Motera: Ahmedabad", "Eden Gardens: Kolkata", "Kalinga: Bhubaneswar", "Lord’s: London"] },
+      { "label": "Days and facts", "children": ["Sports Day 29 Aug", "Olympic Day 23 Jun", "No official national game"] }
+    ]
+  }
+}

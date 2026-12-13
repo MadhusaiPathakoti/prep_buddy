@@ -372,7 +372,7 @@
     "center": "Awards & Honours",
     "branches": [
       { "label": "Nobel", "children": ["Began 1901", "Economics 1968/1969", "Peace in Oslo", "2026 Peace: Navi Pillay", "2026 Econ: Hall, Woodford"] },
-      { "label": "Civilian", "children": ["Bharat Ratna 1954", "First: Rajaji, Radhakrishnan, Raman", "2024 batch of five", "Padma 2026: 131 awards"] },
+      { "label": "Civilian", "children": ["Bharat Ratna 1954", "Rajaji, Radhakrishnan, Raman", "2024 batch of five", "Padma 2026: 131 awards"] },
       { "label": "Gallantry", "children": ["War: PVC, MVC, Vir Chakra", "Peace: Ashoka, Kirti, Shaurya", "First PVC: Somnath Sharma"] },
       { "label": "Film", "children": ["Phalke 1969: Devika Rani", "Phalke 2024: Anant Nag", "72nd Best Film: Article 370", "Oscars 2023: Naatu Naatu"] },
       { "label": "Literary", "children": ["60th Jnanpith: Vairamuthu", "Booker 2026: Harrison", "Intl Booker 2025: Heart Lamp", "Sahitya Akademi 1954"] },

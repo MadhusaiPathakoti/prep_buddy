@@ -37,8 +37,8 @@
           "headers": ["Scheme", "Launched", "Eligibility", "Benefit"],
           "rows": [
             ["PMJDY", "Announced 15 Aug 2014", "Every unbanked household; no minimum balance", "Basic account, RuPay card with Rs 2 lakh accident cover, overdraft after 6 months"],
-            ["PMJJBY", "9 May 2015", "Age 18-50 with bank account and auto-debit consent", "Rs 2 lakh life cover (death for any reason); premium Rs 330 a year (as per the source)"],
-            ["PMSBY", "9 May 2015", "Age 18-70 with bank account and auto-debit consent", "Rs 2 lakh for accidental death or full disability, Rs 1 lakh partial; premium Rs 12 a year"],
+            ["PMJJBY", "9 May 2015", "Age 18-50 with bank account and auto-debit consent", "Rs 2 lakh life cover (death for any reason); premium Rs 436 a year (Rs 330 until May 2022)"],
+            ["PMSBY", "9 May 2015", "Age 18-70 with bank account and auto-debit consent", "Rs 2 lakh for accidental death or full disability, Rs 1 lakh partial; premium Rs 20 a year (Rs 12 until May 2022)"],
             ["APY", "9 May 2015", "Age 18-40 with savings or post office savings account", "Guaranteed monthly pension of Rs 1,000 to Rs 5,000 from age 60"],
             ["PMMY (Mudra)", "8 Apr 2015", "Small and micro businesses, first-generation entrepreneurs", "Collateral-free loans up to Rs 10 lakh (Shishu, Kishore, Tarun)"],
             ["Stand Up India", "5 Apr 2016", "SC/ST and women entrepreneurs (greenfield enterprises)", "Bank loans of Rs 10 lakh to Rs 1 crore"],
@@ -142,7 +142,7 @@
             ["Type of cover", "Life insurance", "Accidental death and disability insurance"],
             ["Age group", "18 to 50 years", "18 to 70 years"],
             ["Cover", "Rs 2 lakh on death of the insured for any reason", "Rs 2 lakh for accidental death or full disability; Rs 1 lakh for partial disability"],
-            ["Premium", "Rs 330 a year (as per the source)", "Rs 12 a year"],
+            ["Premium", "Rs 436 a year (Rs 330 until May 2022)", "Rs 20 a year (Rs 12 until May 2022)"],
             ["Offered by", "LIC and other life insurers willing to offer it", "Public sector general insurers and other willing general insurers"],
             ["Enrolment (31 Mar 2019)", "Over 5.91 crore; 145,763 claims registered, 135,212 paid", "Over 15.47 crore; 40,749 claims registered, 32,176 paid"]
           ]
@@ -161,15 +161,15 @@
         {
           "type": "callout",
           "kind": "trap",
-          "text": "Do not mix the two: **Jeevan = Life** (age limit 50, LIC, Rs 330) and **Suraksha = Safety from accidents** (age limit 70, general insurers, Rs 12). Premiums were revised upward in 2022, so read exam stems for the figure they quote."
+          "text": "Do not mix the two: **Jeevan = Life** (age limit 50, LIC, Rs 436) and **Suraksha = Safety from accidents** (age limit 70, general insurers, Rs 20). Premiums were raised from 1 June 2022 (from Rs 330 and Rs 12), so older papers quote the launch figures."
         },
         {
           "type": "mnemonic",
           "title": "Age limits and premiums",
-          "phrase": "Life to Fifty, Safety to Seventy, Atal to Forty - all start at eighteen. Jeevan costs 330, Suraksha just a dozen.",
+          "phrase": "Life to Fifty, Safety to Seventy, Atal to Forty - all start at eighteen. Jeevan costs 436, Suraksha just a score (20).",
           "letters": [
-            ["PMJJBY", "18-50 years; Rs 330; Rs 2 lakh life cover"],
-            ["PMSBY", "18-70 years; Rs 12; Rs 2 lakh / Rs 1 lakh accident cover"],
+            ["PMJJBY", "18-50 years; Rs 436; Rs 2 lakh life cover"],
+            ["PMSBY", "18-70 years; Rs 20; Rs 2 lakh / Rs 1 lakh accident cover"],
             ["APY", "18-40 years; pension Rs 1,000-5,000 from age 60"]
           ]
         }
@@ -591,8 +591,8 @@
     "PMJDY was announced on 15 August 2014 as the National Mission on Financial Inclusion; tagline Mera Khata Bhagya Vidhata.",
     "Jan Dhan account: no minimum balance, RuPay card with Rs 2 lakh accident cover, overdraft (Rs 10,000) after six months.",
     "PMJJBY, PMSBY and APY were all launched on 9 May 2015.",
-    "PMJJBY: age 18-50, Rs 2 lakh life cover, Rs 330 a year; offered by LIC and other life insurers.",
-    "PMSBY: age 18-70, Rs 2 lakh accidental death/full disability, Rs 1 lakh partial, Rs 12 a year; general insurers.",
+    "PMJJBY: age 18-50, Rs 2 lakh life cover, Rs 436 a year (Rs 330 until May 2022); offered by LIC and other life insurers.",
+    "PMSBY: age 18-70, Rs 2 lakh accidental death/full disability, Rs 1 lakh partial, Rs 20 a year (Rs 12 until May 2022); general insurers.",
     "Insurance coverage year is 1 June to 31 May, with auto-debit consent on or before 31 May.",
     "APY: age 18-40, guaranteed pension Rs 1,000-5,000 a month from age 60; Government funds any shortfall.",
     "Mudra (8 April 2015): Shishu up to Rs 50,000, Kishore to Rs 5 lakh, Tarun to Rs 10 lakh; no collateral.",
@@ -609,7 +609,7 @@
     "branches": [
       {
         "label": "Jan Dhan and social security",
-        "children": ["PMJDY (15 Aug 2014)", "PMJJBY: 18-50, Rs 330", "PMSBY: 18-70, Rs 12", "APY: 18-40, pension at 60", "Launched 9 May 2015"]
+        "children": ["PMJDY (15 Aug 2014)", "PMJJBY: 18-50, Rs 436", "PMSBY: 18-70, Rs 20", "APY: 18-40, pension at 60", "Launched 9 May 2015"]
       },
       {
         "label": "Business loans",

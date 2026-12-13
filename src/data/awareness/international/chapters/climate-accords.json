@@ -1,0 +1,361 @@
+{
+  "id": "climate-accords",
+  "sections": [
+    {
+      "id": "ca-milestones",
+      "title": "Milestones of global environmental diplomacy",
+      "icon": "🌱",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Modern environmental diplomacy began at the **UN Conference on the Human Environment, Stockholm, 5–16 June 1972**. It created the **UN Environment Programme (UNEP, Nairobi)**, and its opening day, **5 June**, became **World Environment Day**. **Indira Gandhi** was the only head of government other than the host to speak there. The **Brundtland Commission report 'Our Common Future' (1987)** defined **sustainable development**. Twenty years after Stockholm came the **Earth Summit at Rio de Janeiro (June 1992)**, which opened three **'Rio Conventions'** for signature or set them in motion: **UNFCCC** (climate), **CBD** (biodiversity) and **UNCCD** (desertification, adopted 1994). Rio also produced **Agenda 21**. **Rio+20 (2012)** produced 'The Future We Want' and launched the process that led to the **17 Sustainable Development Goals (2015)**."
+        },
+        {
+          "type": "timeline",
+          "title": "Key years",
+          "items": [
+            ["1971", "Ramsar Convention on wetlands"],
+            ["1972", "Stockholm Conference; UNEP set up"],
+            ["1973", "CITES signed in Washington"],
+            ["1979", "Bonn Convention on Migratory Species"],
+            ["1985", "Vienna Convention for the ozone layer"],
+            ["1987", "Montreal Protocol; Brundtland Report"],
+            ["1988", "IPCC set up by WMO and UNEP"],
+            ["1989", "Basel Convention on hazardous wastes"],
+            ["1992", "Rio Earth Summit: UNFCCC, CBD"],
+            ["1997", "Kyoto Protocol"],
+            ["2015", "Paris Agreement; SDGs adopted"],
+            ["2016", "Kigali Amendment to the Montreal Protocol"],
+            ["2022", "Kunming-Montreal Global Biodiversity Framework"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The three Rio Conventions",
+          "phrase": "Rio's 'C-B-D' trio: Climate, Biodiversity, Desert — UNFCCC, CBD, UNCCD.",
+          "letters": [
+            ["C", "UNFCCC – climate change (secretariat Bonn)"],
+            ["B", "CBD – biological diversity (secretariat Montreal)"],
+            ["D", "UNCCD – desertification (secretariat Bonn)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "IPCC",
+          "text": "The **Intergovernmental Panel on Climate Change (IPCC)** was set up in **1988 by WMO and UNEP**; its secretariat is in **Geneva**. It does not do research itself but assesses the science in **Assessment Reports** (the Sixth, AR6, was completed in 2023). It shared the **Nobel Peace Prize 2007** with Al Gore."
+        }
+      ]
+    },
+    {
+      "id": "ca-unfccc-kyoto",
+      "title": "UNFCCC and the Kyoto Protocol",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "UNFCCC – UN Framework Convention on Climate Change",
+          "rows": [
+            ["Adopted", "May 1992; opened for signature at the **Rio Earth Summit, June 1992**"],
+            ["In force", "**21 March 1994**"],
+            ["Secretariat", "**Bonn, Germany**"],
+            ["Parties", "198 (near-universal)"],
+            ["Executive Secretary", "Simon Stiell (Grenada)"],
+            ["Supreme body", "**Conference of the Parties (COP)**, meets every year; first COP in **Berlin, 1995**"],
+            ["Key principle", "**Common But Differentiated Responsibilities and Respective Capabilities (CBDR-RC)** — strongly backed by India"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Kyoto Protocol",
+          "rows": [
+            ["Adopted", "**11 December 1997**, COP3, Kyoto, Japan"],
+            ["In force", "**16 February 2005**"],
+            ["Binding targets", "Only for developed (Annex I) countries — average 5% cut below 1990 levels in 2008–12"],
+            ["Commitment periods", "First: 2008–2012; second: 2013–2020 (**Doha Amendment**, 2012)"],
+            ["Six greenhouse gases", "CO₂, methane (CH₄), nitrous oxide (N₂O), HFCs, PFCs, sulphur hexafluoride (SF₆)"],
+            ["Market mechanisms", "Clean Development Mechanism (CDM), Joint Implementation (JI), International Emissions Trading"],
+            ["Gaps", "The **USA never ratified**; **Canada withdrew in 2011**"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Kyoto's six gases",
+          "phrase": "'Can My New Hat Prevent Sunburn?' — CO₂, Methane, Nitrous oxide, HFCs, PFCs, SF₆.",
+          "letters": [
+            ["C", "Carbon dioxide"],
+            ["M", "Methane"],
+            ["N", "Nitrous oxide"],
+            ["H", "Hydrofluorocarbons"],
+            ["P", "Perfluorocarbons"],
+            ["S", "Sulphur hexafluoride"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Adopted 1997, in force 2005",
+          "text": "Kyoto was **adopted in 1997** but came into force only on **16 February 2005**, after Russia's ratification pushed it over the threshold. In the same way the Paris Agreement was **adopted in 2015** and came into force on **4 November 2016**."
+        }
+      ]
+    },
+    {
+      "id": "ca-paris",
+      "title": "The Paris Agreement",
+      "icon": "🗼",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Paris Agreement** was adopted at **COP21 on 12 December 2015**. It was opened for signature on **22 April 2016 (Earth Day)** in New York and came into force on **4 November 2016**. Its goal is to hold the rise in global average temperature to **'well below 2°C'** above pre-industrial levels while **pursuing efforts to limit it to 1.5°C**. Unlike Kyoto, **every country** sets its own targets in **Nationally Determined Contributions (NDCs)**, updated **every five years**. Progress is reviewed through a **Global Stocktake every five years** — the first concluded at **COP28 (2023)**. **Article 6** sets up carbon markets; **Article 2.1(c)** aligns finance flows. **India ratified on 2 October 2016**, Gandhi Jayanti. The **USA withdrew** under President Trump in his first term (effective November 2020), rejoined in 2021 and withdrew again by an order of January 2025, effective a year later."
+        },
+        {
+          "type": "figure",
+          "kind": "cycle",
+          "title": "Paris ratchet mechanism",
+          "items": [
+            ["NDCs", "Each country sets its own targets"],
+            ["Transparency", "Report and review progress"],
+            ["Global Stocktake", "Every 5 years; first at COP28"],
+            ["Stronger NDCs", "New round more ambitious than the last"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Three Paris dates",
+          "text": "**Adopted 12 Dec 2015** (COP21) → **signed 22 Apr 2016** (Earth Day, New York) → **in force 4 Nov 2016**. India ratified on **2 Oct 2016**."
+        }
+      ]
+    },
+    {
+      "id": "ca-cop-summits",
+      "title": "COP summits and their hosts",
+      "icon": "🏙️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Important climate COPs",
+          "headers": ["COP", "Year", "Host city", "Remembered for"],
+          "rows": [
+            ["COP1", "1995", "Berlin, Germany", "First COP; Berlin Mandate"],
+            ["COP3", "1997", "Kyoto, Japan", "Kyoto Protocol"],
+            ["COP8", "2002", "New Delhi, India", "Delhi Ministerial Declaration — the only climate COP in India so far"],
+            ["COP13", "2007", "Bali, Indonesia", "Bali Action Plan"],
+            ["COP15", "2009", "Copenhagen, Denmark", "Copenhagen Accord; USD 100 billion a year pledge"],
+            ["COP16", "2010", "Cancún, Mexico", "Green Climate Fund created"],
+            ["COP21", "2015", "Paris, France", "Paris Agreement; International Solar Alliance launched"],
+            ["COP24", "2018", "Katowice, Poland", "Paris 'rulebook'"],
+            ["COP25", "2019", "Madrid, Spain (Chile presiding)", "Moved from Santiago due to unrest"],
+            ["COP26", "2021", "Glasgow, UK", "Glasgow Climate Pact; coal 'phase-down'; India's Panchamrit"],
+            ["COP27", "2022", "Sharm el-Sheikh, Egypt", "Loss and Damage Fund agreed"],
+            ["COP28", "2023", "Dubai, UAE", "First Global Stocktake; 'transition away from fossil fuels'; Loss and Damage Fund running"],
+            ["COP29", "2024", "Baku, Azerbaijan", "'Finance COP': new goal of USD 300 billion a year by 2035"],
+            ["COP30", "Nov 2025", "Belém, Brazil", "First COP in the Amazon; Tropical Forest Forever Facility"],
+            ["COP31", "9–22 Nov 2026", "Antalya, Türkiye", "Türkiye's Murat Kurum as President, Australia's Chris Bowen as 'President of Negotiations'; the 'Antalya Pact' cover text was not adopted"],
+            ["COP32", "2027", "Addis Ababa, Ethiopia", "Chosen as the African host for 2027"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "COP26 to COP32 hosts",
+          "phrase": "Go Slowly, Dear Bear, Be Alert, Africa: Glasgow, Sharm el-Sheikh, Dubai, Baku, Belém, Antalya, Addis Ababa.",
+          "letters": [
+            ["Go", "COP26 Glasgow (2021)"],
+            ["Slowly", "COP27 Sharm el-Sheikh (2022)"],
+            ["Dear", "COP28 Dubai (2023)"],
+            ["Bear", "COP29 Baku (2024)"],
+            ["Be", "COP30 Belém (2025)"],
+            ["Alert", "COP31 Antalya (2026)"],
+            ["Africa", "COP32 Addis Ababa (2027)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "COP31's unusual shared presidency",
+          "text": "Both **Türkiye and Australia** bid for COP31. Under a compromise reached at COP30, **Türkiye hosted the summit at Antalya** with **Murat Kurum as COP President**, while **Australia's Chris Bowen led the negotiations** and a pre-COP was held in the Pacific. COP31 ended on **22 November 2026** without consensus on the main 'Antalya Pact' text, though some decisions on adaptation, just transition and finance went through. India has offered to host **COP33 in 2028**."
+        }
+      ]
+    },
+    {
+      "id": "ca-ozone",
+      "title": "Ozone: Vienna, Montreal and Kigali",
+      "icon": "🛡️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Ozone treaties",
+          "rows": [
+            ["Vienna Convention", "**1985** — framework for protecting the ozone layer"],
+            ["Montreal Protocol", "Signed **16 September 1987** (now **World Ozone Day**), in force 1989; phases out ozone-depleting substances such as **CFCs and halons**"],
+            ["Universal ratification", "First UN treaties ratified by every country (2009) — called the most successful environmental treaty"],
+            ["Kigali Amendment", "Adopted **October 2016, Kigali, Rwanda**; phases down **HFCs** (ozone-safe but powerful greenhouse gases); in force 2019"],
+            ["India and Kigali", "India ratified in **2021**; India's group must **freeze HFC use in 2028** and cut it by **85% by 2047**"],
+            ["India Cooling Action Plan", "Launched **2019** — first such plan by any country"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Montreal Protocol vs Kunming-Montreal",
+          "text": "The **Montreal Protocol (1987)** is about the **ozone layer**. The **Kunming-Montreal Global Biodiversity Framework (2022)** is about **biodiversity** under the CBD. Both carry Montreal's name for different reasons: the first was signed there; the second was agreed at COP15 held there under China's presidency."
+        }
+      ]
+    },
+    {
+      "id": "ca-biodiversity",
+      "title": "Biodiversity: CBD, Ramsar, CITES, CMS",
+      "icon": "🦋",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Convention on Biological Diversity (CBD)",
+          "rows": [
+            ["Opened", "Rio Earth Summit, 1992; in force **29 December 1993**"],
+            ["Secretariat", "**Montreal, Canada**"],
+            ["Protocols", "**Cartagena Protocol** on biosafety (2000, in force 2003); **Nagoya Protocol** on access and benefit-sharing (2010, in force 2014)"],
+            ["Kunming-Montreal GBF", "Adopted at **COP15, December 2022**: **23 targets for 2030**, incl. **'30 by 30'** — protect 30% of land and sea by 2030"],
+            ["COP16", "**Cali, Colombia, 2024** — set up the 'Cali Fund' for benefits from digital sequence information"],
+            ["COP17", "**Yerevan, Armenia, October 2026** — adopted the **'Yerevan Pathway'** after the first global review of the GBF; COP18 goes to **Ecuador (2028)**"],
+            ["India", "Hosted **COP11 at Hyderabad (2012)**; Biological Diversity Act, 2002"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Other nature treaties",
+          "headers": ["Treaty", "Signed", "About", "India link"],
+          "rows": [
+            ["Ramsar Convention", "**2 Feb 1971, Ramsar, Iran** (World Wetlands Day)", "Wetlands of international importance; Montreux Record lists threatened sites", "Joined 1982; first sites Chilika and Keoladeo (1981); **103 sites as of October 2026**, the most in Asia"],
+            ["CITES", "**3 Mar 1973, Washington** (World Wildlife Day)", "Trade in endangered species; Appendices I, II, III", "Party since 1976; CoP20 held at Samarkand in 2025"],
+            ["Bonn Convention (CMS)", "1979, Bonn", "Migratory species of wild animals", "Hosted **CMS COP13, Gandhinagar, February 2020** (mascot 'Gibi', the Great Indian Bustard)"],
+            ["UNCCD", "1994", "Desertification and land degradation", "Hosted **COP14 at Greater Noida (2019)**"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Nature treaty years in order",
+          "phrase": "Water, Wild trade, Wings: Ramsar 71, CITES 73, CMS 79.",
+          "letters": [
+            ["Ramsar", "1971 – wetlands (water)"],
+            ["CITES", "1973 – wildlife trade"],
+            ["CMS", "1979 – migratory animals (wings)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "India's Ramsar count",
+          "text": "India reached **103 Ramsar sites in October 2026** with **Sukhna Wetland (Chandigarh)** and **Sauj Jheel (Uttar Pradesh)**. **Surha Tal (UP)** became the **100th** site in June 2026. **Tamil Nadu has the most sites (20)**, followed by Uttar Pradesh. The count changes often — check before the exam."
+        }
+      ]
+    },
+    {
+      "id": "ca-chemicals",
+      "title": "Chemicals and waste conventions",
+      "icon": "☣️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Chemical and waste treaties",
+          "headers": ["Convention", "Adopted", "In force", "Deals with"],
+          "rows": [
+            ["Basel", "1989", "1992", "Transboundary movement and disposal of hazardous wastes"],
+            ["Rotterdam", "1998", "2004", "Prior Informed Consent (PIC) for trade in hazardous chemicals and pesticides"],
+            ["Stockholm", "2001", "2004", "Persistent Organic Pollutants (POPs) such as DDT"],
+            ["Minamata", "2013", "2017", "Mercury; named after the Japanese town poisoned by mercury"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "BRS + M",
+          "phrase": "Bad Rubbish Stays Mercury-free: Basel (waste), Rotterdam (consent), Stockholm (POPs), Minamata (mercury).",
+          "letters": [
+            ["B", "Basel 1989 – hazardous waste"],
+            ["R", "Rotterdam 1998 – prior informed consent"],
+            ["S", "Stockholm 2001 – persistent organic pollutants"],
+            ["M", "Minamata 2013 – mercury"]
+          ],
+          "note": "Basel, Rotterdam and Stockholm share one secretariat in Geneva (the 'BRS' conventions)."
+        }
+      ]
+    },
+    {
+      "id": "ca-india-targets",
+      "title": "India's climate targets and initiatives",
+      "icon": "🇮🇳",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Panchamrit — five nectar elements (COP26, Glasgow, 2021)",
+          "rows": [
+            ["1", "**500 GW** of non-fossil electricity capacity by 2030"],
+            ["2", "**50% of energy requirements** from renewable energy by 2030"],
+            ["3", "Cut **1 billion tonnes** of projected carbon emissions by 2030"],
+            ["4", "Reduce the **carbon intensity** of the economy by **45%** by 2030 (from 2005 levels)"],
+            ["5", "**Net zero by 2070**"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Updated NDC (August 2022) and progress",
+          "items": [
+            "Reduce **emissions intensity of GDP by 45% by 2030** compared with 2005.",
+            "**50% of installed electric power capacity from non-fossil sources by 2030** — India crossed this mark in **2025**, five years early.",
+            "Create an additional **carbon sink of 2.5–3 billion tonnes of CO₂-equivalent** through forests and tree cover by 2030.",
+            "Promote **LiFE — Lifestyle for Environment** as a mass movement."
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "India-led initiatives",
+          "rows": [
+            ["Mission LiFE", "Idea announced by PM Modi at COP26; launched globally on **20 October 2022 at Kevadia (Ekta Nagar), Gujarat**, with UN SG Guterres"],
+            ["International Solar Alliance", "With France, COP21, 2015; HQ Gurugram"],
+            ["CDRI – Coalition for Disaster Resilient Infrastructure", "Launched at the UN Climate Action Summit, **September 2019**; secretariat New Delhi"],
+            ["LeadIT", "Leadership Group for Industry Transition, with **Sweden**, 2019"],
+            ["Global Biofuels Alliance", "Launched during India's G20 presidency, 2023"],
+            ["Green Credit Programme", "Notified in October 2023; PM Modi launched a global Green Credits Initiative at COP28, Dubai"],
+            ["National Action Plan on Climate Change", "2008, with **eight national missions** (Solar, Energy Efficiency, Sustainable Habitat, Water, Himalayan Ecosystem, Green India, Sustainable Agriculture, Strategic Knowledge)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "2030 vs 2070",
+          "text": "Almost all of India's targets fall in **2030**; the single exception is **net zero by 2070**. If an option says 'net zero by 2050', it is the target of the EU, UK and many others, not India's. China's target is **2060**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Stockholm Conference (1972) created UNEP; 5 June is World Environment Day.",
+    "Rio Earth Summit (1992) gave the UNFCCC, CBD and the push for UNCCD (1994).",
+    "UNFCCC: in force 21 March 1994, secretariat Bonn; first COP Berlin 1995.",
+    "Kyoto Protocol: adopted 1997, in force 16 Feb 2005; binding cuts only for developed countries.",
+    "Paris Agreement: adopted 12 Dec 2015, in force 4 Nov 2016; well below 2°C, aim 1.5°C; NDCs every 5 years.",
+    "India ratified the Paris Agreement on 2 October 2016.",
+    "COP27 Sharm el-Sheikh (Loss and Damage Fund), COP28 Dubai (first Global Stocktake), COP29 Baku (finance goal).",
+    "COP30 Belém, Brazil (2025); COP31 Antalya, Türkiye (Nov 2026) with Australia leading negotiations.",
+    "COP32 will be held in Addis Ababa, Ethiopia, in 2027.",
+    "The only climate COP held in India was COP8, New Delhi, 2002.",
+    "Montreal Protocol 1987 (ozone, 16 Sept = World Ozone Day); Kigali Amendment 2016 phases down HFCs.",
+    "Kunming-Montreal GBF (Dec 2022): 23 targets incl. 30 by 30; CBD COP17 at Yerevan (Oct 2026) adopted the Yerevan Pathway.",
+    "Ramsar 1971 (Iran); India has 103 Ramsar sites as of Oct 2026; Tamil Nadu has the most.",
+    "CITES 1973 Washington; CMS 1979 Bonn — India hosted CMS COP13 at Gandhinagar (2020).",
+    "Basel 1989 waste, Rotterdam 1998 PIC, Stockholm 2001 POPs, Minamata 2013 mercury.",
+    "Panchamrit: 500 GW non-fossil, 50% renewables, 1 bn t cut, 45% intensity cut by 2030, net zero 2070.",
+    "Mission LiFE launched at Kevadia, Gujarat, on 20 October 2022."
+  ],
+  "mindmap": {
+    "center": "Climate & environment accords",
+    "branches": [
+      { "label": "Climate treaties", "children": ["UNFCCC 1992, Bonn", "Kyoto 1997 / 2005", "Paris 2015 / 2016", "1.5°C, NDCs"] },
+      { "label": "Recent COPs", "children": ["COP28 Dubai", "COP29 Baku", "COP30 Belém", "COP31 Antalya 2026", "COP32 Addis Ababa"] },
+      { "label": "Ozone", "children": ["Vienna 1985", "Montreal 1987", "Kigali 2016: HFCs"] },
+      { "label": "Biodiversity", "children": ["CBD 1992, Montreal", "Kunming-Montreal GBF", "COP17 Yerevan 2026", "30 by 30"] },
+      { "label": "Nature treaties", "children": ["Ramsar 1971: 103 in India", "CITES 1973", "CMS 1979 Bonn"] },
+      { "label": "Chemicals", "children": ["Basel 1989", "Rotterdam 1998", "Stockholm 2001", "Minamata 2013"] },
+      { "label": "India", "children": ["Panchamrit", "Net zero 2070", "Mission LiFE 2022", "ISA, CDRI"] }
+    ]
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "id": "countries-capitals",
+  "sections": [
+    {
+      "id": "cc-neighbours",
+      "title": "India's neighbours",
+      "icon": "🏔️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Neighbourhood: capital, currency, parliament",
+          "headers": ["Country", "Capital", "Currency", "Parliament"],
+          "rows": [
+            ["Pakistan", "Islamabad", "Pakistani Rupee", "Majlis-e-Shoora (National Assembly + Senate)"],
+            ["China", "Beijing", "Renminbi (unit: Yuan)", "National People's Congress"],
+            ["Nepal", "Kathmandu", "Nepalese Rupee", "Federal Parliament (House of Representatives + National Assembly)"],
+            ["Bhutan", "Thimphu", "Ngultrum", "Parliament (National Council + National Assembly)"],
+            ["Bangladesh", "Dhaka", "Taka", "Jatiya Sangsad"],
+            ["Myanmar", "Naypyidaw", "Kyat", "Pyidaungsu Hluttaw"],
+            ["Sri Lanka", "Sri Jayawardenepura Kotte (legislative); Colombo (executive and commercial)", "Sri Lankan Rupee", "Parliament"],
+            ["Maldives", "Malé", "Maldivian Rufiyaa", "People's Majlis"],
+            ["Afghanistan", "Kabul", "Afghani", "No functioning parliament since the Taliban takeover in 2021"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Neighbourhood currencies",
+          "phrase": "'Ten Neat Kites Rise' — Taka (Bangladesh), Ngultrum (Bhutan), Kyat (Myanmar), Rufiyaa (Maldives).",
+          "letters": [
+            ["Ten", "Taka – Bangladesh"],
+            ["Neat", "Ngultrum – Bhutan (pegged to the Indian rupee)"],
+            ["Kites", "Kyat – Myanmar"],
+            ["Rise", "Rufiyaa – Maldives"]
+          ],
+          "note": "Pakistan, Nepal and Sri Lanka all use a 'Rupee'."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Sri Lanka's two capitals",
+          "text": "Sri Lanka's **legislative capital is Sri Jayawardenepura Kotte**, where the Parliament sits; **Colombo** is the executive and commercial capital and its largest city. If the question asks for the 'official capital', choose **Sri Jayawardenepura Kotte**."
+        }
+      ]
+    },
+    {
+      "id": "cc-gulf-west-asia",
+      "title": "Gulf and West Asia",
+      "icon": "🕌",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Gulf and West Asia",
+          "headers": ["Country", "Capital", "Currency", "Parliament / council"],
+          "rows": [
+            ["United Arab Emirates", "Abu Dhabi", "UAE Dirham", "Federal National Council"],
+            ["Saudi Arabia", "Riyadh", "Saudi Riyal", "Majlis al-Shura (Consultative Assembly)"],
+            ["Qatar", "Doha", "Qatari Riyal", "Majlis al-Shura"],
+            ["Oman", "Muscat", "Omani Rial", "Council of Oman (Majlis al-Dawla + Majlis al-Shura)"],
+            ["Kuwait", "Kuwait City", "Kuwaiti Dinar", "National Assembly (suspended by the Emir in May 2024)"],
+            ["Bahrain", "Manama", "Bahraini Dinar", "National Assembly"],
+            ["Iran", "Tehran", "Iranian Rial", "Majlis (Islamic Consultative Assembly)"],
+            ["Iraq", "Baghdad", "Iraqi Dinar", "Council of Representatives"],
+            ["Israel", "Jerusalem (most embassies are in Tel Aviv)", "New Israeli Shekel", "Knesset"],
+            ["Jordan", "Amman", "Jordanian Dinar", "Parliament (Senate + House of Representatives)"],
+            ["Türkiye", "Ankara", "Turkish Lira", "Grand National Assembly"],
+            ["Egypt", "Cairo (a New Administrative Capital is being built east of Cairo)", "Egyptian Pound", "House of Representatives + Senate"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "World's highest-valued currency unit",
+          "text": "The **Kuwaiti Dinar** is the world's highest-valued currency unit, followed by the **Bahraini Dinar** and the **Omani Rial**. Remember **'K-B-O'** — Kuwait, Bahrain, Oman."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Riyal, Rial or Dirham?",
+          "text": "**Riyal**: Saudi Arabia, Qatar (and Yemen). **Rial**: Oman, Iran. **Dirham**: UAE and Morocco. **Dinar**: Kuwait, Bahrain, Iraq, Jordan, Algeria, Tunisia, Libya, Serbia."
+        }
+      ]
+    },
+    {
+      "id": "cc-major-powers",
+      "title": "Major powers and Europe",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Major partners",
+          "headers": ["Country", "Capital", "Currency", "Parliament"],
+          "rows": [
+            ["United States", "Washington, D.C.", "US Dollar", "Congress (Senate + House of Representatives)"],
+            ["United Kingdom", "London", "Pound Sterling", "Parliament (House of Commons + House of Lords)"],
+            ["Russia", "Moscow", "Russian Ruble", "Federal Assembly (State Duma + Federation Council)"],
+            ["Japan", "Tokyo", "Yen", "National Diet"],
+            ["France", "Paris", "Euro", "Parliament (National Assembly + Senate)"],
+            ["Germany", "Berlin", "Euro", "Bundestag (+ Bundesrat of the states)"],
+            ["Italy", "Rome", "Euro", "Parliament (Chamber of Deputies + Senate)"],
+            ["Spain", "Madrid", "Euro", "Cortes Generales"],
+            ["Australia", "Canberra", "Australian Dollar", "Parliament"],
+            ["Canada", "Ottawa", "Canadian Dollar", "Parliament"],
+            ["New Zealand", "Wellington", "New Zealand Dollar", "Parliament"],
+            ["South Korea", "Seoul", "Won", "National Assembly"],
+            ["Ukraine", "Kyiv", "Hryvnia", "Verkhovna Rada"],
+            ["Poland", "Warsaw", "Złoty", "Sejm + Senate"],
+            ["Switzerland", "Bern (the 'federal city')", "Swiss Franc", "Federal Assembly"],
+            ["Netherlands", "Amsterdam (government sits in The Hague)", "Euro", "States General"],
+            ["Norway", "Oslo", "Norwegian Krone", "Storting"],
+            ["Sweden", "Stockholm", "Swedish Krona", "Riksdag"],
+            ["Denmark", "Copenhagen", "Danish Krone", "Folketing"],
+            ["Finland", "Helsinki", "Euro", "Eduskunta"],
+            ["Bulgaria", "Sofia", "Euro (from 1 Jan 2026, replacing the lev)", "National Assembly"],
+            ["Croatia", "Zagreb", "Euro (from 1 Jan 2023, replacing the kuna)", "Sabor"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Nordic parliaments",
+          "phrase": "'Some Ride Fast Ears' — Storting (Norway), Riksdag (Sweden), Folketing (Denmark), Eduskunta (Finland).",
+          "letters": [
+            ["S", "Storting – Norway"],
+            ["R", "Riksdag – Sweden"],
+            ["F", "Folketing – Denmark"],
+            ["E", "Eduskunta – Finland"]
+          ],
+          "note": "Iceland's Althing (930 CE) is often called the oldest surviving parliament."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Sydney, Toronto and Zurich are not capitals",
+          "text": "The capital of **Australia is Canberra** (not Sydney), of **Canada is Ottawa** (not Toronto), of **Switzerland is Bern** (not Zurich or Geneva), of **New Zealand is Wellington** (not Auckland), and of **Türkiye is Ankara** (not Istanbul)."
+        }
+      ]
+    },
+    {
+      "id": "cc-asean-central-asia",
+      "title": "ASEAN and Central Asia",
+      "icon": "🌏",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Southeast Asia",
+          "headers": ["Country", "Capital", "Currency", "Parliament"],
+          "rows": [
+            ["Indonesia", "Jakarta (Nusantara planned — see below)", "Rupiah", "People's Consultative Assembly (MPR = DPR + DPD)"],
+            ["Malaysia", "Kuala Lumpur (administrative centre Putrajaya)", "Ringgit", "Parliament (Dewan Rakyat + Dewan Negara)"],
+            ["Singapore", "Singapore", "Singapore Dollar", "Parliament"],
+            ["Thailand", "Bangkok", "Baht", "National Assembly"],
+            ["Vietnam", "Hanoi", "Dong", "National Assembly"],
+            ["Philippines", "Manila", "Philippine Peso", "Congress (Senate + House of Representatives)"],
+            ["Cambodia", "Phnom Penh", "Riel", "Parliament (National Assembly + Senate)"],
+            ["Laos", "Vientiane", "Kip", "National Assembly"],
+            ["Brunei", "Bandar Seri Begawan", "Brunei Dollar", "Legislative Council"],
+            ["Timor-Leste", "Dili", "US Dollar", "National Parliament"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Central Asia and Mongolia",
+          "headers": ["Country", "Capital", "Currency", "Parliament"],
+          "rows": [
+            ["Kazakhstan", "Astana", "Tenge", "Parliament (Mazhilis + Senate)"],
+            ["Uzbekistan", "Tashkent", "Uzbek Som", "Oliy Majlis"],
+            ["Kyrgyzstan", "Bishkek", "Kyrgyz Som", "Jogorku Kenesh"],
+            ["Tajikistan", "Dushanbe", "Somoni", "Majlisi Oli"],
+            ["Turkmenistan", "Ashgabat", "Manat", "Mejlis"],
+            ["Mongolia", "Ulaanbaatar", "Tögrög (Tugrik)", "State Great Khural"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "ASEAN currencies",
+          "phrase": "'Real Rich Bankers Don't Pay Real Kids' — Rupiah, Ringgit, Baht, Dong, Peso, Riel, Kip.",
+          "letters": [
+            ["Real", "Rupiah – Indonesia"],
+            ["Rich", "Ringgit – Malaysia"],
+            ["Bankers", "Baht – Thailand"],
+            ["Don't", "Dong – Vietnam"],
+            ["Pay", "Peso – Philippines"],
+            ["Real", "Riel – Cambodia"],
+            ["Kids", "Kip – Laos"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Som appears twice",
+          "text": "Both **Uzbekistan** and **Kyrgyzstan** use the **Som**. **Tajikistan** uses the **Somoni** — a different currency named after the Samanid ruler Ismoil Somoni."
+        }
+      ]
+    },
+    {
+      "id": "cc-africa-latam",
+      "title": "Africa and Latin America",
+      "icon": "🌍",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "African partners",
+          "headers": ["Country", "Capital", "Currency", "Parliament"],
+          "rows": [
+            ["South Africa", "Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial)", "Rand", "Parliament (National Assembly + NCOP)"],
+            ["Nigeria", "Abuja", "Naira", "National Assembly"],
+            ["Kenya", "Nairobi", "Kenyan Shilling", "Parliament"],
+            ["Ethiopia", "Addis Ababa", "Birr", "Federal Parliamentary Assembly"],
+            ["Tanzania", "Dodoma (official); Dar es Salaam (commercial)", "Tanzanian Shilling", "Bunge"],
+            ["Ghana", "Accra", "Cedi", "Parliament"],
+            ["Mauritius", "Port Louis", "Mauritian Rupee", "National Assembly"],
+            ["Namibia", "Windhoek", "Namibian Dollar", "Parliament"],
+            ["Botswana", "Gaborone", "Pula", "National Assembly"],
+            ["Morocco", "Rabat", "Moroccan Dirham", "Parliament"],
+            ["Côte d'Ivoire", "Yamoussoukro (official); Abidjan (economic)", "West African CFA Franc", "Parliament"],
+            ["Seychelles", "Victoria", "Seychellois Rupee", "National Assembly"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Latin America and the Caribbean",
+          "headers": ["Country", "Capital", "Currency", "Parliament"],
+          "rows": [
+            ["Brazil", "Brasília", "Real", "National Congress"],
+            ["Argentina", "Buenos Aires", "Argentine Peso", "National Congress"],
+            ["Chile", "Santiago", "Chilean Peso", "National Congress"],
+            ["Peru", "Lima", "Sol", "Congress"],
+            ["Mexico", "Mexico City", "Mexican Peso", "Congress of the Union"],
+            ["Bolivia", "Sucre (constitutional); La Paz (seat of government)", "Boliviano", "Plurinational Legislative Assembly"],
+            ["Guyana", "Georgetown", "Guyanese Dollar", "National Assembly"],
+            ["Trinidad and Tobago", "Port of Spain", "Trinidad and Tobago Dollar", "Parliament"],
+            ["Cuba", "Havana", "Cuban Peso", "National Assembly of People's Power"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Three capitals of South Africa",
+          "text": "**Pretoria** – executive (President's office), **Cape Town** – legislative (Parliament), **Bloemfontein** – judicial (Supreme Court of Appeal). Memory hook: **'P-C-B: President, Chamber, Bench'**."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Rupee outside South Asia",
+          "text": "Besides India, Pakistan, Nepal and Sri Lanka, the **Mauritian Rupee** and **Seychellois Rupee** are also called rupees. **Indonesia's Rupiah** and **Maldives' Rufiyaa** share the same root word."
+        }
+      ]
+    },
+    {
+      "id": "cc-capital-changes",
+      "title": "Capital changes and tricky capitals",
+      "icon": "🔄",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Countries that moved their capital",
+          "headers": ["Country", "Old capital", "New capital", "When"],
+          "rows": [
+            ["Türkiye", "Istanbul", "Ankara", "1923"],
+            ["Australia", "Melbourne (temporary seat)", "Canberra", "Parliament moved 1927"],
+            ["Brazil", "Rio de Janeiro", "Brasília", "1960"],
+            ["Pakistan", "Karachi", "Islamabad", "1960s (Rawalpindi as interim)"],
+            ["Côte d'Ivoire", "Abidjan", "Yamoussoukro", "1983 (officially)"],
+            ["Germany", "Bonn", "Berlin", "Reunification 1990; government moved by 1999"],
+            ["Nigeria", "Lagos", "Abuja", "1991"],
+            ["Tanzania", "Dar es Salaam", "Dodoma", "Declared 1974–96; government moved from 2019"],
+            ["Kazakhstan", "Almaty", "Astana", "1997 (named Nur-Sultan 2019–22, back to Astana in September 2022)"],
+            ["Myanmar", "Yangon (Rangoon)", "Naypyidaw", "2005–06"],
+            ["Indonesia", "Jakarta", "Nusantara (planned, East Kalimantan)", "Law passed 2022; transfer still awaits a presidential decree"],
+            ["Egypt", "Cairo", "New Administrative Capital (under construction)", "Ministries moving since 2023"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**Indonesia's capital move is the classic trick question.** Parliament passed a law in **2022** to move the capital from **Jakarta** to **Nusantara (IKN)** in **East Kalimantan on Borneo**, because Jakarta is sinking and overcrowded. But the move takes effect only when the **President signs a decree**, and that has not happened. In **May 2026 Indonesia's Constitutional Court confirmed that Jakarta remains the capital** until such a decree is issued, and the government now describes Nusantara as a future **'political capital' by 2028**. So, **as of December 2026, Indonesia's capital is still Jakarta**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Planned capitals",
+          "phrase": "'B-A-N-C' were drawn on paper: Brasília, Abuja, Naypyidaw, Canberra — all purpose-built capitals.",
+          "letters": [
+            ["B", "Brasília (1960) – designed by Lúcio Costa and Oscar Niemeyer"],
+            ["A", "Abuja (1991) – replaced Lagos"],
+            ["N", "Naypyidaw (2005–06) – replaced Yangon"],
+            ["C", "Canberra – chosen as a compromise between Sydney and Melbourne"]
+          ],
+          "note": "Chandigarh, designed by Le Corbusier, is India's best-known planned city."
+        },
+        {
+          "type": "bullets",
+          "title": "Other tricky ones",
+          "items": [
+            "**Bolivia**: Sucre is the constitutional capital; La Paz is the seat of government.",
+            "**Netherlands**: Amsterdam is the capital; the government, parliament and ICJ are in The Hague.",
+            "**Eswatini** (formerly Swaziland, renamed 2018): Mbabane (administrative), Lobamba (legislative and royal).",
+            "**Malaysia**: Kuala Lumpur is the capital; Putrajaya is the administrative centre.",
+            "**Kazakhstan**: Astana again since 2022 — the name 'Nur-Sultan' is outdated.",
+            "**Türkiye** is the official English name since 2022; **Czechia** is the short name of the Czech Republic."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc-currency-families",
+      "title": "Currency families and shared currencies",
+      "icon": "💱",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Group currencies by name",
+          "rows": [
+            ["Rupee", "India, Pakistan, Nepal, Sri Lanka, Mauritius, Seychelles"],
+            ["Dinar", "Kuwait, Bahrain, Iraq, Jordan, Algeria, Tunisia, Libya, Serbia"],
+            ["Peso", "Mexico, Argentina, Chile, Colombia, Cuba, Philippines, Uruguay"],
+            ["Dollar", "USA, Canada, Australia, New Zealand, Singapore, Brunei, Guyana, Namibia, Trinidad and Tobago"],
+            ["Krone / Krona", "Norway and Denmark (krone), Sweden (krona); Iceland (króna)"],
+            ["Euro", "21 EU countries after Bulgaria joined on 1 January 2026; also used outside the EU in Montenegro and Kosovo"],
+            ["CFA Franc", "14 African countries in two zones (West African and Central African)"],
+            ["US Dollar as national currency", "Ecuador, El Salvador, Panama (alongside the balboa coins), Timor-Leste"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "How to handle 'currency of' questions",
+          "text": "First recall the region, then the family: Gulf → riyal/dinar/dirham; South Asia → rupee/taka; Southeast Asia → the 'Real Rich Bankers' mnemonic; Latin America → peso, except **Brazil (Real)**, **Peru (Sol)** and **Bolivia (Boliviano)**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Sri Lanka: legislative capital Sri Jayawardenepura Kotte; Colombo is the commercial capital.",
+    "Myanmar's capital is Naypyidaw (since 2005–06); its currency is the Kyat.",
+    "Bhutan: Thimphu, Ngultrum; Bangladesh: Dhaka, Taka, Jatiya Sangsad; Maldives: Malé, Rufiyaa, People's Majlis.",
+    "Kuwaiti Dinar is the highest-valued currency unit, followed by the Bahraini Dinar and Omani Rial.",
+    "Israel's parliament is the Knesset; Iran's is the Majlis; Russia's lower house is the State Duma.",
+    "Japan: National Diet; Ukraine: Verkhovna Rada; Poland: Sejm; Norway: Storting; Sweden: Riksdag.",
+    "Bulgaria adopted the euro on 1 January 2026, making the eurozone 21 countries.",
+    "Kazakhstan's capital is Astana (renamed back from Nur-Sultan in 2022); currency Tenge.",
+    "Kyrgyzstan: Bishkek, Som; Uzbekistan: Tashkent, Som; Tajikistan: Dushanbe, Somoni.",
+    "South Africa has three capitals: Pretoria, Cape Town, Bloemfontein; currency Rand.",
+    "Nigeria moved its capital from Lagos to Abuja in 1991; Brazil from Rio to Brasília in 1960.",
+    "Indonesia's capital is still Jakarta as of Dec 2026; Nusantara awaits a presidential decree.",
+    "Tanzania's official capital is Dodoma; Côte d'Ivoire's is Yamoussoukro.",
+    "Bolivia: Sucre (constitutional) and La Paz (seat of government).",
+    "Canberra, Ottawa, Bern, Wellington and Ankara are capitals — not Sydney, Toronto, Zurich, Auckland, Istanbul.",
+    "Timor-Leste (capital Dili) uses the US Dollar."
+  ],
+  "mindmap": {
+    "center": "Countries & capitals",
+    "branches": [
+      { "label": "Neighbours", "children": ["Sri Lanka: Kotte + Colombo", "Myanmar: Naypyidaw", "Bhutan: Ngultrum", "Bangladesh: Jatiya Sangsad"] },
+      { "label": "Gulf", "children": ["UAE: Abu Dhabi, Dirham", "Kuwaiti Dinar highest", "Israel: Knesset", "Iran: Majlis"] },
+      { "label": "Major powers", "children": ["Japan: Diet", "Russia: State Duma", "Canberra, Ottawa, Bern", "Bulgaria euro 2026"] },
+      { "label": "ASEAN / Central Asia", "children": ["Real Rich Bankers mnemonic", "Astana again since 2022", "Som: Uzbek and Kyrgyz"] },
+      { "label": "Africa / LatAm", "children": ["SA: 3 capitals", "Abuja replaced Lagos", "Bolivia: Sucre + La Paz", "Brazil: Real"] },
+      { "label": "Capital changes", "children": ["Jakarta still capital", "Nusantara awaits decree", "Brasília 1960", "Naypyidaw 2005–06"] }
+    ]
+  }
+}

@@ -299,8 +299,8 @@
           "rows": [
             ["What it is", "Negotiable instrument issued in demat form or as a usance promissory note against funds deposited with a bank or eligible financial institution for a fixed period.", "Unsecured money market instrument issued as a promissory note."],
             ["Introduced", "CD was organised in 1989.", "CP was introduced in India in 1990 so highly rated corporates could diversify short-term borrowing."],
-            ["Who can issue", "Scheduled commercial banks (excluding RRBs and Local Area Banks) and select all-India FIs permitted by the RBI.", "Corporates, primary dealers (PDs) and all-India financial institutions (FIs)."],
-            ["Minimum amount", "₹1 lakh, and multiples of ₹1 lakh.", "₹5 lakh, or multiples of it."],
+            ["Who can issue", "Scheduled commercial banks, including Regional Rural Banks and Small Finance Banks (RBI CD Directions, 2021), and all-India FIs permitted by the RBI.", "Corporates, primary dealers (PDs) and all-India financial institutions (FIs)."],
+            ["Minimum amount", "₹5 lakh, and multiples of ₹5 lakh (raised from ₹1 lakh by the RBI CD Directions, 2021).", "₹5 lakh, or multiples of it."],
             ["Maturity", "Banks: 7 days to 1 year. FIs: 1 year to 3 years.", "7 days to 1 year, and not beyond the validity of the issuer's credit rating."],
             ["Who can invest", "Individuals, corporations, companies, trusts, funds, associations. NRIs only on non-repatriable basis; such CDs cannot be endorsed to another NRI in the secondary market.", "Individuals, banking companies, other corporate bodies, unincorporated bodies, NRIs and FIIs (FII investment within SEBI limits)."]
           ]
@@ -327,11 +327,11 @@
         },
         {
           "type": "mnemonic",
-          "title": "CP 5, CD 1",
-          "phrase": "Corporates need a bigger Cheque: CP = ₹5 lakh, CD = ₹1 lakh.",
+          "title": "CP 5, CD 5",
+          "phrase": "Five and five: CP = ₹5 lakh, CD = ₹5 lakh (CD was ₹1 lakh before the 2021 Directions).",
           "letters": [
             ["CP", "Corporate Paper: minimum ₹5 lakh, 7 days to 1 year"],
-            ["CD", "Certificate of Deposit: minimum ₹1 lakh"],
+            ["CD", "Certificate of Deposit: minimum ₹5 lakh"],
             ["Bank CD", "7 days to 1 year"],
             ["FI CD", "1 to 3 years"]
           ],
@@ -341,7 +341,7 @@
           "type": "callout",
           "kind": "trap",
           "title": "Unsecured vs negotiable",
-          "text": "CP is **unsecured** (no collateral; it relies on the issuer's rating). CD is a **negotiable** deposit certificate. Also note the issuers: CP by corporates/PDs/FIs, CD by banks (not RRBs or LABs) and permitted FIs."
+          "text": "CP is **unsecured** (no collateral; it relies on the issuer's rating). CD is a **negotiable** deposit certificate. Also note the issuers: CP by corporates/PDs/FIs, CD by scheduled commercial banks (RRBs and Small Finance Banks included since 2021) and permitted FIs."
         }
       ]
     },
@@ -480,7 +480,7 @@
     "Six money market instruments: T-bills, CP, CD, banker's acceptance, repo and call money.",
     "T-bills: issued only by the Government of India at a discount, redeemed at par, minimum ₹25,000 in multiples of ₹25,000.",
     "CP: unsecured, introduced 1990, minimum ₹5 lakh, 7 days to 1 year, minimum rating A-2, tangible net worth at least ₹4 crore.",
-    "CD: negotiable, minimum ₹1 lakh; banks issue for 7 days to 1 year, FIs for 1 to 3 years.",
+    "CD: negotiable, minimum ₹5 lakh (since 2021); banks issue for 7 days to 1 year, FIs for 1 to 3 years.",
     "Call money is overnight, notice money is 2 to 14 days and term money is 15 days to 1 year.",
     "CBLO, run by CCIL, was discontinued in November 2018.",
     "Organised chit funds are regulated under the Chit Funds Act, 1982; CISs fall under SEBI."
@@ -510,7 +510,7 @@
       },
       {
         "label": "CP and CD",
-        "children": ["CP: ₹5 lakh, 1990", "CD: ₹1 lakh, 1989", "CP rating A-2", "FI CDs 1 to 3 years"]
+        "children": ["CP: ₹5 lakh, 1990", "CD: ₹5 lakh, 1989", "CP rating A-2", "FI CDs 1 to 3 years"]
       },
       {
         "label": "Other instruments",

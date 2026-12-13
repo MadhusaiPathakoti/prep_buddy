@@ -491,7 +491,7 @@
    "₹10 lakh only"
   ],
   "answer": 1,
-  "explain": "The minimum CP denomination is ₹5 lakh; for CDs it is ₹1 lakh.",
+  "explain": "The minimum CP denomination is ₹5 lakh; since the RBI CD Directions, 2021 the CD minimum is also ₹5 lakh.",
   "section": "cp-and-cd"
  },
  {
@@ -503,8 +503,8 @@
    "₹1 lakh",
    "₹50,000"
   ],
-  "answer": 2,
-  "explain": "A CD must be at least ₹1 lakh and in multiples of ₹1 lakh thereafter.",
+  "answer": 0,
+  "explain": "Under the RBI CD Directions, 2021 a CD must be at least ₹5 lakh and in multiples of ₹5 lakh. The older ₹1 lakh limit is a trap.",
   "section": "cp-and-cd"
  },
  {
@@ -574,15 +574,15 @@
  },
  {
   "id": "types-of-money-45",
-  "q": "Which of the following cannot issue certificates of deposit?",
+  "q": "Under the RBI CD Directions, 2021, which of the following can issue certificates of deposit?",
   "options": [
    "Regional Rural Banks",
-   "Scheduled commercial banks",
-   "Select all-India financial institutions permitted by RBI",
-   "Public sector banks"
+   "Mutual funds",
+   "Primary agricultural credit societies",
+   "Non-banking financial companies"
   ],
   "answer": 0,
-  "explain": "CDs may be issued by scheduled commercial banks (excluding RRBs and Local Area Banks) and permitted FIs.",
+  "explain": "Scheduled commercial banks, including RRBs and Small Finance Banks, and permitted all-India FIs can issue CDs. Mutual funds, PACS and NBFCs cannot.",
   "section": "cp-and-cd"
  },
  {

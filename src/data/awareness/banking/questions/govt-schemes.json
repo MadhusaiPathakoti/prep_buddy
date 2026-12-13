@@ -184,7 +184,7 @@
  },
  {
   "id": "govt-schemes-15",
-  "q": "What was the annual premium of PMSBY at launch (as given in the study material)?",
+  "q": "What was the annual premium of PMSBY at its launch in 2015?",
   "options": [
    "Rs 330",
    "Rs 18",
@@ -192,7 +192,7 @@
    "Rs 365"
   ],
   "answer": 2,
-  "explain": "PMSBY premium is Rs 12 a year; Rs 330 was the PMJJBY premium in the same material.",
+  "explain": "PMSBY started at Rs 12 a year; from 1 June 2022 it is Rs 20. Rs 330 was the PMJJBY launch premium.",
   "section": "jan-suraksha-trio"
  },
  {
@@ -210,15 +210,15 @@
  },
  {
   "id": "govt-schemes-17",
-  "q": "What is the annual premium of the Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) as given in the study material?",
+  "q": "What is the current annual premium of the Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)?",
   "options": [
+   "Rs 436",
+   "Rs 20",
    "Rs 330",
-   "Rs 12",
-   "Rs 240",
    "Rs 561"
   ],
   "answer": 0,
-  "explain": "PMJJBY gives Rs 2 lakh life cover for an annual premium of Rs 330 (as per the source; premiums were revised later).",
+  "explain": "PMJJBY gives Rs 2 lakh life cover. Its premium was raised from Rs 330 to Rs 436 a year from 1 June 2022.",
   "section": "jan-suraksha-trio"
  },
  {

@@ -1,0 +1,258 @@
+{
+  "id": "regulators",
+  "sections": [
+    {
+      "id": "rg-basics",
+      "title": "Kinds of Public Bodies",
+      "icon": "🧭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Public bodies in India fall into three groups. **Constitutional bodies** are created by the Constitution itself (for example the **Election Commission**, **CAG**, **UPSC**, **Finance Commission** and **GST Council**). **Statutory bodies** are created by an **Act of Parliament**; almost every sector regulator, such as **SEBI**, **IRDAI**, **PFRDA**, **TRAI** and **CCI**, is statutory. **Non-statutory (executive) bodies** are set up by a Cabinet or executive resolution, such as **NITI Aayog** (1 January 2015). Regulators make rules, license players, inspect them and protect consumers in their sector; their decisions usually go to an **appellate tribunal** (such as SAT, TDSAT or NCLAT)."
+        },
+        {
+          "type": "table",
+          "title": "Examples of each kind",
+          "headers": ["Constitutional", "Statutory", "Non-statutory / executive"],
+          "rows": [
+            ["Election Commission (Art 324)", "SEBI (SEBI Act, 1992)", "NITI Aayog (2015)"],
+            ["CAG (Art 148)", "NHRC (Protection of Human Rights Act, 1993)", "CBI (powers from the DSPE Act, 1946, but set up by a 1963 resolution)"],
+            ["Finance Commission (Art 280)", "CVC (CVC Act, 2003)", "National Development Council"],
+            ["UPSC (Art 315)", "Lokpal (Lokpal and Lokayuktas Act, 2013)", "NPPA (1997 resolution)"],
+            ["GST Council (Art 279A)", "CCI (Competition Act, 2002)", "Planning Commission (1950–2014)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "**SEBI** began in **1988 as a non-statutory body** and became statutory only on **30 January 1992**. **PFRDA** was set up by a Government resolution in **2003** and became statutory under the **PFRDA Act, 2013**. Exams like to ask both dates."
+        }
+      ]
+    },
+    {
+      "id": "rg-financial",
+      "title": "Financial Sector Regulators",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Money, markets, insurance and pensions",
+          "headers": ["Body", "Set up", "Governing Act", "Headquarters", "Head (as of Dec 2026)"],
+          "rows": [
+            ["RBI", "1 April 1935; nationalised 1949", "RBI Act, 1934", "Mumbai", "Governor **Sanjay Malhotra** (26th, since Dec 2024)"],
+            ["SEBI", "12 April 1988; statutory 30 Jan 1992", "SEBI Act, 1992", "Mumbai", "Chairman **Tuhin Kanta Pandey** (11th, since 1 March 2025)"],
+            ["IRDAI", "1999 (functioning from April 2000)", "IRDA Act, 1999", "**Hyderabad**", "Chairman **Ajay Seth** (appointed July 2025, 3-year term)"],
+            ["PFRDA", "2003 by resolution; statutory 2014", "PFRDA Act, 2013", "New Delhi", "Chairperson **S. Ramann** (since June 2025)"],
+            ["IFSCA", "27 April 2020", "IFSCA Act, 2019", "**GIFT City, Gandhinagar**", "Chairperson **K. Rajaraman** (term extended to October 2028)"],
+            ["NHB", "9 July 1988", "NHB Act, 1987", "New Delhi", "Wholly owned by the Government of India"],
+            ["IBBI", "1 October 2016", "Insolvency and Bankruptcy Code, 2016", "New Delhi", "Chairperson **Rahul Madan** (since 25 Nov 2026)"],
+            ["NFRA", "1 October 2018", "Companies Act, 2013 (Section 132)", "New Delhi", "Chairperson **Nitin Gupta** (since July 2025)"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "What each one regulates",
+          "items": [
+            "**SEBI**: stock exchanges, brokers, mutual funds and commodity derivatives (the Forward Markets Commission merged into SEBI on **28 September 2015**). Appeals go to the **Securities Appellate Tribunal (SAT)**.",
+            "**IRDAI**: life, general and health insurers and intermediaries.",
+            "**PFRDA**: the **National Pension System (NPS)** and **Atal Pension Yojana**.",
+            "**IFSCA**: a single unified regulator for banking, capital markets, insurance and pensions inside **International Financial Services Centres**; India's first IFSC is GIFT City.",
+            "**NHB**: refinances and supervises housing finance (regulation of housing finance companies moved to the RBI in 2019); now **wholly owned by the Government** after the RBI's stake was transferred in 2019.",
+            "**IBBI**: insolvency professionals, insolvency agencies and information utilities under the IBC (Ministry of Corporate Affairs).",
+            "**NFRA**: audit quality and accounting standards for listed and large companies (Ministry of Corporate Affairs)."
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Headquarters that are not Mumbai or Delhi",
+          "phrase": "Insurance in Hyderabad, IFSC gets a GIFT, SIDBI sits in Lucknow",
+          "letters": [
+            ["IRDAI", "Hyderabad"],
+            ["IFSCA", "GIFT City, Gandhinagar"],
+            ["SIDBI", "Lucknow"]
+          ],
+          "note": "SEBI, RBI, NABARD and EXIM Bank are in Mumbai; PFRDA, NHB, IBBI, NFRA, CCI and TRAI are in New Delhi."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "**IRDAI is headquartered in Hyderabad**, not Mumbai. **PFRDA** is in **New Delhi**. **NHB** is in **New Delhi** although it was once an RBI subsidiary."
+        }
+      ]
+    },
+    {
+      "id": "rg-market",
+      "title": "Competition, Telecom, Energy and Aviation",
+      "icon": "📡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Economic and infrastructure regulators",
+          "headers": ["Body", "Set up", "Governing Act", "Headquarters", "Ministry / note"],
+          "rows": [
+            ["Competition Commission of India (CCI)", "14 October 2003 (fully working from 2009)", "Competition Act, 2002", "New Delhi", "Corporate Affairs; chairperson **Ravneet Kaur** (as of late 2026); replaced the MRTP Commission"],
+            ["TRAI", "20 February 1997", "TRAI Act, 1997", "New Delhi", "Communications; chairman **Anil Kumar Lahoti** (as of late 2026); disputes go to **TDSAT**"],
+            ["CERC", "1998", "ERC Act, 1998; now Electricity Act, 2003", "New Delhi", "Power; fixes inter-State power tariffs"],
+            ["PNGRB", "2007", "PNGRB Act, 2006", "New Delhi", "Petroleum; downstream oil and gas, city gas"],
+            ["AERA", "2009", "AERA Act, 2008", "New Delhi", "Civil Aviation; airport tariffs"],
+            ["DGCA", "Attached office of the Ministry of Civil Aviation", "Bharatiya Vayuyan Adhiniyam, 2024 (replaced the Aircraft Act, 1934)", "New Delhi", "Safety regulation of civil aviation"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "CCI facts",
+          "rows": [
+            ["Composition", "A Chairperson and not less than 2 and not more than 6 Members"],
+            ["Appeals", "To the **NCLAT** (the Competition Appellate Tribunal was merged into it in 2017)"],
+            ["Three pillars", "Anti-competitive agreements, abuse of dominance, and combinations (mergers)"],
+            ["2023 change", "Competition (Amendment) Act, 2023 added a **deal-value threshold** for merger notification"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "The **MRTP Act, 1969** was replaced by the **Competition Act, 2002** on the advice of the **S. V. S. Raghavan Committee**. CCI follows the idea that competition, not size, is what is regulated."
+        }
+      ]
+    },
+    {
+      "id": "rg-consumer-health",
+      "title": "Food, Drugs, Standards and Consumers",
+      "icon": "🧪",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Consumer-facing regulators",
+          "headers": ["Body", "Set up", "Governing Act", "Headquarters", "Ministry"],
+          "rows": [
+            ["FSSAI", "2008", "Food Safety and Standards Act, 2006", "New Delhi", "Health and Family Welfare"],
+            ["BIS", "1 April 1987 (ISI from 1947)", "BIS Act, 1986; now BIS Act, 2016", "New Delhi", "Consumer Affairs, Food and Public Distribution"],
+            ["CDSCO", "National drug regulator, headed by the **DCGI**", "Drugs and Cosmetics Act, 1940", "New Delhi", "Health and Family Welfare"],
+            ["NPPA", "29 August 1997 (executive resolution)", "Prices drugs under the Drugs (Prices Control) Order", "New Delhi", "Chemicals and Fertilizers"],
+            ["CCPA", "24 July 2020", "Consumer Protection Act, 2019", "New Delhi", "Consumer Affairs"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "**FSSAI** issues the 14-digit food licence number and runs campaigns like **Eat Right India**.",
+            "**BIS** is India's **national standards body**; it gives the **ISI mark** and **hallmarks gold** (HUID).",
+            "**CDSCO** approves new drugs and clinical trials; its head is the **Drugs Controller General of India (DCGI)**.",
+            "**CCPA** acts against misleading advertisements and unfair trade practices."
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Which Act made which body",
+          "phrase": "Food '06, Standards '16, Drugs '40, Consumers '19",
+          "letters": [
+            ["FSSAI", "Food Safety and Standards Act, 2006"],
+            ["BIS", "BIS Act, 2016 (first Act 1986)"],
+            ["CDSCO", "Drugs and Cosmetics Act, 1940"],
+            ["CCPA", "Consumer Protection Act, 2019"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "**FSSAI** comes under the **Health Ministry**, not the Food Processing or Consumer Affairs Ministry. **BIS** comes under **Consumer Affairs**. **NPPA** (drug prices) is under the **Department of Pharmaceuticals**, while CDSCO (drug approval) is under Health."
+        }
+      ]
+    },
+    {
+      "id": "rg-dfis",
+      "title": "Development Finance Institutions",
+      "icon": "🏗️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Development finance institutions are not regulators but are often asked alongside them because they are **statutory bodies** with set-up years and headquarters that exams love. **NABARD**, **SIDBI**, **EXIM Bank** and **NHB** are regulated by the RBI as All India Financial Institutions. **NaBFID** (National Bank for Financing Infrastructure and Development) was created by an Act of 2021."
+        },
+        {
+          "type": "table",
+          "title": "Key AIFIs",
+          "headers": ["Institution", "Set up", "Headquarters", "Purpose"],
+          "rows": [
+            ["NABARD", "12 July 1982", "Mumbai", "Agriculture and rural development"],
+            ["EXIM Bank", "1 January 1982", "Mumbai", "Export and import finance"],
+            ["NHB", "9 July 1988", "New Delhi", "Housing finance"],
+            ["SIDBI", "2 April 1990", "Lucknow", "Micro, small and medium enterprises"],
+            ["NaBFID", "2021", "Mumbai", "Long-term infrastructure finance"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "text": "Order of birth: **EXIM (Jan 1982) → NABARD (Jul 1982) → NHB (1988) → SIDBI (1990) → NaBFID (2021)**."
+        }
+      ]
+    },
+    {
+      "id": "rg-timeline",
+      "title": "Timeline and Statutory Status",
+      "icon": "⏳",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "When the regulators arrived",
+          "items": [
+            ["1935", "RBI begins operations"],
+            ["1988", "SEBI set up (non-statutory); NHB set up"],
+            ["1992", "SEBI becomes statutory (30 January)"],
+            ["1997", "TRAI set up (20 February)"],
+            ["1998", "CERC set up"],
+            ["1999", "IRDA Act passed; IRDAI functional from 2000"],
+            ["2003", "PFRDA set up by resolution; CCI established (14 October)"],
+            ["2008", "FSSAI set up"],
+            ["2014", "PFRDA becomes statutory (PFRDA Act, 2013)"],
+            ["2015", "Forward Markets Commission merged into SEBI"],
+            ["2016", "IBBI set up (1 October)"],
+            ["2018", "NFRA set up (1 October)"],
+            ["2020", "IFSCA set up (27 April); CCPA set up (24 July)"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Statutory or not?",
+          "rows": [
+            ["Statutory", "SEBI, IRDAI, PFRDA, IFSCA, CCI, TRAI, CERC, FSSAI, BIS, NHB, IBBI, NFRA, PNGRB, AERA, CCPA, NHRC, CVC, Lokpal"],
+            ["Constitutional", "Election Commission, CAG, UPSC, Finance Commission, GST Council, NCSC, NCST, NCBC"],
+            ["Executive (non-statutory)", "NITI Aayog, NPPA, CBI (set up by resolution in 1963)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "text": "**IFSCA** is India's first **unified regulator**: inside an IFSC it does the work that the RBI, SEBI, IRDAI and PFRDA do in the rest of the country."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "SEBI: set up 12 April 1988; statutory under the SEBI Act on **30 January 1992**; HQ Mumbai.",
+    "IRDAI: IRDA Act 1999; HQ **Hyderabad**; chairman **Ajay Seth** (since 2025).",
+    "PFRDA: set up 2003; statutory under the PFRDA Act 2013; regulates NPS and APY; HQ New Delhi.",
+    "IFSCA: IFSCA Act 2019; set up 27 April 2020; HQ **GIFT City, Gandhinagar**; chair K. Rajaraman till Oct 2028.",
+    "SEBI chairman **Tuhin Kanta Pandey** (since 1 March 2025); RBI Governor **Sanjay Malhotra** (since Dec 2024).",
+    "CCI: Competition Act 2002; set up 14 Oct 2003; replaced MRTP Commission; appeals go to NCLAT.",
+    "TRAI: 20 Feb 1997 under the TRAI Act; disputes to TDSAT.",
+    "CERC: 1998; now under the Electricity Act 2003.",
+    "FSSAI: FSS Act 2006, Ministry of Health; BIS: BIS Act 2016, Ministry of Consumer Affairs.",
+    "CDSCO is headed by the DCGI and works under the Drugs and Cosmetics Act, 1940.",
+    "IBBI (1 Oct 2016, IBC) chair **Rahul Madan** from 25 Nov 2026; NFRA (1 Oct 2018) chair **Nitin Gupta**.",
+    "NHB: 9 July 1988 under the NHB Act 1987; wholly Government-owned since 2019; HQ New Delhi.",
+    "Forward Markets Commission merged with SEBI on 28 September 2015.",
+    "NITI Aayog (1 Jan 2015) is an executive, non-statutory body."
+  ],
+  "mindmap": {
+    "center": "Regulators of India",
+    "branches": [
+      { "label": "Finance", "children": ["RBI: Sanjay Malhotra", "SEBI: Tuhin Kanta Pandey", "IRDAI: Hyderabad", "PFRDA: NPS, APY"] },
+      { "label": "New-age finance", "children": ["IFSCA: GIFT City, 2020", "IBBI: IBC 2016", "NFRA: audit, 2018"] },
+      { "label": "Markets and infra", "children": ["CCI: Competition Act 2002", "TRAI: 1997, TDSAT", "CERC: power tariffs", "DGCA: aviation safety"] },
+      { "label": "Consumers", "children": ["FSSAI: FSS Act 2006", "BIS: ISI mark", "CDSCO: DCGI", "CCPA: 2020"] },
+      { "label": "DFIs", "children": ["NABARD: Mumbai 1982", "SIDBI: Lucknow 1990", "NHB: New Delhi 1988"] },
+      { "label": "Status", "children": ["Constitutional: EC, CAG", "Statutory: SEBI, TRAI", "Executive: NITI Aayog"] }
+    ]
+  }
+}

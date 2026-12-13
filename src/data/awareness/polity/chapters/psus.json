@@ -1,0 +1,313 @@
+{
+  "id": "psus",
+  "sections": [
+    {
+      "id": "psu-basics",
+      "title": "CPSEs and the Ratna Scheme",
+      "icon": "🏭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **Central Public Sector Enterprise (CPSE)** is a company in which the **Central Government** (directly or through other CPSEs) holds **more than 50%** of the equity. The nodal body for CPSE policy is the **Department of Public Enterprises (DPE)**, which has been part of the **Ministry of Finance since July 2021** (earlier it was under the Ministry of Heavy Industries and Public Enterprises). To give strong performers more freedom, the Government grants **'Ratna' status**: **Navratna** and **Miniratna** were introduced in **1997**, and **Maharatna** in **2009–10**. The higher the status, the more a company's board can invest without seeking Government approval."
+        },
+        {
+          "type": "figure",
+          "kind": "pyramid",
+          "title": "The Ratna ladder",
+          "items": [
+            ["Maharatna", "Largest; boards can invest up to ₹5,000 crore"],
+            ["Navratna", "Up to ₹1,000 crore or 15% of net worth"],
+            ["Miniratna Category I", "Up to ₹500 crore or equal to net worth"],
+            ["Miniratna Category II", "Up to ₹250 crore or 50% of net worth"]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "How the scheme grew",
+          "items": [
+            ["1997", "Navratna and Miniratna schemes introduced (9 original Navratnas)"],
+            ["2009–10", "Maharatna scheme introduced; IOCL, NTPC, ONGC and SAIL are the first four"],
+            ["2021", "DPE moved to the Ministry of Finance; new Public Sector Enterprise policy announced"],
+            ["Dec 2026", "IRFC becomes the 15th Maharatna"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "DPE grants the status after the **administrative ministry** proposes it and an **inter-ministerial committee** and the **Apex Committee** (headed by the Cabinet Secretary) consider it; Maharatna and Navratna decisions finally need the **Finance Minister's** approval."
+        }
+      ]
+    },
+    {
+      "id": "psu-criteria",
+      "title": "Eligibility Criteria",
+      "icon": "📏",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Who qualifies for which status",
+          "headers": ["Status", "Main conditions"],
+          "rows": [
+            ["Maharatna", "Already a **Navratna**; **listed** on an Indian stock exchange with minimum public shareholding under SEBI rules; 3-year average **turnover above ₹25,000 crore**, **net worth above ₹15,000 crore** and **net profit after tax above ₹5,000 crore**; significant global presence or operations"],
+            ["Navratna", "Must be a **Miniratna Category I** and **Schedule 'A'** CPSE; 'Excellent' or 'Very Good' **MoU rating in 3 of the last 5 years**; composite score of **60 or more out of 100** on six performance indicators"],
+            ["Miniratna Category I", "Profit in each of the **last 3 years**; pre-tax profit of **₹30 crore or more** in at least one of those years; **positive net worth**"],
+            ["Miniratna Category II", "Profit in each of the **last 3 years** and **positive net worth**"],
+            ["All Miniratnas", "No default on loans or interest owed to the Government; no budgetary support or Government guarantee needed"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Six Navratna indicators (weight out of 100)",
+          "rows": [
+            ["Net profit to net worth", "25"],
+            ["Manpower cost to total cost of production or services", "15"],
+            ["PBDIT to capital employed", "15"],
+            ["PBIT to turnover", "15"],
+            ["Earnings per share", "10"],
+            ["Inter-sectoral performance", "20"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Maharatna numbers",
+          "phrase": "25-15-5: Turnover, Worth, Profit",
+          "letters": [
+            ["25", "Average turnover above ₹25,000 crore"],
+            ["15", "Average net worth above ₹15,000 crore"],
+            ["5", "Average net profit above ₹5,000 crore"]
+          ],
+          "note": "All three are averages over the last three years. Also remember 15% of net worth: the per-project cap for both Maharatna and Navratna."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "The **₹30 crore pre-tax profit** test belongs to **Miniratna Category I**, not Navratna. The **composite score of 60** is the Navratna test. Only a **listed** Navratna can become a Maharatna."
+        }
+      ]
+    },
+    {
+      "id": "psu-maharatna",
+      "title": "The 15 Maharatnas",
+      "icon": "💎",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Maharatna CPSEs (as of December 2026)",
+          "headers": ["Company", "Headquarters", "Ministry", "Maharatna since"],
+          "rows": [
+            ["Indian Oil Corporation (IOCL)", "New Delhi", "Petroleum and Natural Gas", "2010 (first batch)"],
+            ["NTPC Ltd", "New Delhi", "Power", "2010 (first batch)"],
+            ["Oil and Natural Gas Corporation (ONGC)", "New Delhi (historic base: Dehradun)", "Petroleum and Natural Gas", "2010 (first batch)"],
+            ["Steel Authority of India (SAIL)", "New Delhi", "Steel", "2010 (first batch)"],
+            ["Coal India Ltd", "Kolkata", "Coal", "2011"],
+            ["Bharat Heavy Electricals (BHEL)", "New Delhi", "Heavy Industries", "2013"],
+            ["GAIL (India) Ltd", "New Delhi", "Petroleum and Natural Gas", "2013"],
+            ["Bharat Petroleum (BPCL)", "Mumbai", "Petroleum and Natural Gas", "2017"],
+            ["Hindustan Petroleum (HPCL)", "Mumbai", "Petroleum and Natural Gas", "2019"],
+            ["Power Grid Corporation", "Gurugram", "Power", "2019"],
+            ["Power Finance Corporation (PFC)", "New Delhi", "Power", "2021"],
+            ["REC Ltd", "Gurugram", "Power", "2022"],
+            ["Oil India Ltd", "Duliajan, Assam (registered office)", "Petroleum and Natural Gas", "2023"],
+            ["Hindustan Aeronautics (HAL)", "Bengaluru", "Defence", "October 2024 (14th)"],
+            ["Indian Railway Finance Corporation (IRFC)", "New Delhi", "Railways", "December 2026 (15th)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Remember the order of entry",
+          "phrase": "I-N-O-S, Coal, BG, BP, HP-PG, PFC, REC, Oil, HAL, IRFC",
+          "letters": [
+            ["I-N-O-S", "IOCL, NTPC, ONGC, SAIL (first batch)"],
+            ["Coal", "Coal India, 2011"],
+            ["BG", "BHEL and GAIL, 2013"],
+            ["BP", "BPCL, 2017"],
+            ["HP-PG", "HPCL and Power Grid, 2019"],
+            ["PFC", "2021"],
+            ["REC", "2022"],
+            ["Oil", "Oil India, 2023"],
+            ["HAL", "2024, 14th"],
+            ["IRFC", "2026, 15th"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Newest Maharatna",
+          "text": "**IRFC** was granted Maharatna status by a DPE order of **10 December 2026**, making it the **15th Maharatna** and the **first CPSE under the Ministry of Railways** to get the tag. It had become a Navratna only on **3 March 2025**, so it climbed from Navratna to Maharatna in about 21 months. **HAL**, the 14th, was the first defence CPSE to become a Maharatna."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "Five of the fifteen Maharatnas are oil and gas companies (IOCL, ONGC, GAIL, BPCL, HPCL) and Oil India makes six. Four are under the **Ministry of Power** (NTPC, Power Grid, PFC, REC). **Coal India** is the only one headquartered in **Kolkata**; **HAL** the only one in **Bengaluru**."
+        }
+      ]
+    },
+    {
+      "id": "psu-navratna",
+      "title": "Navratna CPSEs",
+      "icon": "🌟",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Navratnas sit one step below Maharatnas. The list keeps changing as companies move up from Miniratna or move on to Maharatna; **IRFC left the Navratna list** when it became a Maharatna in December 2026. Exams mostly ask about the **latest additions** and the **headquarters** of well-known Navratnas, given below."
+        },
+        {
+          "type": "table",
+          "title": "Selected Navratnas and their headquarters",
+          "headers": ["Company", "Headquarters", "Ministry"],
+          "rows": [
+            ["Bharat Electronics (BEL)", "Bengaluru", "Defence"],
+            ["Container Corporation of India (CONCOR)", "New Delhi", "Railways"],
+            ["Engineers India (EIL)", "New Delhi", "Petroleum and Natural Gas"],
+            ["National Aluminium Company (NALCO)", "Bhubaneswar", "Mines"],
+            ["NMDC Ltd", "Hyderabad", "Steel"],
+            ["Rashtriya Ispat Nigam (RINL)", "Visakhapatnam", "Steel"],
+            ["Shipping Corporation of India", "Mumbai", "Ports, Shipping and Waterways"],
+            ["NBCC (India)", "New Delhi", "Housing and Urban Affairs"],
+            ["NLC India", "Chennai (mines at Neyveli)", "Coal"],
+            ["ONGC Videsh", "New Delhi", "Petroleum and Natural Gas"],
+            ["Rashtriya Chemicals and Fertilizers (RCF)", "Mumbai", "Chemicals and Fertilizers"],
+            ["Rail Vikas Nigam (RVNL)", "New Delhi", "Railways"],
+            ["IRCTC", "New Delhi", "Railways"],
+            ["NHPC Ltd", "Faridabad", "Power"],
+            ["SJVN Ltd", "Shimla", "Power"],
+            ["IREDA", "New Delhi", "New and Renewable Energy"],
+            ["Numaligarh Refinery (NRL)", "Numaligarh, Assam", "Petroleum and Natural Gas"],
+            ["Chennai Petroleum Corporation (CPCL)", "Chennai", "Petroleum and Natural Gas"],
+            ["Garden Reach Shipbuilders and Engineers (GRSE)", "Kolkata", "Defence"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Recent Navratna upgrades",
+          "rows": [
+            ["2023", "ONGC Videsh becomes a Navratna (same time Oil India became Maharatna)"],
+            ["2024", "IREDA, RailTel, NHPC, SJVN and SECI upgraded to Navratna; Numaligarh Refinery in December 2024"],
+            ["3 March 2025", "**IRCTC and IRFC** upgraded to Navratna"],
+            ["19 June 2026", "**CPCL** (28th) and **GRSE** (29th) upgraded to Navratna"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "text": "Link each latest Navratna to its parent group: **CPCL** and **NRL** are refining companies in the oil group (CPCL is an **IndianOil** subsidiary); **GRSE** is a **defence shipyard** in Kolkata; **IRCTC** and **IRFC** are **Railways** companies."
+        }
+      ]
+    },
+    {
+      "id": "psu-cpcl",
+      "title": "Focus: Chennai Petroleum and GRSE",
+      "icon": "🛢️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Chennai Petroleum Corporation Ltd (CPCL)",
+          "rows": [
+            ["Earlier name", "**Madras Refineries Ltd (MRL)**"],
+            ["Formed", "**1965** as a joint venture of the Government of India, AMOCO (USA) and the National Iranian Oil Company"],
+            ["First refinery", "Manali, Chennai, commissioned in **1969** with **2.5 MMTPA** capacity"],
+            ["Present capacity", "About **10.5 MMTPA** at the Manali refinery"],
+            ["Parent", "**Indian Oil Corporation**, which holds about **51.89%**; renamed CPCL in 2000 after IOC took control"],
+            ["Headquarters", "Chennai, Tamil Nadu"],
+            ["Ministry", "Petroleum and Natural Gas"],
+            ["Status", "Upgraded from **Miniratna Category I** to **Navratna** in **June 2026**, the **28th** Navratna"],
+            ["New project", "Cauvery Basin Refinery at Nagapattinam, with IndianOil"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Garden Reach Shipbuilders and Engineers (GRSE)",
+          "rows": [
+            ["Headquarters", "Kolkata, West Bengal"],
+            ["Ministry", "Defence"],
+            ["Business", "Warships and patrol vessels for the Navy and Coast Guard"],
+            ["Status", "**Navratna** on **19 June 2026**, the **29th** Navratna"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "CPCL is a **subsidiary of IndianOil**, not of BPCL or HPCL. Its old name was **Madras Refineries**, and its refinery is at **Manali** (Chennai), not at Mangaluru (that is MRPL, an ONGC subsidiary)."
+        }
+      ]
+    },
+    {
+      "id": "psu-miniratna",
+      "title": "Miniratnas",
+      "icon": "🔹",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Miniratnas are profitable CPSEs below Navratna level. **Category I** companies have shown a profit in each of the last three years with a pre-tax profit of at least **₹30 crore** in one of them; **Category II** companies need three years of continuous profit and positive net worth. Category I is the **feeder pool for Navratna** status: CPCL, IRCTC and IRFC all moved up from Miniratna Category I."
+        },
+        {
+          "type": "bullets",
+          "title": "Well-known Miniratnas",
+          "items": [
+            "**Airports Authority of India** (New Delhi)",
+            "**Bharat Dynamics** (Hyderabad), maker of missiles",
+            "**BEML** (Bengaluru), earth-moving and rail equipment",
+            "**Cochin Shipyard** (Kochi), builder of INS Vikrant",
+            "**Goa Shipyard** (Vasco da Gama)",
+            "**Hindustan Copper** (Kolkata)"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "Board powers: Miniratna **Category I** can invest up to **₹500 crore** or an amount equal to its net worth; **Category II** up to **₹250 crore** or **50%** of net worth, without Government approval."
+        }
+      ]
+    },
+    {
+      "id": "psu-policy",
+      "title": "DPE, DIPAM and PSE Policy",
+      "icon": "🏢",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Who does what",
+          "rows": [
+            ["Department of Public Enterprises (DPE)", "Policy on CPSEs, Ratna status, MoU system, Public Enterprises Survey; under the **Ministry of Finance**"],
+            ["DIPAM", "Department of Investment and Public Asset Management: disinvestment and strategic sales; Ministry of Finance"],
+            ["New PSE Policy, 2021", "Divides sectors into **strategic** (minimal CPSE presence kept) and **non-strategic** (CPSEs to be privatised or closed)"],
+            ["Strategic sectors (4 groups)", "Atomic energy, space and defence; transport and telecom; power, petroleum, coal and minerals; banking, insurance and financial services"],
+            ["Landmark strategic sale", "Air India sold to the Tata group (Talace) in **January 2022**"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "**DPE** grants Ratna status; **DIPAM** handles disinvestment. Both are in the **Ministry of Finance** today, but DPE was in the Ministry of Heavy Industries until 2021."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "A CPSE has more than 50% Central Government shareholding; DPE (Ministry of Finance) is the nodal department.",
+    "Navratna and Miniratna introduced in **1997**; Maharatna in **2009–10**.",
+    "Maharatna test: Navratna, listed, 3-year average turnover **> ₹25,000 cr**, net worth **> ₹15,000 cr**, net profit **> ₹5,000 cr**.",
+    "Navratna test: Miniratna-I, Schedule A, good MoU rating in 3 of 5 years, composite score **60+**.",
+    "Miniratna-I: profit for 3 years and ₹30 crore pre-tax profit in at least one year.",
+    "Board limits: Maharatna ₹5,000 cr; Navratna ₹1,000 cr; Miniratna-I ₹500 cr; Miniratna-II ₹250 cr.",
+    "First Maharatnas: IOCL, NTPC, ONGC, SAIL.",
+    "**IRFC** became the **15th Maharatna** in December 2026, the first Railways CPSE to do so.",
+    "**HAL** (Bengaluru) became the 14th Maharatna in October 2024.",
+    "Oil India became a Maharatna and ONGC Videsh a Navratna in 2023.",
+    "IRCTC and IRFC became Navratnas on 3 March 2025.",
+    "**CPCL** (28th) and **GRSE** (29th) became Navratnas in June 2026.",
+    "CPCL = former Madras Refineries (1965), IndianOil subsidiary, Manali refinery about 10.5 MMTPA.",
+    "Coal India is headquartered in Kolkata; Power Grid and REC in Gurugram; BPCL and HPCL in Mumbai."
+  ],
+  "mindmap": {
+    "center": "Ratna CPSEs",
+    "branches": [
+      { "label": "Basics", "children": ["Govt stake above 50%", "DPE, Ministry of Finance", "Navratna 1997, Maharatna 2009"] },
+      { "label": "Maharatna", "children": ["15 as of Dec 2026", "Turnover 25,000 cr+", "Board limit ₹5,000 cr", "Newest: IRFC (15th)"] },
+      { "label": "Navratna", "children": ["Composite score 60+", "Board limit ₹1,000 cr", "CPCL 28th, GRSE 29th"] },
+      { "label": "Miniratna", "children": ["Cat I: ₹30 cr profit", "Cat II: 3-yr profit", "Feeder for Navratna"] },
+      { "label": "CPCL", "children": ["Ex-Madras Refineries", "IndianOil subsidiary", "Manali, 10.5 MMTPA"] },
+      { "label": "Policy", "children": ["DIPAM: disinvestment", "PSE policy 2021", "Air India to Tata 2022"] }
+    ]
+  }
+}

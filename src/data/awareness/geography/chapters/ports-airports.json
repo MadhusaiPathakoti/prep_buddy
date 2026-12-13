@@ -1,0 +1,328 @@
+{
+  "id": "ports-airports",
+  "sections": [
+    {
+      "id": "major-ports",
+      "title": "Major Ports of India by Coast",
+      "icon": "⚓",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "India has a coastline of about **7,500 km** (over 11,000 km by a newer method of measurement). Ports are of two kinds. **Major ports** come under the **Centre** (Ministry of Ports, Shipping and Waterways) and are run under the **Major Port Authorities Act, 2021**, which replaced the Major Port Trusts Act, 1963. **Non-major ports** are under the **state governments** and their maritime boards. There are **12 working major ports**, six on each coast. **Vadhavan** in Maharashtra has been approved as the **13th major port** and is under construction, and **Galathea Bay** (Great Nicobar) has also been notified as a major port."
+        },
+        {
+          "type": "table",
+          "title": "The 12 working major ports",
+          "headers": ["Coast", "Port", "State", "Note"],
+          "rows": [
+            ["West", "Deendayal (Kandla)", "Gujarat", "Gulf of Kachchh; a top cargo handler; tidal port"],
+            ["West", "Mumbai", "Maharashtra", "Largest natural harbour of India"],
+            ["West", "Jawaharlal Nehru Port (Nhava Sheva)", "Maharashtra", "Largest container port among major ports"],
+            ["West", "Mormugao", "Goa", "Iron-ore exports"],
+            ["West", "New Mangalore", "Karnataka", "Iron ore, crude oil"],
+            ["West", "Cochin", "Kerala", "Natural harbour on Willingdon Island"],
+            ["East", "V. O. Chidambaranar (Tuticorin)", "Tamil Nadu", "Southernmost major port"],
+            ["East", "Chennai", "Tamil Nadu", "One of the oldest artificial harbours"],
+            ["East", "Kamarajar (Ennore)", "Tamil Nadu", "First major port run as a company"],
+            ["East", "Visakhapatnam", "Andhra Pradesh", "Deepest land-locked natural harbour"],
+            ["East", "Paradip", "Odisha", "A top cargo handler; coal and iron ore"],
+            ["East", "Syama Prasad Mookerjee (Kolkata, with Haldia)", "West Bengal", "Oldest working major port; the only riverine major port, on the Hooghly"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "West coast ports north to south",
+          "phrase": "Kind Men Join More New Cooks",
+          "letters": [
+            ["Kind", "Kandla (Deendayal)"],
+            ["Men", "Mumbai"],
+            ["Join", "JNPA (Nhava Sheva)"],
+            ["More", "Mormugao"],
+            ["New", "New Mangalore"],
+            ["Cooks", "Cochin"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "East coast ports south to north",
+          "phrase": "Tired Chefs Eat Very Plain Khichdi",
+          "letters": [
+            ["Tired", "Tuticorin (V. O. Chidambaranar)"],
+            ["Chefs", "Chennai"],
+            ["Eat", "Ennore (Kamarajar)"],
+            ["Very", "Visakhapatnam"],
+            ["Plain", "Paradip"],
+            ["Khichdi", "Kolkata (Syama Prasad Mookerjee) and Haldia"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Renamed ports",
+          "text": "**Kandla = Deendayal Port**. **Kolkata = Syama Prasad Mookerjee Port**. **Tuticorin = V. O. Chidambaranar Port**. **Ennore = Kamarajar Port**. **JNPT = Jawaharlal Nehru Port Authority (Nhava Sheva)**. Exams often use the new names."
+        }
+      ]
+    },
+    {
+      "id": "port-records",
+      "title": "Port Superlatives",
+      "icon": "🏅",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Records to remember",
+          "rows": [
+            ["Oldest working major port", "Syama Prasad Mookerjee Port, Kolkata (the only riverine major port)"],
+            ["Largest natural harbour", "Mumbai"],
+            ["Deepest land-locked harbour", "Visakhapatnam"],
+            ["Largest container port (major ports)", "Jawaharlal Nehru Port, Nhava Sheva"],
+            ["Largest private / commercial port", "Mundra, Gujarat (Adani Ports and SEZ)"],
+            ["First corporatised major port", "Kamarajar Port, Ennore"],
+            ["Southernmost major port", "V. O. Chidambaranar, Tuticorin"],
+            ["First deep-water container transshipment port", "Vizhinjam, Kerala (2025)"],
+            ["State with the longest coastline", "Gujarat"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Major port vs private port",
+          "text": "**Mundra** is the biggest port by cargo overall, but it is a **non-major (private) port**. Among **major ports**, **Deendayal (Kandla)** and **Paradip** lead in cargo, and **JNPA** leads in containers."
+        }
+      ]
+    },
+    {
+      "id": "new-ports",
+      "title": "New Ports: Vizhinjam, Vadhavan, Galathea Bay",
+      "icon": "🏗️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Vizhinjam International Seaport** near **Thiruvananthapuram, Kerala**, is India's **first dedicated deep-water container transshipment port**. It sits close to the main east-west shipping lane and has a natural depth of about 18-20 m. It is built by **Adani Ports and SEZ** in a **public-private partnership** with the Kerala government, at a cost of about Rs 8,800 crore. Trial runs began in 2024, commercial operations in **December 2024**, and the Prime Minister formally **dedicated it to the nation on 2 May 2025**. Work on **Phase 2** began in **January 2026** to raise capacity several-fold. Transshipment ports aim to cut India's reliance on **Colombo, Singapore and Dubai** for moving its containers."
+        },
+        {
+          "type": "keyvalue",
+          "title": "New port projects",
+          "rows": [
+            ["Vizhinjam (Kerala)", "First deep-water transshipment port; Adani PPP; dedicated to the nation on 2 May 2025"],
+            ["Vadhavan (Maharashtra)", "Greenfield all-weather deep-draft port in Palghar district; 13th major port; cost about Rs 76,220 crore (approved June 2024); foundation stone laid in August 2024"],
+            ["Vadhavan developer", "Vadhavan Port Project Ltd, an SPV of JNPA (74%) and Maharashtra Maritime Board (26%)"],
+            ["Galathea Bay (Great Nicobar)", "Proposed international container transshipment port; notified as a major port in 2024"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Vizhinjam milestones",
+          "items": [
+            ["2015", "Concession signed with Adani"],
+            ["July 2024", "First mother ship arrives"],
+            ["December 2024", "Commercial operations begin"],
+            ["2 May 2025", "Dedicated to the nation"],
+            ["January 2026", "Phase 2 expansion begins"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Vizhinjam vs Vadhavan",
+          "text": "**Vizhinjam = Kerala, already working, transshipment, Adani PPP**. **Vadhavan = Maharashtra (Palghar), under construction, 13th major port, JNPA-led**. The names sound alike, so read carefully."
+        }
+      ]
+    },
+    {
+      "id": "sagarmala",
+      "title": "Sagarmala and Maritime Plans",
+      "icon": "🛳️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Sagarmala** is the flagship programme of the **Ministry of Ports, Shipping and Waterways** for **port-led development**. The Union Cabinet approved its concept in **March 2015**. It has **five pillars**: port modernisation, port connectivity, port-led industrialisation, coastal community development, and coastal shipping and inland waterways. It is guided by the **Maritime India Vision 2030** and the longer **Maritime Amrit Kaal Vision 2047**."
+        },
+        {
+          "type": "figure",
+          "kind": "cycle",
+          "title": "Five pillars of Sagarmala",
+          "items": [
+            ["Port modernisation", "New capacity at ports"],
+            ["Port connectivity", "Rail, road, inland water links"],
+            ["Port-led industry", "Coastal economic zones"],
+            ["Coastal communities", "Skills and fisheries"],
+            ["Coastal shipping", "Plus inland waterways"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Related facts",
+          "items": [
+            "**Bharatmala** is the matching programme for **roads**; Sagarmala is for **ports**.",
+            "**Maritime India Vision 2030** lists about 150 initiatives for the sector.",
+            "**India Maritime Week** is the government's flagship maritime event, held in Mumbai.",
+            "Overseas ports linked to India: **Chabahar** (Iran), **Sittwe** (Myanmar) and **Haifa** (Israel, owned by Adani Ports)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "busiest-airports",
+      "title": "Busiest Airports",
+      "icon": "✈️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Indira Gandhi International Airport, Delhi**, is India's busiest airport. It handled about **78.7 million passengers in FY 2025-26** and is the only Indian airport among the world's top 20 busiest. **Chhatrapati Shivaji Maharaj International Airport, Mumbai**, is second, and **Kempegowda International Airport, Bengaluru**, is third (about **44.5 million** passengers in FY 2025-26). The number of operational airports in India rose from **74 in 2014** to **157 in 2024**, according to the Civil Aviation Ministry."
+        },
+        {
+          "type": "table",
+          "title": "Top airports by passengers",
+          "headers": ["Rank", "Airport", "City", "Operator"],
+          "rows": [
+            ["1", "Indira Gandhi International", "Delhi", "GMR-led DIAL"],
+            ["2", "Chhatrapati Shivaji Maharaj International", "Mumbai", "Adani-led MIAL"],
+            ["3", "Kempegowda International", "Bengaluru", "BIAL"],
+            ["4", "Rajiv Gandhi International", "Hyderabad", "GMR-led GHIAL"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Who runs what",
+          "text": "**GMR**: Delhi, Hyderabad, Goa (Mopa) and the new Visakhapatnam (Bhogapuram) airport. **Adani**: Mumbai, Navi Mumbai, Ahmedabad, Lucknow, Jaipur, Guwahati, Thiruvananthapuram, Mangaluru. **Zurich Airport**: Noida (Jewar). The **Airports Authority of India (AAI)** runs most other airports."
+        }
+      ]
+    },
+    {
+      "id": "new-airports",
+      "title": "Newly Opened Airports",
+      "icon": "🛫",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Recent big openings",
+          "headers": ["Airport", "Place", "Opened", "Developer"],
+          "rows": [
+            ["Navi Mumbai International Airport", "Navi Mumbai, Maharashtra", "Inaugurated 8 October 2025; commercial flights from 25 December 2025", "Adani Airport Holdings with CIDCO"],
+            ["Noida International Airport", "Jewar, Uttar Pradesh", "Inaugurated 28 March 2026; commercial flights from 15 June 2026", "Yamuna International Airport Pvt Ltd (Zurich Airport)"],
+            ["Alluri Sitarama Raju International Airport", "Bhogapuram, near Visakhapatnam, Andhra Pradesh", "Opened in August 2026", "GMR (PPP)"],
+            ["Manohar International Airport", "Mopa, Goa", "December 2022", "GMR"],
+            ["Maharishi Valmiki International Airport", "Ayodhya, Uttar Pradesh", "December 2023", "AAI"]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Navi Mumbai and Noida",
+          "items": [
+            ["8 Oct 2025", "PM inaugurates Navi Mumbai International Airport"],
+            ["25 Dec 2025", "First commercial flight lands at Navi Mumbai (IndiGo from Bengaluru)"],
+            ["28 Mar 2026", "PM inaugurates Noida International Airport at Jewar"],
+            ["15 Jun 2026", "Commercial flights begin at Noida (IndiGo from Lucknow)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Second airports of big cities",
+          "phrase": "Mumbai gets Navi on Christmas, Delhi gets Jewar in June",
+          "letters": [
+            ["Navi", "Navi Mumbai: commercial flights 25 December 2025"],
+            ["Jewar", "Noida (Jewar): commercial flights 15 June 2026; serves the Delhi NCR"]
+          ],
+          "note": "Both were inaugurated months before the first commercial flight: Navi Mumbai in October 2025, Noida in March 2026."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Inauguration vs first flight",
+          "text": "Questions may ask either date. **Navi Mumbai**: inaugurated **8 October 2025**, flights from **25 December 2025**. **Noida**: inaugurated **28 March 2026**, flights from **15 June 2026**."
+        }
+      ]
+    },
+    {
+      "id": "airport-records",
+      "title": "Airport Firsts and Records",
+      "icon": "🥇",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Firsts and records",
+          "rows": [
+            ["First fully solar-powered airport in the world", "Cochin International Airport, Kerala (2015)"],
+            ["Cochin airport model", "First airport in India built under a public-private partnership model with public shareholding"],
+            ["Highest commercial airport in India", "Kushok Bakula Rimpochee Airport, Leh (about 3,256 m)"],
+            ["Highest airstrip", "Daulat Beg Oldi, Ladakh (military)"],
+            ["First flight in India", "JRD Tata flew mail from Karachi to Bombay (Juhu) on 15 October 1932"],
+            ["Designed to be India's largest", "Noida International Airport, with up to six runways planned"],
+            ["Busiest", "Indira Gandhi International Airport, Delhi"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Airport naming",
+          "text": "Airports are named by the Centre on the proposal of the state. Examples: **Kempegowda** (Bengaluru), **Rajiv Gandhi** (Hyderabad), **Netaji Subhas Chandra Bose** (Kolkata), **Sardar Vallabhbhai Patel** (Ahmedabad), **Chaudhary Charan Singh** (Lucknow), **Lokpriya Gopinath Bordoloi** (Guwahati), **Biju Patnaik** (Bhubaneswar), **Sri Guru Ram Dass Jee** (Amritsar)."
+        }
+      ]
+    },
+    {
+      "id": "udan",
+      "title": "UDAN Regional Connectivity Scheme",
+      "icon": "🛩️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**UDAN** stands for **Ude Desh ka Aam Naagrik** (let the common citizen of the country fly). It is the **Regional Connectivity Scheme** of the **Ministry of Civil Aviation**, launched in **October 2016** under the **National Civil Aviation Policy, 2016**. The **Airports Authority of India** is the implementing agency. The **first UDAN flight** flew from **Shimla to Delhi on 27 April 2017**. Airlines get viability gap funding to keep fares low on under-served routes. The **Union Budget 2025-26** announced a **modified UDAN** to connect **120 new destinations** and carry **4 crore passengers** over the next 10 years."
+        },
+        {
+          "type": "keyvalue",
+          "title": "UDAN facts",
+          "rows": [
+            ["Full form", "Ude Desh ka Aam Naagrik"],
+            ["Launched", "October 2016 (NCAP 2016)"],
+            ["First flight", "Shimla to Delhi, 27 April 2017"],
+            ["Ministry", "Ministry of Civil Aviation"],
+            ["Implementing agency", "Airports Authority of India"],
+            ["Funding", "Viability gap funding shared by the Centre and states"],
+            ["Spin-offs", "Krishi UDAN (farm cargo), UDAN Yatri Cafe (low-cost food at airports)"],
+            ["Budget 2025-26", "Modified UDAN: 120 new destinations, 4 crore passengers in 10 years"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Shimla first",
+          "text": "The very first UDAN flight was **Shimla-Delhi on 27 April 2017**. Do not confuse it with the scheme's launch in **October 2016**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "India has 12 working major ports; Vadhavan (Maharashtra) is the 13th, under construction.",
+    "Major ports are governed by the Major Port Authorities Act, 2021.",
+    "Kolkata (Syama Prasad Mookerjee) is the oldest working major port and the only riverine one.",
+    "Mumbai is the largest natural harbour; Visakhapatnam the deepest land-locked harbour.",
+    "JNPA (Nhava Sheva) is the largest container port among major ports; Mundra is the largest private port.",
+    "Kamarajar (Ennore) was the first corporatised major port.",
+    "Vizhinjam (Kerala) is India's first deep-water transshipment port, dedicated on 2 May 2025.",
+    "Vadhavan: Palghar, Maharashtra; about Rs 76,220 crore; JNPA (74%) and MMB (26%).",
+    "Sagarmala (approved March 2015) has five pillars for port-led development.",
+    "Delhi IGI is India's busiest airport (about 78.7 million passengers in FY 2025-26).",
+    "Navi Mumbai airport: inaugurated 8 October 2025; commercial flights from 25 December 2025.",
+    "Noida (Jewar) airport: inaugurated 28 March 2026; commercial flights from 15 June 2026.",
+    "Bhogapuram (Alluri Sitarama Raju) airport near Visakhapatnam opened in August 2026 (GMR).",
+    "Cochin was the world's first fully solar-powered airport (2015).",
+    "Leh's Kushok Bakula Rimpochee Airport is India's highest commercial airport.",
+    "UDAN: launched October 2016; first flight Shimla-Delhi on 27 April 2017; run by AAI.",
+    "Budget 2025-26: modified UDAN for 120 new destinations over 10 years."
+  ],
+  "mindmap": {
+    "center": "Ports and Airports",
+    "branches": [
+      { "label": "West coast ports", "children": ["Deendayal (Kandla)", "Mumbai, JNPA", "Mormugao, New Mangalore", "Cochin"] },
+      { "label": "East coast ports", "children": ["Tuticorin, Chennai", "Kamarajar (Ennore)", "Visakhapatnam, Paradip", "Kolkata-Haldia"] },
+      { "label": "New ports", "children": ["Vizhinjam 2025", "Vadhavan: 13th major", "Galathea Bay"] },
+      { "label": "Policy", "children": ["Major Port Act 2021", "Sagarmala 2015", "Maritime Vision 2030"] },
+      { "label": "Busiest airports", "children": ["Delhi IGI", "Mumbai CSMIA", "Bengaluru KIA"] },
+      { "label": "New airports", "children": ["Navi Mumbai Dec 2025", "Noida Jewar Jun 2026", "Bhogapuram Aug 2026"] },
+      { "label": "Records and UDAN", "children": ["Cochin: solar airport", "Leh: highest", "UDAN: Shimla-Delhi 2017", "120 new destinations"] }
+    ]
+  }
+}
