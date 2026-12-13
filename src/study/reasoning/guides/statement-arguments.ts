@@ -23,8 +23,8 @@ const doc: StudyDoc = {
       title: 'Settings',
       items: [
         '**Easy:** two arguments, the weak one has an obvious flaw.',
-        '**Medium:** two arguments that both sound reasonable — the weak one hides an assumption, imitation or slogan.',
-        '**Hard:** three arguments; any combination can be strong.',
+        '**Medium:** two or three arguments that both sound reasonable — the weak one hides an assumption, imitation or slogan.',
+        '**Hard:** a short passage sets the context; close calls such as a practical difficulty that is strong, or a sensible-sounding argument built on a false premise or an over-claim.',
         '**Mixed** draws from all three. Number of questions: 3, 5, 8, 10, 12 or 15.',
       ],
     },

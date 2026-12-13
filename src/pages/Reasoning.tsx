@@ -115,6 +115,13 @@ export const REASONING_GAMES = [
     icon: '🛠️',
   },
   {
+    id: 'statement-inference',
+    title: 'Statement & Inference',
+    description: 'Mains level · a statement or passage with two or three inferences — decide which can be deduced from the facts alone. Every inference explained after the session.',
+    to: '/reasoning/statement-inference',
+    icon: '∴',
+  },
+  {
     id: 'coded-inequality',
     title: 'Coded Inequality',
     description: 'Symbols like @ # % $ & ^ stand for "greater than", "not less than", "neither greater nor less than"… Decode the statements (clauses sharing a letter) and decide which of two or three conclusions follow.',

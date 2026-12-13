@@ -9,8 +9,8 @@ const QUESTION_COUNTS = [3, 5, 8, 10, 12, 15]
 
 const DIFFICULTIES: { id: EffectDifficulty; label: string; description: string }[] = [
   { id: 'easy', label: 'Easy', description: 'wrong options are extreme or absurd' },
-  { id: 'medium', label: 'Medium', description: 'causes, suggestions and overstatements as traps' },
-  { id: 'hard', label: 'Hard', description: 'longer statements, "NOT an effect" and "None of these"' },
+  { id: 'medium', label: 'Medium', description: 'causes, suggestions, "NOT an effect", "None of these"' },
+  { id: 'hard', label: 'Hard', description: 'every wrong option is on-topic: wrong target, cause, wrong direction' },
   { id: 'mixed', label: 'Mixed', description: 'a blend of all three' },
 ]
 

@@ -9,8 +9,8 @@ const QUESTION_COUNTS = [3, 5, 8, 10, 12, 15]
 
 const DIFFICULTIES: { id: ArgumentsDifficulty; label: string; description: string }[] = [
   { id: 'easy', label: 'Easy', description: 'two arguments, the weak one is obvious' },
-  { id: 'medium', label: 'Medium', description: 'two arguments that both sound reasonable' },
-  { id: 'hard', label: 'Hard', description: 'three arguments, any combination can be strong' },
+  { id: 'medium', label: 'Medium', description: 'close calls, two or three arguments' },
+  { id: 'hard', label: 'Hard', description: 'passage-based, strong-looking weak ones and vice versa' },
   { id: 'mixed', label: 'Mixed', description: 'a blend of all three' },
 ]
 

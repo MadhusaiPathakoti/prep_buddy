@@ -1,4 +1,5 @@
 import type { MCQQuestion } from './generators'
+import { HARD } from './statementHard/arguments'
 
 /**
  * Statement & Arguments (a Mains-level Reasoning topic): a policy question followed by two or three arguments, and the player
@@ -10,8 +11,8 @@ export type ArgumentsDifficulty = 'easy' | 'medium' | 'hard' | 'mixed'
 type Level = Exclude<ArgumentsDifficulty, 'mixed'>
 
 /** [argument text, is it strong, why — completes "Argument I …"] */
-type Arg = [string, boolean, string]
-interface Item {
+export type Arg = [string, boolean, string]
+export interface Item {
   statement: string
   args: Arg[]
 }
@@ -287,8 +288,8 @@ const MEDIUM: Item[] = [
   },
 ]
 
-/** Hard: three arguments; any combination of them can be strong. */
-const HARD: Item[] = [
+/** Medium also includes these three-argument questions (the earlier Hard set). */
+const SHORT_HARD: Item[] = [
   {
     statement: 'Should the government privatise all public sector banks?',
     args: [
@@ -435,10 +436,10 @@ const HARD: Item[] = [
   },
 ]
 
-const BANK: Record<Level, Item[]> = { easy: EASY, medium: MEDIUM, hard: HARD }
+const BANK: Record<Level, Item[]> = { easy: EASY, medium: [...MEDIUM, ...SHORT_HARD], hard: HARD }
 
 /** how many questions each level offers (the most a session of that level can have without repeats) */
-export const BANK_SIZE: Record<ArgumentsDifficulty, number> = { easy: EASY.length, medium: MEDIUM.length, hard: HARD.length, mixed: EASY.length + MEDIUM.length + HARD.length }
+export const BANK_SIZE: Record<ArgumentsDifficulty, number> = { easy: EASY.length, medium: MEDIUM.length + SHORT_HARD.length, hard: HARD.length, mixed: EASY.length + MEDIUM.length + SHORT_HARD.length + HARD.length }
 
 const HINTS = [
   'Ask of each argument: is it relevant, backed by a reason, and important? If not, it is weak.',

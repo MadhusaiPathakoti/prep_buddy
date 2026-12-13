@@ -23,8 +23,8 @@ const doc: StudyDoc = {
       title: 'Settings',
       items: [
         '**Easy:** the wrong options are extreme, absurd or unrelated.',
-        '**Medium:** the wrong options look reasonable — a cause, a course of action, an opinion or an overstatement.',
-        '**Hard:** longer statements, "NOT an effect" questions, and some where "None of these" is right.',
+        '**Medium:** the wrong options look reasonable — a cause, a course of action, an opinion or an overstatement — plus some "NOT an effect" and "None of these" questions.',
+        '**Hard:** every wrong option stays on topic — an action aimed at the wrong thing (inspecting tiles when the wiring is missing), a cause, a guess needing an extra assumption, or an effect pointing the wrong way.',
         '**Mixed** draws from all three. Number of questions: 3, 5, 8, 10, 12 or 15.',
       ],
     },

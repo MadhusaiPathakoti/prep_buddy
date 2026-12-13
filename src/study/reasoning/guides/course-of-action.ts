@@ -23,8 +23,8 @@ const doc: StudyDoc = {
       title: 'Settings',
       items: [
         '**Easy:** two courses; the wrong one is plainly extreme or absurd.',
-        '**Medium:** two courses that both sound sensible — the wrong one is impractical, too harsh or misses the problem.',
-        '**Hard:** three courses; any combination can follow.',
+        '**Medium:** two or three courses that sound sensible — the wrong one is impractical, too harsh or misses the problem.',
+        '**Hard:** passage statements; traps are courses that sound responsible but are too vague ("improve overall infrastructure"), blame the wrong party, or fix the wrong cause.',
         '**Mixed** draws from all three. Number of questions: 3, 5, 8, 10, 12 or 15.',
       ],
     },

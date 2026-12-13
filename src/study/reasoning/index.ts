@@ -15,6 +15,7 @@ import statementConclusions from './guides/statement-conclusions'
 import statementArguments from './guides/statement-arguments'
 import statementEffect from './guides/statement-effect'
 import courseOfAction from './guides/course-of-action'
+import statementInference from './guides/statement-inference'
 import numberLetterSeries from './guides/number-letter-series'
 import codingDecoding from './guides/coding-decoding'
 import syllogism from './guides/syllogism'
@@ -54,7 +55,7 @@ export const REASONING_GROUPS: ReasoningGroup[] = [
     title: 'Logic & statements',
     blurb: 'Coding, inequalities, syllogisms and input-output machines.',
     icon: '◐',
-    docs: [codingDecoding, statementConclusions, statementArguments, statementEffect, courseOfAction, syllogism, inputOutput],
+    docs: [codingDecoding, statementConclusions, statementArguments, statementEffect, courseOfAction, statementInference, syllogism, inputOutput],
   },
   {
     id: 'people-places',

@@ -9,8 +9,8 @@ const QUESTION_COUNTS = [3, 5, 8, 10, 12, 15]
 
 const DIFFICULTIES: { id: CoaDifficulty; label: string; description: string }[] = [
   { id: 'easy', label: 'Easy', description: 'two courses, the wrong one is plainly extreme' },
-  { id: 'medium', label: 'Medium', description: 'two courses that both sound sensible' },
-  { id: 'hard', label: 'Hard', description: 'three courses, any combination can follow' },
+  { id: 'medium', label: 'Medium', description: 'two or three courses that both sound sensible' },
+  { id: 'hard', label: 'Hard', description: 'passage-based, vague or misdirected courses as traps' },
   { id: 'mixed', label: 'Mixed', description: 'a blend of all three' },
 ]
 

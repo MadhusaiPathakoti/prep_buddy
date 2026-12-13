@@ -1,4 +1,5 @@
 import type { MCQQuestion } from './generators'
+import { HARD } from './statementHard/courseOfAction'
 
 /**
  * Statement & Course of Action (a Mains-level Reasoning topic): a problem is described, followed by two or three suggested
@@ -10,8 +11,8 @@ export type CoaDifficulty = 'easy' | 'medium' | 'hard' | 'mixed'
 type Level = Exclude<CoaDifficulty, 'mixed'>
 
 /** [course of action, does it follow, why — completes "Course of action I …"] */
-type Coa = [string, boolean, string]
-interface Item {
+export type Coa = [string, boolean, string]
+export interface Item {
   statement: string
   courses: Coa[]
 }
@@ -293,8 +294,8 @@ const MEDIUM: Item[] = [
   },
 ]
 
-/** Hard: three courses of action; any combination of them can follow. */
-const HARD: Item[] = [
+/** Medium also includes these three-course questions (the earlier Hard set). */
+const SHORT_HARD: Item[] = [
   {
     statement: 'Cases of a contagious viral fever are rising rapidly in a city.',
     courses: [
@@ -441,9 +442,9 @@ const HARD: Item[] = [
   },
 ]
 
-const BANK: Record<Level, Item[]> = { easy: EASY, medium: MEDIUM, hard: HARD }
+const BANK: Record<Level, Item[]> = { easy: EASY, medium: [...MEDIUM, ...SHORT_HARD], hard: HARD }
 
-export const COA_BANK_SIZE: Record<CoaDifficulty, number> = { easy: EASY.length, medium: MEDIUM.length, hard: HARD.length, mixed: EASY.length + MEDIUM.length + HARD.length }
+export const COA_BANK_SIZE: Record<CoaDifficulty, number> = { easy: EASY.length, medium: MEDIUM.length + SHORT_HARD.length, hard: HARD.length, mixed: EASY.length + MEDIUM.length + SHORT_HARD.length + HARD.length }
 
 const HINTS = [
   'A course of action follows if it is practical and solves or reduces the problem.',

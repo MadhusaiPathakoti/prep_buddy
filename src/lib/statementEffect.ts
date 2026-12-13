@@ -1,4 +1,5 @@
 import type { MCQQuestion } from './generators'
+import { HARD } from './statementHard/effect'
 
 /**
  * Statement & Effect (a Mains-level Reasoning topic): an event or decision is described, and the player picks the option that is
@@ -10,8 +11,8 @@ export type EffectDifficulty = 'easy' | 'medium' | 'hard' | 'mixed'
 type Level = Exclude<EffectDifficulty, 'mixed'>
 
 /** [option text, why — completes "Option (x) …"] */
-type Opt = [string, string]
-interface Item {
+export type Opt = [string, string]
+export interface Item {
   statement: string
   /** 'not' asks for the option that will NOT be an effect */
   ask?: 'not'
@@ -325,8 +326,8 @@ const MEDIUM: Item[] = [
   },
 ]
 
-/** Hard: longer statements, close distractors, some "NOT an effect" questions and some where "None of these" is right. */
-const HARD: Item[] = [
+/** Medium also includes these questions, with "NOT an effect" and "None of these" (the earlier Hard set). */
+const SHORT_HARD: Item[] = [
   {
     statement:
       "The central government has announced that from next year all new two-wheelers must be fitted with anti-lock braking systems (ABS). The requirement is expected to add about ₹6,000 to each vehicle's price.",
@@ -484,9 +485,9 @@ const HARD: Item[] = [
   },
 ]
 
-const BANK: Record<Level, Item[]> = { easy: EASY, medium: MEDIUM, hard: HARD }
+const BANK: Record<Level, Item[]> = { easy: EASY, medium: [...MEDIUM, ...SHORT_HARD], hard: HARD }
 
-export const EFFECT_BANK_SIZE: Record<EffectDifficulty, number> = { easy: EASY.length, medium: MEDIUM.length, hard: HARD.length, mixed: EASY.length + MEDIUM.length + HARD.length }
+export const EFFECT_BANK_SIZE: Record<EffectDifficulty, number> = { easy: EASY.length, medium: MEDIUM.length + SHORT_HARD.length, hard: HARD.length, mixed: EASY.length + MEDIUM.length + SHORT_HARD.length + HARD.length }
 
 const HINTS = [
   'An effect happens AFTER the event and because of it. A reason for the event is a cause, not an effect.',
