@@ -101,6 +101,13 @@ export const REASONING_GAMES = [
     icon: '⚖️',
   },
   {
+    id: 'statement-effect',
+    title: 'Statement & Effect',
+    description: 'Mains level · an event or decision is described — pick its likely effect and dodge the causes, "should" suggestions and exaggerations. Every option explained after the session.',
+    to: '/reasoning/statement-effect',
+    icon: '⇢',
+  },
+  {
     id: 'coded-inequality',
     title: 'Coded Inequality',
     description: 'Symbols like @ # % $ & ^ stand for "greater than", "not less than", "neither greater nor less than"… Decode the statements (clauses sharing a letter) and decide which of two or three conclusions follow.',
