@@ -250,9 +250,11 @@ function MCQQuizRunnerBase({ gameId, questions, onExit, onRestart, showCorrectIn
           ) : (
             <div
               className={
-                current.termSmall
-                  ? 'whitespace-pre-line text-lg font-semibold leading-relaxed text-slate-900 dark:text-slate-100 sm:text-xl'
-                  : 'whitespace-pre-line text-2xl font-bold leading-snug tracking-tight text-slate-900 dark:text-slate-100 sm:text-3xl'
+                current.termLeft
+                  ? 'whitespace-pre-line text-left text-base font-medium leading-relaxed text-slate-900 dark:text-slate-100 sm:text-lg'
+                  : current.termSmall
+                    ? 'whitespace-pre-line text-lg font-semibold leading-relaxed text-slate-900 dark:text-slate-100 sm:text-xl'
+                    : 'whitespace-pre-line text-2xl font-bold leading-snug tracking-tight text-slate-900 dark:text-slate-100 sm:text-3xl'
               }
             >
               {current.term}

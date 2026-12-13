@@ -276,6 +276,8 @@ export interface MCQQuestion {
   contextBig?: boolean
   /** Show the term in a smaller, sentence-friendly size (e.g. a fill-in-the-blank sentence). Optional. */
   termSmall?: boolean
+  /** Left-align the term (e.g. a statement followed by paragraphs of arguments). Optional. */
+  termLeft?: boolean
   /** Never show a speaker/phonetics for this term, even when the runner has `pronounce.term` on (e.g. it is a sentence or Hindi). Optional. */
   noPronounce?: boolean
   /** A drawing of the walk / points the question is about, shown with the question in the final review. Optional. */

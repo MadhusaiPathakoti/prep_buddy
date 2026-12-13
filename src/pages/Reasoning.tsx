@@ -94,6 +94,13 @@ export const REASONING_GAMES = [
     icon: '≥',
   },
   {
+    id: 'statement-arguments',
+    title: 'Statement & Arguments',
+    description: 'Mains level · "Should X be banned?" with two or three arguments — decide which are strong. Quick exam tips, and every argument explained after the session.',
+    to: '/reasoning/statement-arguments',
+    icon: '⚖️',
+  },
+  {
     id: 'coded-inequality',
     title: 'Coded Inequality',
     description: 'Symbols like @ # % $ & ^ stand for "greater than", "not less than", "neither greater nor less than"… Decode the statements (clauses sharing a letter) and decide which of two or three conclusions follow.',

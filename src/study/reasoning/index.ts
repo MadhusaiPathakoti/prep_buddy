@@ -12,6 +12,7 @@ import digitOperations from './guides/digit-operations'
 import digitPositions from './guides/digit-positions'
 import familyTree from './guides/family-tree'
 import statementConclusions from './guides/statement-conclusions'
+import statementArguments from './guides/statement-arguments'
 import numberLetterSeries from './guides/number-letter-series'
 import codingDecoding from './guides/coding-decoding'
 import syllogism from './guides/syllogism'
@@ -51,7 +52,7 @@ export const REASONING_GROUPS: ReasoningGroup[] = [
     title: 'Logic & statements',
     blurb: 'Coding, inequalities, syllogisms and input-output machines.',
     icon: '◐',
-    docs: [codingDecoding, statementConclusions, syllogism, inputOutput],
+    docs: [codingDecoding, statementConclusions, statementArguments, syllogism, inputOutput],
   },
   {
     id: 'people-places',
