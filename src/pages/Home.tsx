@@ -3,6 +3,7 @@ import { ALL_MATH_GAMES } from '../lib/mathGames'
 import { ENGLISH_GAMES } from './English'
 import { REASONING_GAMES } from './Reasoning'
 import { TIMEPASS_GAMES } from '../lib/timepass/games'
+import { LESSONS } from '../lib/typing/lessons'
 
 const modules: { id: string; title: string; description: string; to: string; gameCount: number; icon: string; meta?: string }[] = [
   {
@@ -55,6 +56,15 @@ const modules: { id: string; title: string; description: string; to: string; gam
     gameCount: 0,
     meta: 'Computer · Banking',
     icon: '🌍',
+  },
+  {
+    id: 'typing',
+    title: 'Typing',
+    description: 'Touch typing from finger placement to full sentences, timed speed drills, WPM and accuracy analysis, and a replay of the keys and words you got wrong.',
+    to: '/typing',
+    gameCount: LESSONS.length,
+    meta: `${LESSONS.length} lessons · timed drills`,
+    icon: '⌨️',
   },
   {
     id: 'timepass',

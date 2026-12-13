@@ -169,6 +169,8 @@ const QuestionBankPage = lazy(() => import('./pages/awareness/QuestionBankPage')
 const CaQuiz = lazy(() => import('./pages/awareness/CaQuiz'))
 const DailyHome = lazy(() => import('./pages/daily/DailyHome'))
 const DailyQuiz = lazy(() => import('./pages/daily/DailyQuiz'))
+const TypingHub = lazy(() => import('./pages/typing/TypingHub'))
+const TypingPlay = lazy(() => import('./pages/typing/TypingPlay'))
 
 export default function App() {
   return (
@@ -344,6 +346,10 @@ export default function App() {
           <Route path="/timepass/nonogram" element={<Nonogram />} />
           <Route path="/timepass/memorymatrix" element={<MemoryMatrix />} />
           <Route path="/timepass/nback" element={<NBack />} />
+          <Route path="/typing" element={<TypingHub />} />
+          <Route path="/typing/lesson/:id" element={<TypingPlay />} />
+          <Route path="/typing/drill/:content/:secs" element={<TypingPlay />} />
+          <Route path="/typing/weak" element={<TypingPlay weak />} />
           <Route path="/daily" element={<DailyHome />} />
           <Route path="/daily/:section" element={<DailyQuiz />} />
           <Route path="/mocks" element={<MocksHome />} />
