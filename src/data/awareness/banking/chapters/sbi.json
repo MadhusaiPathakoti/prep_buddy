@@ -1,0 +1,368 @@
+{
+  "id": "sbi",
+  "sections": [
+    {
+      "id": "sbi-origins",
+      "title": "From the Presidency Banks to SBI",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **State Bank of India (SBI)** traces its roots to the **Bank of Calcutta**, founded on **2 June 1806**. It was renamed the **Bank of Bengal** in 1809. With the **Bank of Bombay (1840)** and the **Bank of Madras (1843)** it formed the three **Presidency Banks**. These three merged on **27 January 1921** to form the **Imperial Bank of India**. On the advice of the **All India Rural Credit Survey Committee** (chaired by **A. D. Gorwala**), the Imperial Bank was nationalised and became **SBI on 1 July 1955** under the **State Bank of India Act, 1955**."
+        },
+        {
+          "type": "timeline",
+          "title": "SBI timeline",
+          "items": [
+            ["2 Jun 1806", "Bank of Calcutta is founded"],
+            ["1809", "Bank of Calcutta renamed Bank of Bengal"],
+            ["1840", "Bank of Bombay is founded"],
+            ["1843", "Bank of Madras is founded"],
+            ["27 Jan 1921", "The three Presidency Banks merge into the Imperial Bank of India"],
+            ["1951", "All India Rural Credit Survey Committee (A. D. Gorwala) recommends a State-sponsored bank"],
+            ["1 Jul 1955", "Imperial Bank becomes the State Bank of India under the SBI Act, 1955"],
+            ["1959", "SBI (Subsidiary Banks) Act: eight state-associated banks become SBI subsidiaries"],
+            ["2008", "State Bank of Saurashtra merges into SBI"],
+            ["2010", "State Bank of Indore merges into SBI"],
+            ["1 Apr 2017", "Five remaining associates and Bharatiya Mahila Bank merge into SBI"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "How SBI came to be",
+          "items": [
+            ["Presidency Banks", "Bengal 1806, Bombay 1840, Madras 1843"],
+            ["Imperial Bank", "27 January 1921"],
+            ["Gorwala Committee", "Rural credit survey, 1951"],
+            ["SBI", "1 July 1955, SBI Act 1955"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Presidency Bank years in order",
+          "phrase": "Bengal Born first, Bombay Brought next, Madras Made last: 06, 40, 43, then all-in-one in ’21 and State in ’55.",
+          "letters": [
+            ["1806", "Bank of Calcutta (Bank of Bengal from 1809)"],
+            ["1840", "Bank of Bombay"],
+            ["1843", "Bank of Madras"],
+            ["1921", "Imperial Bank of India"],
+            ["1955", "State Bank of India"]
+          ],
+          "note": "SBI is the oldest of the banks that still exist in India because its roots go back to 1806."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Founding date versus nationalisation",
+          "text": "SBI was **not** part of the 1969 or 1980 bank nationalisations. It was already State-owned from **1 July 1955**. Do not confuse 1955 (SBI) with 1969 (14 banks) or 1980 (6 banks)."
+        }
+      ]
+    },
+    {
+      "id": "sbi-profile",
+      "title": "SBI at a glance",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Profile facts",
+          "rows": [
+            ["Full name", "State Bank of India"],
+            ["Formed", "1 July 1955"],
+            ["Governing law", "State Bank of India Act, 1955"],
+            ["Headquarters", "State Bank Bhavan, Madame Cama Road, Nariman Point, Mumbai"],
+            ["Current tagline", "The Banker to Every Indian"],
+            ["Older taglines", "Pure Banking, Nothing Else; The Nation Banks on Us; With You All the Way"],
+            ["Ownership", "Government of India holds the majority stake (well over 50%)"],
+            ["Type", "Public sector bank; India’s largest commercial bank by assets, deposits, branches and customers"],
+            ["Logo", "A blue circle with a keyhole cut, designed at NID Ahmedabad (1971)"],
+            ["Chairman appointed by", "Government of India, on the recommendation of the FSIB"],
+            ["D-SIB status", "Named a Domestic Systemically Important Bank in 2015 (with ICICI Bank)"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Why SBI is called the largest bank",
+          "items": [
+            "Largest bank in India by **balance-sheet size**, **deposits** and **loans**.",
+            "Largest **branch network** (over 22,000 branches) and the largest **ATM/ADWM network** in the country.",
+            "Serves **over 50 crore customers**.",
+            "Has the widest **overseas presence** of any Indian bank, with offices in about 30 countries.",
+            "It is the only Indian bank that regularly features in the **Fortune Global 500** list."
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "SBI’s identity card",
+          "phrase": "MUMBAI-55-KEYHOLE-EVERY: Mumbai head office, born ’55, keyhole logo, banker to Every Indian.",
+          "letters": [
+            ["Mumbai", "Headquarters at Nariman Point"],
+            ["55", "Formed 1 July 1955"],
+            ["Keyhole", "Logo designed at NID Ahmedabad"],
+            ["Every", "Tagline: The Banker to Every Indian"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "D-SIB bucket",
+          "text": "Among the D-SIBs, **SBI sits in the highest occupied bucket**. In the RBI’s 2023 list SBI moved up from bucket 3 to **bucket 4**, so it must keep an **additional Common Equity Tier 1 (CET1) buffer of 0.80%** of risk-weighted assets. ICICI Bank and HDFC Bank are the other two D-SIBs."
+        }
+      ]
+    },
+    {
+      "id": "sbi-associates",
+      "title": "Associate banks and the 2017 merger",
+      "icon": "🔗",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Under the **SBI (Subsidiary Banks) Act, 1959**, eight banks run by former princely states became **associate banks** of SBI. Two merged earlier (**Saurashtra in 2008, Indore in 2010**). The other five, along with **Bharatiya Mahila Bank (BMB)**, merged into SBI on **1 April 2017**. After this merger SBI entered the list of the world’s **top 50 banks** by assets."
+        },
+        {
+          "type": "table",
+          "title": "The eight associate banks",
+          "headers": ["Associate bank", "Merged into SBI"],
+          "rows": [
+            ["State Bank of Saurashtra", "2008"],
+            ["State Bank of Indore", "2010"],
+            ["State Bank of Bikaner & Jaipur", "1 April 2017"],
+            ["State Bank of Hyderabad", "1 April 2017"],
+            ["State Bank of Mysore", "1 April 2017"],
+            ["State Bank of Patiala", "1 April 2017"],
+            ["State Bank of Travancore", "1 April 2017"],
+            ["Bharatiya Mahila Bank (not an associate)", "1 April 2017"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The five that merged in 2017",
+          "phrase": "B-H-M-P-T: Big Hyderabadi Mutton Pleases Travellers (plus BMB).",
+          "letters": [
+            ["B", "State Bank of Bikaner & Jaipur"],
+            ["H", "State Bank of Hyderabad"],
+            ["M", "State Bank of Mysore"],
+            ["P", "State Bank of Patiala"],
+            ["T", "State Bank of Travancore"]
+          ],
+          "note": "Bharatiya Mahila Bank (set up in 2013 for women) also merged on the same day, 1 April 2017."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two different dates",
+          "text": "Saurashtra (2008) and Indore (2010) merged **before** 2017. A question asking which bank merged in 2017 will not have Saurashtra or Indore as the right answer."
+        }
+      ]
+    },
+    {
+      "id": "sbi-leadership",
+      "title": "Chairpersons and governance",
+      "icon": "👔",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "SBI is headed by a **Chairman**, assisted by **Managing Directors**. The Government of India appoints the Chairman on the recommendation of the **Financial Services Institutions Bureau (FSIB)**, which replaced the **Banks Board Bureau (BBB)** in 2022."
+        },
+        {
+          "type": "table",
+          "title": "Chairpersons to remember",
+          "headers": ["Chairperson", "Why it matters"],
+          "rows": [
+            ["John Mathai", "First Chairman of SBI (1955)"],
+            ["Arundhati Bhattacharya", "First woman Chairperson (2013 to 2017)"],
+            ["Rajnish Kumar", "Chairman 2017 to 2020"],
+            ["Dinesh Kumar Khara", "Chairman October 2020 to August 2024"],
+            ["Challa Sreenivasulu (C. S.) Setty", "Took charge as Chairman on 28 August 2024; earlier an SBI Managing Director"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Recent chairmen in order",
+          "phrase": "Ron Drives Safe: Rajnish → Dinesh (Khara) → Setty.",
+          "letters": [
+            ["R", "Rajnish Kumar (2017 to 2020)"],
+            ["D", "Dinesh Kumar Khara (2020 to 2024)"],
+            ["S", "C. S. Setty (from August 2024)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Who recommends the SBI chief?",
+          "text": "Since 2022 it is the **FSIB**, not the BBB. The FSIB also recommends heads of other public sector banks and public sector insurers."
+        }
+      ]
+    },
+    {
+      "id": "sbi-group",
+      "title": "SBI group companies",
+      "icon": "🏢",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Key subsidiaries",
+          "headers": ["Company", "Business", "Remember"],
+          "rows": [
+            ["SBI Funds Management (SBI Mutual Fund)", "Asset management", "Set up in 1987; first non-UTI mutual fund in India; now India’s largest AMC"],
+            ["SBI Life Insurance", "Life insurance", "Joint venture with BNP Paribas Cardif (2001)"],
+            ["SBI General Insurance", "General insurance", "Started operations in 2010"],
+            ["SBI Cards and Payment Services (SBI Card)", "Credit cards", "Launched in 1998 (originally with GE Capital)"],
+            ["SBI Capital Markets (SBICAPS)", "Investment banking", "Set up in 1986"],
+            ["SBI DFHI", "Primary dealer in government securities", "Formed from the Discount and Finance House of India"],
+            ["SBI Pension Funds", "Pension fund manager under NPS", "One of the PFRDA-registered pension fund managers"],
+            ["SBI Payment Services", "Merchant acquiring and payments", "Runs SBI’s POS and payment acceptance business"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Overseas arms",
+          "items": [
+            "Subsidiaries abroad include **SBI (Mauritius)**, **SBI Canada Bank**, **SBI California**, **Bank SBI Indonesia** and **SBI UK**.",
+            "SBI also runs an **IFSC Banking Unit at GIFT City**, Gandhinagar."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Yes Bank rescue",
+          "text": "In **March 2020** SBI led the rescue of **Yes Bank** under the **Yes Bank Reconstruction Scheme, 2020** and became its largest shareholder. In **2025** SBI sold part of that stake to Japan’s **Sumitomo Mitsui Banking Corporation (SMBC)**."
+        }
+      ]
+    },
+    {
+      "id": "sbi-digital",
+      "title": "Digital banking and popular schemes",
+      "icon": "📱",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "SBI digital platforms",
+          "rows": [
+            ["YONO", "You Only Need One: SBI’s integrated banking and lifestyle app, launched 24 November 2017"],
+            ["YONO Business", "Corporate and business banking version of YONO"],
+            ["YONO Krishi", "Agriculture services inside YONO, for farmers"],
+            ["BHIM SBI Pay", "SBI’s UPI app"],
+            ["SBI Quick", "Missed-call and SMS banking"],
+            ["OnlineSBI", "SBI’s internet banking portal (onlinesbi.sbi)"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Deposit schemes in the news",
+          "headers": ["Scheme", "What it is"],
+          "rows": [
+            ["Amrit Kalash", "Special fixed deposit of 400 days"],
+            ["Amrit Vrishti", "Special fixed deposit of 444 days, launched July 2024"],
+            ["Har Ghar Lakhpati", "Recurring deposit to help build a corpus of ₹1 lakh or more, launched January 2025"],
+            ["SBI Patrons", "Fixed deposit with extra benefits for super senior citizens (80 years and above), launched January 2025"],
+            ["SBI Green Rupee Term Deposit", "Deposit whose money funds green (environment-friendly) projects"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Special FD days",
+          "phrase": "Kalash holds 400, Vrishti rains 444.",
+          "letters": [
+            ["400", "Amrit Kalash"],
+            ["444", "Amrit Vrishti"]
+          ],
+          "note": "Special schemes are opened and closed often; check that a scheme is still open before quoting its rate."
+        }
+      ]
+    },
+    {
+      "id": "sbi-news",
+      "title": "SBI news and updates",
+      "icon": "📰",
+      "blocks": [
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "How to use this section",
+          "text": "These are the SBI developments most often asked in 2025-26 papers. News changes fast: read the latest SBI quarterly results and press releases in the month before your exam."
+        },
+        {
+          "type": "timeline",
+          "title": "Recent SBI developments",
+          "items": [
+            ["Mar 2020", "SBI leads the Yes Bank reconstruction and becomes its largest shareholder"],
+            ["Dec 2023", "RBI moves SBI to bucket 4 of the D-SIB list (extra CET1 of 0.80%)"],
+            ["15 Feb 2024", "Supreme Court strikes down the Electoral Bond Scheme; SBI, the only bank authorised to sell the bonds, is told to share bond data with the Election Commission"],
+            ["Jul 2024", "SBI launches the 444-day Amrit Vrishti fixed deposit"],
+            ["28 Aug 2024", "C. S. Setty takes charge as SBI Chairman, succeeding Dinesh Kumar Khara"],
+            ["Jan 2025", "SBI launches the Har Ghar Lakhpati RD and SBI Patrons FD"],
+            ["May 2025", "SBI reports a net profit of about ₹70,900 crore for FY 2024-25, the highest by any Indian bank"],
+            ["2025", "SBI sells part of its Yes Bank stake to Japan’s SMBC"],
+            ["Jul 2025", "SBI raises ₹25,000 crore through a Qualified Institutional Placement (QIP)"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Standing facts that news questions lean on",
+          "items": [
+            "SBI was the **only authorised bank** for the sale and redemption of **Electoral Bonds** (scheme notified in 2018).",
+            "**SBI Research** publishes the economic report **Ecowrap**.",
+            "**SBI Foundation** is SBI’s CSR arm; **SBI Youth for India** is its rural development fellowship.",
+            "SBI is the agency bank that handles a large share of **government business** (tax collection, pensions and government payments) on behalf of the RBI."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sbi-traps",
+      "title": "Common exam traps",
+      "icon": "⚠️",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Don’t mix these up",
+          "items": [
+            "SBI formed: **1 July 1955**. Imperial Bank formed: **27 January 1921**. Bank of Calcutta: **2 June 1806**.",
+            "SBI Act: **1955**. SBI (Subsidiary Banks) Act: **1959**.",
+            "The committee behind SBI was the **All India Rural Credit Survey Committee (A. D. Gorwala)**, not the Narasimham Committee.",
+            "First Chairman: **John Mathai**. First woman Chairperson: **Arundhati Bhattacharya**.",
+            "The SBI Chairman is recommended by the **FSIB** (since 2022), not by the RBI.",
+            "YONO stands for **You Only Need One**, launched in **2017**."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Imperial Bank was not the RBI",
+          "text": "Before the RBI was set up in **1935**, the Imperial Bank of India did some central-banking work, such as acting as banker to the Government. It was never India’s central bank by law. The RBI is the central bank; SBI is a commercial bank."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "SBI traces its roots to the Bank of Calcutta (2 June 1806), renamed Bank of Bengal in 1809.",
+    "Presidency Banks: Bengal (1806), Bombay (1840), Madras (1843); merged into the Imperial Bank of India on 27 January 1921.",
+    "SBI was formed on 1 July 1955 under the SBI Act, 1955, on the advice of the All India Rural Credit Survey Committee (A. D. Gorwala).",
+    "SBI (Subsidiary Banks) Act, 1959 made eight state-associated banks SBI subsidiaries.",
+    "Saurashtra merged in 2008, Indore in 2010; the other five associates and Bharatiya Mahila Bank merged on 1 April 2017.",
+    "Headquarters: State Bank Bhavan, Nariman Point, Mumbai. Tagline: The Banker to Every Indian.",
+    "SBI is India’s largest commercial bank; the Government of India holds the majority stake.",
+    "SBI is a D-SIB (since 2015); from the 2023 list it is in bucket 4 with an extra CET1 of 0.80%.",
+    "First Chairman: John Mathai; first woman Chairperson: Arundhati Bhattacharya (2013 to 2017).",
+    "C. S. Setty became SBI Chairman on 28 August 2024, succeeding Dinesh Kumar Khara; the FSIB recommends the Chairman.",
+    "SBI Mutual Fund (1987) was India’s first non-UTI mutual fund; SBI Life is a JV with BNP Paribas Cardif.",
+    "YONO (You Only Need One) was launched on 24 November 2017.",
+    "SBI was the only authorised bank for Electoral Bonds; the Supreme Court struck the scheme down on 15 February 2024.",
+    "SBI led the Yes Bank rescue in March 2020 and sold part of its stake to SMBC in 2025.",
+    "Special FDs: Amrit Kalash (400 days), Amrit Vrishti (444 days, July 2024)."
+  ],
+  "mindmap": {
+    "center": "State Bank of India",
+    "branches": [
+      { "label": "Origins", "children": ["Bank of Calcutta 1806", "Presidency Banks", "Imperial Bank 1921", "SBI 1 July 1955"] },
+      { "label": "Profile", "children": ["HQ: Nariman Point, Mumbai", "Banker to Every Indian", "Keyhole logo", "Govt majority stake"] },
+      { "label": "Mergers", "children": ["SBI Subsidiary Act 1959", "Saurashtra 2008", "Indore 2010", "5 associates + BMB 2017"] },
+      { "label": "Leadership", "children": ["John Mathai: first", "Arundhati: first woman", "Khara 2020 to 2024", "C. S. Setty from 2024", "Picked via FSIB"] },
+      { "label": "Group", "children": ["SBI Mutual Fund 1987", "SBI Life", "SBI Card", "SBICAPS", "SBI DFHI"] },
+      { "label": "Digital", "children": ["YONO 2017", "YONO Krishi", "BHIM SBI Pay", "SBI Quick"] },
+      { "label": "News", "children": ["Electoral bonds verdict 2024", "D-SIB bucket 4", "Yes Bank stake to SMBC", "₹25,000 cr QIP 2025"] }
+    ]
+  }
+}

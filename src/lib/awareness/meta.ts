@@ -66,4 +66,5 @@ export const BANKING_CHAPTERS: CaChapterMeta[] = [
   { id: 'negotiable-instruments', number: 32, title: 'Negotiable Instruments', tagline: 'Cheques, bills, notes and the 1881 Act', icon: '✍️', theme: 'orange' },
   { id: 'financial-terms', number: 33, title: 'Financial Terms & Abbreviations', tagline: 'Key terms and full forms to recognise at sight', icon: '🔤', theme: 'indigo' },
   { id: 'currency-system', number: 34, title: 'Currency System in India', tagline: 'Notes, coins, RBI issue and soiled notes', icon: '💵', theme: 'emerald' },
+  { id: 'sbi', number: 35, title: 'State Bank of India: Profile & Updates', tagline: 'History, mergers, chairpersons, group companies and recent news', icon: '🏛️', theme: 'sky' },
 ]
