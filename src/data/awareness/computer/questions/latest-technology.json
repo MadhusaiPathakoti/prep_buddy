@@ -518,5 +518,11 @@
     "answer": 2,
     "explain": "Message Queuing Telemetry Transport is a common exam expansion; historically it was MQ Telemetry Transport, and the standard now has no official expansion.",
     "section": "iiot-mqtt-ble"
-  }
+  },
+  { "id": "latest-technology-41", "q": "Gmail and Microsoft 365, used directly over the internet, are examples of which cloud service model?", "options": ["IaaS", "PaaS", "SaaS", "DaaS"], "answer": 2, "explain": "Software as a Service (SaaS) delivers complete, ready-to-use software over the internet.", "section": "cloud-computing" },
+  { "id": "latest-technology-42", "q": "A cloud model that rents out virtual servers, storage and networks, such as AWS EC2, is:", "options": ["Infrastructure as a Service", "Software as a Service", "Platform as a Service", "Network as a Service"], "answer": 0, "explain": "IaaS provides the basic infrastructure; the customer manages the operating system, apps and data.", "section": "cloud-computing" },
+  { "id": "latest-technology-43", "q": "Google App Engine, which gives developers a ready platform to build and run apps without managing servers, is an example of:", "options": ["SaaS", "PaaS", "IaaS", "On-premise software"], "answer": 1, "explain": "Platform as a Service (PaaS) provides a platform; the developer manages only the app and data.", "section": "cloud-computing" },
+  { "id": "latest-technology-44", "q": "A cloud that combines a private cloud with a public cloud is called a:", "options": ["Community cloud", "Public cloud", "Private cloud", "Hybrid cloud"], "answer": 3, "explain": "A hybrid cloud mixes public and private clouds, for example keeping sensitive data private and using the public cloud for extra capacity.", "section": "cloud-computing" },
+  { "id": "latest-technology-45", "q": "The core technology that lets many virtual machines run on one physical server, making cloud computing possible, is:", "options": ["Virtualisation", "Defragmentation", "Compilation", "Multiplexing"], "answer": 0, "explain": "Virtualisation splits one physical machine into many virtual machines and is the foundation of the cloud.", "section": "cloud-computing" },
+  { "id": "latest-technology-46", "q": "The Government of India's cloud computing initiative is named:", "options": ["DigiLocker", "Aadhaar", "MeghRaj", "BharatNet"], "answer": 2, "explain": "MeghRaj is the Government of India's cloud (GI Cloud) initiative for e-governance services.", "section": "cloud-computing" }
 ]

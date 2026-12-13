@@ -483,6 +483,46 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cloud-computing",
+      "title": "Cloud Computing - Service and Deployment Models",
+      "icon": "☁️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Cloud computing** means using computing resources (servers, storage, databases, software) over the **internet**, on demand, and paying only for what you use, instead of owning the hardware. Examples of providers: **Amazon Web Services (AWS)**, **Microsoft Azure** and **Google Cloud**."
+        },
+        {
+          "type": "table",
+          "title": "Service models",
+          "headers": ["Model", "Provider gives", "You manage", "Example"],
+          "rows": [
+            ["IaaS (Infrastructure as a Service)", "Virtual servers, storage, networks", "OS, apps and data", "AWS EC2, Azure Virtual Machines"],
+            ["PaaS (Platform as a Service)", "A ready platform to build and run apps", "Only your app and data", "Google App Engine, Heroku"],
+            ["SaaS (Software as a Service)", "Complete software over the internet", "Nothing but your use and data", "Gmail, Microsoft 365, Google Docs"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Deployment models and key terms",
+          "rows": [
+            ["Public cloud", "Owned by a provider and shared by many customers"],
+            ["Private cloud", "Used by one organisation only; more control and security"],
+            ["Hybrid cloud", "A mix of public and private clouds"],
+            ["Community cloud", "Shared by organisations with common needs, e.g. government departments or banks"],
+            ["Virtualisation", "Running many virtual machines on one physical server: the technology behind the cloud"],
+            ["Scalability / elasticity", "Adding or removing resources quickly as demand changes"],
+            ["Pay-as-you-go", "Paying only for the resources actually used"],
+            ["MeghRaj", "Government of India's cloud computing initiative (GI Cloud)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "Gmail and Microsoft 365 are **SaaS**, not IaaS. Remember the stack from bottom to top: **IaaS → PaaS → SaaS**; the higher you go, the less you manage yourself."
+        }
+      ]
     }
   ],
   "revision": [
@@ -500,15 +540,17 @@
     "Kevin Ashton introduced the term Internet of Things in 1999; RFID = Radio Frequency Identification.",
     "IoT milestones: CMU Coke machine 1982, internet toaster 1990 (Romkey and Hackett).",
     "TLS, DTLS and IPsec are general network-security techniques; DTLS commonly runs over UDP.",
-    "IIoT is industrial IoT; MQTT is a lightweight publish-subscribe messaging protocol; BLE is Bluetooth Low Energy."
+    "IIoT is industrial IoT; MQTT is a lightweight publish-subscribe messaging protocol; BLE is Bluetooth Low Energy.",
+    "Cloud models: IaaS = infrastructure (AWS EC2), PaaS = platform (Google App Engine), SaaS = ready software (Gmail, Microsoft 365).",
+    "Cloud deployment: public, private, hybrid, community; virtualisation is the core technology; MeghRaj = Government of India's cloud."
   ],
   "mindmap": {
     "center": "Latest Technology",
     "branches": [
       { "label": "AI basics", "children": ["AI > ML > Deep learning", "NLP", "McCarthy: Father of AI", "Dartmouth 1956"] },
       { "label": "AI landmarks", "children": ["LISP 1958", "ELIZA 1966", "Siri 2011", "Watson 2011", "Sophia 2017"] },
-      { "label": "Chatbots", "children": ["ChatGPT: OpenAI", "Claude: Anthropic", "Gemini: Google", "Grok: xAI", "Copilot: Microsoft"] },
-      { "label": "ChatGPT", "children": ["Launched 30 Nov 2022", "Generative Pre-trained Transformer", "LLM based", "Narrow AI"] },
+      { "label": "Chatbots", "children": ["ChatGPT: OpenAI, 30 Nov 2022", "Claude: Anthropic", "Gemini: Google", "Grok: xAI", "Copilot: Microsoft"] },
+      { "label": "Cloud computing", "children": ["IaaS: infrastructure", "PaaS: platform", "SaaS: Gmail, Microsoft 365", "Public, private, hybrid"] },
       { "label": "Blockchain", "children": ["Distributed ledger", "Hash-linked blocks", "Bitcoin 2009", "Public / private / hybrid"] },
       { "label": "IoT origins", "children": ["Kevin Ashton 1999", "RFID", "CMU Coke machine 1982", "Internet toaster 1990"] },
       { "label": "IoT use and security", "children": ["Smart homes", "Healthcare wearables", "Connected vehicles", "TLS / DTLS / IPsec"] },

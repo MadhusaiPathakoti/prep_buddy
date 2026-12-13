@@ -1,0 +1,312 @@
+{
+  "id": "banking-cyber-tech",
+  "sections": [
+    {
+      "id": "cyber-threats",
+      "title": "Cyber Threats to Banks and Customers",
+      "icon": "🦠",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Malware and attacks",
+          "headers": ["Threat", "What it does", "Banking example"],
+          "rows": [
+            ["Phishing", "Fake email, SMS or website that tricks you into sharing details", "'Your KYC has expired, click here' messages"],
+            ["Vishing / smishing", "Phishing by voice call / SMS", "Caller posing as bank staff asks for OTP"],
+            ["Ransomware", "Encrypts data and demands payment to unlock it", "Bank or co-operative bank systems locked until ransom is paid"],
+            ["Trojan", "Looks like a useful program but hides malicious code; does not self-replicate", "Fake banking app that steals login details (banking trojan)"],
+            ["Worm", "Spreads by itself across networks without a host file", "Network slowed or shut down across branches"],
+            ["Virus", "Attaches to a host file and spreads when the file runs", "Infected email attachment"],
+            ["Keylogger / spyware", "Secretly records keystrokes or activity", "Captures net-banking passwords"],
+            ["Mule account", "Account used to receive and move stolen money", "Fraud money passed through many small accounts"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "A **worm** spreads **on its own**; a **virus** needs a **host file** and a user action; a **trojan** **pretends** to be useful and does not replicate. Ransomware is about **extortion**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Tell the malware apart",
+          "phrase": "Virus Hitchhikes, Worm Wanders, Trojan Tricks, Ransomware Ransoms",
+          "letters": [["Virus", "Needs a host file"], ["Worm", "Self-spreading over networks"], ["Trojan", "Disguised as useful software"], ["Ransomware", "Encrypts and demands money"]]
+        }
+      ]
+    },
+    {
+      "id": "defences",
+      "title": "Defences: Firewall, 2FA, Tokenisation",
+      "icon": "🛡️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Protective measures",
+          "rows": [
+            ["Firewall", "Hardware or software that filters network traffic by rules, blocking unauthorised access"],
+            ["Two-factor authentication (2FA)", "Two different factors, e.g. password (know) + OTP on phone (have)"],
+            ["AFA", "Additional Factor of Authentication: RBI's term for the extra check (OTP, PIN, biometric) required for card-not-present and digital payments"],
+            ["Encryption / HTTPS", "Scrambles data in transit; look for https and the padlock on banking sites"],
+            ["Card tokenisation", "Card number replaced by a unique token; merchants may not store full card data (card-on-file tokenisation from 1 October 2022)"],
+            ["Antivirus and patching", "Detect malware and close known security holes"],
+            ["Transaction alerts", "SMS/email for every transaction so that fraud is noticed at once"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Customer safety rules",
+          "items": [
+            "Never share OTP, PIN, CVV or passwords: banks never ask for them",
+            "Do not install screen-sharing apps at a caller's request",
+            "Report fraud to the bank immediately and call **1930** or visit cybercrime.gov.in",
+            "Reporting a third-party fraud within **3 working days** means **zero liability** (RBI, 2017)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rbi-cyber-framework",
+      "title": "RBI Cyber Security Framework for Banks (2016)",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On **2 June 2016** RBI issued the **Cyber Security Framework in Banks**. It requires every bank to treat cyber risk as separate from general IT risk and to be ready to detect, respond to and recover from attacks."
+        },
+        {
+          "type": "keyvalue",
+          "title": "What banks must have",
+          "rows": [
+            ["Cyber security policy", "A board-approved policy, distinct from the general IT and IS security policy"],
+            ["Cyber Crisis Management Plan (CCMP)", "A plan to detect, respond to, recover from and contain cyber incidents"],
+            ["C-SOC", "Cyber Security Operations Centre: watches the bank's systems round the clock"],
+            ["Incident reporting", "Unusual cyber incidents to be reported to RBI within 2 to 6 hours"],
+            ["Cyber security preparedness indicators", "Measures to track readiness, reviewed by the board"],
+            ["CSITE cell", "Cyber Security and Information Technology Examination cell, set up by RBI in 2015 to examine banks' IT and cyber security"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Framework essentials",
+          "phrase": "Policy, Plan, Watch, Report: P-C-C-R",
+          "letters": [["P", "Board-approved cyber security Policy"], ["C", "Cyber Crisis Management Plan"], ["C", "C-SOC watching 24x7"], ["R", "Report incidents to RBI in 2-6 hours"]],
+          "note": "Urban co-operative banks got a graded cyber security framework later, based on their size and digital depth."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "**2-6 hours** is RBI's reporting window for banks under the 2016 framework. **6 hours** is CERT-In's window (2022 directions) for reporting cyber incidents nationally."
+        }
+      ]
+    },
+    {
+      "id": "rbi-directions",
+      "title": "Other RBI Security Directions",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Key RBI directions",
+          "items": [
+            ["July 2017", "Customer liability rules: zero liability if a third-party fraud is reported within 3 working days"],
+            ["April 2018", "Payment data localisation: all payment-system data must be stored only in India"],
+            ["February 2021", "Master Direction on Digital Payment Security Controls for banks"],
+            ["October 2022", "Card-on-file tokenisation: merchants cannot store full card details"],
+            ["April 2023", "Master Direction on Outsourcing of IT Services"],
+            ["November 2023", "Master Direction on IT Governance, Risk, Controls and Assurance Practices (effective 1 April 2024)"],
+            ["2025", "Banks told to move websites to the exclusive '.bank.in' domain (deadline 31 October 2025) so customers can spot genuine bank sites"],
+            ["2025", "Directions on authentication for digital payments: at least two factors, with risk-based checks beyond SMS OTP allowed (from 1 April 2026)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "**.bank.in** is for banks; **.fin.in** is planned for other financial entities. The registrar for bank.in is **IDRBT**, RBI's technology institute in Hyderabad."
+        }
+      ]
+    },
+    {
+      "id": "ai-in-banking",
+      "title": "Artificial Intelligence in Banking",
+      "icon": "🤖",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Where banks use AI",
+          "headers": ["Use", "How AI helps"],
+          "rows": [
+            ["Fraud detection", "Spots unusual transactions and mule accounts in real time"],
+            ["Chatbots and virtual assistants", "Answer customer queries 24x7"],
+            ["Credit scoring", "Assesses borrowers using more data than a credit score alone"],
+            ["KYC and onboarding", "Face matching, document reading (OCR), video KYC checks"],
+            ["Risk and compliance", "Anti-money-laundering (AML) monitoring and regulatory reporting"],
+            ["Robo-advisors", "Automated investment advice based on goals and risk appetite"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "AI initiatives to know",
+          "rows": [
+            ["MuleHunter.AI", "AI model built by the Reserve Bank Innovation Hub (RBIH) to help banks detect mule accounts; announced December 2024"],
+            ["FREE-AI", "Framework for Responsible and Ethical Enablement of AI: RBI committee report (August 2025, chaired by Pushpak Bhattacharyya) on safe AI use in finance"],
+            ["SIA (SBI Intelligent Assistant)", "SBI's AI chatbot for customer queries, launched 2017"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "text": "Risks of AI in banking include **bias** in lending decisions, lack of **explainability** ('black box'), **deepfakes** used for fraud, and data-privacy concerns. That is why RBI's FREE-AI report stresses fairness, accountability and human oversight."
+        }
+      ]
+    },
+    {
+      "id": "blockchain",
+      "title": "Blockchain and Crypto in Banking",
+      "icon": "⛓️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Basics",
+          "rows": [
+            ["Blockchain", "A shared, tamper-resistant digital ledger where records are kept in linked blocks"],
+            ["DLT", "Distributed Ledger Technology: the wider family to which blockchain belongs"],
+            ["Smart contract", "Code on a blockchain that runs automatically when conditions are met"],
+            ["Banking uses", "Trade finance and letters of credit, cross-border payments, KYC sharing, CBDC"],
+            ["Bitcoin", "The first cryptocurrency (2009), created by the pseudonymous Satoshi Nakamoto"]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Crypto in India",
+          "items": [
+            ["April 2018", "RBI barred regulated entities from dealing in virtual currencies"],
+            ["March 2020", "Supreme Court struck down that RBI circular (Internet and Mobile Association of India v. RBI)"],
+            ["2022", "Union Budget: 30% tax on income from virtual digital assets (VDAs) plus 1% TDS"],
+            ["2022", "RBI launched the e-Rupee (CBDC) pilots, its own digital currency"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "Cryptocurrencies are **not legal tender** in India, but owning them is **not banned**: income from them is taxed. The **e-Rupee** is the only RBI-issued digital currency."
+        }
+      ]
+    },
+    {
+      "id": "cloud-banking",
+      "title": "Cloud Computing in Banking",
+      "icon": "☁️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Cloud service models",
+          "headers": ["Model", "What you get", "Example"],
+          "rows": [
+            ["IaaS (Infrastructure as a Service)", "Servers, storage and networks on rent", "AWS EC2, Microsoft Azure VMs"],
+            ["PaaS (Platform as a Service)", "A platform to build and run apps without managing servers", "Google App Engine"],
+            ["SaaS (Software as a Service)", "Ready-to-use software over the internet", "Gmail, Microsoft 365, cloud-based CRM"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Deployment models and banking rules",
+          "rows": [
+            ["Public cloud", "Shared infrastructure owned by a provider"],
+            ["Private cloud", "Used by one organisation only: preferred for sensitive bank data"],
+            ["Hybrid cloud", "Mix of public and private"],
+            ["Community cloud", "Shared by organisations with common needs, e.g. a financial-sector cloud"],
+            ["Data localisation", "RBI requires payment data to be stored only in India"],
+            ["Financial-sector cloud", "RBI announced (2023) a cloud facility for the financial sector, to be run with IFTAS"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Cloud layers, bottom to top",
+          "phrase": "I Prefer Software: IaaS → PaaS → SaaS",
+          "letters": [["I", "IaaS: you manage the most"], ["P", "PaaS: you manage only your app"], ["S", "SaaS: provider manages everything"]]
+        }
+      ]
+    },
+    {
+      "id": "rbi-initiatives",
+      "title": "RBI Tech Initiatives",
+      "icon": "🚀",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "RBI platforms and bodies",
+          "headers": ["Initiative", "Year", "Purpose"],
+          "rows": [
+            ["Regulatory Sandbox", "2019", "Lets fintechs test new products live under RBI watch with relaxed rules"],
+            ["RBIH (Reserve Bank Innovation Hub)", "2022", "RBI's wholly owned subsidiary in Bengaluru for financial innovation"],
+            ["DAKSH", "2022", "RBI's advanced supervisory monitoring system (SupTech)"],
+            ["UDGAM", "2023", "Portal to search unclaimed deposits across banks in one place"],
+            ["Sarthi", "2023", "RBI's internal workflow digitisation system"],
+            ["PRAVAAH", "2024", "Portal for applying online for RBI licences, approvals and authorisations"],
+            ["ULI", "2024", "Unified Lending Interface for quick, data-backed loans"],
+            ["e-Rupee", "2022", "Central Bank Digital Currency"],
+            ["MuleHunter.AI", "2024", "AI tool from RBIH to detect mule accounts"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "**IDRBT** (Institute for Development and Research in Banking Technology, Hyderabad, 1996) is RBI's banking-technology institute. **IFTAS** is RBI's IT subsidiary that runs SFMS and the financial network INFINET."
+        }
+      ]
+    },
+    {
+      "id": "sbi-tech",
+      "title": "SBI Digital and Tech Initiatives",
+      "icon": "📱",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "SBI platforms",
+          "rows": [
+            ["YONO", "You Only Need One: SBI's digital banking and lifestyle app, launched 24 November 2017"],
+            ["YONO Global", "YONO for SBI's overseas customers"],
+            ["YONO Krishi", "Farm services and agri loans within YONO"],
+            ["SIA", "SBI Intelligent Assistant: AI chatbot (2017)"],
+            ["BHIM SBI Pay", "SBI's UPI app"],
+            ["Core banking", "SBI runs on TCS BaNCS, one of the world's largest core banking systems"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "text": "Bank tech launches are frequent exam current affairs. Revise the latest SBI and RBI announcements from the months just before your exam."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Worm = self-spreading; virus = needs host file; trojan = disguised, no replication; ransomware = encrypts and demands money.",
+    "Mule account = account used to receive and move stolen money; MuleHunter.AI (RBIH, Dec 2024) detects them.",
+    "Firewall filters traffic by rules. 2FA = two different factors (know + have). RBI calls the extra check AFA.",
+    "Card-on-file tokenisation from 1 October 2022: merchants cannot store full card details.",
+    "RBI Cyber Security Framework in Banks: 2 June 2016. Board-approved cyber policy, CCMP, C-SOC, report incidents in 2-6 hours.",
+    "CSITE cell (RBI, 2015) examines banks' IT and cyber security. CERT-In reporting window: 6 hours.",
+    "Zero liability if a third-party fraud is reported within 3 working days (RBI, 2017). Fraud helpline: 1930.",
+    "Payment data localisation (April 2018). IT Governance Master Direction (Nov 2023, effective April 2024).",
+    "Banks moving to '.bank.in' domains (deadline 31 Oct 2025); registrar IDRBT.",
+    "FREE-AI = RBI framework for responsible AI in finance (Aug 2025).",
+    "Supreme Court struck down RBI's 2018 crypto circular in March 2020; 30% tax on VDA income from 2022.",
+    "IaaS = infrastructure; PaaS = platform; SaaS = ready software. Private cloud preferred for sensitive bank data.",
+    "RBIH 2022 (Bengaluru); Regulatory Sandbox 2019; UDGAM 2023 (unclaimed deposits); PRAVAAH 2024 (online approvals).",
+    "IDRBT Hyderabad (1996) = RBI's banking-technology institute; IFTAS runs SFMS and INFINET.",
+    "SBI: YONO (24 Nov 2017), SIA chatbot (2017), core banking on TCS BaNCS."
+  ],
+  "mindmap": {
+    "center": "Banking Cyber & Tech",
+    "branches": [
+      { "label": "Threats", "children": ["Phishing, vishing", "Ransomware", "Trojan, worm, virus", "Mule accounts"] },
+      { "label": "Defences", "children": ["Firewall", "2FA / AFA, OTP", "Card tokenisation", "Zero liability in 3 days"] },
+      { "label": "RBI framework", "children": ["2 June 2016", "CCMP and C-SOC", "Report in 2-6 hours", "CSITE cell"] },
+      { "label": "RBI directions", "children": ["Data localisation 2018", "IT Governance 2023", ".bank.in domain"] },
+      { "label": "AI & blockchain", "children": ["Fraud detection, chatbots", "MuleHunter.AI", "FREE-AI (2025)", "DLT, smart contracts"] },
+      { "label": "Cloud", "children": ["IaaS, PaaS, SaaS", "Private, public, hybrid", "Financial-sector cloud"] },
+      { "label": "Initiatives", "children": ["RBIH, sandbox", "UDGAM, PRAVAAH, DAKSH", "YONO, SIA (SBI)"] }
+    ]
+  }
+}

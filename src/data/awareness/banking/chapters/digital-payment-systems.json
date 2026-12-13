@@ -1,0 +1,321 @@
+{
+  "id": "digital-payment-systems",
+  "sections": [
+    {
+      "id": "cbs",
+      "title": "Core Banking Solution (CBS)",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Core Banking Solution (CBS)** links every branch of a bank to a **central server in a data centre**, so all accounts are updated in **real time**. A customer becomes a customer of the **bank**, not of one branch, and can deposit, withdraw or transfer from **any branch** ('anywhere, anytime banking'). **CORE** is often expanded as **Centralised Online Real-time Exchange**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            ["Central database", "All branches, ATMs, internet and mobile banking read and write the same accounts"],
+            ["Data Centre (DC)", "Main site that runs the CBS servers"],
+            ["Disaster Recovery (DR) site", "A backup site in another location that takes over if the DC fails"],
+            ["Popular CBS software", "Finacle (Infosys), Flexcube (Oracle), BaNCS (TCS)"],
+            ["SBI", "Runs on TCS BaNCS; all its branches were brought onto CBS by 2008"],
+            ["100% CBS", "All branches of the bank work on core banking"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "What CBS made possible",
+          "items": [
+            "Anywhere banking: one account, usable at every branch",
+            "ATMs, internet banking, mobile banking and UPI connected to the same accounts",
+            "NEFT, RTGS and IMPS straight from the account, without branch paperwork",
+            "Faster interest calculation, statements and regulatory reports"
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Three big CBS software names",
+          "phrase": "Infosys's FINest, Oracle's FLEX, TCS's BaNCS",
+          "letters": [["Finacle", "Infosys"], ["Flexcube", "Oracle (built by i-flex)"], ["BaNCS", "Tata Consultancy Services"]]
+        }
+      ]
+    },
+    {
+      "id": "payment-regulation",
+      "title": "Who Regulates Payment Systems",
+      "icon": "⚖️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "The framework",
+          "rows": [
+            ["Payment and Settlement Systems Act, 2007", "The law under which RBI regulates and supervises payment systems in India"],
+            ["BPSS", "Board for Regulation and Supervision of Payment and Settlement Systems: RBI's board that oversees payment systems"],
+            ["RBI-run systems", "NEFT and RTGS"],
+            ["NPCI-run systems", "UPI, IMPS, RuPay, NACH, AePS, BBPS, NFS, CTS (cheque truncation)"],
+            ["NPCI", "Set up in 2008 by RBI and the Indian Banks' Association; a not-for-profit company (Section 8 of the Companies Act, 2013)"],
+            ["SFMS", "Structured Financial Messaging System: the secure messaging backbone for NEFT and RTGS, built by IDRBT and now run by IFTAS"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "**NEFT and RTGS are owned and operated by RBI.** UPI and IMPS are run by **NPCI**. Exams often swap them."
+        }
+      ]
+    },
+    {
+      "id": "neft-rtgs-imps",
+      "title": "NEFT, RTGS and IMPS: How They Settle",
+      "icon": "🔁",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Settlement compared",
+          "headers": ["Point", "NEFT", "RTGS", "IMPS"],
+          "rows": [
+            ["Operator", "RBI", "RBI", "NPCI"],
+            ["Settlement", "Deferred Net Settlement (DNS) in half-hourly batches", "Real-time, gross: one by one", "Instant to the customer; banks settle on a deferred net basis"],
+            ["Batches", "48 half-hourly batches a day", "No batches", "No batches"],
+            ["Minimum", "No minimum", "₹2 lakh", "No minimum"],
+            ["Maximum", "No RBI limit", "No RBI limit", "₹5 lakh per transaction"],
+            ["Started", "November 2005", "29 April 2004", "22 November 2010"],
+            ["24x7", "Since 16 December 2019", "Since 14 December 2020", "Since launch"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Protocol terms",
+          "rows": [
+            ["Gross settlement", "Each transaction is settled individually, on its own"],
+            ["Net settlement", "Only the net difference between banks is settled at the end of a cycle"],
+            ["ISO 20022", "International messaging standard used by the new RTGS system (since 2013) and adopted by SWIFT"],
+            ["UTR number", "Unique Transaction Reference: identifies each NEFT/RTGS transfer"],
+            ["Positive confirmation", "In NEFT, the sender gets an SMS or email once money is credited to the beneficiary"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "24x7 dates",
+          "phrase": "NEFT went 24x7 on 16-12-2019; RTGS a year later on 14-12-2020",
+          "letters": [["16 Dec 2019", "NEFT 24x7"], ["14 Dec 2020", "RTGS 24x7"]],
+          "note": "IMPS and UPI have always been 24x7."
+        }
+      ]
+    },
+    {
+      "id": "upi-architecture",
+      "title": "UPI Architecture",
+      "icon": "🧭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**UPI (Unified Payments Interface)** was launched by **NPCI** on **11 April 2016** (inaugurated by RBI Governor Raghuram Rajan) and runs on **IMPS** rails. It lets one app link several bank accounts and move money instantly using a **UPI ID (VPA)**, mobile number or QR code."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Players in a UPI payment",
+          "rows": [
+            ["Payer PSP", "The app the sender uses (e.g. BHIM, PhonePe, Google Pay) through its sponsor bank"],
+            ["Payee PSP", "The app or bank of the receiver"],
+            ["NPCI UPI switch", "The central hub that routes every UPI request between banks"],
+            ["Remitter bank", "The sender's bank, which debits the account"],
+            ["Beneficiary bank", "The receiver's bank, which credits the account"],
+            ["TPAP", "Third-Party App Provider: a non-bank app (Google Pay, PhonePe) that works through partner PSP banks"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "A UPI payment, step by step",
+          "items": [
+            ["Payer app (PSP)", "Enter UPI ID, amount and PIN"],
+            ["NPCI UPI switch", "Routes the request"],
+            ["Remitter bank", "Checks PIN, debits account"],
+            ["NPCI UPI switch", "Passes on the credit"],
+            ["Beneficiary bank", "Credits the receiver"],
+            ["Both apps", "Get the confirmation"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "UPI uses two-factor security: **device binding** (your SIM and phone are registered) plus the **UPI PIN** (4 or 6 digits). The PIN is checked by **your bank**, never shared with the app."
+        }
+      ]
+    },
+    {
+      "id": "upi-products",
+      "title": "UPI Products and Limits",
+      "icon": "📲",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "UPI family",
+          "headers": ["Product", "Launched", "What it does"],
+          "rows": [
+            ["BHIM", "30 December 2016", "NPCI's own UPI app (Bharat Interface for Money)"],
+            ["UPI AutoPay", "August 2020", "Recurring e-mandates for EMIs, subscriptions, bills"],
+            ["UPI 123PAY", "March 2022", "UPI for feature phones: IVR call, missed call, app or sound-based"],
+            ["RuPay credit card on UPI", "2022", "Link a RuPay credit card to UPI and pay by QR"],
+            ["UPI Lite", "September 2022", "On-device wallet for small payments without a PIN"],
+            ["UPI Circle", "August 2024", "A primary user lets a trusted person (e.g. family) make payments from their account"],
+            ["UPI Global", "From 2021 onwards", "UPI acceptance abroad (Bhutan, Singapore, UAE, Nepal, Mauritius, Sri Lanka, France) via NPCI International Payments Ltd"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Limits to know",
+          "rows": [
+            ["Standard UPI limit", "₹1 lakh per transaction (banks may set lower)"],
+            ["Higher-limit categories", "Up to ₹5 lakh for categories such as tax payments, hospitals and educational institutions"],
+            ["UPI Lite", "Up to ₹1,000 per payment and a ₹5,000 wallet balance (limits raised in December 2024)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "text": "UPI handles the majority of India's digital retail payments by volume. Limits and features change often, so check NPCI's latest circulars before the exam."
+        }
+      ]
+    },
+    {
+      "id": "cbdc",
+      "title": "CBDC: The e-Rupee (e₹)",
+      "icon": "🪙",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **Central Bank Digital Currency (CBDC)** is legal tender issued by the central bank in digital form. India's CBDC is the **Digital Rupee (e₹)**, issued by **RBI**. It was announced in the **Union Budget 2022-23**, and the RBI Act, 1934 was amended by the Finance Act, 2022 to allow it."
+        },
+        {
+          "type": "table",
+          "title": "Two kinds of e-Rupee",
+          "headers": ["Point", "e₹-W (Wholesale)", "e₹-R (Retail)"],
+          "rows": [
+            ["Pilot launched", "1 November 2022", "1 December 2022"],
+            ["Used by", "Banks and financial institutions", "Individuals and merchants"],
+            ["First use", "Settling secondary-market trades in government securities", "Person-to-person and person-to-merchant payments"],
+            ["Model", "Account-based", "Token-based (like digital cash)"],
+            ["First participants", "9 banks", "4 banks (SBI, ICICI, Yes Bank, IDFC First) in 4 cities"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Features",
+          "rows": [
+            ["Legal tender", "Same value as physical cash: ₹1 in e₹ = ₹1 in notes"],
+            ["Liability", "A direct liability of RBI, shown on RBI's balance sheet (bank deposits are a liability of the bank)"],
+            ["Interest", "Non-interest bearing, like cash"],
+            ["Distribution", "Two-tier: RBI issues, banks distribute through digital wallets"],
+            ["UPI link", "e₹ wallets can scan UPI QR codes at merchants"],
+            ["Pilots added", "Offline payments and programmability (money that can be used only for set purposes)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "W before R",
+          "phrase": "Wholesale in November, Retail in December (2022)",
+          "letters": [["W", "e₹-W: 1 Nov 2022, account-based, 9 banks"], ["R", "e₹-R: 1 Dec 2022, token-based, 4 banks"]]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "The e-Rupee is **not a cryptocurrency**: it is issued and backed by RBI, and its value does not fluctuate. Bitcoin is private and has no legal-tender status in India."
+        }
+      ]
+    },
+    {
+      "id": "codes-tech",
+      "title": "IFSC, MICR and SWIFT: The Technology",
+      "icon": "🔢",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Codes at a glance",
+          "headers": ["Code", "Length and format", "Used for"],
+          "rows": [
+            ["IFSC", "11 characters: 4 letters (bank) + 0 + 6 characters (branch)", "NEFT, RTGS, IMPS; issued by RBI"],
+            ["MICR", "9 digits: 3 city + 3 bank + 3 branch", "Cheque clearing"],
+            ["SWIFT / BIC", "8 or 11 characters", "International wire transfers"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "How MICR technology works",
+          "rows": [
+            ["Magnetic ink", "Ink containing iron oxide is magnetised and read by a MICR reader"],
+            ["Font", "E-13B font is used in India (and the USA, UK); CMC-7 is used in parts of Europe"],
+            ["MICR band", "The strip at the bottom of a cheque: cheque number, MICR code, account details, transaction code"],
+            ["Advantage", "Readable even through stamps, signatures or marks; very hard to forge"],
+            ["CTS-2010", "Standard cheque format required for the Cheque Truncation System"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "SWIFT technology",
+          "rows": [
+            ["Full form", "Society for Worldwide Interbank Financial Telecommunication; HQ La Hulpe, Belgium; 1973 (live 1977)"],
+            ["Role", "Sends payment messages only; it does not hold or move money itself"],
+            ["Message types", "MT103 = customer credit transfer; moving to ISO 20022 (MX) messages"],
+            ["India's alternative", "SFMS: India's own financial messaging system for domestic transfers"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open-finance",
+      "title": "Account Aggregator, ULI and Digital Public Infrastructure",
+      "icon": "🔗",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "New rails for lending and data",
+          "rows": [
+            ["Account Aggregator (AA)", "RBI-regulated NBFC that moves your financial data between institutions only with your consent; framework 2016, launched September 2021"],
+            ["FIP / FIU", "Financial Information Provider (holds your data, e.g. a bank) / Financial Information User (wants it, e.g. a lender)"],
+            ["ULI (Unified Lending Interface)", "RBI platform that gives lenders consented digital data (land records, GST, account data) for quick loans; piloted 2023, national rollout announced August 2024"],
+            ["OCEN", "Open Credit Enablement Network: common language between lenders and marketplaces"],
+            ["India Stack", "Aadhaar (identity) + UPI (payments) + DigiLocker and AA (data): India's digital public infrastructure"],
+            ["Video KYC (V-CIP)", "Video-based Customer Identification Process allowed by RBI for remote account opening"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "JAM trinity",
+          "phrase": "JAM = Jan Dhan + Aadhaar + Mobile",
+          "letters": [["J", "Jan Dhan bank accounts"], ["A", "Aadhaar identity"], ["M", "Mobile phones"]],
+          "note": "The JAM trinity is the base on which direct benefit transfers and UPI growth were built."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "CBS = all branches on a central server; customer of the bank, not a branch. Software: Finacle (Infosys), Flexcube (Oracle), BaNCS (TCS).",
+    "Payment systems are regulated under the Payment and Settlement Systems Act, 2007 by RBI's BPSS.",
+    "NEFT and RTGS: RBI. UPI, IMPS, RuPay, NACH, AePS, BBPS: NPCI (set up 2008).",
+    "NEFT = deferred net settlement in 48 half-hourly batches; 24x7 since 16 December 2019.",
+    "RTGS = real-time gross settlement, minimum ₹2 lakh, ISO 20022; 24x7 since 14 December 2020.",
+    "IMPS: NPCI, launched 22 November 2010, 24x7, up to ₹5 lakh per transaction.",
+    "UPI launched 11 April 2016 on IMPS rails. Players: payer PSP, payee PSP, NPCI switch, remitter bank, beneficiary bank.",
+    "UPI security = device binding + UPI PIN, verified by the customer's bank.",
+    "BHIM Dec 2016; AutoPay Aug 2020; 123PAY (feature phones) Mar 2022; UPI Lite Sep 2022; UPI Circle Aug 2024.",
+    "e₹-W pilot 1 Nov 2022 (account-based, 9 banks); e₹-R pilot 1 Dec 2022 (token-based, 4 banks, 4 cities).",
+    "e-Rupee = legal tender, RBI liability, non-interest bearing, two-tier distribution; not a cryptocurrency.",
+    "IFSC 11 characters (5th is 0); MICR 9 digits (city-bank-branch), magnetic iron-oxide ink, E-13B font; SWIFT/BIC 8 or 11.",
+    "SWIFT is HQ'd in Belgium and only carries messages; MT103 = customer transfer. SFMS is India's domestic messaging system.",
+    "Account Aggregator moves financial data only with consent (launched Sept 2021). ULI = RBI's unified lending interface (2024)."
+  ],
+  "mindmap": {
+    "center": "Digital Payments",
+    "branches": [
+      { "label": "CBS", "children": ["Central server, any branch", "DC and DR sites", "Finacle, Flexcube, BaNCS"] },
+      { "label": "Regulation", "children": ["PSS Act 2007", "BPSS (RBI)", "RBI: NEFT, RTGS", "NPCI: UPI, IMPS"] },
+      { "label": "NEFT / RTGS / IMPS", "children": ["NEFT: net, 48 batches", "RTGS: gross, ₹2 lakh min", "IMPS: instant, ₹5 lakh", "SFMS, ISO 20022"] },
+      { "label": "UPI", "children": ["Payer and payee PSP", "NPCI switch", "Device binding + PIN", "Lite, 123PAY, Circle"] },
+      { "label": "e-Rupee", "children": ["e₹-W: 1 Nov 2022", "e₹-R: 1 Dec 2022", "Legal tender, no interest", "Token vs account"] },
+      { "label": "Codes", "children": ["IFSC: 11 characters", "MICR: 9 digits, E-13B", "SWIFT/BIC: 8 or 11"] },
+      { "label": "Open finance", "children": ["Account Aggregator", "ULI", "India Stack, JAM"] }
+    ]
+  }
+}
