@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import DiRunner from '../../components/di/DiRunner'
 import { Section, TagChips, pill } from '../../components/di/ui'
 import { filterIndex, loadBankIndex, loadBankSets } from '../../lib/di/bank'
 import { generateSets, MAX_PER_SET } from '../../lib/di/generate'
 import { getFavouriteSetIds, getPlayed, listMine } from '../../lib/di/store'
-import { GENERATABLE_TAGS, type DiDifficulty, type DiExam, type DiIndexEntry, type DiSet, type DiTag } from '../../lib/di/types'
+import { DI_TAGS, GENERATABLE_TAGS, type DiDifficulty, type DiExam, type DiIndexEntry, type DiSet, type DiTag } from '../../lib/di/types'
 
 type Source = 'bank' | 'new' | 'mine' | 'favs'
 type Level = DiDifficulty | 'mixed'
@@ -46,7 +46,9 @@ const matches = (s: DiSet | DiIndexEntry, tags: DiTag[], level: Level, exam: Exa
 
 export default function DiHome() {
   const [source, setSource] = useState<Source>('new')
-  const [tags, setTags] = useState<DiTag[]>([])
+  // a card elsewhere (Maths > Data Analysis) can open this page on one type: /maths/di?tag=probability
+  const [params] = useSearchParams()
+  const [tags, setTags] = useState<DiTag[]>(() => params.getAll('tag').filter((t): t is DiTag => (DI_TAGS as string[]).includes(t)))
   const [level, setLevel] = useState<Level>('mixed')
   const [exam, setExam] = useState<Exam>('pre')
   const [sets, setSets] = useState(3)

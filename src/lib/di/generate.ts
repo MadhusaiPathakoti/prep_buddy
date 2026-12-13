@@ -4,6 +4,7 @@ import { MAINS_DI_BY_TAG } from '../mocks/quant/mains/di'
 import type { DiLevel } from '../mocks/quant/di'
 import { createRng, randomSeed } from '../mocks/rng'
 import type { Group } from '../mocks/types'
+import { genComparisonDi, genProbabilityDi } from '../dataAnalysis/diSets'
 import { shortcutFor } from './shortcuts'
 import { DI_EXAM_LABEL, GENERATABLE_TAGS, type DiDifficulty, type DiExam, type DiQuestion, type DiRecipe, type DiSet, type DiTag } from './types'
 
@@ -24,6 +25,9 @@ const ENGINE_V2: Record<DiDifficulty, DiLevel> = { easy: 'medium', medium: 'hard
 
 function build(tag: DiTag, level: DiDifficulty, perSet: number, seed: number, v: number, exam: DiExam): Group | null {
   const rng = createRng(seed)
+  // Data Analysis types (maths/dataAnalysis): one Prelims and one Mains level each, whatever the practice level says
+  if (tag === 'probability') return genProbabilityDi(rng, exam, perSet)
+  if (tag === 'comparison') return genComparisonDi(rng, exam, perSet)
   // Mains: one level (the SBI PO Mains engine), whatever the practice level says
   if (exam === 'mains') return MAINS_DI_BY_TAG[tag](rng, 'hard', perSet, perSet)[0] ?? null
   const d: DiLevel = v >= 2 ? ENGINE_V2[level] : level

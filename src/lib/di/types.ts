@@ -7,8 +7,8 @@ import type { Stimulus } from '../mocks/types'
  * and `mine` sets the person kept from the generated ones.
  */
 
-export type DiTag = 'table' | 'bar' | 'line' | 'pie' | 'caselet' | 'venn' | 'missing' | 'radar' | 'mixed'
-export const DI_TAGS: DiTag[] = ['pie', 'line', 'bar', 'table', 'caselet', 'venn', 'missing', 'radar', 'mixed']
+export type DiTag = 'table' | 'bar' | 'line' | 'pie' | 'caselet' | 'venn' | 'missing' | 'probability' | 'comparison' | 'radar' | 'mixed'
+export const DI_TAGS: DiTag[] = ['pie', 'line', 'bar', 'table', 'caselet', 'venn', 'missing', 'probability', 'comparison', 'radar', 'mixed']
 export const DI_TAG_LABEL: Record<DiTag, string> = {
   pie: 'Pie charts',
   line: 'Line charts',
@@ -17,12 +17,14 @@ export const DI_TAG_LABEL: Record<DiTag, string> = {
   caselet: 'Caselets',
   venn: 'Venn / overlapping groups',
   missing: 'Missing data (find the ?)',
+  probability: 'Probability-based DI',
+  comparison: 'Data comparison (Quantity I vs II)',
   radar: 'Radar charts',
   mixed: 'Mixed charts',
 }
-export const DI_TAG_ICON: Record<DiTag, string> = { pie: '◔', line: '📈', bar: '📊', table: '▦', caselet: '¶', venn: '⚭', missing: '❓', radar: '✳', mixed: '⧉' }
+export const DI_TAG_ICON: Record<DiTag, string> = { pie: '◔', line: '📈', bar: '📊', table: '▦', caselet: '¶', venn: '⚭', missing: '❓', probability: '🎲', comparison: '⇄', radar: '✳', mixed: '⧉' }
 /** Tags the app can generate fresh sets for, at both exam levels. */
-export const GENERATABLE_TAGS: DiTag[] = ['pie', 'line', 'bar', 'table', 'caselet', 'venn', 'missing', 'radar', 'mixed']
+export const GENERATABLE_TAGS: DiTag[] = ['pie', 'line', 'bar', 'table', 'caselet', 'venn', 'missing', 'probability', 'comparison', 'radar', 'mixed']
 
 /** Exam level of a set: prelims (read-and-compute, with easy / medium / hard) or mains (SBI PO Mains style: data split across charts and text, multi-step). */
 export type DiExam = 'pre' | 'mains'

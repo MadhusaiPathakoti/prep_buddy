@@ -11,6 +11,18 @@ interface Rule {
 
 const RULES: Rule[] = [
   {
+    test: /^Quantity I:/i,
+    tip: 'Work out each quantity only as far as you need to compare them: cancel common factors, compare fractions by cross-multiplying, and stop as soon as one side is clearly bigger. Equal values (option E) do come up, so check before you rule it out.',
+  },
+  {
+    test: /probability.*at least one|at least one.*probability/i,
+    tip: 'At least one = 1 − P(none). P(none) is usually a single fraction, far quicker than adding the separate cases.',
+  },
+  {
+    test: /probability/i,
+    tip: 'P = favourable ÷ total. Two balls at once: C(n, 2) = n(n − 1)/2 on top and bottom. One ball from each of two bags: multiply. A bag chosen at random: average the bags. Cancel before you multiply.',
+  },
+  {
     test: /central angle|angle|degree/i,
     tip: 'A full circle is 360°, so 1% = 3.6°. Angle ÷ 3.6 gives the percentage, and percentage × 3.6 gives the angle. For 10% think 36°, for 25% think 90°.',
   },
@@ -81,6 +93,8 @@ export const SET_STRATEGY: Record<string, string> = {
   table: 'Table: look for missing cells or totals first and fill them. Row totals and column totals often unlock several questions at once.',
   caselet: 'Caselet: convert every sentence into a number or a ratio, then fill a small grid (rows × columns) or draw the Venn circles. Check that the cells add up to the total before using it.',
   venn: 'Overlapping groups: write the given numbers on the regions of a Venn diagram (start from the overlap and the "only" regions), then use Total = Only A + Only B + Both + Neither. Exactly one = Only A + Only B; at least one = Total − Neither.',
+  probability: 'Probability DI: first complete the table of balls in every bag (in Mains, green = P(green) × total and blue = total − red − green). Then each question is favourable ÷ total: C(n, 2) for two balls at once, a product for one ball from each bag, an average for a bag chosen at random, and 1 − P(none) for "at least one".',
+  comparison: 'Data comparison: compute both quantities from the table, keeping them as fractions until the end. Values read from data are single numbers, so the answer is I > II (A), II > I (C) or equal (E).',
   missing: 'Missing data: every "?" sits in a row or column that has a total, so it equals total − the other values. Fill all the blanks first (the completed table is shown below), then answer from the full table.',
   radar: 'Radar chart: each axis is one category and each ring a value, so read the point where the line crosses an axis. Treat it like a bar graph: write the few values the questions need and ignore the rest.',
   mixed: 'Mixed data: decide which chart or table each question uses, and combine only those figures. Note the units of each source and convert before you compare.',
