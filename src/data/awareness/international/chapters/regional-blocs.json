@@ -1,0 +1,367 @@
+{
+  "id": "regional-blocs",
+  "sections": [
+    {
+      "id": "rb-brics",
+      "title": "BRICS and India's 2026 chairship",
+      "icon": "🧱",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The term **'BRIC'** was coined by Goldman Sachs economist **Jim O'Neill in 2001**. BRIC foreign ministers first met in **2006** and the **first summit was held at Yekaterinburg, Russia, in 2009**. **South Africa joined in 2010** (attending its first summit at Sanya, China, in 2011), turning BRIC into **BRICS**. In **January 2024** the bloc expanded with **Egypt, Ethiopia, Iran and the UAE**; **Indonesia joined in January 2025**, making **10 members**. **Saudi Arabia was invited but has not formally confirmed** its membership. A **'partner country'** category was created at the **Kazan summit (2024)**; partners include Belarus, Bolivia, Kazakhstan, Cuba, Malaysia, Thailand, Uganda, Uzbekistan and Nigeria. BRICS has **no permanent secretariat**; the chair rotates in the order B-R-I-C-S. **India chaired BRICS in 2026** and hosted the **18th summit at Bharat Mandapam, New Delhi, on 12–13 September 2026**, which adopted the **New Delhi Declaration** under the theme **'Building for Resilience, Innovation, Cooperation and Sustainability'**. **China chairs in 2027.**"
+        },
+        {
+          "type": "table",
+          "title": "Recent BRICS summits",
+          "headers": ["Summit", "Year", "Host city", "Note"],
+          "rows": [
+            ["4th", "2012", "New Delhi, India", "India's first chairship"],
+            ["6th", "2014", "Fortaleza, Brazil", "New Development Bank and Contingent Reserve Arrangement agreed"],
+            ["8th", "2016", "Goa, India", "India's second chairship"],
+            ["13th", "2021", "Virtual (India)", "India's third chairship"],
+            ["15th", "2023", "Johannesburg, South Africa", "Expansion invitations issued"],
+            ["16th", "2024", "Kazan, Russia", "First summit of the expanded bloc; partner category"],
+            ["17th", "2025", "Rio de Janeiro, Brazil", "Indonesia's first summit as member"],
+            ["18th", "12–13 Sep 2026", "New Delhi, India", "India's fourth chairship; New Delhi Declaration"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The ten BRICS members",
+          "phrase": "Big Rivers In China Spill Into Every Ethiopian And Egyptian Iran Ocean — think 'BRICS + EEIUI'.",
+          "letters": [
+            ["B R I C S", "Brazil, Russia, India, China, South Africa (founders by 2010)"],
+            ["E", "Egypt (2024)"],
+            ["E", "Ethiopia (2024)"],
+            ["I", "Iran (2024)"],
+            ["U", "United Arab Emirates (2024)"],
+            ["I", "Indonesia (January 2025)"]
+          ],
+          "note": "Saudi Arabia was invited in 2023 but has not formally confirmed joining."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "New Development Bank",
+          "text": "The **NDB** was agreed at **Fortaleza (2014)**, is headquartered in **Shanghai**, and its first President was India's **K. V. Kamath**. Its President since 2023 is former Brazilian President **Dilma Rousseff**. The **Contingent Reserve Arrangement** is a USD 100 billion liquidity safety net."
+        }
+      ]
+    },
+    {
+      "id": "rb-quad-sco",
+      "title": "QUAD and SCO",
+      "icon": "🤝",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "QUAD – Quadrilateral Security Dialogue",
+          "rows": [
+            ["Members", "**India, USA, Japan, Australia**"],
+            ["Origin", "Tsunami Core Group of 2004; dialogue proposed by Japan's **Shinzo Abe in 2007**; revived in **2017** at Manila"],
+            ["Leaders' summits", "First (virtual) March 2021; Washington 2021; Tokyo 2022; Hiroshima 2023; Wilmington, USA 2024"],
+            ["Latest summit", "**Manila, 17 November 2026**, on the sidelines of the ASEAN summit — the first Quad leaders' meeting in two years (Trump, Modi, Albanese, Takaichi)"],
+            ["India's turn", "India was due to host in 2025 but the summit did not happen; India will host the first **Quad Business Leaders' Forum in Mumbai in 2027**"],
+            ["Key initiatives", "Indo-Pacific Maritime Domain Awareness, Quad Cancer Moonshot, critical minerals, a first joint maritime patrol-aircraft exercise planned for 2027"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "SCO – Shanghai Cooperation Organisation",
+          "rows": [
+            ["Founded", "**15 June 2001**, Shanghai (from the 'Shanghai Five' of 1996)"],
+            ["Secretariat", "**Beijing**; Regional Anti-Terrorist Structure (RATS) in **Tashkent**"],
+            ["Members (10)", "China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan, **India and Pakistan (2017)**, **Iran (2023)**, **Belarus (2024)**"],
+            ["India's chair", "2022–23; hosted a virtual summit in July 2023"],
+            ["Recent summits", "Astana 2024; Tianjin 2025; **Bishkek, 31 Aug–1 Sep 2026** (26th summit, 25th anniversary, **Bishkek Declaration**)"],
+            ["Next chair", "**Pakistan** took over from Kyrgyzstan for 2026–27"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "SCO joiners after the founders",
+          "phrase": "India and Pakistan in '17, Iran in '23, Belarus in '24 — 'IP-I-B'.",
+          "letters": [
+            ["IP", "India and Pakistan, 2017 (Astana)"],
+            ["I", "Iran, 2023 (India's virtual summit)"],
+            ["B", "Belarus, 2024 (Astana)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Quad is not a treaty alliance",
+          "text": "The Quad has **no secretariat and no mutual-defence clause**. Do not confuse it with **AUKUS** (Australia, UK, USA, 2021 — a security pact for nuclear-powered submarines) or **Five Eyes** (intelligence sharing among the USA, UK, Canada, Australia, New Zealand). India is in neither."
+        }
+      ]
+    },
+    {
+      "id": "rb-g20-g7",
+      "title": "G20 and G7",
+      "icon": "🌍",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **G20** began in **1999** as a meeting of finance ministers and central bank governors after the Asian financial crisis; leaders first met in **Washington in November 2008**. Members: **19 countries + the European Union + the African Union**. The **African Union became a permanent member at the New Delhi summit (September 2023)**. The G20 has **no permanent secretariat**; the past, present and next presidencies form a **'troika'**. **India held the presidency from 1 December 2022 to 30 November 2023** under the theme **'Vasudhaiva Kutumbakam – One Earth, One Family, One Future'**; the summit was held at **Bharat Mandapam, New Delhi, on 9–10 September 2023**. Later summits: **Rio de Janeiro (2024)**, **Johannesburg (2025)** — the first in Africa, boycotted by the USA. The **USA holds the 2026 presidency**; its summit is scheduled for **14–15 December 2026 at Trump National Doral, Miami**. The **UK holds the 2027 presidency** (summit in **Manchester, 27–28 November 2027**) and **South Korea 2028**."
+        },
+        {
+          "type": "bullets",
+          "title": "Outcomes of India's G20 presidency (2023)",
+          "items": [
+            "**New Delhi Leaders' Declaration** adopted by consensus.",
+            "**African Union** admitted as a permanent member.",
+            "**Global Biofuels Alliance** launched.",
+            "**India–Middle East–Europe Economic Corridor (IMEC)** announced.",
+            "Logo: a **lotus** with the earth; summit at **Bharat Mandapam**."
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "G7 – Group of Seven",
+          "rows": [
+            ["Origin", "**Rambouillet, France, 1975** (G6); Canada joined in 1976"],
+            ["Members", "USA, UK, France, Germany, Italy, Japan, Canada (+ EU attends)"],
+            ["Russia", "Joined in 1997 (G8); **suspended in 2014** after annexing Crimea"],
+            ["2025 summit", "Kananaskis, Alberta, Canada"],
+            ["2026 summit", "**Évian-les-Bains, France, 15–17 June 2026** (France's presidency)"],
+            ["India", "Not a member; regularly invited as an outreach guest"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "G20 hosts, 2023 to 2028",
+          "phrase": "India Brings South Africa's Union King Korea: IN 23, BR 24, SA 25, US 26, UK 27, KR 28.",
+          "letters": [
+            ["IN", "India 2023 – New Delhi"],
+            ["BR", "Brazil 2024 – Rio de Janeiro"],
+            ["SA", "South Africa 2025 – Johannesburg"],
+            ["US", "USA 2026 – Miami"],
+            ["UK", "United Kingdom 2027 – Manchester"],
+            ["KR", "South Korea 2028"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "G20 has 21 members, not 20",
+          "text": "Count carefully: **19 countries + EU + AU = 21 members**. The original 20 were 19 countries and the EU; the AU became the 21st in 2023. **Spain** is a permanent guest, not a member."
+        }
+      ]
+    },
+    {
+      "id": "rb-asean",
+      "title": "ASEAN",
+      "icon": "🌏",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "ASEAN fact file",
+          "rows": [
+            ["Founded", "**8 August 1967**, **Bangkok Declaration**"],
+            ["Founders (5)", "Indonesia, Malaysia, Philippines, Singapore, Thailand"],
+            ["Later members", "Brunei 1984, Vietnam 1995, Laos and Myanmar 1997, Cambodia 1999, **Timor-Leste (11th) in October 2025**"],
+            ["Secretariat", "**Jakarta, Indonesia**"],
+            ["Secretary-General", "Kao Kim Hourn (Cambodia), 2023–2027"],
+            ["2026 chair", "**Philippines**, theme 'Navigating Our Future, Together'; **48th summit Cebu (May 2026)**, **49th summit Manila (November 2026)**"],
+            ["Motto", "'One Vision, One Identity, One Community'"],
+            ["India's ties", "Sectoral partner 1992 → dialogue partner 1996 → summit partner 2002 → strategic partner 2012 → **Comprehensive Strategic Partnership 2022**"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "ASEAN founders",
+          "phrase": "MIST-P: Malaysia, Indonesia, Singapore, Thailand, Philippines.",
+          "letters": [
+            ["M", "Malaysia"],
+            ["I", "Indonesia (hosts the secretariat)"],
+            ["S", "Singapore"],
+            ["T", "Thailand (Bangkok Declaration)"],
+            ["P", "Philippines (2026 chair)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Look East to Act East",
+          "text": "India's **Look East Policy (1991, P. V. Narasimha Rao)** became the **Act East Policy in 2014**. ASEAN is also the hub of the **East Asia Summit** (18 members incl. India) and **RCEP** — **India walked out of RCEP in November 2019**."
+        }
+      ]
+    },
+    {
+      "id": "rb-south-asia",
+      "title": "SAARC, BIMSTEC and the Bay of Bengal",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "SAARC vs BIMSTEC",
+          "headers": ["Point", "SAARC", "BIMSTEC"],
+          "rows": [
+            ["Founded", "**8 December 1985, Dhaka**", "**6 June 1997, Bangkok Declaration**"],
+            ["Secretariat", "**Kathmandu** (1987)", "**Dhaka** (2014)"],
+            ["Members", "8: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives, Afghanistan (joined 2007)", "7: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, Thailand"],
+            ["Last summit", "18th, Kathmandu, 2014; the 2016 Islamabad summit was called off after the Uri attack", "6th, Bangkok, 4 April 2025 (Bangkok Vision 2030)"],
+            ["Current chair", "—", "Bangladesh (since April 2025)"],
+            ["Secretary General", "—", "Indra Mani Pandey (India)"],
+            ["Trade pact", "SAFTA (2004, in force 2006)", "FTA framework under negotiation"]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "BIMSTEC grows",
+          "items": [
+            ["June 1997", "BIST-EC formed by Bangladesh, India, Sri Lanka, Thailand"],
+            ["December 1997", "Myanmar joins (BIMST-EC)"],
+            ["2004", "Nepal and Bhutan join; renamed the Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation"],
+            ["March 2022", "BIMSTEC Charter adopted at the 5th (virtual) summit hosted by Sri Lanka"],
+            ["April 2025", "6th summit in Bangkok; Bangladesh takes over the chair"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Smaller groupings India belongs to",
+          "rows": [
+            ["Mekong-Ganga Cooperation (MGC)", "Launched **November 2000, Vientiane**; India + Cambodia, Laos, Myanmar, Thailand, Vietnam; tourism, culture, education, transport"],
+            ["IORA – Indian Ocean Rim Association", "Founded 1997; secretariat **Ebene, Mauritius**; 23 members"],
+            ["Colombo Security Conclave", "India, Sri Lanka, Maldives, Mauritius and Bangladesh; secretariat Colombo"],
+            ["BBIN", "Bangladesh, Bhutan, India, Nepal — Motor Vehicles Agreement (2015)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Kathmandu vs Dhaka",
+          "text": "**SAARC was founded in Dhaka but its secretariat is in Kathmandu.** **BIMSTEC was founded in Bangkok but its secretariat is in Dhaka.** Exams swap these regularly."
+        }
+      ]
+    },
+    {
+      "id": "rb-europe-africa-pacific",
+      "title": "EU, African Union, APEC",
+      "icon": "🇪🇺",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "European Union",
+          "rows": [
+            ["Founding treaty", "**Maastricht Treaty** (signed 1992, in force 1 November 1993); roots in the 1957 Treaty of Rome"],
+            ["Headquarters", "**Brussels** (Parliament also sits in Strasbourg; ECB in Frankfurt)"],
+            ["Members", "**27** — the UK left on **31 January 2020** (Brexit)"],
+            ["Eurozone", "**21 countries** after **Bulgaria adopted the euro on 1 January 2026**"],
+            ["Leaders", "Commission President **Ursula von der Leyen** (second term from December 2024); European Council President **António Costa** (from December 2024)"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "African Union",
+          "rows": [
+            ["Predecessor", "Organisation of African Unity (OAU), **25 May 1963**, Addis Ababa — now **Africa Day**"],
+            ["AU launched", "**9 July 2002, Durban**"],
+            ["Headquarters", "**Addis Ababa, Ethiopia**"],
+            ["Members", "55"],
+            ["Commission Chairperson", "Mahmoud Ali Youssouf (Djibouti), since February 2025"],
+            ["2026 rotating chair", "**Évariste Ndayishimiye, President of Burundi** (took over from Angola's João Lourenço in February 2026); 2026 theme on water and sanitation"],
+            ["G20", "Permanent member since September 2023"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "APEC – Asia-Pacific Economic Cooperation",
+          "rows": [
+            ["Founded", "**1989, Canberra**"],
+            ["Secretariat", "**Singapore**"],
+            ["Members", "**21 'economies'** (incl. Hong Kong and Chinese Taipei); **India is not a member**"],
+            ["Recent leaders' meetings", "Gyeongju, South Korea (2025); **Shenzhen, China, 18–19 November 2026** (Shenzhen Outlook)"],
+            ["Next host", "Vietnam (2027)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "India is not in APEC",
+          "text": "India is in the **East Asia Summit**, **IPEF** and the **Quad**, but **not in APEC** (membership has been frozen for long periods) and **not in RCEP** (it walked out in 2019)."
+        }
+      ]
+    },
+    {
+      "id": "rb-security-west-asia",
+      "title": "NATO, GCC, I2U2 and IPEF",
+      "icon": "🛰️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "NATO",
+          "rows": [
+            ["Founded", "**4 April 1949**, North Atlantic (Washington) Treaty"],
+            ["Headquarters", "**Brussels**"],
+            ["Members", "**32** — **Finland (31st, April 2023)** and **Sweden (32nd, March 2024)** are the newest"],
+            ["Core clause", "**Article 5**: an attack on one is an attack on all (invoked once, after 9/11)"],
+            ["Secretary General", "**Mark Rutte** (Netherlands), since October 2024"],
+            ["Recent summits", "The Hague 2025 (5% of GDP defence-spending goal by 2035); **Ankara, Türkiye, 7–8 July 2026**"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GCC – Gulf Cooperation Council",
+          "rows": [
+            ["Founded", "**25 May 1981, Abu Dhabi**"],
+            ["Headquarters", "**Riyadh**"],
+            ["Members (6)", "Saudi Arabia, UAE, Qatar, Kuwait, Bahrain, Oman"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Minilaterals with India",
+          "rows": [
+            ["I2U2", "**India, Israel, UAE, USA**; first leaders' (virtual) summit **July 2022**; food security and clean energy; called the 'West Asian Quad'"],
+            ["IPEF – Indo-Pacific Economic Framework", "Launched by the USA in **Tokyo, May 2022**; **14 partners incl. India**; four pillars — trade, supply chains, clean economy, fair economy; **India stayed out of the trade pillar**"],
+            ["IMEC", "India–Middle East–Europe Economic Corridor, announced at the G20 New Delhi summit, 2023"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "GCC six",
+          "phrase": "SUQ-KBO: 'Six Upright Queens Kept Bahrain's Oasis' — Saudi, UAE, Qatar, Kuwait, Bahrain, Oman.",
+          "letters": [
+            ["S", "Saudi Arabia (HQ Riyadh)"],
+            ["U", "UAE (founded at Abu Dhabi)"],
+            ["Q", "Qatar"],
+            ["K", "Kuwait"],
+            ["B", "Bahrain"],
+            ["O", "Oman"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "BRICS has 10 members after Egypt, Ethiopia, Iran, UAE (2024) and Indonesia (2025); Saudi Arabia has not confirmed.",
+    "India chaired BRICS in 2026; the 18th summit was at Bharat Mandapam, New Delhi, on 12–13 September 2026.",
+    "BRICS 2026 theme: Building for Resilience, Innovation, Cooperation and Sustainability; China chairs in 2027.",
+    "New Development Bank: Shanghai; President Dilma Rousseff.",
+    "Quad leaders met in Manila on 17 November 2026, their first summit in two years.",
+    "SCO: 10 members; 2026 summit in Bishkek (31 Aug–1 Sep); Pakistan chairs 2026–27; RATS in Tashkent.",
+    "G20 = 19 countries + EU + AU; AU joined at New Delhi in September 2023.",
+    "G20 presidencies: India 2023, Brazil 2024, South Africa 2025, USA 2026 (Miami), UK 2027, South Korea 2028.",
+    "G7 2026 summit: Évian-les-Bains, France, 15–17 June 2026.",
+    "ASEAN: 1967 Bangkok, secretariat Jakarta; Timor-Leste 11th member (Oct 2025); Philippines chairs 2026.",
+    "SAARC: founded Dhaka 1985, secretariat Kathmandu; last summit 2014.",
+    "BIMSTEC: founded Bangkok 1997, secretariat Dhaka; 6th summit Bangkok April 2025; Bangladesh chairs.",
+    "EU: 27 members; Bulgaria became the 21st eurozone country on 1 January 2026.",
+    "African Union: HQ Addis Ababa, 55 members; Burundi's Ndayishimiye is 2026 chair.",
+    "APEC: 1989 Canberra, secretariat Singapore, 21 economies; 2026 meeting in Shenzhen; India not a member.",
+    "NATO: 32 members, HQ Brussels, SG Mark Rutte; 2026 summit in Ankara.",
+    "GCC: 1981 Abu Dhabi, HQ Riyadh, six members."
+  ],
+  "mindmap": {
+    "center": "Regional groupings",
+    "branches": [
+      { "label": "BRICS", "children": ["10 members", "18th summit New Delhi 2026", "China chairs 2027", "NDB Shanghai"] },
+      { "label": "Quad and SCO", "children": ["Quad: Manila Nov 2026", "SCO: 10 members", "SCO 2026: Bishkek", "Pakistan chairs SCO"] },
+      { "label": "G20 and G7", "children": ["G20: 19 + EU + AU", "India 2023, USA 2026", "UK 2027 Manchester", "G7 2026 Évian"] },
+      { "label": "ASEAN", "children": ["1967 Bangkok", "Secretariat Jakarta", "Timor-Leste 11th", "Philippines chair 2026"] },
+      { "label": "South Asia", "children": ["SAARC: Kathmandu", "BIMSTEC: Dhaka", "MGC: 6 countries", "IORA: Mauritius"] },
+      { "label": "Other continents", "children": ["EU 27, euro in 21", "AU Addis Ababa, 55", "APEC 21, Shenzhen 2026"] },
+      { "label": "Security / Gulf", "children": ["NATO 32, Ankara 2026", "GCC 6, Riyadh", "I2U2, IPEF"] }
+    ]
+  }
+}

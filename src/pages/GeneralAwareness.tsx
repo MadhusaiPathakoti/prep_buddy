@@ -32,7 +32,7 @@ export default function GeneralAwareness() {
         <div className="rounded-3xl border-2 border-dashed border-slate-200 dark:border-slate-700 p-6 text-slate-400 dark:text-slate-500">
           <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-50 dark:bg-slate-800 text-2xl">🚧</div>
           <h2 className="mt-4 text-xl font-bold text-slate-400 dark:text-slate-500">More subjects</h2>
-          <p className="mt-1 text-sm">Current affairs and static GK will appear here.</p>
+          <p className="mt-1 text-sm">Current affairs will appear here.</p>
         </div>
       </div>
     </div>

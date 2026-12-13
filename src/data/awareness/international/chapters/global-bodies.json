@@ -1,0 +1,377 @@
+{
+  "id": "global-bodies",
+  "sections": [
+    {
+      "id": "gb-wto",
+      "title": "World Trade Organization (WTO)",
+      "icon": "⚖️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **World Trade Organization (WTO)** was set up on **1 January 1995** under the **Marrakesh Agreement (April 1994)**, which ended the **Uruguay Round (1986–94)**. It replaced the **General Agreement on Tariffs and Trade (GATT, 1947, in force 1948)**. Its headquarters is the **Centre William Rappard, Geneva**. The WTO has **166 members**; the latest to join were **Comoros and Timor-Leste in August 2024**. **India is a founding member** of both GATT and the WTO. The WTO is **not a UN agency**. Its top decision-making body is the **Ministerial Conference**, which meets roughly every two years; day-to-day work is done by the **General Council**. Disputes go to the **Dispute Settlement Body**, but its **Appellate Body has been non-functional since December 2019** because the USA has blocked new appointments. The Director-General is **Ngozi Okonjo-Iweala (Nigeria)** — the first woman and first African in the post — now in her **second term, which began on 1 September 2025**."
+        },
+        {
+          "type": "table",
+          "title": "WTO Ministerial Conferences",
+          "headers": ["MC", "Venue", "Year", "Remembered for"],
+          "rows": [
+            ["MC1", "Singapore", "1996", "'Singapore issues' (investment, competition, procurement, trade facilitation)"],
+            ["MC3", "Seattle, USA", "1999", "Collapsed amid street protests"],
+            ["MC4", "Doha, Qatar", "2001", "Launch of the Doha Development Agenda (Doha Round); China joined"],
+            ["MC9", "Bali, Indonesia", "2013", "Trade Facilitation Agreement; peace clause on food stocks"],
+            ["MC10", "Nairobi, Kenya", "2015", "First in Africa; end of farm export subsidies"],
+            ["MC11", "Buenos Aires, Argentina", "2017", "Ended without a declaration"],
+            ["MC12", "Geneva, Switzerland", "June 2022", "Agreement on Fisheries Subsidies; 'Geneva Package'"],
+            ["MC13", "Abu Dhabi, UAE", "Feb–Mar 2024", "Comoros and Timor-Leste accessions approved"],
+            ["MC14", "Yaoundé, Cameroon", "26–30 Mar 2026", "No overall declaration; e-commerce duty moratorium lapsed for the first time since 1998"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Recent MC venues in order",
+          "phrase": "Bali Nights Bring Good Afternoon Yoga: Bali, Nairobi, Buenos Aires, Geneva, Abu Dhabi, Yaoundé (MC9 to MC14).",
+          "letters": [
+            ["Bali", "MC9, 2013"],
+            ["Nights", "Nairobi, MC10, 2015"],
+            ["Bring", "Buenos Aires, MC11, 2017"],
+            ["Good", "Geneva, MC12, 2022"],
+            ["Afternoon", "Abu Dhabi, MC13, 2024"],
+            ["Yoga", "Yaoundé, MC14, 2026"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "GATT 1947 vs WTO 1995",
+          "text": "GATT was a **provisional agreement** with a small secretariat; the WTO is a **permanent organisation** that also covers **services (GATS)** and **intellectual property (TRIPS)**. Flagship publications: **World Trade Report** and **Global Trade Outlook**."
+        }
+      ]
+    },
+    {
+      "id": "gb-oecd-wef",
+      "title": "OECD and World Economic Forum",
+      "icon": "📈",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "OECD – Organisation for Economic Co-operation and Development",
+          "rows": [
+            ["Founded", "1961 (grew out of the OEEC of 1948, set up to run the Marshall Plan)"],
+            ["Headquarters", "Paris (Château de la Muette)"],
+            ["Members", "38 market economies, often called the 'rich countries' club'"],
+            ["India", "**Not a member**; a 'key partner' along with Brazil, China, Indonesia and South Africa"],
+            ["Secretary-General", "Mathias Cormann (Australia)"],
+            ["Known for", "OECD Economic Outlook, PISA school-test rankings, the 15% global minimum corporate tax (Pillar Two)"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "WEF – World Economic Forum",
+          "rows": [
+            ["Founded", "1971 by Klaus Schwab (as the European Management Forum)"],
+            ["Headquarters", "Cologny, near Geneva, Switzerland"],
+            ["Annual Meeting", "Davos-Klosters every January. **Davos 2026 (19–23 Jan, 56th meeting)** theme: **'A Spirit of Dialogue'**"],
+            ["Leadership (as of 2026)", "Interim co-chairs of the Board: **Larry Fink** and **André Hoffmann** (after Schwab quit in April 2025). President & CEO **Børge Brende stepped down in February 2026**; **Alois Zwinggi** took over as interim President & CEO"],
+            ["'Summer Davos'", "Annual Meeting of the New Champions, held in China (Tianjin / Dalian)"],
+            ["Flagship reports", "Global Gender Gap Report, Global Risks Report, Future of Jobs Report, Travel & Tourism Development Index, Energy Transition Index"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Who publishes which index?",
+          "text": "**Global Gender Gap** – WEF (not UN Women). **Gender Inequality Index** – UNDP. **Ease of Doing Business** – World Bank (discontinued in 2021, replaced by **B-READY**). **Global Competitiveness Report** – WEF. **World Competitiveness Ranking** – IMD Lausanne."
+        }
+      ]
+    },
+    {
+      "id": "gb-finance-watchdogs",
+      "title": "FATF and BIS: money watchdogs",
+      "icon": "🔍",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Financial Action Task Force (FATF)** was set up at the **G7 Paris Summit in 1989** to fight **money laundering**; terror financing was added after 2001. Its secretariat is at the **OECD in Paris**. It sets the **40 Recommendations** and publishes two public lists: **'black list'** (high-risk jurisdictions subject to a call for action — **North Korea, Iran, Myanmar**) and **'grey list'** (jurisdictions under increased monitoring). **India became a full member in June 2010.** **Russia's membership has been suspended since February 2023.** The FATF President serves a two-year term: **Giles Thomson (UK) became President on 1 July 2026** (to June 2028), succeeding **Elisa de Anda Madrazo (Mexico)**. India's **Vivek Aggarwal** is Vice-President from 1 July 2026."
+        },
+        {
+          "type": "keyvalue",
+          "title": "BIS – Bank for International Settlements",
+          "rows": [
+            ["Founded", "**17 May 1930** — the **oldest international financial institution**"],
+            ["Headquarters", "**Basel, Switzerland** (offices in Hong Kong and Mexico City)"],
+            ["Nickname", "'The central bank of central banks'"],
+            ["General Manager", "**Pablo Hernández de Cos (Spain)**, from 1 July 2025 (succeeded Agustín Carstens)"],
+            ["Committees hosted", "Basel Committee on Banking Supervision (1974) — sets the **Basel I, II, III** capital norms; Financial Stability Board secretariat"],
+            ["India", "RBI became a BIS member in **1996**"],
+            ["Flagship report", "Annual Economic Report"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Basel = Bank, Paris = Plenary",
+          "phrase": "B for B: BIS sits in Basel. P for P: FATF holds its Plenary in Paris.",
+          "letters": [
+            ["BIS", "Basel, 1930"],
+            ["FATF", "Paris (OECD building), 1989"]
+          ],
+          "note": "The Basel Committee's capital rules are named after the city, not after any treaty."
+        }
+      ]
+    },
+    {
+      "id": "gb-interpol",
+      "title": "Interpol",
+      "icon": "🚓",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Interpol fact file",
+          "rows": [
+            ["Founded", "**1923 in Vienna** as the International Criminal Police Commission"],
+            ["Headquarters", "**Lyon, France**; Global Complex for Innovation in Singapore"],
+            ["Members", "196 countries"],
+            ["India", "Joined in **1949**; the **CBI** is India's National Central Bureau"],
+            ["Secretary General", "Valdecy Urquiza (Brazil), since November 2024"],
+            ["President", "**Lucas Philippe (France)**, elected at the **93rd General Assembly, Marrakech, November 2025**, for four years"],
+            ["Recent General Assemblies", "90th New Delhi (2022), 93rd Marrakech (2025); the 94th is in Hong Kong"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Interpol notices",
+          "headers": ["Colour", "Purpose"],
+          "rows": [
+            ["Red", "Locate and arrest a wanted person for extradition"],
+            ["Blue", "Collect information about a person's identity or location"],
+            ["Yellow", "Find a missing person, often a minor"],
+            ["Black", "Identify unknown dead bodies"],
+            ["Green", "Warn about a person's criminal activities"],
+            ["Orange", "Warn of an imminent threat (event, object or person)"],
+            ["Purple", "Share information on criminals' methods and hiding places"],
+            ["Silver", "Trace criminal assets (pilot launched in 2025)"],
+            ["Special (with UN)", "Persons under UN Security Council sanctions"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Remember Red and Blue",
+          "text": "**Red = arrest**, like a red light that stops a fugitive. **Blue = information**, like blue ink on a file. Indian agencies regularly request **Red Notices** against fugitive economic offenders."
+        }
+      ]
+    },
+    {
+      "id": "gb-energy",
+      "title": "Energy bodies: IEA, ISA, OPEC",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "International Energy Agency (IEA)",
+          "rows": [
+            ["Founded", "1974, after the 1973 oil crisis, within the OECD framework"],
+            ["Headquarters", "Paris"],
+            ["Executive Director", "Fatih Birol (Türkiye)"],
+            ["India", "**Association country since 2017**, not a full member"],
+            ["Flagship report", "World Energy Outlook; also Oil Market Report"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "International Solar Alliance (ISA)",
+          "rows": [
+            ["Launched", "**30 November 2015** at **COP21 Paris** by **India and France**"],
+            ["Framework Agreement in force", "6 December 2017"],
+            ["Headquarters", "**Gurugram (Gwal Pahari), Haryana** — the first treaty-based intergovernmental organisation headquartered in India"],
+            ["Director General", "Ashish Khanna (India), the third DG, from March 2025"],
+            ["Leadership of the Assembly", "India is President and France Co-President (re-elected for 2024–26)"],
+            ["Flagship idea", "One Sun One World One Grid (OSOWOG)"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "OPEC and OPEC+",
+          "rows": [
+            ["Founded", "**Baghdad Conference, September 1960**, by **Iran, Iraq, Kuwait, Saudi Arabia and Venezuela**"],
+            ["Headquarters", "**Vienna** (moved from Geneva in 1965) — even though Austria is not a member"],
+            ["Secretary General", "Haitham Al Ghais (Kuwait)"],
+            ["Big change in 2026", "The **UAE announced it would leave OPEC and OPEC+ from 1 May 2026**; most counts now give **11 members**"],
+            ["Earlier exits", "Qatar (2019), Ecuador (2020), Angola (2024)"],
+            ["OPEC+", "Formed in **December 2016** (Declaration of Cooperation) — OPEC plus non-OPEC producers led by **Russia**"],
+            ["Flagship report", "World Oil Outlook; Monthly Oil Market Report"],
+            ["India", "Not a member — India is a major oil importer"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "OPEC's five founders",
+          "phrase": "I-I-K-S-V: 'I Invite Kings, Sheikhs and Venezuelans' — Iran, Iraq, Kuwait, Saudi Arabia, Venezuela.",
+          "letters": [
+            ["I", "Iran"],
+            ["I", "Iraq (host of the 1960 Baghdad Conference)"],
+            ["K", "Kuwait"],
+            ["S", "Saudi Arabia"],
+            ["V", "Venezuela"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gb-commonwealth",
+      "title": "The Commonwealth",
+      "icon": "👑",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Commonwealth of Nations** grew out of the British Empire. The **Statute of Westminster (1931)** made the dominions equal, and the **London Declaration (1949)** let republics such as **India** stay in, accepting the British monarch as **'Head of the Commonwealth'**. The secretariat is at **Marlborough House, London**. It has **56 members**; the newest are **Gabon and Togo (2022)**, neither of which was a British colony (like Mozambique and Rwanda before them). The Head is **King Charles III**. The Secretary-General is **Shirley Botchwey (Ghana)**, in office since April 2024. Leaders meet at the **Commonwealth Heads of Government Meeting (CHOGM)**; **CHOGM 2024 was in Apia, Samoa** — the first in a Pacific island state. **Commonwealth Day** is the second Monday of March."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "India and the Commonwealth",
+          "text": "India's decision to remain in the Commonwealth as a **republic** in 1949 changed the club: the word 'British' was dropped and membership no longer required allegiance to the Crown. India hosted **CHOGM 1983 in New Delhi** and the **Commonwealth Games 2010 in Delhi**."
+        }
+      ]
+    },
+    {
+      "id": "gb-humanitarian",
+      "title": "Red Cross, Amnesty and other NGOs",
+      "icon": "➕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Humanitarian and rights bodies",
+          "headers": ["Body", "Founded", "Headquarters", "Key facts"],
+          "rows": [
+            ["International Committee of the Red Cross (ICRC)", "1863", "Geneva", "Founded by **Henry Dunant**; guardian of the **Geneva Conventions (1949)**; Nobel Peace Prize **1917, 1944, 1963**"],
+            ["IFRC (Red Cross and Red Crescent Societies)", "1919", "Geneva", "Federation of national societies; **Indian Red Cross Society** formed in 1920"],
+            ["Amnesty International", "1961", "London", "Founded by **Peter Benenson**; Nobel Peace Prize **1977**"],
+            ["Human Rights Watch", "1978", "New York", "Publishes the annual World Report"],
+            ["Médecins Sans Frontières (Doctors Without Borders)", "1971", "Geneva", "Nobel Peace Prize **1999**"],
+            ["Greenpeace", "1971", "Amsterdam", "Environmental campaigning"],
+            ["WWF – World Wide Fund for Nature", "1961", "Gland, Switzerland", "Living Planet Report; Earth Hour; panda logo"],
+            ["IUCN", "1948", "Gland, Switzerland", "Red List of Threatened Species"],
+            ["Transparency International", "1993", "Berlin", "Corruption Perceptions Index"],
+            ["Reporters Without Borders (RSF)", "1985", "Paris", "World Press Freedom Index"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Red Cross triple Nobel",
+          "phrase": "ICRC won in the two World Wars and at 100: 1917, 1944, 1963.",
+          "letters": [
+            ["1917", "World War I"],
+            ["1944", "World War II"],
+            ["1963", "Centenary year (shared with the League of Red Cross Societies)"]
+          ],
+          "note": "Henry Dunant himself shared the very first Nobel Peace Prize in 1901."
+        }
+      ]
+    },
+    {
+      "id": "gb-courts",
+      "title": "ICJ vs ICC and other courts",
+      "icon": "🧑‍⚖️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Two courts in The Hague",
+          "headers": ["Point", "ICJ", "ICC"],
+          "rows": [
+            ["Full name", "International Court of Justice", "International Criminal Court"],
+            ["Set up", "1945, by the UN Charter (first sat 1946)", "**Rome Statute 1998**, in force **1 July 2002**"],
+            ["Status", "**Principal organ of the UN**", "**Independent** treaty body, not a UN organ"],
+            ["Who comes before it", "**States** only (disputes, advisory opinions)", "**Individuals** accused of crimes"],
+            ["Crimes / cases", "Border, treaty and other disputes between countries", "Genocide, crimes against humanity, war crimes, aggression"],
+            ["India", "Member (all UN members are parties to the ICJ Statute)", "**Not a party** to the Rome Statute"],
+            ["Judges", "15, nine-year terms", "18, nine-year terms; President Tomoko Akane (Japan) since 2024"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Other bodies in The Hague",
+          "items": [
+            "**Permanent Court of Arbitration (PCA)** – 1899, the oldest of them; heard the Indus Waters and Enrica Lexie cases.",
+            "**OPCW** – Organisation for the Prohibition of Chemical Weapons, 1997; Nobel Peace Prize 2013.",
+            "**Europol** and **Eurojust** – EU police and judicial agencies."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Kulbhushan Jadhav case",
+          "text": "India took Pakistan to the **ICJ (not the ICC)** in the Kulbhushan Jadhav case; in **July 2019** the ICJ ruled that Pakistan had breached the **Vienna Convention on Consular Relations**. Cases between countries always go to the ICJ."
+        }
+      ]
+    },
+    {
+      "id": "gb-bretton-woods-regimes",
+      "title": "Bretton Woods twins and export-control regimes",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "IMF and World Bank in one line each",
+          "rows": [
+            ["IMF", "Born at the **Bretton Woods Conference (July 1944)**; HQ **Washington DC**; 191 members; Special Drawing Rights; World Economic Outlook"],
+            ["World Bank (IBRD)", "Also Bretton Woods 1944; HQ **Washington DC**; IBRD + IDA form the World Bank; part of the five-member World Bank Group"],
+            ["AIIB", "Asian Infrastructure Investment Bank, **Beijing**, began 2016; **India is the second-largest shareholder**"],
+            ["New Development Bank", "BRICS bank, **Shanghai**, agreed at Fortaleza 2014"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Export-control regimes and India",
+          "headers": ["Regime", "Controls", "India"],
+          "rows": [
+            ["Missile Technology Control Regime (MTCR)", "Missiles and drones", "Member since **June 2016**"],
+            ["Wassenaar Arrangement", "Conventional arms and dual-use goods", "Member since **December 2017**"],
+            ["Australia Group", "Chemical and biological weapons", "Member since **January 2018**"],
+            ["Nuclear Suppliers Group (NSG)", "Nuclear trade", "**Not a member** — entry blocked, mainly by China"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "India's regime entries in order",
+          "phrase": "Missiles, Weapons, Australia — 16, 17, 18: MTCR 2016, Wassenaar 2017, Australia Group 2018; NSG still 'No'.",
+          "letters": [
+            ["2016", "MTCR"],
+            ["2017", "Wassenaar Arrangement"],
+            ["2018", "Australia Group"],
+            ["No", "Nuclear Suppliers Group"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "WTO: 1 Jan 1995, Geneva, 166 members; replaced GATT (1947); India a founding member.",
+    "WTO DG Ngozi Okonjo-Iweala (Nigeria) is in her second term from 1 September 2025.",
+    "MC13 Abu Dhabi (2024); MC14 Yaoundé, Cameroon (March 2026) ended without a declaration.",
+    "OECD: 1961, Paris, 38 members; India is not a member; publishes PISA.",
+    "WEF: 1971, Cologny (Geneva); Davos 2026 theme 'A Spirit of Dialogue'; Alois Zwinggi interim CEO after Brende quit (Feb 2026).",
+    "Global Gender Gap, Global Risks and Future of Jobs reports are WEF publications.",
+    "FATF: 1989 G7 Paris; India member since 2010; President Giles Thomson (UK) from July 2026.",
+    "BIS: 1930, Basel — oldest international financial institution; GM Pablo Hernández de Cos.",
+    "Interpol: 1923 Vienna, HQ Lyon, 196 members; President Lucas Philippe (France), SG Valdecy Urquiza.",
+    "Red Notice = arrest; Blue = information; Yellow = missing person; Black = unidentified body.",
+    "IEA: 1974, Paris; India an association country since 2017.",
+    "ISA: launched at COP21 (2015) by India and France; HQ Gurugram; DG Ashish Khanna.",
+    "OPEC: 1960 Baghdad, HQ Vienna; the UAE quit OPEC and OPEC+ from 1 May 2026.",
+    "Commonwealth: 56 members, Marlborough House London; SG Shirley Botchwey; Gabon and Togo joined in 2022.",
+    "ICJ = disputes between states (UN organ); ICC = crimes by individuals (Rome Statute, 2002); India not in the ICC.",
+    "India: MTCR 2016, Wassenaar 2017, Australia Group 2018; not in the NSG."
+  ],
+  "mindmap": {
+    "center": "Global bodies",
+    "branches": [
+      { "label": "Trade", "children": ["WTO 1995 Geneva", "166 members", "MC14 Yaoundé 2026", "DG Okonjo-Iweala"] },
+      { "label": "Economy clubs", "children": ["OECD 1961 Paris", "WEF 1971 Cologny", "Davos: Spirit of Dialogue"] },
+      { "label": "Money watchdogs", "children": ["FATF 1989 Paris", "BIS 1930 Basel", "Black and grey lists"] },
+      { "label": "Police", "children": ["Interpol 1923, Lyon", "CBI is India's NCB", "Red Notice = arrest"] },
+      { "label": "Energy", "children": ["IEA 1974 Paris", "ISA Gurugram 2015", "OPEC 1960 Vienna", "UAE exit May 2026"] },
+      { "label": "Courts", "children": ["ICJ: states, UN organ", "ICC: individuals, 2002", "PCA 1899"] },
+      { "label": "Rights and relief", "children": ["ICRC 1863 Geneva", "Amnesty 1961 London", "Commonwealth 56"] }
+    ]
+  }
+}

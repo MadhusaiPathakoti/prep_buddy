@@ -1,0 +1,329 @@
+{
+  "id": "parliament",
+  "sections": [
+    {
+      "id": "pa-structure",
+      "title": "Lok Sabha and Rajya Sabha at a Glance",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Under **Article 79**, Parliament consists of the **President**, the **Rajya Sabha** (Council of States, Article 80) and the **Lok Sabha** (House of the People, Article 81). The Lok Sabha is the popular house, directly elected on adult suffrage; the Rajya Sabha represents the States and is elected indirectly by the elected members of State Assemblies through **proportional representation by single transferable vote**. The **Fourth Schedule** fixes how many Rajya Sabha seats each State gets. **Uttar Pradesh** has the most seats in both Houses (**80** in the Lok Sabha and **31** in the Rajya Sabha)."
+        },
+        {
+          "type": "table",
+          "title": "Composition and limits",
+          "headers": ["Feature", "Lok Sabha", "Rajya Sabha"],
+          "rows": [
+            ["Maximum strength", "**550** (530 from States, 20 from UTs)", "**250** (238 elected, 12 nominated)"],
+            ["Present strength", "**543** elected", "**245** (233 elected, 12 nominated)"],
+            ["Nominated members", "None now (2 Anglo-Indians nominated until the 104th Amendment ended it in 2020)", "**12**, nominated by the President for art, literature, science and social service (Art 80(3))"],
+            ["Minimum age", "**25 years**", "**30 years**"],
+            ["Term", "**5 years** unless dissolved earlier", "**Permanent house**; one-third members retire every second year; a member's term is **6 years**"],
+            ["Presiding officer", "Speaker (elected from members)", "Chairman (the Vice-President, ex officio)"],
+            ["Dissolution", "Can be dissolved by the President", "Cannot be dissolved"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Ages and terms",
+          "phrase": "Lok at 25 for 5, Rajya at 30 for 6, President and VP at 35 for 5",
+          "letters": [
+            ["25 / 5", "Lok Sabha: minimum age 25, term 5 years"],
+            ["30 / 6", "Rajya Sabha: minimum age 30, member's term 6 years"],
+            ["35 / 5", "President and Vice-President: minimum age 35, term 5 years"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "The term of the Lok Sabha can be **extended by one year at a time** only during a national emergency, and not beyond **six months** after the emergency ends. The **Rajya Sabha is never dissolved**. Its first sitting was in **1952**."
+        }
+      ]
+    },
+    {
+      "id": "pa-sessions",
+      "title": "Sessions, Quorum and Procedure",
+      "icon": "🗓️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Working rules",
+          "rows": [
+            ["Summoning", "By the President; the gap between two sessions cannot exceed **six months** (Article 85)"],
+            ["Usual sessions", "**Budget** (Feb–May), **Monsoon** (Jul–Sep), **Winter** (Nov–Dec)"],
+            ["Quorum", "**One-tenth** of the total membership of the House, including the presiding officer (Article 100)"],
+            ["Adjournment", "By the presiding officer; ends a sitting"],
+            ["Prorogation", "By the President; ends a session"],
+            ["Dissolution", "By the President; only the Lok Sabha; ends its life"],
+            ["Question Hour", "Usually the first hour of a sitting"],
+            ["Zero Hour", "Starts right after Question Hour; an **Indian innovation** (from 1962), not in the rules"],
+            ["Pro tem Speaker", "Senior member appointed by the President to swear in new members and preside till the Speaker is elected"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Types of questions",
+          "items": [
+            "**Starred** question: oral answer; supplementary questions allowed.",
+            "**Unstarred** question: written answer; no supplementaries.",
+            "**Short-notice** question: asked with less than 10 days' notice; oral answer."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "text": "Remember **'Adjourn = sitting, Prorogue = session, Dissolve = House'**. A pending bill **lapses** only on dissolution of the Lok Sabha, never on prorogation."
+        }
+      ]
+    },
+    {
+      "id": "pa-presiding",
+      "title": "Speaker and Chairman",
+      "icon": "🔔",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Speaker** (Article 93) is elected by the Lok Sabha from among its members and gives the resignation to the **Deputy Speaker**. The Speaker can be removed by a resolution passed by a **majority of all the then members** of the Lok Sabha (effective majority) after **14 days' notice**. The Speaker **certifies Money Bills** (final authority), **presides over joint sittings**, has only a **casting vote**, and decides disqualification on defection under the **Tenth Schedule** (subject to judicial review). On dissolution, the Speaker stays in office until the new House meets. The **Vice-President** is the ex officio **Chairman of the Rajya Sabha**; the Deputy Chairman is elected by the Rajya Sabha from its members."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Names to remember",
+          "rows": [
+            ["First Speaker of the Lok Sabha", "G. V. Mavalankar"],
+            ["First woman Speaker", "Meira Kumar (2009)"],
+            ["Speaker of the 17th and 18th Lok Sabha", "**Om Birla** (re-elected in June 2024; in office as of December 2026)"],
+            ["First Chairman of the Rajya Sabha", "Dr S. Radhakrishnan"],
+            ["Present Chairman of the Rajya Sabha", "**C. P. Radhakrishnan**, as Vice-President (as of December 2026)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "The Speaker resigns to the **Deputy Speaker**, not to the President. The Vice-President resigns to the **President**. The Chairman of the Rajya Sabha is **not a member** of that House, so he cannot vote in the first instance."
+        }
+      ]
+    },
+    {
+      "id": "pa-bills",
+      "title": "Money Bill, Finance Bill and Joint Sitting",
+      "icon": "💰",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Kinds of bills",
+          "headers": ["Feature", "Money Bill (Art 110)", "Financial Bill (Art 117(1))", "Ordinary Bill"],
+          "rows": [
+            ["Introduced in", "**Lok Sabha only**", "Lok Sabha only", "Either House"],
+            ["President's recommendation", "Required", "Required", "Not required"],
+            ["Rajya Sabha's power", "Can only **recommend** within **14 days**", "Full powers to amend or reject", "Full powers"],
+            ["Who certifies", "**Speaker** (final)", "Not applicable", "Not applicable"],
+            ["Joint sitting possible?", "**No**", "Yes", "Yes"],
+            ["President can return it?", "**No** (assent or withhold only)", "Yes", "Yes"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "A **Money Bill** deals only with matters in Article 110, such as taxes, borrowing, and the **Consolidated** or **Contingency Fund**. Every Money Bill is a financial bill, but not every financial bill is a Money Bill. The annual **Finance Bill** carries the Budget's tax proposals and is normally certified as a Money Bill. The Budget itself is the **Annual Financial Statement** under **Article 112**; spending is authorised through the **Appropriation Bill** (Article 114)."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Joint sitting (Article 108)",
+          "rows": [
+            ["Called by", "The President"],
+            ["Presided by", "The **Speaker** (in absence, Deputy Speaker, then Deputy Chairman)"],
+            ["Not available for", "**Money Bills** and **Constitution Amendment Bills**"],
+            ["Decided by", "Simple majority of members present and voting of both Houses together"],
+            ["Held so far", "Three times"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The three joint sittings",
+          "phrase": "Dowry, Banking, POTA: 61, 78, 2002",
+          "letters": [
+            ["1961", "Dowry Prohibition Bill"],
+            ["1978", "Banking Service Commission (Repeal) Bill"],
+            ["2002", "Prevention of Terrorism Bill (POTA)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pa-president",
+      "title": "President and Vice-President",
+      "icon": "🎖️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Election and eligibility",
+          "headers": ["Feature", "President", "Vice-President"],
+          "rows": [
+            ["Articles", "52–62", "63–71"],
+            ["Electoral college", "**Elected** MPs of both Houses + **elected** MLAs of States and of Delhi and Puducherry", "**All** MPs of both Houses (elected and nominated)"],
+            ["Method", "Proportional representation by single transferable vote; secret ballot", "Same method"],
+            ["Minimum age", "35 years", "35 years"],
+            ["Must be qualified for election to", "Lok Sabha", "Rajya Sabha"],
+            ["Term", "5 years", "5 years"],
+            ["Resigns to", "Vice-President", "President"],
+            ["Removal", "**Impeachment** (Art 61) for violation of the Constitution; two-thirds of total membership of each House; 14 days' notice", "Rajya Sabha resolution by effective majority, agreed to by the Lok Sabha; 14 days' notice"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Office holders (as of December 2026)",
+          "rows": [
+            ["President", "**Droupadi Murmu**, 15th President, in office since **25 July 2022**; first tribal woman President"],
+            ["Vice-President", "**C. P. Radhakrishnan**, 15th Vice-President, sworn in **12 September 2025** after Jagdeep Dhankhar resigned in July 2025"],
+            ["First President", "Dr Rajendra Prasad (only President to serve two full terms)"],
+            ["First Vice-President", "Dr S. Radhakrishnan"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "A vacancy in the President's office must be filled within **six months**; till then the **Vice-President acts as President**. Nominated MPs and nominated MLAs **cannot vote** in the presidential election but nominated MPs **can vote** in the vice-presidential election. Inclusion of Delhi and Puducherry MLAs came through the **70th Amendment (1992)**."
+        }
+      ]
+    },
+    {
+      "id": "pa-offices",
+      "title": "CAG and Attorney General",
+      "icon": "📊",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Comptroller and Auditor General (Article 148)",
+          "rows": [
+            ["Appointed by", "The President"],
+            ["Term", "**6 years or up to age 65**, whichever is earlier"],
+            ["Removal", "Like a Supreme Court judge: address by both Houses with special majority"],
+            ["Reports", "Submitted to the President (Union) or Governor (State) under **Article 151**; examined by the **Public Accounts Committee**"],
+            ["Post-retirement", "Not eligible for any further office under the Government"],
+            ["First CAG", "V. Narahari Rao"],
+            ["Present CAG", "**K. Sanjay Murthy**, sworn in on **21 November 2024** (in office as of December 2026)"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Attorney General for India (Article 76)",
+          "rows": [
+            ["Role", "Highest law officer of the Union Government"],
+            ["Qualification", "Must be qualified to be a **Supreme Court judge**"],
+            ["Tenure", "Not fixed; holds office **during the pleasure of the President**"],
+            ["In Parliament", "Can speak and take part in proceedings of either House (Art 88) but **cannot vote**"],
+            ["First Attorney General", "M. C. Setalvad"],
+            ["Present Attorney General", "**R. Venkataramani**, 16th AG, in office since October 2022 (as of December 2026)"],
+            ["State counterpart", "Advocate General (Article 165)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "The **Solicitor General** is a **statutory** post, not a constitutional one. The Attorney General is **not a member of the Cabinet** and is not barred from private practice (only from appearing against the Government)."
+        }
+      ]
+    },
+    {
+      "id": "pa-ec-fc",
+      "title": "Election Commission and Finance Commission",
+      "icon": "🗳️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Election Commission (Article 324)** was set up on **25 January 1950**, the date now celebrated as **National Voters' Day**. It was a one-member body until 1989; it has been **multi-member** (CEC plus two Election Commissioners) since **October 1993**. The CEC can be removed only like a Supreme Court judge, while other Commissioners can be removed only on the CEC's recommendation. Under the **Chief Election Commissioner and Other Election Commissioners Act, 2023**, appointments are made by the President on the advice of a committee of the **Prime Minister, the Leader of the Opposition in the Lok Sabha and a Union Cabinet Minister** named by the PM. The term is **6 years or up to age 65**. The first CEC was **Sukumar Sen**. As of December 2026 the CEC is **Gyanesh Kumar** (26th CEC, in office since **19 February 2025**)."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Finance Commission (Article 280)",
+          "rows": [
+            ["Constituted by", "The President, every **five years** (or earlier)"],
+            ["Members", "Chairman + **4 members**; qualifications set by the Finance Commission (Miscellaneous Provisions) Act, 1951"],
+            ["Main job", "Share of central taxes between the Centre and States (vertical) and among States (horizontal); grants-in-aid"],
+            ["First Finance Commission", "1951, chaired by **K. C. Neogy**"],
+            ["15th Finance Commission", "N. K. Singh; covered 2021–26; States' share 41%"],
+            ["16th Finance Commission", "Chaired by **Arvind Panagariya**; constituted 31 December 2023; covers **2026–27 to 2030–31**"],
+            ["16th FC report", "Submitted to the President on **17 November 2025**; tabled in Parliament on **1 February 2026**"],
+            ["16th FC key figure", "States' share in the divisible pool kept at **41%**, accepted by the Government"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Six years or 65",
+          "phrase": "CAG, CEC: Six or Sixty-five",
+          "letters": [
+            ["CAG", "6 years or 65 years of age"],
+            ["CEC / EC", "6 years or 65 years of age"]
+          ],
+          "note": "UPSC members follow the same 6-years-or-65 rule; State PSC members serve 6 years or up to age 62."
+        }
+      ]
+    },
+    {
+      "id": "pa-laws",
+      "title": "Recent Amendments and Laws",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "106th Amendment: Nari Shakti Vandan Adhiniyam, 2023",
+          "rows": [
+            ["What it does", "Reserves **one-third** of seats for women in the **Lok Sabha**, **State Assemblies** and the **Delhi Assembly**"],
+            ["New Articles", "**330A** (Lok Sabha), **332A** (State Assemblies), **334A** (period); Article 239AA amended for Delhi"],
+            ["Passed", "Lok Sabha 20 September 2023, Rajya Sabha 21 September 2023; President's assent **28 September 2023**"],
+            ["When it applies", "After the first **census** and **delimitation** that follow the Act"],
+            ["Period", "**15 years**, extendable by Parliament"],
+            ["SC/ST women", "One-third of seats reserved for SCs and STs go to women"],
+            ["Not covered", "Rajya Sabha and State Legislative Councils"]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Other laws in the news",
+          "items": [
+            ["5 Aug 2019", "Article 370 provisions abrogated; J&K Reorganisation Act creates two UTs"],
+            ["Aug 2023", "Digital Personal Data Protection Act enacted"],
+            ["1 Jul 2024", "BNS, BNSS and BSA replace the IPC, CrPC and Indian Evidence Act"],
+            ["Apr 2025", "Waqf (Amendment) Act, 2025 enacted"],
+            ["Dec 2025", "VB-G RAM G Act, 2025 gets assent; replaces MGNREGA"],
+            ["1 Jul 2026", "VB-G RAM G Act comes into force: 125 days of rural work guaranteed"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "The women's reservation law is the **106th Amendment** (the bill was numbered the **128th Amendment Bill**). It does **not** take effect immediately: it depends on the next census and delimitation."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Lok Sabha maximum strength is **550**; present strength **543**; minimum age **25**.",
+    "Rajya Sabha maximum strength is **250** (238 + 12 nominated); present **245**; minimum age **30**; member's term 6 years.",
+    "Anglo-Indian nomination to the Lok Sabha ended with the **104th Amendment** (2020).",
+    "Quorum is **one-tenth** of the total membership (Article 100); gap between sessions under **6 months**.",
+    "The **Speaker** certifies Money Bills and presides over joint sittings.",
+    "A Money Bill (Art 110) starts only in the Lok Sabha; the Rajya Sabha can hold it for just **14 days**.",
+    "Joint sittings (Art 108): 1961 Dowry, 1978 Banking Service Commission, 2002 POTA.",
+    "President: 35 years, elected by elected MPs and MLAs; impeached under **Article 61**.",
+    "Vice-President is elected by all MPs and is ex officio **Chairman of the Rajya Sabha**.",
+    "As of Dec 2026: President **Droupadi Murmu**, VP **C. P. Radhakrishnan**, Speaker **Om Birla**.",
+    "CAG (Art 148): **K. Sanjay Murthy** since Nov 2024; term 6 years or 65.",
+    "Attorney General (Art 76): **R. Venkataramani**; can speak in Parliament but cannot vote.",
+    "CEC **Gyanesh Kumar** since Feb 2025; EC set up 25 Jan 1950 (National Voters' Day).",
+    "16th Finance Commission: **Arvind Panagariya**, 2026–31; States' share kept at **41%**.",
+    "106th Amendment (2023): one-third seats for women; Articles 330A, 332A, 334A; for 15 years."
+  ],
+  "mindmap": {
+    "center": "Parliament and Offices",
+    "branches": [
+      { "label": "Lok Sabha", "children": ["Max 550, now 543", "Age 25, term 5 years", "Speaker: Om Birla"] },
+      { "label": "Rajya Sabha", "children": ["Max 250, 12 nominated", "Age 30, permanent House", "Chairman = Vice-President"] },
+      { "label": "Bills", "children": ["Money Bill: Art 110", "RS: 14 days only", "Joint sitting: Art 108", "Budget: Art 112"] },
+      { "label": "President and VP", "children": ["Age 35, term 5 years", "Impeachment: Art 61", "Droupadi Murmu", "VP C. P. Radhakrishnan"] },
+      { "label": "Constitutional offices", "children": ["CAG Art 148: K. Sanjay Murthy", "AG Art 76: R. Venkataramani", "CEC Art 324: Gyanesh Kumar"] },
+      { "label": "Finance Commission", "children": ["Art 280, every 5 years", "16th: Arvind Panagariya", "2026–31, 41% to States"] },
+      { "label": "Recent laws", "children": ["106th Amdt: women 1/3", "BNS, BNSS, BSA 2024", "VB-G RAM G from Jul 2026"] }
+    ]
+  }
+}

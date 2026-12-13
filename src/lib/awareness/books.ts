@@ -1,4 +1,5 @@
 import { BANKING_CHAPTERS, COMPUTER_CHAPTERS } from './meta'
+import { GEOGRAPHY_CHAPTERS, INTERNATIONAL_CHAPTERS, POLITY_CHAPTERS, STATIC_GK_CHAPTERS } from './metaStatic'
 import type { CaChapterMeta } from './types'
 
 /** A General Awareness book: its chapters plus the names, keys and URLs its pages use. */
@@ -49,6 +50,58 @@ export const BOOKS: BookConfig[] = [
     heroGradient: 'from-emerald-600 via-teal-600 to-sky-700',
     coverGradient: 'from-slate-900 via-emerald-900 to-teal-800',
     coverIcon: '🏦',
+  },
+  {
+    id: 'geography',
+    name: 'Geography & Environment',
+    icon: '🌏',
+    blurb: 'Ramsar sites, national parks, UNESCO heritage, strategic straits, dams, ports and airports — with mind maps, a question bank and a quiz.',
+    tagline: 'Wetlands to waterways — the places banking exams keep asking about.',
+    bankKey: 'geography-awareness',
+    gameId: 'geography-awareness',
+    chapters: GEOGRAPHY_CHAPTERS,
+    heroGradient: 'from-teal-500 via-cyan-600 to-blue-700',
+    coverGradient: 'from-slate-900 via-teal-900 to-cyan-800',
+    coverIcon: '🌏',
+  },
+  {
+    id: 'polity',
+    name: 'Polity, Schemes & Governance',
+    icon: '⚖️',
+    blurb: 'Constitution schedules and articles, Parliament, flagship schemes, Maharatna and Navratna PSEs, and regulators like PFRDA, IRDAI and IFSCA.',
+    tagline: 'Articles, schedules, schemes and statutory bodies — the governance GA paper.',
+    bankKey: 'polity-awareness',
+    gameId: 'polity-awareness',
+    chapters: POLITY_CHAPTERS,
+    heroGradient: 'from-orange-500 via-amber-600 to-yellow-600',
+    coverGradient: 'from-slate-900 via-orange-900 to-amber-800',
+    coverIcon: '⚖️',
+  },
+  {
+    id: 'international',
+    name: 'International Organisations',
+    icon: '🌐',
+    blurb: 'UN agencies, global bodies, BRICS, QUAD, SCO and other blocs, climate accords and COP summits, and countries with capitals and currencies.',
+    tagline: 'Headquarters, founding years and summits — the world in one book.',
+    bankKey: 'international-awareness',
+    gameId: 'international-awareness',
+    chapters: INTERNATIONAL_CHAPTERS,
+    heroGradient: 'from-sky-500 via-blue-600 to-indigo-700',
+    coverGradient: 'from-slate-900 via-sky-900 to-indigo-800',
+    coverIcon: '🌐',
+  },
+  {
+    id: 'static-gk',
+    name: 'Miscellaneous Static GK',
+    icon: '📚',
+    blurb: 'Important days, books and authors, awards, sports trophies and events, and the agricultural revolutions — quick facts with a bank and a quiz.',
+    tagline: 'Days, books, awards, sports and revolutions — the fast-scoring static GK.',
+    bankKey: 'static-gk-awareness',
+    gameId: 'static-gk-awareness',
+    chapters: STATIC_GK_CHAPTERS,
+    heroGradient: 'from-rose-500 via-pink-600 to-fuchsia-700',
+    coverGradient: 'from-slate-900 via-rose-900 to-fuchsia-800',
+    coverIcon: '📚',
   },
 ]
 

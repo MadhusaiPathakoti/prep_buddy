@@ -1,0 +1,446 @@
+{
+  "id": "united-nations",
+  "sections": [
+    {
+      "id": "un-founding",
+      "title": "How the United Nations was born",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **United Nations (UN)** replaced the failed **League of Nations (1920)**. The name 'United Nations' was first used by US President **Franklin D. Roosevelt** in the **Declaration by United Nations of 1 January 1942**. The blueprint was drawn up at **Dumbarton Oaks (1944)** and agreed at **Yalta (1945)**. The **UN Charter** was signed by **50 countries** at the **San Francisco Conference on 26 June 1945**; Poland signed later, so there are **51 original members**. The Charter came into force on **24 October 1945**, which is celebrated every year as **UN Day**. **India was one of the 51 original members**, even though it was not yet independent. The UN headquarters is in **New York**, on land donated by John D. Rockefeller Jr. Today the UN has **193 member states**; the newest is **South Sudan (2011)**. The **Holy See** and **Palestine** are non-member observer states."
+        },
+        {
+          "type": "timeline",
+          "title": "Road to the UN",
+          "items": [
+            ["1920", "League of Nations set up after World War I (HQ Geneva)"],
+            ["14 Aug 1941", "Atlantic Charter signed by Roosevelt and Churchill"],
+            ["1 Jan 1942", "Declaration by United Nations: the name is first used"],
+            ["Aug–Oct 1944", "Dumbarton Oaks Conference drafts the plan for the UN"],
+            ["Feb 1945", "Yalta Conference settles Security Council voting (veto)"],
+            ["26 Jun 1945", "UN Charter signed at San Francisco"],
+            ["24 Oct 1945", "Charter comes into force: UN Day"],
+            ["10 Jan 1946", "First General Assembly session meets in London"],
+            ["2011", "South Sudan becomes the 193rd member"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "UN fact file",
+          "rows": [
+            ["Headquarters", "New York, USA (other main offices: Geneva, Vienna, Nairobi)"],
+            ["Members", "193 member states; 2 observer states (Holy See, Palestine)"],
+            ["Official languages (6)", "Arabic, Chinese, English, French, Russian, Spanish (Arabic added in 1973)"],
+            ["Working languages of the Secretariat", "English and French"],
+            ["UN Day", "24 October"],
+            ["Emblem", "World map seen from the North Pole, framed by olive branches"],
+            ["Charter structure", "Preamble plus 19 chapters and 111 articles"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The two Charter dates",
+          "phrase": "Sign in June, Start in October: 26-6 SIGN, 24-10 START.",
+          "letters": [
+            ["26 June 1945", "Charter signed at San Francisco"],
+            ["24 Oct 1945", "Charter in force; celebrated as UN Day"]
+          ],
+          "note": "Exams love to swap these two. 'Signed' is June, 'came into force / founded' is October."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Six official languages, not seven",
+          "text": "**Hindi is not an official UN language.** The six are Arabic, Chinese, English, French, Russian and Spanish. India funds a **'Hindi @ UN'** project so that UN news is also shared in Hindi, but that does not make it official."
+        }
+      ]
+    },
+    {
+      "id": "un-organs",
+      "title": "The six principal organs",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "figure",
+          "kind": "layers",
+          "title": "Principal organs of the UN",
+          "items": [
+            ["General Assembly", "All 193 members, one country one vote"],
+            ["Security Council", "15 members, 5 with veto"],
+            ["ECOSOC", "54 members, 3-year terms"],
+            ["Trusteeship Council", "Suspended since 1 November 1994"],
+            ["ICJ", "15 judges, The Hague"],
+            ["Secretariat", "Headed by the Secretary-General"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Organ by organ",
+          "rows": [
+            ["General Assembly (UNGA)", "Main deliberative body. Ordinary decisions by simple majority; 'important questions' (budget, new members, peace and security) need a **two-thirds majority**. Its resolutions are recommendations, not binding. The regular session opens every **September**."],
+            ["Security Council (UNSC)", "Primary responsibility for **international peace and security**. Its decisions under Chapter VII are **binding** on all members."],
+            ["Economic and Social Council (ECOSOC)", "**54 members** elected by the UNGA for **3-year terms**; coordinates economic, social and environmental work and the specialised agencies."],
+            ["Trusteeship Council", "Supervised trust territories. Its work ended when **Palau**, the last trust territory, became independent in 1994; operations were **suspended on 1 November 1994**."],
+            ["International Court of Justice (ICJ)", "Principal judicial organ; **15 judges** elected for **9 years** by the UNGA and UNSC voting separately. Sits at the **Peace Palace, The Hague**, the **only principal organ not in New York**."],
+            ["Secretariat", "Runs the UN day to day. Headed by the **Secretary-General**, the UN's chief administrative officer, appointed by the UNGA on the UNSC's recommendation."]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Remember the six organs",
+          "phrase": "Good Students Easily Turn Into Scholars",
+          "letters": [
+            ["G", "General Assembly"],
+            ["S", "Security Council"],
+            ["E", "Economic and Social Council (ECOSOC)"],
+            ["T", "Trusteeship Council (suspended)"],
+            ["I", "International Court of Justice"],
+            ["S", "Secretariat"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "UNGA presidents in the news",
+          "rows": [
+            ["80th session (Sep 2025–Sep 2026)", "Annalena Baerbock (Germany)"],
+            ["81st session (from 8 Sep 2026)", "**Khalilur Rahman (Bangladesh)**, elected on 2 June 2026, defeating Cyprus’s Andreas Kakouris (99 to 91)"],
+            ["First woman UNGA President", "**Vijaya Lakshmi Pandit (India)**, 8th session, 1953"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "ICJ: Indian link",
+          "text": "Indian judge **Dalveer Bhandari** has been on the ICJ since 2012 (re-elected in 2017). As of 2026 the ICJ President is **Iwasawa Yuji (Japan)**, elected in March 2025 after Nawaf Salam resigned to become Prime Minister of Lebanon. Earlier Indian judges include **B. N. Rau**, **Nagendra Singh** (ICJ President 1985–88) and **R. S. Pathak**."
+        }
+      ]
+    },
+    {
+      "id": "un-security-council",
+      "title": "Security Council and India's terms",
+      "icon": "🛡️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The Security Council has **15 members**: **5 permanent members (P5)** with a **veto** — **China, France, Russia, the United Kingdom and the United States** — and **10 non-permanent members** elected by the General Assembly for **2-year terms**, five every year, by a **two-thirds majority**. A retiring member cannot be re-elected immediately. The number of non-permanent seats rose from **6 to 10 in 1965**. A substantive decision needs **9 votes with no P5 veto**; abstention by a permanent member does not count as a veto. The **presidency rotates every month** in English alphabetical order. India, with Brazil, Germany and Japan (the **G4**), seeks a permanent seat."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Non-permanent members (as of December 2026)",
+          "rows": [
+            ["Term 2025–2026", "Denmark, Greece, Pakistan, Panama, Somalia"],
+            ["Term 2026–2027", "Bahrain, Colombia, Democratic Republic of the Congo, Latvia, Liberia"],
+            ["Elected 3 June 2026 for 2027–2028", "**Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe** (Kyrgyzstan’s first-ever seat; it beat the Philippines for the Asia-Pacific seat)"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "India's eight terms on the Security Council",
+          "headers": ["Term", "Note"],
+          "rows": [
+            ["1950–1951", "First term"],
+            ["1967–1968", "Second term"],
+            ["1972–1973", "Third term"],
+            ["1977–1978", "Fourth term"],
+            ["1984–1985", "Fifth term"],
+            ["1991–1992", "Sixth term"],
+            ["2011–2012", "Seventh term"],
+            ["2021–2022", "Eighth term; India presided in August 2021 and December 2022"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The P5 with a veto",
+          "phrase": "CFR-UU: China, France, Russia, UK, USA (the World War II victors).",
+          "letters": [
+            ["C", "China (seat held by the People’s Republic since 1971)"],
+            ["F", "France"],
+            ["R", "Russia (took the USSR’s seat in 1991)"],
+            ["U", "United Kingdom"],
+            ["U", "United States"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Pakistan is on the Council too",
+          "text": "Pakistan held a non-permanent seat for **2025–2026**, so its term ends on **31 December 2026**. Do not confuse the **2027–2028** newcomers (Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe) with the five who are leaving."
+        }
+      ]
+    },
+    {
+      "id": "un-secretaries-general",
+      "title": "Secretaries-General",
+      "icon": "👤",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "UN Secretaries-General",
+          "headers": ["No.", "Name", "Country", "Tenure"],
+          "rows": [
+            ["1", "Trygve Lie", "Norway", "1946–1952"],
+            ["2", "Dag Hammarskjöld", "Sweden", "1953–1961 (died in a plane crash; posthumous Nobel Peace Prize 1961)"],
+            ["3", "U Thant", "Burma (Myanmar)", "1961–1971 (first Asian)"],
+            ["4", "Kurt Waldheim", "Austria", "1972–1981"],
+            ["5", "Javier Pérez de Cuéllar", "Peru", "1982–1991 (first Latin American)"],
+            ["6", "Boutros Boutros-Ghali", "Egypt", "1992–1996 (first African; served one term)"],
+            ["7", "Kofi Annan", "Ghana", "1997–2006 (Nobel Peace Prize with the UN, 2001)"],
+            ["8", "Ban Ki-moon", "South Korea", "2007–2016"],
+            ["9", "António Guterres", "Portugal", "1 Jan 2017–31 Dec 2026 (former UNHCR chief)"]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The Secretary-General is **appointed by the General Assembly on the recommendation of the Security Council** (Article 97 of the Charter), so every P5 member can block a candidate. The usual term is **5 years**, renewable once. **António Guterres's second term ends on 31 December 2026.** In 2025–26 the selection was opened up: candidates were nominated publicly and faced webcast dialogues with member states from April 2026, and the Council has been holding private **straw polls**. **As of early December 2026 the Council had not yet recommended a successor**, after ten straw polls. Leading names in the reported straw polls included **Rebeca Grynspan (Costa Rica)** and **Rafael Grossi (Argentina)**. No woman has ever held the post."
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "How to answer 'current UN Secretary-General'",
+          "text": "Up to **31 December 2026** the answer is **António Guterres (Portugal)**, the **9th** Secretary-General. The 10th takes office on **1 January 2027** once the General Assembly appoints the person the Security Council recommends; check the news for the name before your exam."
+        }
+      ]
+    },
+    {
+      "id": "un-specialised-agencies",
+      "title": "Specialised agencies",
+      "icon": "🏢",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Specialised agencies** are autonomous organisations with their own members, budgets and heads, linked to the UN through agreements with **ECOSOC**. The **IMF** and the **World Bank Group** (Washington DC) are also specialised agencies; they are covered in the banking book. The **IAEA** is not a specialised agency: it is an **autonomous related organisation** that reports to the General Assembly and the Security Council."
+        },
+        {
+          "type": "table",
+          "title": "Specialised agencies at a glance (heads as of December 2026)",
+          "headers": ["Agency", "Headquarters", "Founded", "Head"],
+          "rows": [
+            ["ITU – International Telecommunication Union", "Geneva", "1865 (oldest UN agency)", "Doreen Bogdan-Martin (USA), re-elected at Doha, Nov 2026, for 2027–2031"],
+            ["UPU – Universal Postal Union", "Bern", "1874", "—"],
+            ["ILO – International Labour Organization", "Geneva", "1919 (UN agency from 1946)", "Gilbert F. Houngbo (Togo)"],
+            ["ICAO – International Civil Aviation Organization", "Montreal", "1944 (Chicago Convention; working from 1947)", "—"],
+            ["FAO – Food and Agriculture Organization", "Rome", "16 Oct 1945", "Qu Dongyu (China)"],
+            ["UNESCO", "Paris", "16 Nov 1945", "Khaled El-Enany (Egypt), from 15 Nov 2025; first Arab DG"],
+            ["WHO – World Health Organization", "Geneva", "7 Apr 1948", "Tedros Adhanom Ghebreyesus (Ethiopia)"],
+            ["IMO – International Maritime Organization", "London", "1948 (convention; in force 1958)", "Arsenio Dominguez (Panama), 10th SG; Council backed a second term (2028–31) in Nov 2026"],
+            ["WMO – World Meteorological Organization", "Geneva", "1950", "Celeste Saulo (Argentina)"],
+            ["IFAD – International Fund for Agricultural Development", "Rome", "1977", "—"],
+            ["UNIDO – UN Industrial Development Organization", "Vienna", "1966 (specialised agency 1985)", "Gerd Müller (Germany), re-elected Nov 2025 for a second term"],
+            ["WIPO – World Intellectual Property Organization", "Geneva", "1967 (UN agency 1974)", "Daren Tang (Singapore), second term 1 Oct 2026–2032"],
+            ["UN Tourism (formerly UNWTO)", "Madrid", "1975 (UN agency 2003)", "Shaikha Al Nowais (UAE), from 2026; first woman head"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Oldest to newest: the 'old post' pair",
+          "phrase": "Telephone before Post: ITU 1865, UPU 1874, then Labour 1919.",
+          "letters": [
+            ["ITU", "1865 – oldest agency in the UN system"],
+            ["UPU", "1874 – Bern; World Post Day 9 October"],
+            ["ILO", "1919 – born with the League of Nations; only tripartite agency"]
+          ],
+          "note": "ILO is the only agency where governments, employers and workers all vote (tripartite)."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Days that mark agency foundings",
+          "text": "**World Health Day (7 April)** marks WHO's founding in 1948; **World Food Day (16 October)** marks FAO's founding in 1945; **World Post Day (9 October)** marks the UPU's founding in 1874; **World Meteorological Day (23 March)** marks the WMO convention coming into force in 1950; **World Intellectual Property Day (26 April)** marks the WIPO convention coming into force in 1970."
+        }
+      ]
+    },
+    {
+      "id": "un-funds-programmes",
+      "title": "Funds, programmes and related bodies",
+      "icon": "🤲",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Funds and programmes (heads as of December 2026)",
+          "headers": ["Body", "Headquarters", "Founded", "Head"],
+          "rows": [
+            ["UNICEF – UN Children’s Fund", "New York", "11 Dec 1946", "Catherine Russell (USA)"],
+            ["UNHCR – UN Refugee Agency", "Geneva", "14 Dec 1950", "Barham Salih (Iraq), 12th High Commissioner, from 1 Jan 2026"],
+            ["WFP – World Food Programme", "Rome", "1961", "Luke Lindberg (USA), appointed Sep 2026 after Cindy McCain stepped down"],
+            ["UNCTAD – UN Trade and Development", "Geneva", "1964", "Rebeca Grynspan (Costa Rica), on leave Apr–Dec 2026 to run for UN Secretary-General; Pedro Manuel Moreno acting"],
+            ["UNDP – UN Development Programme", "New York", "1965", "Alexander De Croo (Belgium), from 2 Dec 2025"],
+            ["UNFPA – UN Population Fund", "New York", "1969", "—"],
+            ["UNEP – UN Environment Programme", "Nairobi", "1972 (after the Stockholm Conference)", "Inger Andersen (Denmark)"],
+            ["UN-Habitat", "Nairobi", "1978", "—"],
+            ["UNAIDS", "Geneva", "1994 (working from 1996)", "—"],
+            ["UN Women", "New York", "2010", "—"],
+            ["IAEA – International Atomic Energy Agency", "Vienna", "1957", "Rafael Grossi (Argentina)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Rome feeds the world",
+          "phrase": "Rome's food trio: F-I-W = FAO, IFAD, WFP.",
+          "letters": [
+            ["F", "FAO – policy and data on food and farming (1945)"],
+            ["I", "IFAD – loans and grants for rural poor (1977)"],
+            ["W", "WFP – emergency food aid (1961); Nobel Peace Prize 2020"]
+          ],
+          "note": "Nairobi hosts the two 'planet and cities' bodies: UNEP and UN-Habitat — the only UN headquarters in the Global South."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "UNHCR is in Geneva, UNICEF is in New York",
+          "text": "Exams mix up the refugee and children's bodies. **UNHCR – Geneva (1950)**; **UNICEF – New York (1946)**. Both have won the Nobel Peace Prize: **UNICEF in 1965**, **UNHCR twice (1954 and 1981)**."
+        }
+      ]
+    },
+    {
+      "id": "un-cities",
+      "title": "UN cities: who sits where",
+      "icon": "🗺️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Group the headquarters by city",
+          "rows": [
+            ["New York", "UN HQ, UNICEF, UNDP, UNFPA, UN Women"],
+            ["Geneva", "WHO, ILO, ITU, WMO, WIPO, UNHCR, UNCTAD, UNAIDS, UN Human Rights Council"],
+            ["Rome", "FAO, IFAD, WFP"],
+            ["Vienna", "IAEA, UNIDO, UNODC (drugs and crime), CTBTO"],
+            ["Paris", "UNESCO"],
+            ["Nairobi", "UNEP, UN-Habitat"],
+            ["Montreal", "ICAO (also the CBD Secretariat)"],
+            ["London", "IMO (the only UN agency headquartered in the UK)"],
+            ["Bern", "UPU"],
+            ["Madrid", "UN Tourism"],
+            ["The Hague", "International Court of Justice"],
+            ["Bonn", "UNFCCC and UNCCD secretariats"],
+            ["Tokyo", "United Nations University (UNU)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Geneva's big five agencies",
+          "phrase": "Healthy Labour Talks While Inventing: WHO, ILO, ITU, WMO, WIPO all sit in Geneva.",
+          "letters": [
+            ["Healthy", "WHO"],
+            ["Labour", "ILO"],
+            ["Talks", "ITU"],
+            ["While", "WMO (weather)"],
+            ["Inventing", "WIPO (patents, trademarks)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Similar names, different cities",
+          "text": "**IMO** (maritime, **London**) is not the **IMF** (Washington). **UNIDO** (Vienna) is not **UNDP** (New York). **WMO** (weather, Geneva) is not **WTO** (trade, Geneva — and the WTO is not a UN agency)."
+        }
+      ]
+    },
+    {
+      "id": "un-reports-nobel",
+      "title": "Flagship reports and Nobel prizes",
+      "icon": "📊",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Reports and indices by UN bodies",
+          "headers": ["Report / index", "Published by"],
+          "rows": [
+            ["Human Development Report (Human Development Index)", "UNDP"],
+            ["Multidimensional Poverty Index (with Oxford's OPHI)", "UNDP"],
+            ["Emissions Gap Report", "UNEP"],
+            ["State of Food Security and Nutrition in the World (SOFI)", "FAO (with IFAD, UNICEF, WFP, WHO)"],
+            ["World Health Statistics; World Malaria Report", "WHO"],
+            ["Global Innovation Index", "WIPO"],
+            ["World Employment and Social Outlook", "ILO"],
+            ["World Investment Report", "UNCTAD"],
+            ["Global Trends (forced displacement)", "UNHCR"],
+            ["State of the World's Children", "UNICEF"],
+            ["State of World Population", "UNFPA"],
+            ["State of the Global Climate", "WMO"],
+            ["World Drug Report", "UNODC"],
+            ["World Happiness Report", "Sustainable Development Solutions Network (with Gallup and Oxford)"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "UN family and the Nobel Peace Prize",
+          "items": [
+            "**UNHCR** – 1954 and 1981",
+            "**UNICEF** – 1965",
+            "**ILO** – 1969 (50th anniversary year)",
+            "**UN Peacekeeping Forces** – 1988",
+            "**UN and Kofi Annan** – 2001",
+            "**IAEA and Mohamed ElBaradei** – 2005",
+            "**IPCC (with Al Gore)** – 2007",
+            "**OPCW** (chemical weapons watchdog, The Hague) – 2013",
+            "**WFP** – 2020"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "World Happiness Report is not a pure UN product",
+          "text": "The **World Happiness Report** is released on **20 March (International Day of Happiness)** and is often described as a UN report, but it is published by the **UN Sustainable Development Solutions Network** with Gallup and Oxford's Wellbeing Research Centre. If 'UNDP' is an option alongside 'SDSN', choose **SDSN**."
+        }
+      ]
+    },
+    {
+      "id": "un-india",
+      "title": "India and the UN",
+      "icon": "🇮🇳",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Facts that link India to the UN",
+          "items": [
+            "India signed the **Declaration by United Nations (1942)** and the **Charter (1945)** — a founding member before independence.",
+            "**Vijaya Lakshmi Pandit** was the **first woman President of the UNGA** (1953).",
+            "India has served **eight times** on the Security Council, most recently **2021–2022**.",
+            "India is among the **largest troop contributors to UN Peacekeeping**; it sent the **first all-women Formed Police Unit to Liberia (2007)**.",
+            "**International Day of Yoga (21 June)** was adopted by the UNGA in **December 2014** on India's proposal.",
+            "**2023 was the International Year of Millets**, on India's proposal.",
+            "India backs reform of the Council through the **G4** (with Brazil, Germany, Japan).",
+            "India hosted the **UNCCD COP14 (Greater Noida, 2019)** and the **CBD COP11 (Hyderabad, 2012)**."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Veto and 'Uniting for Peace'",
+          "text": "If the Security Council is blocked by a veto, the General Assembly can meet in an **emergency special session** under the **'Uniting for Peace' resolution (377 A, 1950)**. Since 2022 the UNGA also meets automatically to debate every veto that is cast."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "UN Charter signed at San Francisco on 26 June 1945; in force on 24 October 1945 (UN Day).",
+    "51 original members including India; 193 members today, the newest being South Sudan (2011).",
+    "Six principal organs: GA, Security Council, ECOSOC, Trusteeship Council (suspended 1994), ICJ, Secretariat.",
+    "ICJ at The Hague is the only principal organ outside New York; 15 judges with 9-year terms.",
+    "UNSC: 5 permanent members with veto (China, France, Russia, UK, USA) and 10 members elected for 2 years.",
+    "India has had eight UNSC terms; the latest was 2021–22.",
+    "Elected in June 2026 for 2027–28: Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe.",
+    "António Guterres (Portugal), 9th Secretary-General, serves until 31 December 2026; no successor recommended as of early Dec 2026.",
+    "UNGA 81st session President (from Sep 2026): Khalilur Rahman of Bangladesh.",
+    "ITU (1865, Geneva) is the oldest UN agency; UPU (1874) sits in Bern.",
+    "Rome hosts FAO, IFAD and WFP; Nairobi hosts UNEP and UN-Habitat.",
+    "UNESCO DG Khaled El-Enany (Egypt) took office on 15 November 2025.",
+    "UNHCR chief Barham Salih (Iraq) took office on 1 January 2026; WFP head Luke Lindberg was appointed in September 2026.",
+    "UNDP Administrator: Alexander De Croo (Belgium), from 2 December 2025.",
+    "UN Tourism (Madrid) is led by Shaikha Al Nowais (UAE), its first woman Secretary-General.",
+    "Human Development Report – UNDP; Global Innovation Index – WIPO; Emissions Gap Report – UNEP."
+  ],
+  "mindmap": {
+    "center": "United Nations",
+    "branches": [
+      { "label": "Founding", "children": ["Signed 26 Jun 1945", "In force 24 Oct 1945", "51 original, 193 now", "HQ New York"] },
+      { "label": "Six organs", "children": ["General Assembly", "Security Council", "ECOSOC (54)", "Trusteeship (suspended)", "ICJ The Hague", "Secretariat"] },
+      { "label": "Security Council", "children": ["P5 with veto", "10 elected for 2 years", "India: 8 terms", "2027–28: Kyrgyzstan etc."] },
+      { "label": "Secretaries-General", "children": ["Trygve Lie first", "U Thant first Asian", "Guterres 9th, to 2026", "10th from 1 Jan 2027"] },
+      { "label": "Geneva agencies", "children": ["WHO, ILO, ITU", "WMO, WIPO", "UNHCR, UNCTAD"] },
+      { "label": "Other cities", "children": ["Rome: FAO, IFAD, WFP", "Vienna: IAEA, UNIDO", "Paris: UNESCO", "Nairobi: UNEP, Habitat", "Montreal ICAO, London IMO"] },
+      { "label": "Reports", "children": ["HDR – UNDP", "GII – WIPO", "Emissions Gap – UNEP", "SOFI – FAO"] }
+    ]
+  }
+}

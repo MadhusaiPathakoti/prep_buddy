@@ -1,0 +1,523 @@
+{
+  "id": "instruments-maturities",
+  "sections": [
+    {
+      "id": "im-maturity-ladder",
+      "title": "The maturity ladder: where each instrument sits",
+      "icon": "🪜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Exam questions on debt instruments almost always test four things: **who issues it**, **how long it runs**, **the minimum amount** and **how it is priced** (at a discount or with a coupon). The **money market** covers borrowing for **up to one year**; anything longer belongs to the **debt (bond) market**. Inside the money market, the shortest deals are **overnight call money** and **repo**, while the longest are **364-day T-bills**, **one-year CDs and CPs** and **term money**. Beyond one year sit **dated G-Secs**, **SDLs**, **AIFI certificates of deposit (1 to 3 years)**, **Sovereign Gold Bonds (8 years)** and **perpetual AT1 bonds** that never mature."
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "From one night to forever",
+          "items": [
+            ["Call money / repo", "Overnight (1 day)"],
+            ["Notice money", "2 to 14 days"],
+            ["CMB", "Less than 91 days"],
+            ["T-bills", "91, 182 and 364 days"],
+            ["Bank CD, CP, term money", "Up to 1 year"],
+            ["AIFI CD", "1 to 3 years"],
+            ["Dated G-Sec / SDL / SGB", "Many years (SGB: 8)"],
+            ["Perpetual AT1 bond", "No maturity date"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Who issues what",
+          "rows": [
+            ["Central Government", "T-bills, Cash Management Bills, dated G-Secs, Sovereign Gold Bonds, sovereign green bonds, Floating Rate Savings Bonds (all through the **RBI** as debt manager)"],
+            ["State Governments", "Only dated securities, called **State Development Loans (SDLs)**; no T-bills"],
+            ["Banks", "Certificates of Deposit (up to 1 year), AT1 perpetual bonds, infrastructure bonds"],
+            ["All-India FIs (EXIM, NABARD, SIDBI, NHB, NaBFID)", "CDs of **1 to 3 years**, CPs and bonds within RBI resource-raising limits"],
+            ["Companies, NBFCs, PDs", "Commercial Paper and short-term NCDs"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Discount or coupon?",
+          "text": "**T-bills, CMBs and CPs** are always issued **at a discount** and repaid at face value: no coupon. **CDs** may be issued at a discount or carry a fixed or floating rate. **Dated G-Secs, SDLs and SGBs** pay a **coupon**, usually half-yearly."
+        }
+      ]
+    },
+    {
+      "id": "im-cd",
+      "title": "Certificates of Deposit (CD)",
+      "icon": "🧾",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **Certificate of Deposit** is a **negotiable**, unsecured money-market instrument that a bank issues against funds deposited with it for a fixed period. CDs were introduced in India in **1989**. Bank CDs are now governed by the **RBI (Certificate of Deposit) Directions, 2021** (issued 4 June 2021, effective 7 June 2021), and CDs of All-India Financial Institutions by RBI's separate **resource-raising norms for AIFIs**."
+        },
+        {
+          "type": "table",
+          "title": "Bank CD versus AIFI CD",
+          "headers": ["Point", "Bank CD", "AIFI CD"],
+          "rows": [
+            ["Who can issue", "Scheduled commercial banks, **Regional Rural Banks** and **Small Finance Banks**", "All-India Financial Institutions permitted by the RBI"],
+            ["Tenor", "**7 days to 1 year**", "**1 year to 3 years**"],
+            ["Minimum amount", "**₹5 lakh**, then multiples of ₹5 lakh", "₹5 lakh, then multiples of ₹5 lakh"],
+            ["Buyback before maturity", "Allowed after 7 days from issue, on equal terms to all holders", "Not allowed"],
+            ["Form", "Demat only", "Demat only"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other CD rules",
+          "rows": [
+            ["Who can invest", "All persons resident in India; non-residents only as FEMA permits"],
+            ["Pricing", "At a discount to face value, or at a fixed or floating coupon"],
+            ["Loans against CDs", "Banks cannot lend against CDs unless the RBI specifically permits"],
+            ["Trading", "Freely transferable; traded OTC or on recognised exchanges, settled T+0 or T+1"],
+            ["Reserve requirement", "Being a bank deposit, CD money attracts CRR and SLR"],
+            ["Reporting platform", "Issue and trades are reported on **F-TRAC** (FIMMDA trade reporting)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "₹1 lakh is the old answer",
+          "text": "Older books say the minimum CD is **₹1 lakh**. That was the pre-2021 rule. Since the **2021 Directions** the minimum is **₹5 lakh and multiples of ₹5 lakh**, the same as Commercial Paper. The 2021 rules also brought **RRBs and Small Finance Banks** into the list of eligible issuers."
+        },
+        {
+          "type": "mnemonic",
+          "title": "CD in one breath",
+          "phrase": "Five lakh, Seven days, One year for banks, Three for FIs: 5-7-1-3.",
+          "letters": [
+            ["5", "Minimum ₹5 lakh and multiples of ₹5 lakh"],
+            ["7", "Shortest bank CD is 7 days"],
+            ["1", "Longest bank CD is 1 year (also the shortest AIFI CD)"],
+            ["3", "Longest AIFI CD is 3 years"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "im-cp",
+      "title": "Commercial Paper (CP) and short-term NCDs",
+      "icon": "📃",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Commercial Paper** is an **unsecured** promissory note that lets highly rated borrowers raise short-term money directly from investors. It was introduced in India in **1990**. Today it is governed by the RBI **Commercial Paper and Non-Convertible Debentures of original or initial maturity up to one year Directions, 2024**, in force from **1 April 2024**. The same directions cover **short-term NCDs**, which are the **secured** cousins of CP."
+        },
+        {
+          "type": "table",
+          "title": "CP versus short-term NCD (2024 Directions)",
+          "headers": ["Point", "Commercial Paper", "NCD up to 1 year"],
+          "rows": [
+            ["Security", "**Unsecured**", "**Secured**; needs a debenture trustee"],
+            ["Tenor", "**7 days to 1 year**", "**90 days to 1 year**"],
+            ["Minimum amount", "₹5 lakh and multiples", "₹5 lakh and multiples"],
+            ["Minimum credit rating", "**A3**", "A3"],
+            ["Pricing", "Always at a **discount**", "Discount, or fixed/floating coupon"],
+            ["Buyback", "After 7 days from issue", "After 90 days from issue"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Who can issue CP",
+          "items": [
+            "**Companies**, including NBFCs and **housing finance companies**.",
+            "**All-India Financial Institutions** and **Primary Dealers**.",
+            "**InvITs and REITs**.",
+            "Other bodies corporate, co-operative societies and LLPs with a **net worth of at least ₹100 crore** and legal power to borrow.",
+            "All fund-based bank facilities of the issuer must be **Standard** (not NPA) at the time of issue.",
+            "**Underwriting** of CP and **call or put options** are not permitted."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Telling CP from CD",
+          "text": "**CD = bank's deposit** (the investor deposits money with a bank). **CP = corporate's IOU** (a company borrows directly). Both: ₹5 lakh minimum, 7 days to 1 year for the standard issuer, demat form. Only the **AIFI CD** can run beyond one year."
+        }
+      ]
+    },
+    {
+      "id": "im-govt-securities",
+      "title": "T-bills, CMBs, dated G-Secs and SDLs",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Government securities (G-Secs)** are issued by the RBI on behalf of the government and are **risk-free** (gilt-edged). Short-term ones (under one year) are **Treasury Bills** and **Cash Management Bills**; long-term ones (one year or more) are **dated securities**. All are sold through **auctions** on the RBI's **E-Kuber** platform, and retail investors can buy them directly through **RBI Retail Direct** (launched November 2021)."
+        },
+        {
+          "type": "table",
+          "title": "Government paper at a glance",
+          "headers": ["Instrument", "Issuer", "Tenor", "Pricing / key fact"],
+          "rows": [
+            ["Treasury Bill", "Central Government only", "**91, 182, 364 days**", "Discount; min ₹25,000 and multiples; auctioned weekly"],
+            ["Cash Management Bill (CMB)", "Central Government only", "**Less than 91 days**", "Discount; meets temporary cash mismatches; introduced 2009"],
+            ["Dated G-Sec", "Central Government", "1 year and above (long bonds up to 40-50 years)", "Fixed or floating coupon, paid half-yearly"],
+            ["State Development Loan (SDL)", "State Governments", "Usually 10 years, range of tenors", "Coupon-bearing; SLR-eligible; RBI manages the auctions"],
+            ["Intermediate T-bill (14-day)", "Centre, sold only to State Governments", "14 days", "Lets States park surplus cash; not auctioned to the market"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Three T-bills, roughly 3-6-12 months",
+          "phrase": "Ninety-One, One-Eighty-Two, Three-Sixty-Four: a Quarter, a Half, a Whole.",
+          "letters": [
+            ["91", "About a quarter year"],
+            ["182", "About half a year"],
+            ["364", "Just under a full year"],
+            ["<91", "Anything shorter is a Cash Management Bill"]
+          ],
+          "note": "CMBs carry the same character as T-bills (discount, Centre only) but their tenor is below 91 days."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "States never issue T-bills",
+          "text": "State Governments raise market money **only through dated SDLs**. T-bills and CMBs are issued **only by the Centre**. The 14-day intermediate T-bill is a Centre instrument that States can **buy** to invest surplus, not issue."
+        }
+      ]
+    },
+    {
+      "id": "im-interbank",
+      "title": "Call, notice and term money; repo and TREPS",
+      "icon": "🔁",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Inter-bank money by tenor",
+          "headers": ["Market", "Tenor", "Note"],
+          "rows": [
+            ["Call money", "**Overnight (1 day)**", "Unsecured; most liquid; benchmark is the **WACR** (weighted average call rate), the RBI's operating target"],
+            ["Notice money", "**2 to 14 days**", "Unsecured"],
+            ["Term money", "**15 days to 1 year**", "Unsecured; thin market"],
+            ["Market repo", "Overnight to 1 year", "Secured by G-Secs; sale with agreement to buy back"],
+            ["TREPS", "Mostly overnight", "Tri-party repo run by **CCIL** as the central counterparty"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Who can be in the call/notice market",
+          "items": [
+            "Scheduled commercial banks (excluding RRBs), co-operative banks (other than land development banks) and **Primary Dealers** can both borrow and lend.",
+            "Others, such as mutual funds and insurers, use **market repo and TREPS** instead.",
+            "**Repo**: the borrower sells securities and buys them back later; the lender's mirror deal is **reverse repo**.",
+            "The RBI's **policy repo rate** applies to its own Liquidity Adjustment Facility (LAF), not to inter-bank call deals."
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "From CBLO to TREPS",
+          "items": [
+            ["2003", "CCIL launches CBLO (Collateralised Borrowing and Lending Obligation)"],
+            ["5 Nov 2018", "CBLO is replaced by **TREPS** (Tri-party Repo Dealing and Settlement), run by CCIL"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Call, Notice, Term",
+          "phrase": "Call tonight, give Notice for a fortnight, a Term lasts the year: 1 / 2-14 / 15-365.",
+          "letters": [
+            ["Call", "1 day (overnight)"],
+            ["Notice", "2 to 14 days"],
+            ["Term", "15 days to 1 year"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "im-sgb",
+      "title": "Sovereign Gold Bonds (SGB)",
+      "icon": "🥇",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Sovereign Gold Bonds** were launched in **November 2015** (alongside the Gold Monetisation Scheme and the Indian Gold Coin) to cut demand for physical gold and gold imports. They are G-Secs denominated in **grams of gold**, issued by the **RBI on behalf of the Government of India**. The investor gets the gold price at maturity plus a fixed interest."
+        },
+        {
+          "type": "keyvalue",
+          "title": "SGB rules",
+          "rows": [
+            ["Tenor", "**8 years**; early exit allowed **from the 5th year**, on interest payment dates"],
+            ["Interest", "**2.5% a year** on the initial investment, paid **half-yearly**; interest is taxable"],
+            ["Minimum", "**1 gram** of gold"],
+            ["Maximum per financial year", "**4 kg** for individuals and HUFs; **20 kg** for trusts and similar bodies"],
+            ["Price", "Simple average of the closing price of **999-purity gold** (published by **IBJA**) for the last 3 working days"],
+            ["Online discount", "₹50 per gram less for those who applied and paid digitally"],
+            ["Sold through", "Banks (not Small Finance Banks or Payments Banks), SHCIL, designated post offices, NSE and BSE"],
+            ["Tax on redemption", "Capital gains on redemption at maturity are **exempt** for individuals"],
+            ["Other uses", "Tradable on stock exchanges; can be pledged as collateral for loans"]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "SGB journey",
+          "items": [
+            ["5 Nov 2015", "SGB scheme launched; first tranche opened in November 2015"],
+            ["Feb 2024", "Last tranche issued: **SGB 2023-24 Series IV**"],
+            ["31 Mar 2025", "About 147 tonnes issued over 67 tranches since 2015 (about ₹72,275 crore)"],
+            ["Jul 2025", "Government tells Rajya Sabha that fresh issues are paused for prudent debt management, as rising gold prices made SGB costly"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Status in December 2026",
+          "text": "**No new SGB tranche has been issued since February 2024.** Existing bonds continue: holders still get interest, and the RBI keeps publishing **premature redemption** windows and **final redemption** prices as old tranches complete 5 and 8 years. Questions on 'current rules' still use the 8-year / 2.5% / 1 g / 4 kg framework."
+        },
+        {
+          "type": "mnemonic",
+          "title": "SGB numbers",
+          "phrase": "Eight years, exit after Five, Two-and-a-half per cent, One gram up to Four kilos: 8-5-2.5-1-4.",
+          "letters": [
+            ["8", "Tenor of 8 years"],
+            ["5", "Early exit from the 5th year"],
+            ["2.5", "2.5% yearly interest, paid half-yearly"],
+            ["1", "Minimum 1 gram"],
+            ["4", "Maximum 4 kg a year for an individual (20 kg for trusts)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "im-special-bonds",
+      "title": "Special bonds: floating, indexed, masala, green, zero-coupon, AT1",
+      "icon": "🧩",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Bond types and their one-line identity",
+          "headers": ["Bond", "Key feature", "Exam fact"],
+          "rows": [
+            ["Floating Rate Savings Bond 2020 (Taxable)", "Rate reset every 6 months at **NSC rate + 0.35%**", "Opened 1 July 2020; **7-year** tenor; min ₹1,000, no upper limit; NRIs not eligible; 8.05% for Jan-Jun 2026"],
+            ["Inflation-indexed bond (IIB)", "Principal (and so coupon) adjusted for inflation", "WPI-linked IIBs in June 2013; CPI-linked retail series in December 2013"],
+            ["Masala bond", "**Rupee-denominated** bond issued **outside India**", "Investor bears currency risk; IFC issued the first in 2014; HDFC was the first Indian company (2016)"],
+            ["Green bond", "Money raised only for green projects", "World Bank issued the first in 2008; India's first **sovereign green bonds** were auctioned in **January-February 2023**"],
+            ["Zero-coupon bond", "No periodic interest; issued at a discount", "Gain is face value minus price; STRIPS create zero-coupon pieces from G-Secs"],
+            ["Perpetual bond / AT1", "**No maturity date**; issuer may call it back", "Banks issue AT1 under Basel III; coupon can be skipped; can be written down"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "AT1 (Additional Tier 1) bonds: what to know",
+          "items": [
+            "They count as **Additional Tier 1 capital** of a bank under **Basel III**.",
+            "They are **perpetual**; the bank may **call** them only after at least **5 years**, with RBI approval.",
+            "The coupon is **discretionary**: the bank can skip it without it being a default.",
+            "They can be converted to equity or **written down** if the bank's CET1 falls below a set trigger or the bank reaches the **point of non-viability**.",
+            "In **March 2020** AT1 bonds of **Yes Bank** (about ₹8,415 crore) were written off during its reconstruction, which made AT1 risk a headline issue."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Masala is about the currency, not the place",
+          "text": "A masala bond is issued **abroad** but in **Indian rupees**, so the **foreign investor** carries the exchange-rate risk. A bond issued abroad in dollars is an ordinary **ECB/foreign-currency bond**, not a masala bond."
+        }
+      ]
+    },
+    {
+      "id": "im-drt",
+      "title": "Debts Recovery Tribunals (DRT) and DRATs",
+      "icon": "⚖️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Debts Recovery Tribunals** were set up under the **Recovery of Debts Due to Banks and Financial Institutions (RDDBFI) Act, 1993** to give banks a faster route than civil courts. The **IBC, 2016** renamed the law the **Recovery of Debts and Bankruptcy (RDB) Act, 1993**. A DRT is headed by a **Presiding Officer** qualified to be a **District Judge**; a **DRAT** (Debts Recovery Appellate Tribunal) is headed by a **Chairperson**. DRTs also hear **SARFAESI** appeals and act as the **Adjudicating Authority for insolvency of individuals and partnership firms** under the IBC."
+        },
+        {
+          "type": "keyvalue",
+          "title": "DRT facts and numbers",
+          "rows": [
+            ["Parent law", "RDDBFI Act 1993, now the **Recovery of Debts and Bankruptcy Act, 1993**"],
+            ["Number of DRTs", "**39**"],
+            ["Number of DRATs", "**5**"],
+            ["Pecuniary threshold", "Banks/FIs can file only if the debt is **₹20 lakh or more** (raised from ₹10 lakh in **September 2018**)"],
+            ["Target time to decide a case", "**180 days** from filing"],
+            ["Appeal from DRT to DRAT", "Within **30 days** of receiving the order (it was **45 days** before the 2016 amendment)"],
+            ["Pre-deposit for a borrower's appeal", "**50%** of the debt due; DRAT may cut it to **not less than 25%**"],
+            ["Ministry in charge", "Department of Financial Services, Ministry of Finance"]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Tribunal timeline",
+          "items": [
+            ["1993", "RDDBFI Act creates DRTs and DRATs"],
+            ["2002", "SARFAESI Act lets borrowers challenge lender action before the DRT"],
+            ["2016", "IBC renames the law the RDB Act; amendment cuts the DRAT appeal period from 45 to 30 days"],
+            ["Sep 2018", "Pecuniary limit for filing in a DRT raised from ₹10 lakh to ₹20 lakh"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Ladder of a recovery dispute",
+          "items": [
+            ["DRT", "Debt of ₹20 lakh or more"],
+            ["DRAT", "Appeal within 30 days, 50% deposit"],
+            ["High Court", "Writ jurisdiction"],
+            ["Supreme Court", "Final appeal"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "45 days or 30 days?",
+          "text": "Many guides still say an appeal to the DRAT must be filed within **45 days**. That was the **original** 1993 text. Since **1 September 2016** the RDB Act allows **30 days**. Do not confuse it with the **45 days** a borrower gets to approach the **DRT under Section 17 of SARFAESI** after the lender takes a recovery measure."
+        }
+      ]
+    },
+    {
+      "id": "im-recovery-compare",
+      "title": "DRT vs SARFAESI vs Lok Adalat vs IBC",
+      "icon": "🧭",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Four recovery routes compared",
+          "headers": ["Route", "Law", "Money limit", "Key time limit"],
+          "rows": [
+            ["Lok Adalat (civil-court)", "Legal Services Authorities Act, 1987", "Cases up to **₹20 lakh** (RBI raised from ₹5 lakh in **2004**)", "Award is final; **no appeal**"],
+            ["DRT", "RDB (RDDBFI) Act, 1993", "Debt of **₹20 lakh or more**", "Decide in 180 days; appeal to DRAT in 30 days"],
+            ["SARFAESI enforcement", "SARFAESI Act, 2002", "Secured loans of **₹1 lakh or more**; not if dues are under 20% of principal and interest", "**60-day** demand notice; borrower may go to DRT within 45 days of action"],
+            ["Corporate insolvency (CIRP)", "Insolvency and Bankruptcy Code, 2016", "Default of **₹1 crore** or more (raised from ₹1 lakh in March 2020)", "**180 days + 90**, outer limit **330 days** including litigation"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Points that separate them",
+          "items": [
+            "**SARFAESI** needs no court: the secured lender itself takes possession after the 60-day notice. It is useless for **unsecured** debt.",
+            "A **DRT** issues a **recovery certificate**, which its Recovery Officer executes.",
+            "**Lok Adalat** works by compromise; once both sides agree, the award is binding like a civil-court decree and cannot be appealed.",
+            "Cases above the civil-court Lok Adalat ceiling can go to **Lok Adalats organised by DRTs and DRATs**.",
+            "Under the **IBC**, companies go to the **NCLT** (appeal to NCLAT), while individuals and partnership firms go to the **DRT** (appeal to DRAT)."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "The two ₹20 lakh figures",
+          "text": "**₹20 lakh** appears twice: it is the **ceiling** for civil-court Lok Adalats (small cases) and the **floor** for filing in a DRT (bigger cases). Small dues go to Lok Adalat, big dues go to the DRT."
+        }
+      ]
+    },
+    {
+      "id": "im-master-table",
+      "title": "Master table: time limits and numbers",
+      "icon": "📊",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Every number in one place",
+          "headers": ["Item", "Number", "Remember as"],
+          "rows": [
+            ["Bank CD tenor", "7 days to 1 year", "Week to year"],
+            ["AIFI CD tenor", "1 to 3 years", "Only CD beyond a year"],
+            ["CD minimum", "₹5 lakh (multiples of ₹5 lakh)", "Old rule ₹1 lakh"],
+            ["CP tenor / minimum", "7 days to 1 year / ₹5 lakh", "Same as bank CD"],
+            ["CP minimum rating", "A3", "Short-term investment grade"],
+            ["CP issuer net worth (others)", "₹100 crore", "For bodies outside the listed classes"],
+            ["Short-term NCD tenor", "90 days to 1 year", "Secured CP-cousin"],
+            ["T-bills", "91 / 182 / 364 days; min ₹25,000", "Quarter, half, whole"],
+            ["Cash Management Bill", "Less than 91 days", "Shorter than the shortest T-bill"],
+            ["Call / notice / term money", "1 day / 2-14 days / 15 days-1 year", "Night, fortnight, year"],
+            ["SGB", "8 years, exit from 5th year, 2.5%, 1 g to 4 kg", "8-5-2.5-1-4"],
+            ["Floating Rate Savings Bond", "7 years, NSC + 0.35%, min ₹1,000", "Reset every 6 months"],
+            ["AT1 call option", "Not before 5 years", "Perpetual, but callable"],
+            ["DRT / DRAT count", "39 / 5", "39 tribunals, 5 appellate"],
+            ["DRT threshold", "₹20 lakh and above", "Raised from ₹10 lakh in 2018"],
+            ["DRAT appeal / pre-deposit", "30 days / 50% (DRAT may reduce to 25%)", "Was 45 days before 2016"],
+            ["DRT case disposal target", "180 days", "Same as basic CIRP period"],
+            ["Civil-court Lok Adalat ceiling", "₹20 lakh", "Raised from ₹5 lakh in 2004"],
+            ["SARFAESI notice / DRT challenge", "60 days / 45 days", "Notice first, then challenge"],
+            ["IBC CIRP", "180 + 90 days; max 330 days; default ₹1 crore", "330 including litigation"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Tribunal numbers",
+          "phrase": "Thirty-nine Tribunals, Five Fathers; Twenty lakh to enter, Thirty days to appeal, Fifty per cent to pay.",
+          "letters": [
+            ["39", "Debts Recovery Tribunals"],
+            ["5", "Debts Recovery Appellate Tribunals"],
+            ["20", "₹20 lakh minimum debt to file in a DRT"],
+            ["30", "Days to appeal to the DRAT"],
+            ["50", "Per cent pre-deposit (DRAT may reduce to 25%)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Ask three questions",
+          "text": "Facing any instrument question, ask: **Who issues it? How long does it run? What is the minimum ticket?** The table above answers all three for every instrument in this chapter."
+        }
+      ]
+    },
+    {
+      "id": "im-exam-traps",
+      "title": "Exam traps",
+      "icon": "🚩",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Do not fall for these",
+          "items": [
+            "**CD minimum is ₹5 lakh**, not ₹1 lakh (changed by the 2021 Directions).",
+            "**Only AIFI CDs run 1 to 3 years**; bank CDs and CPs cap at **1 year**.",
+            "**CP is unsecured**; the short-term **NCD is secured** and needs a debenture trustee.",
+            "**CMBs are under 91 days**, so a 91-day paper is a T-bill, not a CMB.",
+            "**States issue SDLs only**, never T-bills.",
+            "**Call money is overnight**; 2-14 days is notice money.",
+            "**SGB tenor is 8 years**, with exit from the 5th year; no new tranche since **February 2024**.",
+            "**SGBs are issued by the RBI on behalf of the Government of India**, not by banks.",
+            "**Masala bonds are rupee bonds sold abroad**; the foreign investor bears currency risk.",
+            "**DRAT appeal is now 30 days**, not 45; the pre-deposit is 50%, reducible to 25%.",
+            "**DRT threshold is ₹20 lakh**; below that, banks use civil courts or Lok Adalats.",
+            "The law is now the **Recovery of Debts and Bankruptcy Act, 1993** (renamed by the IBC)."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Repo is secured; call money is not",
+          "text": "Both can be overnight, but **call money is unsecured** inter-bank lending, while **repo and TREPS are backed by government securities**. That is why non-banks such as mutual funds can lend in TREPS but not in the call market."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Bank CDs: SCBs, RRBs and SFBs; 7 days to 1 year; minimum ₹5 lakh and multiples (RBI CD Directions, 2021).",
+    "AIFI CDs run 1 to 3 years and cannot be bought back before maturity.",
+    "CP: unsecured, 7 days to 1 year, ₹5 lakh minimum, minimum rating A3, always at a discount (2024 Directions, from 1 April 2024).",
+    "Short-term NCDs are secured and run 90 days to 1 year.",
+    "T-bills: Centre only, 91/182/364 days, discount, minimum ₹25,000; CMBs are under 91 days.",
+    "States borrow only through dated State Development Loans (SDLs).",
+    "Call money is overnight, notice money 2-14 days, term money 15 days to 1 year.",
+    "TREPS (run by CCIL) replaced CBLO on 5 November 2018.",
+    "SGB: launched Nov 2015, 8 years, exit from 5th year, 2.5% a year, 1 g minimum, 4 kg cap for individuals.",
+    "No new SGB tranche since SGB 2023-24 Series IV in February 2024.",
+    "Floating Rate Savings Bond 2020: 7 years, NSC rate + 0.35%, reset every six months.",
+    "Masala bond: rupee bond issued abroad; India's first sovereign green bonds came in early 2023.",
+    "AT1 bonds are perpetual, callable after 5 years and can be written down (Yes Bank, 2020).",
+    "DRTs: RDDBFI Act 1993, now the Recovery of Debts and Bankruptcy Act; 39 DRTs and 5 DRATs.",
+    "File in a DRT only for debts of ₹20 lakh or more (raised from ₹10 lakh in 2018).",
+    "Appeal to DRAT within 30 days with 50% pre-deposit, reducible to 25%.",
+    "Civil-court Lok Adalats handle bank dues up to ₹20 lakh; their award cannot be appealed.",
+    "SARFAESI gives a 60-day notice; IBC CIRP must end within 330 days; IBC default threshold ₹1 crore."
+  ],
+  "mindmap": {
+    "center": "Instruments & Tribunals",
+    "branches": [
+      { "label": "Bank money paper", "children": ["CD: banks 7 days-1 year", "CD: AIFIs 1-3 years", "CD minimum ₹5 lakh", "CP: 7 days-1 year, A3"] },
+      { "label": "Government paper", "children": ["T-bills 91/182/364", "CMB under 91 days", "Dated G-Secs", "SDLs by States"] },
+      { "label": "Inter-bank market", "children": ["Call: overnight", "Notice: 2-14 days", "Term: 15 days-1 year", "Repo and TREPS (CCIL)"] },
+      { "label": "Sovereign Gold Bond", "children": ["8 years, exit from 5th", "2.5% a year", "1 g to 4 kg", "No tranche since Feb 2024"] },
+      { "label": "Special bonds", "children": ["FRSB: NSC + 0.35%", "Masala: rupee abroad", "Green bonds", "Zero-coupon", "AT1: perpetual"] },
+      { "label": "DRT and DRAT", "children": ["RDB Act 1993", "39 DRTs, 5 DRATs", "₹20 lakh threshold", "Appeal 30 days, 50%"] },
+      { "label": "Other recovery routes", "children": ["Lok Adalat up to ₹20 lakh", "SARFAESI 60-day notice", "IBC 330 days", "IBC default ₹1 crore"] }
+    ]
+  }
+}

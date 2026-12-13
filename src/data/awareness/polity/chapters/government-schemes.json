@@ -1,0 +1,331 @@
+{
+  "id": "government-schemes",
+  "sections": [
+    {
+      "id": "gs-acronyms",
+      "title": "What the Letters Stand For",
+      "icon": "🔤",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Exams love asking the **full form** of a scheme name. Many names are clever Hindi-English acronyms, so learn the expansion together with the **nodal ministry**. (Banking-linked schemes such as Jan Dhan, PMJJBY, PMSBY, APY, Mudra and Stand-Up India are covered in the Banking Awareness book.)"
+        },
+        {
+          "type": "keyvalue",
+          "title": "Full forms",
+          "rows": [
+            ["PM JI-VAN", "Pradhan Mantri **Jaiv Indhan – Vatavaran Anukool fasal awashesh Nivaran** Yojana (2G ethanol from crop residue)"],
+            ["PMKVY", "Pradhan Mantri **Kaushal Vikas** Yojana (skilling)"],
+            ["PM-KISAN", "Pradhan Mantri **Kisan Samman Nidhi**"],
+            ["PMAY", "Pradhan Mantri **Awas** Yojana (housing; Urban and Gramin)"],
+            ["AMRUT", "**Atal Mission for Rejuvenation and Urban Transformation**"],
+            ["SVAMITVA", "**Survey of Villages Abadi and Mapping with Improvised Technology in Village Areas**"],
+            ["PM-SVANidhi", "PM **Street Vendor's AtmaNirbhar Nidhi**"],
+            ["PM-JAY", "Pradhan Mantri **Jan Arogya Yojana** (under Ayushman Bharat)"],
+            ["Saubhagya", "Pradhan Mantri **Sahaj Bijli Har Ghar** Yojana"],
+            ["PMUY", "Pradhan Mantri **Ujjwala** Yojana (LPG connections)"],
+            ["PM-KUSUM", "Pradhan Mantri **Kisan Urja Suraksha evam Utthaan Mahabhiyan** (solar pumps)"],
+            ["PM POSHAN", "Pradhan Mantri **Poshan Shakti Nirman** (school meals)"],
+            ["UDAN", "**Ude Desh ka Aam Nagrik** (regional air connectivity)"],
+            ["PRASHAD", "**Pilgrimage Rejuvenation and Spiritual, Heritage Augmentation Drive**"],
+            ["HRIDAY", "**Heritage City Development and Augmentation Yojana**"],
+            ["PM-WANI", "PM **Wi-Fi Access Network Interface**"],
+            ["PM E-DRIVE", "PM **Electric Drive Revolution in Innovative Vehicle Enhancement**"],
+            ["PM-JANMAN", "PM **Janjati Adivasi Nyaya Maha Abhiyan** (for PVTGs)"],
+            ["SMILE", "**Support for Marginalized Individuals for Livelihood and Enterprise**"],
+            ["PMMSY", "Pradhan Mantri **Matsya Sampada** Yojana (fisheries)"],
+            ["VB-G RAM G", "**Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin)**"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "SVAMITVA in one breath",
+          "phrase": "Survey Villages, Abadi Mapped, Improvised Tech, Village Areas",
+          "letters": [
+            ["S-V", "Survey of Villages"],
+            ["A", "Abadi (inhabited area)"],
+            ["M", "Mapping"],
+            ["I-T", "Improvised Technology"],
+            ["V-A", "Village Areas"]
+          ],
+          "note": "Launched on National Panchayati Raj Day, 24 April 2020, by the Ministry of Panchayati Raj; drones map land and owners get property cards."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "**Saubhagya** is about **electricity** connections (Ministry of Power), while **Ujjwala** is about **LPG** connections (Ministry of Petroleum). **PM-KUSUM** (solar pumps) belongs to the **Ministry of New and Renewable Energy**, not Agriculture."
+        }
+      ]
+    },
+    {
+      "id": "gs-agri",
+      "title": "Farmers and Rural Livelihoods",
+      "icon": "🌾",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Agriculture schemes",
+          "headers": ["Scheme", "Launched", "Ministry", "Key facts"],
+          "rows": [
+            ["PM-KISAN", "24 Feb 2019, Gorakhpur", "Agriculture and Farmers Welfare", "**₹6,000 a year** in three instalments of ₹2,000 by DBT; 100% central funding"],
+            ["PM Fasal Bima Yojana", "2016", "Agriculture and Farmers Welfare", "Farmer premium **2% kharif, 1.5% rabi, 5%** commercial and horticulture crops"],
+            ["PM-KUSUM", "2019", "New and Renewable Energy", "Solar pumps and solar plants on farm land"],
+            ["PM JI-VAN", "2019", "Petroleum and Natural Gas", "Viability gap funding for 2G bio-ethanol plants; extended to 2028–29 in 2024"],
+            ["PM Matsya Sampada Yojana", "2020", "Fisheries, Animal Husbandry and Dairying", "Outlay about ₹20,050 crore for fisheries"],
+            ["PM Dhan-Dhaanya Krishi Yojana", "11 Oct 2025, IARI New Delhi", "Agriculture and Farmers Welfare", "**₹24,000 crore a year for 6 years**; **100 low-performing districts**; joins **36 schemes of 11 ministries**"],
+            ["Mission for Aatmanirbharta in Pulses", "11 Oct 2025", "Agriculture and Farmers Welfare", "Outlay **₹11,440 crore**, 2025–26 to 2030–31"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Rural livelihood",
+          "rows": [
+            ["Lakhpati Didi", "Announced on 15 August 2023; under DAY-NRLM (Ministry of Rural Development); helps self-help-group women earn at least **₹1 lakh a year**; target raised to **3 crore** women"],
+            ["VB-G RAM G Act, 2025", "Replaced **MGNREGA, 2005**; in force from **1 July 2026**; guarantees **125 days** of wage work (up from 100); Centre–State funding **60:40** (**90:10** for north-eastern and Himalayan States)"],
+            ["DAY-NRLM", "Deendayal Antyodaya Yojana – National Rural Livelihoods Mission; started as Aajeevika in 2011"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "text": "PM Dhan-Dhaanya Krishi Yojana picks districts on three markers: **low productivity, low cropping intensity and low credit disbursement**. It is modelled on the **Aspirational Districts Programme**. It was launched together with the Pulses Mission, a combined outlay of **₹35,440 crore**."
+        }
+      ]
+    },
+    {
+      "id": "gs-housing-urban",
+      "title": "Housing, Cities and Sanitation",
+      "icon": "🏘️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Urban and housing schemes",
+          "headers": ["Scheme", "Launched", "Ministry", "Key facts"],
+          "rows": [
+            ["Swachh Bharat Mission", "**2 October 2014**", "Housing and Urban Affairs (Urban); Jal Shakti (Gramin)", "Open-defecation-free India; SBM-U 2.0 from 2021"],
+            ["PMAY-Urban", "25 June 2015", "Housing and Urban Affairs", "PMAY-U 2.0 (approved 2024): **1 crore** more urban homes, central aid about ₹2.30 lakh crore"],
+            ["PMAY-Gramin", "20 Nov 2016, Agra", "Rural Development", "Extended in 2024 for **2 crore** more rural houses (2024–29)"],
+            ["AMRUT", "25 June 2015", "Housing and Urban Affairs", "Water supply and sewerage in 500 cities; **AMRUT 2.0** from 1 Oct 2021"],
+            ["Smart Cities Mission", "25 June 2015", "Housing and Urban Affairs", "100 cities"],
+            ["PM-SVANidhi", "1 June 2020", "Housing and Urban Affairs", "Collateral-free working-capital loans for street vendors"],
+            ["SVAMITVA", "24 April 2020", "Panchayati Raj", "Drone survey of village homes; property cards"],
+            ["PM-eBus Sewa", "2023", "Housing and Urban Affairs", "10,000 electric buses for cities"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "PM-SVANidhi after the 2025 revamp",
+          "rows": [
+            ["Approved", "Union Cabinet, **27 August 2025**"],
+            ["Lending period", "Extended to **31 March 2030**"],
+            ["Outlay", "**₹7,332 crore**; target **1.15 crore** vendors including 50 lakh new ones"],
+            ["Loan tranches", "**₹15,000** (was ₹10,000), **₹25,000** (was ₹20,000), **₹50,000** (unchanged)"],
+            ["New features", "**UPI-linked RuPay credit card** and digital cashback"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "text": "Three schemes share one birthday, **25 June 2015**: **PMAY-Urban, AMRUT and Smart Cities**. Think of it as 'Housing, Water and Smartness launched together'."
+        }
+      ]
+    },
+    {
+      "id": "gs-health-social",
+      "title": "Health, Nutrition and Women",
+      "icon": "🩺",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Social sector schemes",
+          "headers": ["Scheme", "Launched", "Ministry", "Key facts"],
+          "rows": [
+            ["Ayushman Bharat PM-JAY", "**23 Sept 2018, Ranchi**", "Health and Family Welfare", "Cover of **₹5 lakh per family per year**; run by National Health Authority; all citizens **70+** covered from 2024 (Vay Vandana card)"],
+            ["Ayushman Arogya Mandir (HWCs)", "14 April 2018, Bijapur (Chhattisgarh)", "Health and Family Welfare", "First pillar of Ayushman Bharat: primary care centres"],
+            ["PM Ujjwala Yojana", "**1 May 2016, Ballia (UP)**", "Petroleum and Natural Gas", "Free LPG connections to poor women; Ujjwala 2.0 in 2021"],
+            ["Beti Bachao Beti Padhao", "**22 Jan 2015, Panipat**", "Women and Child Development", "Improve child sex ratio and girls' education"],
+            ["Poshan Abhiyaan", "**8 March 2018, Jhunjhunu**", "Women and Child Development", "Reduce stunting, under-nutrition and anaemia"],
+            ["PM POSHAN", "2021", "Education", "Renamed Mid-Day Meal scheme for schoolchildren"],
+            ["Jal Jeevan Mission", "**15 Aug 2019**", "Jal Shakti", "Tap water (Har Ghar Jal) to every rural home; extended to **2028** in Budget 2025–26"],
+            ["PM Garib Kalyan Anna Yojana", "2020", "Consumer Affairs, Food and Public Distribution", "Free foodgrains to about 81 crore people, extended for 5 years from 1 Jan 2024"],
+            ["PM-JANMAN", "15 Nov 2023, Khunti", "Tribal Affairs", "About ₹24,104 crore for Particularly Vulnerable Tribal Groups"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Launch places",
+          "phrase": "Ranchi Rx, Ballia Burner, Panipat Princess, Jhunjhunu Nutrition",
+          "letters": [
+            ["Ranchi", "Ayushman Bharat PM-JAY (health)"],
+            ["Ballia", "Ujjwala (LPG burner)"],
+            ["Panipat", "Beti Bachao Beti Padhao (girl child)"],
+            ["Jhunjhunu", "Poshan Abhiyaan (nutrition)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "Beti Bachao Beti Padhao is run jointly by **three ministries**: Women and Child Development (nodal), Health and Family Welfare, and Education. **Jal Jeevan Mission** is for **rural** homes; urban water comes under **AMRUT**."
+        }
+      ]
+    },
+    {
+      "id": "gs-energy-infra",
+      "title": "Energy and Infrastructure",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Energy and infrastructure schemes",
+          "rows": [
+            ["PM Surya Ghar: Muft Bijli Yojana", "Launched **13 February 2024**; Cabinet approval 29 February 2024; MNRE; outlay **₹75,021 crore**; rooftop solar for **1 crore homes** with up to **300 units free** a month"],
+            ["Surya Ghar subsidy", "60% of cost for systems up to 2 kW and 40% for the extra cost between 2 and 3 kW; capped at 3 kW (₹78,000)"],
+            ["Saubhagya", "Launched **September 2017**; Ministry of Power; outlay about ₹16,320 crore; electricity connection to every willing household"],
+            ["PM Gati Shakti", "Launched **13 October 2021**; National Master Plan for multi-modal connectivity; a digital platform linking ministries' infrastructure plans"],
+            ["UDAN", "Launched 2016 by the Ministry of Civil Aviation; first flight Shimla–Delhi in April 2017"],
+            ["PM E-DRIVE", "2024; Ministry of Heavy Industries; about ₹10,900 crore; replaced FAME for electric-vehicle support"],
+            ["Bharatmala / Sagarmala", "Highways programme (2017) / port-led development (2015)"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "How Surya Ghar works",
+          "items": [
+            ["Apply on portal", "Household registers online"],
+            ["Install rooftop panel", "Through a registered vendor"],
+            ["Subsidy by DBT", "Up to ₹78,000 into bank account"],
+            ["Free power", "Up to 300 units a month"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "**Saubhagya = power connection** for homes (2017). **Surya Ghar = free power** from rooftop solar (2024). **KUSUM = solar for farms** (2019)."
+        }
+      ]
+    },
+    {
+      "id": "gs-industry-digital",
+      "title": "Industry, Digital and Innovation",
+      "icon": "🏭",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Manufacturing and technology",
+          "headers": ["Scheme", "Launched", "Ministry / body", "Key facts"],
+          "rows": [
+            ["Make in India", "**25 Sept 2014**", "DPIIT (Commerce and Industry)", "Lion logo; make India a manufacturing hub"],
+            ["Digital India", "**1 July 2015**", "Electronics and IT", "Digital infrastructure, services on demand, digital empowerment"],
+            ["Startup India", "16 Jan 2016", "DPIIT", "Recognition and tax benefits for startups"],
+            ["Production Linked Incentive (PLI)", "2020", "Several ministries", "**14 sectors**; outlay about **₹1.97 lakh crore**; incentive on extra sales"],
+            ["India Semiconductor Mission", "Dec 2021", "Electronics and IT", "Chip and display fabs; ISM 2.0 announced in Budget 2026–27"],
+            ["PM Vishwakarma", "**17 Sept 2023**", "MSME", "₹13,000 crore; **18 trades**; loans up to ₹3 lakh at 5%; ₹15,000 toolkit aid; ₹500 a day during training"],
+            ["RDI Scheme", "Approved 1 July 2025", "DST, via ANRF", "**₹1 lakh crore** corpus for private R&D in sunrise sectors; long-term low or nil interest loans"],
+            ["Biopharma SHAKTI", "Budget 2026–27", "Health / Pharmaceuticals", "**₹10,000 crore over 5 years** for biologics and biosimilars"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Launch years of the big four",
+          "phrase": "Swachh and Make in '14, Digital in '15, Startup in '16",
+          "letters": [
+            ["2 Oct 2014", "Swachh Bharat"],
+            ["25 Sep 2014", "Make in India"],
+            ["1 Jul 2015", "Digital India"],
+            ["16 Jan 2016", "Startup India"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "text": "**PM Vishwakarma** was launched on **Vishwakarma Jayanti**. It covers traditional artisans such as carpenters, blacksmiths, goldsmiths, potters, cobblers and tailors. Credit comes in two tranches: **₹1 lakh** and then **₹2 lakh**."
+        }
+      ]
+    },
+    {
+      "id": "gs-employment-youth",
+      "title": "Jobs, Skills and Youth",
+      "icon": "🎓",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Employment and skilling",
+          "rows": [
+            ["PMKVY", "Launched **15 July 2015** (World Youth Skills Day); Ministry of Skill Development and Entrepreneurship; short-term skill training and certification; PMKVY 4.0 is the current phase"],
+            ["Agnipath", "Announced **14 June 2022**; Ministry of Defence; entry age **17.5–21**; **4-year** service as Agniveers; up to **25%** retained in regular service; lump-sum Seva Nidhi on exit"],
+            ["PM Internship Scheme", "Pilot from October 2024; Ministry of Corporate Affairs; internships in top companies with a monthly stipend of ₹5,000"],
+            ["PM Viksit Bharat Rozgar Yojana", "Cabinet approval 1 July 2025; launched **15 August 2025**; outlay **₹99,446 crore**; aims at **3.5 crore** jobs in two years, about 1.92 crore first-timers"],
+            ["PM-VBRY benefits", "First-time employees get up to **₹15,000** in two instalments; employers get up to ₹3,000 a month for each new hire"],
+            ["Khelo India Mission", "Announced in Budget 2026–27 to develop the sports sector"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "PM Viksit Bharat Rozgar Yojana is the new name of the **Employment Linked Incentive (ELI)** scheme announced in Budget 2024–25. Do not confuse it with the **VB-G RAM G** rural wage-employment law, which replaced MGNREGA."
+        }
+      ]
+    },
+    {
+      "id": "gs-timeline",
+      "title": "Launch Timeline",
+      "icon": "⏳",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Flagship schemes year by year",
+          "items": [
+            ["2014", "Make in India (25 Sep), Swachh Bharat (2 Oct)"],
+            ["2015", "Beti Bachao (22 Jan), PMAY-U, AMRUT, Smart Cities (25 Jun), Digital India (1 Jul), PMKVY (15 Jul)"],
+            ["2016", "Startup India, Ujjwala (1 May), PMAY-G (20 Nov), UDAN"],
+            ["2017", "Saubhagya (Sep)"],
+            ["2018", "Poshan Abhiyaan (8 Mar), Ayushman Bharat PM-JAY (23 Sep)"],
+            ["2019", "PM-KISAN (24 Feb), PM-KUSUM, PM JI-VAN, Jal Jeevan Mission (15 Aug)"],
+            ["2020", "SVAMITVA (24 Apr), PM-SVANidhi (1 Jun), PLI, PMMSY"],
+            ["2021", "PM Gati Shakti (13 Oct), PM POSHAN, AMRUT 2.0"],
+            ["2022", "Agnipath (14 Jun)"],
+            ["2023", "Lakhpati Didi, PM Vishwakarma (17 Sep), PM-JANMAN (15 Nov)"],
+            ["2024", "PM Surya Ghar (13 Feb), PMAY-U 2.0, PM E-DRIVE, PM Internship pilot"],
+            ["2025", "RDI Scheme, PM-VBRY (15 Aug), PM Dhan-Dhaanya and Pulses Mission (11 Oct), PM-SVANidhi revamp"],
+            ["2026", "Budget 2026–27: Biopharma SHAKTI, ISM 2.0, Khelo India Mission; VB-G RAM G in force (1 Jul)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "text": "Many schemes are launched on symbolic days: **2 October** (Gandhi Jayanti, Swachh Bharat), **15 July** (World Youth Skills Day, PMKVY), **24 April** (Panchayati Raj Day, SVAMITVA), **17 September** (Vishwakarma Jayanti), **15 November** (Janjatiya Gaurav Divas, PM-JANMAN)."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "PM-KISAN (24 Feb 2019, Gorakhpur): **₹6,000 a year** in three instalments.",
+    "Ayushman Bharat PM-JAY (23 Sep 2018, Ranchi): **₹5 lakh** cover per family; all 70+ citizens included from 2024.",
+    "Ujjwala launched **1 May 2016 at Ballia**; Beti Bachao on **22 Jan 2015 at Panipat**; Poshan on **8 Mar 2018 at Jhunjhunu**.",
+    "PMAY-U, AMRUT and Smart Cities all began on **25 June 2015**.",
+    "SVAMITVA = Survey of Villages Abadi and Mapping with Improvised Technology in Village Areas (24 Apr 2020).",
+    "PM JI-VAN = Jaiv Indhan – Vatavaran Anukool fasal awashesh Nivaran; supports 2G ethanol.",
+    "PM-SVANidhi extended to **31 March 2030**; loans ₹15,000 / ₹25,000 / ₹50,000.",
+    "PM Surya Ghar: **₹75,021 crore**, 1 crore homes, up to **300 units** free a month.",
+    "Saubhagya (2017) = household electricity; Ujjwala (2016) = LPG.",
+    "PM Vishwakarma (17 Sep 2023): 18 trades, ₹13,000 crore, loans up to ₹3 lakh at 5%.",
+    "Jal Jeevan Mission (15 Aug 2019) extended to **2028**.",
+    "Agnipath (2022): age 17.5–21, 4 years, up to 25% retained.",
+    "PM Dhan-Dhaanya Krishi Yojana: ₹24,000 crore a year, 100 districts, 36 schemes, launched 11 Oct 2025.",
+    "PM Viksit Bharat Rozgar Yojana: ₹99,446 crore, 3.5 crore jobs, launched 15 Aug 2025.",
+    "VB-G RAM G Act replaced MGNREGA from **1 July 2026**: 125 days of work.",
+    "Lakhpati Didi target: **3 crore** SHG women earning ₹1 lakh+ a year."
+  ],
+  "mindmap": {
+    "center": "Flagship Schemes",
+    "branches": [
+      { "label": "Farmers", "children": ["PM-KISAN ₹6,000/yr", "PM Dhan-Dhaanya: 100 dists", "Pulses Mission ₹11,440 cr", "KUSUM: solar pumps"] },
+      { "label": "Housing and cities", "children": ["PMAY-U / PMAY-G", "AMRUT, Smart Cities 2015", "PM-SVANidhi till 2030", "SVAMITVA property cards"] },
+      { "label": "Health and women", "children": ["PM-JAY ₹5 lakh cover", "Ujjwala: LPG, Ballia", "BBBP: Panipat 2015", "Poshan: Jhunjhunu 2018"] },
+      { "label": "Energy", "children": ["Surya Ghar: 300 units", "Saubhagya: power 2017", "PM JI-VAN: 2G ethanol"] },
+      { "label": "Industry and digital", "children": ["Make in India 2014", "Digital India 2015", "PLI: 14 sectors", "PM Vishwakarma 2023"] },
+      { "label": "Jobs and youth", "children": ["PMKVY: 15 July 2015", "Agnipath: 4 years", "PM-VBRY: 3.5 crore jobs", "VB-G RAM G: 125 days"] }
+    ]
+  }
+}

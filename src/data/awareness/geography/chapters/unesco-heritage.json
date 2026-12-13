@@ -1,0 +1,273 @@
+{
+  "id": "unesco-heritage",
+  "sections": [
+    {
+      "id": "whs-basics",
+      "title": "World Heritage: the Basics",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "UNESCO's **World Heritage Convention** was adopted in **1972** in Paris. It protects places of **outstanding universal value** in three groups: **cultural**, **natural** and **mixed** (both cultural and natural). Sites are chosen by the **World Heritage Committee**, a body of 21 member countries that meets every year. A country first places a site on its **Tentative List**, then sends a nomination dossier. Advisory bodies **ICOMOS** (cultural sites) and **IUCN** (natural sites) study the nomination before the committee decides. India ratified the convention in **1977**."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "India's count (as of December 2026)",
+          "text": "India has **45 World Heritage Sites** as of **December 2026**: **37 cultural**, **7 natural** and **1 mixed**. The 45th is the **Ancient Buddhist Site of Sarnath** (Uttar Pradesh), inscribed on **25 July 2026** at the **48th session** in **Busan, South Korea**. **Maharashtra** has the most sites of any state."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Key bodies and terms",
+          "rows": [
+            ["World Heritage Convention", "Adopted 1972, Paris; India ratified in 1977"],
+            ["World Heritage Committee", "21 members; meets once a year"],
+            ["ICOMOS", "Advises on cultural sites"],
+            ["IUCN", "Advises on natural sites"],
+            ["Tentative List", "A country's list of places it plans to nominate"],
+            ["List in Danger", "Sites facing serious threats"],
+            ["Nodal body in India", "Archaeological Survey of India (Ministry of Culture)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-sites",
+      "title": "India's First Sites and the Early Years",
+      "icon": "🕌",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "India's first four World Heritage Sites were inscribed in **1983**: the **Ajanta Caves** and **Ellora Caves** in Maharashtra, and the **Agra Fort** and **Taj Mahal** in Uttar Pradesh. More came quickly: **Konark Sun Temple** and the **Group of Monuments at Mahabalipuram** in **1984**, and the first natural sites, **Kaziranga**, **Keoladeo** and **Manas**, in **1985**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "The 1983 four",
+          "phrase": "A-E-A-T: All Elephants Admire the Taj",
+          "letters": [
+            ["A", "Ajanta Caves (Maharashtra)"],
+            ["E", "Ellora Caves (Maharashtra)"],
+            ["A", "Agra Fort (Uttar Pradesh)"],
+            ["T", "Taj Mahal (Uttar Pradesh)"]
+          ],
+          "note": "Two in Maharashtra, two in Uttar Pradesh. Elephanta Caves came later, in 1987."
+        },
+        {
+          "type": "timeline",
+          "title": "Early inscriptions",
+          "items": [
+            ["1983", "Ajanta, Ellora, Agra Fort, Taj Mahal"],
+            ["1984", "Konark Sun Temple; Mahabalipuram monuments"],
+            ["1985", "Kaziranga, Keoladeo, Manas (first natural sites)"],
+            ["1986", "Churches of Goa, Fatehpur Sikri, Hampi, Khajuraho"],
+            ["1987", "Elephanta, Pattadakal, Great Living Chola Temples, Sundarbans"],
+            ["1988", "Nanda Devi NP (Valley of Flowers added 2005)"],
+            ["1989", "Buddhist Monuments at Sanchi"],
+            ["1993", "Humayun's Tomb; Qutb Minar"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Elephanta is not a 1983 site",
+          "text": "**Ajanta and Ellora (1983)** are often confused with **Elephanta (1987)**. All three are cave sites in Maharashtra, but only Ajanta and Ellora were in the first batch."
+        }
+      ]
+    },
+    {
+      "id": "recent-additions",
+      "title": "Latest Additions by Year",
+      "icon": "🆕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Sites inscribed since 2014",
+          "headers": ["Year", "Site", "State", "No."],
+          "rows": [
+            ["2014", "Rani-ki-Vav, Patan; Great Himalayan National Park", "Gujarat; Himachal Pradesh", "31-32"],
+            ["2016", "Nalanda Mahavihara; Capitol Complex (Le Corbusier); Khangchendzonga NP", "Bihar; Chandigarh; Sikkim", "33-35"],
+            ["2017", "Historic City of Ahmedabad (first Indian city)", "Gujarat", "36"],
+            ["2018", "Victorian Gothic and Art Deco Ensembles of Mumbai", "Maharashtra", "37"],
+            ["2019", "Jaipur City", "Rajasthan", "38"],
+            ["2021", "Kakatiya Rudreshwara (Ramappa) Temple; Dholavira", "Telangana; Gujarat", "39-40"],
+            ["2023", "Santiniketan; Sacred Ensembles of the Hoysalas", "West Bengal; Karnataka", "41-42"],
+            ["2024", "Moidams: mound burials of the Ahom dynasty (Charaideo)", "Assam", "43"],
+            ["2025", "Maratha Military Landscapes of India (12 forts)", "Maharashtra, Tamil Nadu", "44"],
+            ["2026", "Ancient Buddhist Site of Sarnath", "Uttar Pradesh", "45"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Facts about the newest sites",
+          "rows": [
+            ["Moidams (2024)", "First cultural site from the North-East; inscribed at the 46th session held in New Delhi (July 2024), the first time India hosted the committee"],
+            ["Maratha Military Landscapes (2025)", "12 forts: 11 in Maharashtra (including Raigad, Pratapgad, Shivneri, Sindhudurg) and Gingee in Tamil Nadu; inscribed at the 47th session in Paris"],
+            ["Sarnath (2026)", "Includes the Chaukhandi Stupa and the archaeological remains of Sarnath, where the Buddha gave his first sermon; inscribed at the 48th session in Busan"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The last three in order",
+          "phrase": "Moi Marches to Sarnath: 43, 44, 45",
+          "letters": [
+            ["Moi", "Moidams, Assam, 2024 (43rd)"],
+            ["Marches", "Maratha Military Landscapes, 2025 (44th)"],
+            ["Sarnath", "Ancient Buddhist Site of Sarnath, UP, 2026 (45th)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Session venues",
+          "text": "**46th session: New Delhi (2024)**, **47th: Paris (2025)**, **48th: Busan, South Korea (2026)**. India hosted the committee for the first time in 2024."
+        }
+      ]
+    },
+    {
+      "id": "natural-mixed",
+      "title": "Natural Sites and the Mixed Site",
+      "icon": "🏔️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "India's 7 natural sites",
+          "headers": ["Site", "State", "Year"],
+          "rows": [
+            ["Kaziranga National Park", "Assam", "1985"],
+            ["Keoladeo National Park", "Rajasthan", "1985"],
+            ["Manas Wildlife Sanctuary", "Assam", "1985"],
+            ["Sundarbans National Park", "West Bengal", "1987"],
+            ["Nanda Devi and Valley of Flowers National Parks", "Uttarakhand", "1988 (extended 2005)"],
+            ["Western Ghats", "Six states: Gujarat, Maharashtra, Goa, Karnataka, Kerala, Tamil Nadu", "2012"],
+            ["Great Himalayan National Park", "Himachal Pradesh", "2014"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "The only mixed site",
+          "text": "**Khangchendzonga National Park** in **Sikkim** (2016) is India's **only mixed** World Heritage Site. It is valued both for its mountain ecosystem and for its sacred meaning to local Buddhist and Lepcha traditions."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Seven natural sites",
+          "phrase": "KKM Sun Nanda West Great",
+          "letters": [
+            ["K", "Kaziranga (1985)"],
+            ["K", "Keoladeo (1985)"],
+            ["M", "Manas (1985)"],
+            ["Sun", "Sundarbans (1987)"],
+            ["Nanda", "Nanda Devi and Valley of Flowers (1988)"],
+            ["West", "Western Ghats (2012)"],
+            ["Great", "Great Himalayan NP (2014)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Kaziranga, Manas and Keoladeo all in 1985",
+          "text": "The first natural sites (1985) were **Kaziranga, Manas and Keoladeo**. **Sundarbans** came in **1987**. Keoladeo is in **Rajasthan**, not Assam."
+        }
+      ]
+    },
+    {
+      "id": "state-wise",
+      "title": "State-wise Highlights",
+      "icon": "🗺️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Sites by state",
+          "rows": [
+            ["Maharashtra (most sites)", "Ajanta, Ellora, Elephanta, CSMT (Victoria Terminus), Victorian Gothic and Art Deco Mumbai, Western Ghats (shared), Maratha Military Landscapes (shared)"],
+            ["Uttar Pradesh", "Taj Mahal, Agra Fort, Fatehpur Sikri, Sarnath"],
+            ["Rajasthan", "Keoladeo, Jantar Mantar (Jaipur), Hill Forts of Rajasthan, Jaipur City"],
+            ["Gujarat", "Champaner-Pavagadh, Rani-ki-Vav, Ahmedabad, Dholavira, Western Ghats (shared)"],
+            ["Karnataka", "Hampi, Pattadakal, Hoysala temples, Western Ghats (shared)"],
+            ["Tamil Nadu", "Mahabalipuram, Great Living Chola Temples, Nilgiri Mountain Railway, Gingee Fort (Maratha landscapes)"],
+            ["Madhya Pradesh", "Khajuraho, Sanchi, Bhimbetka"],
+            ["Delhi", "Qutb Minar, Humayun's Tomb, Red Fort"],
+            ["Assam", "Kaziranga, Manas, Moidams"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Special and transnational listings",
+          "items": [
+            "**Mountain Railways of India**: Darjeeling Himalayan Railway (1999), Nilgiri Mountain Railway (2005), Kalka-Shimla Railway (2008), listed as one site.",
+            "**Capitol Complex, Chandigarh** (2016) is part of a transnational listing of **Le Corbusier's** works in seven countries.",
+            "**Historic City of Ahmedabad** (2017) was India's first city on the list; **Jaipur** (2019) was the second.",
+            "**Mahabodhi Temple, Bodh Gaya** (Bihar) was inscribed in **2002**; **Nalanda** followed in **2016**.",
+            "**Dholavira** (2021) is India's first **Harappan** site on the list."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intangible",
+      "title": "Intangible Cultural Heritage",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "UNESCO's **Convention for the Safeguarding of the Intangible Cultural Heritage** was adopted in **2003**. It lists living traditions such as festivals, rituals, music, dance and crafts. As of **December 2026**, India has **17 elements** on the lists. **Deepavali** was added in **December 2025** at the 20th session of the committee, which India hosted at the **Red Fort, New Delhi**. **Henna (mehendi) traditions** were added in **December 2026** at the 21st session in **Xiamen, China**, as part of a multinational listing led by the UAE that India joined."
+        },
+        {
+          "type": "table",
+          "title": "India's intangible heritage elements",
+          "headers": ["Year", "Element"],
+          "rows": [
+            ["2008", "Vedic chanting; Ramlila; Kutiyattam (Sanskrit theatre of Kerala)"],
+            ["2009", "Ramman (Garhwal, Uttarakhand)"],
+            ["2010", "Chhau dance; Kalbelia (Rajasthan); Mudiyettu (Kerala)"],
+            ["2012", "Buddhist chanting of Ladakh"],
+            ["2013", "Sankirtana of Manipur"],
+            ["2014", "Brass and copper craft of the Thatheras of Jandiala Guru (Punjab)"],
+            ["2016", "Yoga; Nowruz (multinational)"],
+            ["2017", "Kumbh Mela"],
+            ["2021", "Durga Puja in Kolkata"],
+            ["2023", "Garba of Gujarat"],
+            ["2025", "Deepavali"],
+            ["2026", "Henna traditions (multinational)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Memory of the World",
+          "text": "UNESCO's **Memory of the World Register** covers documents, not places or traditions. In **April 2025**, the **Bhagavad Gita** and **Bharata's Natyashastra** were added to it."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "World Heritage Convention: adopted 1972 in Paris; India ratified it in 1977.",
+    "India has 45 World Heritage Sites as of December 2026: 37 cultural, 7 natural, 1 mixed.",
+    "45th site: Ancient Buddhist Site of Sarnath (UP), inscribed 25 July 2026 at the 48th session in Busan.",
+    "44th: Maratha Military Landscapes (2025, Paris); 43rd: Moidams of Assam (2024, New Delhi).",
+    "India's first sites (1983): Ajanta, Ellora, Agra Fort and Taj Mahal.",
+    "First natural sites (1985): Kaziranga, Keoladeo and Manas.",
+    "Only mixed site: Khangchendzonga National Park, Sikkim (2016).",
+    "Maharashtra has the most World Heritage Sites of any Indian state.",
+    "Maratha Military Landscapes: 12 forts, 11 in Maharashtra and Gingee in Tamil Nadu.",
+    "Ahmedabad (2017) was India's first World Heritage City; Jaipur (2019) the second.",
+    "Dholavira (2021) is India's first Harappan site on the list; Ramappa Temple (Telangana) came the same year.",
+    "Western Ghats (2012) spread over six states; Great Himalayan NP was added in 2014.",
+    "India has 17 intangible heritage elements as of December 2026.",
+    "Deepavali was added in December 2025 (New Delhi); henna traditions in December 2026 (Xiamen).",
+    "The first Indian intangible elements (2008) include Vedic chanting, Ramlila and Kutiyattam.",
+    "Bhagavad Gita and Natyashastra joined the Memory of the World Register in April 2025."
+  ],
+  "mindmap": {
+    "center": "UNESCO Heritage in India",
+    "branches": [
+      { "label": "Count", "children": ["45 sites (Dec 2026)", "37 cultural", "7 natural", "1 mixed"] },
+      { "label": "First (1983)", "children": ["Ajanta", "Ellora", "Agra Fort", "Taj Mahal"] },
+      { "label": "Latest", "children": ["Moidams 2024", "Maratha forts 2025", "Sarnath 2026"] },
+      { "label": "Natural", "children": ["Kaziranga, Manas, Keoladeo", "Sundarbans 1987", "Western Ghats 2012", "Great Himalayan NP 2014"] },
+      { "label": "Mixed", "children": ["Khangchendzonga NP", "Sikkim, 2016"] },
+      { "label": "States", "children": ["Maharashtra: most", "UP: Taj to Sarnath", "Gujarat: Ahmedabad city"] },
+      { "label": "Intangible", "children": ["17 elements", "Deepavali 2025", "Henna 2026", "Garba 2023"] }
+    ]
+  }
+}

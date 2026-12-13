@@ -1,0 +1,296 @@
+{
+  "id": "rivers-dams",
+  "sections": [
+    {
+      "id": "himalayan-rivers",
+      "title": "Himalayan River Systems",
+      "icon": "🏔️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "India's rivers fall into two groups. The **Himalayan rivers** (Indus, Ganga, Brahmaputra) are fed by both rain and melting snow, so they flow all year and cut deep gorges. The **Peninsular rivers** depend on rain and are seasonal. The **Ganga** is the longest river within India: it begins as the **Bhagirathi** at the **Gangotri glacier (Gaumukh)** and becomes the Ganga at **Devprayag**, where the **Alaknanda** joins it. The **Brahmaputra** rises near **Lake Mansarovar** in Tibet as the **Tsangpo**, enters Arunachal Pradesh as the **Siang (Dihang)**, and is called the **Jamuna** in Bangladesh. The **Indus** also rises near Mansarovar and flows through Ladakh into Pakistan."
+        },
+        {
+          "type": "table",
+          "title": "The three Himalayan systems",
+          "headers": ["River", "Origin", "Length (approx.)", "Main tributaries"],
+          "rows": [
+            ["Indus", "Near Lake Mansarovar, Tibet", "2,880 km (about 1,114 km in India)", "Jhelum, Chenab, Ravi, Beas, Sutlej; Shyok, Zanskar"],
+            ["Ganga", "Gangotri glacier (Gaumukh), Uttarakhand", "2,525 km", "Yamuna, Son, Ghaghara, Gandak, Kosi, Ramganga, Gomti"],
+            ["Yamuna", "Yamunotri glacier, Uttarakhand", "About 1,376 km", "Chambal, Betwa, Ken, Sindh, Tons, Hindon; joins the Ganga at Prayagraj"],
+            ["Brahmaputra", "Chemayungdung glacier near Mansarovar, Tibet", "2,900 km", "Subansiri, Manas, Teesta, Lohit, Dibang, Dhansiri"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Indus tributaries from west to east",
+          "phrase": "Just Chill, Ravi Brings Sweets",
+          "letters": [
+            ["J", "Jhelum (rises at Verinag, Kashmir)"],
+            ["C", "Chenab (Chandra and Bhaga meet at Tandi)"],
+            ["R", "Ravi"],
+            ["B", "Beas (the only one wholly in India)"],
+            ["S", "Sutlej (rises at Rakas Tal, enters India at Shipki La)"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Prayags of the Alaknanda (upstream to downstream)",
+          "rows": [
+            ["Vishnuprayag", "Alaknanda meets Dhauliganga"],
+            ["Nandprayag", "Alaknanda meets Nandakini"],
+            ["Karnaprayag", "Alaknanda meets Pindar"],
+            ["Rudraprayag", "Alaknanda meets Mandakini"],
+            ["Devprayag", "Alaknanda meets Bhagirathi; the river is called Ganga from here"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Beas is the only Indus tributary fully in India",
+          "text": "The **Beas** rises at **Beas Kund** near Rohtang and joins the **Sutlej at Harike** in Punjab, all inside India. The **Sutlej** rises in **Tibet**, and the **Jhelum** and **Chenab** flow on into Pakistan."
+        }
+      ]
+    },
+    {
+      "id": "peninsular-rivers",
+      "title": "Peninsular River Systems",
+      "icon": "🌄",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Major peninsular rivers",
+          "headers": ["River", "Origin", "Length (approx.)", "Main tributaries / notes"],
+          "rows": [
+            ["Godavari", "Trimbakeshwar, Nashik (Maharashtra)", "1,465 km", "Pranhita, Indravati, Manjira, Sabari; largest peninsular river, called Dakshin Ganga"],
+            ["Krishna", "Mahabaleshwar (Maharashtra)", "1,401 km", "Bhima, Tungabhadra, Koyna, Ghataprabha, Malaprabha, Musi"],
+            ["Kaveri", "Talakaveri, Brahmagiri hills, Kodagu (Karnataka)", "800 km", "Kabini, Hemavati, Bhavani, Amaravati; Shivanasamudra falls"],
+            ["Mahanadi", "Sihawa, Dhamtari (Chhattisgarh)", "851 km", "Seonath, Hasdeo, Mand, Ib, Tel; Hirakud dam"],
+            ["Narmada", "Amarkantak (Madhya Pradesh)", "1,312 km", "Flows west in a rift valley between Vindhyas and Satpuras; Tawa is its largest tributary"],
+            ["Tapi", "Multai, Betul (Madhya Pradesh)", "724 km", "Flows west, parallel to the Narmada; Purna is a tributary; reaches the sea near Surat"],
+            ["Mahi", "Vindhya range (Madhya Pradesh)", "583 km", "Crosses the Tropic of Cancer twice"],
+            ["Luni", "Aravallis near Ajmer (Rajasthan)", "495 km", "Ends in the Rann of Kutch without reaching the sea"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "West-flowing rivers",
+          "text": "Most peninsular rivers flow **east** into the Bay of Bengal and form **deltas**. The **Narmada** and **Tapi** flow **west** through **rift valleys** into the Arabian Sea and form **estuaries**, not deltas. Both start in **Madhya Pradesh**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "East-flowing big four, north to south",
+          "phrase": "My Good Kind Kitten: Mahanadi, Godavari, Krishna, Kaveri",
+          "letters": [
+            ["My", "Mahanadi: Chhattisgarh to Odisha"],
+            ["Good", "Godavari: Nashik to Andhra Pradesh"],
+            ["Kind", "Krishna: Mahabaleshwar to Andhra Pradesh"],
+            ["Kitten", "Kaveri: Kodagu to Tamil Nadu"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "major-dams",
+      "title": "Major Dams and Their Rivers",
+      "icon": "🧱",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dam, river and state",
+          "headers": ["Dam / project", "River", "State", "Known for"],
+          "rows": [
+            ["Tehri", "Bhagirathi", "Uttarakhand", "Highest dam in India (about 260 m)"],
+            ["Bhakra Nangal", "Sutlej", "Himachal Pradesh / Punjab", "Gobind Sagar reservoir; Nehru called dams the temples of modern India"],
+            ["Sardar Sarovar", "Narmada", "Gujarat", "Kevadia; near the Statue of Unity"],
+            ["Indira Sagar", "Narmada", "Madhya Pradesh", "Largest reservoir in India by storage"],
+            ["Hirakud", "Mahanadi", "Odisha", "One of the longest earthen dams in the world"],
+            ["Nagarjuna Sagar", "Krishna", "Telangana / Andhra Pradesh", "Among the largest masonry dams in the world"],
+            ["Srisailam", "Krishna", "Andhra Pradesh / Telangana", "Large hydro station; tiger reserve around it"],
+            ["Tungabhadra", "Tungabhadra", "Karnataka", "Near Hospet and Hampi"],
+            ["Krishna Raja Sagar", "Kaveri", "Karnataka", "Brindavan Gardens near Mysuru"],
+            ["Mettur (Stanley Reservoir)", "Kaveri", "Tamil Nadu", "One of the oldest large dams in South India"],
+            ["Idukki", "Periyar", "Kerala", "Arch dam"],
+            ["Mullaperiyar", "Periyar", "Kerala (run by Tamil Nadu)", "Subject of a Kerala-Tamil Nadu dispute"],
+            ["Koyna", "Koyna", "Maharashtra", "Large hydro station"],
+            ["Rihand (Govind Ballabh Pant Sagar)", "Rihand (Son basin)", "Uttar Pradesh", "Very large artificial reservoir"],
+            ["Gandhi Sagar", "Chambal", "Madhya Pradesh", "First of the Chambal dams"],
+            ["Ukai", "Tapi", "Gujarat", "Largest reservoir in Gujarat"],
+            ["Farakka Barrage", "Ganga", "West Bengal", "Diverts water to the Hooghly; linked to the India-Bangladesh water treaty"],
+            ["Polavaram", "Godavari", "Andhra Pradesh", "National project under construction"],
+            ["Salal and Baglihar", "Chenab", "Jammu and Kashmir", "Run-of-the-river hydro projects"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Dam to river quick pairs",
+          "phrase": "Tea By Bhagi, Bhakra Sips Sutlej, Sardar Needs Narmada, Hira Makes Mahanadi, Nagu Keeps Krishna",
+          "letters": [
+            ["Tehri", "Bhagirathi"],
+            ["Bhakra", "Sutlej"],
+            ["Sardar", "Narmada"],
+            ["Hirakud", "Mahanadi"],
+            ["Nagarjuna", "Krishna"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Damodar Valley Corporation",
+          "text": "The **Damodar Valley Corporation (1948)** was independent India's first multipurpose river valley project, modelled on the **Tennessee Valley Authority** of the USA. Its dams include **Tilaiya**, **Maithon** and **Panchet** in Jharkhand and West Bengal."
+        }
+      ]
+    },
+    {
+      "id": "hydro-projects",
+      "title": "Largest Hydro Projects",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Subansiri Lower Hydroelectric Project** of **NHPC** is India's largest hydropower project at **2,000 MW** (eight units of 250 MW). It sits on the **Subansiri river**, a tributary of the Brahmaputra, on the **Assam-Arunachal Pradesh border**. After years of delay due to protests, its first units began commercial operation in **December 2025**, and full commissioning was targeted for **December 2026**. The larger **Dibang Multipurpose Project** (2,880 MW) in Arunachal is under construction, and India has proposed the very large **Siang Upper Multipurpose Project** as a response to China's giant dam on the **Yarlung Tsangpo** (upper Brahmaputra), whose construction began in July 2025."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Hydro projects to know",
+          "rows": [
+            ["Subansiri Lower (Assam-Arunachal)", "2,000 MW; NHPC; India's largest hydro project; units commissioned from December 2025"],
+            ["Tehri complex (Uttarakhand)", "Tehri dam, Koteshwar and a pumped-storage plant on the Bhagirathi; THDC India"],
+            ["Koyna (Maharashtra)", "One of the largest completed hydro stations in India"],
+            ["Srisailam (Krishna)", "Large hydro station shared by Andhra Pradesh and Telangana"],
+            ["Dibang Multipurpose (Arunachal)", "2,880 MW; under construction; will be India's largest when complete"],
+            ["Nathpa Jhakri (Himachal)", "1,500 MW on the Sutlej; SJVN"],
+            ["Kishanganga (J and K)", "330 MW on a Jhelum tributary; examined under the Indus Waters Treaty"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Largest dam vs largest hydro project",
+          "text": "The **highest dam** is **Tehri**. The **largest hydropower project** is **Subansiri Lower (2,000 MW)**. The **largest reservoir** is **Indira Sagar**. Each question has a different answer."
+        }
+      ]
+    },
+    {
+      "id": "floating-solar",
+      "title": "Floating Solar Plants",
+      "icon": "☀️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Floating solar plants place panels on reservoirs, which saves land and cuts evaporation. The **Omkareshwar Floating Solar Park** on the **Narmada** reservoir in **Madhya Pradesh** is planned at **600 MW**, the largest floating solar project in India; about **278 MW** had been commissioned by January 2025, with sections built by **SJVN** (90 MW) and **Tata Power Renewable Energy** (126 MW). Before Omkareshwar, NTPC's **Ramagundam** plant in **Telangana** (100 MW, 2022) was the largest."
+        },
+        {
+          "type": "table",
+          "title": "Floating solar plants in India",
+          "headers": ["Plant", "State", "Capacity", "Developer / note"],
+          "rows": [
+            ["Omkareshwar Floating Solar Park", "Madhya Pradesh", "600 MW planned (278 MW by Jan 2025)", "On the Narmada (Omkareshwar dam reservoir)"],
+            ["Ramagundam", "Telangana", "100 MW", "NTPC; commissioned 2022"],
+            ["Kayamkulam", "Kerala", "About 92 MW", "NTPC; on backwaters near the Kayamkulam plant"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Pair the plant with its state",
+          "text": "**Omkareshwar = Madhya Pradesh (Narmada)**. **Ramagundam = Telangana (NTPC)**. **Kayamkulam = Kerala (NTPC)**."
+        }
+      ]
+    },
+    {
+      "id": "river-linking",
+      "title": "River Linking and Water Treaties",
+      "icon": "🔗",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **National Perspective Plan (1980)** proposed linking rivers to move water from surplus to deficit basins. The **National Water Development Agency (NWDA, 1982)** prepares the plans: **30 links**, **16** in the Peninsular part and **14** in the Himalayan part. The **Ken-Betwa Link** is the first project under this plan; the Prime Minister laid its foundation stone at **Khajuraho on 25 December 2024**. Its main structure is the **Daudhan dam** on the Ken, inside the **Panna Tiger Reserve** area, to carry water to the Betwa in Bundelkhand (MP and UP)."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Links and treaties",
+          "rows": [
+            ["Ken-Betwa", "First river-linking project; Madhya Pradesh and Uttar Pradesh"],
+            ["Parbati-Kalisindh-Chambal-ERCP", "Linked with the Eastern Rajasthan Canal Project; Rajasthan and Madhya Pradesh"],
+            ["Godavari-Kaveri", "Proposed peninsular link through Krishna and Pennar"],
+            ["Indus Waters Treaty (1960)", "India-Pakistan, brokered by the World Bank; India got the eastern rivers (Ravi, Beas, Sutlej), Pakistan the western (Indus, Jhelum, Chenab); India put it in abeyance in April 2025"],
+            ["Ganga Waters Treaty (1996)", "India-Bangladesh sharing at Farakka; signed for 30 years"],
+            ["Mahakali Treaty (1996)", "India-Nepal; Pancheshwar project"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Eastern vs western rivers",
+          "text": "Under the Indus Waters Treaty, **India controls the eastern rivers: Ravi, Beas, Sutlej**. **Pakistan gets the western rivers: Indus, Jhelum, Chenab**, though India may use them for limited purposes such as run-of-the-river hydropower."
+        }
+      ]
+    },
+    {
+      "id": "water-disputes",
+      "title": "Inter-State Water Disputes",
+      "icon": "⚖️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Article 262** of the Constitution lets Parliament make laws on inter-state river disputes and can bar courts from hearing them. Under it, Parliament passed the **Inter-State River Water Disputes Act, 1956**, which provides for **tribunals**. The award of a tribunal is final once notified. In the **Cauvery** case, the Supreme Court gave its final ruling in **February 2018**, after which the **Cauvery Water Management Authority (CWMA)** was set up."
+        },
+        {
+          "type": "table",
+          "title": "Major disputes",
+          "headers": ["River", "States involved"],
+          "rows": [
+            ["Cauvery", "Karnataka, Tamil Nadu, Kerala, Puducherry"],
+            ["Krishna", "Maharashtra, Karnataka, Andhra Pradesh, Telangana"],
+            ["Godavari", "Maharashtra, Andhra Pradesh, Telangana, Karnataka, Madhya Pradesh, Chhattisgarh, Odisha"],
+            ["Narmada", "Gujarat, Madhya Pradesh, Maharashtra, Rajasthan (tribunal award 1979)"],
+            ["Mahadayi (Mhadei)", "Goa, Karnataka, Maharashtra (award 2018)"],
+            ["Mahanadi", "Odisha and Chhattisgarh (tribunal set up 2018)"],
+            ["Vansadhara", "Andhra Pradesh and Odisha"],
+            ["Ravi-Beas", "Punjab, Haryana, Rajasthan; linked to the Satluj-Yamuna Link (SYL) canal row"],
+            ["Mullaperiyar dam", "Kerala and Tamil Nadu (handled by the Supreme Court)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Mahadayi is a Goa question",
+          "text": "If an option mentions **Goa** in a water dispute, it is almost always the **Mahadayi (Mhadei)**. Goa opposes Karnataka's **Kalasa-Banduri** diversion plan."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Ganga starts as the Bhagirathi at Gaumukh (Gangotri) and is called Ganga from Devprayag.",
+    "Brahmaputra is the Tsangpo in Tibet, Siang/Dihang in Arunachal and Jamuna in Bangladesh.",
+    "Indus tributaries west to east: Jhelum, Chenab, Ravi, Beas, Sutlej; Beas lies wholly in India.",
+    "Godavari (1,465 km) rises at Trimbakeshwar and is the largest peninsular river (Dakshin Ganga).",
+    "Narmada (Amarkantak) and Tapi (Multai) flow west through rift valleys and form estuaries.",
+    "Tehri on the Bhagirathi is India's highest dam; Bhakra is on the Sutlej.",
+    "Sardar Sarovar and Indira Sagar are on the Narmada; Hirakud is on the Mahanadi.",
+    "Nagarjuna Sagar and Srisailam are on the Krishna; KRS and Mettur are on the Kaveri.",
+    "Subansiri Lower (2,000 MW, NHPC) is India's largest hydro project; first units ran from December 2025.",
+    "Dibang Multipurpose Project (2,880 MW, Arunachal) is under construction.",
+    "Omkareshwar floating solar park (MP, Narmada) is planned at 600 MW; Ramagundam (Telangana) is 100 MW.",
+    "Ken-Betwa is the first river-linking project; foundation stone laid on 25 December 2024.",
+    "NWDA plans 30 links: 16 peninsular and 14 Himalayan.",
+    "Indus Waters Treaty (1960) was put in abeyance by India in April 2025.",
+    "Article 262 and the Inter-State River Water Disputes Act, 1956 govern water tribunals.",
+    "Mahadayi dispute: Goa, Karnataka, Maharashtra; Cauvery: Karnataka, TN, Kerala, Puducherry.",
+    "Damodar Valley Corporation (1948) was modelled on the Tennessee Valley Authority."
+  ],
+  "mindmap": {
+    "center": "Rivers and Dams",
+    "branches": [
+      { "label": "Himalayan", "children": ["Ganga: Gaumukh", "Brahmaputra: Tsangpo", "Indus: 5 tributaries", "Yamuna: Yamunotri"] },
+      { "label": "Peninsular", "children": ["Godavari: Dakshin Ganga", "Krishna: Mahabaleshwar", "Kaveri: Talakaveri", "Narmada, Tapi flow west"] },
+      { "label": "Dams", "children": ["Tehri: Bhagirathi", "Bhakra: Sutlej", "Sardar Sarovar: Narmada", "Hirakud: Mahanadi", "Nagarjuna Sagar: Krishna"] },
+      { "label": "Hydro power", "children": ["Subansiri Lower 2,000 MW", "Dibang 2,880 MW", "Tehri complex", "Siang Upper proposed"] },
+      { "label": "Floating solar", "children": ["Omkareshwar, MP", "Ramagundam, Telangana", "Kayamkulam, Kerala"] },
+      { "label": "Linking", "children": ["NWDA: 30 links", "Ken-Betwa first", "PKC-ERCP Rajasthan"] },
+      { "label": "Disputes", "children": ["Article 262", "Act of 1956", "Cauvery: CWMA", "Mahadayi: Goa", "Indus Treaty in abeyance"] }
+    ]
+  }
+}

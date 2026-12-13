@@ -1,0 +1,329 @@
+{
+  "id": "ramsar-wetlands",
+  "sections": [
+    {
+      "id": "ramsar-convention",
+      "title": "The Ramsar Convention",
+      "icon": "🌍",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Convention on Wetlands of International Importance** is better known as the **Ramsar Convention**, after the Iranian city of **Ramsar** on the Caspian Sea coast where it was signed on **2 February 1971**. It came into force in **1975** and is the oldest of the modern global environmental treaties. It is the only global treaty devoted to a single ecosystem: **wetlands**. Its secretariat works from **Gland, Switzerland**, sharing premises with **IUCN**. Every party must designate at least one site for the **List of Wetlands of International Importance** (the **Ramsar List**) and promote the **wise use** of all its wetlands."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Convention at a glance",
+          "rows": [
+            ["Signed", "2 February 1971 at Ramsar, Iran"],
+            ["In force", "1975"],
+            ["Secretariat", "Gland, Switzerland (co-located with IUCN)"],
+            ["Core idea", "Wise use of wetlands; listing of Wetlands of International Importance"],
+            ["World Wetlands Day", "2 February every year (date of signing); a UN International Day since 2021"],
+            ["Supreme body", "Conference of the Contracting Parties (COP), held about every three years"],
+            ["COP15", "Victoria Falls, Zimbabwe, July 2025"],
+            ["Not a UN treaty", "It is an independent intergovernmental treaty, outside the UN system"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Ramsar is in Iran, not Iraq",
+          "text": "The convention is named after **Ramsar in Iran** (Mazandaran province, on the **Caspian Sea**). Options often list Iraq, Ireland or Rwanda to confuse you. Also remember: World Wetlands Day is **2 February**, while World Environment Day is **5 June**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Remember the convention basics",
+          "phrase": "Iran Signed Two-Two-Seventy-One, Glad to be Wise",
+          "letters": [
+            ["Iran", "Signed at Ramsar, Iran"],
+            ["Two-Two", "2 February (World Wetlands Day)"],
+            ["71", "Year 1971"],
+            ["Glad", "Secretariat at Gland, Switzerland"],
+            ["Wise", "Principle of wise use of wetlands"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "montreux-record",
+      "title": "Montreux Record and Wetland Cities",
+      "icon": "⚠️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Montreux Record** is a register of Ramsar sites where the ecological character has changed, is changing or is likely to change because of human activity, pollution or development. It was set up at the Ramsar COP held at **Montreux, Switzerland, in 1990**. A site on the record gets priority attention and help. It works like a watch list, a bit like the List of World Heritage in Danger under UNESCO."
+        },
+        {
+          "type": "bullets",
+          "title": "India and the Montreux Record",
+          "items": [
+            "**Keoladeo National Park** (Rajasthan) was put on the record in **1990**.",
+            "**Loktak Lake** (Manipur) was put on the record in **1993**.",
+            "**Chilika Lake** (Odisha) was added in **1993** and **removed in 2002** after restoration, the first Asian site to be taken off the record.",
+            "Keoladeo and Loktak are the Indian sites usually quoted as still on the record."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Wetland City Accreditation",
+          "text": "The Ramsar Convention also accredits **Wetland Cities** that protect their urban wetlands. **Indore (Madhya Pradesh)** and **Udaipur (Rajasthan)** became the **first Indian cities** to get this accreditation, announced in **January 2025**."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Chilika is off the list",
+          "text": "If a question asks which Indian Ramsar site was **removed** from the Montreux Record, the answer is **Chilika (2002)**. Keoladeo and Loktak remain on it."
+        }
+      ]
+    },
+    {
+      "id": "india-journey",
+      "title": "India's Ramsar Journey",
+      "icon": "🇮🇳",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "India became a party to the convention on **1 February 1982**. Its first two sites, **Chilika Lake (Odisha)** and **Keoladeo National Park (Rajasthan)**, are recorded with a designation date of **1 October 1981**. The count grew slowly for decades: India had only **26 sites in 2014**. A big push came in **2022**, the 75th year of Independence, when the count jumped to **75**. Since then India has added sites almost every year and crossed the **100 mark on 5 June 2026** (World Environment Day)."
+        },
+        {
+          "type": "timeline",
+          "title": "Milestones",
+          "items": [
+            ["1 Oct 1981", "Chilika and Keoladeo designated as India's first Ramsar sites"],
+            ["1 Feb 1982", "India becomes a party to the convention"],
+            ["2014", "India has 26 Ramsar sites"],
+            ["Aug 2022", "Count reaches 75 in the 75th year of Independence"],
+            ["Jan 2025", "Four sites added; count reaches 89"],
+            ["End of 2025", "Count reaches 96"],
+            ["Feb 2026", "Patna Bird Sanctuary (UP) and Chhari-Dhand (Gujarat); count 98"],
+            ["Apr 2026", "Shekha Jheel Bird Sanctuary (UP) becomes the 99th"],
+            ["5 Jun 2026", "Jai Prakash Narayan Bird Sanctuary (Surha Tal, UP) becomes the 100th"],
+            ["Aug 2026", "Glaw Lake (Arunachal Pradesh) becomes the 101st"],
+            ["15 Oct 2026", "Sukhna Wetland (Chandigarh) and Sauj Jheel (UP); count 103"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "How India's count grew",
+          "items": [
+            ["1981: 2 sites", "Chilika and Keoladeo"],
+            ["2014: 26 sites", "Slow growth for three decades"],
+            ["2022: 75 sites", "75 years of Independence"],
+            ["2025: 96 sites", "Eleven added in the year"],
+            ["2026: 103 sites", "Crossed 100 on 5 June 2026"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "1981 or 1982?",
+          "text": "The first two Indian sites carry a designation date of **1981**, but India formally became a party in **1982**. Exams ask both: **first sites = 1981**, **accession = 1982**."
+        }
+      ]
+    },
+    {
+      "id": "india-count",
+      "title": "India's Count and Latest Additions",
+      "icon": "📈",
+      "blocks": [
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "The number to know (as of December 2026)",
+          "text": "India has **103 Ramsar sites** as of **December 2026**, covering more than **13.87 lakh hectares**. India ranks **first in Asia** and **third in the world** by number of sites. **Tamil Nadu (20)** has the most sites, followed by **Uttar Pradesh (14)**."
+        },
+        {
+          "type": "table",
+          "title": "Sites added in 2025",
+          "headers": ["Site", "State", "Note"],
+          "rows": [
+            ["Sakkarakottai Bird Sanctuary", "Tamil Nadu", "January 2025"],
+            ["Therthangal Bird Sanctuary", "Tamil Nadu", "January 2025"],
+            ["Khecheopalri Wetland", "Sikkim", "January 2025; a sacred lake"],
+            ["Udhwa Lake", "Jharkhand", "January 2025; Jharkhand's first Ramsar site"],
+            ["Khichan (Phalodi)", "Rajasthan", "June 2025; famous for demoiselle cranes"],
+            ["Menar (Udaipur)", "Rajasthan", "June 2025; called a bird village"],
+            ["Gokul Jalashay and Udaipur Jheel", "Bihar", "2025"],
+            ["Gogabeel Lake", "Bihar", "2025"],
+            ["Siliserh Lake", "Rajasthan", "Late 2025"],
+            ["Kopra Jalashay", "Chhattisgarh", "Late 2025; Chhattisgarh's first Ramsar site"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Sites added in 2026",
+          "headers": ["Site", "State / UT", "Number"],
+          "rows": [
+            ["Patna Bird Sanctuary (Etah)", "Uttar Pradesh", "97th or 98th (February 2026)"],
+            ["Chhari-Dhand (Kutch)", "Gujarat", "97th or 98th (February 2026)"],
+            ["Shekha Jheel Bird Sanctuary (Aligarh)", "Uttar Pradesh", "99th (April 2026)"],
+            ["Jai Prakash Narayan Bird Sanctuary / Surha Tal (Ballia)", "Uttar Pradesh", "100th (5 June 2026)"],
+            ["Glaw Lake", "Arunachal Pradesh", "101st (August 2026)"],
+            ["Sukhna Wetland", "Chandigarh", "102nd or 103rd (15 October 2026)"],
+            ["Sauj Jheel", "Uttar Pradesh", "102nd or 103rd (15 October 2026)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The 2026 additions in order",
+          "phrase": "Pretty Cranes Sing; Jaya Proudly Hits a Century; Glaw Gives; Sukhna and Sauj Seal 103",
+          "letters": [
+            ["P, C", "Patna Bird Sanctuary and Chhari-Dhand (Feb 2026, 98)"],
+            ["S", "Shekha Jheel (99)"],
+            ["JP", "Jai Prakash Narayan Bird Sanctuary, Surha Tal (100th)"],
+            ["G", "Glaw Lake, Arunachal (101)"],
+            ["S, S", "Sukhna and Sauj Jheel (103)"]
+          ],
+          "note": "Four of the seven 2026 additions are in Uttar Pradesh, which lifted UP to 14 sites."
+        }
+      ]
+    },
+    {
+      "id": "state-sites",
+      "title": "State-wise Notable Sites",
+      "icon": "🗺️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "States with the most sites (as of December 2026)",
+          "headers": ["State", "Sites", "Examples"],
+          "rows": [
+            ["Tamil Nadu", "20", "Point Calimere, Pallikaranai Marsh, Vedanthangal, Karikili, Longwood Shola, Sakkarakottai, Therthangal"],
+            ["Uttar Pradesh", "14", "Nawabganj, Sur Sarovar, Haiderpur, Bakhira, Patna BS, Shekha Jheel, Surha Tal, Sauj Jheel"],
+            ["Bihar", "6", "Kanwar Jheel (Kabartal), Nagi, Nakti, Gokul Jalashay, Udaipur Jheel, Gogabeel"],
+            ["Odisha", "6", "Chilika, Bhitarkanika, Satkosia, Tampara, Hirakud, Ansupa"],
+            ["Punjab", "6", "Harike, Ropar, Kanjli, Beas Conservation Reserve, Keshopur-Miani, Nangal"],
+            ["Gujarat", "5", "Nalsarovar, Thol, Wadhvana, Khijadiya, Chhari-Dhand"],
+            ["Rajasthan", "5", "Keoladeo, Sambhar, Khichan, Menar, Siliserh"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Famous sites in other states",
+          "rows": [
+            ["Manipur", "Loktak Lake: floating phumdis; home of Keibul Lamjao, the only floating national park"],
+            ["Jammu and Kashmir", "Wular Lake (largest freshwater lake in India), Hokera, Surinsar-Mansar"],
+            ["Ladakh", "Tso Moriri and Tso Kar (high-altitude lakes)"],
+            ["Kerala", "Vembanad-Kol (largest in Kerala), Ashtamudi, Sasthamkotta"],
+            ["Andhra Pradesh", "Kolleru Lake, between the Krishna and Godavari deltas"],
+            ["Assam", "Deepor Beel near Guwahati"],
+            ["West Bengal", "Sundarbans Wetland and East Kolkata Wetlands"],
+            ["Madhya Pradesh", "Bhoj Wetland (Bhopal), Sakhya Sagar, Sirpur, Yashwant Sagar, Tawa Reservoir"],
+            ["Himachal Pradesh", "Renuka Lake, Pong Dam Lake, Chandertal"],
+            ["Tripura", "Rudrasagar Lake"],
+            ["Karnataka", "Ranganathittu, Ankasamudra, Aghanashini, Magadi Kere"],
+            ["Maharashtra", "Nandur Madhameshwar, Lonar Lake (crater lake), Thane Creek"],
+            ["Chandigarh", "Sukhna Wetland (2026)"],
+            ["Arunachal Pradesh", "Glaw Lake (2026)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Top states by number of sites",
+          "phrase": "Tamil Twenty, UP Fourteen, then the Six-pack BOP",
+          "letters": [
+            ["Tamil", "Tamil Nadu: 20 sites, the most"],
+            ["UP", "Uttar Pradesh: 14 sites, second"],
+            ["B", "Bihar: 6"],
+            ["O", "Odisha: 6"],
+            ["P", "Punjab: 6"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "record-sites",
+      "title": "Largest, Smallest and Superlatives",
+      "icon": "🏅",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Records",
+          "rows": [
+            ["Largest Ramsar site in India", "Sundarbans Wetland, West Bengal (about 4,230 sq km), designated 2019"],
+            ["Second largest", "Vembanad-Kol Wetland, Kerala"],
+            ["Smallest Ramsar sites", "Renuka Lake (Himachal Pradesh) and Vembannur Wetland Complex (Tamil Nadu), about 0.2 sq km each"],
+            ["Largest brackish-water lagoon in Asia", "Chilika Lake, Odisha"],
+            ["Largest inland saline lake", "Sambhar Lake, Rajasthan"],
+            ["Largest freshwater lake", "Wular Lake, Jammu and Kashmir"],
+            ["Largest freshwater lake in the North-East", "Loktak Lake, Manipur"],
+            ["Crater lake on the list", "Lonar Lake, Maharashtra (formed by a meteorite impact)"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "pyramid",
+          "title": "Size order to remember",
+          "items": [
+            ["Sundarbans", "Largest, West Bengal"],
+            ["Vembanad-Kol", "Second, Kerala"],
+            ["Chilika", "Asia's largest brackish lagoon"],
+            ["Renuka", "Among the smallest, Himachal"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Largest site versus largest lake",
+          "text": "The **largest Ramsar site** is the **Sundarbans**, but the **largest freshwater lake** is **Wular**, and the **largest brackish lagoon** is **Chilika**. Read the question word by word."
+        }
+      ]
+    },
+    {
+      "id": "wetland-policy",
+      "title": "India's Wetland Laws and Schemes",
+      "icon": "📋",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Key laws and schemes",
+          "items": [
+            "**Wetlands (Conservation and Management) Rules, 2017**: framed under the Environment (Protection) Act, 1986; each state has a **State Wetland Authority**.",
+            "**National Plan for Conservation of Aquatic Ecosystems (NPCA)**: a centrally sponsored scheme run by the **Ministry of Environment, Forest and Climate Change (MoEFCC)**; it merged the National Lake Conservation Plan and the National Wetlands Conservation Programme.",
+            "**Amrit Dharohar**: announced in the **Union Budget 2023-24** to promote the wise use of Ramsar sites through eco-tourism and local incomes.",
+            "**Save Wetlands Campaign**: a people's campaign launched on World Wetlands Day 2023.",
+            "**MISHTI** (Mangrove Initiative for Shoreline Habitats and Tangible Incomes): announced in the same budget for mangrove planting along the coast."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Nodal ministry",
+          "text": "Wetlands and Ramsar designations in India are handled by the **Ministry of Environment, Forest and Climate Change**. New sites are usually announced by the Environment Minister, often around **World Wetlands Day (2 February)** or **World Environment Day (5 June)**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Ramsar Convention was signed on 2 February 1971 at Ramsar, Iran; in force from 1975.",
+    "World Wetlands Day is observed on 2 February; the secretariat is at Gland, Switzerland.",
+    "The Montreux Record (1990) lists Ramsar sites whose ecology is under threat.",
+    "Indian sites on the Montreux Record: Keoladeo (1990) and Loktak (1993); Chilika was removed in 2002.",
+    "India's first Ramsar sites: Chilika and Keoladeo (1981); India became a party on 1 February 1982.",
+    "India has 103 Ramsar sites as of December 2026, covering over 13.87 lakh hectares.",
+    "India is first in Asia and third in the world by number of Ramsar sites.",
+    "Tamil Nadu has the most sites (20), followed by Uttar Pradesh (14).",
+    "Largest Indian Ramsar site: Sundarbans (West Bengal); smallest: Renuka Lake and Vembannur (about 0.2 sq km).",
+    "100th site: Jai Prakash Narayan Bird Sanctuary (Surha Tal), Ballia, UP, on 5 June 2026.",
+    "Latest additions: Sukhna Wetland (Chandigarh) and Sauj Jheel (UP) on 15 October 2026, taking India to 103.",
+    "Glaw Lake (Arunachal Pradesh) was added in August 2026 as the 101st site.",
+    "Udhwa Lake is Jharkhand's first Ramsar site; Kopra Jalashay is Chhattisgarh's first.",
+    "Indore and Udaipur are India's first Ramsar-accredited Wetland Cities (January 2025).",
+    "Wetlands (Conservation and Management) Rules, 2017 come under the Environment (Protection) Act, 1986.",
+    "Amrit Dharohar (Budget 2023-24) promotes wise use of Ramsar sites."
+  ],
+  "mindmap": {
+    "center": "Ramsar Wetlands",
+    "branches": [
+      { "label": "Convention", "children": ["Ramsar, Iran, 1971", "2 Feb: Wetlands Day", "Gland, Switzerland", "Wise use"] },
+      { "label": "Montreux Record", "children": ["Set up 1990", "Keoladeo, Loktak", "Chilika removed 2002"] },
+      { "label": "India", "children": ["First sites 1981", "Party since 1982", "103 sites (Dec 2026)", "3rd in world"] },
+      { "label": "2026 additions", "children": ["Patna BS, Chhari-Dhand", "Shekha Jheel 99th", "Surha Tal 100th", "Glaw Lake 101st", "Sukhna, Sauj Jheel"] },
+      { "label": "States", "children": ["Tamil Nadu 20", "Uttar Pradesh 14", "Bihar, Odisha, Punjab 6"] },
+      { "label": "Records", "children": ["Largest: Sundarbans", "Smallest: Renuka", "Chilika brackish lagoon", "Wular freshwater lake"] },
+      { "label": "Policy", "children": ["Wetland Rules 2017", "NPCA scheme", "Amrit Dharohar", "Wetland Cities"] }
+    ]
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "id": "world-geography",
+  "sections": [
+    {
+      "id": "straits-basics",
+      "title": "Straits, Channels and Chokepoints",
+      "icon": "🧭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **strait** is a narrow natural waterway that joins two larger bodies of water and separates two land masses. A **channel** is similar but usually wider. A **chokepoint** is a narrow passage on a major sea route where traffic can easily be blocked. About four-fifths of world trade by volume moves by sea, so a few chokepoints matter a great deal: **Hormuz**, **Malacca**, **Bab-el-Mandeb**, **Suez**, **Panama**, **Bosphorus** and **Gibraltar**. For India, which imports most of its crude oil, **Hormuz** and **Bab-el-Mandeb** on the west and **Malacca** on the east are the most important."
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Europe to India by sea",
+          "items": [
+            ["Strait of Gibraltar", "Atlantic to the Mediterranean"],
+            ["Suez Canal", "Mediterranean to the Red Sea"],
+            ["Bab-el-Mandeb", "Red Sea to the Gulf of Aden"],
+            ["Arabian Sea", "On to India's west coast ports"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Gulf oil to East Asia",
+          "items": [
+            ["Persian Gulf", "Oil loading ports"],
+            ["Strait of Hormuz", "Into the Gulf of Oman"],
+            ["Arabian Sea and Indian Ocean", "Past India"],
+            ["Strait of Malacca", "Into the South China Sea"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "How to answer strait questions",
+          "text": "For every strait learn three things: the **two water bodies it joins**, the **land on each side**, and **why it is in the news**. Most exam questions ask one of these three."
+        }
+      ]
+    },
+    {
+      "id": "major-straits",
+      "title": "The Major World Straits",
+      "icon": "🌊",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Straits: what they join and who lies on each side",
+          "headers": ["Strait", "Joins", "Land on either side"],
+          "rows": [
+            ["Hormuz", "Persian Gulf and Gulf of Oman", "Iran (north) and Oman's Musandam peninsula / UAE (south)"],
+            ["Malacca", "Andaman Sea (Indian Ocean) and South China Sea", "Peninsular Malaysia and Sumatra (Indonesia); Singapore at the south end"],
+            ["Bab-el-Mandeb", "Red Sea and Gulf of Aden", "Yemen (Asia) and Djibouti / Eritrea (Africa)"],
+            ["Bosphorus", "Black Sea and Sea of Marmara", "Turkey on both sides (Istanbul); divides Europe and Asia"],
+            ["Dardanelles", "Sea of Marmara and Aegean Sea", "Turkey on both sides (Gallipoli peninsula)"],
+            ["Gibraltar", "Atlantic Ocean and Mediterranean Sea", "Spain and Gibraltar (UK) in Europe; Morocco in Africa"],
+            ["Palk", "Palk Bay and the Bay of Bengal", "Tamil Nadu (India) and northern Sri Lanka"],
+            ["Taiwan", "South China Sea and East China Sea", "China (Fujian) and Taiwan"],
+            ["Dover", "English Channel and North Sea", "England (UK) and France"],
+            ["Bering", "Bering Sea (Pacific) and Chukchi Sea (Arctic)", "Russia and the USA (Alaska)"],
+            ["Sunda", "Java Sea and Indian Ocean", "Java and Sumatra (Indonesia)"],
+            ["Lombok", "Bali Sea and Indian Ocean", "Bali and Lombok (Indonesia)"],
+            ["Korea (Tsushima)", "Sea of Japan and East China Sea", "South Korea and Japan"],
+            ["Magellan", "Atlantic and Pacific Oceans", "Mainland Chile and Tierra del Fuego"],
+            ["Kerch", "Black Sea and Sea of Azov", "Crimea and Russia's Krasnodar region"],
+            ["Otranto", "Adriatic Sea and Ionian Sea", "Italy and Albania"],
+            ["Mozambique Channel", "Parts of the Indian Ocean", "Mozambique and Madagascar"],
+            ["Drake Passage", "Atlantic and Pacific (Southern Ocean)", "South America (Cape Horn) and Antarctica"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The Big Four chokepoints",
+          "phrase": "Hot Mangoes Burn Bellies",
+          "letters": [
+            ["Hot", "Hormuz: Iran and Oman; Gulf oil"],
+            ["Mangoes", "Malacca: Malaysia and Indonesia; East Asia trade"],
+            ["Burn", "Bab-el-Mandeb: Yemen and Djibouti; Red Sea gate"],
+            ["Bellies", "Bosphorus: Turkey; Black Sea gate"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Bosphorus vs Dardanelles",
+          "text": "Both are in **Turkey**. The **Bosphorus** links the **Black Sea** to the **Sea of Marmara**; the **Dardanelles** links the **Marmara** to the **Aegean**. Together they are called the **Turkish Straits**."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Names worth knowing",
+          "text": "**Bab-el-Mandeb** means **Gate of Tears** in Arabic. The **Strait of Malacca** is the **shortest sea route** between the Indian and Pacific Oceans. The **Bering Strait** separates **Asia and North America** and lies close to the **International Date Line**."
+        }
+      ]
+    },
+    {
+      "id": "india-channels",
+      "title": "India's Neighbouring Seas and Channels",
+      "icon": "🇮🇳",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Channels around India",
+          "rows": [
+            ["Ten Degree Channel", "Separates the Andaman Islands (Little Andaman) from the Nicobar Islands (Car Nicobar)"],
+            ["Duncan Passage", "Separates South Andaman from Little Andaman"],
+            ["Coco Channel", "Separates North Andaman from the Coco Islands of Myanmar"],
+            ["Six Degree Channel (Great Channel)", "Separates Great Nicobar (Indira Point) from Sumatra, Indonesia"],
+            ["Nine Degree Channel", "Separates Minicoy from the main Lakshadweep group (Kalpeni)"],
+            ["Eight Degree Channel", "Separates Minicoy (India) from the Maldives"],
+            ["Palk Strait", "Between Tamil Nadu and Sri Lanka; joins Palk Bay with the Bay of Bengal"],
+            ["Gulf of Mannar", "South of Adam's Bridge, between India and Sri Lanka; a marine biosphere reserve"],
+            ["Adam's Bridge (Ram Setu)", "Chain of shoals between Pamban/Rameswaram (India) and Mannar Island (Sri Lanka)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Degree channels from north to south",
+          "phrase": "Ten in Andaman, Nine and Eight off Lakshadweep, Six at Nicobar's tail",
+          "letters": [
+            ["10", "Ten Degree: Andaman and Nicobar"],
+            ["9", "Nine Degree: Minicoy and main Lakshadweep"],
+            ["8", "Eight Degree: Minicoy and Maldives"],
+            ["6", "Six Degree: Great Nicobar and Sumatra"]
+          ],
+          "note": "Ten and Six are in the Bay of Bengal side (east); Nine and Eight are in the Arabian Sea (west)."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Ten Degree vs Duncan Passage",
+          "text": "The **Ten Degree Channel** separates **Andaman from Nicobar**. **Duncan Passage** separates **South Andaman from Little Andaman**, both within the Andaman group."
+        }
+      ]
+    },
+    {
+      "id": "gulfs",
+      "title": "Important Gulfs and Bays",
+      "icon": "🏖️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Gulfs in the news",
+          "headers": ["Gulf", "Where", "Bordering countries / states"],
+          "rows": [
+            ["Persian Gulf", "Between Iran and the Arabian Peninsula", "Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE, Oman"],
+            ["Gulf of Oman", "Links Hormuz to the Arabian Sea", "Oman, Iran, UAE"],
+            ["Gulf of Aden", "Links Bab-el-Mandeb to the Arabian Sea", "Yemen, Somalia, Djibouti"],
+            ["Gulf of Aqaba", "North-east arm of the Red Sea", "Egypt, Israel, Jordan, Saudi Arabia"],
+            ["Gulf of Suez", "North-west arm of the Red Sea, leads to the Suez Canal", "Egypt"],
+            ["Gulf of Kachchh", "North of the Kathiawar peninsula", "Gujarat; has India's first marine national park"],
+            ["Gulf of Khambhat (Cambay)", "South-east of Kathiawar", "Gujarat; very high tides; Narmada, Tapi, Mahi, Sabarmati drain into it"],
+            ["Gulf of Mannar", "Between south Tamil Nadu and Sri Lanka", "India and Sri Lanka"],
+            ["Gulf of Thailand", "Arm of the South China Sea", "Thailand, Cambodia, Vietnam, Malaysia"],
+            ["Gulf of Guinea", "West African coast", "Nigeria, Ghana and others; known for piracy"],
+            ["Gulf of Bothnia", "Northern arm of the Baltic Sea", "Sweden and Finland"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Gujarat's two gulfs",
+          "text": "**Kachchh** is the **northern** gulf (Kandla/Deendayal port, Marine National Park). **Khambhat** is the **southern** gulf where the **Narmada, Tapi, Mahi and Sabarmati** end. Khambhat has India's highest tidal range."
+        }
+      ]
+    },
+    {
+      "id": "canals",
+      "title": "Suez, Panama and Other Canals",
+      "icon": "🚢",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "The two great canals",
+          "headers": ["Feature", "Suez Canal", "Panama Canal"],
+          "rows": [
+            ["Country", "Egypt", "Panama"],
+            ["Joins", "Mediterranean Sea (Port Said) and Red Sea (Suez)", "Atlantic (Caribbean Sea) and Pacific Ocean"],
+            ["Opened", "1869", "1914"],
+            ["Length", "About 193 km", "About 82 km"],
+            ["Type", "Sea-level canal; no locks", "Lock canal; uses the man-made Gatun Lake"],
+            ["Key event", "Nationalised by Nasser in 1956 (Suez Crisis); blocked by the Ever Given in March 2021", "Built by the USA; handed to Panama on 31 December 1999"],
+            ["Divides", "Africa and Asia", "North America and South America"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other canals",
+          "rows": [
+            ["Kiel Canal (Germany)", "Joins the North Sea and the Baltic Sea; one of the busiest artificial waterways"],
+            ["Corinth Canal (Greece)", "Cuts across the Isthmus of Corinth; joins the Gulf of Corinth and the Aegean"],
+            ["Sault Ste. Marie (Soo) Locks", "Between Lake Superior and Lake Huron (USA and Canada)"],
+            ["Grand Canal (China)", "The longest artificial canal in the world, from Beijing to Hangzhou"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Opening years",
+          "phrase": "Suez at Sixty-nine, Panama at Fourteen: Sixty-Nine comes first, then the World War year",
+          "letters": [
+            ["Suez", "1869; Egypt; no locks"],
+            ["Panama", "1914; locks; the year World War I began"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sea-routes",
+      "title": "Sea Routes and Corridors",
+      "icon": "🗺️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Routes India should know",
+          "rows": [
+            ["Cape of Good Hope route", "Around the southern tip of Africa; the long alternative when the Red Sea or Suez is unsafe"],
+            ["INSTC", "International North-South Transport Corridor: Mumbai to Bandar Abbas (Iran) to Russia; agreed by India, Iran and Russia in 2000"],
+            ["Chabahar Port (Iran)", "On the Gulf of Oman; India runs the Shahid Beheshti terminal, giving access to Afghanistan and Central Asia"],
+            ["IMEC", "India-Middle East-Europe Economic Corridor, announced at the G20 summit in New Delhi in September 2023"],
+            ["Eastern Maritime Corridor", "Chennai to Vladivostok (Russia) sea route"],
+            ["Northern Sea Route", "Arctic route along Russia's north coast between Europe and Asia"],
+            ["Kaladan Project", "Kolkata to Sittwe port (Myanmar), then by river and road to Mizoram"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Why chokepoints worry India",
+          "text": "Much of India's crude oil and LPG comes from the Gulf through **Hormuz**, and much of its trade with Europe passes **Bab-el-Mandeb and Suez**. Trade with East Asia uses **Malacca**. India's naval base plans in the **Andaman and Nicobar Islands** sit right at the western mouth of Malacca."
+        }
+      ]
+    },
+    {
+      "id": "conflict-zones",
+      "title": "Waterways in the News",
+      "icon": "📰",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Recent flashpoints",
+          "items": [
+            "**Strait of Hormuz (2026)**: after US and Israeli strikes on Iran in late February 2026, shipping through the strait fell sharply. The Indian Navy began **Operation Urja Suraksha** in March 2026 to escort India-bound energy ships.",
+            "**Red Sea and Bab-el-Mandeb (from late 2023)**: Yemen's Houthi rebels attacked merchant ships, forcing many lines to sail around the Cape of Good Hope instead of using Suez.",
+            "**Black Sea**: the Black Sea Grain Initiative (July 2022 to July 2023), brokered by Turkey and the UN, let Ukrainian grain pass the Bosphorus.",
+            "**Kerch Strait**: the Crimean Bridge across it has been a target in the Russia-Ukraine war.",
+            "**Taiwan Strait**: frequent Chinese military drills around Taiwan.",
+            "**South China Sea**: disputes between China and the Philippines over Second Thomas Shoal and Scarborough Shoal.",
+            "**Palk Bay**: fishermen from Tamil Nadu are often arrested by Sri Lanka; the Katchatheevu islet, ceded to Sri Lanka in 1974, is a recurring issue."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Pair the crisis with the strait",
+          "text": "**Houthis = Bab-el-Mandeb / Red Sea**. **Iran tensions = Hormuz**. **Grain deal = Bosphorus**. **Crimean Bridge = Kerch**. **Katchatheevu = Palk Strait**."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Gulf of Mexico renamed by the USA",
+          "text": "In early 2025 the United States began officially calling the **Gulf of Mexico** the **Gulf of America** in its own usage. Mexico and most other countries still use the old name."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Hormuz joins the Persian Gulf and Gulf of Oman; Iran lies north, Oman's Musandam south.",
+    "Malacca joins the Andaman Sea and South China Sea, between Malaysia and Sumatra (Indonesia).",
+    "Bab-el-Mandeb ('Gate of Tears') joins the Red Sea and Gulf of Aden, between Yemen and Djibouti.",
+    "Bosphorus joins the Black Sea and Sea of Marmara; Dardanelles joins Marmara and the Aegean (both Turkey).",
+    "Gibraltar joins the Atlantic and Mediterranean, between Spain and Morocco.",
+    "Palk Strait lies between Tamil Nadu and Sri Lanka; Dover between England and France.",
+    "Bering Strait separates Russia and Alaska (USA); Taiwan Strait separates China and Taiwan.",
+    "Ten Degree Channel separates Andaman from Nicobar; Duncan Passage separates South and Little Andaman.",
+    "Nine Degree Channel separates Minicoy from Lakshadweep; Eight Degree separates Minicoy from Maldives.",
+    "Six Degree Channel lies between Great Nicobar (Indira Point) and Sumatra.",
+    "Suez Canal (Egypt, 1869) joins the Mediterranean and Red Sea; it has no locks.",
+    "Panama Canal (1914) joins the Atlantic and Pacific; handed to Panama on 31 December 1999.",
+    "Kiel Canal (Germany) joins the North Sea and Baltic Sea.",
+    "Gulf of Khambhat receives the Narmada, Tapi, Mahi and Sabarmati; Gulf of Kachchh lies to its north.",
+    "INSTC links Mumbai to Russia via Iran; IMEC was announced at the 2023 New Delhi G20.",
+    "Houthi attacks (from late 2023) disrupted the Red Sea route; Hormuz shipping was hit in 2026.",
+    "Indian Navy's Operation Urja Suraksha (March 2026) escorted India-bound energy ships near Hormuz."
+  ],
+  "mindmap": {
+    "center": "Straits and Sea Routes",
+    "branches": [
+      { "label": "Oil chokepoints", "children": ["Hormuz: Iran-Oman", "Bab-el-Mandeb: Yemen-Djibouti", "Malacca: Malaysia-Indonesia"] },
+      { "label": "Europe gates", "children": ["Gibraltar: Spain-Morocco", "Bosphorus: Turkey", "Dover: UK-France", "Kerch: Black Sea-Azov"] },
+      { "label": "Asia-Pacific", "children": ["Taiwan Strait", "Korea Strait", "Sunda, Lombok", "Bering: Russia-USA"] },
+      { "label": "India's channels", "children": ["Ten Degree: A and N", "Duncan Passage", "Nine and Eight Degree", "Palk Strait"] },
+      { "label": "Canals", "children": ["Suez 1869, no locks", "Panama 1914, locks", "Kiel: North Sea-Baltic"] },
+      { "label": "Corridors", "children": ["INSTC via Iran", "Chabahar port", "IMEC 2023", "Chennai-Vladivostok"] },
+      { "label": "In the news", "children": ["Hormuz crisis 2026", "Houthis in Red Sea", "Black Sea grain deal", "Katchatheevu"] }
+    ]
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "id": "awards",
+  "sections": [
+    {
+      "id": "awards-nobel",
+      "title": "The Nobel Prize: origin and Indian laureates",
+      "icon": "🥇",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Nobel Prizes** were set up by the will of Swedish chemist **Alfred Nobel** (inventor of dynamite), signed in **1895**. The first prizes were given in **1901** in five fields: **Physics, Chemistry, Physiology or Medicine, Literature and Peace**. A sixth prize, the **Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel**, was created by Sweden’s central bank in **1968** and first given in **1969** (to Ragnar Frisch and Jan Tinbergen). The prizes are presented on **10 December**, Nobel’s death anniversary. The **Peace Prize** is given in **Oslo, Norway** by the Norwegian Nobel Committee; all others are given in **Stockholm, Sweden**. In 2026 each full prize carried **SEK 12 million**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Who chooses each prize",
+          "rows": [
+            ["Physics, Chemistry, Economic Sciences", "Royal Swedish Academy of Sciences"],
+            ["Physiology or Medicine", "Nobel Assembly at the Karolinska Institutet"],
+            ["Literature", "Swedish Academy"],
+            ["Peace", "Norwegian Nobel Committee (appointed by Norway’s Parliament)"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Indian and India-born laureates",
+          "headers": ["Year", "Laureate", "Field and note"],
+          "rows": [
+            ["1913", "Rabindranath Tagore", "Literature, for Gitanjali; first Asian laureate"],
+            ["1930", "C. V. Raman", "Physics, for the Raman Effect; first Asian science laureate"],
+            ["1968", "Har Gobind Khorana", "Medicine (India-born, US citizen); genetic code"],
+            ["1979", "Mother Teresa", "Peace (Albanian-born Indian citizen)"],
+            ["1983", "Subrahmanyan Chandrasekhar", "Physics (India-born, US citizen); Chandrasekhar limit"],
+            ["1998", "Amartya Sen", "Economic Sciences; welfare economics"],
+            ["2009", "Venkatraman Ramakrishnan", "Chemistry (India-born); structure of the ribosome"],
+            ["2014", "Kailash Satyarthi", "Peace, shared with Malala Yousafzai; child rights"],
+            ["2019", "Abhijit Banerjee", "Economic Sciences, with Esther Duflo and Michael Kremer; fighting poverty"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Economics is not an original Nobel",
+          "text": "Economics was **not** in Alfred Nobel’s will. It was set up in **1968** by the **Sveriges Riksbank** and first given in **1969**. If a question asks for the year the Nobel Prizes began, the answer is **1901**, not 1895 (the will) or 1969."
+        }
+      ]
+    },
+    {
+      "id": "awards-nobel-recent",
+      "title": "Nobel Prizes 2025 and 2026",
+      "icon": "🔬",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Nobel laureates (verified, as of December 2026)",
+          "headers": ["Field", "2025", "2026"],
+          "rows": [
+            ["Physics", "John Clarke, Michel H. Devoret, John M. Martinis – quantum tunnelling and energy quantisation in an electric circuit", "Francis Halzen – IceCube Neutrino Observatory and discovery of high-energy neutrinos from space"],
+            ["Chemistry", "Susumu Kitagawa, Richard Robson, Omar M. Yaghi – metal–organic frameworks (MOFs)", "Henri B. Kagan, Kenso Soai – non-linear effects and autocatalysis in asymmetric synthesis"],
+            ["Physiology or Medicine", "Mary E. Brunkow, Fred Ramsdell, Shimon Sakaguchi – peripheral immune tolerance (regulatory T cells)", "Karl Deisseroth, Peter Hegemann, Georg Nagel – light-gated ion channels and optogenetics"],
+            ["Literature", "László Krasznahorkai (Hungary)", "Anne Carson (Canada)"],
+            ["Peace", "María Corina Machado (Venezuela) – for democratic rights in Venezuela", "Navanethem ‘Navi’ Pillay (South Africa) – former UN High Commissioner for Human Rights"],
+            ["Economic Sciences", "Joel Mokyr; Philippe Aghion and Peter Howitt – innovation-driven economic growth", "Robert E. Hall, Michael Woodford – microeconomic foundations of macroeconomic stabilisation"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Nobel 2026 in one sentence",
+          "phrase": "Halzen’s Ice saw neutrinos, Kagan and Soai Mirrored molecules, Deisseroth Lit up neurons, Carson Wrote, Pillay Defended, Hall and Woodford Stabilised.",
+          "letters": [
+            ["Ice", "Physics: Francis Halzen, IceCube at the South Pole"],
+            ["Mirrored", "Chemistry: Kagan and Soai, mirror-image (chiral) molecules"],
+            ["Lit up", "Medicine: Deisseroth, Hegemann, Nagel, optogenetics"],
+            ["Wrote", "Literature: Anne Carson"],
+            ["Defended", "Peace: Navi Pillay, human rights"],
+            ["Stabilised", "Economics: Robert Hall and Michael Woodford"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Economics link for bankers",
+          "text": "The **2026** economics prize went to **Robert E. Hall and Michael Woodford** for work that helps **central banks and governments stabilise economies**. Woodford is known for the theory behind **inflation targeting** and forward guidance, the same framework the RBI follows. The **2025** prize honoured **innovation-led growth** (Mokyr, Aghion, Howitt)."
+        }
+      ]
+    },
+    {
+      "id": "awards-civilian",
+      "title": "Bharat Ratna and Padma awards",
+      "icon": "🇮🇳",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Bharat Ratna** is India’s **highest civilian award**. It was instituted on **2 January 1954** together with the Padma awards. Normally **at most three** Bharat Ratnas are given in a year. The President confers it on the recommendation of the Prime Minister; there is no formal nomination. The award is a peepal-leaf shaped medal and carries **no cash**. The **Padma awards**, in descending order **Padma Vibhushan, Padma Bhushan and Padma Shri**, are announced every year on the **eve of Republic Day** and presented by the President at Rashtrapati Bhavan."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Bharat Ratna firsts and latest",
+          "rows": [
+            ["First recipients (1954)", "C. Rajagopalachari, Dr S. Radhakrishnan and Dr C. V. Raman"],
+            ["First posthumous", "Lal Bahadur Shastri (1966)"],
+            ["First woman", "Indira Gandhi (1971)"],
+            ["First non-Indian", "Khan Abdul Ghaffar Khan (1987); Nelson Mandela followed in 1990"],
+            ["First sportsperson and youngest", "Sachin Tendulkar (2014)"],
+            ["Latest batch (2024)", "Karpoori Thakur, L. K. Advani, P. V. Narasimha Rao, Chaudhary Charan Singh and M. S. Swaminathan – five in one year, an exception to the usual limit of three"],
+            ["Total so far", "53 recipients; no new Bharat Ratna had been announced after 2024 as of December 2026"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Padma awards 2026 (announced 25 January 2026)",
+          "rows": [
+            ["Total", "131 awards: 5 Padma Vibhushan, 13 Padma Bhushan, 113 Padma Shri"],
+            ["Padma Vibhushan", "Dharmendra (posthumous), V. S. Achuthanandan (posthumous), Justice K. T. Thomas, violinist N. Rajam, P. Narayanan"],
+            ["Other well-known honourees", "Rohit Sharma, Harmanpreet Kaur, Mammootty, Alka Yagnik, Vijay Amritraj"],
+            ["Other numbers", "19 women, 16 posthumous awards, 6 foreigners/NRIs/PIOs/OCIs"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "awards-gallantry",
+      "title": "Gallantry awards",
+      "icon": "🎖️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Wartime and peacetime gallantry awards",
+          "headers": ["Rank", "Wartime (in the face of the enemy)", "Peacetime (away from the battlefield)"],
+          "rows": [
+            ["Highest", "Param Vir Chakra (PVC)", "Ashoka Chakra"],
+            ["Second", "Maha Vir Chakra (MVC)", "Kirti Chakra"],
+            ["Third", "Vir Chakra (VrC)", "Shaurya Chakra"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            ["PVC, MVC, Vir Chakra instituted", "26 January 1950, with effect from 15 August 1947"],
+            ["Ashoka, Kirti, Shaurya Chakra instituted", "4 January 1952 as Ashoka Chakra Class I, II and III; renamed in 1967"],
+            ["First PVC", "Major Somnath Sharma, posthumously, for the defence of Srinagar airfield (Badgam) in 1947"],
+            ["PVC designer", "Savitri Khanolkar; the medal shows four replicas of Indra’s Vajra"],
+            ["PVC recipients", "21 so far, most of them posthumous"],
+            ["Announced", "Usually on the eve of Republic Day and Independence Day"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Order of gallantry awards",
+          "phrase": "War: Param, Maha, Vir (PMV). Peace: Ashoka, Kirti, Shaurya (AKS).",
+          "letters": [
+            ["P", "Param Vir Chakra – highest wartime"],
+            ["M", "Maha Vir Chakra – second wartime"],
+            ["V", "Vir Chakra – third wartime"],
+            ["A", "Ashoka Chakra – highest peacetime"],
+            ["K", "Kirti Chakra – second peacetime"],
+            ["S", "Shaurya Chakra – third peacetime"]
+          ],
+          "note": "Think ‘PMV goes to war, AKS keeps the peace’."
+        }
+      ]
+    },
+    {
+      "id": "awards-film",
+      "title": "National Film Awards and Dadasaheb Phalke Award",
+      "icon": "🎬",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **National Film Awards** began in **1954** and are run by the **Ministry of Information and Broadcasting** (through the NFDC/Directorate of Film Festivals). The **Dadasaheb Phalke Award**, India’s highest award in cinema, was instituted in **1969** to honour **Dhundiraj Govind Phalke**, maker of India’s first full-length feature film **Raja Harishchandra (1913)**. Its first recipient was **Devika Rani**. The award year usually lags behind the year of presentation."
+        },
+        {
+          "type": "table",
+          "title": "Latest National Film Awards",
+          "headers": ["Item", "71st awards (films of 2023)", "72nd awards (films of 2024)"],
+          "rows": [
+            ["Announced / presented", "August 2025 / September 2025", "18 July 2026 / 22 September 2026 at Ekta Nagar, Gujarat"],
+            ["Best Feature Film", "12th Fail", "Article 370"],
+            ["Best Actor", "Shah Rukh Khan (Jawan) and Vikrant Massey (12th Fail)", "Mammootty (Bramayugam) and Kartik Aaryan (Chandu Champion)"],
+            ["Best Actress", "Rani Mukerji (Mrs Chatterjee vs Norway)", "Yami Gautam (Article 370)"],
+            ["Dadasaheb Phalke Award", "Mohanlal (for 2023)", "Anant Nag (for 2024), second Kannada actor after Dr Rajkumar (1995)"]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Recent Dadasaheb Phalke awardees (award year)",
+          "items": [
+            ["2019", "Rajinikanth"],
+            ["2020", "Asha Parekh"],
+            ["2021", "Waheeda Rehman"],
+            ["2022", "Mithun Chakraborty"],
+            ["2023", "Mohanlal"],
+            ["2024", "Anant Nag (announced September 2026)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "awards-literary",
+      "title": "Jnanpith, Sahitya Akademi and Booker",
+      "icon": "📚",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Literary awards at a glance",
+          "rows": [
+            ["Jnanpith Award", "Given by the Bharatiya Jnanpith trust (set up 1944); instituted 1961; first given in 1965 to G. Sankara Kurup (Malayalam) for Odakkuzhal. Open to the 22 Eighth Schedule languages and English."],
+            ["First woman Jnanpith", "Ashapurna Devi (Bengali), 1976"],
+            ["58th Jnanpith (2023)", "Gulzar (Urdu) and Jagadguru Rambhadracharya (Sanskrit)"],
+            ["59th Jnanpith (2024)", "Vinod Kumar Shukla (Hindi), first from Chhattisgarh"],
+            ["60th Jnanpith (2025)", "R. Vairamuthu (Tamil), announced 14 March 2026; third Tamil winner after Akilan and Jayakanthan"],
+            ["Sahitya Akademi Award", "National Academy of Letters set up on 12 March 1954; awards in 24 languages (22 scheduled languages plus English and Rajasthani)"],
+            ["Booker Prize", "Started 1969; £50,000 for the best English-language novel published in the UK or Ireland"],
+            ["International Booker Prize", "Annual since 2016 for a book translated into English; £50,000 shared equally by author and translator"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Booker and International Booker, latest",
+          "headers": ["Year", "Booker Prize", "International Booker Prize"],
+          "rows": [
+            ["2022", "Shehan Karunatilaka – The Seven Moons of Maali Almeida", "Geetanjali Shree – Tomb of Sand (tr. Daisy Rockwell), first Hindi winner"],
+            ["2024", "Samantha Harvey – Orbital", "Jenny Erpenbeck – Kairos"],
+            ["2025", "David Szalay – Flesh", "Banu Mushtaq – Heart Lamp (tr. Deepa Bhasthi), first Kannada winner"],
+            ["2026", "M. John Harrison – The End of Everything", "Yáng Shuāng-zǐ – Taiwan Travelogue (tr. Lin King)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Award year versus announcement year",
+          "text": "The **60th Jnanpith** is the award **for 2025** but was **announced in March 2026**. The **Dadasaheb Phalke Award for 2024** (Anant Nag) was announced in **September 2026**. Always check which year the question is talking about."
+        }
+      ]
+    },
+    {
+      "id": "awards-international",
+      "title": "Magsaysay, Pulitzer and the Oscars",
+      "icon": "🌏",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Ramon Magsaysay Award (Asia’s Nobel)",
+          "rows": [
+            ["Started", "1957, named after the third President of the Philippines; given in Manila"],
+            ["First Indian", "Vinoba Bhave (1958)"],
+            ["2025", "Educate Girls (founded by Safeena Husain), the first Indian organisation to win"],
+            ["2026", "Tommy Koh (Singapore), Runa Khan (Bangladesh) and Bo Kyi (Myanmar), announced 31 August 2026"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Pulitzer Prize",
+          "rows": [
+            ["Started", "1917, run by Columbia University, New York; for journalism, books, drama and music"],
+            ["Indian-origin winners", "Gobind Behari Lal (1937, first), Jhumpa Lahiri (2000, Interpreter of Maladies), Siddhartha Mukherjee (2011, The Emperor of All Maladies), Vijay Seshadri (2014, poetry)"],
+            ["Photography 2022", "Reuters team including Danish Siddiqui (posthumous), Adnan Abidi, Sanna Irshad Mattoo and Amit Dave"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Oscars (Academy Awards) with an Indian link",
+          "headers": ["Year", "Winner", "Category"],
+          "rows": [
+            ["1983", "Bhanu Athaiya (Gandhi)", "Costume Design – first Indian Oscar winner"],
+            ["1992", "Satyajit Ray", "Honorary Award for lifetime achievement"],
+            ["2009", "A. R. Rahman (two awards), Gulzar, Resul Pookutty – Slumdog Millionaire", "Original Score, Original Song (Jai Ho), Sound Mixing"],
+            ["2023", "Naatu Naatu (RRR) – M. M. Keeravani and Chandrabose", "Original Song – first song from an Indian film"],
+            ["2023", "The Elephant Whisperers – Kartiki Gonsalves, Guneet Monga", "Documentary Short – first Indian production to win"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Latest Oscars (98th, March 2026)",
+          "text": "**Best Picture:** One Battle After Another (director **Paul Thomas Anderson**, who also won Best Director). **Best Actress:** Jessie Buckley (Hamnet). **Best Actor:** Michael B. Jordan (Sinners). **Best Animated Feature and Best Song (‘Golden’):** KPop Demon Hunters. The 97th Oscars (2025) Best Picture was **Anora**."
+        }
+      ]
+    },
+    {
+      "id": "awards-sports",
+      "title": "National Sports Awards",
+      "icon": "🏅",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "The awards",
+          "rows": [
+            ["Major Dhyan Chand Khel Ratna", "Highest sporting honour; started 1991–92 (first winner Viswanathan Anand); renamed from Rajiv Gandhi Khel Ratna in August 2021; ₹25 lakh"],
+            ["Arjuna Award", "Started 1961, for consistent performance by sportspersons"],
+            ["Dronacharya Award", "Started 1985, for coaches"],
+            ["Dhyan Chand Award (lifetime)", "Started 2002, for lifetime contribution to sport"],
+            ["Maulana Abul Kalam Azad (MAKA) Trophy", "Given to the best university in inter-university sport"],
+            ["Rashtriya Khel Protsahan Puraskar", "For bodies that promote sport"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Latest recipients",
+          "rows": [
+            ["Khel Ratna 2024 (presented 17 January 2025)", "Manu Bhaker (shooting), D. Gukesh (chess), Harmanpreet Singh (hockey), Praveen Kumar (para-athletics)"],
+            ["National Sports Awards 2025", "No Khel Ratna was given; 17 Arjuna Awards, including Tejaswin Shankar (decathlon), Divya Deshmukh and Vidit Gujrathi (chess)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Coach versus player",
+          "text": "**Dronacharya** is for **coaches** (named after the guru of the Pandavas). **Arjuna** is for **players** (the ideal pupil). **Khel Ratna** is the highest honour for a player."
+        }
+      ]
+    },
+    {
+      "id": "awards-tricks",
+      "title": "Memory tricks and traps",
+      "icon": "🧠",
+      "blocks": [
+        {
+          "type": "mnemonic",
+          "title": "First three Bharat Ratnas (1954)",
+          "phrase": "R-R-R: Rajaji, Radhakrishnan, Raman.",
+          "letters": [
+            ["R", "C. Rajagopalachari (Rajaji), last Governor-General"],
+            ["R", "Dr S. Radhakrishnan, then Vice-President"],
+            ["R", "Dr C. V. Raman, Nobel physicist"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "pyramid",
+          "title": "India’s civilian honours, top to bottom",
+          "items": [
+            ["Bharat Ratna", "Highest; at most three a year"],
+            ["Padma Vibhushan", "Exceptional and distinguished service"],
+            ["Padma Bhushan", "Distinguished service of high order"],
+            ["Padma Shri", "Distinguished service"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Classic traps",
+          "items": [
+            "The **Peace** Nobel is given in **Oslo**; every other Nobel is given in **Stockholm**.",
+            "Har Gobind Khorana, S. Chandrasekhar and V. Ramakrishnan were **India-born** but not Indian citizens when they won.",
+            "**Khel Ratna** was renamed after **Major Dhyan Chand** in 2021; the separate **Dhyan Chand Award** is for lifetime achievement.",
+            "Bharat Ratna carries **no cash prize** and the recipient may not use it as a title before the name.",
+            "The **Dadasaheb Phalke Award** is given at the National Film Awards ceremony; the privately run ‘Dadasaheb Phalke International Film Festival’ awards are a different thing."
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Nobel Prizes began in 1901; the economics prize was set up by Sweden’s Riksbank in 1968 and first given in 1969.",
+    "Peace Nobel is presented in Oslo; the rest in Stockholm, on 10 December.",
+    "Nobel 2026: Physics Halzen; Chemistry Kagan and Soai; Medicine Deisseroth, Hegemann, Nagel; Literature Anne Carson.",
+    "Nobel Peace 2026: Navi Pillay; Economics 2026: Robert E. Hall and Michael Woodford.",
+    "Nobel 2025: Peace María Corina Machado; Literature László Krasznahorkai; Economics Mokyr, Aghion, Howitt.",
+    "Bharat Ratna instituted 1954; first: Rajagopalachari, Radhakrishnan, C. V. Raman; latest batch 2024 (five recipients).",
+    "Padma awards 2026: 131 in all, with 5 Padma Vibhushan including Dharmendra and V. S. Achuthanandan (posthumous).",
+    "Wartime: Param Vir, Maha Vir, Vir Chakra. Peacetime: Ashoka, Kirti, Shaurya Chakra.",
+    "First Param Vir Chakra: Major Somnath Sharma (1947, posthumous).",
+    "Dadasaheb Phalke Award started 1969 (first: Devika Rani); latest: Anant Nag for 2024, Mohanlal for 2023.",
+    "72nd National Film Awards: Best Film Article 370; Best Actors Mammootty and Kartik Aaryan; Best Actress Yami Gautam.",
+    "60th Jnanpith (2025): R. Vairamuthu (Tamil); 59th: Vinod Kumar Shukla (Hindi); first Jnanpith 1965: G. Sankara Kurup.",
+    "Booker 2026: M. John Harrison; International Booker 2026: Taiwan Travelogue; International Booker 2025: Heart Lamp.",
+    "Magsaysay 2025: Educate Girls (first Indian organisation); first Indian winner: Vinoba Bhave (1958).",
+    "Oscars 2023: Naatu Naatu (RRR) and The Elephant Whisperers; first Indian Oscar: Bhanu Athaiya (1983).",
+    "Khel Ratna 2024: Manu Bhaker, D. Gukesh, Harmanpreet Singh, Praveen Kumar; no Khel Ratna was given for 2025."
+  ],
+  "mindmap": {
+    "center": "Awards & Honours",
+    "branches": [
+      { "label": "Nobel", "children": ["Began 1901", "Economics 1968/1969", "Peace in Oslo", "2026 Peace: Navi Pillay", "2026 Econ: Hall, Woodford"] },
+      { "label": "Civilian", "children": ["Bharat Ratna 1954", "First: Rajaji, Radhakrishnan, Raman", "2024 batch of five", "Padma 2026: 131 awards"] },
+      { "label": "Gallantry", "children": ["War: PVC, MVC, Vir Chakra", "Peace: Ashoka, Kirti, Shaurya", "First PVC: Somnath Sharma"] },
+      { "label": "Film", "children": ["Phalke 1969: Devika Rani", "Phalke 2024: Anant Nag", "72nd Best Film: Article 370", "Oscars 2023: Naatu Naatu"] },
+      { "label": "Literary", "children": ["60th Jnanpith: Vairamuthu", "Booker 2026: Harrison", "Intl Booker 2025: Heart Lamp", "Sahitya Akademi 1954"] },
+      { "label": "International", "children": ["Magsaysay 1957", "Educate Girls 2025", "Pulitzer 1917", "Oscars 2026: One Battle After"] },
+      { "label": "Sports", "children": ["Khel Ratna 1991–92", "Arjuna 1961", "Dronacharya 1985: coaches", "No Khel Ratna for 2025"] }
+    ]
+  }
+}

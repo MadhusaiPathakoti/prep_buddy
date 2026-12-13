@@ -1,0 +1,489 @@
+{
+  "id": "constitution-basics",
+  "sections": [
+    {
+      "id": "cb-making",
+      "title": "Making of the Constitution",
+      "icon": "🖋️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Constituent Assembly** was set up under the **Cabinet Mission Plan (1946)**. Its members were elected indirectly by the provincial assemblies. It had **389 seats** on paper; after Partition its strength fell to **299**. The Assembly first met on **9 December 1946** with **Dr Sachchidananda Sinha** as temporary chairman. **Dr Rajendra Prasad** was elected its permanent **President on 11 December 1946**, with **H. C. Mukherjee** as Vice-President. **B. N. Rau** served as the constitutional adviser. **Jawaharlal Nehru** moved the **Objectives Resolution on 13 December 1946**; it was adopted on **22 January 1947** and later became the basis of the Preamble."
+        },
+        {
+          "type": "timeline",
+          "title": "Key dates",
+          "items": [
+            ["9 Dec 1946", "First sitting of the Constituent Assembly (Sachchidananda Sinha, temporary chairman)"],
+            ["11 Dec 1946", "Rajendra Prasad elected permanent President of the Assembly"],
+            ["13 Dec 1946", "Nehru moves the Objectives Resolution"],
+            ["22 Jan 1947", "Objectives Resolution adopted"],
+            ["22 Jul 1947", "National Flag adopted"],
+            ["29 Aug 1947", "Drafting Committee set up under Dr B. R. Ambedkar"],
+            ["26 Nov 1949", "Constitution adopted (now observed as Constitution Day / Samvidhan Divas)"],
+            ["24 Jan 1950", "Last session: National Anthem and National Song adopted; Rajendra Prasad elected first President of India"],
+            ["26 Jan 1950", "Constitution comes into force (Republic Day)"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Drafting Committee and numbers",
+          "rows": [
+            ["Chairman of the Drafting Committee", "**Dr B. R. Ambedkar** (called the chief architect of the Constitution)"],
+            ["Members of the Drafting Committee", "7 in all: Ambedkar, N. Gopalaswamy Ayyangar, Alladi Krishnaswamy Ayyar, K. M. Munshi, Syed Mohammad Saadullah, N. Madhava Rau (replaced B. L. Mitter) and T. T. Krishnamachari (replaced D. P. Khaitan)"],
+            ["Time taken", "**2 years, 11 months and 18 days**"],
+            ["Original Constitution", "**395 Articles, 22 Parts, 8 Schedules**"],
+            ["Symbol (seal) of the Assembly", "Elephant"],
+            ["Hand-written by", "Prem Behari Narain Raizada (English calligraphy)"],
+            ["Some provisions in force from", "26 November 1949 (citizenship, elections, provisional Parliament)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Remember the order of big dates",
+          "phrase": "9-11-13: Meet, Elect, Resolve; 29 Aug: Draft; 26 Nov: Adopt; 26 Jan: Enforce.",
+          "letters": [
+            ["9 Dec 46", "Meet: first sitting"],
+            ["11 Dec 46", "Elect: Rajendra Prasad as President of the Assembly"],
+            ["13 Dec 46", "Resolve: Objectives Resolution moved"],
+            ["29 Aug 47", "Draft: Drafting Committee formed"],
+            ["26 Nov 49", "Adopt: Constitution adopted"],
+            ["26 Jan 50", "Enforce: Constitution in force"]
+          ],
+          "note": "26 January was chosen because the Congress had declared Purna Swaraj on 26 January 1930."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Adopted versus enforced",
+          "text": "The Constitution was **adopted on 26 November 1949** but came into **force on 26 January 1950**. Constitution Day (26 November) has been observed since **2015**. Do not mix up the temporary chairman (**Sachchidananda Sinha**) with the permanent President (**Rajendra Prasad**)."
+        }
+      ]
+    },
+    {
+      "id": "cb-preamble",
+      "title": "The Preamble",
+      "icon": "📃",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Preamble** is based on Nehru's **Objectives Resolution**. It declares India a **Sovereign, Socialist, Secular, Democratic Republic** and promises its citizens **Justice** (social, economic and political), **Liberty** (of thought, expression, belief, faith and worship), **Equality** (of status and opportunity) and **Fraternity** (assuring the dignity of the individual and the unity and integrity of the Nation). The words **Socialist**, **Secular** and **Integrity** were added by the **42nd Amendment (1976)**, the only time the Preamble has been amended. The Preamble names **'We, the People of India'** as the source of authority and records the date of adoption, **26 November 1949**."
+        },
+        {
+          "type": "table",
+          "title": "Is the Preamble part of the Constitution?",
+          "headers": ["Case", "Year", "What the Supreme Court said"],
+          "rows": [
+            ["Berubari Union case", "1960", "Preamble is **not** a part of the Constitution"],
+            ["Kesavananda Bharati case", "1973", "Preamble **is** a part of the Constitution and can be amended, but not its basic structure"],
+            ["LIC of India case", "1995", "Reaffirmed that the Preamble is an integral part of the Constitution"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Order of the five adjectives",
+          "phrase": "Sonu Sings Sweet Desi Raag",
+          "letters": [
+            ["S", "Sovereign"],
+            ["S", "Socialist (added 1976)"],
+            ["S", "Secular (added 1976)"],
+            ["D", "Democratic"],
+            ["R", "Republic"]
+          ],
+          "note": "The ideal of social, economic and political justice was borrowed from the Russian Revolution; liberty, equality and fraternity from the French Revolution."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "The Preamble is **not enforceable in a court of law** (non-justiciable), but it helps interpret the Constitution. **N. A. Palkhivala** called it the 'identity card of the Constitution'."
+        }
+      ]
+    },
+    {
+      "id": "cb-parts",
+      "title": "The 25 Parts",
+      "icon": "🗂️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The Constitution today has **25 Parts**, though they are still numbered only up to **Part XXII**. The extra parts are **IVA** (Fundamental Duties), **IXA** (Municipalities), **IXB** (Co-operative Societies) and **XIVA** (Tribunals). **Part VII** (states in Part B of the First Schedule) was **repealed** by the **7th Amendment (1956)**. The number of Articles has grown to roughly 470 because new Articles get letter suffixes (for example 21A, 243ZH, 279A) instead of new numbers."
+        },
+        {
+          "type": "table",
+          "title": "Parts and the Articles they cover",
+          "headers": ["Part", "Subject", "Articles"],
+          "rows": [
+            ["I", "The Union and its territory", "1–4"],
+            ["II", "Citizenship", "5–11"],
+            ["III", "Fundamental Rights", "12–35"],
+            ["IV", "Directive Principles of State Policy", "36–51"],
+            ["IVA", "Fundamental Duties", "51A"],
+            ["V", "The Union (President, Parliament, Supreme Court, CAG)", "52–151"],
+            ["VI", "The States", "152–237"],
+            ["VIII", "Union Territories", "239–242"],
+            ["IX", "Panchayats", "243–243O"],
+            ["IXA", "Municipalities", "243P–243ZG"],
+            ["IXB", "Co-operative Societies", "243ZH–243ZT"],
+            ["X", "Scheduled and Tribal Areas", "244–244A"],
+            ["XI", "Relations between the Union and the States", "245–263"],
+            ["XII", "Finance, Property, Contracts and Suits", "264–300A"],
+            ["XIII", "Trade, Commerce and Intercourse within India", "301–307"],
+            ["XIV", "Services under the Union and the States", "308–323"],
+            ["XIVA", "Tribunals", "323A–323B"],
+            ["XV", "Elections", "324–329A"],
+            ["XVI", "Special provisions for certain classes", "330–342A"],
+            ["XVII", "Official Language", "343–351"],
+            ["XVIII", "Emergency Provisions", "352–360"],
+            ["XIX", "Miscellaneous", "361–367"],
+            ["XX", "Amendment of the Constitution", "368"],
+            ["XXI", "Temporary, Transitional and Special Provisions", "369–392"],
+            ["XXII", "Short title, commencement, Hindi text, repeals", "393–395"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Anchor Articles",
+          "text": "Fix four anchors and the rest falls into place: **Part III starts at 12**, **Part V starts at 52** (the President), **Part VI starts at 152**, and **Part XVIII (Emergency) is 352–360**. Note the pattern: 52 for the Union and 152 for the States."
+        }
+      ]
+    },
+    {
+      "id": "cb-schedules",
+      "title": "The 12 Schedules",
+      "icon": "📑",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "What each Schedule contains",
+          "headers": ["Schedule", "Contents", "Added by"],
+          "rows": [
+            ["First", "Names of States and Union Territories and their territories", "Original"],
+            ["Second", "Salaries and allowances of the President, Governors, Speaker, Chairman, judges, CAG and others", "Original"],
+            ["Third", "Forms of oaths and affirmations", "Original"],
+            ["Fourth", "**Allocation of Rajya Sabha seats** to States and UTs", "Original"],
+            ["Fifth", "Administration and control of **Scheduled Areas** and Scheduled Tribes", "Original"],
+            ["Sixth", "Tribal areas of **Assam, Meghalaya, Tripura and Mizoram**", "Original"],
+            ["Seventh", "**Union, State and Concurrent Lists** (division of powers)", "Original"],
+            ["Eighth", "**22 recognised languages** (originally 14)", "Original"],
+            ["Ninth", "Land-reform and other laws shielded from judicial review", "1st Amendment, 1951"],
+            ["Tenth", "**Anti-defection** law", "52nd Amendment, 1985"],
+            ["Eleventh", "**Panchayats: 29 subjects**", "73rd Amendment, 1992"],
+            ["Twelfth", "**Municipalities: 18 subjects**", "74th Amendment, 1992"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "All 12 schedules in order",
+          "phrase": "TEARS OF OLD PM",
+          "letters": [
+            ["T", "Territories (1st)"],
+            ["E", "Emoluments (2nd)"],
+            ["A", "Affirmations / oaths (3rd)"],
+            ["R", "Rajya Sabha seats (4th)"],
+            ["S", "Scheduled Areas (5th)"],
+            ["O", "Other tribal areas: Assam, Meghalaya, Tripura, Mizoram (6th)"],
+            ["F", "Federal lists: Union, State, Concurrent (7th)"],
+            ["O", "Official languages (8th)"],
+            ["L", "Land reforms (9th)"],
+            ["D", "Defection (10th)"],
+            ["P", "Panchayats (11th)"],
+            ["M", "Municipalities (12th)"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Languages added to the Eighth Schedule",
+          "rows": [
+            ["21st Amendment, 1967", "Sindhi"],
+            ["71st Amendment, 1992", "Konkani, Manipuri, Nepali"],
+            ["92nd Amendment, 2003", "Bodo, Dogri, Maithili, Santhali"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Seventh Schedule",
+          "text": "Originally the Union List had **97** entries, the State List **66** and the Concurrent List **47**. The **42nd Amendment (1976)** moved five subjects from the State List to the Concurrent List: **education, forests, weights and measures, protection of wild animals and birds, and administration of justice**. **Residuary powers** rest with **Parliament** (Article 248), an idea taken from Canada."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "The Ninth Schedule is **not a total shield**: in **I. R. Coelho (2007)** the Supreme Court held that laws placed in it after **24 April 1973** (the Kesavananda Bharati judgment date) can be reviewed if they violate the basic structure."
+        }
+      ]
+    },
+    {
+      "id": "cb-borrowed",
+      "title": "Borrowed Features",
+      "icon": "🌍",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The Constitution is often called a **'bag of borrowings'**. Its largest single source is the **Government of India Act, 1935**, which gave the federal scheme, the office of Governor, the judiciary, Public Service Commissions, emergency provisions and many administrative details. The political part (parliamentary system) came from Britain, while the Fundamental Rights came from the USA."
+        },
+        {
+          "type": "table",
+          "title": "Country and what India took from it",
+          "headers": ["Source", "Features borrowed"],
+          "rows": [
+            ["United Kingdom", "Parliamentary government, rule of law, single citizenship, cabinet system, law-making procedure, prerogative writs, bicameralism"],
+            ["United States", "Fundamental Rights, independent judiciary, judicial review, impeachment of the President, removal of judges, office of Vice-President"],
+            ["Ireland", "Directive Principles, nomination of Rajya Sabha members, method of electing the President"],
+            ["Canada", "Federation with a strong Centre, residuary powers with the Centre, Centre appoints Governors, advisory jurisdiction of the Supreme Court"],
+            ["Australia", "Concurrent List, freedom of trade and commerce, joint sitting of the two Houses"],
+            ["Weimar Germany", "Suspension of Fundamental Rights during an emergency"],
+            ["USSR (Russia)", "Fundamental Duties, ideal of social, economic and political justice"],
+            ["France", "Republic, ideals of liberty, equality and fraternity"],
+            ["South Africa", "Procedure for amending the Constitution, election of Rajya Sabha members"],
+            ["Japan", "'Procedure established by law' (Article 21)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Who gave what",
+          "phrase": "Irish DIRect, US Rights, Russian Duties, Aussie Concurrent, German Suspension",
+          "letters": [
+            ["Ireland", "DPSP"],
+            ["USA", "Fundamental Rights and judicial review"],
+            ["USSR", "Fundamental Duties"],
+            ["Australia", "Concurrent List and joint sitting"],
+            ["Germany", "Suspension of FRs in emergency"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "**Joint sitting** comes from **Australia**, not the UK. **Amendment procedure** comes from **South Africa**, not the USA. The idea of **'procedure established by law'** is Japanese; the US idea is 'due process of law'."
+        }
+      ]
+    },
+    {
+      "id": "cb-rights",
+      "title": "Rights, Directives and Duties",
+      "icon": "🛡️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Six Fundamental Rights (Part III)",
+          "headers": ["Right", "Articles", "Highlights"],
+          "rows": [
+            ["Right to Equality", "14–18", "Equality before law (14); abolition of untouchability (17); abolition of titles (18)"],
+            ["Right to Freedom", "19–22", "Six freedoms in 19; protection in conviction (20); life and personal liberty (21); education 6–14 years (21A)"],
+            ["Right against Exploitation", "23–24", "No forced labour or trafficking (23); no child under 14 in factories or mines (24)"],
+            ["Right to Freedom of Religion", "25–28", "Freedom of conscience and religion"],
+            ["Cultural and Educational Rights", "29–30", "Minorities may set up and run educational institutions (30)"],
+            ["Right to Constitutional Remedies", "32", "Move the Supreme Court for enforcement through writs"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Points exams pick",
+          "items": [
+            "**Right to Property** was removed from Part III by the **44th Amendment (1978)**; it is now a legal right under **Article 300A**.",
+            "Dr Ambedkar called **Article 32** the **'heart and soul'** of the Constitution.",
+            "**Article 21A** (free and compulsory education for children aged 6–14) was added by the **86th Amendment (2002)**.",
+            "**Articles 20 and 21** cannot be suspended even during a national emergency (44th Amendment).",
+            "The five **writs**: habeas corpus, mandamus, prohibition, certiorari and quo warranto. The Supreme Court issues them under Article 32, High Courts under **Article 226**."
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Directive Principles (Part IV) to remember",
+          "rows": [
+            ["Article 39A", "Equal justice and free legal aid"],
+            ["Article 40", "Organisation of village panchayats"],
+            ["Article 44", "Uniform Civil Code"],
+            ["Article 45", "Early childhood care and education for children below 6"],
+            ["Article 47", "Nutrition, public health and prohibition of intoxicating drinks"],
+            ["Article 48", "Organisation of agriculture and animal husbandry; ban on cow slaughter"],
+            ["Article 48A", "Protection of environment, forests and wildlife"],
+            ["Article 50", "Separation of judiciary from the executive"],
+            ["Article 51", "Promotion of international peace and security"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Fundamental Duties (Article 51A)",
+          "text": "Added by the **42nd Amendment (1976)** on the recommendation of the **Swaran Singh Committee**. There were **10** duties at first; the **11th** (parents or guardians to provide education to children aged 6–14) was added by the **86th Amendment (2002)**. Like the DPSPs, the duties are **non-justiciable**. The idea came from the **USSR**."
+        }
+      ]
+    },
+    {
+      "id": "cb-key-articles",
+      "title": "Key Articles Exams Ask",
+      "icon": "🔑",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Union executive, Parliament and judiciary",
+          "rows": [
+            ["Article 1", "India, that is Bharat, shall be a Union of States"],
+            ["Article 3", "Parliament can form new States and alter boundaries"],
+            ["Article 72", "**Pardoning power of the President**"],
+            ["Article 74", "Council of Ministers to aid and advise the President"],
+            ["Article 76", "**Attorney General for India**"],
+            ["Article 108", "Joint sitting of both Houses"],
+            ["Article 110", "**Definition of a Money Bill**"],
+            ["Article 112", "**Annual Financial Statement** (the Union Budget)"],
+            ["Article 123", "**Ordinance-making power of the President**"],
+            ["Article 124", "Establishment of the Supreme Court"],
+            ["Article 143", "President may consult the Supreme Court (advisory jurisdiction)"],
+            ["Article 148", "**Comptroller and Auditor General of India**"],
+            ["Article 161", "Pardoning power of the Governor"],
+            ["Article 213", "Ordinance-making power of the Governor"],
+            ["Article 226", "Writ jurisdiction of High Courts"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Finance, elections and special provisions",
+          "rows": [
+            ["Article 262", "Disputes over inter-State river waters"],
+            ["Article 263", "Inter-State Council"],
+            ["Article 265", "No tax without the authority of law"],
+            ["Article 266", "Consolidated Fund of India"],
+            ["Article 267", "Contingency Fund of India"],
+            ["Article 279A", "GST Council (101st Amendment, 2016)"],
+            ["Article 280", "**Finance Commission**"],
+            ["Article 300A", "**Right to property** (legal right)"],
+            ["Article 312", "All India Services"],
+            ["Article 315", "Public Service Commissions"],
+            ["Article 324", "**Election Commission**"],
+            ["Article 326", "Elections on the basis of adult suffrage"],
+            ["Article 338 / 338A / 338B", "National Commissions for SCs / STs / Backward Classes"],
+            ["Article 343", "Hindi in Devanagari script is the official language of the Union"],
+            ["Article 352 / 356 / 360", "**National emergency / President's Rule / Financial emergency**"],
+            ["Article 368", "**Power of Parliament to amend the Constitution**"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The emergency trio",
+          "phrase": "3-5-2 War, 3-5-6 State fails, 3-6-0 Money goes zero",
+          "letters": [
+            ["352", "National emergency: war, external aggression, armed rebellion"],
+            ["356", "President's Rule: constitutional machinery fails in a State"],
+            ["360", "Financial emergency: financial stability threatened"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "**Article 72** is the President's pardon; **Article 161** is the Governor's. **Article 123** is the President's ordinance; **Article 213** is the Governor's. The Governor **cannot pardon a death sentence** and cannot pardon court-martial sentences."
+        }
+      ]
+    },
+    {
+      "id": "cb-emergency",
+      "title": "Emergency Provisions",
+      "icon": "🚨",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Three kinds of emergency",
+          "headers": ["Feature", "National (352)", "President's Rule (356)", "Financial (360)"],
+          "rows": [
+            ["Ground", "War, external aggression or armed rebellion", "Failure of constitutional machinery in a State", "Threat to financial stability or credit of India"],
+            ["Parliamentary approval within", "1 month", "2 months", "2 months"],
+            ["Majority needed", "Special majority", "Simple majority", "Simple majority"],
+            ["Duration", "6 months at a time, no upper limit", "6 months at a time, maximum 3 years", "Indefinite once approved"],
+            ["Used so far", "Three times: 1962, 1971, 1975", "More than 100 times", "Never"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "The **44th Amendment (1978)** replaced the words **'internal disturbance'** with **'armed rebellion'** and required the Cabinet's **written** advice for a national emergency.",
+            "The first use of **Article 356** was in **Punjab (1951)**.",
+            "The **S. R. Bommai case (1994)** made President's Rule subject to judicial review."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "text": "The 1975 national emergency was declared on the ground of **internal disturbance** while the 1971 emergency (war with Pakistan) was still in force. It was the only one proclaimed on internal grounds."
+        }
+      ]
+    },
+    {
+      "id": "cb-amendments",
+      "title": "Amendment Process and Landmark Amendments",
+      "icon": "✏️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Article 368** (Part XX) lays down the amendment procedure, borrowed from **South Africa**. Some provisions change by a **simple majority** outside Article 368 (for example creating new States). Most amendments need a **special majority** in each House: a majority of the total membership plus **two-thirds of members present and voting**. Federal provisions (such as election of the President, the Seventh Schedule or representation of States in Parliament) also need ratification by **half of the State legislatures**. There is **no joint sitting** for constitutional amendment bills, and the President **must give assent** (24th Amendment). In **Kesavananda Bharati (1973)** the Supreme Court ruled that Parliament cannot alter the **basic structure**."
+        },
+        {
+          "type": "timeline",
+          "title": "Landmark amendments",
+          "items": [
+            ["1st, 1951", "Ninth Schedule added; reasonable restrictions on free speech"],
+            ["7th, 1956", "States reorganised on linguistic lines; Part VII repealed"],
+            ["42nd, 1976", "'Mini-Constitution': Socialist, Secular, Integrity; Fundamental Duties"],
+            ["44th, 1978", "Right to property removed; 'armed rebellion' replaces 'internal disturbance'"],
+            ["52nd, 1985", "Anti-defection law (Tenth Schedule)"],
+            ["61st, 1988", "Voting age lowered from 21 to 18"],
+            ["73rd / 74th, 1992", "Panchayats and Municipalities get constitutional status"],
+            ["86th, 2002", "Right to Education (Art 21A) and 11th Fundamental Duty"],
+            ["97th, 2011", "Co-operative societies (Part IXB)"],
+            ["101st, 2016", "Goods and Services Tax; GST Council (Art 279A)"],
+            ["102nd, 2018", "Constitutional status for National Commission for Backward Classes"],
+            ["103rd, 2019", "10% reservation for Economically Weaker Sections"],
+            ["104th, 2020", "SC/ST seat reservation extended; Anglo-Indian nomination ended"],
+            ["106th, 2023", "One-third seats for women in Lok Sabha and State Assemblies"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Late-numbered amendments",
+          "phrase": "101 Goods, 102 Backward, 103 Weaker, 104 Anglo out, 106 Women in",
+          "letters": [
+            ["101", "GST"],
+            ["102", "NCBC constitutional status"],
+            ["103", "EWS 10% quota"],
+            ["104", "End of Anglo-Indian nomination; SC/ST reservation extended"],
+            ["106", "Women's reservation (Nari Shakti Vandan Adhiniyam)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "The **99th Amendment (2014)** created the **National Judicial Appointments Commission**, but the Supreme Court **struck it down in 2015**, restoring the collegium system. The **61st Amendment Act** was passed in **1988** and came into force in **1989**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "The Constituent Assembly first met on **9 December 1946**; Rajendra Prasad became its permanent President on 11 December 1946.",
+    "The Drafting Committee (set up **29 August 1947**) was chaired by **Dr B. R. Ambedkar** and had 7 members.",
+    "Constitution adopted **26 November 1949**, in force **26 January 1950**; it took 2 years, 11 months and 18 days.",
+    "Original Constitution: **395 Articles, 22 Parts, 8 Schedules**; today 25 Parts and 12 Schedules.",
+    "The Preamble was amended only once, by the **42nd Amendment (1976)**, adding Socialist, Secular and Integrity.",
+    "**Fourth Schedule** = allocation of Rajya Sabha seats; **Tenth Schedule** = anti-defection (52nd Amendment, 1985).",
+    "**Eleventh Schedule** = 29 subjects for Panchayats; **Twelfth** = 18 subjects for Municipalities.",
+    "Eighth Schedule has **22 languages**; the latest four (Bodo, Dogri, Maithili, Santhali) came in 2003.",
+    "DPSPs came from **Ireland**, Fundamental Rights from the **USA**, Fundamental Duties from the **USSR**.",
+    "Fundamental Rights: Articles **12–35**; DPSPs: **36–51**; Fundamental Duties: **51A**.",
+    "Right to property: now a legal right under **Article 300A** after the 44th Amendment (1978).",
+    "Article **72** = President's pardon; **123** = ordinance; **148** = CAG; **280** = Finance Commission; **324** = Election Commission.",
+    "Article **110** defines a Money Bill; Article **112** is the Annual Financial Statement (Budget).",
+    "National emergency has been proclaimed three times (1962, 1971, 1975); financial emergency never.",
+    "Article **368** is the amendment power; Kesavananda Bharati (1973) set the basic-structure limit.",
+    "The **106th Amendment (2023)** reserves one-third of Lok Sabha and Assembly seats for women."
+  ],
+  "mindmap": {
+    "center": "Indian Constitution",
+    "branches": [
+      { "label": "Making", "children": ["CA first met 9 Dec 1946", "Ambedkar chairs Drafting Cttee", "Adopted 26 Nov 1949", "In force 26 Jan 1950"] },
+      { "label": "Preamble", "children": ["Sovereign Socialist Secular", "Democratic Republic", "Amended once: 42nd, 1976", "Part of Constitution: 1973"] },
+      { "label": "Structure", "children": ["25 Parts (up to XXII)", "12 Schedules", "Orig: 395 Art, 22 Parts, 8 Sch"] },
+      { "label": "Schedules", "children": ["4th: Rajya Sabha seats", "7th: three Lists", "8th: 22 languages", "10th: anti-defection"] },
+      { "label": "Rights and duties", "children": ["FRs Art 12–35", "DPSP Art 36–51", "Duties Art 51A", "Property: Art 300A"] },
+      { "label": "Key Articles", "children": ["72 pardon, 123 ordinance", "110 Money Bill, 112 Budget", "148 CAG, 280 FC, 324 EC", "352 / 356 / 360 emergency"] },
+      { "label": "Amendments", "children": ["Art 368, basic structure", "42nd mini-Constitution", "101st GST, 103rd EWS", "106th women's reservation"] }
+    ]
+  }
+}

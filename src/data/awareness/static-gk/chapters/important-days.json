@@ -1,0 +1,414 @@
+{
+  "id": "important-days",
+  "sections": [
+    {
+      "id": "days-basics",
+      "title": "Who declares a day, and why it matters",
+      "icon": "🗓️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "An **observance day** is a date set aside to draw attention to a cause, a person or an event. **International days** are usually created by a resolution of the **UN General Assembly (UNGA)**, or by a UN agency such as **UNESCO**, **WHO**, **FAO** or **UNEP**. Each year the organising body announces a **theme**, and exams love to ask both the date and the latest theme. **National days** in India are notified by the **Government of India** (a ministry or the Cabinet) and usually mark a birth anniversary, the founding of an institution, or a historic event. Learn every day as a set of three: **date, origin (who and why), and latest theme**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Bodies behind the big days",
+          "rows": [
+            ["UN General Assembly", "Human Rights Day (10 Dec), International Day of Yoga (21 Jun), World Environment Day (5 Jun), World Habitat Day (first Monday of October)"],
+            ["UNESCO", "International Mother Language Day (21 Feb), World Radio Day (13 Feb), World Book and Copyright Day (23 Apr), International Literacy Day (8 Sep)"],
+            ["WHO", "World Health Day (7 Apr, WHO founded 1948), World No Tobacco Day (31 May), World Blood Donor Day (14 Jun)"],
+            ["FAO", "World Food Day (16 Oct, FAO founded 1945), World Soil Day (5 Dec)"],
+            ["Convention on Wetlands (Ramsar)", "World Wetlands Day (2 Feb), marking the signing of the convention at Ramsar, Iran in 1971"],
+            ["Government of India", "National days such as Constitution Day (26 Nov), National Statistics Day (29 Jun), National Sports Day (29 Aug), National Space Day (23 Aug)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "How to read a theme question",
+          "text": "Examiners usually ask the **current year’s theme** and sometimes the **host country** (World Environment Day) or **host city** (Yoga Day, World Habitat Day). Themes change every year, so always tie the theme to the year in your notes."
+        }
+      ]
+    },
+    {
+      "id": "days-jan-mar",
+      "title": "January to March",
+      "icon": "❄️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Quarter 1 observances",
+          "headers": ["Date", "Day", "Why this date"],
+          "rows": [
+            ["9 Jan", "Pravasi Bharatiya Divas", "Gandhi returned to India from South Africa on 9 January 1915"],
+            ["10 Jan", "World Hindi Day", "First World Hindi Conference, Nagpur, 1975"],
+            ["12 Jan", "National Youth Day", "Birth anniversary of Swami Vivekananda"],
+            ["15 Jan", "Indian Army Day", "K. M. Cariappa became the first Indian Commander-in-Chief in 1949"],
+            ["23 Jan", "Parakram Diwas", "Birth anniversary of Netaji Subhas Chandra Bose (named so from 2021)"],
+            ["24 Jan", "National Girl Child Day", "Observed since 2008 by the Ministry of Women and Child Development"],
+            ["25 Jan", "National Voters’ Day", "Election Commission of India was set up on 25 January 1950; observed since 2011"],
+            ["26 Jan", "Republic Day; International Customs Day", "Constitution came into force in 1950"],
+            ["30 Jan", "Martyrs’ Day (Shaheed Diwas)", "Mahatma Gandhi was assassinated in 1948"],
+            ["2 Feb", "World Wetlands Day", "Ramsar Convention signed on 2 February 1971"],
+            ["4 Feb", "World Cancer Day", "Led by the Union for International Cancer Control"],
+            ["13 Feb", "World Radio Day; National Women’s Day (India)", "UNESCO day; birth anniversary of Sarojini Naidu"],
+            ["20 Feb", "World Day of Social Justice", "UN observance"],
+            ["21 Feb", "International Mother Language Day", "UNESCO, 1999; recalls the 1952 Bangla language movement in Dhaka"],
+            ["24 Feb", "Central Excise Day", "Central Excise and Salt Act, 1944"],
+            ["28 Feb", "National Science Day", "C. V. Raman announced the Raman Effect in 1928"],
+            ["1 Mar", "Zero Discrimination Day", "UNAIDS"],
+            ["3 Mar", "World Wildlife Day", "CITES was signed on 3 March 1973"],
+            ["4 Mar", "National Safety Day", "Founding of the National Safety Council (1966)"],
+            ["8 Mar", "International Women’s Day", "UN observance since 1975"],
+            ["15 Mar", "World Consumer Rights Day", "Recalls US President Kennedy’s 1962 speech on consumer rights"],
+            ["20 Mar", "International Day of Happiness; World Sparrow Day", "UN day from 2013"],
+            ["21 Mar", "International Day of Forests", "UN observance"],
+            ["22 Mar", "World Water Day", "Proposed at the 1992 Rio Earth Summit; first held in 1993"],
+            ["23 Mar", "World Meteorological Day; Shaheed Diwas", "WMO Convention came into force in 1950; Bhagat Singh, Rajguru and Sukhdev were hanged in 1931"],
+            ["24 Mar", "World TB Day", "Robert Koch announced the TB bacterium in 1882"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two Martyrs’ Days",
+          "text": "**30 January** (Gandhi, 1948) is the main **Martyrs’ Day**. **23 March** is also called **Shaheed Diwas** for Bhagat Singh, Rajguru and Sukhdev. Read the question carefully to see which one is meant."
+        }
+      ]
+    },
+    {
+      "id": "days-apr-jun",
+      "title": "April to June",
+      "icon": "🌱",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Quarter 2 observances",
+          "headers": ["Date", "Day", "Why this date"],
+          "rows": [
+            ["1 Apr", "RBI Foundation Day; Utkal Divas", "RBI began operations in 1935; Odisha became a separate province in 1936"],
+            ["2 Apr", "World Autism Awareness Day", "UN observance"],
+            ["5 Apr", "National Maritime Day", "SS Loyalty sailed from Mumbai to London in 1919"],
+            ["7 Apr", "World Health Day", "WHO was founded on 7 April 1948"],
+            ["14 Apr", "Ambedkar Jayanti", "Birth anniversary of B. R. Ambedkar (1891)"],
+            ["18 Apr", "World Heritage Day", "International Day for Monuments and Sites (ICOMOS)"],
+            ["22 Apr", "Earth Day", "First held in the USA in 1970"],
+            ["23 Apr", "World Book and Copyright Day", "UNESCO"],
+            ["24 Apr", "National Panchayati Raj Day", "73rd Amendment came into force in 1993"],
+            ["25 Apr", "World Malaria Day", "WHO"],
+            ["26 Apr", "World Intellectual Property Day", "WIPO Convention came into force in 1970"],
+            ["1 May", "International Labour Day; Maharashtra and Gujarat Day", "Both states formed on 1 May 1960"],
+            ["3 May", "World Press Freedom Day", "UNESCO"],
+            ["8 May", "World Red Cross Day", "Birth anniversary of Henry Dunant"],
+            ["11 May", "National Technology Day", "Pokhran-II nuclear tests in 1998"],
+            ["15 May", "International Day of Families", "UN observance"],
+            ["17 May", "World Telecommunication and Information Society Day", "ITU was founded in 1865"],
+            ["21 May", "Anti-Terrorism Day", "Rajiv Gandhi was assassinated in 1991"],
+            ["22 May", "International Day for Biological Diversity", "Text of the CBD adopted in 1992"],
+            ["31 May", "World No Tobacco Day", "WHO"],
+            ["1 Jun", "Global Day of Parents; World Milk Day", "UN; FAO"],
+            ["5 Jun", "World Environment Day", "Stockholm Conference on the Human Environment opened in 1972"],
+            ["8 Jun", "World Oceans Day", "UN observance"],
+            ["12 Jun", "World Day Against Child Labour", "ILO"],
+            ["14 Jun", "World Blood Donor Day", "Birth anniversary of Karl Landsteiner, who discovered blood groups"],
+            ["21 Jun", "International Day of Yoga; World Music Day", "Longest day in the northern hemisphere"],
+            ["23 Jun", "International Olympic Day", "IOC was founded in 1894"],
+            ["26 Jun", "International Day against Drug Abuse and Illicit Trafficking", "UN observance"],
+            ["27 Jun", "MSME Day", "UN observance from 2017"],
+            ["29 Jun", "National Statistics Day", "Birth anniversary of P. C. Mahalanobis; observed since 2007"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Yoga Day and Environment Day in detail",
+          "rows": [
+            ["International Day of Yoga", "Proposed by PM Narendra Modi at the UNGA in September 2014; resolution adopted on **11 December 2014** with 177 co-sponsors; first observed on **21 June 2015** at Rajpath, New Delhi."],
+            ["World Environment Day", "Set up by the UNGA in **1972** (Stockholm Conference); first celebrated in **1973**; led by **UNEP**. India hosted in 2018 (Beat Plastic Pollution)."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "days-jul-sep",
+      "title": "July to September",
+      "icon": "☔",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Quarter 3 observances",
+          "headers": ["Date", "Day", "Why this date"],
+          "rows": [
+            ["1 Jul", "National Doctors’ Day; CA Day; GST Day", "Birth and death anniversary of Dr B. C. Roy; ICAI set up in 1949; GST launched in 2017"],
+            ["11 Jul", "World Population Day", "Started by the UNDP Governing Council in 1989 after the world crossed 5 billion people in 1987"],
+            ["12 Jul", "NABARD Foundation Day", "NABARD was set up in 1982"],
+            ["15 Jul", "World Youth Skills Day", "UN observance from 2015"],
+            ["18 Jul", "Nelson Mandela International Day", "Mandela’s birthday"],
+            ["19 Jul", "Bank Nationalisation Day", "14 major banks were nationalised in 1969"],
+            ["24 Jul", "Income Tax Day", "Income tax was first introduced in India in 1860"],
+            ["26 Jul", "Kargil Vijay Diwas", "Victory in the Kargil war, 1999"],
+            ["28 Jul", "World Nature Conservation Day; World Hepatitis Day", "Hepatitis day is a WHO day"],
+            ["29 Jul", "International Tiger Day", "Agreed at the St Petersburg Tiger Summit, 2010"],
+            ["7 Aug", "National Handloom Day", "Swadeshi Movement launched in 1905; observed since 2015"],
+            ["9 Aug", "Quit India Day; International Day of the World’s Indigenous Peoples", "Quit India Movement began in 1942"],
+            ["12 Aug", "International Youth Day; World Elephant Day", "UN and conservation observances"],
+            ["15 Aug", "Independence Day", "1947"],
+            ["19 Aug", "World Humanitarian Day; World Photography Day", "Humanitarian day recalls the 2003 bombing of the UN office in Baghdad"],
+            ["20 Aug", "Sadbhavana Diwas", "Birth anniversary of Rajiv Gandhi"],
+            ["23 Aug", "National Space Day", "Chandrayaan-3’s Vikram lander touched down near the lunar south pole in 2023; first observed in 2024"],
+            ["29 Aug", "National Sports Day", "Birth anniversary of hockey legend Major Dhyan Chand"],
+            ["5 Sep", "Teachers’ Day", "Birth anniversary of Dr S. Radhakrishnan"],
+            ["8 Sep", "International Literacy Day", "UNESCO"],
+            ["14 Sep", "Hindi Diwas", "Constituent Assembly adopted Hindi in Devanagari as official language in 1949"],
+            ["15 Sep", "Engineers’ Day; International Day of Democracy", "Birth anniversary of Sir M. Visvesvaraya"],
+            ["16 Sep", "World Ozone Day", "Montreal Protocol signed in 1987"],
+            ["21 Sep", "International Day of Peace", "UN observance"],
+            ["27 Sep", "World Tourism Day", "UN Tourism statutes adopted in 1970"],
+            ["29 Sep", "World Heart Day", "World Heart Federation"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Newest national day",
+          "text": "**National Space Day (23 August)** is the newest of the big national days. It marks the **Chandrayaan-3** landing on 23 August 2023, which made India the **first country to land near the Moon’s south pole**. The landing site is called **Shiv Shakti Point**."
+        }
+      ]
+    },
+    {
+      "id": "days-oct-dec",
+      "title": "October to December",
+      "icon": "🍂",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "October and November",
+          "headers": ["Date", "Day", "Why this date"],
+          "rows": [
+            ["1 Oct", "International Day of Older Persons; National Voluntary Blood Donation Day", "UN; India"],
+            ["2 Oct", "Gandhi Jayanti; International Day of Non-Violence", "UN declared the non-violence day in 2007"],
+            ["First Monday of Oct", "World Habitat Day", "UNGA set it up in 1985; first observed in 1986; led by UN-Habitat (Nairobi)"],
+            ["8 Oct", "Indian Air Force Day", "IAF was formed in 1932"],
+            ["9 Oct", "World Post Day", "Universal Postal Union was founded in 1874"],
+            ["10 Oct", "World Mental Health Day; National Post Day (India)", "WHO-backed; India Post week"],
+            ["11 Oct", "International Day of the Girl Child", "UN observance from 2012"],
+            ["12 Oct", "NHRC Foundation Day", "National Human Rights Commission set up in 1993"],
+            ["15 Oct", "Global Handwashing Day; World Students’ Day", "Birth anniversary of A. P. J. Abdul Kalam"],
+            ["16 Oct", "World Food Day", "FAO was founded in 1945"],
+            ["17 Oct", "International Day for the Eradication of Poverty", "UN observance"],
+            ["24 Oct", "United Nations Day", "UN Charter came into force in 1945"],
+            ["30/31 Oct", "World Savings Day (Thrift Day)", "India marks it on 30 October; the rest of the world on 31 October"],
+            ["31 Oct", "Rashtriya Ekta Diwas (National Unity Day)", "Birth anniversary of Sardar Vallabhbhai Patel; observed since 2014"],
+            ["11 Nov", "National Education Day", "Birth anniversary of Maulana Abul Kalam Azad"],
+            ["14 Nov", "Children’s Day; World Diabetes Day", "Birth anniversary of Jawaharlal Nehru"],
+            ["16 Nov", "National Press Day", "Press Council of India began work in 1966"],
+            ["19 Nov", "World Toilet Day; International Men’s Day", "UN; global"],
+            ["21 Nov", "World Television Day; World Fisheries Day", "UN; fisherfolk forum"],
+            ["26 Nov", "Constitution Day (Samvidhan Divas); National Milk Day", "Constitution adopted on 26 November 1949; birth anniversary of Verghese Kurien"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "December",
+          "headers": ["Date", "Day", "Why this date"],
+          "rows": [
+            ["1 Dec", "World AIDS Day", "First observed in 1988"],
+            ["2 Dec", "National Pollution Control Day", "Bhopal gas tragedy, 2–3 December 1984"],
+            ["3 Dec", "International Day of Persons with Disabilities", "UN observance from 1992"],
+            ["4 Dec", "Indian Navy Day", "Operation Trident on Karachi harbour, 1971"],
+            ["5 Dec", "World Soil Day", "FAO; birthday of the late Thai King Bhumibol; UN day from 2014"],
+            ["7 Dec", "Armed Forces Flag Day; International Civil Aviation Day", "Flag Day since 1949; ICAO"],
+            ["9 Dec", "International Anti-Corruption Day", "UN Convention against Corruption"],
+            ["10 Dec", "Human Rights Day", "UNGA adopted the Universal Declaration of Human Rights in Paris in 1948"],
+            ["11 Dec", "International Mountain Day; UNICEF Day", "UNICEF was created in 1946"],
+            ["14 Dec", "National Energy Conservation Day", "Bureau of Energy Efficiency"],
+            ["16 Dec", "Vijay Diwas", "Victory in the 1971 war; birth of Bangladesh"],
+            ["18 Dec", "Minorities Rights Day", "UN Declaration on minorities, 1992"],
+            ["22 Dec", "National Mathematics Day", "Birth anniversary of Srinivasa Ramanujan (from 2012)"],
+            ["23 Dec", "Kisan Diwas (National Farmers’ Day)", "Birth anniversary of Chaudhary Charan Singh"],
+            ["24 Dec", "National Consumer Day", "Consumer Protection Act, 1986 got assent"],
+            ["25 Dec", "Good Governance Day", "Birth anniversary of Atal Bihari Vajpayee"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Three days asked again and again",
+          "rows": [
+            ["Human Rights Day (10 Dec)", "The **UDHR** was adopted by the UNGA on **10 December 1948** at the Palais de Chaillot, Paris. The day was formally set up in **1950**. India’s **NHRC** dates from **12 October 1993**."],
+            ["Constitution Day (26 Nov)", "Declared by the Government of India in **2015** (the 125th birth anniversary year of Ambedkar). Earlier the date was marked as **National Law Day**."],
+            ["World Habitat Day", "Falls on the **first Monday of October**, so the date changes every year (6 October in 2025, 5 October in 2026)."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "days-themes",
+      "title": "Themes for 2025 and 2026",
+      "icon": "🎯",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Verified themes (as of December 2026)",
+          "headers": ["Day", "Date", "2025 theme", "2026 theme"],
+          "rows": [
+            ["World Wetlands Day", "2 Feb", "Protecting Wetlands for Our Common Future", "Wetlands and traditional knowledge: Celebrating cultural heritage"],
+            ["International Women’s Day (UN)", "8 Mar", "For ALL Women and Girls: Rights. Equality. Empowerment.", "Rights. Justice. Action. For ALL Women and Girls."],
+            ["World Water Day", "22 Mar", "Glacier Preservation", "Where water flows, equality grows (water and gender)"],
+            ["World Health Day", "7 Apr", "Healthy Beginnings, Hopeful Futures", "Together for Health. Stand with Science."],
+            ["World Environment Day", "5 Jun", "Ending plastic pollution (#BeatPlasticPollution); host Republic of Korea", "Focus on climate change; host Azerbaijan (Baku)"],
+            ["International Day of Yoga", "21 Jun", "Yoga for One Earth, One Health; main event Visakhapatnam", "Yoga for Healthy Ageing; main event Kolkata (12th edition)"],
+            ["National Statistics Day", "29 Jun", "75 Years of National Sample Survey (19th edition)", "Unlocking the Potential of Administrative Data (20th edition)"],
+            ["World Habitat Day", "First Mon of Oct", "Urban Crisis Response (Nairobi)", "Adequate Housing for All (Muscat, Oman)"],
+            ["World Food Day", "16 Oct", "Hand in Hand for Better Foods and a Better Future", "Innovate today. Nourish tomorrow."],
+            ["World AIDS Day", "1 Dec", "Not listed here (sources differ)", "Ending AIDS starts with access"],
+            ["World Soil Day", "5 Dec", "Healthy Soils for Healthy Cities", "Tackle Soil Compaction, Boost Food Production"],
+            ["Human Rights Day", "10 Dec", "Human Rights, Our Everyday Essentials", "Not listed here (not confirmed by the UN)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Host country versus theme",
+          "text": "For **World Environment Day** the exam may ask the **host**: Republic of Korea in **2025**, **Azerbaijan** in **2026**, India in 2018. For **Yoga Day** it may ask the **host city** of the main national event: Visakhapatnam (2025), Kolkata (2026)."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Count the editions",
+          "text": "Yoga Day began in **2015**, so **2026 was the 12th** edition. Statistics Day began in **2007**, so **2026 was the 20th**. Subtract the start year and add one."
+        }
+      ]
+    },
+    {
+      "id": "days-banking",
+      "title": "Banking, finance and economy days",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Days every banking aspirant must know",
+          "rows": [
+            ["1 April", "RBI began operations in 1935 under the RBI Act, 1934 (nationalised on 1 January 1949)"],
+            ["2 April", "SIDBI was set up in 1990"],
+            ["27 June", "MSME Day (UN)"],
+            ["29 June", "National Statistics Day (P. C. Mahalanobis)"],
+            ["1 July", "SBI formed in 1955; GST Day (2017); Chartered Accountants’ Day (ICAI 1949)"],
+            ["12 July", "NABARD set up in 1982"],
+            ["19 July", "14 banks nationalised in 1969 (six more on 15 April 1980)"],
+            ["24 July", "Income Tax Day (1860, introduced by James Wilson)"],
+            ["30 October", "World Savings Day in India (31 October elsewhere)"],
+            ["15 March / 24 December", "World Consumer Rights Day / National Consumer Day"]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "When some well-known days began",
+          "items": [
+            ["1948", "UDHR adopted on 10 December; WHO founded on 7 April"],
+            ["1950", "Human Rights Day formally set up by the UNGA"],
+            ["1971", "Ramsar Convention signed on 2 February"],
+            ["1973", "First World Environment Day"],
+            ["1986", "First World Habitat Day"],
+            ["1988", "First World AIDS Day"],
+            ["2007", "First National Statistics Day in India"],
+            ["2015", "First Yoga Day; Constitution Day and National Handloom Day begin"],
+            ["2021", "Parakram Diwas named; UNGA formally recognises World Wetlands Day"],
+            ["2024", "First National Space Day"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "There is no official National Banking Day",
+          "text": "India has no single notified **National Banking Day**. When a question asks about a banking-related day, it usually means **19 July** (bank nationalisation, 1969), **1 April** (RBI) or **12 July** (NABARD)."
+        }
+      ]
+    },
+    {
+      "id": "days-tricks",
+      "title": "Memory tricks",
+      "icon": "🧠",
+      "blocks": [
+        {
+          "type": "mnemonic",
+          "title": "Defence days in one line",
+          "phrase": "Join Our Defence: January Army, October Air Force, December Navy, with dates 15, 8, 4 counting down.",
+          "letters": [
+            ["J", "Army Day, 15 January"],
+            ["O", "Air Force Day, 8 October"],
+            ["D", "Navy Day, 4 December"]
+          ],
+          "note": "The dates fall as the year goes on: 15, then 8, then 4."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Great Indian minds and their days",
+          "phrase": "Raman Raised Science, Mahalanobis Measured, Visvesvaraya Built, Ramanujan Reckoned, Roy Healed.",
+          "letters": [
+            ["Raman", "National Science Day, 28 February"],
+            ["Mahalanobis", "National Statistics Day, 29 June"],
+            ["Visvesvaraya", "Engineers’ Day, 15 September"],
+            ["Ramanujan", "National Mathematics Day, 22 December"],
+            ["Roy", "National Doctors’ Day, 1 July (Dr B. C. Roy)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Bank birthdays",
+          "phrase": "April opens the RBI, July opens SBI, then NABARD at 12 and Nationalisation at 19.",
+          "letters": [
+            ["1 Apr", "RBI, 1935"],
+            ["1 Jul", "SBI, 1955"],
+            ["12 Jul", "NABARD, 1982"],
+            ["19 Jul", "Bank nationalisation, 1969"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "cycle",
+          "title": "The year in four big UN days",
+          "items": [
+            ["2 Feb Wetlands", "Ramsar, 1971"],
+            ["5 Jun Environment", "UNEP, Stockholm 1972"],
+            ["21 Jun Yoga", "UNGA, 2014"],
+            ["10 Dec Human Rights", "UDHR, 1948"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Look-alike dates",
+          "text": "**14 Nov** is Children’s Day, but **11 Nov** is Education Day. **24 Jan** is Girl Child Day (India), while **11 Oct** is the International Day of the Girl Child. **29 Aug** is National Sports Day, but **23 Jun** is Olympic Day. **15 Mar** is World Consumer Rights Day and **24 Dec** is National Consumer Day."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Human Rights Day, 10 December, marks the UDHR adopted by the UNGA in Paris in 1948; 2025 theme: Human Rights, Our Everyday Essentials.",
+    "World Wetlands Day, 2 February, recalls the Ramsar Convention of 1971; 2026 theme: Wetlands and traditional knowledge.",
+    "World Environment Day, 5 June, dates from the 1972 Stockholm Conference; hosts: Republic of Korea 2025, Azerbaijan 2026.",
+    "International Day of Yoga, 21 June: UNGA resolution 11 Dec 2014, first held 2015; 2026 theme Yoga for Healthy Ageing.",
+    "Yoga Day 2025 theme: Yoga for One Earth, One Health (main event Visakhapatnam).",
+    "National Statistics Day, 29 June, honours P. C. Mahalanobis; 2026 theme: Unlocking the Potential of Administrative Data.",
+    "World Habitat Day falls on the first Monday of October; 2026 theme Adequate Housing for All, 2025 Urban Crisis Response.",
+    "Constitution Day, 26 November (since 2015), marks the adoption of the Constitution in 1949; also National Milk Day.",
+    "National Sports Day, 29 August, is Major Dhyan Chand’s birth anniversary.",
+    "National Space Day, 23 August, marks Chandrayaan-3’s landing in 2023; first observed in 2024.",
+    "RBI Foundation Day 1 April (1935); SBI 1 July (1955); NABARD 12 July (1982); bank nationalisation 19 July (1969).",
+    "World Health Day 7 April (WHO 1948); 2026 theme: Together for Health. Stand with Science.",
+    "World Water Day 22 March; 2026 theme: Where water flows, equality grows.",
+    "World Food Day 16 October (FAO 1945); 2026 theme: Innovate today. Nourish tomorrow.",
+    "National Science Day 28 Feb (Raman Effect); Mathematics Day 22 Dec (Ramanujan); Engineers’ Day 15 Sep (Visvesvaraya).",
+    "Army Day 15 Jan, Air Force Day 8 Oct, Navy Day 4 Dec, Armed Forces Flag Day 7 Dec."
+  ],
+  "mindmap": {
+    "center": "Important Days",
+    "branches": [
+      { "label": "UN days", "children": ["Human Rights 10 Dec", "Environment 5 Jun", "Yoga 21 Jun", "Habitat: 1st Mon Oct", "Water 22 Mar"] },
+      { "label": "National days", "children": ["Constitution Day 26 Nov", "Statistics Day 29 Jun", "Sports Day 29 Aug", "Space Day 23 Aug", "Science Day 28 Feb"] },
+      { "label": "Banking days", "children": ["RBI 1 Apr 1935", "SBI 1 Jul 1955", "NABARD 12 Jul 1982", "Nationalisation 19 Jul"] },
+      { "label": "Themes 2026", "children": ["Yoga for Healthy Ageing", "Adequate Housing for All", "Wetlands & traditional knowledge", "Administrative data (Stats)"] },
+      { "label": "Hosts", "children": ["WED 2025: Rep. of Korea", "WED 2026: Azerbaijan", "Yoga 2026: Kolkata", "Habitat 2026: Muscat"] },
+      { "label": "Defence days", "children": ["Army 15 Jan", "Air Force 8 Oct", "Navy 4 Dec", "Flag Day 7 Dec", "Vijay Diwas 16 Dec"] }
+    ]
+  }
+}

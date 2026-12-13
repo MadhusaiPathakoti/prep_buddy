@@ -10,7 +10,7 @@ import { getBook } from '../src/lib/awareness/books'
 const bookId = process.argv[2]
 const book = getBook(bookId)
 if (!book) {
-  console.error('Usage: verify-awareness.ts <book: computer | banking> [chapter ids…]')
+  console.error('Usage: verify-awareness.ts <book: computer | banking | geography | polity | international | static-gk> [chapter ids…]')
   process.exit(2)
 }
 const DIR = join(import.meta.dirname, '..', 'src', 'data', 'awareness', book.id)

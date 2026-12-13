@@ -1,0 +1,334 @@
+{
+  "id": "books-authors",
+  "sections": [
+    {
+      "id": "books-approach",
+      "title": "How books are asked in bank exams",
+      "icon": "📖",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Books-and-authors questions come in two kinds. **Static** questions ask about classics: books by freedom fighters, former Prime Ministers and Presidents, famous economists and literary prize winners. **Current** questions ask about books **released or launched in the last 12–18 months**, especially by RBI governors, ministers, sportspersons and judges. For banking exams, the most valuable group is **books by RBI governors and economists**, because the examiner can link them to monetary policy and the economy. Learn the **title, author and the author’s post** together."
+        },
+        {
+          "type": "figure",
+          "kind": "pyramid",
+          "title": "What to learn first",
+          "items": [
+            ["RBI governors", "Most asked in banking exams"],
+            ["Economists", "Sen, Banerjee, Rajan, Bhagwati"],
+            ["Leaders", "PMs, Presidents, ministers"],
+            ["Prize winners", "Nobel, Booker, Jnanpith"],
+            ["Recent releases", "Books of 2024 to 2026"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Watch the co-author",
+          "text": "Many famous books have **two authors**: Wings of Fire (Kalam with **Arun Tiwari**), Poor Economics (Banerjee with **Esther Duflo**), India 2020 (Kalam with **Y. S. Rajan**), Breaking the Mould (Rajan with **Rohit Lamba**). Options often give only one of the pair, which is still correct."
+        }
+      ]
+    },
+    {
+      "id": "books-rbi",
+      "title": "Books by RBI governors and deputy governors",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Governors and their books",
+          "headers": ["Author", "Post", "Book(s)"],
+          "rows": [
+            ["Raghuram G. Rajan", "23rd Governor (2013–2016)", "Fault Lines (2010); I Do What I Do (2017); The Third Pillar (2019); Saving Capitalism from the Capitalists (2003, with Luigi Zingales); Breaking the Mould (2023, with Rohit Lamba)"],
+            ["Y. V. Reddy", "21st Governor (2003–2008)", "Advice and Dissent: My Life in Public Service (2017); India and the Global Financial Crisis (2009)"],
+            ["D. Subbarao", "22nd Governor (2008–2013)", "Who Moved My Interest Rate? (2016); Just A Mercenary? Notes from My Life and Career (2024)"],
+            ["Urjit Patel", "24th Governor (2016–2018)", "Overdraft: Saving the Indian Saver (2020)"],
+            ["C. Rangarajan", "19th Governor (1992–1997)", "Forks in the Road: My Days at RBI and Beyond (2022)"],
+            ["Bimal Jalan", "20th Governor (1997–2003)", "The Future of India: Politics, Economics and Governance (2005); The India Story"],
+            ["Manmohan Singh", "15th Governor (1982–1985), later PM", "India’s Export Trends and Prospects for Self-Sustained Growth (1964); Changing India (2019, five volumes)"],
+            ["Viral Acharya", "Deputy Governor (2017–2019)", "Quest for Restoring Financial Stability in India (2020)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Who Moved My Interest Rate? vs Who Moved My Cheese?",
+          "text": "**Who Moved My Interest Rate?** is by former RBI Governor **D. Subbarao** and covers his years at the RBI during the 2008 crisis. **Who Moved My Cheese?** is a self-help book by **Spencer Johnson**. Examiners place both in the options."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Match the governor to the book",
+          "phrase": "Rajan’s Third Pillar has Fault Lines; Reddy gives Advice; Subbarao asks about Interest; Patel is in Overdraft; Rangarajan stands at Forks.",
+          "letters": [
+            ["Rajan", "The Third Pillar, Fault Lines, I Do What I Do"],
+            ["Reddy", "Advice and Dissent"],
+            ["Subbarao", "Who Moved My Interest Rate?, Just A Mercenary?"],
+            ["Patel", "Overdraft: Saving the Indian Saver"],
+            ["Rangarajan", "Forks in the Road"]
+          ],
+          "note": "Rajan’s Fault Lines won the Financial Times–Goldman Sachs Business Book of the Year award in 2010."
+        }
+      ]
+    },
+    {
+      "id": "books-economists",
+      "title": "Economists and economics classics",
+      "icon": "📈",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Indian economists",
+          "headers": ["Author", "Known as", "Book(s)"],
+          "rows": [
+            ["Amartya Sen", "Nobel 1998 (welfare economics)", "Poverty and Famines (1981); Development as Freedom (1999); The Argumentative Indian (2005); Identity and Violence (2006); The Idea of Justice (2009); Home in the World (2021, memoir)"],
+            ["Jean Drèze and Amartya Sen", "Development economists", "An Uncertain Glory: India and its Contradictions (2013)"],
+            ["Abhijit Banerjee and Esther Duflo", "Nobel 2019 (with Michael Kremer)", "Poor Economics (2011); Good Economics for Hard Times (2019)"],
+            ["Jagdish Bhagwati", "Trade economist", "In Defense of Globalization (2004); Why Growth Matters (2013, with Arvind Panagariya)"],
+            ["Arvind Panagariya", "First Vice-Chairman of NITI Aayog", "India: The Emerging Giant (2008)"],
+            ["Arvind Subramanian", "Former Chief Economic Adviser", "Of Counsel: The Challenges of the Modi-Jaitley Economy (2018)"],
+            ["Kaushik Basu", "Former CEA and World Bank chief economist", "An Economist in the Real World (2015); The Republic of Beliefs (2018)"],
+            ["Dadabhai Naoroji", "Grand Old Man of India", "Poverty and Un-British Rule in India (1901), source of the drain theory"],
+            ["B. R. Ambedkar", "Economist and Constitution maker", "The Problem of the Rupee (1923)"],
+            ["M. Visvesvaraya", "Engineer and planner", "Planned Economy for India (1934)"],
+            ["Nandan Nilekani", "Infosys co-founder, first UIDAI chairman", "Imagining India (2008); Rebooting India (2015, with Viral Shah)"],
+            ["Kautilya (Chanakya)", "Ancient statecraft", "Arthashastra"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "World economics classics",
+          "rows": [
+            ["The Wealth of Nations (1776)", "Adam Smith, the father of economics; idea of the invisible hand"],
+            ["Das Kapital (1867)", "Karl Marx"],
+            ["The General Theory of Employment, Interest and Money (1936)", "John Maynard Keynes"],
+            ["Capital in the Twenty-First Century (2013)", "Thomas Piketty"],
+            ["The Road to Serfdom (1944)", "Friedrich Hayek"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Capital versus Kapital",
+          "text": "**Das Kapital** is Karl Marx (19th century). **Capital in the Twenty-First Century** is Thomas Piketty (2013), about inequality. Do not mix them up."
+        }
+      ]
+    },
+    {
+      "id": "books-leaders",
+      "title": "Prime Ministers, Presidents and ministers",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Indian leaders as authors",
+          "headers": ["Author", "Post", "Book(s)"],
+          "rows": [
+            ["Jawaharlal Nehru", "First PM", "The Discovery of India (written in Ahmednagar Fort jail, 1944, published 1946); Glimpses of World History (letters to Indira); An Autobiography"],
+            ["Mahatma Gandhi", "Father of the Nation", "The Story of My Experiments with Truth (in Gujarati); Hind Swaraj (1909)"],
+            ["A. P. J. Abdul Kalam", "11th President", "Wings of Fire (with Arun Tiwari); Ignited Minds; India 2020 (with Y. S. Rajan); Turning Points"],
+            ["Pranab Mukherjee", "13th President", "The Dramatic Decade; The Turbulent Years; The Coalition Years; The Presidential Years (2021)"],
+            ["Droupadi Murmu", "15th President", "Wings to Our Hopes (speeches; Volume II in 2025)"],
+            ["Narendra Modi", "PM", "Exam Warriors (2018)"],
+            ["P. V. Narasimha Rao", "9th PM", "The Insider (novel)"],
+            ["L. K. Advani", "Former Deputy PM", "My Country, My Life (2008)"],
+            ["Maulana Abul Kalam Azad", "First Education Minister", "India Wins Freedom"],
+            ["Rajendra Prasad", "First President", "India Divided"],
+            ["S. Jaishankar", "External Affairs Minister", "The India Way (2020); Why Bharat Matters (2024)"],
+            ["P. Chidambaram", "Former Finance Minister", "A View from the Outside (2007); Fearless in Opposition"],
+            ["Yashwant Sinha", "Former Finance Minister", "Confessions of a Swadeshi Reformer (2007); Relentless (2019, autobiography)"],
+            ["Jaswant Singh", "Former Finance and External Affairs Minister", "A Call to Honour (2006); Jinnah: India–Partition–Independence (2009)"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Books about leaders (written by others)",
+          "rows": [
+            ["The Accidental Prime Minister (2014)", "Sanjaya Baru, about Manmohan Singh"],
+            ["1991: How P. V. Narasimha Rao Made History", "Sanjaya Baru"],
+            ["Half-Lion", "Vinay Sitapati, about P. V. Narasimha Rao"],
+            ["India Unbound", "Gurcharan Das"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "World leaders",
+          "rows": [
+            ["Long Walk to Freedom", "Nelson Mandela"],
+            ["A Promised Land (2020)", "Barack Obama"],
+            ["Becoming (2018)", "Michelle Obama"],
+            ["A Different Kind of Power (2025)", "Jacinda Ardern, former PM of New Zealand"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "books-literature",
+      "title": "Prize-winning literature",
+      "icon": "🏆",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Indian links to big literary prizes",
+          "headers": ["Author", "Book", "Prize"],
+          "rows": [
+            ["Rabindranath Tagore", "Gitanjali", "Nobel Prize in Literature, 1913 (first Asian Nobel laureate)"],
+            ["Salman Rushdie", "Midnight’s Children", "Booker 1981; also Booker of Bookers (1993) and Best of the Booker (2008)"],
+            ["Arundhati Roy", "The God of Small Things", "Booker 1997"],
+            ["Kiran Desai", "The Inheritance of Loss", "Booker 2006"],
+            ["Aravind Adiga", "The White Tiger", "Booker 2008"],
+            ["Geetanjali Shree (tr. Daisy Rockwell)", "Tomb of Sand (Ret Samadhi, Hindi)", "International Booker 2022, the first for an Indian language"],
+            ["Banu Mushtaq (tr. Deepa Bhasthi)", "Heart Lamp (Kannada short stories)", "International Booker 2025, the first for Kannada and for a short-story collection"],
+            ["Vinod Kumar Shukla", "Naukar Ki Kameez; Deewar Mein Ek Khirkee Rahati Thi", "59th Jnanpith (2024); Hindi writer from Chhattisgarh"],
+            ["R. Vairamuthu", "Kallikattu Ithikasam (Sahitya Akademi 2003)", "60th Jnanpith (2025), announced March 2026; Tamil poet-lyricist"],
+            ["G. Sankara Kurup", "Odakkuzhal (The Bamboo Flute)", "First Jnanpith Award, 1965 (Malayalam)"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Recent international winners (as of December 2026)",
+          "headers": ["Prize and year", "Author", "Book"],
+          "rows": [
+            ["Booker 2024", "Samantha Harvey", "Orbital"],
+            ["Booker 2025", "David Szalay", "Flesh"],
+            ["Booker 2026", "M. John Harrison", "The End of Everything (first science-fiction winner)"],
+            ["International Booker 2024", "Jenny Erpenbeck (tr. Michael Hofmann)", "Kairos"],
+            ["International Booker 2026", "Yáng Shuāng-zǐ (tr. Lin King)", "Taiwan Travelogue (first winner translated from Mandarin)"],
+            ["Nobel Literature 2024", "Han Kang (South Korea)", "The Vegetarian, Human Acts"],
+            ["Nobel Literature 2025", "László Krasznahorkai (Hungary)", "Satantango"],
+            ["Nobel Literature 2026", "Anne Carson (Canada)", "Autobiography of Red; Nox"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "books-sports",
+      "title": "Sportspersons’ autobiographies",
+      "icon": "🏏",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Sports books",
+          "rows": [
+            ["Playing It My Way", "Sachin Tendulkar"],
+            ["Sunny Days", "Sunil Gavaskar"],
+            ["Straight from the Heart", "Kapil Dev"],
+            ["281 and Beyond", "V. V. S. Laxman"],
+            ["The Test of My Life", "Yuvraj Singh"],
+            ["The One: Cricket, My Life and More (2025)", "Shikhar Dhawan"],
+            ["Unbreakable", "M. C. Mary Kom"],
+            ["The Race of My Life", "Milkha Singh (with daughter Sonia Sanwalka)"],
+            ["A Shot at History", "Abhinav Bindra"],
+            ["Ace Against Odds", "Sania Mirza"],
+            ["Golden Girl", "P. T. Usha"],
+            ["Bring It On (2025)", "Deepa Malik, first Indian woman Paralympic medallist"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Similar sounding titles",
+          "text": "**Unbreakable** is Mary Kom’s story and **A Shot at History** is Abhinav Bindra’s, not Neeraj Chopra’s. **Playing It My Way** is Sachin; **Straight from the Heart** is Kapil Dev; **Sunny Days** is Gavaskar. Link each title to a nickname or trait to remember it."
+        }
+      ]
+    },
+    {
+      "id": "books-recent",
+      "title": "Books in the news, 2024 to 2026",
+      "icon": "🆕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Recent releases (as of December 2026)",
+          "headers": ["Year", "Book", "Author and note"],
+          "rows": [
+            ["2024", "Just A Mercenary? Notes from My Life and Career", "D. Subbarao, former RBI Governor (memoir)"],
+            ["2024", "Why Bharat Matters", "S. Jaishankar, External Affairs Minister"],
+            ["2024", "Knife", "Salman Rushdie, about the 2022 attack on him"],
+            ["2025", "Mother Mary Comes to Me", "Arundhati Roy (memoir about her mother)"],
+            ["2025", "Why the Constitution Matters", "D. Y. Chandrachud, former Chief Justice of India"],
+            ["2025", "How India Scaled Mt G20", "Amitabh Kant, India’s G20 Sherpa"],
+            ["2025", "Diyaslai", "Kailash Satyarthi, Nobel Peace laureate (autobiography)"],
+            ["2025", "The Undying Light: A Personal History of Independent India", "Gopalkrishna Gandhi"],
+            ["2025", "M. S. Swaminathan: The Man Who Fed India", "Priyambada Jayakumar (biography)"],
+            ["2025", "A Different Kind of Power", "Jacinda Ardern"],
+            ["2025", "The One: Cricket, My Life and More", "Shikhar Dhawan"],
+            ["Nov 2026", "Belonging: A Journey of Love", "Sonia Gandhi (memoir, published by HarperCollins India)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Recent memoirs by people at the top",
+          "phrase": "Mercenary Subbarao, Bharat Jaishankar, Constitution Chandrachud, Belonging Sonia.",
+          "letters": [
+            ["Mercenary", "Just A Mercenary? – D. Subbarao (2024)"],
+            ["Bharat", "Why Bharat Matters – S. Jaishankar (2024)"],
+            ["Constitution", "Why the Constitution Matters – D. Y. Chandrachud (2025)"],
+            ["Belonging", "Belonging: A Journey of Love – Sonia Gandhi (2026)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "books-traps",
+      "title": "Classic exam traps",
+      "icon": "⚠️",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Pairs that are often swapped",
+          "items": [
+            "**The Discovery of India** (Nehru) vs **India Wins Freedom** (Maulana Azad) vs **India Divided** (Rajendra Prasad).",
+            "**Wings of Fire** (Kalam, autobiography) vs **Ignited Minds** (Kalam) vs **Wings to Our Hopes** (President Murmu’s speeches).",
+            "**The Argumentative Indian** is Amartya Sen, not Shashi Tharoor.",
+            "**The Accidental Prime Minister** is by Sanjaya Baru, not by Manmohan Singh himself.",
+            "**Poverty and Un-British Rule in India** is Dadabhai Naoroji; **The Problem of the Rupee** is B. R. Ambedkar.",
+            "**Advice and Dissent** is Y. V. Reddy; **Overdraft** is Urjit Patel; **Forks in the Road** is C. Rangarajan.",
+            "**The Third Pillar** (Rajan) argues that community is the third pillar besides the State and markets."
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Freedom-era books",
+          "phrase": "Nehru Discovers, Azad Wins, Prasad Divides, Gandhi Experiments, Naoroji Drains.",
+          "letters": [
+            ["Nehru", "The Discovery of India"],
+            ["Azad", "India Wins Freedom"],
+            ["Prasad", "India Divided"],
+            ["Gandhi", "My Experiments with Truth"],
+            ["Naoroji", "Poverty and Un-British Rule in India (drain theory)"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Raghuram Rajan: Fault Lines (2010), I Do What I Do (2017), The Third Pillar (2019), Breaking the Mould (2023, with Rohit Lamba).",
+    "Y. V. Reddy: Advice and Dissent (2017).",
+    "D. Subbarao: Who Moved My Interest Rate? (2016) and Just A Mercenary? (2024).",
+    "Urjit Patel: Overdraft – Saving the Indian Saver (2020); C. Rangarajan: Forks in the Road (2022).",
+    "Viral Acharya (Deputy Governor): Quest for Restoring Financial Stability in India (2020).",
+    "Amartya Sen: Development as Freedom, The Argumentative Indian, The Idea of Justice, Home in the World.",
+    "Abhijit Banerjee and Esther Duflo: Poor Economics (2011) and Good Economics for Hard Times (2019).",
+    "Adam Smith: The Wealth of Nations (1776); Keynes: The General Theory (1936); Piketty: Capital in the Twenty-First Century.",
+    "Nehru: The Discovery of India; Azad: India Wins Freedom; Rajendra Prasad: India Divided.",
+    "Kalam: Wings of Fire (with Arun Tiwari), Ignited Minds, India 2020; Pranab Mukherjee: The Presidential Years.",
+    "S. Jaishankar: The India Way (2020) and Why Bharat Matters (2024).",
+    "International Booker 2025: Heart Lamp by Banu Mushtaq (Kannada), translated by Deepa Bhasthi.",
+    "Booker 2025: Flesh by David Szalay; Booker 2026: The End of Everything by M. John Harrison.",
+    "International Booker 2026: Taiwan Travelogue by Yáng Shuāng-zǐ, translated by Lin King.",
+    "Arundhati Roy: The God of Small Things (Booker 1997) and Mother Mary Comes to Me (2025).",
+    "Sonia Gandhi’s memoir Belonging: A Journey of Love was published in November 2026."
+  ],
+  "mindmap": {
+    "center": "Books & Authors",
+    "branches": [
+      { "label": "RBI governors", "children": ["Rajan: The Third Pillar", "Reddy: Advice and Dissent", "Subbarao: Just A Mercenary?", "Patel: Overdraft", "Rangarajan: Forks in the Road"] },
+      { "label": "Economists", "children": ["Sen: Development as Freedom", "Banerjee-Duflo: Poor Economics", "Smith: Wealth of Nations", "Naoroji: drain theory"] },
+      { "label": "Leaders", "children": ["Nehru: Discovery of India", "Kalam: Wings of Fire", "Jaishankar: Why Bharat Matters", "Pranab: Presidential Years"] },
+      { "label": "Prize winners", "children": ["Tagore: Gitanjali", "Banu Mushtaq: Heart Lamp", "Szalay: Flesh", "Harrison: End of Everything"] },
+      { "label": "Sports", "children": ["Sachin: Playing It My Way", "Mary Kom: Unbreakable", "Bindra: A Shot at History", "Dhawan: The One"] },
+      { "label": "2024–2026", "children": ["Rushdie: Knife", "Roy: Mother Mary Comes to Me", "Chandrachud: Constitution", "Sonia Gandhi: Belonging"] }
+    ]
+  }
+}

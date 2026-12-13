@@ -1,0 +1,273 @@
+{
+  "id": "national-parks",
+  "sections": [
+    {
+      "id": "pa-types",
+      "title": "Types of Protected Areas",
+      "icon": "🛡️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "India's protected areas are set up under the **Wildlife (Protection) Act, 1972**. The Act provides for four kinds of protected areas: **National Parks**, **Wildlife Sanctuaries**, **Conservation Reserves** and **Community Reserves** (the last two were added by the **2002 amendment**). A national park has the strictest protection: no grazing and no private rights are allowed inside. A sanctuary allows some regulated human activity. **Tiger reserves** are notified under the same Act on the advice of the **National Tiger Conservation Authority (NTCA)**. **Biosphere reserves** are different: they are not created under the 1972 Act but under the UNESCO **Man and the Biosphere (MAB)** idea, and they have a **core**, a **buffer** and a **transition** zone."
+        },
+        {
+          "type": "table",
+          "title": "National park vs sanctuary vs biosphere reserve",
+          "headers": ["Feature", "National Park", "Wildlife Sanctuary", "Biosphere Reserve"],
+          "rows": [
+            ["Legal basis", "Wildlife (Protection) Act, 1972", "Wildlife (Protection) Act, 1972", "UNESCO MAB programme (1971); notified by the Centre"],
+            ["Human activity", "Not allowed (no grazing, no private rights)", "Limited, regulated activity allowed", "Allowed in buffer and transition zones"],
+            ["Purpose", "Protect a whole habitat", "Protect a species or group", "Conserve an ecosystem with people living around it"],
+            ["Declared by", "State government (the Centre in some cases)", "State government (the Centre in some cases)", "Central government (MoEFCC)"],
+            ["Boundary change", "Only on the recommendation of the National Board for Wildlife", "Only on the recommendation of the National Board for Wildlife", "Decided by the Centre"],
+            ["Zones", "No formal zones", "No formal zones", "Core, buffer and transition"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "layers",
+          "title": "Zones of a biosphere reserve",
+          "items": [
+            ["Core zone", "Fully protected; no human activity"],
+            ["Buffer zone", "Research, education, limited use"],
+            ["Transition zone", "Villages, farming, sustainable use"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "The 2022 amendment",
+          "text": "The **Wildlife (Protection) Amendment Act, 2022** cut the number of schedules from six to **four** and brought the law in line with **CITES**. Wildlife and forests were moved from the State List to the **Concurrent List** by the **42nd Amendment (1976)**."
+        }
+      ]
+    },
+    {
+      "id": "np-records",
+      "title": "National Park Firsts and Records",
+      "icon": "🏆",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "India's **first national park** was set up in **1936** as **Hailey National Park** in present-day Uttarakhand, named after Governor **Malcolm Hailey**. It was renamed **Ramganga National Park** after Independence and then **Jim Corbett National Park** in **1956**, after the hunter-turned-conservationist **Jim Corbett**. It is also the place where **Project Tiger** was launched in **1973**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Records to remember",
+          "rows": [
+            ["First national park", "Hailey NP (1936), now Jim Corbett NP, Uttarakhand"],
+            ["Largest national park", "Hemis National Park, Ladakh"],
+            ["Smallest national park", "South Button Island NP, Andaman and Nicobar Islands"],
+            ["Only floating national park", "Keibul Lamjao, on Loktak Lake, Manipur (home of the sangai deer)"],
+            ["First marine national park", "Marine National Park, Gulf of Kachchh, Gujarat"],
+            ["Largest tiger reserve", "Nagarjunsagar-Srisailam, Andhra Pradesh"],
+            ["Smallest tiger reserve", "Bor Tiger Reserve, Maharashtra"],
+            ["State with most tiger reserves", "Madhya Pradesh (9)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Corbett's three names",
+          "phrase": "Hailey Ran to Jim: 36, then Ramganga, then Corbett in 56",
+          "letters": [
+            ["Hailey", "Hailey National Park, 1936"],
+            ["Ran", "Ramganga National Park, after Independence"],
+            ["Jim", "Jim Corbett National Park, 1956"]
+          ],
+          "note": "First national park, first tiger reserve under Project Tiger (1973)."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Largest park vs largest tiger reserve",
+          "text": "**Hemis (Ladakh)** is the largest **national park**. **Nagarjunsagar-Srisailam (Andhra Pradesh)** is the largest **tiger reserve**. Do not mix them up."
+        }
+      ]
+    },
+    {
+      "id": "project-tiger",
+      "title": "Project Tiger and Tiger Reserves",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Project Tiger** was launched on **1 April 1973** at Jim Corbett National Park with **9 tiger reserves**. The **National Tiger Conservation Authority (NTCA)** was set up in **2005-06** through an amendment to the Wildlife Act and is chaired by the **Union Environment Minister**. Tiger numbers are counted every four years in the **All India Tiger Estimation**. The 2022 round put the population at **3,682** (range 3,167 to 3,925), about 75% of the world's wild tigers. The 2026 round began in January 2026. To mark 50 years of Project Tiger, India launched the **International Big Cat Alliance (IBCA)** in April 2023 at Mysuru."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Tiger reserve count (as of December 2026)",
+          "text": "India has **58 tiger reserves** across 18 states as of **December 2026**. The newest is **Madhav Tiger Reserve** in Shivpuri, **Madhya Pradesh**, notified in **March 2025** as the **58th**. It is MP's **9th** tiger reserve, the most of any state."
+        },
+        {
+          "type": "table",
+          "title": "Newest tiger reserves",
+          "headers": ["No.", "Tiger reserve", "State", "Year"],
+          "rows": [
+            ["58th", "Madhav", "Madhya Pradesh", "March 2025"],
+            ["57th", "Ratapani", "Madhya Pradesh", "December 2024"],
+            ["56th", "Guru Ghasidas-Tamor Pingla", "Chhattisgarh", "November 2024"],
+            ["55th", "Dholpur-Karauli", "Rajasthan", "2023"],
+            ["54th", "Veerangana Durgavati", "Madhya Pradesh", "2023"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Last three reserves",
+          "phrase": "Gurus Rate Madhav: 56, 57, 58",
+          "letters": [
+            ["Gurus", "Guru Ghasidas-Tamor Pingla, Chhattisgarh (56th)"],
+            ["Rate", "Ratapani, Madhya Pradesh (57th)"],
+            ["Madhav", "Madhav, Madhya Pradesh (58th)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "project-cheetah",
+      "title": "Project Cheetah",
+      "icon": "🐆",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The cheetah was declared **extinct in India in 1952**. **Project Cheetah** brought the animal back on **17 September 2022**, when **8 cheetahs from Namibia** were released at **Kuno National Park** in Sheopur, **Madhya Pradesh**. It was the world's first intercontinental move of a large wild carnivore for reintroduction. It is run by the MoEFCC through the **NTCA**."
+        },
+        {
+          "type": "timeline",
+          "title": "Project Cheetah timeline",
+          "items": [
+            ["17 Sep 2022", "8 cheetahs from Namibia released at Kuno National Park"],
+            ["Feb 2023", "12 cheetahs arrive from South Africa"],
+            ["Apr 2025", "Gandhi Sagar Wildlife Sanctuary (MP) becomes the second cheetah home"],
+            ["Feb 2026", "9 cheetahs arrive from Botswana"],
+            ["Oct 2026", "Veerangana Durgavati Tiger Reserve (MP) receives two cheetahs as the third habitat"],
+            ["Nov 2026", "Population reported at about 62, most of them born in India"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Three source countries",
+          "text": "Cheetahs came from **Namibia (2022)**, **South Africa (2023)** and **Botswana (2026)**. **Kenya** and **Tanzania** are common wrong options. **Banni grasslands (Gujarat)** are planned as a further habitat."
+        }
+      ]
+    },
+    {
+      "id": "famous-parks",
+      "title": "Kaziranga, Gir and Other Famous Parks",
+      "icon": "🦏",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Signature parks",
+          "rows": [
+            ["Kaziranga NP (Assam)", "Largest population of the one-horned rhinoceros; UNESCO site (1985); tiger reserve since 2006"],
+            ["Gir NP (Gujarat)", "Only wild home of the Asiatic lion; the 2025 lion count put the number at 891"],
+            ["Kuno NP (Madhya Pradesh)", "First home of reintroduced cheetahs (2022)"],
+            ["Manas NP (Assam)", "Tiger, project elephant and biosphere reserve; UNESCO natural site; borders Bhutan"],
+            ["Sundarbans NP (West Bengal)", "Tigers in mangroves; part of the world's largest mangrove forest"],
+            ["Dachigam NP (Jammu and Kashmir)", "Hangul (Kashmir stag)"],
+            ["Eravikulam NP (Kerala)", "Nilgiri tahr; Neelakurinji blooms"],
+            ["Silent Valley NP (Kerala)", "Lion-tailed macaque; saved from a dam in the 1980s"],
+            ["Desert NP (Rajasthan)", "Great Indian Bustard"],
+            ["Bhitarkanika NP (Odisha)", "Saltwater crocodiles; mangroves"],
+            ["Keibul Lamjao NP (Manipur)", "Sangai (brow-antlered deer)"],
+            ["Namdapha NP (Arunachal Pradesh)", "Four big cats: tiger, leopard, snow leopard, clouded leopard"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "State-wise famous parks",
+          "headers": ["State", "Parks / reserves"],
+          "rows": [
+            ["Madhya Pradesh", "Kanha, Bandhavgarh, Pench, Panna, Satpura, Kuno, Madhav"],
+            ["Rajasthan", "Ranthambore, Sariska, Mukundra Hills, Keoladeo, Desert NP"],
+            ["Karnataka", "Bandipur, Nagarhole, Bhadra, Kudremukh"],
+            ["Maharashtra", "Tadoba-Andhari, Pench, Melghat, Sanjay Gandhi NP (Mumbai)"],
+            ["Uttarakhand", "Jim Corbett, Rajaji, Valley of Flowers, Nanda Devi"],
+            ["Uttar Pradesh", "Dudhwa"],
+            ["Kerala", "Periyar, Eravikulam, Silent Valley"],
+            ["Himachal Pradesh", "Great Himalayan NP, Pin Valley"],
+            ["Assam", "Kaziranga, Manas, Nameri, Orang"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Park and its animal",
+          "phrase": "Kazi Rides Rhino, Gir Grows Lions, Kuno Keeps Cheetahs, Dachi Has Hangul",
+          "letters": [
+            ["Kaziranga", "One-horned rhinoceros"],
+            ["Gir", "Asiatic lion"],
+            ["Kuno", "African cheetah"],
+            ["Dachigam", "Hangul (Kashmir stag)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biosphere-reserves",
+      "title": "Biosphere Reserves and UNESCO's Network",
+      "icon": "🌳",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "India has **18 biosphere reserves**. The first was the **Nilgiri Biosphere Reserve (1986)**, spread over Tamil Nadu, Kerala and Karnataka. As of **December 2026**, **13** of them are part of UNESCO's **World Network of Biosphere Reserves (WNBR)** under the MAB programme. Nilgiri was the first Indian reserve to join the network (2000). The newest Indian entry is the **Cold Desert Biosphere Reserve** in **Himachal Pradesh** (2025)."
+        },
+        {
+          "type": "table",
+          "title": "India's 13 UNESCO biosphere reserves",
+          "headers": ["Reserve", "State(s)", "Joined WNBR"],
+          "rows": [
+            ["Nilgiri", "Tamil Nadu, Kerala, Karnataka", "2000"],
+            ["Gulf of Mannar", "Tamil Nadu", "2001"],
+            ["Sundarban", "West Bengal", "2001"],
+            ["Nanda Devi", "Uttarakhand", "2004"],
+            ["Nokrek", "Meghalaya", "2009"],
+            ["Pachmarhi", "Madhya Pradesh", "2009"],
+            ["Similipal", "Odisha", "2009"],
+            ["Achanakmar-Amarkantak", "Madhya Pradesh, Chhattisgarh", "2012"],
+            ["Great Nicobar", "Andaman and Nicobar Islands", "2013"],
+            ["Agasthyamala", "Kerala, Tamil Nadu", "2016"],
+            ["Khangchendzonga", "Sikkim", "2018"],
+            ["Panna", "Madhya Pradesh", "2020"],
+            ["Cold Desert", "Himachal Pradesh", "2025"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Count trap",
+          "text": "Older books say India has **12** UNESCO biosphere reserves. After **Cold Desert** joined in **2025**, the number is **13** out of **18**. The five not in the UNESCO list include **Manas**, **Dibru-Saikhowa**, **Dehang-Dibang**, **Kachchh** and **Seshachalam**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Protected areas come under the Wildlife (Protection) Act, 1972; conservation and community reserves were added in 2002.",
+    "No grazing or private rights are allowed in a national park; limited activity is allowed in a sanctuary.",
+    "First national park: Hailey NP (1936), renamed Ramganga and then Jim Corbett NP (1956).",
+    "Largest national park: Hemis (Ladakh); smallest: South Button Island (Andaman and Nicobar).",
+    "Keibul Lamjao on Loktak Lake (Manipur) is the only floating national park.",
+    "Project Tiger began on 1 April 1973 with 9 reserves; NTCA is chaired by the Union Environment Minister.",
+    "India has 58 tiger reserves as of December 2026; the 58th is Madhav (MP, March 2025).",
+    "Madhya Pradesh has the most tiger reserves (9); the largest reserve is Nagarjunsagar-Srisailam.",
+    "Tiger count 2022: 3,682; the next estimation round began in January 2026.",
+    "Project Cheetah began on 17 September 2022 at Kuno NP with 8 cheetahs from Namibia.",
+    "Cheetahs came from Namibia (2022), South Africa (2023) and Botswana (2026).",
+    "Gandhi Sagar WLS (2025) and Veerangana Durgavati TR (2026) are the second and third cheetah homes.",
+    "Kaziranga: one-horned rhino; Gir: Asiatic lion (891 in the 2025 count).",
+    "India has 18 biosphere reserves; 13 are in UNESCO's network (Cold Desert added in 2025).",
+    "First biosphere reserve: Nilgiri (1986), also the first Indian entry in UNESCO's network (2000).",
+    "International Big Cat Alliance was launched in April 2023 at Mysuru."
+  ],
+  "mindmap": {
+    "center": "Parks and Reserves",
+    "branches": [
+      { "label": "Law", "children": ["Wildlife Act 1972", "NP, WLS, CR, Community", "2022 amendment: 4 schedules"] },
+      { "label": "Records", "children": ["First: Corbett 1936", "Largest: Hemis", "Smallest: South Button", "Floating: Keibul Lamjao"] },
+      { "label": "Project Tiger", "children": ["1 April 1973", "58 reserves (Dec 2026)", "Newest: Madhav, MP", "MP has 9 reserves", "3,682 tigers (2022)"] },
+      { "label": "Project Cheetah", "children": ["Kuno, 17 Sep 2022", "Namibia, SA, Botswana", "Gandhi Sagar 2025", "Veerangana Durgavati 2026"] },
+      { "label": "Famous parks", "children": ["Kaziranga: rhino", "Gir: Asiatic lion", "Dachigam: hangul", "Eravikulam: Nilgiri tahr"] },
+      { "label": "Biosphere reserves", "children": ["18 in India", "13 in UNESCO network", "Nilgiri first 1986", "Cold Desert 2025"] }
+    ]
+  }
+}
