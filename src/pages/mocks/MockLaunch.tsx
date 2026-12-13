@@ -32,6 +32,8 @@ export default function MockLaunch() {
   const [error, setError] = useState<string | null>(null)
   const [englishSource, setEnglishSourceState] = useState<EnglishSource>(() => getEnglishSource())
   const abortRef = useRef<AbortController | null>(null)
+  const finishRef = useRef<AbortController | null>(null)
+  const [finishing, setFinishing] = useState(false)
 
   if (!examOk || !kindOk) return <Navigate to="/mocks" replace />
   const examId = examParam
@@ -69,8 +71,11 @@ export default function MockLaunch() {
     setProgress({ done: 0, total: 1, label: 'Preparing your paper…' })
     const controller = new AbortController()
     abortRef.current = controller
+    const finish = new AbortController()
+    finishRef.current = finish
+    setFinishing(false)
     try {
-      const paper = await composePaper(req, { signal: controller.signal, onProgress: setProgress })
+      const paper = await composePaper(req, { signal: controller.signal, finishEnglishNow: finish.signal, onProgress: setProgress })
       const attempt = newAttempt(paper)
       saveActive(attempt)
       navigate(`/mocks/test/${attempt.id}`)
@@ -87,6 +92,7 @@ export default function MockLaunch() {
       setProgress(null)
     } finally {
       abortRef.current = null
+      finishRef.current = null
     }
   }
 
@@ -286,6 +292,24 @@ export default function MockLaunch() {
             <div className="mt-4 h-2.5 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-700">
               <div className="h-full rounded-full bg-indigo-600 transition-all" style={{ width: `${Math.max(4, (progress.done / Math.max(1, progress.total)) * 100)}%` }} />
             </div>
+            {englishSource === 'ai' && progress.label.includes('English') && (
+              <>
+                <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">
+                  Fresh AI questions are written and then double-checked by a second model, which can take a minute or two.
+                </p>
+                <button
+                  type="button"
+                  disabled={finishing}
+                  onClick={() => {
+                    setFinishing(true)
+                    finishRef.current?.abort()
+                  }}
+                  className="mt-3 w-full rounded-xl bg-indigo-600 py-2 text-sm font-semibold text-white hover:bg-indigo-500 disabled:opacity-60"
+                >
+                  {finishing ? 'Finishing with curated questions…' : 'Don’t wait: use curated questions for the rest'}
+                </button>
+              </>
+            )}
             <button type="button" onClick={() => abortRef.current?.abort()} className="mt-5 w-full rounded-xl border border-slate-300 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-700">
               Cancel
             </button>

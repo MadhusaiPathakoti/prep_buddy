@@ -33,6 +33,8 @@ export interface ComposeRequest {
 export interface ComposeOptions {
   signal?: AbortSignal
   onProgress?: (p: { done: number; total: number; label: string }) => void
+  /** See FetchEnglishPaperOptions.finishNow: stop AI English generation and fill the rest from the curated bank. */
+  finishEnglishNow?: AbortSignal
 }
 
 const MAX_SYNC_ATTEMPTS = 12
@@ -186,6 +188,7 @@ export async function composePaper(req: ComposeRequest, opts: ComposeOptions = {
       difficulty,
       {
         signal: opts.signal,
+        finishNow: opts.finishEnglishNow,
         onProgress: (ready) => {
           englishReady = ready
           emit()

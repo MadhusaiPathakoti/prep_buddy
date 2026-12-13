@@ -42,6 +42,9 @@ export interface FetchEnglishPaperOptions {
   signal?: AbortSignal
   /** Verified questions ready so far, out of the paper total (never above the total). */
   onProgress?: (ready: number, total: number) => void
+  /** Fired by the visitor's "use curated questions for the rest": in-flight AI calls stop, questions already verified are
+   *  kept, and the curated bank fills the rest straight away. */
+  finishNow?: AbortSignal
 }
 export interface FetchEnglishOptions {
   signal?: AbortSignal
@@ -820,7 +823,14 @@ export async function fetchEnglishPaper(
   const stats: EnglishRunStats = { difficulty, total, outcome: 'running', rounds: 0, retries: 0, http: {}, upstream: {}, calls: [], topics: {}, models: {}, tokens: {}, independence: { provider: 0, model: 0, same: 0, unknown: 0 }, consensus: { confirmed: 0, disagreed: 0, single: 0 }, source: { seed: 0, bank: 0, ai: 0 }, repeats: 0, phaseMs: { generate: 0, solve: 0, total: 0 } }
   lastStats = stats
   provenance = new Map()
-  const env: Env = { signal, stats, cooldownUntil: 0, round: 0, nextStart: { generate: 0, solve: 0 }, inFlight: { generate: 0, solve: 0 } }
+  // AI calls listen to their own signal, so "finish now" can cut them short without counting as a cancel of the whole paper.
+  const net = new AbortController()
+  const stopNet = () => net.abort()
+  if (signal?.aborted || opts.finishNow?.aborted) net.abort()
+  signal?.addEventListener('abort', stopNet, { once: true })
+  opts.finishNow?.addEventListener('abort', stopNet, { once: true })
+  const stopped = () => !!opts.finishNow?.aborted
+  const env: Env = { signal: net.signal, stats, cooldownUntil: 0, round: 0, nextStart: { generate: 0, solve: 0 }, inFlight: { generate: 0, solve: 0 } }
   const tstat = (t: EnglishTopicId) => (stats.topics[t] ??= newTopicStats(t))
 
   const slots: Slot[] = requests.map((r) => ({ topic: r.topic, count: r.count, pool: [], have: 0, reserve: [] }))
@@ -1086,7 +1096,7 @@ export async function fetchEnglishPaper(
 
   let nextId = 0
   const generateTask = async (slot: Slot, ask: number) => {
-    if (slot.have >= slot.count || fatal || runError) return
+    if (slot.have >= slot.count || fatal || runError || stopped()) return
     throwIfAborted(signal)
     const topic = slot.topic
     const ts = tstat(topic)
@@ -1150,7 +1160,7 @@ export async function fetchEnglishPaper(
     }
     for (let round = 1; round <= (curated ? 0 : T.maxRounds); round++) {
       const short = slots.filter((s) => s.have < s.count)
-      if (!short.length) break
+      if (!short.length || stopped()) break
       if (round > 1 && Date.now() - startedAt > T.deadlineMs) {
         deadlineHit = true
         break
@@ -1167,6 +1177,10 @@ export async function fetchEnglishPaper(
       await Promise.all(tasks.map((t) => genGate.run(() => generateTask(t.slot, t.ask))))
       await flushItems()
       throwIfAborted(signal)
+      if (stopped()) {
+        if (T.lenientLadder) for (const s of short) if (s.have < s.count) promoteReserve(s)
+        break
+      }
       if (runError) throw runError
       if (fatal) break
       // The ladder: still short after round 1 -> use the solver-agreed-but-flagged groups before spending more calls.
@@ -1187,7 +1201,8 @@ export async function fetchEnglishPaper(
       else if (deadlineHit) reason = 'timeout'
       else if (stats.calls.length === 0) reason = 'network'
       else reason = 'quality'
-      const failure = new EnglishPrepareError(reason, message)
+      if (stopped() && !fatal) reason = 'timeout'
+      const failure = new EnglishPrepareError(reason, stopped() ? 'You chose to finish with curated questions.' : message)
       // Degrade to the curated bank instead of failing the paper.
       for (let attempt = 0; attempt < 2; attempt++) for (const s of slots) if (s.have < s.count) takeFromSeed(s, s.count - s.have)
       stillShort = slots.some((s) => s.have < s.count)
