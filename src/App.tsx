@@ -78,6 +78,7 @@ const FamilyTree = lazy(() => import('./pages/games/FamilyTree'))
 const StatementConclusions = lazy(() => import('./pages/games/StatementConclusions'))
 const StatementArguments = lazy(() => import('./pages/games/StatementArguments'))
 const StatementEffect = lazy(() => import('./pages/games/StatementEffect'))
+const CourseOfAction = lazy(() => import('./pages/games/CourseOfAction'))
 const CodedInequality = lazy(() => import('./pages/games/CodedInequality'))
 const NumberLetterSeries = lazy(() => import('./pages/games/NumberLetterSeries'))
 const CodingDecoding = lazy(() => import('./pages/games/CodingDecoding'))
@@ -245,6 +246,7 @@ export default function App() {
           <Route path="/reasoning/statement-conclusions" element={<StatementConclusions />} />
           <Route path="/reasoning/statement-arguments" element={<StatementArguments />} />
           <Route path="/reasoning/statement-effect" element={<StatementEffect />} />
+          <Route path="/reasoning/course-of-action" element={<CourseOfAction />} />
           <Route path="/reasoning/coded-inequality" element={<CodedInequality />} />
           <Route path="/reasoning/number-letter-series" element={<NumberLetterSeries />} />
           <Route path="/reasoning/coding-decoding" element={<CodingDecoding />} />

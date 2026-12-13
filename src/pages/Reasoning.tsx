@@ -108,6 +108,13 @@ export const REASONING_GAMES = [
     icon: '⇢',
   },
   {
+    id: 'course-of-action',
+    title: 'Statement & Course of Action',
+    description: 'Mains level · a problem and two or three suggested steps — decide which are practical and fair enough to follow. Every course explained after the session.',
+    to: '/reasoning/course-of-action',
+    icon: '🛠️',
+  },
+  {
     id: 'coded-inequality',
     title: 'Coded Inequality',
     description: 'Symbols like @ # % $ & ^ stand for "greater than", "not less than", "neither greater nor less than"… Decode the statements (clauses sharing a letter) and decide which of two or three conclusions follow.',
