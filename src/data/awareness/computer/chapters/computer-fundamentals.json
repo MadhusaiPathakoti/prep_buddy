@@ -1,0 +1,342 @@
+{
+  "id": "computer-fundamentals",
+  "sections": [
+    {
+      "id": "what-is-a-computer",
+      "title": "What Is a Computer?",
+      "icon": "💻",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **computer** is an electronic device that **accepts data** (input), **processes** it according to a set of instructions (a program), **stores** it and **produces results** (output). The word comes from the Latin **computare**, 'to calculate'."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Basic terms",
+          "rows": [
+            ["Hardware", "The physical parts you can touch: CPU, keyboard, monitor, disk"],
+            ["Software", "Programs and instructions that tell the hardware what to do"],
+            ["Firmware", "Software stored permanently in a hardware chip (e.g. BIOS in ROM)"],
+            ["Liveware / Peopleware", "The people who use and run computers: users, operators, programmers"],
+            ["Program", "An ordered set of instructions to solve a problem"],
+            ["Instruction", "A single command given to the computer"],
+            ["Peripheral", "A device connected outside the CPU: printer, scanner, mouse, speakers"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "**Charles Babbage** is called the **Father of the Computer**; his Analytical Engine (1837) had a 'mill' (processor) and a 'store' (memory). **Ada Lovelace** is called the first computer programmer."
+        }
+      ]
+    },
+    {
+      "id": "data-information",
+      "title": "Data, Information and the IPO Cycle",
+      "icon": "🔄",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Data vs information",
+          "headers": ["Data", "Information"],
+          "rows": [
+            ["Raw, unorganised facts and figures", "Processed, organised and meaningful data"],
+            ["Input to processing", "Output of processing"],
+            ["Example: 72, 85, 64 (marks)", "Example: class average is 73.7"],
+            ["May have no meaning on its own", "Helps in decision-making"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "cycle",
+          "title": "The IPO (IPOS) cycle",
+          "items": [
+            ["Input", "Data enters via input devices"],
+            ["Process", "CPU works on the data"],
+            ["Output", "Results shown or printed"],
+            ["Storage", "Data and results saved"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "GIGO",
+          "text": "**GIGO = Garbage In, Garbage Out.** A computer cannot judge its input: wrong data or wrong instructions give wrong results, however fast the machine."
+        }
+      ]
+    },
+    {
+      "id": "block-diagram",
+      "title": "Block Diagram of a Computer",
+      "icon": "🧩",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Every computer, from a phone to a supercomputer, has the same functional units: an **input unit**, a **Central Processing Unit (CPU)**, a **memory / storage unit** and an **output unit**. The CPU itself has the **ALU**, the **Control Unit (CU)** and **registers**."
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Functional units",
+          "items": [
+            ["Input unit", "Keyboard, mouse, scanner"],
+            ["Memory unit", "Holds data and programs"],
+            ["CPU: ALU + CU", "Calculates, compares, controls"],
+            ["Output unit", "Monitor, printer, speaker"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Who does what",
+          "rows": [
+            ["ALU (Arithmetic Logic Unit)", "Does arithmetic (+, −, ×, ÷) and logical operations (AND, OR, NOT, comparisons)"],
+            ["Control Unit (CU)", "Directs and coordinates all units; fetches and decodes instructions. It does not process data itself"],
+            ["Registers", "Tiny, fastest storage inside the CPU"],
+            ["Primary memory", "RAM and ROM, directly accessible by the CPU"],
+            ["Secondary storage", "HDD, SSD, pen drive: permanent, larger, slower"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "The **CPU is the 'brain'** of the computer, but the unit that acts like the **nervous system / manager** is the **Control Unit**. The **motherboard** is the main circuit board, not the brain."
+        }
+      ]
+    },
+    {
+      "id": "von-neumann",
+      "title": "Stored-Program Concept and Architectures",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "In 1945 **John von Neumann** described the **stored-program concept**: the program and the data are both kept in the **same memory**, so the computer can be re-programmed simply by loading a new program. Almost all modern computers follow this **Von Neumann architecture**."
+        },
+        {
+          "type": "table",
+          "title": "Von Neumann vs Harvard",
+          "headers": ["Feature", "Von Neumann", "Harvard"],
+          "rows": [
+            ["Memory", "One memory for both instructions and data", "Separate memories for instructions and data"],
+            ["Bus", "Shared bus", "Separate buses"],
+            ["Speed", "Slower: instructions and data take turns (Von Neumann bottleneck)", "Faster: both can be fetched together"],
+            ["Used in", "General-purpose PCs", "Microcontrollers, digital signal processors"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "**EDVAC** was designed on the stored-program idea; **EDSAC** (1949, Cambridge) was the first practical stored-program computer in regular use."
+        }
+      ]
+    },
+    {
+      "id": "characteristics",
+      "title": "Characteristics of a Computer",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Strengths",
+          "rows": [
+            ["Speed", "Millions of instructions per second; measured in MIPS and FLOPS"],
+            ["Accuracy", "Errors come from wrong data or programs (GIGO), not from the machine"],
+            ["Diligence", "Never tires or loses concentration; the 1000th calculation is as accurate as the first"],
+            ["Versatility", "Can do very different jobs: typing, games, banking, design"],
+            ["Storage", "Stores huge amounts of data and recalls it instantly"],
+            ["Automation", "Once started, follows a program to the end without human help"],
+            ["Reliability", "Gives consistent results for the same input"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Remember the strengths",
+          "phrase": "SADVSAR — 'Sad Visitors Sing A Rap'",
+          "letters": [["S", "Speed"], ["A", "Accuracy"], ["D", "Diligence"], ["V", "Versatility"], ["S", "Storage"], ["A", "Automation"], ["R", "Reliability"]]
+        },
+        {
+          "type": "bullets",
+          "title": "Limitations",
+          "items": [
+            "**No IQ**: it cannot think on its own; it only follows instructions",
+            "**No feelings** or emotions, and no common sense",
+            "**No decision-making** of its own beyond what is programmed",
+            "Depends on electricity and on correct input (GIGO)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speed-units",
+      "title": "Measuring Speed",
+      "icon": "⏱️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Time units",
+          "headers": ["Unit", "Symbol", "Value"],
+          "rows": [
+            ["Millisecond", "ms", "10⁻³ second"],
+            ["Microsecond", "µs", "10⁻⁶ second"],
+            ["Nanosecond", "ns", "10⁻⁹ second"],
+            ["Picosecond", "ps", "10⁻¹² second"],
+            ["Femtosecond", "fs", "10⁻¹⁵ second"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Speed measures",
+          "rows": [
+            ["Hertz (Hz)", "Clock speed of a processor: cycles per second (GHz today)"],
+            ["MIPS", "Million Instructions Per Second: general processing speed"],
+            ["FLOPS", "Floating-point Operations Per Second: used for supercomputers"],
+            ["Petaflop / Exaflop", "10¹⁵ / 10¹⁸ FLOPS"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "text": "Supercomputer speed is quoted in **FLOPS**, not MIPS. An **exascale** computer does at least **10¹⁸** (a billion billion) calculations per second."
+        }
+      ]
+    },
+    {
+      "id": "types-by-data",
+      "title": "Types by Data Handled: Analog, Digital, Hybrid",
+      "icon": "🔀",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Classification by working principle",
+          "headers": ["Type", "Works on", "Examples"],
+          "rows": [
+            ["Analog", "Continuous, physical quantities (temperature, pressure, speed)", "Speedometer, thermometer, slide rule, voltmeter"],
+            ["Digital", "Discrete values: binary 0 and 1", "PCs, laptops, smartphones, calculators"],
+            ["Hybrid", "Both analog and digital: measures in analog, processes in digital", "ICU patient-monitoring systems, ECG machines, petrol-pump dispensers"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "Analog = **measures**; digital = **counts**. Digital computers are more accurate; analog ones are faster at measuring continuous change. Hybrid combines the speed of analog with the accuracy of digital."
+        }
+      ]
+    },
+    {
+      "id": "types-by-size",
+      "title": "Types by Size and Power",
+      "icon": "📏",
+      "blocks": [
+        {
+          "type": "figure",
+          "kind": "pyramid",
+          "title": "From most powerful to smallest",
+          "items": [
+            ["Supercomputer", "Weather, research, nuclear simulation"],
+            ["Mainframe", "Banks, railways: thousands of users"],
+            ["Minicomputer", "Mid-range: departments, small firms"],
+            ["Microcomputer", "PCs, laptops, tablets, phones"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Size-wise types",
+          "headers": ["Type", "Key points", "Examples"],
+          "rows": [
+            ["Supercomputer", "Fastest and costliest; thousands of processors in parallel; speed in FLOPS", "El Capitan, Frontier (USA); PARAM, AIRAWAT (India)"],
+            ["Mainframe", "Very large, reliable; serves hundreds or thousands of users at once; bulk data like bank transactions", "IBM Z series"],
+            ["Minicomputer (mid-range)", "Smaller than a mainframe; multi-user; for a department", "DEC PDP-8 (first successful minicomputer, 1965)"],
+            ["Microcomputer", "Built around a microprocessor; for one user", "Desktop, laptop, tablet, smartphone"],
+            ["Workstation", "Powerful single-user microcomputer for design and engineering", "CAD and animation systems"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "A **server** is a role, not a size: any computer that provides services (files, web pages, email) to other computers (**clients**) on a network is a server."
+        }
+      ]
+    },
+    {
+      "id": "types-by-purpose",
+      "title": "Types by Purpose and Embedded Systems",
+      "icon": "🎯",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "By purpose",
+          "rows": [
+            ["General-purpose computer", "Can do many kinds of jobs by changing the program: a PC"],
+            ["Special-purpose (dedicated) computer", "Built for one task: traffic-light controller, ATM, weather station"],
+            ["Embedded system", "A small computer built inside another device: washing machine, microwave, car airbag, smart TV"],
+            ["Microcontroller", "A single chip with CPU, memory and I/O, used in embedded systems"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Microcomputer forms",
+          "items": [
+            "**Desktop**: sits on a desk; separate monitor and keyboard",
+            "**Laptop / notebook**: portable, battery-powered",
+            "**Tablet**: touchscreen, no physical keyboard",
+            "**Smartphone / handheld (PDA)**: fits in the palm",
+            "**Wearables**: smartwatches and fitness bands"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "supercomputers-india",
+      "title": "Supercomputers and India",
+      "icon": "🇮🇳",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Milestones",
+          "items": [
+            ["1964", "CDC 6600, designed by Seymour Cray, often called the first supercomputer; Cray is the Father of Supercomputing"],
+            ["1988", "C-DAC (Centre for Development of Advanced Computing), Pune, set up to build Indian supercomputers"],
+            ["1991", "PARAM 8000, India's first supercomputer, built by C-DAC under Dr Vijay Bhatkar"],
+            ["2015", "National Supercomputing Mission (NSM) launched by MeitY and DST"],
+            ["2018", "Pratyush (IITM Pune) and Mihir (NCMRWF Noida): supercomputers for weather and climate"],
+            ["2022", "Frontier (USA) became the world's first exascale supercomputer"],
+            ["2023", "AIRAWAT, India's AI supercomputer at C-DAC Pune, entered the global TOP500 list"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "text": "The world ranking is the **TOP500** list, updated twice a year (June and November). **El Capitan** (USA) has led it since November 2024. Always check the latest list before an exam."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Computer = electronic device: input → process → output, plus storage (IPOS cycle). Word from Latin 'computare'.",
+    "Data = raw facts; information = processed, meaningful data.",
+    "GIGO = Garbage In, Garbage Out: wrong input gives wrong output.",
+    "CPU = ALU + Control Unit + registers. ALU does arithmetic and logic; CU directs and coordinates.",
+    "Von Neumann (1945): stored-program concept; one memory for instructions and data. Harvard: separate memories.",
+    "Characteristics: speed, accuracy, diligence, versatility, storage, automation, reliability. Limitation: no IQ, no feelings.",
+    "Diligence = never tires; versatility = can do many different jobs.",
+    "ms 10⁻³, µs 10⁻⁶, ns 10⁻⁹, ps 10⁻¹². Supercomputer speed in FLOPS; exascale = 10¹⁸ FLOPS.",
+    "Analog = continuous (speedometer); digital = discrete binary (PC); hybrid = both (ICU monitor, petrol pump).",
+    "By size: supercomputer > mainframe > minicomputer > microcomputer.",
+    "Mainframes serve thousands of users (banks); first successful minicomputer was DEC PDP-8.",
+    "Embedded system = computer inside another device (washing machine, airbag).",
+    "Seymour Cray = Father of Supercomputing (CDC 6600). India's first supercomputer: PARAM 8000 (1991, C-DAC, Vijay Bhatkar).",
+    "Frontier (USA, 2022) was the first exascale computer; AIRAWAT is India's AI supercomputer."
+  ],
+  "mindmap": {
+    "center": "Computer Fundamentals",
+    "branches": [
+      { "label": "Basics", "children": ["Input, process, output", "Data vs information", "GIGO", "Hardware, software, firmware"] },
+      { "label": "Block diagram", "children": ["Input unit", "CPU: ALU + CU", "Memory unit", "Output unit"] },
+      { "label": "Architecture", "children": ["Stored-program concept", "Von Neumann", "Harvard", "Von Neumann bottleneck"] },
+      { "label": "Characteristics", "children": ["Speed, accuracy", "Diligence, versatility", "Storage, automation", "No IQ, no feelings"] },
+      { "label": "By data", "children": ["Analog: continuous", "Digital: binary", "Hybrid: both"] },
+      { "label": "By size", "children": ["Supercomputer", "Mainframe", "Minicomputer", "Microcomputer"] },
+      { "label": "Supercomputers", "children": ["FLOPS, exascale", "Seymour Cray", "PARAM 8000 (1991)", "AIRAWAT, TOP500"] }
+    ]
+  }
+}

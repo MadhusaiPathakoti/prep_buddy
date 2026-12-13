@@ -1,0 +1,400 @@
+{
+  "id": "operating-system-concepts",
+  "sections": [
+    {
+      "id": "os-basics",
+      "title": "What Is an Operating System?",
+      "icon": "🧠",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "An **operating system (OS)** is the **system software** that manages the computer's hardware and software resources and acts as an **interface between the user and the hardware**. It is the first program loaded into memory when the computer boots, and it stays there while the computer runs."
+        },
+        {
+          "type": "figure",
+          "kind": "layers",
+          "title": "Where the OS sits",
+          "items": [
+            ["User", "You"],
+            ["Application software", "Word, browser, games"],
+            ["Operating system", "Shell + kernel"],
+            ["Hardware", "CPU, memory, devices"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "The OS is called a **resource manager**: it decides which program gets the CPU, memory, files and devices, and when."
+        }
+      ]
+    },
+    {
+      "id": "os-functions",
+      "title": "Functions of an Operating System",
+      "icon": "🛠️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Main functions",
+          "rows": [
+            ["Process management", "Creates, schedules and ends processes; shares the CPU among them"],
+            ["Memory management", "Allocates and frees main memory; keeps track of which part is used by whom"],
+            ["File management", "Creates, deletes, names and organises files and folders"],
+            ["Device (I/O) management", "Controls devices through drivers; handles spooling and buffering"],
+            ["Security and protection", "Passwords, user accounts, access permissions"],
+            ["User interface", "Provides a CLI or GUI to interact with the computer"],
+            ["Error detection", "Monitors the system and reports errors"],
+            ["Job accounting", "Keeps track of time and resources used by each user or job"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Core functions",
+          "phrase": "PM-FDS — 'Prime Minister's Fast Delivery Service'",
+          "letters": [["P", "Process management"], ["M", "Memory management"], ["F", "File management"], ["D", "Device management"], ["S", "Security"]]
+        }
+      ]
+    },
+    {
+      "id": "kernel-shell",
+      "title": "Kernel, Shell and System Calls",
+      "icon": "🌰",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Parts of an OS",
+          "rows": [
+            ["Kernel", "The core of the OS; loaded first and stays in memory; directly manages CPU, memory and devices"],
+            ["Shell", "The outer layer: a command interpreter that takes user commands and passes them to the kernel"],
+            ["System call", "The way a program asks the kernel for a service, e.g. fork() creates a new process in Unix"],
+            ["Device driver", "Software that lets the OS talk to a specific hardware device"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Kernel types",
+          "headers": ["Type", "Idea", "Examples"],
+          "rows": [
+            ["Monolithic", "All OS services run in one large kernel", "Linux, traditional Unix, MS-DOS"],
+            ["Microkernel", "Only essentials in the kernel; other services run as separate processes", "Minix, QNX"],
+            ["Hybrid", "Mix of the two", "Windows NT family, macOS (XNU)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "text": "Think of a nut: the **kernel** is the seed inside, the **shell** is the cover you touch."
+        }
+      ]
+    },
+    {
+      "id": "user-interfaces",
+      "title": "User Interfaces: CLI and GUI",
+      "icon": "🖱️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "CLI vs GUI",
+          "headers": ["Feature", "CLI (Command Line Interface)", "GUI (Graphical User Interface)"],
+          "rows": [
+            ["Interaction", "Typed text commands", "Icons, windows, menus, pointer"],
+            ["Ease", "Harder for beginners; must remember commands", "Easy and intuitive"],
+            ["Resources", "Uses little memory and CPU", "Needs more memory and graphics power"],
+            ["Examples", "MS-DOS, Unix/Linux terminal, Command Prompt", "Windows, macOS, Ubuntu desktop"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Remember",
+          "items": [
+            "**WIMP** = Windows, Icons, Menus, Pointer: the building blocks of a GUI",
+            "The first GUI was developed at **Xerox PARC** (Xerox Alto, 1973)",
+            "Apple **Macintosh (1984)** made the GUI popular; Microsoft **Windows 1.0** came in 1985",
+            "**MS-DOS** (1981) was a single-user, single-tasking, command-line OS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-types",
+      "title": "Types of Operating Systems",
+      "icon": "🗂️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Types at a glance",
+          "headers": ["Type", "How it works", "Example / use"],
+          "rows": [
+            ["Batch", "Similar jobs grouped and run one after another with no user interaction", "Payroll, bank statements; early IBM systems"],
+            ["Multiprogramming", "Several programs in memory; CPU switches to another when one waits for I/O", "Improves CPU utilisation"],
+            ["Multitasking / Time-sharing", "CPU time is split into small slices (time quantum) shared among users or tasks", "Unix, Windows, Multics"],
+            ["Multiprocessing", "Two or more CPUs work together in one computer", "Servers, modern multi-core PCs"],
+            ["Real-time (RTOS)", "Must respond within a strict, fixed time limit", "Air traffic control, missiles, airbags; VxWorks, QNX"],
+            ["Distributed", "Many networked computers appear to the user as one system", "Large data centres, cluster computing"],
+            ["Network OS", "Runs on a server to manage users, files and printers over a network", "Windows Server, Novell NetWare, Linux servers"],
+            ["Embedded", "Built into devices with a dedicated function", "Washing machines, smart TVs, cars"],
+            ["Mobile", "Designed for phones and tablets", "Android, iOS"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Hard vs soft real-time",
+          "text": "A **hard RTOS** must never miss a deadline (pacemaker, airbag, missile guidance). A **soft RTOS** can tolerate an occasional delay (video streaming, online games)."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "**Multiprogramming** keeps the CPU busy (better utilisation). **Time-sharing** is multiprogramming plus quick switching, so each user gets a fast response."
+        }
+      ]
+    },
+    {
+      "id": "processes",
+      "title": "Processes and Threads",
+      "icon": "⚙️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key terms",
+          "rows": [
+            ["Process", "A program in execution"],
+            ["Program", "A passive set of instructions stored on disk"],
+            ["PCB (Process Control Block)", "Data structure that stores everything about a process: ID, state, registers, priority"],
+            ["Thread", "The smallest unit of execution within a process; a 'lightweight process'"],
+            ["Context switch", "Saving the state of one process and loading another so the CPU can switch between them"],
+            ["Dispatcher", "Gives control of the CPU to the process chosen by the scheduler"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Process states",
+          "items": [
+            ["New", "Being created"],
+            ["Ready", "Waiting for the CPU"],
+            ["Running", "Executing on the CPU"],
+            ["Waiting (Blocked)", "Waiting for I/O or an event"],
+            ["Terminated", "Finished"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cpu-scheduling",
+      "title": "CPU Scheduling",
+      "icon": "📅",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "When several processes are ready, the **CPU scheduler** decides which one runs next. In **preemptive** scheduling the OS can take the CPU away from a running process; in **non-preemptive** scheduling the process keeps the CPU until it finishes or waits."
+        },
+        {
+          "type": "table",
+          "title": "Scheduling algorithms",
+          "headers": ["Algorithm", "Rule", "Key point"],
+          "rows": [
+            ["FCFS (First Come First Served)", "Run in order of arrival", "Simplest, non-preemptive; short jobs stuck behind long ones (convoy effect)"],
+            ["SJF (Shortest Job First)", "Shortest burst time runs first", "Gives minimum average waiting time; long jobs may starve"],
+            ["Priority", "Highest priority runs first", "Can cause starvation; fixed by aging"],
+            ["Round Robin", "Each process gets a fixed time quantum in turn", "Preemptive; designed for time-sharing systems"],
+            ["Multilevel queue", "Separate queues for different kinds of processes", "System, interactive and batch jobs kept apart"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Measures",
+          "rows": [
+            ["Throughput", "Number of processes completed per unit time"],
+            ["Turnaround time", "Completion time − arrival time"],
+            ["Waiting time", "Turnaround time − burst time"],
+            ["Response time", "Time from submission until the first response"],
+            ["Aging", "Slowly raising the priority of a waiting process so it does not starve"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deadlock-sync",
+      "title": "Deadlock and Synchronisation",
+      "icon": "🔒",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **deadlock** is a situation where two or more processes wait forever, each holding a resource the other needs. Example: process A holds the printer and wants the scanner, while process B holds the scanner and wants the printer."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Four conditions for deadlock (Coffman conditions)",
+          "phrase": "My Hungry Neighbour Cries",
+          "letters": [["M", "Mutual exclusion: a resource can be used by only one process at a time"], ["H", "Hold and wait: a process holds one resource while waiting for another"], ["N", "No preemption: a resource cannot be taken away by force"], ["C", "Circular wait: a closed chain of processes, each waiting for the next"]],
+          "note": "All four must hold at the same time for a deadlock to occur. Break any one and deadlock cannot happen."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Handling and related terms",
+          "rows": [
+            ["Prevention", "Make sure at least one of the four conditions can never hold"],
+            ["Avoidance", "Grant resources only if the system stays in a safe state: Banker's algorithm (Dijkstra)"],
+            ["Detection and recovery", "Let deadlock happen, detect it, then kill processes or take resources back"],
+            ["Ostrich algorithm", "Ignore the problem, as many desktop OSs do because deadlocks are rare"],
+            ["Starvation", "A process waits indefinitely because others keep getting priority (not the same as deadlock)"],
+            ["Critical section", "Part of a program that accesses shared data; only one process may be inside at a time"],
+            ["Semaphore / mutex", "Synchronisation tools (semaphore introduced by Dijkstra) to control access to shared resources"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "memory-management",
+      "title": "Memory Management",
+      "icon": "🧮",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key ideas",
+          "rows": [
+            ["Paging", "Memory divided into fixed-size blocks: pages (logical) and frames (physical). Removes external fragmentation"],
+            ["Segmentation", "Memory divided into variable-size logical units (code, data, stack)"],
+            ["Page table", "Maps each page to a frame in physical memory"],
+            ["MMU (Memory Management Unit)", "Hardware that translates logical addresses into physical addresses"],
+            ["Page fault", "The page needed is not in RAM and must be brought from disk"],
+            ["Swapping", "Moving a whole process between RAM and disk"],
+            ["Thrashing", "So much paging that the CPU spends more time swapping pages than doing real work"],
+            ["Virtual memory", "Using part of the disk as an extension of RAM so large programs can run"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Fragmentation",
+          "headers": ["Type", "Meaning", "Seen in"],
+          "rows": [
+            ["Internal", "Wasted space inside an allocated block that is bigger than needed", "Paging (fixed-size blocks)"],
+            ["External", "Enough total free memory exists but it is scattered in small pieces", "Segmentation, variable partitions; fixed by compaction"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "text": "Page-replacement algorithms: **FIFO**, **LRU** (Least Recently Used) and **Optimal**. **Belady's anomaly**: with FIFO, adding more frames can sometimes cause **more** page faults."
+        }
+      ]
+    },
+    {
+      "id": "file-device-management",
+      "title": "File and Device Management",
+      "icon": "📁",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Common file systems",
+          "headers": ["File system", "Used by", "Note"],
+          "rows": [
+            ["FAT32", "Older Windows, pen drives", "Maximum single file size 4 GB"],
+            ["NTFS", "Windows (since NT)", "Supports permissions, encryption, large files"],
+            ["exFAT", "Flash drives, SD cards", "Large files; works across Windows and macOS"],
+            ["ext4", "Linux", "Default on many Linux distributions"],
+            ["APFS", "macOS, iOS", "Apple File System (2017), replaced HFS+"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Device management terms",
+          "rows": [
+            ["Spooling", "Simultaneous Peripheral Operations On-Line: jobs queued on disk for a slow device, e.g. the print queue"],
+            ["Buffering", "Holding data temporarily in memory to match the speeds of two devices"],
+            ["Interrupt", "A signal to the CPU that an event needs immediate attention"],
+            ["Polling", "The CPU repeatedly checks a device to see if it needs service"],
+            ["DMA (Direct Memory Access)", "A device transfers data to memory without involving the CPU for every byte"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "**Spooling** is the answer when the question mentions a **printer queue** or several jobs waiting for one printer. **Buffering** is about matching speeds for one transfer."
+        }
+      ]
+    },
+    {
+      "id": "mobile-os",
+      "title": "Mobile Operating Systems",
+      "icon": "📱",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Mobile OS facts",
+          "headers": ["OS", "Developer", "Key facts"],
+          "rows": [
+            ["Android", "Google (bought Android Inc. in 2005)", "Based on the Linux kernel; open source (AOSP); first phone HTC Dream / T-Mobile G1 (2008)"],
+            ["iOS", "Apple", "Launched with the first iPhone in 2007; closed source; built on Darwin (XNU kernel)"],
+            ["HarmonyOS", "Huawei", "Launched in 2019"],
+            ["KaiOS", "KaiOS Technologies", "For smart feature phones such as JioPhone"],
+            ["BharOS", "Incubated at IIT Madras", "Indian mobile OS unveiled in 2023, focused on privacy"],
+            ["Symbian, BlackBerry OS, Windows Phone", "Nokia, BlackBerry, Microsoft", "Older mobile OSs, now discontinued"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "text": "Android versions were long named after desserts in alphabetical order (Cupcake, Donut ... Pie). Since Android 10 (2019) they use numbers publicly."
+        }
+      ]
+    },
+    {
+      "id": "popular-os",
+      "title": "Popular Operating Systems and Indian OS",
+      "icon": "🌐",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Who made what",
+          "headers": ["OS", "Developer", "Year / fact"],
+          "rows": [
+            ["Unix", "Ken Thompson and Dennis Ritchie, Bell Labs", "1969; rewritten in C in 1973"],
+            ["MS-DOS", "Microsoft", "1981, for the IBM PC; command-line"],
+            ["Windows", "Microsoft", "1985 (Windows 1.0); most-used desktop OS"],
+            ["Linux", "Linus Torvalds", "1991; open-source kernel; mascot Tux the penguin"],
+            ["macOS", "Apple", "Mac OS X in 2001; Unix-based"],
+            ["Chrome OS", "Google", "2011; Linux-based, for Chromebooks"],
+            ["BOSS Linux", "C-DAC", "Bharat Operating System Solutions: India's own Linux distribution"],
+            ["Maya OS", "Ministry of Defence, India", "Ubuntu-based, announced in 2023 to replace Windows on defence computers"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "Open source: **Linux, Android (AOSP), BOSS**. Proprietary (closed source): **Windows, macOS, iOS**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "OS = system software; interface between user and hardware; resource manager; first program loaded at boot.",
+    "Main functions: process, memory, file, device management and security; also user interface and job accounting.",
+    "Kernel = core of the OS that stays in memory; shell = command interpreter between user and kernel.",
+    "Monolithic kernel: Linux. Microkernel: Minix, QNX. Hybrid: Windows NT, macOS.",
+    "CLI = typed commands (MS-DOS); GUI = icons and windows (Windows). First GUI at Xerox PARC.",
+    "Batch = no interaction, jobs grouped; multiprogramming = many programs in memory; time-sharing = time slices for quick response.",
+    "RTOS = strict deadlines (missile, airbag): hard RTOS never misses one; soft RTOS can (streaming).",
+    "Process = program in execution; PCB stores its details; thread = lightweight process.",
+    "Process states: New → Ready → Running → Waiting → Terminated.",
+    "FCFS: convoy effect. SJF: minimum average waiting time. Round Robin: time quantum, for time-sharing. Priority: starvation, cured by aging.",
+    "Deadlock needs all four: mutual exclusion, hold and wait, no preemption, circular wait. Banker's algorithm avoids it.",
+    "Paging = fixed size (internal fragmentation); segmentation = variable size (external fragmentation). Thrashing = too much paging.",
+    "Spooling = print queue (Simultaneous Peripheral Operations On-Line). FAT32 max file size is 4 GB.",
+    "Android: Google, Linux kernel, 2008. iOS: Apple, 2007. BharOS: IIT Madras, 2023. BOSS Linux: C-DAC.",
+    "Unix: Bell Labs, 1969. Linux: Linus Torvalds, 1991. MS-DOS: 1981. Windows 1.0: 1985."
+  ],
+  "mindmap": {
+    "center": "Operating System",
+    "branches": [
+      { "label": "Basics", "children": ["User–hardware interface", "Resource manager", "Kernel and shell", "System calls, drivers"] },
+      { "label": "Functions", "children": ["Process management", "Memory management", "File management", "Device management", "Security"] },
+      { "label": "Types", "children": ["Batch", "Multiprogramming", "Time-sharing", "Real-time (RTOS)", "Distributed, network"] },
+      { "label": "Processes", "children": ["PCB, threads", "Five states", "Context switch", "FCFS, SJF, Round Robin"] },
+      { "label": "Deadlock", "children": ["Four conditions", "Banker's algorithm", "Starvation and aging", "Semaphore, mutex"] },
+      { "label": "Memory & files", "children": ["Paging, segmentation", "Thrashing, page fault", "Spooling, buffering", "FAT32, NTFS, ext4"] },
+      { "label": "Popular OS", "children": ["Windows, macOS", "Unix, Linux", "Android, iOS", "BOSS, BharOS, Maya OS"] }
+    ]
+  }
+}

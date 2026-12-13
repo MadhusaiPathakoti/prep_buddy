@@ -1,0 +1,415 @@
+{
+  "id": "cyber-security",
+  "sections": [
+    {
+      "id": "cia-triad",
+      "title": "Cyber Security and the CIA Triad",
+      "icon": "🔺",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Cyber security** is the practice of protecting computers, networks, programs and data from attack, damage or unauthorised access. Its three core goals form the **CIA triad**."
+        },
+        {
+          "type": "figure",
+          "kind": "cycle",
+          "title": "The CIA triad",
+          "items": [
+            ["Confidentiality", "Only authorised people can see data"],
+            ["Integrity", "Data is not altered without permission"],
+            ["Availability", "Systems are up when users need them"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other security goals",
+          "rows": [
+            ["Authentication", "Proving who you are"],
+            ["Authorisation", "Deciding what you are allowed to do after you log in"],
+            ["Non-repudiation", "The sender cannot later deny having sent a message (digital signatures provide this)"],
+            ["AAA", "Authentication, Authorisation and Accounting"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "Encryption protects **confidentiality**; hashing protects **integrity**; a DDoS attack hits **availability**. Match the attack or tool to the right letter of CIA."
+        }
+      ]
+    },
+    {
+      "id": "threat-terms",
+      "title": "Threat, Vulnerability and Risk",
+      "icon": "🎯",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Core vocabulary",
+          "rows": [
+            ["Vulnerability", "A weakness in a system that can be exploited (e.g. an unpatched bug)"],
+            ["Threat", "Anything that can exploit a vulnerability and cause harm"],
+            ["Risk", "The chance of loss when a threat exploits a vulnerability"],
+            ["Exploit", "Code or a technique that takes advantage of a vulnerability"],
+            ["Zero-day", "A flaw unknown to the vendor, so no patch exists yet when it is attacked"],
+            ["Patch", "A software update that fixes a bug or security hole"],
+            ["Attack surface", "All the points where an attacker could try to get in"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "text": "Risk = Threat × Vulnerability. Removing either one (fixing the weakness, or blocking the attacker) lowers the risk."
+        }
+      ]
+    },
+    {
+      "id": "network-attacks",
+      "title": "Network and Web Attacks",
+      "icon": "🌩️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Common attacks",
+          "headers": ["Attack", "What happens"],
+          "rows": [
+            ["DoS (Denial of Service)", "A server is flooded with traffic from one source so real users cannot reach it"],
+            ["DDoS (Distributed DoS)", "The flood comes from many machines at once, usually a botnet"],
+            ["Botnet", "A network of infected computers (bots / zombies) controlled remotely by an attacker"],
+            ["Man-in-the-Middle (MITM)", "The attacker secretly intercepts and may alter communication between two parties"],
+            ["Eavesdropping / sniffing", "Capturing data travelling over a network, e.g. on open public Wi-Fi"],
+            ["Spoofing", "Faking an identity: IP spoofing, email spoofing, caller-ID spoofing"],
+            ["SQL injection", "Malicious SQL typed into a web form to read or change the database"],
+            ["Cross-site scripting (XSS)", "Malicious script injected into a trusted website runs in visitors' browsers"],
+            ["Session hijacking", "Stealing a logged-in user's session (cookie) to act as them"],
+            ["Clickjacking", "Tricking users into clicking a hidden button or link"],
+            ["DNS poisoning / pharming", "Redirecting users from a real website address to a fake one"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "Phishing **lures** you to a fake site with a message; **pharming** **redirects** you there even when you type the correct address, by corrupting DNS."
+        }
+      ]
+    },
+    {
+      "id": "password-attacks",
+      "title": "Password Attacks and Social Engineering",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Password attacks",
+          "rows": [
+            ["Brute force", "Trying every possible combination until the password is found"],
+            ["Dictionary attack", "Trying common words and leaked passwords from a list"],
+            ["Credential stuffing", "Using usernames and passwords leaked from one site to log in to others"],
+            ["Keylogging", "Recording keystrokes to capture passwords"],
+            ["Shoulder surfing", "Watching someone type a PIN or password"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Social engineering: tricking people, not machines",
+          "rows": [
+            ["Spear phishing", "A phishing message aimed at one specific person or organisation"],
+            ["Whaling", "Phishing aimed at top executives (the 'big fish')"],
+            ["Vishing", "Voice phishing over phone calls"],
+            ["Smishing", "Phishing by SMS text message"],
+            ["Pretexting", "Inventing a story (e.g. posing as bank staff) to get information"],
+            ["Baiting", "Leaving an infected USB drive or offering a free download as bait"],
+            ["Tailgating / piggybacking", "Following an authorised person through a secure door"],
+            ["Quid pro quo", "Offering a service or gift in exchange for information"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "text": "Most successful attacks start with **social engineering**: the human is the weakest link in security."
+        }
+      ]
+    },
+    {
+      "id": "financial-frauds",
+      "title": "Financial and Mobile Frauds",
+      "icon": "💸",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Frauds asked in banking exams",
+          "rows": [
+            ["SIM swap fraud", "The fraudster gets a duplicate SIM of your number and receives your OTPs"],
+            ["Juice jacking", "Malware or data theft through public USB charging ports"],
+            ["Card skimming", "A hidden device on an ATM or POS machine copies card data"],
+            ["Salami attack", "Stealing tiny amounts from many accounts so that no single loss is noticed"],
+            ["Data diddling", "Changing data just before or during entry into a computer"],
+            ["Cryptojacking", "Secretly using someone's computer to mine cryptocurrency"],
+            ["Screen-sharing app fraud", "Victim is persuaded to install a remote-access app, then the fraudster sees OTPs and PINs"],
+            ["Digital arrest scam", "Fraudsters pose as police or officials on video calls and demand money"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "text": "Under the RBI's 2017 customer-liability rules, if a fraud is due to a third-party breach and you report it to the bank **within 3 working days**, your liability is **zero**. Banks never ask for your OTP, PIN or CVV."
+        }
+      ]
+    },
+    {
+      "id": "authentication",
+      "title": "Authentication and Access Control",
+      "icon": "🔑",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Authentication factors",
+          "headers": ["Factor", "Meaning", "Examples"],
+          "rows": [
+            ["Knowledge", "Something you know", "Password, PIN, security question"],
+            ["Possession", "Something you have", "OTP on phone, smart card, hardware token"],
+            ["Inherence", "Something you are", "Fingerprint, iris, face (biometrics)"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Key terms",
+          "rows": [
+            ["2FA / MFA", "Two-factor / multi-factor authentication: using two or more different factors, e.g. password + OTP"],
+            ["OTP", "One-Time Password, valid for a single login or transaction"],
+            ["CAPTCHA", "Completely Automated Public Turing test to tell Computers and Humans Apart"],
+            ["Single Sign-On (SSO)", "One login gives access to several related systems"],
+            ["Biometrics", "Using physical traits; Aadhaar uses fingerprints, iris and face"],
+            ["Strong password", "Long, with upper and lower case letters, digits and symbols; not reused"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "Password + PIN is **not** two-factor: both are 'something you know'. Two-factor needs two **different** kinds of factor."
+        }
+      ]
+    },
+    {
+      "id": "cryptography",
+      "title": "Cryptography: Encryption and Hashing",
+      "icon": "🔐",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Basic terms",
+          "rows": [
+            ["Plaintext", "The original, readable message"],
+            ["Ciphertext", "The scrambled, unreadable form"],
+            ["Encryption", "Converting plaintext into ciphertext using a key"],
+            ["Decryption", "Converting ciphertext back to plaintext"],
+            ["Cryptanalysis", "Breaking codes without knowing the key"],
+            ["Steganography", "Hiding a message inside another file such as an image, so no one knows it exists"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Symmetric vs asymmetric",
+          "headers": ["Feature", "Symmetric (secret key)", "Asymmetric (public key)"],
+          "rows": [
+            ["Keys", "One shared key for encryption and decryption", "A pair: public key and private key"],
+            ["Speed", "Fast", "Slower"],
+            ["Problem", "Sharing the key safely", "Needs more computing power"],
+            ["Examples", "DES (56-bit key), 3DES, AES (128/192/256-bit)", "RSA, Diffie–Hellman, ECC"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Hashing",
+          "rows": [
+            ["Hash function", "One-way function that turns data into a fixed-length digest; cannot be reversed"],
+            ["Uses", "Checking integrity, storing passwords safely"],
+            ["MD5", "128-bit digest; now considered broken"],
+            ["SHA-1 / SHA-256", "160-bit / 256-bit digests (Secure Hash Algorithm); SHA-256 is used in Bitcoin"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "text": "**RSA** is named after Rivest, Shamir and Adleman (1977). **AES** (Rijndael) became the US standard in 2001, replacing DES. The **Caesar cipher** shifts each letter by a fixed number of places."
+        }
+      ]
+    },
+    {
+      "id": "digital-signatures",
+      "title": "Digital Signatures, Certificates and HTTPS",
+      "icon": "✍️",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "How a digital signature works",
+          "items": [
+            "The sender makes a **hash** of the message",
+            "The sender encrypts that hash with **their own private key**: this is the digital signature",
+            "The receiver decrypts the signature with the **sender's public key** and compares hashes",
+            "If they match, the message is **authentic and unchanged**"
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Trust infrastructure",
+          "rows": [
+            ["Digital signature", "Gives authentication, integrity and non-repudiation"],
+            ["Digital certificate", "An electronic ID that links a public key to its owner; standard format X.509"],
+            ["Certificate Authority (CA)", "A trusted body that issues digital certificates"],
+            ["CCA (India)", "Controller of Certifying Authorities: licenses CAs under the IT Act, 2000"],
+            ["PKI", "Public Key Infrastructure: the system of keys, certificates and CAs"],
+            ["SSL / TLS", "Protocols that encrypt web traffic; TLS replaced SSL"],
+            ["HTTPS", "HTTP over TLS; port 443; shown by a padlock in the browser"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "text": "**Sign** with your **private** key, verify with your public key. To send a **secret** message, encrypt with the **receiver's public** key; only their private key can open it."
+        }
+      ]
+    },
+    {
+      "id": "defences",
+      "title": "Defences and Good Practices",
+      "icon": "🛡️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Security tools",
+          "rows": [
+            ["Firewall", "Filters incoming and outgoing traffic according to rules"],
+            ["IDS / IPS", "Intrusion Detection System alerts on attacks; Intrusion Prevention System also blocks them"],
+            ["Antivirus / anti-malware", "Detects and removes malicious software"],
+            ["VPN", "Virtual Private Network: an encrypted tunnel over the internet"],
+            ["Honeypot", "A decoy system set up to attract and study attackers"],
+            ["Sandbox", "An isolated environment for running suspicious programs safely"],
+            ["DMZ", "A separate network zone for public servers, between the internet and the internal network"],
+            ["Proxy server", "An intermediary that forwards requests and can hide the user's IP"],
+            ["Zero Trust", "'Never trust, always verify': every user and device is checked every time"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Testing and response",
+          "rows": [
+            ["Ethical hacking / penetration testing", "Authorised attacks to find weaknesses before criminals do"],
+            ["VAPT", "Vulnerability Assessment and Penetration Testing"],
+            ["Bug bounty", "Rewards paid to people who report security flaws responsibly"],
+            ["Backup (3-2-1 rule)", "3 copies of data, on 2 different media, 1 kept off-site: the best defence against ransomware"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Everyday safety",
+          "items": [
+            "Never share OTP, PIN, CVV or passwords, even with someone claiming to be from the bank",
+            "Check for **https** and the correct spelling of a website's address",
+            "Keep the OS, browser and apps updated; turn on 2FA",
+            "Avoid banking on open public Wi-Fi; avoid public USB charging points"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-act",
+      "title": "Cyber Law in India: IT Act, 2000",
+      "icon": "⚖️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Information Technology Act, 2000** is India's first and main cyber law. It came into force on **17 October 2000**, is based on the **UNCITRAL Model Law on Electronic Commerce (1996)**, and gives legal recognition to electronic records and digital signatures. It was significantly amended in **2008**."
+        },
+        {
+          "type": "table",
+          "title": "Important sections",
+          "headers": ["Section", "Deals with"],
+          "rows": [
+            ["43", "Damage to a computer system without permission: compensation"],
+            ["66", "Computer-related offences (hacking)"],
+            ["66A", "Offensive messages: struck down by the Supreme Court in Shreya Singhal v. Union of India (2015)"],
+            ["66C", "Identity theft (misusing passwords, digital signatures)"],
+            ["66D", "Cheating by personation using a computer"],
+            ["66E", "Violation of privacy (capturing private images)"],
+            ["66F", "Cyber terrorism: punishable with up to life imprisonment"],
+            ["67", "Publishing obscene material electronically"],
+            ["69A", "Government power to block websites and online content"],
+            ["70A / 70B", "NCIIPC (critical infrastructure) / CERT-In (national incident response)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "text": "The **Digital Personal Data Protection (DPDP) Act, 2023** is India's data-privacy law. It sets up the **Data Protection Board of India** and gives people rights over their personal data."
+        }
+      ]
+    },
+    {
+      "id": "agencies-india",
+      "title": "Cyber Security Agencies and Initiatives",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Who does what in India",
+          "headers": ["Body / initiative", "Under", "Role"],
+          "rows": [
+            ["CERT-In (Indian Computer Emergency Response Team)", "MeitY; set up 2004", "National nodal agency for cyber incidents; incidents must be reported within 6 hours"],
+            ["NCIIPC", "NTRO", "Protects critical information infrastructure such as power, banking, telecom"],
+            ["I4C (Indian Cyber Crime Coordination Centre)", "Ministry of Home Affairs; 2020", "Coordinates action against cyber crime"],
+            ["National Cyber Crime Reporting Portal", "MHA (I4C)", "cybercrime.gov.in; financial-fraud helpline 1930"],
+            ["Cyber Swachhta Kendra", "CERT-In; 2017", "Botnet cleaning and malware analysis centre"],
+            ["Sanchar Saathi", "Department of Telecommunications; 2023", "Block lost or stolen phones, check SIMs in your name, report fraud calls (Chakshu)"],
+            ["National Cyber Security Policy", "Government of India; 2013", "Framework for protecting cyberspace"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Days and global facts",
+          "rows": [
+            ["Computer Security Day", "30 November"],
+            ["Safer Internet Day", "Second week of February (a Tuesday)"],
+            ["Cyber Security Awareness Month", "October"],
+            ["Budapest Convention (2001)", "First international treaty on cyber crime, by the Council of Europe; India has not signed it"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Report a fraud fast",
+          "phrase": "1930 — dial it, then cybercrime.gov.in",
+          "note": "Call 1930 at once after an online financial fraud; reporting within the first hours (the 'golden hour') gives the best chance of freezing the money."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "CIA triad: Confidentiality (encryption), Integrity (hashing), Availability (hit by DoS/DDoS).",
+    "Non-repudiation = sender cannot deny sending; provided by digital signatures.",
+    "Vulnerability = weakness; threat = possible attacker; zero-day = flaw with no patch yet.",
+    "DDoS uses a botnet of zombie computers; MITM intercepts communication; SQL injection attacks databases through web forms.",
+    "Phishing lures with a message; pharming redirects via DNS poisoning; vishing = voice; smishing = SMS; whaling = executives.",
+    "Brute force tries every combination; dictionary attack tries common words; credential stuffing reuses leaked logins.",
+    "Salami attack = tiny amounts from many accounts; juice jacking = public USB chargers; SIM swap = steal OTPs.",
+    "Factors: something you know, have, are. Password + PIN is not 2FA.",
+    "CAPTCHA = Completely Automated Public Turing test to tell Computers and Humans Apart.",
+    "Symmetric = one key (DES, AES); asymmetric = public + private keys (RSA, Diffie–Hellman).",
+    "Hashing is one-way and fixed-length: MD5 128-bit, SHA-1 160-bit, SHA-256 256-bit.",
+    "Sign with your private key, verify with your public key. Certificates are issued by a CA; CCA licenses CAs in India.",
+    "HTTPS = HTTP over TLS, port 443. Honeypot = decoy; IDS detects, IPS blocks; 3-2-1 backup rule.",
+    "IT Act 2000 in force 17 Oct 2000, amended 2008. 66A struck down (2015); 66C identity theft; 66F cyber terrorism (life).",
+    "CERT-In (2004, MeitY, Sec 70B): report incidents within 6 hours. NCIIPC under NTRO. I4C under MHA. Helpline 1930.",
+    "DPDP Act 2023 = data privacy law; Data Protection Board of India. Computer Security Day = 30 November."
+  ],
+  "mindmap": {
+    "center": "Cyber Security",
+    "branches": [
+      { "label": "Goals", "children": ["Confidentiality", "Integrity", "Availability", "Non-repudiation"] },
+      { "label": "Attacks", "children": ["DoS / DDoS, botnet", "Man-in-the-Middle", "SQL injection, XSS", "Pharming, spoofing"] },
+      { "label": "Social engineering", "children": ["Spear phishing, whaling", "Vishing, smishing", "Pretexting, baiting", "Tailgating"] },
+      { "label": "Authentication", "children": ["Know, have, are", "2FA / MFA, OTP", "CAPTCHA", "Biometrics"] },
+      { "label": "Cryptography", "children": ["Symmetric: AES, DES", "Asymmetric: RSA", "Hashing: SHA, MD5", "Digital signature, CA"] },
+      { "label": "Defences", "children": ["Firewall, IDS / IPS", "VPN, honeypot", "Zero Trust", "3-2-1 backup"] },
+      { "label": "India", "children": ["IT Act 2000 / 2008", "CERT-In, NCIIPC", "I4C, helpline 1930", "DPDP Act 2023"] }
+    ]
+  }
+}
