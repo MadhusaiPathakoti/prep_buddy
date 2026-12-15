@@ -21,9 +21,12 @@ interface ApiResult {
 }
 
 const BATCH_SIZE = 4
-const MAX_CONCURRENT = 3
-const BATCH_TIMEOUT_MS = 14000
-const RETRY_DELAY_MS = 800
+/** Enough for the longest session (20 questions) to be written in one go. */
+const MAX_CONCURRENT = 5
+/** Slightly more than the server allows itself (TOTAL_MS in api/freshSentences.js). */
+const BATCH_TIMEOUT_MS = 16000
+/** Missing questions are asked for again only if the first pass was this quick; otherwise the session starts with what there is. */
+const TOP_UP_WITHIN_MS = 8000
 const SHARE_BROKEN = 0.65
 
 // ─── Recent-sentence memory ──────────────────────────────────────────────────
@@ -91,28 +94,27 @@ function toItem(slot: FreshSlot, history: History) {
   }
 }
 
-/** `timedOut` is set when the request hung rather than failed: retrying a hang would only double the wait. */
-async function postBatch(items: ReturnType<typeof toItem>[]): Promise<{ results: ApiResult[]; timedOut: boolean }> {
+/** One batch. `start` rotates which AI model the server asks first, so parallel batches don't queue on the same one. */
+async function postBatch(items: ReturnType<typeof toItem>[], start: number): Promise<ApiResult[]> {
   const controller = new AbortController()
   const timer = setTimeout(() => controller.abort(), BATCH_TIMEOUT_MS)
   try {
     const res = await fetch('/api/freshSentences', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ items }),
+      body: JSON.stringify({ items, start }),
       signal: controller.signal,
     })
-    if (!res.ok) return { results: [], timedOut: false }
+    if (!res.ok) return []
     const data = await res.json()
-    return { results: Array.isArray(data.results) ? data.results : [], timedOut: false }
-  } catch (err) {
-    return { results: [], timedOut: err instanceof DOMException && err.name === 'AbortError' }
+    return Array.isArray(data.results) ? data.results : []
+  } catch {
+    return []
   } finally {
     clearTimeout(timer)
   }
 }
 
-const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms))
 const wordCount = (s: string) => s.trim().split(/\s+/).length
 
 function bookSentences(rule: GrammarRule): Set<string> {
@@ -136,23 +138,20 @@ function accept(slot: FreshSlot, r: ApiResult, history: History, used: Set<strin
 }
 
 /**
- * Generates one question per slot: small batches at capped concurrency, then one top-up pass (with fresh random ingredients)
- * for any slot that failed. May return fewer questions than slots; returns [] when the AI is unreachable.
+ * Generates one question per slot: small parallel batches, then (if time allows) one top-up pass with fresh random ingredients
+ * for any slot that failed. The server already falls back from model to model, so a failed batch is not retried as is. May return fewer questions than slots; returns [] when the AI is unreachable.
  */
 export async function generateFreshQuestions(slots: FreshSlot[], onProgress?: (done: number, total: number) => void): Promise<SpotQuestion[]> {
   const history = loadHistory()
   const used = new Set<string>()
   const out = new Map<number, SpotQuestion>() // slot index -> question
+  const startedAt = Date.now()
+  let nextModel = Math.floor(Math.random() * 3)
 
   async function runBatch(indices: number[]) {
     const batchSlots = indices.map((i) => slots[i])
     const items = batchSlots.map((s) => toItem(s, history))
-    const first = await postBatch(items)
-    let results = first.results
-    if (results.length === 0 && !first.timedOut) {
-      await sleep(RETRY_DELAY_MS)
-      results = (await postBatch(items)).results
-    }
+    const results = await postBatch(items, nextModel++)
     for (const r of results) {
       const at = Number(r?.n) - 1
       const slot = batchSlots[at]
@@ -183,7 +182,7 @@ export async function generateFreshQuestions(slots: FreshSlot[], onProgress?: (d
 
   await runAll(slots.map((_, i) => i))
   const missing = slots.map((_, i) => i).filter((i) => !out.has(i))
-  if (missing.length > 0 && out.size > 0) await runAll(missing) // only worth a second pass if the AI is answering at all
+  if (missing.length > 0 && Date.now() - startedAt < TOP_UP_WITHIN_MS) await runAll(missing)
 
   // remember what was written so the next session steers away from it
   for (const [i, q] of out) {

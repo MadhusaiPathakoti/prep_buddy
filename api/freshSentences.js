@@ -1,18 +1,35 @@
 // Vercel serverless function (Node runtime). Writes BRAND-NEW practice sentences for grammar rules the learner has
 // already started: for each requested item it gets the rule (title, summary, explanation, a few book examples) plus a
 // random theme/register/length/word-prompts chosen by the client, and returns one sentence that illustrates the rule
-// correctly ("correct") or breaks it with exactly one error ("broken", with the fix). Uses the same GEMINI_API_KEY as
-// the other generators.
+// correctly ("correct") or breaks it with exactly one error ("broken", with the fix). Uses GEMINI_API_KEY and/or
+// GROQ_API_KEY: whichever is set takes part.
 
 import { rateLimit } from './_lib/guard.js'
-import { callGeminiJson, firstSuccessful } from './_lib/gemini.js'
+import { firstSuccessful } from './_lib/gemini.js'
+import { callJson, isEnabled } from './_lib/llm.js'
 
-const MODEL_CANDIDATES = process.env.GEMINI_MODEL ? [process.env.GEMINI_MODEL] : ['gemini-3.5-flash', 'gemini-3.5-flash-lite']
+export const config = { maxDuration: 30 }
+
+// Models that answer this prompt in 1.5-5 s (gemini-3.5-flash is not here: it hangs or answers 503 "high demand").
+// The batches of one session start on different PRIMARY models, so they don't all spend the same free per-minute allowance.
+const PRIMARY = ['groq/openai/gpt-oss-120b', 'gemini/gemini-3.1-flash-lite', 'gemini/gemini-3-flash-preview']
+const BACKUP = ['gemini/gemini-3.5-flash-lite', 'groq/openai/gpt-oss-20b']
+const SYSTEM = 'You are a careful English grammar teacher. Reply with one JSON object and nothing else.'
 const MAX_ITEMS = 6
-// The first model gets HEDGE_MS before the second is also asked; each call is capped so the whole request still lands close to
-// Vercel's default function limit (the sibling generators use the same budget). The client retries a failed batch once.
-const GEMINI_TIMEOUT_MS = 8000
+// Each model gets HEDGE_MS before the next is also asked (at once if it fails), and the first usable answer wins.
+// The whole request gives up after TOTAL_MS, just before the client does.
+const CALL_TIMEOUT_MS = 9000
 const HEDGE_MS = 3000
+const TOTAL_MS = 14000
+// Groq counts this allowance against its per-minute limit up front, so it is kept close to what a batch really needs.
+const tokensFor = (items) => 700 + items * 300
+
+/** Every enabled model, in the order to ask them; `start` picks which primary model goes first. */
+function modelOrder(start) {
+  const forced = process.env.GEMINI_MODEL ? [`gemini/${process.env.GEMINI_MODEL}`] : []
+  const at = start % PRIMARY.length
+  return [...new Set([...forced, ...PRIMARY.slice(at), ...PRIMARY.slice(0, at), ...BACKUP])].filter(isEnabled)
+}
 
 /** Strip control characters/newlines so request fields can't forge prompt structure, then cap the length. */
 const clean = (s, max) =>
@@ -143,24 +160,40 @@ export default async function handler(req, res) {
     return
   }
 
-  const apiKey = process.env.GEMINI_API_KEY
-  if (!apiKey) {
+  const start = Number.isInteger(req.body.start) && req.body.start > 0 ? req.body.start : 0
+  const models = modelOrder(start)
+  if (models.length === 0) {
     res.status(500).json({ error: 'This feature is not available right now.' })
     return
   }
 
   const prompt = buildPrompt(items)
   const extract = makeExtractor(items)
-  // A random seed per call on top of the client's random themes: two calls with identical inputs still diverge.
-  const outcome = await firstSuccessful(
-    MODEL_CANDIDATES.map((model) => (signal) =>
-      callGeminiJson(model, apiKey, prompt, { extract, timeoutMs: GEMINI_TIMEOUT_MS, temperature: 1, seed: Math.floor(Math.random() * 2 ** 31), parentSignal: signal }),
-    ),
-    HEDGE_MS,
-  )
+  const ask = async (id, signal) => {
+    const out = await callJson(id, prompt, {
+      timeoutMs: CALL_TIMEOUT_MS,
+      maxTokens: tokensFor(items.length),
+      temperature: 1,
+      effort: 'low',
+      system: SYSTEM,
+      parentSignal: signal,
+      ...(id === 'gemini/gemini-3-flash-preview' ? { thinkingBudget: 0 } : {}),
+    })
+    if (!out.ok) return out
+    const result = extract(out.json)
+    return result ? { ok: true, result } : { ok: false }
+  }
+  let timer
+  const outcome = await Promise.race([
+    firstSuccessful(models.map((id) => (signal) => ask(id, signal)), HEDGE_MS),
+    new Promise((resolve) => {
+      timer = setTimeout(() => resolve({ ok: false }), TOTAL_MS)
+    }),
+  ])
+  clearTimeout(timer)
 
   if (!outcome.ok) {
-    res.status(outcome.status).json({ error: outcome.error })
+    res.status(502).json({ error: 'The AI could not write sentences right now. Please try again.' })
     return
   }
 

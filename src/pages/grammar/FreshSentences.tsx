@@ -113,7 +113,7 @@ export default function FreshSentences() {
           >
             {stage === 'loading' ? `Writing your sentences… ${progress.done}/${progress.total}` : `Start · ${count} new sentences`}
           </button>
-          {stage === 'loading' && <p className="mt-3 text-center text-xs text-slate-400 dark:text-slate-500">This usually takes 5 to 15 seconds.</p>}
+          {stage === 'loading' && <p className="mt-3 text-center text-xs text-slate-400 dark:text-slate-500">This usually takes 3 to 8 seconds.</p>}
         </div>
       )}
     </div>

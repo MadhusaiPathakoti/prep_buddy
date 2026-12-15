@@ -43,11 +43,12 @@ function classify(id, status) {
   return fail(id, 'overload', `${providerOf(id)} is having trouble (${status}).`)
 }
 
-async function callOpenAICompat(id, prompt, { timeoutMs, maxTokens, temperature, effort }) {
+async function callOpenAICompat(id, prompt, { timeoutMs, maxTokens, temperature, effort, system = SYSTEM, parentSignal }) {
   const provider = PROVIDERS[providerOf(id)]
   const model = modelOf(id)
   const reasoning = /gpt-oss/i.test(model)
   const controller = new AbortController()
+  parentSignal?.addEventListener('abort', () => controller.abort(), { once: true })
   const timer = setTimeout(() => controller.abort(), timeoutMs)
   try {
     // gpt-oss models think before answering, and that thinking is paid from the same max_tokens allowance as the JSON;
@@ -58,7 +59,7 @@ async function callOpenAICompat(id, prompt, { timeoutMs, maxTokens, temperature,
         headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${process.env[provider.keyEnv]}` },
         body: JSON.stringify({
           model,
-          messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: prompt }],
+          messages: [{ role: 'system', content: system }, { role: 'user', content: prompt }],
           temperature,
           response_format: { type: 'json_object' },
           max_tokens: maxTokens + extraTokens,
@@ -90,8 +91,9 @@ async function callOpenAICompat(id, prompt, { timeoutMs, maxTokens, temperature,
   }
 }
 
-async function callGemini(id, prompt, { timeoutMs, temperature }) {
+async function callGemini(id, prompt, { timeoutMs, temperature, system = SYSTEM, parentSignal, thinkingBudget }) {
   const controller = new AbortController()
+  parentSignal?.addEventListener('abort', () => controller.abort(), { once: true })
   const timer = setTimeout(() => controller.abort(), timeoutMs)
   try {
     let res
@@ -100,9 +102,9 @@ async function callGemini(id, prompt, { timeoutMs, temperature }) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-goog-api-key': process.env.GEMINI_API_KEY },
         body: JSON.stringify({
-          systemInstruction: { parts: [{ text: SYSTEM }] },
+          systemInstruction: { parts: [{ text: system }] },
           contents: [{ role: 'user', parts: [{ text: prompt }] }],
-          generationConfig: { responseMimeType: 'application/json', temperature, maxOutputTokens: 8192 },
+          generationConfig: { responseMimeType: 'application/json', temperature, maxOutputTokens: 8192, ...(Number.isInteger(thinkingBudget) ? { thinkingConfig: { thinkingBudget } } : {}) },
         }),
         signal: controller.signal,
       })
@@ -124,10 +126,13 @@ async function callGemini(id, prompt, { timeoutMs, temperature }) {
   }
 }
 
-/** One call to one model. Never throws; returns {ok:true, id, json} or {ok:false, id, cls, error}. */
-export function callJson(id, prompt, { timeoutMs = 30000, maxTokens = 3000, temperature = 0.1, effort = 'medium' } = {}) {
+/**
+ * One call to one model. Never throws; returns {ok:true, id, json} or {ok:false, id, cls, error}.
+ * Optional: `system` replaces the aptitude-expert role, `parentSignal` cancels the call, `thinkingBudget` (Gemini only).
+ */
+export function callJson(id, prompt, { timeoutMs = 30000, maxTokens = 3000, temperature = 0.1, effort = 'medium', system, parentSignal, thinkingBudget } = {}) {
   if (!isEnabled(id)) return Promise.resolve(fail(id, 'unavailable', `${providerOf(id)} is not set up.`))
-  return providerOf(id) === 'gemini' ? callGemini(id, prompt, { timeoutMs, temperature }) : callOpenAICompat(id, prompt, { timeoutMs, maxTokens, temperature, effort })
+  return providerOf(id) === 'gemini' ? callGemini(id, prompt, { timeoutMs, temperature, system, parentSignal, thinkingBudget }) : callOpenAICompat(id, prompt, { timeoutMs, maxTokens, temperature, effort, system, parentSignal })
 }
 
 /**
