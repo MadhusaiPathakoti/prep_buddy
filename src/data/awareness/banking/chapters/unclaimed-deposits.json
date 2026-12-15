@@ -1,0 +1,373 @@
+{
+  "id": "unclaimed-deposits",
+  "sections": [
+    {
+      "id": "what-is-unclaimed",
+      "title": "When does a deposit become unclaimed?",
+      "icon": "🕰️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Money can sit forgotten because an account was never closed, a matured FD was not collected, or the family did not know about it. After **10 years** the bank must hand it over to a fund run by the RBI, but the owner **never loses the right** to it."
+        },
+        {
+          "type": "table",
+          "title": "The 10-year test",
+          "headers": [
+            "Account",
+            "Counted from"
+          ],
+          "rows": [
+            [
+              "Savings or current account",
+              "Last customer operation"
+            ],
+            [
+              "Fixed or term deposit",
+              "Date of maturity"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Life of a forgotten account",
+          "items": [
+            [
+              "Active",
+              "Customer uses it"
+            ],
+            [
+              "Inoperative",
+              "No use for over 2 years"
+            ],
+            [
+              "Unclaimed",
+              "10 years completed"
+            ],
+            [
+              "DEA Fund",
+              "Bank transfers the money"
+            ],
+            [
+              "Claim",
+              "Any time, via the bank"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Inoperative is not unclaimed",
+          "text": "**2 years** without use makes an account inoperative. **10 years** makes the balance unclaimed."
+        }
+      ]
+    },
+    {
+      "id": "dea-fund",
+      "title": "Depositor Education and Awareness (DEA) Fund",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "DEA Fund facts",
+          "rows": [
+            [
+              "Set up by",
+              "Reserve Bank of India"
+            ],
+            [
+              "Law",
+              "**Section 26A** of the Banking Regulation Act, 1949"
+            ],
+            [
+              "Scheme",
+              "DEA Fund Scheme, 2014, effective **24 May 2014**"
+            ],
+            [
+              "Purpose",
+              "Holds unclaimed deposits; promotes depositor education and protection"
+            ],
+            [
+              "Time limit to claim",
+              "**None**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "What moves into the fund",
+          "items": [
+            "Savings, current, fixed, recurring and any other deposit balances",
+            "Cash credit and loan account credit balances after the bank’s adjustments",
+            "Margin money against letters of credit and guarantees",
+            "Outstanding drafts, pay orders, banker’s cheques and telegraphic or mail transfers",
+            "Vostro balances, unadjusted NEFT credits and unreconciled ATM credits",
+            "Unused balance in bank-issued prepaid cards (traveller’s cheques are excluded)",
+            "Rupee proceeds of foreign currency deposits"
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "How a refund works",
+          "items": [
+            "The depositor, nominee or legal heir claims from the **bank**, not from the RBI.",
+            "The bank pays, with interest if the account was interest-bearing.",
+            "The bank then claims the same amount from the DEA Fund."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Bank in liquidation",
+          "text": "Claim from the **liquidator**. For an insured deposit, the DEA Fund first releases up to the DICGC limit of **₹5 lakh**; anything above is paid by the liquidator and then reimbursed. An uninsured deposit is paid on reimbursement basis only."
+        },
+        {
+          "type": "mnemonic",
+          "title": "26A, 24 May, 2014",
+          "phrase": "Section 26A came alive two days before 26: on 24 May 2014."
+        }
+      ]
+    },
+    {
+      "id": "udgam-udrn",
+      "title": "UDGAM portal, UDRN and faster payout",
+      "icon": "🔎",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Know the terms",
+          "rows": [
+            [
+              "UDGAM",
+              "Unclaimed Deposits – Gateway to Access inforMation. An RBI portal to search many banks in one place."
+            ],
+            [
+              "Coverage",
+              "30 banks as on 4 March 2024, holding about 90% (by value) of unclaimed deposits in the DEA Fund."
+            ],
+            [
+              "Registration",
+              "Needs the user’s name and mobile number."
+            ],
+            [
+              "UDRN",
+              "Unclaimed Deposit Reference Number, created by the bank’s core banking system for each account moved to the DEA Fund. It hides the holder’s and branch’s identity."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "UDGAM finds, it does not pay",
+          "text": "UDGAM is a **search** tool. The claim must be made with the bank concerned."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Accelerated Payout scheme",
+          "text": "“Facilitating Accelerated Payout – Inoperative Accounts and Unclaimed Deposits” was a one-year RBI scheme from **1 October 2025 to 30 September 2026**. It paid banks an incentive to reach owners, revive accounts and settle claims."
+        }
+      ]
+    },
+    {
+      "id": "iepf",
+      "title": "Investor Education and Protection Fund (IEPF)",
+      "icon": "📈",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "IEPF facts",
+          "rows": [
+            [
+              "Law",
+              "**Companies Act, 2013**, Section 125"
+            ],
+            [
+              "Authority",
+              "IEPF Authority, set up in **2016**"
+            ],
+            [
+              "Nodal ministry",
+              "Ministry of **Corporate Affairs**"
+            ],
+            [
+              "Trigger",
+              "Amounts unclaimed for **7 years**"
+            ],
+            [
+              "What goes in",
+              "Unpaid dividends, refund-due application money, matured deposits and debentures, related shares, grants and donations"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Awareness drives",
+          "items": [
+            "Niveshak Didi",
+            "Niveshak Panchayat",
+            "Niveshak Shivir"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "7 years or 10 years?",
+          "text": "**Company** money (dividends, debentures) goes to the IEPF after **7** years. **Bank** money goes to the DEA Fund after **10** years."
+        }
+      ]
+    },
+    {
+      "id": "bima-mitra",
+      "title": "Insurance and mutual funds: Bima Bharosa, SCWF and MITRA",
+      "icon": "🧾",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Unclaimed insurance money",
+          "rows": [
+            [
+              "Unclaimed when",
+              "Unpaid for more than **12 months** after the due date"
+            ],
+            [
+              "Where to look",
+              "Bima Bharosa portal, which links to each insurer’s search page"
+            ],
+            [
+              "After 10 years",
+              "Moves to the **Senior Citizens’ Welfare Fund (SCWF)**, run by the Government of India"
+            ],
+            [
+              "Claim window",
+              "Up to **25 years** from the transfer to SCWF"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Unclaimed mutual fund money",
+          "rows": [
+            [
+              "MITRA",
+              "Mutual Fund Investment Tracing and Retrieval Assistant, hosted on **MF Central**"
+            ],
+            [
+              "Inactive folio",
+              "No investor transaction for **10 years** but units still held"
+            ],
+            [
+              "Who settles the claim",
+              "The asset management company (AMC) or its registrar and transfer agent (RTA)"
+            ],
+            [
+              "Folio number",
+              "A unique number a fund house gives an investor to track holdings"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Which tool for which asset",
+          "headers": [
+            "Asset",
+            "Search tool",
+            "Final fund",
+            "Years"
+          ],
+          "rows": [
+            [
+              "Bank deposit",
+              "UDGAM",
+              "DEA Fund (RBI)",
+              "10"
+            ],
+            [
+              "Dividend, shares, debentures",
+              "IEPF Authority",
+              "IEPF (Corporate Affairs)",
+              "7"
+            ],
+            [
+              "Insurance proceeds",
+              "Bima Bharosa",
+              "SCWF (Government of India)",
+              "10"
+            ],
+            [
+              "Mutual fund units",
+              "MITRA",
+              "Designated unclaimed schemes",
+              "10 (inactive folio)"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Match the portal",
+          "phrase": "UDGAM for deposits, MITRA for Mutual funds, Bima for insurance, IEPF for Investors in companies."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Savings or current account: unclaimed after 10 years without operation. Term deposit: 10 years after maturity.",
+    "Inoperative = over 2 years. Unclaimed = 10 years.",
+    "DEA Fund: Section 26A of the Banking Regulation Act, 1949; scheme effective 24 May 2014.",
+    "There is no time limit for claiming money from the DEA Fund; claim through the bank.",
+    "For a bank in liquidation, claim from the liquidator; the insured part is up to ₹5 lakh.",
+    "UDGAM is the RBI’s search portal for unclaimed deposits. It does not settle claims.",
+    "UDRN is created by the bank’s core banking system for each unclaimed account.",
+    "IEPF: Companies Act, 2013; Ministry of Corporate Affairs; 7 years.",
+    "Insurance money is unclaimed after 12 months and moves to the SCWF after 10 years; claim within 25 years.",
+    "MITRA traces inactive and unclaimed mutual fund folios and is hosted on MF Central.",
+    "Accelerated Payout scheme: 1 October 2025 to 30 September 2026."
+  ],
+  "mindmap": {
+    "center": "Unclaimed money",
+    "branches": [
+      {
+        "label": "Bank deposits",
+        "children": [
+          "10 years",
+          "DEA Fund",
+          "Section 26A",
+          "UDGAM and UDRN"
+        ]
+      },
+      {
+        "label": "Companies",
+        "children": [
+          "7 years",
+          "IEPF",
+          "Corporate Affairs ministry"
+        ]
+      },
+      {
+        "label": "Insurance",
+        "children": [
+          "12 months",
+          "SCWF after 10 years",
+          "25-year window"
+        ]
+      },
+      {
+        "label": "Mutual funds",
+        "children": [
+          "MITRA",
+          "MF Central",
+          "AMC or RTA settles"
+        ]
+      },
+      {
+        "label": "How to claim",
+        "children": [
+          "Go to the bank",
+          "Liquidator if bank fails",
+          "No time limit"
+        ]
+      }
+    ]
+  }
+}

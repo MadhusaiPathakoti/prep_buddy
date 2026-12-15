@@ -51,11 +51,11 @@
         {
           "type": "figure",
           "kind": "layers",
-          "title": "The rate corridor (high to low)",
+          "title": "The old corridor, till April 2022 (high to low)",
           "items": [
             ["MSF rate = Bank Rate", "Penal window; top of the corridor"],
             ["Policy repo rate", "RBI lends overnight against securities"],
-            ["Reverse repo rate", "RBI absorbs liquidity; bottom of corridor"]
+            ["Reverse repo rate", "RBI absorbs liquidity; bottom till April 2022; now SDF"]
           ]
         },
         {
@@ -174,11 +174,7 @@
         {
           "type": "bullets",
           "title": "What raising or cutting does",
-          "items": [
-            "Higher repo rate or CRR: credit becomes costlier or scarcer, which helps cool demand and inflation.",
-            "Lower repo rate or CRR: money becomes cheaper and more plentiful, which supports growth.",
-            "Market-determined variables such as the inflation rate are outcomes, not tools; the RBI does not fix them."
-          ]
+          "items": ["Higher repo rate or CRR: credit becomes costlier or scarcer, which helps cool demand and inflation.", "Lower repo rate or CRR: money becomes cheaper and more plentiful, which supports growth.", "Market-determined variables such as the inflation rate are outcomes, not tools; the RBI does not fix them."]
         }
       ]
     },
@@ -215,7 +211,7 @@
           "items": [
             ["Repo rate decision", "MPC sets the policy rate"],
             ["Money-market rates", "Anchored at or near the repo rate"],
-            ["Bank loan and deposit rates","Pass-through to the wider system"],
+            ["Bank loan and deposit rates", "Pass-through to the wider system"],
             ["Aggregate demand", "Key driver of inflation and growth"],
             ["Inflation and growth", "Outcome the framework aims at"]
           ]
@@ -295,14 +291,7 @@
         {
           "type": "steps",
           "title": "From analysis to announcement",
-          "items": [
-            "The RBI's **Monetary Policy Department (MPD)** assists the MPC; stakeholder views and the RBI's analytical work feed the repo rate decision.",
-            "The MPC meets **at least four times a year**; the **quorum is four** members.",
-            "Each member has **one vote**. If votes are tied, the **Governor has a second (casting) vote**.",
-            "After every meeting the **resolution** is published, as required by Chapter III F of the RBI Act, 1934.",
-            "On the **14th day** the **minutes** are published: the resolution, each member's vote and each member's statement.",
-            "The **Financial Markets Operations Department** carries out the policy through daily liquidity operations, and the **Financial Markets Committee** meets daily to keep the operating target close to the repo rate."
-          ]
+          "items": ["The RBI's **Monetary Policy Department (MPD)** assists the MPC; stakeholder views and the RBI's analytical work feed the repo rate decision.", "The MPC meets **at least four times a year**; the **quorum is four** members.", "Each member has **one vote**. If votes are tied, the **Governor has a second (casting) vote**.", "After every meeting the **resolution** is published, as required by Chapter III F of the RBI Act, 1934.", "On the **14th day** the **minutes** are published: the resolution, each member's vote and each member's statement.", "The **Financial Markets Operations Department** carries out the policy through daily liquidity operations, and the **Financial Markets Committee** meets daily to keep the operating target close to the repo rate."]
         },
         {
           "type": "keyvalue",
@@ -341,13 +330,7 @@
         {
           "type": "bullets",
           "title": "Frequent confusions",
-          "items": [
-            "Repo means the RBI **lends** to banks; reverse repo means the RBI **absorbs** money from banks.",
-            "CRR is held **with the RBI** in cash; SLR is held **by the bank itself** in safe assets such as G-secs and gold.",
-            "Bank Rate is linked to the **MSF** rate, not to the reverse repo rate.",
-            "Inflation rate is **not** a tool; it is a market outcome the policy tries to influence.",
-            "The MPC has **six** members and the Governor has only a **casting** vote in a tie."
-          ]
+          "items": ["Repo means the RBI **lends** to banks; reverse repo means the RBI **absorbs** money from banks.", "CRR is held **with the RBI** in cash; SLR is held **by the bank itself** in safe assets such as G-secs and gold.", "Bank Rate is linked to the **MSF** rate, not to the reverse repo rate.", "Inflation rate is **not** a tool; it is a market outcome the policy tries to influence.", "The MPC has **six** members and the Governor has only a **casting** vote in a tie."]
         },
         {
           "type": "callout",
@@ -356,25 +339,116 @@
           "text": "Repo rate level, membership of the MPC and the inflation target period are taken as per the 2024-25 book. They change with time; the structure and rules stay the same."
         }
       ]
+    },
+    {
+      "id": "rates-now",
+      "title": "Rates now and the SDF",
+      "icon": "📌",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Policy rates after the December 2026 meeting",
+          "headers": ["Rate", "Level"],
+          "rows": [
+            ["Repo rate", "**6.00%**"],
+            ["Standing Deposit Facility (SDF)", "**5.75%**"],
+            ["Marginal Standing Facility (MSF)", "**6.25%**"],
+            ["Bank Rate", "**6.25%**"],
+            ["CRR (as per the December 2025 notes)", "3.00%"],
+            ["SLR (as per the December 2025 notes)", "18.00%"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "The December 2026 meeting",
+          "rows": [
+            ["Dates", "2 to 4 December 2026"],
+            ["Decision", "Repo rate **raised by 50 basis points**, by a 5 to 1 vote"],
+            ["Stance", "Calibrated tightening"],
+            ["Chair", "Governor Sanjay Malhotra"],
+            ["Next meeting", "3 to 5 February 2027"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "A year earlier",
+          "text": "In December 2025 the MPC had **cut** the repo rate to 5.25% (SDF 5.00%, MSF 5.50%). Older notes will show those figures."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Standing Deposit Facility (SDF)",
+          "rows": [
+            ["What", "Banks park extra money with the RBI **without any collateral**"],
+            ["Law", "Section 17 of the RBI Act, amended in 2018"],
+            ["Started", "**April 2022**"],
+            ["Role", "**Floor** of the LAF corridor, in place of the fixed reverse repo"],
+            ["Gap", "25 basis points below the repo rate; MSF is 25 above"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "pyramid",
+          "title": "The corridor today",
+          "items": [
+            ["MSF and Bank Rate 6.25%", "Ceiling: repo plus 0.25"],
+            ["Repo 6.00%", "Policy rate"],
+            ["SDF 5.75%", "Floor: repo minus 0.25"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "S-R-M goes up by quarters",
+          "phrase": "SDF, Repo, MSF: each is 0.25 higher than the one before."
+        }
+      ]
+    },
+    {
+      "id": "ltro-mpc-extra",
+      "title": "LTRO, inflation target period and MPC rules",
+      "icon": "🔎",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Long-Term Repo Operations",
+          "rows": [
+            ["LTRO", "Banks borrow from the RBI for **1 to 3 years** at about the repo rate"],
+            ["TLTRO", "“Targeted”: banks must put the money in chosen areas such as corporate bonds"],
+            ["First used by", "European Central Bank"]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Inflation target periods (4%, band 2% to 6%)",
+          "items": [
+            ["5 Aug 2016 to 31 Mar 2021", "First period"],
+            ["1 Apr 2021 to 31 Mar 2026", "Second period: same target kept"],
+            ["1 Apr 2026 to 31 Mar 2031", "Third period: same target kept"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "MPC rules asked in exams",
+          "items": ["First MPC formed on **29 September 2016**", "Normal notice for a meeting: 15 days; in an emergency: 24 hours", "Law says at least 4 meetings a year; the RBI plans **6**", "Section **45ZA**: inflation target. Section **45ZB**: the MPC. Section **45ZL**: minutes"]
+        },
+        {
+          "type": "table",
+          "title": "Two kinds of policy",
+          "headers": ["Kind", "Other name", "What happens"],
+          "rows": [
+            ["Expansionary", "Easy or dovish", "Lower rates, more money, more growth"],
+            ["Contractionary", "Tight or hawkish", "Higher rates, less money, lower inflation"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "A for aim, B for body",
+          "phrase": "45ZA sets the Aim; 45ZB sets up the Body."
+        }
+      ]
     }
   ],
-  "revision": [
-    "RBI conducts monetary policy under the RBI Act, 1934; the primary objective is price stability keeping growth in mind.",
-    "Coins are minted by the Government of India; the RBI conducts monetary policy.",
-    "Repo rate: fixed rate at which RBI lends overnight to banks against government and approved securities under LAF.",
-    "Reverse repo rate: fixed rate at which RBI absorbs liquidity from banks overnight.",
-    "MSF: extra overnight borrowing by dipping into SLR at a penal rate; MSF rate and reverse repo rate form the corridor.",
-    "Bank Rate: rediscount rate for bills, published under Section 49 of the RBI Act and aligned to the MSF rate.",
-    "CRR is the share of NDTL kept as cash with the RBI; SLR is the share of NDTL kept in safe liquid assets by the bank itself.",
-    "Lowering CRR increases credit creation; raising it reduces lending capacity.",
-    "OMOs are outright purchase or sale of G-secs; MSS (2004) absorbs durable surplus liquidity through T-bills and short G-secs.",
-    "Inflation target: 4 per cent CPI with a band of 2 to 6 per cent; set by the Government with the RBI every five years.",
-    "Target fails if inflation is outside the band for three consecutive quarters.",
-    "Flexible inflation targeting got a statutory basis through the May 2016 amendment; earlier it rested on the Feb 2015 Agreement.",
-    "MPC (Section 45ZB): six members, constituted by the Central Government; Governor chairs and has a casting vote.",
-    "MPC meets at least four times a year, quorum four; minutes come on the 14th day; Monetary Policy Report every six months.",
-    "April 2023: MPC paused after six hikes and kept the repo rate at 6.5 per cent (dated figure)."
-  ],
+  "revision": ["RBI conducts monetary policy under the RBI Act, 1934; the primary objective is price stability keeping growth in mind.", "Coins are minted by the Government of India; the RBI conducts monetary policy.", "Repo rate: fixed rate at which RBI lends overnight to banks against government and approved securities under LAF.", "Reverse repo rate: fixed rate at which RBI absorbs liquidity from banks overnight.", "MSF: extra overnight borrowing by dipping into SLR at a penal rate; the corridor now runs from the SDF rate (floor) to the MSF rate (ceiling).", "Bank Rate: rediscount rate for bills, published under Section 49 of the RBI Act and aligned to the MSF rate.", "CRR is the share of NDTL kept as cash with the RBI; SLR is the share of NDTL kept in safe liquid assets by the bank itself.", "Lowering CRR increases credit creation; raising it reduces lending capacity.", "OMOs are outright purchase or sale of G-secs; MSS (2004) absorbs durable surplus liquidity through T-bills and short G-secs.", "Inflation target: 4 per cent CPI with a band of 2 to 6 per cent; set by the Government with the RBI every five years.", "Target fails if inflation is outside the band for three consecutive quarters.", "Flexible inflation targeting got a statutory basis through the May 2016 amendment; earlier it rested on the Feb 2015 Agreement.", "MPC (Section 45ZB): six members, constituted by the Central Government; Governor chairs and has a casting vote.", "MPC meets at least four times a year, quorum four; minutes come on the 14th day; Monetary Policy Report every six months.", "April 2023: MPC paused after six hikes and kept the repo rate at 6.5 per cent (dated figure).", "December 2026: repo 6.00%, SDF 5.75%, MSF and Bank Rate 6.25%.", "SDF: from April 2022, floor of the corridor, no collateral.", "4% inflation target kept for 1 April 2026 to 31 March 2031."],
   "mindmap": {
     "center": "Monetary Policy & MPC",
     "branches": [

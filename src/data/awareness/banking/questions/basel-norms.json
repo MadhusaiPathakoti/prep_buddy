@@ -453,5 +453,57 @@
     "answer": 0,
     "explain": "The pandemic prompted a one-year deferral of the scheduled January 2022 start.",
     "section": "deferral"
+  },
+  {
+    "id": "basel-norms-36",
+    "q": "What is the global minimum leverage ratio under Basel III?",
+    "options": [
+      "3%",
+      "9%",
+      "5%",
+      "1%"
+    ],
+    "answer": 0,
+    "explain": "India asks for more: 4% from D-SIBs and 3.5% from others.",
+    "section": "ratios-and-2027"
+  },
+  {
+    "id": "basel-norms-37",
+    "q": "The Countercyclical Capital Buffer can range from:",
+    "options": [
+      "1% to 5%",
+      "9% to 11.5%",
+      "0% to 2.5%",
+      "2.5% to 8%"
+    ],
+    "answer": 2,
+    "explain": "Banks build it in good times and use it in bad times.",
+    "section": "ratios-and-2027"
+  },
+  {
+    "id": "basel-norms-38",
+    "q": "From which date will the RBI’s revised Basel III capital norms apply?",
+    "options": [
+      "1 January 2026",
+      "1 April 2027",
+      "1 July 2026",
+      "1 April 2030"
+    ],
+    "answer": 1,
+    "explain": "They are expected to lower the capital needed for some loans.",
+    "section": "ratios-and-2027"
+  },
+  {
+    "id": "basel-norms-39",
+    "q": "Which of these is part of Tier 1 capital?",
+    "options": [
+      "Customer deposits",
+      "Call money borrowing",
+      "Subordinated debt",
+      "Retained earnings"
+    ],
+    "answer": 3,
+    "explain": "Subordinated debt is Tier 2 capital.",
+    "section": "ratios-and-2027"
   }
 ]

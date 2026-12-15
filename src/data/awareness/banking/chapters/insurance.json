@@ -354,14 +354,7 @@
         {
           "type": "bullets",
           "title": "Market size (FY20 data in the book)",
-          "items": [
-            "Government efforts to insure the uninsured have steadily lifted insurance penetration.",
-            "Gross direct premiums of non-life insurers reached US$ 20.33 billion in FY20 (up to December 2019).",
-            "Till February 2020 of FY20 they reached US$ 24.82 billion, a year-on-year growth of 14.03 %.",
-            "Overall insurance penetration (premiums as % of GDP) rose from 2.71 % in 2001 to 3.69 % in 2017.",
-            "In the same period private insurers grew premium collection by 17 %, against 9 % for state-owned non-life insurers.",
-            "Private sector share of the non-life market rose from 13.12 % in FY03 to 55.70 % in FY20."
-          ]
+          "items": ["Government efforts to insure the uninsured have steadily lifted insurance penetration.", "Gross direct premiums of non-life insurers reached US$ 20.33 billion in FY20 (up to December 2019).", "Till February 2020 of FY20 they reached US$ 24.82 billion, a year-on-year growth of 14.03 %.", "Overall insurance penetration (premiums as % of GDP) rose from 2.71 % in 2001 to 3.69 % in 2017.", "In the same period private insurers grew premium collection by 17 %, against 9 % for state-owned non-life insurers.", "Private sector share of the non-life market rose from 13.12 % in FY03 to 55.70 % in FY20."]
         },
         {
           "type": "callout",
@@ -413,6 +406,12 @@
           "kind": "trap",
           "title": "Platform names",
           "text": "Bima Bharosa is the complaint-handling platform. Bima Sugam is the proposed one-stop marketplace for buying and servicing policies. Do not swap them in an exam."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "FDI in insurance is now 100%",
+          "text": "The **Sabka Bima Sabki Raksha Act, 2025** raised the limit from 74% to **100%**. Most of it came into force on 5 February 2026."
         }
       ]
     },
@@ -428,20 +427,12 @@
         {
           "type": "steps",
           "title": "How bancassurance works in India",
-          "items": [
-            "The RBI recognises bancassurance and lets a bank give physical space in selected branches to an insurer.",
-            "The insurer sells its products to the bank’s customers there, with adequate disclosure and transparency.",
-            "The bank earns referral fees, putting its existing resources and customer base to use."
-          ]
+          "items": ["The RBI recognises bancassurance and lets a bank give physical space in selected branches to an insurer.", "The insurer sells its products to the bank’s customers there, with adequate disclosure and transparency.", "The bank earns referral fees, putting its existing resources and customer base to use."]
         },
         {
           "type": "bullets",
           "title": "RBI guidelines",
-          "items": [
-            "Banks may act as brokers and sell policies of several insurance companies.",
-            "They can act as corporate agents without prior RBI approval.",
-            "To raise insurance penetration, banks may act as brokers, set up their own insurance subsidiaries and make referrals for multiple companies."
-          ]
+          "items": ["Banks may act as brokers and sell policies of several insurance companies.", "They can act as corporate agents without prior RBI approval.", "To raise insurance penetration, banks may act as brokers, set up their own insurance subsidiaries and make referrals for multiple companies."]
         },
         {
           "type": "table",
@@ -503,24 +494,7 @@
       ]
     }
   ],
-  "revision": [
-    "Insurance is a contract: the insurer indemnifies the insured for a specified loss in return for a premium.",
-    "Insurance has two families: life and non-life (general); health, travel, motor and property are general types.",
-    "Driving without motor insurance in a public place is a punishable offence; third-party liability is the legal minimum.",
-    "Marine cargo covers goods in transit, marine hull covers ships and boats, aviation covers planes and helicopters.",
-    "LIC (Mumbai) was formed on 1 September 1956, is the only public life insurer, and holds 49.24 % of IDBI Bank.",
-    "LIC IPO ran 4 to 9 May 2022 and was subscribed 2.95 times.",
-    "General insurance was nationalised in 1972: 107 insurers merged into National, New India, Oriental and United India.",
-    "GIC was notified as the Indian Reinsurer in Nov 2000; ownership of its four subsidiaries moved to the Government in March 2003.",
-    "Head offices: National – Kolkata, Oriental – New Delhi, United India – Chennai, New India – Mumbai.",
-    "Incorporation: National 1906, New India 1919 (Dorabji Tata), United India 1938, Oriental 1947.",
-    "IRDAI (Hyderabad) regulates insurance and frames rules under Section 114A of the Insurance Act 1938.",
-    "D-SIIs are LIC, GIC Re and New India Assurance.",
-    "68 insurers: 24 life, 27 general, 6 standalone health, 11 re-insurers; 8 public and 60 private.",
-    "Tie-up limits per line of business: corporate agent 9 insurers, insurance marketing firm 6; sandbox lasts up to 36 months.",
-    "Bancassurance is selling insurance through banks; earlier a bank-agent could tie up with one life and one non-life insurer.",
-    "Insurance Ombudsman gives out-of-court, low-cost redress to individual policyholders."
-  ],
+  "revision": ["Insurance is a contract: the insurer indemnifies the insured for a specified loss in return for a premium.", "Insurance has two families: life and non-life (general); health, travel, motor and property are general types.", "Driving without motor insurance in a public place is a punishable offence; third-party liability is the legal minimum.", "Marine cargo covers goods in transit, marine hull covers ships and boats, aviation covers planes and helicopters.", "LIC (Mumbai) was formed on 1 September 1956, is the only public life insurer, and holds 49.24 % of IDBI Bank.", "LIC IPO ran 4 to 9 May 2022 and was subscribed 2.95 times.", "General insurance was nationalised in 1972: 107 insurers merged into National, New India, Oriental and United India.", "GIC was notified as the Indian Reinsurer in Nov 2000; ownership of its four subsidiaries moved to the Government in March 2003.", "Head offices: National – Kolkata, Oriental – New Delhi, United India – Chennai, New India – Mumbai.", "Incorporation: National 1906, New India 1919 (Dorabji Tata), United India 1938, Oriental 1947.", "IRDAI (Hyderabad) regulates insurance and frames rules under Section 114A of the Insurance Act 1938.", "D-SIIs are LIC, GIC Re and New India Assurance.", "68 insurers: 24 life, 27 general, 6 standalone health, 11 re-insurers; 8 public and 60 private.", "Tie-up limits per line of business: corporate agent 9 insurers, insurance marketing firm 6; sandbox lasts up to 36 months.", "Bancassurance is selling insurance through banks; earlier a bank-agent could tie up with one life and one non-life insurer.", "Insurance Ombudsman gives out-of-court, low-cost redress to individual policyholders."],
   "mindmap": {
     "center": "Insurance Industry",
     "branches": [

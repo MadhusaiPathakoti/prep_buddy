@@ -1,0 +1,301 @@
+[
+  {
+    "id": "bank-accounts-kyc-01",
+    "q": "Collecting cheques and paying insurance premiums on behalf of a customer is which type of bank function?",
+    "options": [
+      "Sovereign function",
+      "Primary function",
+      "Agency function",
+      "Utility function"
+    ],
+    "answer": 2,
+    "explain": "The bank acts as the customer’s agent, so it is an agency function, which is one kind of secondary function.",
+    "section": "what-banks-do"
+  },
+  {
+    "id": "bank-accounts-kyc-02",
+    "q": "Which of these is a utility function of a bank?",
+    "options": [
+      "Granting cash credit",
+      "Providing safe deposit lockers",
+      "Accepting fixed deposits",
+      "Collecting dividends for a customer"
+    ],
+    "answer": 1,
+    "explain": "Lockers are a facility, so they are a utility service. Deposits and credit are primary; collecting dividends is agency work.",
+    "section": "what-banks-do"
+  },
+  {
+    "id": "bank-accounts-kyc-03",
+    "q": "In which facility does the balance above a set limit move automatically into a higher-earning deposit?",
+    "options": [
+      "Sweep facility",
+      "Overdraft facility",
+      "Escrow facility",
+      "Nostro facility"
+    ],
+    "answer": 0,
+    "explain": "A sweep facility links the savings account to a term deposit, so idle balance earns more.",
+    "section": "savings-current"
+  },
+  {
+    "id": "bank-accounts-kyc-04",
+    "q": "From 1 November 2025, up to how many nominees can a bank deposit account have?",
+    "options": [
+      "One",
+      "Five",
+      "Two",
+      "Four"
+    ],
+    "answer": 3,
+    "explain": "The Banking Laws (Amendment) Act, 2025 allows up to four nominees, simultaneously or successively.",
+    "section": "nomination-bsbd"
+  },
+  {
+    "id": "bank-accounts-kyc-05",
+    "q": "Which type of nomination is allowed for bank lockers under the 2025 rules?",
+    "options": [
+      "Simultaneous nomination only",
+      "Both simultaneous and successive",
+      "Successive nomination only",
+      "No nomination is allowed"
+    ],
+    "answer": 2,
+    "explain": "Deposits can use either method, but lockers and safe custody articles allow only successive nomination.",
+    "section": "nomination-bsbd"
+  },
+  {
+    "id": "bank-accounts-kyc-06",
+    "q": "Under the revised BSBD norms, what is the minimum number of free withdrawals a month?",
+    "options": [
+      "Four",
+      "Eight",
+      "Ten",
+      "Two"
+    ],
+    "answer": 0,
+    "explain": "Banks must give at least four free withdrawals a month, ATM withdrawals included. UPI, IMPS, NEFT and RTGS are not counted.",
+    "section": "nomination-bsbd"
+  },
+  {
+    "id": "bank-accounts-kyc-07",
+    "q": "Under the revised BSBD norms, at least how many cheque leaves a year must be provided free?",
+    "options": [
+      "15",
+      "10",
+      "50",
+      "25"
+    ],
+    "answer": 3,
+    "explain": "A BSBD account gets a cheque book facility of at least 25 leaves a year.",
+    "section": "nomination-bsbd"
+  },
+  {
+    "id": "bank-accounts-kyc-08",
+    "q": "An NBFC depositor with an urgent family expense wants to withdraw within three months of a ₹20 lakh deposit. What is the maximum, if it is not a critical illness?",
+    "options": [
+      "₹20 lakh",
+      "₹5 lakh",
+      "₹2 lakh",
+      "₹10 lakh"
+    ],
+    "answer": 1,
+    "explain": "The cap is 50% of principal (₹10 lakh) or ₹5 lakh, whichever is lower, so ₹5 lakh, without interest.",
+    "section": "time-deposits"
+  },
+  {
+    "id": "bank-accounts-kyc-09",
+    "q": "A fixed deposit that does not allow premature withdrawal is called:",
+    "options": [
+      "Sweep deposit",
+      "Demand deposit",
+      "Non-callable deposit",
+      "Callable deposit"
+    ],
+    "answer": 2,
+    "explain": "Callable deposits can be closed early; non-callable ones cannot.",
+    "section": "time-deposits"
+  },
+  {
+    "id": "bank-accounts-kyc-10",
+    "q": "An EEFC account can be held only in the form of a:",
+    "options": [
+      "Current account",
+      "Recurring deposit account",
+      "Savings account",
+      "Fixed deposit account"
+    ],
+    "answer": 0,
+    "explain": "EEFC accounts are non-interest-bearing current accounts that hold 100% of forex earnings.",
+    "section": "special-accounts"
+  },
+  {
+    "id": "bank-accounts-kyc-11",
+    "q": "An Indian bank’s US dollar account with a bank in New York is, for the Indian bank, a:",
+    "options": [
+      "Vostro account",
+      "Nostro account",
+      "NRO account",
+      "Escrow account"
+    ],
+    "answer": 1,
+    "explain": "Nostro means “ours”: our account with a foreign bank in foreign currency.",
+    "section": "special-accounts"
+  },
+  {
+    "id": "bank-accounts-kyc-12",
+    "q": "Which account lets foreign trade be invoiced and settled in Indian rupees?",
+    "options": [
+      "EEFC account",
+      "Escrow account",
+      "FCNR (B) account",
+      "Special Rupee Vostro Account"
+    ],
+    "answer": 3,
+    "explain": "Foreign banks open SRVAs with Indian banks so that exports and imports can be settled in rupees.",
+    "section": "special-accounts"
+  },
+  {
+    "id": "bank-accounts-kyc-13",
+    "q": "In which account does a third party hold funds until the terms of a deal are met?",
+    "options": [
+      "Sweep account",
+      "Nostro account",
+      "Escrow account",
+      "Loro account"
+    ],
+    "answer": 2,
+    "explain": "An escrow account protects both buyer and seller until conditions are fulfilled.",
+    "section": "special-accounts"
+  },
+  {
+    "id": "bank-accounts-kyc-14",
+    "q": "An NRI wants to deposit rent earned from a flat in Pune. Which account suits this?",
+    "options": [
+      "EEFC account",
+      "NRE account",
+      "FCNR (B) account",
+      "NRO account"
+    ],
+    "answer": 3,
+    "explain": "Income earned in India goes to a Non-Resident Ordinary account.",
+    "section": "nri-accounts"
+  },
+  {
+    "id": "bank-accounts-kyc-15",
+    "q": "Which NRI account can be opened only as a fixed deposit and is kept in foreign currency?",
+    "options": [
+      "NRE",
+      "FCNR (B)",
+      "SRVA",
+      "NRO"
+    ],
+    "answer": 1,
+    "explain": "FCNR (B) is a term deposit in foreign currency, so the depositor carries no exchange-rate risk.",
+    "section": "nri-accounts"
+  },
+  {
+    "id": "bank-accounts-kyc-16",
+    "q": "Interest on which of these accounts is taxable in India?",
+    "options": [
+      "NRO account",
+      "FCNR (B) account",
+      "NRE account",
+      "Both NRE and FCNR (B)"
+    ],
+    "answer": 0,
+    "explain": "NRO interest is taxable. NRE and FCNR (B) interest is tax-free in India for non-residents.",
+    "section": "nri-accounts"
+  },
+  {
+    "id": "bank-accounts-kyc-17",
+    "q": "Which of these is NOT an Officially Valid Document for KYC?",
+    "options": [
+      "Passport",
+      "NREGA job card",
+      "PAN card",
+      "Voter’s Identity Card"
+    ],
+    "answer": 2,
+    "explain": "PAN (or Form 60) is taken in addition to an OVD; it is not itself an OVD.",
+    "section": "kyc-basics"
+  },
+  {
+    "id": "bank-accounts-kyc-18",
+    "q": "KYC is needed for a walk-in customer’s occasional transaction of at least:",
+    "options": [
+      "₹20,000",
+      "₹1,00,000",
+      "₹10,000",
+      "₹50,000"
+    ],
+    "answer": 3,
+    "explain": "The trigger is ₹50,000 or more, whether in one go or in linked transactions.",
+    "section": "kyc-basics"
+  },
+  {
+    "id": "bank-accounts-kyc-19",
+    "q": "How often must the KYC records of a low-risk customer be updated, at the least?",
+    "options": [
+      "Once in 10 years",
+      "Once in 2 years",
+      "Once in 8 years",
+      "Once in 5 years"
+    ],
+    "answer": 0,
+    "explain": "Re-KYC is due every 2 years for high-risk, 8 years for medium-risk and 10 years for low-risk customers.",
+    "section": "kyc-process"
+  },
+  {
+    "id": "bank-accounts-kyc-20",
+    "q": "The KYC Identifier is assigned to a customer by the:",
+    "options": [
+      "Credit Information Bureau",
+      "Central KYC Records Registry",
+      "Unique Identification Authority",
+      "Financial Intelligence Unit"
+    ],
+    "answer": 1,
+    "explain": "CKYCR issues the KYC Identifier, which lets another institution download the records with consent.",
+    "section": "kyc-process"
+  },
+  {
+    "id": "bank-accounts-kyc-21",
+    "q": "V-CIP is treated by the RBI as equal to which form of customer identification?",
+    "options": [
+      "Third-party certification",
+      "Non-face-to-face",
+      "Face-to-face",
+      "OTP-based e-KYC"
+    ],
+    "answer": 2,
+    "explain": "A live, consent-based video process has the same standing as an in-person visit.",
+    "section": "kyc-process"
+  },
+  {
+    "id": "bank-accounts-kyc-22",
+    "q": "A savings account becomes inoperative when there is no customer-induced transaction for over:",
+    "options": [
+      "2 years",
+      "10 years",
+      "1 year",
+      "6 months"
+    ],
+    "answer": 0,
+    "explain": "After two years it is inoperative. After 10 years the balance moves to the DEA Fund.",
+    "section": "kyc-process"
+  },
+  {
+    "id": "bank-accounts-kyc-23",
+    "q": "A “small account” opened without any OVD is first valid for:",
+    "options": [
+      "6 months",
+      "3 months",
+      "24 months",
+      "12 months"
+    ],
+    "answer": 3,
+    "explain": "It runs for 12 months and can be extended if the customer shows proof of having applied for an OVD.",
+    "section": "kyc-process"
+  }
+]

@@ -14,15 +14,15 @@
   },
   {
     "id": "nbfc-02",
-    "q": "What is the minimum Net Owned Fund required for registration as an NBFC, as per the study material?",
+    "q": "From 1 October 2022, what minimum Net Owned Fund must a new NBFC have to register with the RBI?",
     "options": [
-      "₹200 lakh",
+      "₹10 crore",
       "₹25 lakh",
       "₹100 lakh",
       "₹300 crore"
     ],
     "answer": 0,
-    "explain": "An NBFC needs a minimum NOF of ₹200 lakh (₹2 crore). ₹300 crore is the NOF of an Infrastructure Finance Company.",
+    "explain": "The minimum NOF for new NBFCs is ₹10 crore. The older figure was ₹200 lakh. ₹300 crore is the NOF of an Infrastructure Finance Company.",
     "section": "what-is-nbfc"
   },
   {
@@ -300,15 +300,15 @@
   },
   {
     "id": "nbfc-24",
-    "q": "What is the minimum share of qualifying assets in an NBFC-MFI?",
+    "q": "As per the RBI’s June 2025 rule, what is the minimum share of qualifying assets in an NBFC-MFI?",
     "options": [
       "50%",
       "60%",
       "85%",
       "90%"
     ],
-    "answer": 2,
-    "explain": "NBFC-MFIs are non-deposit NBFCs with at least 85% of assets in qualifying assets.",
+    "answer": 1,
+    "explain": "The RBI cut the limit from 75% to 60% of total assets (net of intangible assets) in June 2025. Older books say 85%.",
     "section": "types"
   },
   {
@@ -480,5 +480,70 @@
     "answer": 1,
     "explain": "A borrower’s total loans across all P2Ps were capped at ₹10 lakh under the 2017 directions.",
     "section": "related-notes"
+  },
+  {
+    "id": "nbfc-38",
+    "q": "What is the minimum Net Owned Fund for a Housing Finance Company?",
+    "options": [
+      "₹2 crore",
+      "₹300 crore",
+      "₹20 crore",
+      "₹10 crore"
+    ],
+    "answer": 2,
+    "explain": "It is ₹20 crore; an infrastructure finance company needs ₹300 crore.",
+    "section": "nbfc-rules-now"
+  },
+  {
+    "id": "nbfc-39",
+    "q": "Which NBFC layer normally stays empty?",
+    "options": [
+      "Top Layer",
+      "Base Layer",
+      "Upper Layer",
+      "Middle Layer"
+    ],
+    "answer": 0,
+    "explain": "The RBI fills it only if it sees a very high systemic risk in an Upper Layer NBFC.",
+    "section": "nbfc-rules-now"
+  },
+  {
+    "id": "nbfc-40",
+    "q": "An NBFC that collects and shares a customer’s financial data with consent is called:",
+    "options": [
+      "Core Investment Company",
+      "Account Aggregator",
+      "Factor",
+      "Primary Dealer"
+    ],
+    "answer": 1,
+    "explain": "The data stays the property of the customer.",
+    "section": "nbfc-rules-now"
+  },
+  {
+    "id": "nbfc-41",
+    "q": "Housing Finance Companies are regulated by:",
+    "options": [
+      "HUDCO",
+      "National Housing Bank",
+      "SEBI",
+      "Reserve Bank of India"
+    ],
+    "answer": 3,
+    "explain": "Regulation moved from the NHB to the RBI in August 2019; the NHB still supervises them.",
+    "section": "nbfc-rules-now"
+  },
+  {
+    "id": "nbfc-42",
+    "q": "Nidhi companies come under which authority?",
+    "options": [
+      "SEBI",
+      "RBI",
+      "Ministry of Corporate Affairs",
+      "State Governments"
+    ],
+    "answer": 2,
+    "explain": "They take deposits from and lend to their own members only.",
+    "section": "nbfc-rules-now"
   }
 ]

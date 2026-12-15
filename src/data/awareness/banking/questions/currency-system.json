@@ -428,5 +428,21 @@
     "answer": 1,
     "explain": "The symbol blends the Devanagari letter Ra and the Latin capital R, with a double horizontal line at the top.",
     "section": "coins-and-notes"
+  },
+  {
+    "id": "currency-system-45",
+    "q": "The Security Paper Mill that makes paper for currency notes is at:",
+    "options": ["Salboni", "Narmadapuram", "Nashik", "Noida"],
+    "answer": 1,
+    "explain": "The town in Madhya Pradesh was earlier called Hoshangabad.",
+    "section": "printing-presses-mints"
+  },
+  {
+    "id": "currency-system-46",
+    "q": "Up to what sum are coins of ₹1 and above legal tender in a single payment?",
+    "options": ["₹1,000", "₹10,000", "₹10", "₹100"],
+    "answer": 0,
+    "explain": "The limit for 50 paise coins is ₹10.",
+    "section": "printing-presses-mints"
   }
 ]

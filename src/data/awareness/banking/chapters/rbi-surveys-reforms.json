@@ -1,0 +1,507 @@
+{
+  "id": "rbi-surveys-reforms",
+  "sections": [
+    {
+      "id": "rbi-surveys",
+      "title": "RBI’s forward-looking surveys",
+      "icon": "📋",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The RBI asks households, firms, banks and experts what they expect. The answers feed into **monetary policy**."
+        },
+        {
+          "type": "table",
+          "title": "Who is asked what",
+          "headers": [
+            "Survey",
+            "Who or what it covers",
+            "How often"
+          ],
+          "rows": [
+            [
+              "Urban Consumer Confidence Survey (UCCS)",
+              "City households: economy, jobs, prices, income, spending; 19 cities",
+              "Bi-monthly"
+            ],
+            [
+              "Rural Consumer Confidence Survey (RCCS)",
+              "Rural and semi-urban households",
+              "Bi-monthly"
+            ],
+            [
+              "Inflation Expectations Survey of Households (IESH)",
+              "Expected inflation three months and one year ahead",
+              "Bi-monthly"
+            ],
+            [
+              "Survey of Professional Forecasters (SPF)",
+              "Experts’ forecasts of GDP, inflation and more",
+              "Bi-monthly"
+            ],
+            [
+              "Industrial Outlook Survey (IOS)",
+              "Manufacturers’ demand, costs and margins",
+              "Quarterly"
+            ],
+            [
+              "OBICUS",
+              "Order books, inventories and **capacity utilisation** in manufacturing",
+              "Quarterly"
+            ],
+            [
+              "Services and Infrastructure Outlook Survey (SIOS)",
+              "Service and infrastructure firms",
+              "Quarterly"
+            ],
+            [
+              "Bank Lending Survey (BLS)",
+              "Loan demand and terms, as seen by banks",
+              "Quarterly"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Reading the consumer confidence score",
+          "rows": [
+            [
+              "Current Situation Index (CSI)",
+              "How people feel now compared with a year ago"
+            ],
+            [
+              "Future Expectations Index (FEI)",
+              "How they expect things a year ahead"
+            ],
+            [
+              "Neutral level",
+              "**100**. Above 100 is optimism; below 100 is pessimism."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "September 2025 round (urban)",
+          "text": "CSI 96.9 (slightly pessimistic now) and FEI 125.0 (optimistic about the future). Capacity utilisation in Q1 2025-26 was 74.1%."
+        },
+        {
+          "type": "mnemonic",
+          "title": "OBICUS",
+          "phrase": "Order Books, Inventories, Capacity Utilisation Survey: the name is the content."
+        }
+      ]
+    },
+    {
+      "id": "digital-payments-index",
+      "title": "Digital Payments Index (RBI-DPI)",
+      "icon": "📶",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "RBI-DPI facts",
+          "rows": [
+            [
+              "Launched",
+              "January 2021"
+            ],
+            [
+              "Base",
+              "**March 2018 = 100**"
+            ],
+            [
+              "Published",
+              "Twice a year, for March and September"
+            ],
+            [
+              "March 2025",
+              "493.22"
+            ],
+            [
+              "March 2026",
+              "**536.85** (516.76 in September 2025)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Weights of the five parameters",
+          "headers": [
+            "Parameter",
+            "Weight"
+          ],
+          "rows": [
+            [
+              "Payment performance",
+              "45%"
+            ],
+            [
+              "Payment enablers",
+              "25%"
+            ],
+            [
+              "Payment infrastructure: supply side",
+              "15%"
+            ],
+            [
+              "Payment infrastructure: demand side",
+              "10%"
+            ],
+            [
+              "Consumer centricity",
+              "5%"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Do the weights add up?",
+          "text": "Some notes print 10% for both infrastructure heads. That adds up to only 95%. The supply side is **15%**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "45-25-15-10-5",
+          "phrase": "Performance, Enablers, Supply, Demand, Consumer: biggest to smallest."
+        }
+      ]
+    },
+    {
+      "id": "fi-index",
+      "title": "Financial Inclusion Index (FI-Index)",
+      "icon": "🤝",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "FI-Index facts",
+          "rows": [
+            [
+              "Introduced",
+              "August 2021; published every year in July"
+            ],
+            [
+              "Range",
+              "0 (complete exclusion) to 100 (full inclusion)"
+            ],
+            [
+              "Base year",
+              "**None**: it shows joint efforts over the years"
+            ],
+            [
+              "Values",
+              "64.2 in March 2024, 67.0 in March 2025, **70.0 in March 2026**"
+            ],
+            [
+              "Sectors",
+              "Banking, investments, insurance, postal and pension"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Three sub-indices",
+          "headers": [
+            "Sub-index",
+            "Weight",
+            "Asks"
+          ],
+          "rows": [
+            [
+              "Usage",
+              "45%",
+              "Do people use the services?"
+            ],
+            [
+              "Access",
+              "35%",
+              "Are services available?"
+            ],
+            [
+              "Quality",
+              "20%",
+              "Are they fair, understood and protected?"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "DPI or FI-Index?",
+          "text": "DPI has a base (March 2018 = 100) and can go above 100. FI-Index has no base year and cannot cross 100."
+        },
+        {
+          "type": "mnemonic",
+          "title": "A-U-Q 35-45-20",
+          "phrase": "Access Usage Quality: 35, 45, 20. Usage is the heaviest."
+        }
+      ]
+    },
+    {
+      "id": "house-price-index",
+      "title": "All-India House Price Index (HPI)",
+      "icon": "🏘️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "HPI facts",
+          "rows": [
+            [
+              "Published by",
+              "RBI, every quarter"
+            ],
+            [
+              "Data",
+              "Actual registered sale transactions from registration authorities"
+            ],
+            [
+              "Cities",
+              "**18** (earlier 10)"
+            ],
+            [
+              "Base year",
+              "**2022-23** (earlier 2010-11)"
+            ],
+            [
+              "Q2 2025-26",
+              "112.7; up 2.2% on the year, down 0.6% on the quarter"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "The 18 cities",
+          "items": [
+            "Mumbai, Delhi, Chennai, Kolkata, Bengaluru, Lucknow",
+            "Ahmedabad, Jaipur, Kanpur, Kochi",
+            "Added: Hyderabad, Thiruvananthapuram, Pune, Ghaziabad, Thane, Gautam Buddha Nagar, Chandigarh, Nagpur"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "RESIDEX is different",
+          "text": "**NHB RESIDEX** is the housing index of the National Housing Bank. The **HPI** is from the RBI."
+        }
+      ]
+    },
+    {
+      "id": "sandbox-hackathon",
+      "title": "Regulatory sandbox, IoRS and HaRBInger",
+      "icon": "🧪",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **regulatory sandbox** lets a firm test a new product on real users, under watch and with some rules relaxed for a time."
+        },
+        {
+          "type": "table",
+          "title": "Who runs a sandbox?",
+          "headers": [
+            "Regulator",
+            "Area",
+            "Own sandbox?"
+          ],
+          "rows": [
+            [
+              "RBI",
+              "Banking and payments",
+              "Yes"
+            ],
+            [
+              "SEBI",
+              "Securities market",
+              "Yes"
+            ],
+            [
+              "IRDAI",
+              "Insurance",
+              "Yes"
+            ],
+            [
+              "IFSCA",
+              "GIFT City IFSC",
+              "Yes"
+            ],
+            [
+              "PFRDA",
+              "Pension",
+              "Not listed with its own in the study notes; joins through IoRS"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Two names to know",
+          "rows": [
+            [
+              "IoRS",
+              "Inter-operable Regulatory Sandbox: **one window** for a hybrid product that falls under more than one regulator. Framed by the FinTech technical group under the **FSDC Sub-Committee**."
+            ],
+            [
+              "HaRBInger",
+              "RBI’s global hackathon. The 2025 edition was the **fourth**, on the theme “Secure Banking: Powered by Identity, Integrity and Inclusivity”; its problems were tokenised KYC, offline CBDC and enhancing trust."
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "IoRS in one line",
+          "phrase": "One product, one application, many regulators."
+        }
+      ]
+    },
+    {
+      "id": "ease-ekuber",
+      "title": "EASE reforms and e-Kuber",
+      "icon": "🖥️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "EASE reforms for public sector banks",
+          "rows": [
+            [
+              "EASE",
+              "Enhanced Access and Service Excellence"
+            ],
+            [
+              "Launched",
+              "**January 2018**"
+            ],
+            [
+              "Aim",
+              "**CLEAN** and **SMART** banking"
+            ],
+            [
+              "Prepared through",
+              "Indian Banks’ Association, with Boston Consulting Group"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "What each stage added",
+          "headers": [
+            "Stage",
+            "Focus"
+          ],
+          "rows": [
+            [
+              "EASE 1.0",
+              "Better and more open resolution of NPAs"
+            ],
+            [
+              "EASE 2.0",
+              "Six themes, including responsible banking, customer response and UdyamiMitra for MSMEs"
+            ],
+            [
+              "EASE 3.0",
+              "Technology for customers: Dial-a-loan, Credit@click, PSB Loans in 59 Minutes"
+            ],
+            [
+              "EASE 4.0",
+              "Round-the-clock banking, North-East, fintech tie-ups, digital farm loans"
+            ],
+            [
+              "EASENext / 5.0 onwards",
+              "From 2022: digital experience, analytics and bank-specific plans"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "e-Kuber",
+          "rows": [
+            [
+              "What it is",
+              "The RBI’s **core banking solution**"
+            ],
+            [
+              "Used for",
+              "Government receipts and payments, interbank settlement and G-Sec auctions"
+            ],
+            [
+              "Payment rule",
+              "Central Government payments above **₹75 crore** go through e-Kuber (earlier ₹500 crore); ₹100 crore for some categories"
+            ],
+            [
+              "Next step proposed",
+              "₹50 crore"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Kuber is the RBI’s treasurer",
+          "phrase": "Kuber is the god of wealth; e-Kuber is the RBI’s own core banking system."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Consumer confidence index: 100 is neutral; above 100 means optimism.",
+    "OBICUS tracks order books, inventories and capacity utilisation in manufacturing, every quarter.",
+    "RBI-DPI base: March 2018 = 100; launched January 2021; March 2026 value 536.85.",
+    "DPI weights: performance 45, enablers 25, supply infrastructure 15, demand infrastructure 10, consumer centricity 5.",
+    "FI-Index: 0 to 100, no base year; 70.0 in March 2026.",
+    "FI-Index weights: Access 35, Usage 45, Quality 20.",
+    "RBI House Price Index: quarterly, 18 cities, base 2022-23.",
+    "RESIDEX is from NHB; HPI is from the RBI.",
+    "IoRS: single window for products under more than one regulator.",
+    "HaRBInger is the RBI’s global hackathon; 2025 was the fourth edition.",
+    "EASE reforms for PSBs began in January 2018: CLEAN and SMART banking.",
+    "e-Kuber is the RBI’s core banking solution; government payments above ₹75 crore use it."
+  ],
+  "mindmap": {
+    "center": "RBI surveys & reforms",
+    "branches": [
+      {
+        "label": "Surveys",
+        "children": [
+          "Consumer confidence",
+          "Inflation expectations",
+          "OBICUS",
+          "Bank lending"
+        ]
+      },
+      {
+        "label": "DPI",
+        "children": [
+          "Base March 2018",
+          "Five parameters",
+          "536.85 in March 2026"
+        ]
+      },
+      {
+        "label": "FI-Index",
+        "children": [
+          "Access 35",
+          "Usage 45",
+          "Quality 20"
+        ]
+      },
+      {
+        "label": "HPI",
+        "children": [
+          "18 cities",
+          "Base 2022-23",
+          "Quarterly"
+        ]
+      },
+      {
+        "label": "Innovation",
+        "children": [
+          "Sandbox",
+          "IoRS",
+          "HaRBInger"
+        ]
+      },
+      {
+        "label": "Systems",
+        "children": [
+          "EASE reforms",
+          "e-Kuber"
+        ]
+      }
+    ]
+  }
+}

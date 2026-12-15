@@ -1,0 +1,275 @@
+[
+  {
+    "id": "ppi-treds-codes-01",
+    "q": "Where was India’s first ATM installed in 1987?",
+    "options": [
+      "Delhi, by SBI",
+      "Kolkata, by UCO Bank",
+      "Mumbai, by HSBC",
+      "Chennai, by Indian Bank"
+    ],
+    "answer": 2,
+    "explain": "The world’s first was at Barclays Bank, London, in 1967.",
+    "section": "atm-extra"
+  },
+  {
+    "id": "ppi-treds-codes-02",
+    "q": "An ATM label meant for agricultural transactions is:",
+    "options": [
+      "Yellow",
+      "Orange",
+      "Pink",
+      "Green"
+    ],
+    "answer": 3,
+    "explain": "Orange is for shares, pink for women and yellow for e-commerce.",
+    "section": "atm-extra"
+  },
+  {
+    "id": "ppi-treds-codes-03",
+    "q": "From 1 May 2025, what is the most a bank can charge a customer per ATM transaction beyond the free limit, before tax?",
+    "options": [
+      "₹23",
+      "₹25",
+      "₹20",
+      "₹17"
+    ],
+    "answer": 0,
+    "explain": "It was raised from ₹21. The interchange fee between banks is ₹19.",
+    "section": "atm-extra"
+  },
+  {
+    "id": "ppi-treds-codes-04",
+    "q": "Money debited in a failed ATM transaction must be returned within:",
+    "options": [
+      "T+10 calendar days",
+      "T+5 calendar days",
+      "T+1 calendar day",
+      "30 calendar days"
+    ],
+    "answer": 1,
+    "explain": "After that the bank pays ₹100 a day without waiting for a claim.",
+    "section": "atm-extra"
+  },
+  {
+    "id": "ppi-treds-codes-05",
+    "q": "A card of Bank A is used at a white label ATM. This transaction is:",
+    "options": [
+      "Off-us",
+      "On-us",
+      "Offline",
+      "Cardless"
+    ],
+    "answer": 0,
+    "explain": "Only a transaction at the card-issuing bank’s own ATM is on-us.",
+    "section": "atm-extra"
+  },
+  {
+    "id": "ppi-treds-codes-06",
+    "q": "Card-on-File Tokenisation replaces which detail with a token?",
+    "options": [
+      "The PIN",
+      "The customer’s name",
+      "The card number",
+      "The IFSC"
+    ],
+    "answer": 2,
+    "explain": "Since 1 October 2022 merchants cannot keep actual card data.",
+    "section": "card-security"
+  },
+  {
+    "id": "ppi-treds-codes-07",
+    "q": "Which is the strongest offline authentication method in EMV cards?",
+    "options": [
+      "SDA",
+      "CDA",
+      "Magnetic stripe",
+      "DDA"
+    ],
+    "answer": 1,
+    "explain": "Combined Data Authentication joins a dynamic signature with the application cryptogram.",
+    "section": "card-security"
+  },
+  {
+    "id": "ppi-treds-codes-08",
+    "q": "What is the maximum balance in a full-KYC PPI?",
+    "options": [
+      "₹50,000",
+      "₹1,00,000",
+      "₹10,000",
+      "₹2,00,000"
+    ],
+    "answer": 3,
+    "explain": "A small PPI can hold only ₹10,000.",
+    "section": "ppi"
+  },
+  {
+    "id": "ppi-treds-codes-09",
+    "q": "The balance limit for a PPI for mass transit (metro or bus) is:",
+    "options": [
+      "₹1,000",
+      "₹5,000",
+      "₹3,000",
+      "₹10,000"
+    ],
+    "answer": 2,
+    "explain": "PPI-MTS can be used for transit and related services.",
+    "section": "ppi"
+  },
+  {
+    "id": "ppi-treds-codes-10",
+    "q": "A company’s own gift card that works only at its stores is a:",
+    "options": [
+      "Closed system PPI",
+      "Full-KYC PPI",
+      "Open system PPI",
+      "CBDC wallet"
+    ],
+    "answer": 0,
+    "explain": "It needs no RBI approval because it is not a payment system.",
+    "section": "ppi"
+  },
+  {
+    "id": "ppi-treds-codes-11",
+    "q": "e-RUPI is best described as a:",
+    "options": [
+      "Central bank digital currency",
+      "Cryptocurrency exchange",
+      "Credit card",
+      "Purpose-specific prepaid e-voucher"
+    ],
+    "answer": 3,
+    "explain": "It was launched on 2 August 2021 on NPCI’s platform.",
+    "section": "e-rupi"
+  },
+  {
+    "id": "ppi-treds-codes-12",
+    "q": "In TReDS, who can be a seller?",
+    "options": [
+      "Foreign buyers",
+      "MSMEs",
+      "Only listed companies",
+      "Public sector banks"
+    ],
+    "answer": 1,
+    "explain": "MSMEs sell their receivables from companies, government departments and PSUs.",
+    "section": "treds"
+  },
+  {
+    "id": "ppi-treds-codes-13",
+    "q": "Companies with a turnover above what amount must register on TReDS, under the November 2024 notification?",
+    "options": [
+      "₹250 crore",
+      "₹100 crore",
+      "₹500 crore",
+      "₹50 crore"
+    ],
+    "answer": 0,
+    "explain": "The threshold was cut from ₹500 crore.",
+    "section": "treds"
+  },
+  {
+    "id": "ppi-treds-codes-14",
+    "q": "RXIL was promoted by:",
+    "options": [
+      "NABARD and BSE",
+      "Axis Bank and mjunction",
+      "SIDBI and NSE",
+      "RBI and NPCI"
+    ],
+    "answer": 2,
+    "explain": "Invoicemart is the platform of Axis Bank and mjunction.",
+    "section": "treds"
+  },
+  {
+    "id": "ppi-treds-codes-15",
+    "q": "Under Positive Pay, details are re-confirmed for cheques of value:",
+    "options": [
+      "₹5,000 and above",
+      "₹25,000 and above",
+      "₹10,000 and above",
+      "₹50,000 and above"
+    ],
+    "answer": 3,
+    "explain": "The issuer confirms date, payee and amount with the bank.",
+    "section": "cheque-truncation"
+  },
+  {
+    "id": "ppi-treds-codes-16",
+    "q": "In a 9-digit MICR code, what do the middle three digits show?",
+    "options": [
+      "Account type",
+      "Bank",
+      "Branch",
+      "City"
+    ],
+    "answer": 1,
+    "explain": "First three: city. Middle three: bank. Last three: branch.",
+    "section": "cheque-truncation"
+  },
+  {
+    "id": "ppi-treds-codes-17",
+    "q": "Which of these has 12 characters?",
+    "options": [
+      "PAN",
+      "LEI",
+      "IFSC",
+      "ISIN"
+    ],
+    "answer": 3,
+    "explain": "PAN has 10, IFSC 11 and LEI 20.",
+    "section": "id-codes"
+  },
+  {
+    "id": "ppi-treds-codes-18",
+    "q": "PRAN is linked to which scheme?",
+    "options": [
+      "Public Provident Fund",
+      "PM Jan Dhan Yojana",
+      "National Pension System",
+      "Employees’ Provident Fund"
+    ],
+    "answer": 2,
+    "explain": "It is the Permanent Retirement Account Number. EPF uses UAN.",
+    "section": "id-codes"
+  },
+  {
+    "id": "ppi-treds-codes-19",
+    "q": "Bharat Bill Payment System was renamed in August 2024 as:",
+    "options": [
+      "Bharat Connect",
+      "Bharat Pay",
+      "BharatNet",
+      "Bharat QR"
+    ],
+    "answer": 0,
+    "explain": "It is run by NPCI Bharat BillPay Limited (NBBL).",
+    "section": "id-codes"
+  },
+  {
+    "id": "ppi-treds-codes-20",
+    "q": "Which UPI product works offline through NFC?",
+    "options": [
+      "UPI One World",
+      "UPI Lite X",
+      "UPI 123PAY",
+      "UPI AutoPay"
+    ],
+    "answer": 1,
+    "explain": "It lets two phones pay each other without a network.",
+    "section": "new-models"
+  },
+  {
+    "id": "ppi-treds-codes-21",
+    "q": "Offering a licensed bank’s functions inside another company’s app through APIs is:",
+    "options": [
+      "Correspondent banking",
+      "Banking as a Service",
+      "Wholesale banking",
+      "Narrow banking"
+    ],
+    "answer": 1,
+    "explain": "BaaS lets non-banks embed banking features.",
+    "section": "new-models"
+  }
+]

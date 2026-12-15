@@ -73,23 +73,23 @@
       "blocks": [
         {
           "type": "text",
-          "text": "RBI’s affairs are run by a **Central Board of Directors** appointed by the Government of India in line with the RBI Act. The board has **20 members** and is appointed or nominated for **four years**. The Governor leads the board, and the four Deputy Governors report to the Governor directly."
+          "text": "RBI’s affairs are run by a **Central Board of Directors** appointed by the Government of India in line with the RBI Act. Section 8 of the Act allows **up to 21 members**. The nominated directors are appointed or nominated for **four years**. The Governor leads the board, and the four Deputy Governors report to the Governor directly."
         },
         {
           "type": "figure",
           "kind": "layers",
-          "title": "Central Board of Directors (20 members)",
+          "title": "Central Board of Directors (up to 21)",
           "items": [
             ["Governor", "1 member, heads the board"],
-            ["Deputy Governors", "4 members"],
-            ["Directors", "4 members"],
-            ["Executive Directors", "10 members (as per the exam table)"],
-            ["Government official", "1 member nominated by the Centre"]
+            ["Deputy Governors", "Up to 4 members"],
+            ["Local board directors", "4, one from each local board"],
+            ["Other directors", "10, from different fields"],
+            ["Government officials", "2, nominated by the Centre"]
           ]
         },
         {
           "type": "table",
-          "title": "Office holders (2024-25 syllabus snapshot)",
+          "title": "Office holders (old 2024-25 snapshot)",
           "headers": ["Name", "Post"],
           "rows": [
             ["Shri Shaktikanta Das", "Governor"],
@@ -98,6 +98,12 @@
             ["Shri Mahesh Kumar Jain", "Deputy Governor"],
             ["Dr. M. D. Patra", "Deputy Governor"]
           ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Governor now",
+          "text": "**Sanjay Malhotra** has been the Governor since 11 December 2024. The table above is from the older book, so check the Deputy Governors before an exam."
         },
         {
           "type": "keyvalue",
@@ -111,14 +117,7 @@
         {
           "type": "bullets",
           "title": "Training establishments",
-          "items": [
-            "RBI Academy",
-            "College of Agricultural Banking",
-            "Reserve Bank of India Staff College",
-            "National Institute for Bank Management (NIBM)",
-            "Indira Gandhi Institute for Development Research (IGIDR)",
-            "Institute for Development and Research in Banking Technology (IDRBT)"
-          ]
+          "items": ["RBI Academy", "College of Agricultural Banking", "Reserve Bank of India Staff College", "National Institute for Bank Management (NIBM)", "Indira Gandhi Institute for Development Research (IGIDR)", "Institute for Development and Research in Banking Technology (IDRBT)"]
         },
         {
           "type": "keyvalue",
@@ -288,7 +287,7 @@
         },
         {
           "type": "table",
-          "title": "Current rates as given in the 2024-25 syllabus",
+          "title": "Old rates, as given in the 2024-25 syllabus",
           "headers": ["Instrument", "Rate"],
           "rows": [
             ["CRR", "4.50%"],
@@ -296,6 +295,17 @@
             ["Repo rate", "6.50%"],
             ["Reverse repo rate", "3.35%"],
             ["MSF rate and Bank rate", "6.75%"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Rates after the December 2026 policy",
+          "headers": ["Instrument", "Rate"],
+          "rows": [
+            ["Repo rate", "6.00%"],
+            ["Standing Deposit Facility", "5.75%"],
+            ["MSF rate and Bank rate", "6.25%"],
+            ["CRR and SLR (December 2025 notes)", "3% and 18%"]
           ]
         },
         {
@@ -318,7 +328,7 @@
           "type": "callout",
           "kind": "remember",
           "title": "Rates change",
-          "text": "The figures above are the values given in the 2024-25 syllabus. RBI changes them at its policy reviews, so always check the latest announcement before an exam."
+          "text": "The first table is old; the second is from December 2026. RBI changes rates at its policy reviews, so always check the latest announcement before an exam."
         }
       ]
     },
@@ -440,12 +450,7 @@
         {
           "type": "bullets",
           "title": "Currency and government-banking facts",
-          "items": [
-            "RBI issues and exchanges notes and coins and destroys those not fit for circulation.",
-            "**One rupee notes and coins are issued by the Government of India**, not by the RBI; the government decides how many coins are minted.",
-            "RBI gives **Ways and Means Advances (WMA)** to both the Central and the State Governments.",
-            "RBI’s stake in the State Bank of India was transferred to the Government of India."
-          ]
+          "items": ["RBI issues and exchanges notes and coins and destroys those not fit for circulation.", "**One rupee notes and coins are issued by the Government of India**, not by the RBI; the government decides how many coins are minted.", "RBI gives **Ways and Means Advances (WMA)** to both the Central and the State Governments.", "RBI’s stake in the State Bank of India was transferred to the Government of India."]
         },
         {
           "type": "callout",
@@ -515,7 +520,7 @@
         },
         {
           "type": "table",
-          "title": "Governors 13 to 25",
+          "title": "Governors 13 to 26",
           "headers": ["No.", "Governor", "Term of office"],
           "rows": [
             ["13", "M. Narasimham", "3 May 1977 to 30 November 1977"],
@@ -530,7 +535,8 @@
             ["22", "D. Subbarao", "5 September 2008 to 4 September 2013"],
             ["23", "Raghuram Rajan", "4 September 2013 to 4 September 2016"],
             ["24", "Urjit Patel", "4 September 2016 to 11 December 2018"],
-            ["25", "Shaktikanta Das", "11 December 2018 until the syllabus date (incumbent)"]
+            ["25", "Shaktikanta Das", "December 2018 to 10 December 2024"],
+            ["26", "Sanjay Malhotra", "From 11 December 2024"]
           ]
         },
         {
@@ -545,7 +551,7 @@
             ["S", "D. Subbarao (2008-13)"],
             ["R", "Raghuram Rajan (2013-16)"],
             ["P", "Urjit Patel (2016-18)"],
-            ["D", "Shaktikanta Das (2018 onwards)"]
+            ["D", "Shaktikanta Das (2018-24), then Sanjay Malhotra"]
           ],
           "note": "Early trio: Osborne Smith, James Taylor, C. D. Deshmukh (first Indian Governor)."
         },
@@ -571,47 +577,17 @@
         {
           "type": "bullets",
           "title": "Acts administered by the RBI",
-          "items": [
-            "Reserve Bank of India Act, 1934",
-            "Public Debt Act, 1944 / Government Securities Act, 2006",
-            "Government Securities Regulations, 2007",
-            "Banking Regulation Act, 1949",
-            "Foreign Exchange Management Act, 1999 (FEMA)",
-            "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 (SARFAESI)",
-            "Credit Information Companies (Regulation) Act, 2005",
-            "Payment and Settlement Systems Act, 2007, with the Payment and Settlement Systems Regulations, 2008 (amended up to 2011) and the BPSS Regulations, 2008",
-            "Payment and Settlement Systems (Amendment) Act, 2015 (No. 18 of 2015)",
-            "Factoring Regulation Act, 2011"
-          ]
+          "items": ["Reserve Bank of India Act, 1934", "Public Debt Act, 1944 / Government Securities Act, 2006", "Government Securities Regulations, 2007", "Banking Regulation Act, 1949", "Foreign Exchange Management Act, 1999 (FEMA)", "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 (SARFAESI)", "Credit Information Companies (Regulation) Act, 2005", "Payment and Settlement Systems Act, 2007, with the Payment and Settlement Systems Regulations, 2008 (amended up to 2011) and the BPSS Regulations, 2008", "Payment and Settlement Systems (Amendment) Act, 2015 (No. 18 of 2015)", "Factoring Regulation Act, 2011"]
         },
         {
           "type": "bullets",
           "title": "Other relevant Acts (first group)",
-          "items": [
-            "Negotiable Instruments Act, 1881",
-            "Bankers’ Books Evidence Act, 1891",
-            "State Bank of India Act, 1955",
-            "Companies Act, 1956 / Companies Act, 2013",
-            "Securities Contract (Regulation) Act, 1956",
-            "State Bank of India (Subsidiary Banks) Act, 1959",
-            "Deposit Insurance and Credit Guarantee Corporation Act, 1961",
-            "Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970",
-            "Regional Rural Banks Act, 1976",
-            "Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980"
-          ]
+          "items": ["Negotiable Instruments Act, 1881", "Bankers’ Books Evidence Act, 1891", "State Bank of India Act, 1955", "Companies Act, 1956 / Companies Act, 2013", "Securities Contract (Regulation) Act, 1956", "State Bank of India (Subsidiary Banks) Act, 1959", "Deposit Insurance and Credit Guarantee Corporation Act, 1961", "Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970", "Regional Rural Banks Act, 1976", "Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980"]
         },
         {
           "type": "bullets",
           "title": "Other relevant Acts (second group)",
-          "items": [
-            "National Bank for Agriculture and Rural Development Act, 1981",
-            "Recovery of Debts Due to Banks and Financial Institutions Act, 1993",
-            "Competition Act, 2002",
-            "Indian Coinage Act, 2011, which governs currency and coins",
-            "Banking Secrecy Act",
-            "The Industrial Development Bank (Transfer of Undertaking and Repeal) Act, 2003",
-            "The Industrial Finance Corporation (Transfer of Undertaking and Repeal) Act, 1993"
-          ]
+          "items": ["National Bank for Agriculture and Rural Development Act, 1981", "Recovery of Debts Due to Banks and Financial Institutions Act, 1993", "Competition Act, 2002", "Indian Coinage Act, 2011, which governs currency and coins", "Banking Secrecy Act", "The Industrial Development Bank (Transfer of Undertaking and Repeal) Act, 2003", "The Industrial Finance Corporation (Transfer of Undertaking and Repeal) Act, 1993"]
         },
         {
           "type": "mnemonic",
@@ -734,23 +710,7 @@
       ]
     }
   ],
-  "revision": [
-    "RBI was set up under the RBI Act, 1934, began on 1 April 1935, and was recommended by the Hilton Young Commission (1926).",
-    "Head office: Calcutta first, Mumbai from 1937. Nationalised on 1 January 1949 under the 1948 Transfer of Public Ownership Act.",
-    "First Governor: Sir Osborne Smith. First Indian Governor: C. D. Deshmukh. Shortest tenure: Amitav Ghosh (1985).",
-    "Central Board has 20 members (Governor, 4 Deputy Governors, 4 Directors, 10 Executive Directors, 1 government official) for four years.",
-    "Seven roles: monetary authority, regulator, forex manager, issuer of currency, developmental role, banker to government, banker to banks.",
-    "Quantitative tools: bank rate, OMO, CRR, SLR (plus repo, reverse repo, LAF, MSF). Qualitative: rationing, moral suasion, direct action, consumer credit, margins, guidelines.",
-    "Repo is the rate at which RBI lends to banks; reverse repo is the rate at which RBI borrows from banks and absorbs liquidity.",
-    "CRR is kept as cash with the RBI; SLR is held by the bank in cash, gold or approved securities. Both are percentages of NDTL.",
-    "2024-25 snapshot: CRR 4.50%, SLR 18%, repo 6.50%, reverse repo 3.35%, MSF and bank rate 6.75%.",
-    "LAF came in June 2000; MSF took effect on 9 May 2014; MCLR replaced the Base Rate in April 2016.",
-    "MPC: 6 members (3 RBI + 3 external), Governor chairs with casting vote, 4% inflation target with 2% to 6% band, at least 4 meetings a year, Section 45ZB.",
-    "Section 20 covers central government business, Section 21A state business, Section 22 the sole right of note issue.",
-    "One rupee notes and coins come from the Government of India, not the RBI.",
-    "Demonetisation: advice on 7 Nov 2016, Board met on 8 Nov; 99.3% (₹15.31 of ₹15.41 lakh crore) returned.",
-    "UDGAM helps trace unclaimed deposits (10 years); Antardrishti tracks financial inclusion; Utkarsh 2022 is RBI’s three-year strategy."
-  ],
+  "revision": ["RBI was set up under the RBI Act, 1934, began on 1 April 1935, and was recommended by the Hilton Young Commission (1926).", "Head office: Calcutta first, Mumbai from 1937. Nationalised on 1 January 1949 under the 1948 Transfer of Public Ownership Act.", "First Governor: Sir Osborne Smith. First Indian Governor: C. D. Deshmukh. Shortest tenure: Amitav Ghosh (1985).", "Central Board: up to 21 (Governor, 4 Deputy Governors, 4 from local boards, 10 others, 2 government officials).", "Seven roles: monetary authority, regulator, forex manager, issuer of currency, developmental role, banker to government, banker to banks.", "Quantitative tools: bank rate, OMO, CRR, SLR (plus repo, reverse repo, LAF, MSF). Qualitative: rationing, moral suasion, direct action, consumer credit, margins, guidelines.", "Repo is the rate at which RBI lends to banks; reverse repo is the rate at which RBI borrows from banks and absorbs liquidity.", "CRR is kept as cash with the RBI; SLR is held by the bank in cash, gold or approved securities. Both are percentages of NDTL.", "December 2026: repo 6.00%, SDF 5.75%, MSF and Bank Rate 6.25%.", "LAF came in June 2000; MSF took effect on 9 May 2014; MCLR replaced the Base Rate in April 2016.", "MPC: 6 members (3 RBI + 3 external), Governor chairs with casting vote, 4% inflation target with 2% to 6% band, at least 4 meetings a year, Section 45ZB.", "Section 20 covers central government business, Section 21A state business, Section 22 the sole right of note issue.", "One rupee notes and coins come from the Government of India, not the RBI.", "Demonetisation: advice on 7 Nov 2016, Board met on 8 Nov; 99.3% (₹15.31 of ₹15.41 lakh crore) returned.", "UDGAM helps trace unclaimed deposits (10 years); Antardrishti tracks financial inclusion; Utkarsh 2022 is RBI’s three-year strategy."],
   "mindmap": {
     "center": "RBI and its Functions",
     "branches": [
@@ -760,7 +720,7 @@
       },
       {
         "label": "Board and offices",
-        "children": ["Central Board: 20 members", "4 Deputy Governors", "27 regional offices", "6 training institutions", "4 subsidiaries"]
+        "children": ["Central Board: up to 21", "4 Deputy Governors", "27 regional offices", "6 training institutions", "4 subsidiaries"]
       },
       {
         "label": "Seven functions",

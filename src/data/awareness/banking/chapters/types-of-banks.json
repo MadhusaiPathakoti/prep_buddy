@@ -210,13 +210,7 @@
         {
           "type": "steps",
           "title": "How RRBs came into being",
-          "items": [
-            "Even after bank nationalisation, commercial banks found it hard to lend to farmers.",
-            "The government set up the **Narasimham Working Group** in **1975**.",
-            "On its recommendation a Regional Rural Banks **Ordinance** was promulgated in **September 1975**.",
-            "The Ordinance was replaced by the **Regional Rural Banks Act, 1976**.",
-            "The first RRB, **Prathama Grameen Bank**, sponsored by **Syndicate Bank**, was established on **2 October 1975** with its head office at **Moradabad**."
-          ]
+          "items": ["Even after bank nationalisation, commercial banks found it hard to lend to farmers.", "The government set up the **Narasimham Working Group** in **1975**.", "On its recommendation a Regional Rural Banks **Ordinance** was promulgated in **September 1975**.", "The Ordinance was replaced by the **Regional Rural Banks Act, 1976**.", "The first RRB, **Prathama Grameen Bank**, sponsored by **Syndicate Bank**, was established on **2 October 1975** with its head office at **Moradabad**."]
         },
         {
           "type": "table",
@@ -252,7 +246,7 @@
           "type": "callout",
           "kind": "remember",
           "title": "First RRB",
-          "text": "Prathama Grameen Bank: sponsored by Syndicate Bank, set up 2 October 1975, head office Moradabad. As per the book, around 43 RRBs worked with 12 public sector banks as sponsors, across 26 states and 3 Union Territories (Puducherry, Jammu and Kashmir and Ladakh); such counts change over time."
+          "text": "Prathama Grameen Bank: sponsored by Syndicate Bank, set up 2 October 1975, head office Moradabad. The count fell from 43 to **28** from **1 May 2025** under One State One RRB."
         }
       ]
     },
@@ -268,14 +262,7 @@
         {
           "type": "bullets",
           "title": "Key amendments",
-          "items": [
-            "The **five-year limit** on financial and managerial support from sponsor banks was removed.",
-            "Authorised capital raised to **₹2,000 crore**, and it must not be reduced below **₹1 crore**.",
-            "Capital can now be raised from sources other than the central government, state governments and sponsor banks.",
-            "The **combined shareholding of the Centre and the sponsor bank** must be fixed at **up to 51%**.",
-            "A director of one RRB cannot sit on the board of another RRB.",
-            "The tenure of such a director was raised to **3 years**, and he holds office at the pleasure of the central government."
-          ]
+          "items": ["The **five-year limit** on financial and managerial support from sponsor banks was removed.", "Authorised capital raised to **₹2,000 crore**, and it must not be reduced below **₹1 crore**.", "Capital can now be raised from sources other than the central government, state governments and sponsor banks.", "The **combined shareholding of the Centre and the sponsor bank** must be fixed at **up to 51%**.", "A director of one RRB cannot sit on the board of another RRB.", "The tenure of such a director was raised to **3 years**, and he holds office at the pleasure of the central government."]
         },
         {
           "type": "text",
@@ -356,24 +343,119 @@
           "text": "They get the name because they are organised under the Co-operative Credit Societies Act, 1912 of the states, and the agricultural type is the dominant one."
         }
       ]
+    },
+    {
+      "id": "one-state-one-rrb",
+      "title": "One State One RRB: the 28 banks",
+      "icon": "🗺️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "From **1 May 2025**, all Regional Rural Banks inside a State were joined into one. The number of RRBs fell from **43 to 28**. They cover 26 States and 2 Union Territories (Puducherry, and Jammu and Kashmir)."
+        },
+        {
+          "type": "table",
+          "title": "RRBs A to M",
+          "headers": ["RRB", "Head office", "Sponsor bank"],
+          "rows": [
+            ["Andhra Pradesh Grameena Bank", "Amaravati", "Union Bank of India"],
+            ["Arunachal Pradesh Rural Bank", "Naharlagun", "SBI"],
+            ["Assam Gramin Bank", "Guwahati", "PNB"],
+            ["Bihar Gramin Bank", "Patna", "PNB"],
+            ["Chhattisgarh Gramin Bank", "Raipur", "SBI"],
+            ["Gujarat Gramin Bank", "Vadodara", "Bank of Baroda"],
+            ["Haryana Gramin Bank", "Rohtak", "PNB"],
+            ["Himachal Pradesh Gramin Bank", "Mandi", "PNB"],
+            ["Jammu and Kashmir Grameen Bank", "Jammu", "J&K Bank"],
+            ["Jharkhand Gramin Bank", "Ranchi", "SBI"],
+            ["Karnataka Grameena Bank", "Ballari", "Canara Bank"],
+            ["Kerala Grameena Bank", "Malappuram", "Canara Bank"],
+            ["Madhya Pradesh Gramin Bank", "Indore", "Bank of India"],
+            ["Maharashtra Gramin Bank", "Chhatrapati Sambhajinagar", "Bank of Maharashtra"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "RRBs M to W",
+          "headers": ["RRB", "Head office", "Sponsor bank"],
+          "rows": [
+            ["Manipur Rural Bank", "Imphal", "PNB"],
+            ["Meghalaya Rural Bank", "Shillong", "SBI"],
+            ["Mizoram Rural Bank", "Aizawl", "SBI"],
+            ["Nagaland Rural Bank", "Kohima", "SBI"],
+            ["Odisha Grameen Bank", "Bhubaneswar", "Indian Overseas Bank"],
+            ["Puducherry Grama Bank", "Puducherry", "Indian Bank"],
+            ["Punjab Gramin Bank", "Kapurthala", "PNB"],
+            ["Rajasthan Gramin Bank", "Jaipur", "SBI"],
+            ["Tamil Nadu Grama Bank", "Salem", "Indian Bank"],
+            ["Telangana Grameena Bank", "Hyderabad", "SBI"],
+            ["Tripura Gramin Bank", "Agartala", "PNB"],
+            ["Uttar Pradesh Gramin Bank", "Lucknow", "Bank of Baroda"],
+            ["Uttarakhand Gramin Bank", "Dehradun", "SBI"],
+            ["West Bengal Gramin Bank", "Kolkata", "PNB"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Sponsors with more than one RRB",
+          "rows": [
+            ["SBI", "9: Arunachal, Chhattisgarh, Jharkhand, Meghalaya, Mizoram, Nagaland, Rajasthan, Telangana, Uttarakhand"],
+            ["PNB", "8: Assam, Bihar, Haryana, Himachal, Manipur, Punjab, Tripura, West Bengal"],
+            ["Two each", "Bank of Baroda (Gujarat, UP); Canara (Karnataka, Kerala); Indian Bank (Tamil Nadu, Puducherry)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Head office is not always the capital",
+          "text": "Gujarat: **Vadodara**. Haryana: **Rohtak**. Karnataka: **Ballari**. Kerala: **Malappuram**. Punjab: **Kapurthala**. Tamil Nadu: **Salem**. MP: **Indore**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "43 to 28 on May Day",
+          "phrase": "Forty-three became twenty-eight on 1 May 2025."
+        }
+      ]
+    },
+    {
+      "id": "ucb-tiers-universal",
+      "title": "UCB tiers, universal banks and .bank.in",
+      "icon": "🪜",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Four tiers of Urban Co-operative Banks",
+          "headers": ["Tier", "Deposits", "Minimum capital ratio (CRAR)"],
+          "rows": [
+            ["Tier 1", "Up to ₹100 crore; also all unit UCBs and salary earners’ UCBs", "9%"],
+            ["Tier 2", "₹100 crore to ₹1,000 crore", "12%"],
+            ["Tier 3", "₹1,000 crore to ₹10,000 crore", "12%"],
+            ["Tier 4", "Above ₹10,000 crore", "12%"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "When can a small finance bank become a universal bank? (RBI, 2024)",
+          "items": ["It is **listed** and is a scheduled bank", "Net worth of at least **₹1,000 crore**", "At least **5 years** of good record", "Net profit in the last two years", "Gross NPA up to **3%** and net NPA up to **1%** in the last two years"]
+        },
+        {
+          "type": "keyvalue",
+          "title": ".bank.in",
+          "rows": [
+            ["What", "A web address meant only for Indian banks"],
+            ["Run by", "**IDRBT**, as registrar"],
+            ["Why", "Helps people spot fake bank websites"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "UCB zeros",
+          "phrase": "100, 1,000, 10,000: add one zero for each tier."
+        }
+      ]
     }
   ],
-  "revision": [
-    "Branch banking is the most common system; unit banking (single office) originated in the USA.",
-    "Mixed banking = commercial plus investment banking; chain banking = common control of three or more independent banks.",
-    "Universal banking offers many services (commercial, investment, mutual funds, insurance); narrow banking is its opposite (Tarapore Committee, NPAs).",
-    "Virtual banking (direct bank) has no branches and serves remotely through online, phone, mobile and ATMs.",
-    "Organised banking = RBI + commercial banks + co-operative banks; RBI keeps the cash reserves of scheduled banks.",
-    "A scheduled bank is included in the Second Schedule of the RBI Act, 1934; non-scheduled banks are not.",
-    "Commercial banks: public sector, private sector (Indian and foreign) and RRBs; public sector banks account for over 80% of business.",
-    "Private bank years: City Union 1904, Karur Vysya 1916, Dhanlaxmi 1927, DCB 1930, Federal 1931, J and K 1938, RBL 1943.",
-    "Axis 1993; HDFC, ICICI and IndusInd 1994; Kotak 2003; Yes 2004; Bandhan (Kolkata) and IDFC First 2015.",
-    "RRB: Narasimham Working Group 1975, Ordinance Sept 1975, RRB Act 1976; first RRB Prathama Grameen Bank (2 Oct 1975, Moradabad, Syndicate Bank).",
-    "RRB ownership: Centre 50%, sponsor bank 35%, State 15%.",
-    "RRB Amendment Act 2015: authorised capital 2,000 crore (floor 1 crore), Centre plus sponsor up to 51%, director tenure 3 years.",
-    "March 2020: 1,340 crore RRB recapitalisation plan to improve CRAR.",
-    "Co-operative banks follow the Co-operative Credit Societies Act 1912; structure is State (apex), Central (district), Primary (base)."
-  ],
+  "revision": ["Branch banking is the most common system; unit banking (single office) originated in the USA.", "Mixed banking = commercial plus investment banking; chain banking = common control of three or more independent banks.", "Universal banking offers many services (commercial, investment, mutual funds, insurance); narrow banking is its opposite (Tarapore Committee, NPAs).", "Virtual banking (direct bank) has no branches and serves remotely through online, phone, mobile and ATMs.", "Organised banking = RBI + commercial banks + co-operative banks; RBI keeps the cash reserves of scheduled banks.", "A scheduled bank is included in the Second Schedule of the RBI Act, 1934; non-scheduled banks are not.", "Commercial banks: public sector, private sector (Indian and foreign) and RRBs; public sector banks account for over 80% of business.", "Private bank years: City Union 1904, Karur Vysya 1916, Dhanlaxmi 1927, DCB 1930, Federal 1931, J and K 1938, RBL 1943.", "Axis 1993; HDFC, ICICI and IndusInd 1994; Kotak 2003; Yes 2004; Bandhan (Kolkata) and IDFC First 2015.", "RRB: Narasimham Working Group 1975, Ordinance Sept 1975, RRB Act 1976; first RRB Prathama Grameen Bank (2 Oct 1975, Moradabad, Syndicate Bank).", "RRB ownership: Centre 50%, sponsor bank 35%, State 15%.", "RRB Amendment Act 2015: authorised capital 2,000 crore (floor 1 crore), Centre plus sponsor up to 51%, director tenure 3 years.", "March 2020: 1,340 crore RRB recapitalisation plan to improve CRAR.", "Co-operative banks follow the Co-operative Credit Societies Act 1912; structure is State (apex), Central (district), Primary (base).", "One State One RRB: 43 RRBs became 28 from 1 May 2025.", "UCB tiers by deposits: up to ₹100 crore, ₹1,000 crore, ₹10,000 crore and above."],
   "mindmap": {
     "center": "Types of Banking in India",
     "branches": [

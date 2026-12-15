@@ -1,0 +1,433 @@
+{
+  "id": "loans-mortgages",
+  "sections": [
+    {
+      "id": "loan-basics",
+      "title": "Parts of a loan and main kinds",
+      "icon": "💳",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A loan is money borrowed with a promise to repay the **principal** plus **interest** within a **term**. The yearly cost of borrowing is often quoted as the **Annual Percentage Rate (APR)**."
+        },
+        {
+          "type": "table",
+          "title": "Secured versus unsecured loans",
+          "headers": [
+            "Point",
+            "Secured",
+            "Unsecured"
+          ],
+          "rows": [
+            [
+              "Security",
+              "Backed by collateral",
+              "No collateral"
+            ],
+            [
+              "Based on",
+              "Value of the asset",
+              "Income, credit score, repayment ability"
+            ],
+            [
+              "Interest rate",
+              "Lower",
+              "Higher"
+            ],
+            [
+              "Loan size",
+              "Usually larger",
+              "Usually smaller"
+            ],
+            [
+              "Examples",
+              "Home loan, gold loan, loan against FD or property",
+              "Personal loan, credit card dues"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other kinds",
+          "rows": [
+            [
+              "Demand loan",
+              "Repayable whenever the lender asks"
+            ],
+            [
+              "Term loan",
+              "Fixed tenure and instalments. The study notes use: short under 1 year, medium 1 to 3 years, long over 3 years."
+            ],
+            [
+              "Subsidised loan",
+              "The government bears part of the interest, as in some education loans"
+            ],
+            [
+              "Concessional or soft loan",
+              "Below-market rate, longer grace period, or both"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Vehicle loans",
+          "text": "Some notes list vehicle loans as unsecured. In practice the vehicle is **hypothecated** to the lender, so the loan is secured by it."
+        }
+      ]
+    },
+    {
+      "id": "secured-loans",
+      "title": "Home, property, gold and FD-backed loans",
+      "icon": "🏠",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Common secured loans",
+          "rows": [
+            [
+              "Home loan",
+              "The house is the collateral; tenure is often 20 to 30 years"
+            ],
+            [
+              "Loan against property (LAP)",
+              "Uses a house, shop or factory already owned; the amount is a share of market value"
+            ],
+            [
+              "Gold loan",
+              "Ornaments or coins are **pledged**; quick and usually short-term"
+            ],
+            [
+              "Loan against FD",
+              "Usually 70% to 90% of the deposit; tenure cannot go beyond the FD’s maturity; rate slightly above the FD rate"
+            ],
+            [
+              "Construction equipment loan",
+              "The machine itself is the security; usually 12 to 60 months"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Loan-to-value (LTV) caps for consumption gold and silver loans (from 1 April 2026)",
+          "headers": [
+            "Loan amount per borrower",
+            "Maximum LTV"
+          ],
+          "rows": [
+            [
+              "Up to ₹2.5 lakh",
+              "85%"
+            ],
+            [
+              "Above ₹2.5 lakh, up to ₹5 lakh",
+              "80%"
+            ],
+            [
+              "Above ₹5 lakh",
+              "75%"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "What LTV means",
+          "text": "Loan-to-value = loan ÷ value of the security. At 75% LTV, gold worth ₹10 lakh can support a loan of ₹7.5 lakh."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Gold LTV ladder: 85-80-75",
+          "phrase": "Small loan, big share. Each step up in loan size cuts five points."
+        }
+      ]
+    },
+    {
+      "id": "business-finance",
+      "title": "Overdraft, LC, bank guarantee, lease and SME cards",
+      "icon": "🏭",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Business facilities",
+          "rows": [
+            [
+              "Overdraft",
+              "Draw more than the balance in a current account, up to a set limit"
+            ],
+            [
+              "Letter of credit (LC)",
+              "The bank promises to **pay the seller** when the right documents are shown. Payment is the normal outcome."
+            ],
+            [
+              "Bank guarantee (BG)",
+              "The bank pays a third party **only if its customer fails** to perform or pay"
+            ],
+            [
+              "Lease finance",
+              "The lessor owns the asset; the lessee uses it for regular rent and may buy it at the end"
+            ],
+            [
+              "SME Credit Card",
+              "Cash credit or term loan up to **₹10 lakh** for small traders, units and transport operators; term loan up to 5 years, cash credit up to 3 years"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "LC versus BG",
+          "text": "LC = primary promise to **pay**. BG = back-up promise if someone **defaults**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "LC pays, BG protects",
+          "phrase": "LC = Likely Cash. BG = Backup if Gone wrong."
+        }
+      ]
+    },
+    {
+      "id": "mortgage-types",
+      "title": "Mortgages: simple, usufructuary, English and more",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **mortgage** creates a charge on **immovable property** to secure a loan. The borrower is the **mortgagor** and the lender is the **mortgagee**. The law is the **Transfer of Property Act, 1882**, Section 58."
+        },
+        {
+          "type": "table",
+          "title": "Types of mortgage",
+          "headers": [
+            "Type",
+            "Who has possession",
+            "Key point"
+          ],
+          "rows": [
+            [
+              "Simple",
+              "Borrower",
+              "Borrower is personally liable; lender can have the property sold on default"
+            ],
+            [
+              "Usufructuary",
+              "Lender",
+              "Lender takes rent or income and sets it against the dues"
+            ],
+            [
+              "English",
+              "Borrower, usually",
+              "Ownership is transferred to the lender and returned on full repayment by a fixed date"
+            ],
+            [
+              "Equitable (deposit of title deeds)",
+              "Borrower",
+              "Title deeds are handed over with intent to create security; quick and cheap"
+            ],
+            [
+              "Conditional sale",
+              "As agreed",
+              "Sale becomes final only if the loan is not repaid"
+            ],
+            [
+              "Anomalous",
+              "As agreed",
+              "A mix that fits none of the others"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Subprime mortgage",
+          "text": "A loan to a borrower with a weak credit history, at a higher rate. Subprime defaults in the USA set off the 2008 financial crisis."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Usufructuary = use the fruit",
+          "phrase": "The lender gets the use and the fruits (rent) of the property."
+        }
+      ]
+    },
+    {
+      "id": "mortgage-terms",
+      "title": "Interest types and credit appraisal",
+      "icon": "🧮",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "By interest rate",
+          "headers": [
+            "Type",
+            "How it works"
+          ],
+          "rows": [
+            [
+              "Fixed rate",
+              "Same rate and EMI throughout"
+            ],
+            [
+              "Floating (variable) rate",
+              "Moves with a benchmark such as the repo rate; new floating retail loans from banks are linked to an external benchmark"
+            ],
+            [
+              "Adjustable (hybrid) rate",
+              "Fixed for the first few years, floating after that"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "What the bank checks",
+          "rows": [
+            [
+              "Credit score",
+              "Past repayment behaviour"
+            ],
+            [
+              "Income verification",
+              "Ability to pay the EMI"
+            ],
+            [
+              "Debt-to-income ratio",
+              "How much of the income already goes to debt"
+            ],
+            [
+              "Valuation and LTV",
+              "How much of the property’s value can be lent"
+            ],
+            [
+              "Legal due diligence",
+              "Clear title and ownership"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Who regulates housing finance companies?",
+          "text": "Since **August 2019** the **RBI** regulates housing finance companies; the National Housing Bank supervises them and refinances housing loans. Older notes still name NHB as the regulator."
+        }
+      ]
+    },
+    {
+      "id": "loan-rules-2025",
+      "title": "Recent RBI rules on loans",
+      "icon": "📣",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Pre-payment Charges on Loans Directions, 2025",
+          "rows": [
+            [
+              "Applies to",
+              "Loans sanctioned or renewed on or after **1 January 2026**"
+            ],
+            [
+              "What is banned",
+              "Pre-payment charges on **floating-rate** loans to individuals for non-business use, and on business loans to individuals and micro and small enterprises, subject to lender type and limits"
+            ],
+            [
+              "Source of money",
+              "Does not matter; part or full pre-payment is covered"
+            ],
+            [
+              "Others",
+              "Any charge on other loans must be shown in the **Key Facts Statement (KFS)**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Other changes",
+          "items": [
+            "**Related-party lending:** tighter limits on loans to directors, their relatives and linked firms. Section 20 of the Banking Regulation Act restricts loans to directors.",
+            "**Urban co-operative banks:** at least 50% of advances are to be small-value loans.",
+            "**Floating-rate loans:** banks may cut some parts of the spread earlier than three years to help the borrower."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Fixed-rate loans",
+          "text": "The ban is about **floating-rate** loans. A fixed-rate loan can still carry a charge if it was disclosed."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Float free from 1 January 2026",
+          "phrase": "Floating loans float away free: no pre-payment charge on eligible loans from the first day of 2026."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Secured loan: backed by collateral, lower rate. Unsecured loan: based on credit score and income, higher rate.",
+    "Demand loan: repayable whenever the lender asks.",
+    "Loan against FD: usually 70–90% of the deposit, tenure up to the FD’s maturity.",
+    "Gold loan LTV caps from 1 April 2026: 85% up to ₹2.5 lakh, 80% up to ₹5 lakh, 75% above that.",
+    "LC is a promise to pay the seller; a bank guarantee pays only on default.",
+    "SME Credit Card: up to ₹10 lakh.",
+    "Mortgage = charge on immovable property. Borrower = mortgagor, lender = mortgagee.",
+    "Simple mortgage: borrower keeps possession. Usufructuary: lender takes possession and income.",
+    "English mortgage: ownership is transferred and comes back on repayment.",
+    "Equitable mortgage: deposit of title deeds.",
+    "RBI regulates housing finance companies since August 2019.",
+    "No pre-payment charge on eligible floating-rate loans sanctioned or renewed from 1 January 2026."
+  ],
+  "mindmap": {
+    "center": "Loans & mortgages",
+    "branches": [
+      {
+        "label": "Secured",
+        "children": [
+          "Home loan",
+          "Gold loan",
+          "Loan against FD",
+          "Loan against property"
+        ]
+      },
+      {
+        "label": "Unsecured",
+        "children": [
+          "Personal loan",
+          "Credit card dues"
+        ]
+      },
+      {
+        "label": "Business",
+        "children": [
+          "Overdraft",
+          "Letter of credit",
+          "Bank guarantee",
+          "Lease",
+          "SME Credit Card"
+        ]
+      },
+      {
+        "label": "Mortgages",
+        "children": [
+          "Simple",
+          "Usufructuary",
+          "English",
+          "Equitable"
+        ]
+      },
+      {
+        "label": "Rates",
+        "children": [
+          "Fixed",
+          "Floating",
+          "Adjustable"
+        ]
+      },
+      {
+        "label": "New rules",
+        "children": [
+          "Pre-payment 2026",
+          "Gold LTV",
+          "Related parties"
+        ]
+      }
+    ]
+  }
+}

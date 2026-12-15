@@ -1,0 +1,538 @@
+{
+  "id": "forex-fema",
+  "sections": [
+    {
+      "id": "forex-market",
+      "title": "The forex market and how India opened it",
+      "icon": "💱",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **foreign exchange (forex) market** is a worldwide electronic network where currencies are traded **in pairs**. It has no single location. It works at two levels: between banks (interbank) and over the counter with customers."
+        },
+        {
+          "type": "table",
+          "title": "Segments of the market",
+          "headers": [
+            "Segment",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "Spot",
+              "Exchange at today’s rate with near-immediate delivery"
+            ],
+            [
+              "Forward",
+              "A private, customised contract to exchange later at a rate fixed now"
+            ],
+            [
+              "Futures",
+              "Like a forward, but standardised and traded on an exchange"
+            ],
+            [
+              "Swap",
+              "Two parties exchange currencies now and reverse it later"
+            ],
+            [
+              "Options",
+              "Right, **not duty**, to buy (call) or sell (put) at a fixed rate"
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "India’s path to a market rate",
+          "items": [
+            [
+              "1973",
+              "FERA passed: very strict control on foreign exchange"
+            ],
+            [
+              "1978",
+              "RBI allows banks intra-day forex trading"
+            ],
+            [
+              "1990-91",
+              "Gulf crisis; the Rangarajan committee on balance of payments suggests reform"
+            ],
+            [
+              "March 1992",
+              "LERMS: Liberalised Exchange Rate Management System, with **dual** exchange rates"
+            ],
+            [
+              "1 March 1993",
+              "Dual rates merged; **market-determined** rate begins"
+            ],
+            [
+              "1999",
+              "FEMA passed to replace FERA; in force from 1 June 2000"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Hawala",
+          "text": "An informal, unofficial channel for moving money without a bank. Tight FERA controls helped it grow."
+        },
+        {
+          "type": "mnemonic",
+          "title": "LERMS 92, single rate 93",
+          "phrase": "Two rates in ’92, one rate in ’93."
+        }
+      ]
+    },
+    {
+      "id": "fema",
+      "title": "FEMA, 1999",
+      "icon": "⚖️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "FERA versus FEMA",
+          "headers": [
+            "Point",
+            "FERA, 1973",
+            "FEMA, 1999"
+          ],
+          "rows": [
+            [
+              "Aim",
+              "Control and conserve forex",
+              "Manage forex; help trade and payments"
+            ],
+            [
+              "Nature of offence",
+              "Criminal",
+              "Civil"
+            ],
+            [
+              "Spirit",
+              "Everything banned unless allowed",
+              "Current account free unless restricted"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Who does what under FEMA",
+          "rows": [
+            [
+              "Reserve Bank of India",
+              "Main implementing authority; regulates most debt and capital flows and licenses Authorised Dealers"
+            ],
+            [
+              "Central Government",
+              "Frames rules, including those on current account transactions and non-debt instruments"
+            ],
+            [
+              "Enforcement Directorate (ED)",
+              "Investigates and adjudicates violations"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Penalties",
+          "items": [
+            "Up to **three times** the sum involved, where the amount can be measured.",
+            "Up to **₹2 lakh** where it cannot be measured.",
+            "A further **₹5,000 a day** if the breach continues."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Current versus capital account",
+          "text": "India has **full current account** convertibility (since 1994) but only **partial capital account** convertibility."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Guarantees Regulations, 2026",
+          "text": "The FEM (Guarantees) Regulations, 2026 give one framework for guarantees between residents and non-residents, such as those backing trade, FDI or foreign loans."
+        }
+      ]
+    },
+    {
+      "id": "lrs",
+      "title": "Liberalised Remittance Scheme (LRS)",
+      "icon": "✈️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "LRS facts",
+          "rows": [
+            [
+              "Started",
+              "2004, with a limit of USD 25,000"
+            ],
+            [
+              "Present limit",
+              "**USD 250,000** per person per financial year (April to March)"
+            ],
+            [
+              "Who can use it",
+              "**Resident individuals**, including minors"
+            ],
+            [
+              "Who cannot",
+              "Companies, partnership firms, HUFs, trusts"
+            ],
+            [
+              "Covers",
+              "Permitted current and capital account transactions together"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Allowed and not allowed",
+          "headers": [
+            "Allowed",
+            "Not allowed"
+          ],
+          "rows": [
+            [
+              "Education and medical treatment abroad",
+              "Lottery tickets, sweepstakes, banned magazines"
+            ],
+            [
+              "Travel, gifts, maintenance of relatives",
+              "Remittance to countries named by FATF as non-cooperative"
+            ],
+            [
+              "Shares, bonds and property abroad",
+              "Margin calls to overseas exchanges or trading platforms"
+            ],
+            [
+              "Joint venture or wholly owned subsidiary abroad",
+              "Gifting in foreign currency to another resident’s foreign account"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "LRS: quarter million",
+          "phrase": "A quarter of a million dollars (250,000) per head, per year, residents only."
+        }
+      ]
+    },
+    {
+      "id": "ecb",
+      "title": "External Commercial Borrowing (ECB)",
+      "icon": "🏗️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "An **ECB** is a loan that an eligible Indian entity raises from a recognised non-resident lender, as a bank loan, bond, debenture or similar debt. It is governed by **FEMA** and the RBI’s directions."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Forms and routes",
+          "rows": [
+            [
+              "Foreign-currency ECB",
+              "Repaid in foreign currency; the **borrower** carries exchange risk"
+            ],
+            [
+              "Rupee ECB",
+              "Repaid in rupees, such as Masala Bonds; the **lender** carries exchange risk"
+            ],
+            [
+              "Automatic route",
+              "No prior approval; meet conditions on borrower, amount, maturity and end-use"
+            ],
+            [
+              "Approval route",
+              "Prior approval needed for cases outside the automatic route"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "2026 framework (in force from 16 February 2026)",
+          "rows": [
+            [
+              "Amount",
+              "Higher of **USD 1 billion** outstanding, or total borrowing up to **300% of net worth** (the earlier automatic-route limit was USD 750 million a year)"
+            ],
+            [
+              "Cost",
+              "Earlier all-in-cost ceiling eased; pricing is market-led"
+            ],
+            [
+              "Older ECBs",
+              "Continue under the old terms, except for reporting"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "MAMP",
+          "text": "Minimum Average Maturity Period: the shortest average period for which the money must stay borrowed."
+        }
+      ]
+    },
+    {
+      "id": "fdi",
+      "title": "Foreign Direct Investment (FDI)",
+      "icon": "🌐",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**FDI** is investment for a lasting interest and a say in management. In India, a foreign investment in an **unlisted** company, or **10% or more** of the post-issue paid-up equity of a **listed** company, is FDI. Below 10% in a listed company it is **Foreign Portfolio Investment (FPI)**."
+        },
+        {
+          "type": "table",
+          "title": "Types of FDI",
+          "headers": [
+            "Type",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Horizontal",
+              "Same business in another country",
+              "A burger chain opening outlets abroad"
+            ],
+            [
+              "Vertical",
+              "A different stage of the same supply chain",
+              "A car maker investing in a parts factory abroad"
+            ],
+            [
+              "Conglomerate",
+              "An unrelated business",
+              "A phone maker buying a fashion brand"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Sector limits often asked",
+          "headers": [
+            "Sector",
+            "Limit",
+            "Route"
+          ],
+          "rows": [
+            [
+              "Insurance companies",
+              "100%",
+              "Automatic (raised from 74% in 2026)"
+            ],
+            [
+              "Defence",
+              "100%",
+              "Automatic up to 74%; government beyond"
+            ],
+            [
+              "Private sector banks",
+              "74%",
+              "Automatic up to 49%; government beyond"
+            ],
+            [
+              "Public sector banks",
+              "20%",
+              "Government"
+            ],
+            [
+              "Multi-brand retail",
+              "51%",
+              "Government"
+            ],
+            [
+              "Print media (news) and digital news",
+              "26%",
+              "Government"
+            ],
+            [
+              "Telecom services",
+              "100%",
+              "Automatic"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Prohibited for FDI",
+          "items": [
+            "Lottery, gambling and betting",
+            "Chit funds and Nidhi companies",
+            "Trading in transferable development rights",
+            "Cigarettes and tobacco manufacture",
+            "Atomic energy and railway operations (not open to private investment)"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Who frames FDI policy?",
+          "text": "**DPIIT**, under the Ministry of Commerce and Industry. The 2025 insurance law (Sabka Bima Sabki Raksha Act) opened the way for 100% FDI in insurers."
+        },
+        {
+          "type": "mnemonic",
+          "title": "74-74-51-26-20",
+          "phrase": "Defence automatic 74, Private bank 74, Multi-brand 51, News 26, PSU bank 20."
+        }
+      ]
+    },
+    {
+      "id": "messaging-lei",
+      "title": "SWIFT, its rivals, LEI and the RBI Alert List",
+      "icon": "📡",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "SWIFT",
+          "rows": [
+            [
+              "What it is",
+              "Society for Worldwide Interbank Financial Telecommunication: a secure **messaging** network"
+            ],
+            [
+              "Founded",
+              "1973 by 239 banks from 15 countries"
+            ],
+            [
+              "Headquarters",
+              "La Hulpe, Belgium"
+            ],
+            [
+              "Code",
+              "BIC of **8 or 11** characters"
+            ],
+            [
+              "SWIFT India",
+              "Domestic messaging joint venture with Indian banks; Mumbai"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Other cross-border systems",
+          "headers": [
+            "System",
+            "Country",
+            "Note"
+          ],
+          "rows": [
+            [
+              "SPFS",
+              "Russia",
+              "Messaging system of the Bank of Russia"
+            ],
+            [
+              "CIPS",
+              "China",
+              "Handles messaging **and** settlement in yuan"
+            ],
+            [
+              "Rupee trade through SRVAs",
+              "India",
+              "Trade settled in rupees"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "SWIFT moves messages, not money",
+          "text": "SWIFT does not hold accounts or transfer funds. It only carries payment instructions."
+        },
+        {
+          "type": "keyvalue",
+          "title": "LEI and the Alert List",
+          "rows": [
+            [
+              "Legal Entity Identifier",
+              "**20-character** alphanumeric code for non-individuals in financial deals; issued in India by **LEIL**"
+            ],
+            [
+              "RBI Alert List",
+              "Names entities not authorised to deal in forex under FEMA or to run electronic trading platforms, and those promoting them"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "SWIFT = 8 or 11, LEI = 20",
+          "phrase": "SWIFT is short, LEI is long."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Forex is traded in pairs on an electronic, location-free market.",
+    "LERMS (March 1992) brought dual rates; the single market-determined rate began on 1 March 1993.",
+    "FEMA, 1999 replaced FERA, 1973; offences are civil, not criminal.",
+    "FEMA penalty: up to three times the amount, or ₹2 lakh if not measurable, plus ₹5,000 a day.",
+    "LRS: USD 250,000 per resident individual per financial year; started in 2004 at USD 25,000.",
+    "Firms, HUFs, trusts and companies cannot use LRS.",
+    "ECB from 16 February 2026: higher of USD 1 billion outstanding or 300% of net worth.",
+    "In rupee ECB (Masala Bonds) the lender bears the exchange risk.",
+    "FDI: 10% or more in a listed company; below 10% is FPI.",
+    "FDI caps: insurance 100%, defence 100% (74% automatic), private banks 74%, PSBs 20%, multi-brand retail 51%, news 26%.",
+    "FDI policy is framed by DPIIT.",
+    "SWIFT: founded 1973, Belgium, 8 or 11 characters, messages only.",
+    "SPFS = Russia, CIPS = China. LEI = 20 characters, issued by LEIL."
+  ],
+  "mindmap": {
+    "center": "Forex & FEMA",
+    "branches": [
+      {
+        "label": "Market",
+        "children": [
+          "Spot and forward",
+          "Futures and options",
+          "Swaps"
+        ]
+      },
+      {
+        "label": "Reform path",
+        "children": [
+          "FERA 1973",
+          "LERMS 1992",
+          "Single rate 1993",
+          "FEMA 1999"
+        ]
+      },
+      {
+        "label": "LRS",
+        "children": [
+          "USD 250,000 a year",
+          "Resident individuals",
+          "No firms or HUFs"
+        ]
+      },
+      {
+        "label": "ECB",
+        "children": [
+          "Foreign currency or rupee",
+          "Automatic route",
+          "USD 1 billion (2026)"
+        ]
+      },
+      {
+        "label": "FDI",
+        "children": [
+          "10% rule",
+          "Automatic or government",
+          "DPIIT frames policy"
+        ]
+      },
+      {
+        "label": "Messaging",
+        "children": [
+          "SWIFT",
+          "SPFS and CIPS",
+          "LEI: 20 characters"
+        ]
+      }
+    ]
+  }
+}

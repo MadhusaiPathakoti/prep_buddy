@@ -252,25 +252,61 @@
           "text": "These later standards were finalised to complement the initial set of Basel III standards. The deferral came from the BCBS and its GHOS; dates in India may differ, so read the latest RBI notice."
         }
       ]
+    },
+    {
+      "id": "ratios-and-2027",
+      "title": "Leverage ratio, CCCB and the 2027 norms",
+      "icon": "🔭",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Basel III ratios",
+          "rows": [
+            ["Leverage ratio", "Tier 1 capital ÷ total exposure. Global minimum **3%**; RBI asks **4%** from D-SIBs and **3.5%** from other banks"],
+            ["Capital Conservation Buffer (CCB)", "**2.5%**, kept at all times"],
+            ["Countercyclical Capital Buffer (CCCB)", "**0% to 2.5%**, built in good times; still 0% in India"],
+            ["LCR and NSFR", "Both at least **100%**"],
+            ["India’s total", "9% plus CCB 2.5% = **11.5%**"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Tier 1 and Tier 2 capital",
+          "headers": ["Tier 1 (core)", "Tier 2 (extra)"],
+          "rows": [
+            ["Equity shares, retained earnings, disclosed reserves", "Subordinated debt, general provisions, some hybrid instruments"],
+            ["Absorbs loss while the bank runs", "Absorbs loss when the bank fails"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "New rules from 1 April 2027",
+          "items": ["The RBI has set **1 April 2027** for the revised Basel III capital rules", "Risk weights on some MSME and home loans may fall", "Lower risk weight means less capital locked and more room to lend"]
+        },
+        {
+          "type": "keyvalue",
+          "title": "BCBS facts",
+          "rows": [
+            ["Formed", "1974, by the G10 central banks"],
+            ["Members", "45 members from 28 jurisdictions"],
+            ["BIS", "Set up in 1930 at Basel, Switzerland"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "What is a bank run?",
+          "text": "Many depositors take out their money at once because they fear the bank will fail. LCR helps a bank survive 30 days of such stress."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Conserve always, Counter in cycles",
+          "phrase": "CCB stays at 2.5%; CCCB moves between 0 and 2.5% with the economy."
+        }
+      ]
     }
   ],
-  "revision": [
-    "Basel is in Switzerland and hosts the BIS; the BCBS (Basel Committee on Banking Supervision) frames the norms.",
-    "Basel accords aim to make sure banks have enough capital to meet obligations and absorb unexpected losses.",
-    "First Basel Concordat (1975) was about division of supervisory responsibilities among national authorities.",
-    "Basel I (1988): 8% of risk weighted assets, focused on credit risk, defined capital and risk weights.",
-    "RWA means assets weighted by risk; collateral-backed assets carry lower risk than unsecured personal loans.",
-    "Basel II (2004): minimum capital 8% (CAR in India), better risk management, and disclosure.",
-    "Basel II pillars: minimum capital, supervisory review, market discipline.",
-    "Basel III (2010) came after the 2008 financial crisis; Lehman Brothers' collapse is the liquidity example.",
-    "RBI Basel III guidelines of 2 May 2012: Tier 1 at least 7%, total capital at least 9% of RWA.",
-    "Basel III raised common equity to 4.5% from 2% under Basel II; leverage is capped.",
-    "Liquid assets under Basel III correlate in India with CRR and SLR; LCR covers 30 days, NSFR one year.",
-    "RBI implemented Basel III from 1 April 2013; full implementation was postponed to 2019 and later.",
-    "Challenges: higher capital (PSBs lean on the Government), technology cost, and liquidity crunch.",
-    "Market risk is the risk of losses on on- and off-balance sheet positions due to market price movements.",
-    "Pandemic deferral by GHOS: Basel III standards of December 2017 moved to 1 January 2023; output floor to 1 January 2028."
-  ],
+  "revision": ["Basel is in Switzerland and hosts the BIS; the BCBS (Basel Committee on Banking Supervision) frames the norms.", "Basel accords aim to make sure banks have enough capital to meet obligations and absorb unexpected losses.", "First Basel Concordat (1975) was about division of supervisory responsibilities among national authorities.", "Basel I (1988): 8% of risk weighted assets, focused on credit risk, defined capital and risk weights.", "RWA means assets weighted by risk; collateral-backed assets carry lower risk than unsecured personal loans.", "Basel II (2004): minimum capital 8% (CAR in India), better risk management, and disclosure.", "Basel II pillars: minimum capital, supervisory review, market discipline.", "Basel III (2010) came after the 2008 financial crisis; Lehman Brothers' collapse is the liquidity example.", "RBI Basel III guidelines of 2 May 2012: Tier 1 at least 7%, total capital at least 9% of RWA.", "Basel III raised common equity to 4.5% from 2% under Basel II; leverage is capped.", "Liquid assets under Basel III correlate in India with CRR and SLR; LCR covers 30 days, NSFR one year.", "RBI implemented Basel III from 1 April 2013; full implementation was postponed to 2019 and later.", "Challenges: higher capital (PSBs lean on the Government), technology cost, and liquidity crunch.", "Market risk is the risk of losses on on- and off-balance sheet positions due to market price movements.", "Pandemic deferral by GHOS: Basel III standards of December 2017 moved to 1 January 2023; output floor to 1 January 2028.", "Leverage ratio: 3% globally; 4% for D-SIBs and 3.5% for other banks in India."],
   "mindmap": {
     "center": "Basel norms",
     "branches": [

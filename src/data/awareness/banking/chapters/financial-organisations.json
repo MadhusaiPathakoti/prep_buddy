@@ -118,7 +118,10 @@
           "type": "keyvalue",
           "title": "Term to know",
           "rows": [
-            ["JLG", "**Joint Liability Group** - a NABARD-promoted group model in which members jointly guarantee each other's loans, unlocking the productive capacity of the rural population."],
+            [
+              "JLG",
+              "**Joint Liability Group** - a NABARD-promoted group model in which members jointly guarantee each other's loans, unlocking the productive capacity of the rural population."
+            ],
             ["SHG", "Self Help Group - small savings-and-credit group linked to banks under the SHG-bank linkage programme."]
           ]
         },
@@ -243,7 +246,10 @@
           "title": "1992-93 schemes",
           "headers": ["Scheme", "Purpose"],
           "rows": [
-            ["Equipment finance scheme", "Direct finance to well-run existing small units for technology up-gradation and modernisation"],
+            [
+              "Equipment finance scheme",
+              "Direct finance to well-run existing small units for technology up-gradation and modernisation"
+            ],
             ["Refinance for resettlement", "For voluntarily retired workers of the National Textile Corporation (NTC)"],
             ["Venture capital fund", "Exclusively for small-scale units; initial corpus ₹10 crore"]
           ]
@@ -297,7 +303,11 @@
             ["SMILE (SIDBI Make in India Soft Loan Fund for MSMEs)", "2015", "Finance for new manufacturing or service enterprises"],
             ["India Aspiration Fund (IAF)", "2015", "Boost the start-up ecosystem"],
             ["Fund of Funds (set up by the Government under SIDBI)", "2016", "Promote start-ups and entrepreneurship"],
-            ["SPEED (SIDBI Loan for Purchase of Equipment for Enterprise Development)", "2019", "Credit to MSMEs for buying machinery"],
+            [
+              "SPEED (SIDBI Loan for Purchase of Equipment for Enterprise Development)",
+              "2019",
+              "Credit to MSMEs for buying machinery"
+            ],
             ["Outreach programme", "2019", "Strengthen the MSME ecosystem in nine states"]
           ]
         },
@@ -393,7 +403,10 @@
           "title": "International footprint",
           "rows": [
             ["Subsidiaries", "United Kingdom and Canada"],
-            ["Branches", "United States, Singapore, Bahrain, Hong Kong, Sri Lanka, Qatar, Oman, Dubai International Finance Centre and China"]
+            [
+              "Branches",
+              "United States, Singapore, Bahrain, Hong Kong, Sri Lanka, Qatar, Oman, Dubai International Finance Centre and China"
+            ]
           ]
         },
         {
@@ -436,7 +449,10 @@
           "items": [
             ["1987", "National Housing Bank Act passed"],
             ["9 July 1988", "NHB set up; the RBI contributed the entire paid-up capital"],
-            ["2017-18", "Finance Act, 2018 amended the NHB Act, letting NHB's share capital move from the RBI to the Central Government"],
+            [
+              "2017-18",
+              "Finance Act, 2018 amended the NHB Act, letting NHB's share capital move from the RBI to the Central Government"
+            ],
             ["After that", "NHB became fully owned by the Government of India; an Affordable Housing Fund was announced in NHB"]
           ]
         },
@@ -469,13 +485,7 @@
         {
           "type": "bullets",
           "title": "Sectors eligible for IIFCL assistance",
-          "items": [
-            "Transportation",
-            "Energy",
-            "Water and sanitation",
-            "Communication",
-            "Social and commercial infrastructure"
-          ]
+          "items": ["Transportation", "Energy", "Water and sanitation", "Communication", "Social and commercial infrastructure"]
         },
         {
           "type": "text",
@@ -539,14 +549,29 @@
           "type": "keyvalue",
           "title": "Frequently asked facts",
           "rows": [
-            ["Board for Financial Supervision (BFS)", "Constituted by the RBI in **1994** for consolidated supervision of **commercial banks, financial institutions and NBFCs**."],
+            [
+              "Board for Financial Supervision (BFS)",
+              "Constituted by the RBI in **1994** for consolidated supervision of **commercial banks, financial institutions and NBFCs**."
+            ],
             ["Mutual funds", "Come under the supervisory purview of **SEBI**."],
-            ["First small finance bank", "**Capital Small Finance Bank**, opened in **Jalandhar**; it was among the 10 entities given in-principle approval by the RBI."],
-            ["RXIL", "Receivables Exchange of India Ltd., incorporated **25 February 2016** as a joint venture of **SIDBI and NSE**."],
+            [
+              "First small finance bank",
+              "**Capital Small Finance Bank**, opened in **Jalandhar**; it was among the 10 entities given in-principle approval by the RBI."
+            ],
+            [
+              "RXIL",
+              "Receivables Exchange of India Ltd., incorporated **25 February 2016** as a joint venture of **SIDBI and NSE**."
+            ],
             ["D-SIBs (2015)", "SBI and ICICI Bank were the first Domestic Systemically Important Banks named by the RBI."],
-            ["SEBI penalty on rating agencies", "SEBI raised the penalty on ICRA, CARE and India Ratings and Research to ₹1 crore each for lapses in rating non-convertible debentures of **IL&FS**, a systemically important non-deposit-accepting core investment company registered with the RBI."],
+            [
+              "SEBI penalty on rating agencies",
+              "SEBI raised the penalty on ICRA, CARE and India Ratings and Research to ₹1 crore each for lapses in rating non-convertible debentures of **IL&FS**, a systemically important non-deposit-accepting core investment company registered with the RBI."
+            ],
             ["Serum Institute of India", "World's largest vaccine maker by doses produced; located in **Pune**."],
-            ["ICAO", "International Civil Aviation Organization, a **United Nations** agency that helps 193 countries cooperate in the skies."]
+            [
+              "ICAO",
+              "International Civil Aviation Organization, a **United Nations** agency that helps 193 countries cooperate in the skies."
+            ]
           ]
         },
         {
@@ -564,6 +589,69 @@
             ["F", "Financial institutions"],
             ["N", "Non-banking finance companies"]
           ]
+        }
+      ]
+    },
+    {
+      "id": "aifi-today",
+      "title": "Five AIFIs today, NaBFID and NABARD’s group",
+      "icon": "🆕",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**All India Financial Institutions (AIFIs)** give long-term and refinance support. The RBI regulates five of them."
+        },
+        {
+          "type": "table",
+          "title": "The five AIFIs",
+          "headers": ["AIFI", "Set up", "Field"],
+          "rows": [
+            ["EXIM Bank", "1982", "Foreign trade"],
+            ["NABARD", "1982", "Farming and rural areas"],
+            ["NHB", "1988", "Housing finance"],
+            ["SIDBI", "1990", "MSMEs"],
+            ["NaBFID", "**2021**", "Infrastructure"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "NaBFID",
+          "rows": [
+            ["Full form", "National Bank for Financing Infrastructure and Development"],
+            ["Law", "NaBFID Act, 2021"],
+            ["Work", "Long-term loans for roads, power, ports and cities; helps build the bond market"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Who owns them now?",
+          "rows": [
+            ["NABARD", "100% Government of India; the RBI sold its last share in 2019"],
+            ["NHB", "100% Government of India since 2019"],
+            ["EXIM Bank", "100% Government of India"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "NABARD’s seven subsidiaries",
+          "items": [
+            "NABKISAN, NABSAMRUDDHI and NABFINS: lending",
+            "NABCONS: consultancy",
+            "NABVENTURES: venture capital",
+            "NABFOUNDATION: social work",
+            "NABSanrakshan: credit guarantee"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "NHB RESIDEX",
+          "text": "NHB RESIDEX tracks **house prices**. Do not mix it with the RBI’s House Price Index."
+        },
+        {
+          "type": "mnemonic",
+          "title": "SEN-NN",
+          "phrase": "SIDBI, EXIM, NABARD, NHB, NaBFID: the five AIFIs."
         }
       ]
     }

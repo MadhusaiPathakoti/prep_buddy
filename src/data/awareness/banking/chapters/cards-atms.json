@@ -71,12 +71,7 @@
         {
           "type": "bullets",
           "title": "How an ATM hands out notes",
-          "items": [
-            "An ATM holds **cassettes**, each configured for one note denomination (the source lists ₹2,000, ₹500, ₹200 and ₹100).",
-            "Each cassette has an electronic setting at the back end, so when it is docked the machine knows which denomination it carries.",
-            "A software setting then decides the mix of notes. For a ₹3,000 withdrawal the machine may pick one ₹2,000 note and the rest in ₹500, ₹200 or ₹100 notes, depending on the logic the bank builds in.",
-            "Banks usually decide this dispensing logic."
-          ]
+          "items": ["An ATM holds **cassettes**, each configured for one note denomination (the source lists ₹2,000, ₹500, ₹200 and ₹100).", "Each cassette has an electronic setting at the back end, so when it is docked the machine knows which denomination it carries.", "A software setting then decides the mix of notes. For a ₹3,000 withdrawal the machine may pick one ₹2,000 note and the rest in ₹500, ₹200 or ₹100 notes, depending on the logic the bank builds in.", "Banks usually decide this dispensing logic."]
         },
         {
           "type": "keyvalue",
@@ -114,13 +109,7 @@
         {
           "type": "bullets",
           "title": "Rules for banks issuing credit cards",
-          "items": [
-            "**Central Bank of India** was the first public sector bank to introduce a credit card.",
-            "A bank can run credit card business **departmentally** or through a **subsidiary** company set up for the purpose.",
-            "It can also enter a **tie-up** with another bank that already issues credit cards (for domestic business).",
-            "**Prior RBI approval is not needed**; the bank's own Board approval is enough.",
-            "Only banks with a **net worth of ₹100 crore or more** should undertake credit card business."
-          ]
+          "items": ["**Central Bank of India** was the first public sector bank to introduce a credit card.", "A bank can run credit card business **departmentally** or through a **subsidiary** company set up for the purpose.", "It can also enter a **tie-up** with another bank that already issues credit cards (for domestic business).", "**Prior RBI approval is not needed**; the bank's own Board approval is enough.", "Only banks with a **net worth of ₹100 crore or more** should undertake credit card business."]
         },
         {
           "type": "callout",
@@ -168,11 +157,7 @@
         },
         {
           "type": "bullets",
-          "items": [
-            "RuPay competes with **MasterCard, Visa and Amex** in India.",
-            "As per the 2024-25 book, RuPay held over **36%** of the Indian card payment market, behind **Visa** which had over **50%**.",
-            "India is the **sixth country** in the world with a domestic payment gateway system; the other five are the **US, Japan, China, Singapore and Brazil**."
-          ]
+          "items": ["RuPay competes with **MasterCard, Visa and Amex** in India.", "As per the 2024-25 book, RuPay held over **36%** of the Indian card payment market, behind **Visa** which had over **50%**.", "India is the **sixth country** in the world with a domestic payment gateway system; the other five are the **US, Japan, China, Singapore and Brazil**."]
         },
         {
           "type": "callout",
@@ -245,22 +230,12 @@
         {
           "type": "bullets",
           "title": "ATM insurance policy",
-          "items": [
-            "ATM cardholders of both public and private sector banks are eligible for **accidental hospitalisation cover** and **accidental death cover** from the card issuing bank.",
-            "The cover ranges from **₹50,000 to ₹20 lakh**.",
-            "It cannot be claimed on an **inoperative account**.",
-            "It is claimed that a bank account holder using an ATM card gets accidental insurance **without any fee**, and that if someone dies within **45 days** of using the card the family can claim the amount."
-          ]
+          "items": ["ATM cardholders of both public and private sector banks are eligible for **accidental hospitalisation cover** and **accidental death cover** from the card issuing bank.", "The cover ranges from **₹50,000 to ₹20 lakh**.", "It cannot be claimed on an **inoperative account**.", "It is claimed that a bank account holder using an ATM card gets accidental insurance **without any fee**, and that if someone dies within **45 days** of using the card the family can claim the amount."]
         },
         {
           "type": "bullets",
           "title": "Cardless cash ('Cash-on-Mobile')",
-          "items": [
-            "Lets you withdraw cash from an ATM **without an ATM or debit card**, through a newly launched mobile banking application.",
-            "The service is **free of cost**.",
-            "The app also enables intra-bank mobile-to-mobile and mobile-to-account transfers and NEFT; **IMPS** is part of it.",
-            "Withdrawal limit through Cash-on-Mobile: up to **₹5,000 per day**."
-          ]
+          "items": ["Lets you withdraw cash from an ATM **without an ATM or debit card**, through a newly launched mobile banking application.", "The service is **free of cost**.", "The app also enables intra-bank mobile-to-mobile and mobile-to-account transfers and NEFT; **IMPS** is part of it.", "Withdrawal limit through Cash-on-Mobile: up to **₹5,000 per day**."]
         },
         {
           "type": "keyvalue",
@@ -304,10 +279,7 @@
         },
         {
           "type": "bullets",
-          "items": [
-            "Beyond the free limit a customer can be charged a maximum of **₹20 per transaction** (plus service tax, if any) in the book's version of the rule.",
-            "For a **failed ATM transaction**, RBI rules require the bank to re-credit the money within 7 working days; beyond that the bank must pay **₹100 per day** as compensation to the customer."
-          ]
+          "items": ["Beyond the free limit a customer can be charged at most **₹23 per transaction** plus tax, from **1 May 2025**. It was ₹21 before that and ₹20 in older books.", "For a **failed ATM transaction**, the bank must return the money within **T+5 days** (T is the day of the transaction). After that it pays **₹100 per day**. The older rule was 7 working days."]
         },
         {
           "type": "mnemonic",
@@ -453,11 +425,7 @@
         {
           "type": "bullets",
           "title": "Internet banking (net banking)",
-          "items": [
-            "Lets a customer do many banking activities online, anywhere in the world with internet access.",
-            "**Fund transfers** can be made between accounts, across branches and cities, even to an account in any other bank. The customer only needs to submit a **signed declaration** to use this facility.",
-            "Utility bills (telephone, mobile, electricity) can be paid online. Some banks restrict requests for new fixed deposits or demand drafts to regular banking hours; a request made after hours is executed on the **next working day**."
-          ]
+          "items": ["Lets a customer do many banking activities online, anywhere in the world with internet access.", "**Fund transfers** can be made between accounts, across branches and cities, even to an account in any other bank. The customer only needs to submit a **signed declaration** to use this facility.", "Utility bills (telephone, mobile, electricity) can be paid online. Some banks restrict requests for new fixed deposits or demand drafts to regular banking hours; a request made after hours is executed on the **next working day**."]
         },
         {
           "type": "callout",
@@ -518,23 +486,7 @@
       ]
     }
   ],
-  "revision": [
-    "ATM = machine for cash withdrawal and other transactions without visiting the branch; computerisation of banks has crossed 70% as per the book.",
-    "White Label ATMs are set up, owned and run by non-banks under the Payment and Settlement Systems Act, 2007; cash deposit is not allowed. First WLA: Tata's IndiCash.",
-    "Brown label = provider owns machine, sponsor bank provides cash and connectivity; Onsite/Offsite/Worksite depend on location.",
-    "NCR Corporation India is the leading ATM player (47% share); SBI has the largest bank ATM network.",
-    "Central Bank of India was the first public bank to introduce a credit card; banks need no RBI approval but need a net worth of ₹100 crore or more.",
-    "Debit card: account debited immediately, no credit period. Smart card: chip stores cash, no change given. Citi-Times is a co-branded card.",
-    "RuPay (Rupee + Payment) was launched by NPCI on 26 March 2012; India is the sixth country with a domestic payment gateway.",
-    "Kisan Credit Card: August 1998, Yashwant Sinha, R V Gupta Committee; valid 5 years; cash credit repayable in 12 months, term loan within 5 years.",
-    "ATM insurance ranges from ₹50,000 to ₹20 lakh; Cash-on-Mobile lets you withdraw up to ₹5,000 a day without a card.",
-    "CDM: ₹49,900 per transaction, up to 200 notes; on 14 January 2016 RBI allowed all banking services through ATMs.",
-    "Free ATM transactions: 5 at own bank, 3 at other banks in six metros, 5 at other banks elsewhere; excess charge capped at ₹20 in the book.",
-    "MICR = 9 digits (city, bank, branch); IFSC = 11 characters (4 bank + 0 + 6 branch); SWIFT/BIC = 8 or 11 characters.",
-    "ECS is for repetitive, periodic bulk payments (salary, pension, interest) and bulk collections (bills, EMIs, premiums).",
-    "RTGS: gross, real-time, minimum ₹2 lakh. NEFT: deferred net batches, no limit. IMPS: instant via mobile.",
-    "Virtual currency has no legal tender status; the 2017-19 Inter-Ministerial Committee recommended banning private cryptocurrencies."
-  ],
+  "revision": ["ATM = machine for cash withdrawal and other transactions without visiting the branch; computerisation of banks has crossed 70% as per the book.", "White Label ATMs are set up, owned and run by non-banks under the Payment and Settlement Systems Act, 2007; cash deposit is not allowed. First WLA: Tata's IndiCash.", "Brown label = provider owns machine, sponsor bank provides cash and connectivity; Onsite/Offsite/Worksite depend on location.", "NCR Corporation India is the leading ATM player (47% share); SBI has the largest bank ATM network.", "Central Bank of India was the first public bank to introduce a credit card; banks need no RBI approval but need a net worth of ₹100 crore or more.", "Debit card: account debited immediately, no credit period. Smart card: chip stores cash, no change given. Citi-Times is a co-branded card.", "RuPay (Rupee + Payment) was launched by NPCI on 26 March 2012; India is the sixth country with a domestic payment gateway.", "Kisan Credit Card: August 1998, Yashwant Sinha, R V Gupta Committee; valid 5 years; cash credit repayable in 12 months, term loan within 5 years.", "ATM insurance ranges from ₹50,000 to ₹20 lakh; Cash-on-Mobile lets you withdraw up to ₹5,000 a day without a card.", "CDM: ₹49,900 per transaction, up to 200 notes; on 14 January 2016 RBI allowed all banking services through ATMs.", "Free ATM transactions: 5 at own bank, 3 at other banks in six metros, 5 at other banks elsewhere; beyond that at most ₹23 (from 1 May 2025).", "MICR = 9 digits (city, bank, branch); IFSC = 11 characters (4 bank + 0 + 6 branch); SWIFT/BIC = 8 or 11 characters.", "ECS is for repetitive, periodic bulk payments (salary, pension, interest) and bulk collections (bills, EMIs, premiums).", "RTGS: gross, real-time, minimum ₹2 lakh. NEFT: deferred net batches, no limit. IMPS: instant via mobile.", "Virtual currency has no legal tender status; the 2017-19 Inter-Ministerial Committee recommended banning private cryptocurrencies."],
   "mindmap": {
     "center": "Cards, ATMs & e-Payments",
     "branches": [

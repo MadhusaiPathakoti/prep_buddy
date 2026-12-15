@@ -1,0 +1,275 @@
+[
+  {
+    "id": "rbi-surveys-reforms-01",
+    "q": "In the RBI’s consumer confidence survey, which index value is neutral?",
+    "options": [
+      "200",
+      "0",
+      "50",
+      "100"
+    ],
+    "answer": 3,
+    "explain": "Above 100 shows optimism; below 100 shows pessimism.",
+    "section": "rbi-surveys"
+  },
+  {
+    "id": "rbi-surveys-reforms-02",
+    "q": "Which RBI survey measures capacity utilisation in manufacturing?",
+    "options": [
+      "OBICUS",
+      "IESH",
+      "Bank Lending Survey",
+      "UCCS"
+    ],
+    "answer": 0,
+    "explain": "It is the Order Books, Inventories and Capacity Utilisation Survey.",
+    "section": "rbi-surveys"
+  },
+  {
+    "id": "rbi-surveys-reforms-03",
+    "q": "What does IESH, conducted by the RBI, measure?",
+    "options": [
+      "Bank profits",
+      "Households’ inflation expectations",
+      "Export orders",
+      "House prices"
+    ],
+    "answer": 1,
+    "explain": "Inflation Expectations Survey of Households asks about prices three months and one year ahead.",
+    "section": "rbi-surveys"
+  },
+  {
+    "id": "rbi-surveys-reforms-04",
+    "q": "Expert forecasts of GDP and inflation are collected through the:",
+    "options": [
+      "Bank Lending Survey",
+      "Industrial Outlook Survey",
+      "Survey of Professional Forecasters",
+      "Rural Consumer Confidence Survey"
+    ],
+    "answer": 2,
+    "explain": "The SPF gathers the views of professional economists.",
+    "section": "rbi-surveys"
+  },
+  {
+    "id": "rbi-surveys-reforms-05",
+    "q": "What is the base period of the RBI Digital Payments Index?",
+    "options": [
+      "January 2021",
+      "April 2016",
+      "March 2011",
+      "March 2018"
+    ],
+    "answer": 3,
+    "explain": "March 2018 is set at 100. The index was launched in January 2021.",
+    "section": "digital-payments-index"
+  },
+  {
+    "id": "rbi-surveys-reforms-06",
+    "q": "Which parameter has the highest weight in RBI-DPI?",
+    "options": [
+      "Payment performance",
+      "Consumer centricity",
+      "Demand-side infrastructure",
+      "Payment enablers"
+    ],
+    "answer": 0,
+    "explain": "Payment performance has 45%; payment enablers have 25%.",
+    "section": "digital-payments-index"
+  },
+  {
+    "id": "rbi-surveys-reforms-07",
+    "q": "What was the value of RBI-DPI for March 2026?",
+    "options": [
+      "493.22",
+      "465.33",
+      "536.85",
+      "516.76"
+    ],
+    "answer": 2,
+    "explain": "It was 493.22 in March 2025 and 516.76 in September 2025.",
+    "section": "digital-payments-index"
+  },
+  {
+    "id": "rbi-surveys-reforms-08",
+    "q": "What is the weight of consumer centricity in RBI-DPI?",
+    "options": [
+      "25%",
+      "5%",
+      "15%",
+      "10%"
+    ],
+    "answer": 1,
+    "explain": "It is the smallest of the five parameters.",
+    "section": "digital-payments-index"
+  },
+  {
+    "id": "rbi-surveys-reforms-09",
+    "q": "Which sub-index has the highest weight in the Financial Inclusion Index?",
+    "options": [
+      "Stability",
+      "Quality",
+      "Usage",
+      "Access"
+    ],
+    "answer": 2,
+    "explain": "Usage 45%, Access 35%, Quality 20%.",
+    "section": "fi-index"
+  },
+  {
+    "id": "rbi-surveys-reforms-10",
+    "q": "Which statement about the FI-Index is correct?",
+    "options": [
+      "It can go above 100",
+      "It is published by NABARD",
+      "Its base year is 2018",
+      "It has no base year"
+    ],
+    "answer": 3,
+    "explain": "It runs from 0 to 100 and shows joint efforts over the years.",
+    "section": "fi-index"
+  },
+  {
+    "id": "rbi-surveys-reforms-11",
+    "q": "What was the value of the FI-Index for March 2026?",
+    "options": [
+      "70.0",
+      "60.1",
+      "67.0",
+      "64.2"
+    ],
+    "answer": 0,
+    "explain": "It rose from 67.0 in March 2025 to 70.0 in March 2026.",
+    "section": "fi-index"
+  },
+  {
+    "id": "rbi-surveys-reforms-12",
+    "q": "The RBI’s revised All-India House Price Index covers how many cities?",
+    "options": [
+      "50",
+      "18",
+      "10",
+      "12"
+    ],
+    "answer": 1,
+    "explain": "It was widened from 10 to 18 cities, with base year 2022-23.",
+    "section": "house-price-index"
+  },
+  {
+    "id": "rbi-surveys-reforms-13",
+    "q": "What is the new base year of the RBI’s House Price Index?",
+    "options": [
+      "2011-12",
+      "2022-23",
+      "2017-18",
+      "2010-11"
+    ],
+    "answer": 1,
+    "explain": "The earlier base was 2010-11.",
+    "section": "house-price-index"
+  },
+  {
+    "id": "rbi-surveys-reforms-14",
+    "q": "RESIDEX, a housing price index, is linked to which institution?",
+    "options": [
+      "National Housing Bank",
+      "SEBI",
+      "Reserve Bank of India",
+      "HUDCO"
+    ],
+    "answer": 0,
+    "explain": "NHB RESIDEX is separate from the RBI’s HPI.",
+    "section": "house-price-index"
+  },
+  {
+    "id": "rbi-surveys-reforms-15",
+    "q": "The Inter-operable Regulatory Sandbox is meant for products that:",
+    "options": [
+      "Are sold only abroad",
+      "Have already been launched widely",
+      "Fall under more than one financial regulator",
+      "Are made by public sector banks only"
+    ],
+    "answer": 2,
+    "explain": "IoRS gives a single window for hybrid products.",
+    "section": "sandbox-hackathon"
+  },
+  {
+    "id": "rbi-surveys-reforms-16",
+    "q": "HaRBInger is the name of the RBI’s:",
+    "options": [
+      "Core banking system",
+      "Grievance portal",
+      "Inflation survey",
+      "Global hackathon"
+    ],
+    "answer": 3,
+    "explain": "HaRBInger 2025 was the fourth edition.",
+    "section": "sandbox-hackathon"
+  },
+  {
+    "id": "rbi-surveys-reforms-17",
+    "q": "Which regulator runs the sandbox for GIFT City’s financial services?",
+    "options": [
+      "IRDAI",
+      "IFSCA",
+      "SEBI",
+      "PFRDA"
+    ],
+    "answer": 1,
+    "explain": "International Financial Services Centres Authority regulates the GIFT IFSC.",
+    "section": "sandbox-hackathon"
+  },
+  {
+    "id": "rbi-surveys-reforms-18",
+    "q": "When was the EASE reforms agenda for public sector banks launched?",
+    "options": [
+      "January 2018",
+      "April 2014",
+      "November 2016",
+      "August 2020"
+    ],
+    "answer": 0,
+    "explain": "EASE stands for Enhanced Access and Service Excellence.",
+    "section": "ease-ekuber"
+  },
+  {
+    "id": "rbi-surveys-reforms-19",
+    "q": "The EASE agenda aims at which kind of banking?",
+    "options": [
+      "Shadow banking",
+      "Universal banking",
+      "Narrow banking",
+      "CLEAN and SMART banking"
+    ],
+    "answer": 3,
+    "explain": "It set common reform goals for public sector banks.",
+    "section": "ease-ekuber"
+  },
+  {
+    "id": "rbi-surveys-reforms-20",
+    "q": "e-Kuber is the:",
+    "options": [
+      "Loan portal for farmers",
+      "Gold price index",
+      "Core banking solution of the RBI",
+      "Digital rupee wallet"
+    ],
+    "answer": 2,
+    "explain": "It handles government payments, interbank settlement and G-Sec auctions.",
+    "section": "ease-ekuber"
+  },
+  {
+    "id": "rbi-surveys-reforms-21",
+    "q": "Central Government payments above what amount must now be routed through e-Kuber?",
+    "options": [
+      "₹5 crore",
+      "₹50 crore",
+      "₹75 crore",
+      "₹500 crore"
+    ],
+    "answer": 2,
+    "explain": "The threshold was cut from ₹500 crore. ₹50 crore is a proposed future target.",
+    "section": "ease-ekuber"
+  }
+]

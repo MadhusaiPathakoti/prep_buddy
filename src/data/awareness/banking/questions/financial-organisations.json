@@ -759,5 +759,44 @@
     "explain": "The International Civil Aviation Organization is a UN agency that helps 193 countries cooperate in the skies.",
     "section": "regulators-misc",
     "exam": "IBPS Clerk Mains 2023"
+  },
+  {
+    "id": "financial-organisations-59",
+    "q": "Which is the newest All India Financial Institution?",
+    "options": [
+      "NaBFID",
+      "SIDBI",
+      "NABARD",
+      "NHB"
+    ],
+    "answer": 0,
+    "explain": "It was set up under a 2021 Act to finance infrastructure.",
+    "section": "aifi-today"
+  },
+  {
+    "id": "financial-organisations-60",
+    "q": "Who owns NABARD at present?",
+    "options": [
+      "State Governments",
+      "SBI and LIC jointly",
+      "RBI, 100%",
+      "Government of India, 100%"
+    ],
+    "answer": 3,
+    "explain": "The RBI sold its remaining stake in 2019.",
+    "section": "aifi-today"
+  },
+  {
+    "id": "financial-organisations-61",
+    "q": "Which NABARD subsidiary gives credit guarantees?",
+    "options": [
+      "NABVENTURES",
+      "NABCONS",
+      "NABSanrakshan",
+      "NABFOUNDATION"
+    ],
+    "answer": 2,
+    "explain": "NABCONS does consultancy and NABVENTURES runs venture funds.",
+    "section": "aifi-today"
   }
 ]

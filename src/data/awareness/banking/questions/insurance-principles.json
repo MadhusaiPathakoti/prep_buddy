@@ -1,0 +1,288 @@
+[
+  {
+    "id": "insurance-principles-01",
+    "q": "Which was the first life insurance company in India, set up in 1818?",
+    "options": [
+      "Triton Insurance Company",
+      "Oriental Life Insurance Company",
+      "Indian Mercantile Insurance",
+      "Bombay Mutual"
+    ],
+    "answer": 1,
+    "explain": "It was set up in Calcutta.",
+    "section": "history"
+  },
+  {
+    "id": "insurance-principles-02",
+    "q": "Triton Insurance Company (1850) is known as India’s first:",
+    "options": [
+      "Reinsurance company",
+      "Life insurance company",
+      "General insurance company",
+      "Health insurance company"
+    ],
+    "answer": 2,
+    "explain": "It was also set up in Calcutta.",
+    "section": "history"
+  },
+  {
+    "id": "insurance-principles-03",
+    "q": "Which committee recommended opening insurance to private companies?",
+    "options": [
+      "R. N. Malhotra Committee",
+      "Urjit Patel Committee",
+      "Nachiket Mor Committee",
+      "Narasimham Committee"
+    ],
+    "answer": 0,
+    "explain": "It was set up in 1993 and reported in 1994.",
+    "section": "history"
+  },
+  {
+    "id": "insurance-principles-04",
+    "q": "Life insurance in India was nationalised in:",
+    "options": [
+      "1969",
+      "1972",
+      "1938",
+      "1956"
+    ],
+    "answer": 3,
+    "explain": "LIC was formed on 1 September 1956. General insurance was nationalised in 1972.",
+    "section": "history"
+  },
+  {
+    "id": "insurance-principles-05",
+    "q": "A person hides a serious illness while buying a policy. Which principle is broken?",
+    "options": [
+      "Subrogation",
+      "Utmost good faith",
+      "Proximate cause",
+      "Contribution"
+    ],
+    "answer": 1,
+    "explain": "Uberrimae fidei requires full disclosure of material facts.",
+    "section": "seven-principles"
+  },
+  {
+    "id": "insurance-principles-06",
+    "q": "After paying a car owner’s claim, the insurer recovers the money from the driver at fault. This is:",
+    "options": [
+      "Coinsurance",
+      "Contribution",
+      "Indemnity",
+      "Subrogation"
+    ],
+    "answer": 3,
+    "explain": "The insurer steps into the shoes of the insured.",
+    "section": "seven-principles"
+  },
+  {
+    "id": "insurance-principles-07",
+    "q": "The rule that an insured person cannot make a profit from a claim is:",
+    "options": [
+      "Indemnity",
+      "Causa proxima",
+      "Loss minimisation",
+      "Insurable interest"
+    ],
+    "answer": 0,
+    "explain": "Only the actual loss is paid.",
+    "section": "seven-principles"
+  },
+  {
+    "id": "insurance-principles-08",
+    "q": "Two insurers cover the same shop against fire and share the loss in proportion. This is the principle of:",
+    "options": [
+      "Utmost good faith",
+      "Insurable interest",
+      "Contribution",
+      "Subrogation"
+    ],
+    "answer": 2,
+    "explain": "It stops the insured from claiming the full loss twice.",
+    "section": "seven-principles"
+  },
+  {
+    "id": "insurance-principles-09",
+    "q": "The principle of indemnity does NOT apply to:",
+    "options": [
+      "Fire insurance",
+      "Life insurance",
+      "Marine insurance",
+      "Motor own-damage insurance"
+    ],
+    "answer": 1,
+    "explain": "The value of a life cannot be measured, so a fixed sum is paid.",
+    "section": "seven-principles"
+  },
+  {
+    "id": "insurance-principles-10",
+    "q": "Which plan pays only if the insured person dies during the policy period?",
+    "options": [
+      "Endowment plan",
+      "Money back plan",
+      "Term plan",
+      "ULIP"
+    ],
+    "answer": 2,
+    "explain": "It is pure risk cover, so the premium is low.",
+    "section": "life-plans"
+  },
+  {
+    "id": "insurance-principles-11",
+    "q": "What is the lock-in period of a ULIP?",
+    "options": [
+      "3 years",
+      "10 years",
+      "1 year",
+      "5 years"
+    ],
+    "answer": 3,
+    "explain": "ELSS mutual funds have a 3-year lock-in.",
+    "section": "life-plans"
+  },
+  {
+    "id": "insurance-principles-12",
+    "q": "A plan that gives part of the sum assured at regular intervals during the term is:",
+    "options": [
+      "Money back policy",
+      "Whole life policy",
+      "Level term policy",
+      "Group term policy"
+    ],
+    "answer": 0,
+    "explain": "These payments are called survival benefits.",
+    "section": "life-plans"
+  },
+  {
+    "id": "insurance-principles-13",
+    "q": "The amount an insurer pays when a life policy is ended before maturity is the:",
+    "options": [
+      "Face value",
+      "Surrender value",
+      "Survival benefit",
+      "Sum assured"
+    ],
+    "answer": 1,
+    "explain": "It is usually less than the premiums paid in the early years.",
+    "section": "terms-policy"
+  },
+  {
+    "id": "insurance-principles-14",
+    "q": "A policy that a company takes on the life of a vital employee is:",
+    "options": [
+      "Group insurance",
+      "Franchise insurance",
+      "Fidelity insurance",
+      "Keyman insurance"
+    ],
+    "answer": 3,
+    "explain": "It covers the firm’s loss if that person dies.",
+    "section": "terms-policy"
+  },
+  {
+    "id": "insurance-principles-15",
+    "q": "Who calculates insurance risk and premium using mathematics and statistics?",
+    "options": [
+      "Actuary",
+      "Assignee",
+      "Auditor",
+      "Adjuster"
+    ],
+    "answer": 0,
+    "explain": "An actuary prices the risk.",
+    "section": "terms-policy"
+  },
+  {
+    "id": "insurance-principles-16",
+    "q": "In facultative reinsurance, the reinsurer:",
+    "options": [
+      "Insures only lives",
+      "Must accept every risk",
+      "Can accept or reject each risk",
+      "Pays no claims"
+    ],
+    "answer": 2,
+    "explain": "In treaty reinsurance all risks within the agreement are accepted.",
+    "section": "terms-business"
+  },
+  {
+    "id": "insurance-principles-17",
+    "q": "Insurance penetration is measured as:",
+    "options": [
+      "Premium as a percentage of GDP",
+      "Claims as a percentage of premium",
+      "Premium per person",
+      "Number of policies per branch"
+    ],
+    "answer": 0,
+    "explain": "Premium per person is insurance density.",
+    "section": "terms-business"
+  },
+  {
+    "id": "insurance-principles-18",
+    "q": "What does IBNR stand for in insurance?",
+    "options": [
+      "Issued But Not Registered",
+      "Insured But Not Renewed",
+      "Incurred But Not Reported",
+      "Interest Before Net Returns"
+    ],
+    "answer": 2,
+    "explain": "It is a provision for losses that have happened but are not yet claimed.",
+    "section": "terms-business"
+  },
+  {
+    "id": "insurance-principles-19",
+    "q": "Minimum solvency ratio required of insurers in India is:",
+    "options": [
+      "50%",
+      "100%",
+      "200%",
+      "150%"
+    ],
+    "answer": 3,
+    "explain": "It is also written as 1.5.",
+    "section": "terms-business"
+  },
+  {
+    "id": "insurance-principles-20",
+    "q": "The FDI limit in Indian insurers after the Sabka Bima Sabki Raksha Act is:",
+    "options": [
+      "49%",
+      "100%",
+      "74%",
+      "51%"
+    ],
+    "answer": 1,
+    "explain": "It was 74% from 2021 and became 100% in 2026.",
+    "section": "law-2025"
+  },
+  {
+    "id": "insurance-principles-21",
+    "q": "Which shareholder has the largest stake in Agriculture Insurance Company of India?",
+    "options": [
+      "LIC",
+      "NABARD",
+      "GIC",
+      "New India Assurance"
+    ],
+    "answer": 2,
+    "explain": "GIC holds 35%, NABARD 30% and four public general insurers 8.75% each.",
+    "section": "law-2025"
+  },
+  {
+    "id": "insurance-principles-22",
+    "q": "Which portal did IRDAI bring in place of the older IGMS for complaints?",
+    "options": [
+      "Bima Bharosa",
+      "UDGAM",
+      "MITRA",
+      "Bima Sugam"
+    ],
+    "answer": 0,
+    "explain": "Bima Sugam is the planned marketplace for buying and servicing policies.",
+    "section": "law-2025"
+  }
+]

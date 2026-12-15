@@ -1,0 +1,288 @@
+[
+  {
+    "id": "forex-fema-01",
+    "q": "Which contract gives a right but not an obligation to exchange currency at a fixed rate?",
+    "options": [
+      "Futures",
+      "Forward",
+      "Option",
+      "Spot"
+    ],
+    "answer": 2,
+    "explain": "An option holder may let it lapse. Forwards and futures bind both sides.",
+    "section": "forex-market"
+  },
+  {
+    "id": "forex-fema-02",
+    "q": "LERMS, introduced in March 1992, is linked to which exchange rate arrangement?",
+    "options": [
+      "A currency board",
+      "A single fixed rate",
+      "Fixed gold parity",
+      "Dual exchange rates"
+    ],
+    "answer": 3,
+    "explain": "LERMS had an official and a market rate. They merged on 1 March 1993.",
+    "section": "forex-market"
+  },
+  {
+    "id": "forex-fema-03",
+    "q": "What is the main difference between a forward and a futures contract?",
+    "options": [
+      "Futures have no settlement date",
+      "Futures are standardised and exchange-traded",
+      "Forwards give only a right, not a duty",
+      "Forwards are traded only on exchanges"
+    ],
+    "answer": 1,
+    "explain": "Forwards are private, tailor-made contracts; futures are standard and trade on an exchange.",
+    "section": "forex-market"
+  },
+  {
+    "id": "forex-fema-04",
+    "q": "FEMA, 1999 replaced which law?",
+    "options": [
+      "FERA, 1973",
+      "COFEPOSA, 1974",
+      "PMLA, 2002",
+      "RBI Act, 1934"
+    ],
+    "answer": 0,
+    "explain": "The Foreign Exchange Regulation Act gave way to the Foreign Exchange Management Act.",
+    "section": "fema"
+  },
+  {
+    "id": "forex-fema-05",
+    "q": "Violations under FEMA are treated as:",
+    "options": [
+      "Criminal offences",
+      "Civil offences",
+      "Tax offences only",
+      "Offences against the State"
+    ],
+    "answer": 1,
+    "explain": "FERA breaches were criminal; FEMA treats them as civil, punished mainly by money penalties.",
+    "section": "fema"
+  },
+  {
+    "id": "forex-fema-06",
+    "q": "The maximum penalty under FEMA, when the amount can be measured, is:",
+    "options": [
+      "Ten times the sum involved",
+      "Twice the sum involved",
+      "Three times the sum involved",
+      "Equal to the sum involved"
+    ],
+    "answer": 2,
+    "explain": "If it cannot be measured, the cap is ₹2 lakh. A continuing breach adds ₹5,000 a day.",
+    "section": "fema"
+  },
+  {
+    "id": "forex-fema-07",
+    "q": "Which agency investigates violations of FEMA?",
+    "options": [
+      "Enforcement Directorate",
+      "Central Bureau of Investigation",
+      "Serious Fraud Investigation Office",
+      "Financial Intelligence Unit"
+    ],
+    "answer": 0,
+    "explain": "The ED investigates and adjudicates FEMA cases.",
+    "section": "fema"
+  },
+  {
+    "id": "forex-fema-08",
+    "q": "What is the present LRS limit per person in a financial year?",
+    "options": [
+      "USD 25,000",
+      "USD 125,000",
+      "USD 1,000,000",
+      "USD 250,000"
+    ],
+    "answer": 3,
+    "explain": "It began at USD 25,000 in 2004 and is now USD 250,000.",
+    "section": "lrs"
+  },
+  {
+    "id": "forex-fema-09",
+    "q": "Who can remit money under the Liberalised Remittance Scheme?",
+    "options": [
+      "Partnership firms",
+      "Listed companies",
+      "Hindu Undivided Families",
+      "Resident individuals, including minors"
+    ],
+    "answer": 3,
+    "explain": "LRS is for resident individuals only.",
+    "section": "lrs"
+  },
+  {
+    "id": "forex-fema-10",
+    "q": "Which of these is NOT allowed under LRS?",
+    "options": [
+      "Buying foreign lottery tickets",
+      "Paying university fees abroad",
+      "Buying shares listed abroad",
+      "Medical treatment abroad"
+    ],
+    "answer": 0,
+    "explain": "Lottery tickets and sweepstakes are prohibited.",
+    "section": "lrs"
+  },
+  {
+    "id": "forex-fema-11",
+    "q": "In a rupee-denominated ECB such as a Masala Bond, who carries the exchange rate risk?",
+    "options": [
+      "The Authorised Dealer bank",
+      "The Indian borrower",
+      "The foreign lender or investor",
+      "The RBI"
+    ],
+    "answer": 2,
+    "explain": "Repayment is in rupees, so a fall in the rupee hurts the foreign investor.",
+    "section": "ecb"
+  },
+  {
+    "id": "forex-fema-12",
+    "q": "Under the framework in force from February 2026, an eligible borrower can raise ECB up to the higher of 300% of net worth or:",
+    "options": [
+      "USD 750 million",
+      "USD 1 billion outstanding",
+      "USD 500 million",
+      "USD 250 million"
+    ],
+    "answer": 1,
+    "explain": "The earlier automatic-route limit was USD 750 million a year.",
+    "section": "ecb"
+  },
+  {
+    "id": "forex-fema-13",
+    "q": "In ECB rules, MAMP stands for:",
+    "options": [
+      "Market Adjusted Maturity Profile",
+      "Minimum Average Maturity Period",
+      "Minimum Annual Margin Payment",
+      "Maximum Approved Market Price"
+    ],
+    "answer": 1,
+    "explain": "It sets the shortest average time for which the borrowed money must stay.",
+    "section": "ecb"
+  },
+  {
+    "id": "forex-fema-14",
+    "q": "A foreign investment is treated as FDI in a listed Indian company when it is at least what share of post-issue paid-up equity?",
+    "options": [
+      "5%",
+      "26%",
+      "10%",
+      "20%"
+    ],
+    "answer": 2,
+    "explain": "Below 10% in a listed company it is foreign portfolio investment.",
+    "section": "fdi"
+  },
+  {
+    "id": "forex-fema-15",
+    "q": "A car company builds a parts factory in another country to supply its own plants. This is:",
+    "options": [
+      "Conglomerate FDI",
+      "Horizontal FDI",
+      "Portfolio investment",
+      "Vertical FDI"
+    ],
+    "answer": 3,
+    "explain": "It invests at a different stage of its own supply chain.",
+    "section": "fdi"
+  },
+  {
+    "id": "forex-fema-16",
+    "q": "FDI policy in India is framed by:",
+    "options": [
+      "DPIIT",
+      "RBI",
+      "NITI Aayog",
+      "SEBI"
+    ],
+    "answer": 0,
+    "explain": "The Department for Promotion of Industry and Internal Trade is in the Ministry of Commerce and Industry.",
+    "section": "fdi"
+  },
+  {
+    "id": "forex-fema-17",
+    "q": "After the change notified in 2026, what is the FDI limit in Indian insurance companies?",
+    "options": [
+      "51%",
+      "74%",
+      "100%",
+      "49%"
+    ],
+    "answer": 2,
+    "explain": "It went from 49% to 74% in 2021 and to 100% in 2026, through the automatic route.",
+    "section": "fdi"
+  },
+  {
+    "id": "forex-fema-18",
+    "q": "What is the FDI limit in public sector banks?",
+    "options": [
+      "49%",
+      "74%",
+      "26%",
+      "20%"
+    ],
+    "answer": 3,
+    "explain": "It is 20% through the government route. Private banks can go up to 74%.",
+    "section": "fdi"
+  },
+  {
+    "id": "forex-fema-19",
+    "q": "Which statement about SWIFT is correct?",
+    "options": [
+      "It sends financial messages but does not move money",
+      "It holds accounts for banks",
+      "It is run by the World Bank",
+      "It settles payments in gold"
+    ],
+    "answer": 0,
+    "explain": "SWIFT is a messaging network based in Belgium.",
+    "section": "messaging-lei"
+  },
+  {
+    "id": "forex-fema-20",
+    "q": "CIPS, a cross-border payment system, belongs to:",
+    "options": [
+      "Singapore",
+      "China",
+      "Japan",
+      "Russia"
+    ],
+    "answer": 1,
+    "explain": "Cross-Border Interbank Payment System handles messaging and settlement in yuan. Russia’s system is SPFS.",
+    "section": "messaging-lei"
+  },
+  {
+    "id": "forex-fema-21",
+    "q": "How many characters are there in a Legal Entity Identifier?",
+    "options": [
+      "20",
+      "11",
+      "8",
+      "15"
+    ],
+    "answer": 0,
+    "explain": "LEI has 20 alphanumeric characters. A SWIFT code has 8 or 11.",
+    "section": "messaging-lei"
+  },
+  {
+    "id": "forex-fema-22",
+    "q": "The RBI Alert List warns the public about:",
+    "options": [
+      "Counterfeit notes",
+      "Wilful defaulters",
+      "Failed co-operative banks",
+      "Unauthorised forex entities and trading platforms"
+    ],
+    "answer": 3,
+    "explain": "It lists entities not authorised under FEMA or as electronic trading platforms, and their promoters.",
+    "section": "messaging-lei"
+  }
+]

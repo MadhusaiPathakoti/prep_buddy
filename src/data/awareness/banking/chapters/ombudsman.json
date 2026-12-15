@@ -14,22 +14,24 @@
           "type": "keyvalue",
           "title": "The scheme at a glance",
           "rows": [
-            ["Purpose", "A quick and inexpensive forum where bank customers can get complaints about certain bank services resolved."],
+            [
+              "Purpose",
+              "A quick and inexpensive forum where bank customers can get complaints about certain bank services resolved."
+            ],
             ["Legal basis", "Introduced by the RBI under **Section 35A** of the **Banking Regulation Act, 1949**."],
             ["First introduced", "With effect from **1995**."],
             ["Version in operation (as per the source)", "Banking Ombudsman Scheme **2006**, as amended up to 1 July 2017."],
             ["Appointed by", "The **RBI** (not the Government of India, not any bank)."],
-            ["Offices", "At the time of writing, **20** Banking Ombudsmen had been appointed, with offices mostly in state capitals."]
+            [
+              "Offices",
+              "At the time of writing, **20** Banking Ombudsmen had been appointed, with offices mostly in state capitals."
+            ]
           ]
         },
         {
           "type": "bullets",
           "title": "Banks covered by the 2006 scheme",
-          "items": [
-            "All **Scheduled Commercial Banks**",
-            "**Regional Rural Banks (RRBs)**",
-            "**Scheduled Primary Co-operative Banks**"
-          ]
+          "items": ["All **Scheduled Commercial Banks**", "**Regional Rural Banks (RRBs)**", "**Scheduled Primary Co-operative Banks**"]
         },
         {
           "type": "mnemonic",
@@ -158,8 +160,14 @@
           "rows": [
             ["Legal basis", "**Section 45L** of the Reserve Bank of India Act, 1934."],
             ["In force from", "**23 February 2018**."],
-            ["Covered NBFCs", "NBFCs (as defined in Section 45-I(f) and registered under Section 45-IA of the RBI Act) that either accept deposits, or have a customer interface with assets of **₹100 crore (one billion rupees)** or more as per the last audited balance sheet, or any size the RBI prescribes."],
-            ["Coverage in the beginning", "NBFCs **authorised to accept deposits**; the scheme was to be extended gradually to other identified NBFCs."],
+            [
+              "Covered NBFCs",
+              "NBFCs (as defined in Section 45-I(f) and registered under Section 45-IA of the RBI Act) that either accept deposits, or have a customer interface with assets of **₹100 crore (one billion rupees)** or more as per the last audited balance sheet, or any size the RBI prescribes."
+            ],
+            [
+              "Coverage in the beginning",
+              "NBFCs **authorised to accept deposits**; the scheme was to be extended gradually to other identified NBFCs."
+            ],
             ["Appointed by", "The **Reserve Bank of India**."]
           ]
         },
@@ -175,7 +183,11 @@
           "rows": [
             ["Version in force (per source)", "2006, amended up to 1 July 2017 (first scheme 1995)", "2018 (from 23 February 2018)"],
             ["Legal basis", "Section 35A, Banking Regulation Act, 1949", "Section 45L, RBI Act, 1934"],
-            ["Who is covered", "Scheduled commercial banks, RRBs, scheduled primary co-operative banks", "NBFCs accepting deposits, or with customer interface and assets of ₹100 crore or more"],
+            [
+              "Who is covered",
+              "Scheduled commercial banks, RRBs, scheduled primary co-operative banks",
+              "NBFCs accepting deposits, or with customer interface and assets of ₹100 crore or more"
+            ],
             ["Offices", "About 20, mostly in state capitals", "Four: Chennai, Kolkata, New Delhi, Mumbai"],
             ["Appointed by", "RBI", "RBI"],
             ["Waiting time before approaching", "One month for the bank’s reply", "One month for the NBFC’s reply"]
@@ -233,7 +245,10 @@
           "type": "keyvalue",
           "title": "Compensation limits (NBFC scheme)",
           "rows": [
-            ["For loss suffered", "Limited to the amount arising **directly** from the NBFC’s act or omission, or **₹10 lakh (one million)**, whichever is **lower**."],
+            [
+              "For loss suffered",
+              "Limited to the amount arising **directly** from the NBFC’s act or omission, or **₹10 lakh (one million)**, whichever is **lower**."
+            ],
             ["For mental agony and harassment", "Up to **₹1 lakh (0.1 million)** extra."]
           ]
         },
@@ -315,10 +330,16 @@
           "headers": ["Point", "What it means for an NBFC"],
           "rows": [
             ["Is it a bank?", "No. It finances but does not function as a bank."],
-            ["Deposits", "May take deposits in forms like fixed deposits; **cannot** accept demand deposits such as savings accounts."],
+            [
+              "Deposits",
+              "May take deposits in forms like fixed deposits; **cannot** accept demand deposits such as savings accounts."
+            ],
             ["Savings accounts", "Not allowed to open savings bank accounts."],
             ["Clearing house", "Not a member of the clearing houses."],
-            ["Government securities", "Can acquire securities issued by the government or local authorities (it is part of the business)."]
+            [
+              "Government securities",
+              "Can acquire securities issued by the government or local authorities (it is part of the business)."
+            ]
           ]
         },
         {
@@ -367,9 +388,18 @@
           "title": "Main features (as per the 2021 scheme)",
           "rows": [
             ["Ground of complaint", "**Deficiency in service** in general, instead of a fixed list of grounds."],
-            ["Filing", "Complaints can be filed online, by email or in writing, and are handled through the **Centralised Receipt and Processing Centre (CRPC)** at **Chandigarh**."],
-            ["Reply time", "The regulated entity (bank, NBFC or payment participant) has **30 days** to reply before the customer can escalate."],
-            ["Compensation", "Up to **₹20 lakh** for direct loss, plus up to **₹1 lakh** for loss of time, expenses, harassment and mental agony."],
+            [
+              "Filing",
+              "Complaints can be filed online, by email or in writing, and are handled through the **Centralised Receipt and Processing Centre (CRPC)** at **Chandigarh**."
+            ],
+            [
+              "Reply time",
+              "The regulated entity (bank, NBFC or payment participant) has **30 days** to reply before the customer can escalate."
+            ],
+            [
+              "Compensation",
+              "Up to **₹20 lakh** for direct loss, plus up to **₹1 lakh** for loss of time, expenses, harassment and mental agony."
+            ],
             ["Appeal", "Against the Ombudsman’s decision, to the Appellate Authority within **30 days**."]
           ]
         },
@@ -377,7 +407,97 @@
           "type": "callout",
           "kind": "fact",
           "title": "Keep the timeline straight",
-          "text": "The older scheme details above (1995, 2006, 2018) are still asked in exams, but the **integrated scheme of 2021** now covers banks, NBFCs and payment system participants together. Check the latest RBI circulars for any changes after 2021."
+          "text": "The older scheme details above (1995, 2006, 2018) are still asked in exams, but the **integrated scheme of 2021** covered banks, NBFCs and payment system participants together. It was replaced by the **2026 scheme** from **1 July 2026**."
+        }
+      ]
+    },
+    {
+      "id": "scheme-2026",
+      "title": "Integrated Ombudsman Scheme, 2026",
+      "icon": "🆕",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Reserve Bank – Integrated Ombudsman Scheme, 2026** came into force on **1 July 2026**. It replaced the 2021 scheme."
+        },
+        {
+          "type": "table",
+          "title": "2021 scheme and 2026 scheme",
+          "headers": ["Point", "2021", "2026"],
+          "rows": [
+            ["Compensation for financial loss", "Up to ₹20 lakh", "Up to **₹30 lakh**"],
+            ["For lost time, expense and harassment", "Up to ₹1 lakh", "Up to **₹3 lakh**"],
+            ["Limit on the disputed amount", "None", "None"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Who and where",
+          "rows": [
+            ["Run by", "Consumer Education and Protection Department (**CEPD**) of the RBI"],
+            ["Online complaint", "cms.rbi.org.in"],
+            ["Post and email", "Centralised Receipt and Processing Centre (CRPC)"],
+            ["Helpline", "**14448** (toll-free)"],
+            ["Cost", "Free"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Who is covered?",
+          "items": [
+            "Commercial banks, RRBs and larger co-operative banks (deposits of ₹50 crore or more)",
+            "NBFCs that take deposits, or deal with customers and have assets of ₹100 crore or more",
+            "Payment system participants",
+            "Credit Information Companies",
+            "**Not** covered: Housing Finance Companies"
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Thirty plus three",
+          "phrase": "₹30 lakh for loss, ₹3 lakh for pain."
+        }
+      ]
+    },
+    {
+      "id": "internal-ombudsman-report",
+      "title": "Internal Ombudsman and the 2024-25 report",
+      "icon": "📊",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Internal Ombudsman Directions, 2026 (from 30 June 2026)",
+          "rows": [
+            ["Idea", "A senior outsider checks complaints that the bank has rejected, **before** they reach the RBI"],
+            ["Applies to", "Banks, NBFCs, non-bank PPI issuers and credit information companies that meet the RBI’s size rules"],
+            ["Internal Ombudsman", "General Manager rank; at least 7 years’ experience"],
+            ["Deputy", "Deputy General Manager rank; at least 5 years’ experience"],
+            ["Term", "3 to 5 years; age up to 70"],
+            ["Reply to customer", "Final reply within **30 days**"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "RBI Ombudsman report 2024-25",
+          "rows": [
+            ["Complaints at Ombudsman offices", "2.96 lakh; up 0.82%"],
+            ["Disposal rate", "93.07%"],
+            ["Filed online", "91.22%"],
+            ["Biggest subject", "**Loans and advances**: 29.25%; credit cards came second"],
+            ["By bank group", "**Private banks** 37.53%; public sector banks 34.80%"],
+            ["Most complaints per lakh accounts", "Chandigarh, then Delhi"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Internal or RBI Ombudsman?",
+          "text": "A customer cannot write to the **Internal** Ombudsman. The bank sends rejected complaints there by itself."
+        },
+        {
+          "type": "mnemonic",
+          "title": "IO 7, Deputy 5",
+          "phrase": "Years of experience needed: seven for the Internal Ombudsman, five for the deputy."
         }
       ]
     }
@@ -396,7 +516,9 @@
     "NBFCs cannot accept demand deposits, open savings accounts or join clearing houses.",
     "An **IFC-NBFC** must keep at least **75%** of assets in infrastructure loans.",
     "**Integrated Ombudsman Scheme** of **12 November 2021** merged the Banking (2006), NBFC (2018) and Digital Transactions (2019) schemes.",
-    "Under the 2021 scheme: ground is deficiency in service; compensation up to **₹20 lakh** plus **₹1 lakh**; CRPC at **Chandigarh**."
+    "Under the 2021 scheme: ground is deficiency in service; compensation up to **₹20 lakh** plus **₹1 lakh**; CRPC at **Chandigarh**.",
+    "2026 scheme (from 1 July 2026): up to ₹30 lakh for loss and ₹3 lakh for harassment.",
+    "RBI helpline for complaints: 14448."
   ],
   "mindmap": {
     "center": "Banking & NBFC Ombudsman",
@@ -411,7 +533,13 @@
       },
       {
         "label": "Complaint grounds (banks)",
-        "children": ["Charges without notice", "ATM, debit, credit card rules", "NRI remittances", "Pension and tax payments", "Loan delay or refusal"]
+        "children": [
+          "Charges without notice",
+          "ATM, debit, credit card rules",
+          "NRI remittances",
+          "Pension and tax payments",
+          "Loan delay or refusal"
+        ]
       },
       {
         "label": "Complaint route",
@@ -431,7 +559,7 @@
       },
       {
         "label": "Integrated Scheme 2021",
-        "children": ["Three schemes merged", "Deficiency in service", "₹20 lakh plus ₹1 lakh", "CRPC at Chandigarh"]
+        "children": ["Three schemes merged", "Deficiency in service", "2026: ₹30 lakh plus ₹3 lakh", "CRPC at Chandigarh"]
       }
     ]
   }

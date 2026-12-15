@@ -74,10 +74,10 @@
   },
   {
     "id": "monetary-policy-10",
-    "q": "Which pair of rates forms the corridor for the daily movement of the weighted average call money rate?",
+    "q": "Before the Standing Deposit Facility came in April 2022, which pair of rates formed the corridor for the call money rate?",
     "options": ["Repo rate and Bank Rate", "CRR and SLR", "Bank Rate and reverse repo rate only", "MSF rate and reverse repo rate"],
     "answer": 3,
-    "explain": "The MSF rate (upper bound) and the reverse repo rate (lower bound) set the corridor for the call money rate.",
+    "explain": "MSF was the ceiling and the fixed reverse repo rate was the floor. Since April 2022 the SDF rate is the floor.",
     "section": "policy-rates"
   },
   {
@@ -465,5 +465,53 @@
     "answer": 2,
     "explain": "After six consecutive hikes, the MPC paused in April 2023 and kept the repo rate at 6.5 per cent. This is a dated figure.",
     "section": "snapshot-and-traps"
+  },
+  {
+    "id": "monetary-policy-59",
+    "q": "What was the policy repo rate after the December 2026 MPC meeting?",
+    "options": ["6.50%", "5.25%", "6.00%", "5.75%"],
+    "answer": 2,
+    "explain": "It was raised by 50 basis points from 5.50%.",
+    "section": "rates-now"
+  },
+  {
+    "id": "monetary-policy-60",
+    "q": "Which facility is now the floor of the LAF corridor?",
+    "options": ["Open Market Operations", "Standing Deposit Facility", "Marginal Standing Facility", "Bank Rate"],
+    "answer": 1,
+    "explain": "It replaced the fixed rate reverse repo as the floor in April 2022.",
+    "section": "rates-now"
+  },
+  {
+    "id": "monetary-policy-61",
+    "q": "How does the SDF differ from the reverse repo?",
+    "options": ["It runs once a year", "Only NBFCs can use it", "It lends money to banks", "The RBI gives no collateral to banks"],
+    "answer": 3,
+    "explain": "That lets the RBI absorb money even when it is short of securities.",
+    "section": "rates-now"
+  },
+  {
+    "id": "monetary-policy-62",
+    "q": "Under an LTRO, banks borrow from the RBI for:",
+    "options": ["1 to 3 years", "10 years", "1 day", "14 days"],
+    "answer": 0,
+    "explain": "It gives banks durable funds at about the repo rate.",
+    "section": "ltro-mpc-extra"
+  },
+  {
+    "id": "monetary-policy-63",
+    "q": "The 4% inflation target has been retained for which period?",
+    "options": ["April 2026 to March 2031", "January 2026 to December 2028", "April 2026 to March 2036", "April 2024 to March 2027"],
+    "answer": 0,
+    "explain": "The target is reviewed once in five years.",
+    "section": "ltro-mpc-extra"
+  },
+  {
+    "id": "monetary-policy-64",
+    "q": "Which section of the RBI Act deals with setting the inflation target?",
+    "options": ["Section 45ZB", "Section 42", "Section 22", "Section 45ZA"],
+    "answer": 3,
+    "explain": "45ZB is about the MPC itself.",
+    "section": "ltro-mpc-extra"
   }
 ]

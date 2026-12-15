@@ -1,0 +1,465 @@
+{
+  "id": "gsec-auctions",
+  "sections": [
+    {
+      "id": "gsec-basics",
+      "title": "Government securities: the family",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **Government Security (G-Sec)** is a tradable debt paper issued by the Central or a State Government. It carries almost no default risk, so it is called **gilt-edged**. The RBI manages the issue and its **Public Debt Office** keeps the register."
+        },
+        {
+          "type": "table",
+          "title": "Types by maturity",
+          "headers": [
+            "Security",
+            "Issued by",
+            "Maturity",
+            "How it pays"
+          ],
+          "rows": [
+            [
+              "Treasury Bill",
+              "Central Government only",
+              "91, 182 or 364 days",
+              "Sold at a discount, repaid at face value"
+            ],
+            [
+              "Cash Management Bill (2010)",
+              "Central Government",
+              "Less than 91 days",
+              "Same as a T-bill"
+            ],
+            [
+              "Dated security",
+              "Central Government",
+              "Long term; papers of up to 50 years have been issued",
+              "Coupon, usually half-yearly"
+            ],
+            [
+              "State Development Loan (SDL)",
+              "State Governments",
+              "Long term",
+              "Coupon, usually half-yearly"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "States cannot issue T-bills",
+          "text": "Treasury bills come only from the **Central Government**. States issue only SDLs (also called State Government Securities)."
+        },
+        {
+          "type": "mnemonic",
+          "title": "T-bill trio",
+          "phrase": "91, 182, 364: each is about double the one before."
+        }
+      ]
+    },
+    {
+      "id": "gsec-kinds",
+      "title": "Special kinds of government bonds",
+      "icon": "🧩",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Know them by one feature",
+          "rows": [
+            [
+              "Fixed rate bond",
+              "Coupon stays the same; the most common kind"
+            ],
+            [
+              "Floating rate bond",
+              "Coupon is reset, for example on T-bill yield plus a spread"
+            ],
+            [
+              "Zero coupon bond",
+              "No interest; sold at a discount"
+            ],
+            [
+              "Capital indexed bond",
+              "Only the **principal** is linked to inflation"
+            ],
+            [
+              "Inflation indexed bond",
+              "Both principal and interest are protected from inflation"
+            ],
+            [
+              "Call and put option",
+              "Call: the **issuer** can buy back early. Put: the **investor** can sell back early."
+            ],
+            [
+              "Special securities",
+              "Issued to oil companies, fertiliser companies or FCI in place of cash subsidy"
+            ],
+            [
+              "STRIPS",
+              "Separate Trading of Registered Interest and Principal of Securities: one bond split into many zero-coupon papers"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "UDAY bonds",
+          "text": "Under the **Ujwal DISCOM Assurance Yojana** (Ministry of Power, November 2015), States issued special SDLs to take over the debt of power distribution companies."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Call = Company, Put = Public",
+          "phrase": "The issuer calls the bond back; the investor puts it back."
+        }
+      ]
+    },
+    {
+      "id": "auctions",
+      "title": "How an auction works",
+      "icon": "🔨",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "G-Secs are auctioned on **e-Kuber**, the RBI’s core banking system. Those with a funds account **and** an SGL account at the RBI (banks, primary dealers, insurers, provident funds) bid directly. Others bid through them and hold a **gilt account**."
+        },
+        {
+          "type": "table",
+          "title": "By what is quoted",
+          "headers": [
+            "Auction",
+            "Used for",
+            "Bids sorted",
+            "Who succeeds"
+          ],
+          "rows": [
+            [
+              "Yield-based",
+              "**New** security",
+              "Ascending yield",
+              "Bids at or **below** the cut-off yield; the cut-off becomes the coupon"
+            ],
+            [
+              "Price-based",
+              "**Re-issue** of an existing security",
+              "Descending price",
+              "Bids at or **above** the cut-off price"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "By what winners pay",
+          "headers": [
+            "Auction",
+            "Winner pays"
+          ],
+          "rows": [
+            [
+              "Uniform price",
+              "Everyone pays the same cut-off price"
+            ],
+            [
+              "Multiple price",
+              "Each pays the price they bid"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Switch auction",
+          "text": "The government swaps a bond that matures soon for a longer one. It spreads out repayment without fresh borrowing."
+        },
+        {
+          "type": "mnemonic",
+          "title": "New Yields, Old Prices",
+          "phrase": "New paper: yield-based. Old paper re-issued: price-based."
+        }
+      ]
+    },
+    {
+      "id": "bidding",
+      "title": "Competitive and non-competitive bidding",
+      "icon": "🙋",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Two ways to bid",
+          "headers": [
+            "Point",
+            "Competitive",
+            "Non-competitive (NCB)"
+          ],
+          "rows": [
+            [
+              "Who",
+              "Banks, primary dealers, mutual funds, insurers",
+              "Individuals, trusts, RRBs, co-operative banks, provident funds"
+            ],
+            [
+              "Quote",
+              "Exact price or yield",
+              "No price quoted"
+            ],
+            [
+              "Number of bids",
+              "Many allowed",
+              "Only one"
+            ],
+            [
+              "Allotted at",
+              "Own or cut-off price",
+              "**Weighted average** price or yield of the auction"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Numbers to remember",
+          "rows": [
+            [
+              "Minimum bid",
+              "₹10,000 and multiples"
+            ],
+            [
+              "Reserved for NCB in dated G-Secs",
+              "**5%** of the notified amount"
+            ],
+            [
+              "Reserved for NCB in SDLs",
+              "**10%** (since 2009); one investor up to 1%"
+            ],
+            [
+              "Retail limit in a G-Sec auction",
+              "₹2 crore"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Retail route today",
+          "text": "The **RBI Retail Direct** scheme lets individuals open a gilt account with the RBI online and place non-competitive bids."
+        },
+        {
+          "type": "mnemonic",
+          "title": "5 for Centre, 10 for State",
+          "phrase": "Non-competitive share: 5% in central G-Secs, 10% in SDLs."
+        }
+      ]
+    },
+    {
+      "id": "settlement",
+      "title": "Settlement: DvP, CCIL and the shut period",
+      "icon": "🔐",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Delivery versus Payment (DvP)** means securities move only if the money moves, so neither side is left waiting."
+        },
+        {
+          "type": "table",
+          "title": "Three DvP models",
+          "headers": [
+            "Model",
+            "Securities",
+            "Funds"
+          ],
+          "rows": [
+            [
+              "DvP-I",
+              "Gross",
+              "Gross"
+            ],
+            [
+              "DvP-II",
+              "Gross",
+              "Net"
+            ],
+            [
+              "DvP-III",
+              "Net",
+              "Net"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Settlement facts",
+          "rows": [
+            [
+              "Used in India",
+              "**DvP-III** for secondary trades in G-Secs"
+            ],
+            [
+              "Central counterparty",
+              "**CCIL** becomes buyer to every seller and seller to every buyer, and keeps a guarantee fund"
+            ],
+            [
+              "Outright trades",
+              "T+1"
+            ],
+            [
+              "Repo trades",
+              "T+0 or T+1"
+            ],
+            [
+              "Primary auction",
+              "T+1"
+            ],
+            [
+              "SGL account",
+              "Subsidiary General Ledger: an institution’s own G-Sec account with the RBI"
+            ],
+            [
+              "CSGL or gilt account",
+              "Held with a bank or dealer on behalf of a client"
+            ],
+            [
+              "Shut period",
+              "Days before coupon or maturity when trading stops, to fix who gets paid"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "A G-Sec trade on NDS-OM",
+          "items": [
+            [
+              "Order",
+              "Anonymous bid or offer"
+            ],
+            [
+              "Match",
+              "NDS-OM pairs orders"
+            ],
+            [
+              "CCIL",
+              "Steps in as counterparty"
+            ],
+            [
+              "DvP-III",
+              "Net securities and funds"
+            ],
+            [
+              "T+1",
+              "Trade is complete"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "DvP numbers",
+          "phrase": "I: nothing is netted. II: funds netted. III: both netted."
+        }
+      ]
+    },
+    {
+      "id": "who-must-hold",
+      "title": "Who must hold G-Secs?",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Compulsory or regular holders",
+          "items": [
+            "**Commercial and urban co-operative banks:** hold them for the SLR under the Banking Regulation Act.",
+            "**Regional Rural Banks:** hold their SLR in G-Secs (since 2002, as per the study notes).",
+            "**State and district co-operative banks:** also keep SLR in cash, gold or G-Secs.",
+            "**Provident and pension funds:** must put about 45% to 50% into G-Secs and gilt funds, as per the study notes."
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Markets and platforms",
+          "rows": [
+            [
+              "NDS-OM",
+              "Anonymous electronic order matching for secondary trading; started August 2005"
+            ],
+            [
+              "Primary dealers",
+              "Underwrite auctions and make a market"
+            ],
+            [
+              "Stock exchanges",
+              "Retail investors can also trade G-Secs there"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Price and yield move opposite ways",
+          "text": "When market interest rates rise, the price of an existing bond **falls** and its yield **rises**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "T-bills: 91, 182 and 364 days; issued only by the Centre; sold at a discount.",
+    "CMBs: under 91 days; introduced in 2010.",
+    "SDLs are long-term bonds of State Governments.",
+    "Yield-based auction: new security. Price-based auction: re-issue.",
+    "Uniform price: all pay the cut-off. Multiple price: each pays their own bid.",
+    "Non-competitive share: 5% in G-Secs, 10% in SDLs.",
+    "Non-competitive bidders get the weighted average price or yield.",
+    "Minimum bid ₹10,000; retail limit ₹2 crore in a G-Sec auction.",
+    "India uses DvP-III: securities and funds both settle on a net basis.",
+    "CCIL is the central counterparty for G-Sec trades.",
+    "Outright G-Sec trades settle on T+1.",
+    "Capital indexed: principal only. Inflation indexed: principal and interest.",
+    "Switch auction: short bond swapped for a longer one."
+  ],
+  "mindmap": {
+    "center": "G-Sec auctions",
+    "branches": [
+      {
+        "label": "Types",
+        "children": [
+          "T-bills",
+          "CMBs",
+          "Dated bonds",
+          "SDLs"
+        ]
+      },
+      {
+        "label": "Special bonds",
+        "children": [
+          "Floating rate",
+          "Inflation indexed",
+          "STRIPS",
+          "UDAY bonds"
+        ]
+      },
+      {
+        "label": "Auctions",
+        "children": [
+          "Yield-based: new",
+          "Price-based: re-issue",
+          "Uniform or multiple"
+        ]
+      },
+      {
+        "label": "Bidding",
+        "children": [
+          "Competitive",
+          "Non-competitive 5%",
+          "SDL share 10%"
+        ]
+      },
+      {
+        "label": "Settlement",
+        "children": [
+          "DvP-III",
+          "CCIL",
+          "T+1",
+          "Shut period"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,570 @@
+{
+  "id": "insurance-principles",
+  "sections": [
+    {
+      "id": "history",
+      "title": "History of insurance in India",
+      "icon": "🕰️",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "From Calcutta 1818 to IRDAI",
+          "items": [
+            [
+              "1818",
+              "Oriental Life Insurance Company, Calcutta: the **first life insurer**"
+            ],
+            [
+              "1829",
+              "Madras Equitable starts life business"
+            ],
+            [
+              "1850",
+              "Triton Insurance, Calcutta: the **first general insurer**"
+            ],
+            [
+              "1870",
+              "British Insurance Act"
+            ],
+            [
+              "1907",
+              "Indian Mercantile Insurance: first to do **all classes** of general insurance"
+            ],
+            [
+              "1912",
+              "Indian Life Assurance Companies Act: first law to regulate life insurance"
+            ],
+            [
+              "1928",
+              "Indian Insurance Companies Act: lets the government collect statistics"
+            ],
+            [
+              "1938",
+              "Insurance Act: one full law to protect policyholders"
+            ],
+            [
+              "1956",
+              "Life insurance nationalised; LIC formed on 1 September with ₹5 crore"
+            ],
+            [
+              "1972",
+              "General Insurance Business (Nationalisation) Act; GIC formed"
+            ],
+            [
+              "1993-94",
+              "R. N. Malhotra Committee suggests private entry"
+            ],
+            [
+              "1999-2000",
+              "IRDA Act; IRDA begins work in April 2000"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "18-50-07",
+          "phrase": "Life 1818, General 1850, All classes 1907."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Life or general?",
+          "text": "First life insurer: **Oriental Life (1818)**. First general insurer: **Triton (1850)**. Both were in Calcutta."
+        }
+      ]
+    },
+    {
+      "id": "seven-principles",
+      "title": "The seven principles of insurance",
+      "icon": "⚖️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Principles made simple",
+          "headers": [
+            "Principle",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Utmost good faith (Uberrimae Fidei)",
+              "Both sides must tell all material facts",
+              "Tell the insurer that you smoke"
+            ],
+            [
+              "Insurable interest",
+              "You must lose money if the insured thing is lost",
+              "You can insure your car, not your neighbour’s"
+            ],
+            [
+              "Indemnity",
+              "Paid only for the real loss; no profit",
+              "Damage ₹2 lakh: you get up to ₹2 lakh, not ₹5 lakh"
+            ],
+            [
+              "Subrogation",
+              "After paying, the insurer takes over your right to recover from others",
+              "Insurer sues the driver who hit your car"
+            ],
+            [
+              "Contribution",
+              "Two insurers on one risk share the loss",
+              "Loss split in the ratio of sums insured"
+            ],
+            [
+              "Proximate cause (Causa Proxima)",
+              "Pay only if the nearest effective cause is insured",
+              "Fire covered, but not a war that caused the fire"
+            ],
+            [
+              "Loss minimisation",
+              "Act to reduce the damage",
+              "Call the fire brigade at once"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Life insurance is not indemnity",
+          "text": "A life has no market price, so indemnity, subrogation and contribution **do not apply** to life insurance."
+        },
+        {
+          "type": "bullets",
+          "title": "When must insurable interest exist?",
+          "items": [
+            "**Life insurance:** when the policy is taken.",
+            "**Fire insurance:** both when taken and at the time of loss.",
+            "**Marine insurance:** at the time of loss."
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "GIIS CPL",
+          "phrase": "Good faith, Interest, Indemnity, Subrogation, Contribution, Proximate cause, Loss minimisation."
+        }
+      ]
+    },
+    {
+      "id": "life-plans",
+      "title": "Types of life insurance plans",
+      "icon": "👨‍👩‍👧",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Plans compared",
+          "headers": [
+            "Plan",
+            "If you die in the term",
+            "If you survive"
+          ],
+          "rows": [
+            [
+              "Term plan",
+              "Nominee gets the sum assured",
+              "Nothing (except return-of-premium plans)"
+            ],
+            [
+              "Endowment",
+              "Sum assured plus bonus",
+              "Sum assured plus bonus"
+            ],
+            [
+              "Money back",
+              "Full sum assured",
+              "Part payments at intervals, balance at the end"
+            ],
+            [
+              "Whole life",
+              "Sum assured",
+              "Cover runs up to a very high age, often 99 or 100"
+            ],
+            [
+              "ULIP",
+              "Sum assured or fund value, by type",
+              "Fund value"
+            ],
+            [
+              "Annuity or pension",
+              "Depends on option",
+              "Regular income for life"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "ULIP facts",
+          "rows": [
+            [
+              "Full form",
+              "Unit Linked Insurance Plan: insurance plus market investment"
+            ],
+            [
+              "Lock-in",
+              "**5 years**"
+            ],
+            [
+              "Fund management charge",
+              "At most **1.35%** a year"
+            ],
+            [
+              "Type I",
+              "Pays the **higher** of sum assured and fund value"
+            ],
+            [
+              "Type II",
+              "Pays sum assured **plus** fund value"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Term plan shapes",
+          "rows": [
+            [
+              "Level term",
+              "Cover stays the same"
+            ],
+            [
+              "Decreasing term",
+              "Cover falls with time; suits a home loan"
+            ],
+            [
+              "Increasing term",
+              "Cover goes up with time"
+            ],
+            [
+              "TROP",
+              "Term plan with Return of Premium"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Cheapest cover",
+          "text": "A **term plan** gives the highest cover for the lowest premium because it has no savings part."
+        }
+      ]
+    },
+    {
+      "id": "terms-policy",
+      "title": "Insurance terms: the policy",
+      "icon": "📄",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Policy words",
+          "rows": [
+            [
+              "Premium",
+              "Price paid for cover"
+            ],
+            [
+              "Sum assured",
+              "Fixed amount promised in life insurance; “sum insured” in general insurance"
+            ],
+            [
+              "Grace period",
+              "Extra days to pay after the due date"
+            ],
+            [
+              "Lapse and reinstatement",
+              "Cover ends for non-payment; it can be revived by paying dues"
+            ],
+            [
+              "Surrender value",
+              "Amount paid if you end the policy early"
+            ],
+            [
+              "Free-look period",
+              "Time to return a new policy: **30 days**"
+            ],
+            [
+              "Rider",
+              "Add-on cover"
+            ],
+            [
+              "Assignment",
+              "Transfer of policy rights to another person or bank"
+            ],
+            [
+              "Vesting age",
+              "Age when the pension starts"
+            ],
+            [
+              "Deductible and co-payment",
+              "The part of a claim you bear yourself"
+            ],
+            [
+              "Persistency ratio",
+              "Share of policies that are kept going"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "People and risks",
+          "rows": [
+            [
+              "Actuary",
+              "Expert who works out risk and premium"
+            ],
+            [
+              "Underwriting",
+              "Deciding whether and at what price to accept a risk"
+            ],
+            [
+              "Peril and hazard",
+              "Peril causes the loss (fire); hazard raises the chance (stored petrol)"
+            ],
+            [
+              "Moral hazard",
+              "Careless or dishonest behaviour because one is insured"
+            ],
+            [
+              "Keyman insurance",
+              "Policy a firm takes on a vital employee’s life"
+            ],
+            [
+              "TPA",
+              "Third Party Administrator: handles health claims"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Peril hits, Hazard helps",
+          "phrase": "The peril does the damage; the hazard helps it happen."
+        }
+      ]
+    },
+    {
+      "id": "terms-business",
+      "title": "Insurance terms: the business",
+      "icon": "🏢",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Reinsurance and sharing",
+          "rows": [
+            [
+              "Reinsurance",
+              "Insurance for insurers; **GIC Re** is the national reinsurer"
+            ],
+            [
+              "Facultative",
+              "Reinsurer may accept or refuse **each** risk"
+            ],
+            [
+              "Treaty",
+              "Reinsurer must take **all** risks within the agreement"
+            ],
+            [
+              "Retention limit",
+              "Largest risk an insurer keeps for itself"
+            ],
+            [
+              "Co-insurance",
+              "Several insurers share one policy"
+            ],
+            [
+              "Retrocession",
+              "A reinsurer passes on part of its risk"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Numbers insurers report",
+          "rows": [
+            [
+              "Penetration",
+              "Premium as a share of **GDP**"
+            ],
+            [
+              "Density",
+              "Premium **per person**"
+            ],
+            [
+              "GWP",
+              "Gross Written Premium: total premium before reinsurance"
+            ],
+            [
+              "APE",
+              "Annualised Premium Equivalent: regular premium plus 10% of single premium"
+            ],
+            [
+              "IBNR",
+              "Incurred But Not Reported: losses that happened but are not yet claimed"
+            ],
+            [
+              "Solvency ratio",
+              "Safety margin; at least **1.5 (150%)** in India"
+            ],
+            [
+              "Combined ratio",
+              "Claims plus expenses as a share of premium; below 100% means underwriting profit"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Penetration or density?",
+          "text": "Pen**e**tration = share of the **e**conomy (GDP). Density = per head, like population density."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Facultative = free to choose",
+          "phrase": "The reinsurer has the faculty (choice) to say no."
+        }
+      ]
+    },
+    {
+      "id": "law-2025",
+      "title": "IRDAI and the new insurance law",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "IRDAI",
+              "Set up under the IRDA Act, **1999**; started April 2000; Hyderabad"
+            ],
+            [
+              "Duties",
+              "Section 14 of the IRDA Act: register insurers, protect policyholders, set rules for agents, check solvency"
+            ],
+            [
+              "Rule-making power",
+              "Section 114A of the Insurance Act, 1938"
+            ],
+            [
+              "Crop insurer",
+              "Agriculture Insurance Company of India (2002): GIC 35%, NABARD 30%, four public general insurers 8.75% each"
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "FDI limit in insurers",
+          "items": [
+            [
+              "2000",
+              "26%"
+            ],
+            [
+              "2015",
+              "49%"
+            ],
+            [
+              "2021",
+              "74%"
+            ],
+            [
+              "2026",
+              "**100%**, automatic route"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Sabka Bima Sabki Raksha Act, 2025",
+          "text": "Parliament passed it in December 2025. It amends the Insurance Act 1938, the LIC Act 1956 and the IRDA Act 1999, and allows 100% foreign ownership. Most parts came into force on 5 February 2026."
+        },
+        {
+          "type": "bullets",
+          "title": "Complaints about insurers",
+          "items": [
+            "First go to the insurer’s grievance officer.",
+            "Then use **Bima Bharosa**, IRDAI’s portal that replaced the older IGMS.",
+            "Then the **Insurance Ombudsman**."
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "26-49-74-100",
+          "phrase": "Foreign share in insurers climbed four steps in 26 years."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "First life insurer: Oriental Life, 1818. First general insurer: Triton, 1850.",
+    "1912: first law on life insurance. 1938: Insurance Act.",
+    "LIC: 1 September 1956. GIC: 1972. Malhotra Committee: 1993.",
+    "Seven principles: good faith, insurable interest, indemnity, subrogation, contribution, proximate cause, loss minimisation.",
+    "Indemnity, subrogation and contribution do not apply to life insurance.",
+    "Term plan: pure risk cover, lowest premium.",
+    "ULIP: 5-year lock-in; fund charge at most 1.35% a year.",
+    "Facultative: reinsurer can refuse each risk. Treaty: must accept all.",
+    "Penetration = premium to GDP. Density = premium per person.",
+    "Solvency ratio: at least 150%.",
+    "Free-look period: 30 days.",
+    "FDI in insurers: 26, 49, 74 and now 100%.",
+    "AICIL: GIC 35%, NABARD 30%."
+  ],
+  "mindmap": {
+    "center": "Insurance principles",
+    "branches": [
+      {
+        "label": "History",
+        "children": [
+          "Oriental Life 1818",
+          "Triton 1850",
+          "LIC 1956",
+          "IRDAI 2000"
+        ]
+      },
+      {
+        "label": "Principles",
+        "children": [
+          "Good faith",
+          "Insurable interest",
+          "Indemnity",
+          "Subrogation"
+        ]
+      },
+      {
+        "label": "Life plans",
+        "children": [
+          "Term",
+          "Endowment",
+          "Money back",
+          "ULIP"
+        ]
+      },
+      {
+        "label": "Policy terms",
+        "children": [
+          "Grace period",
+          "Surrender value",
+          "Keyman",
+          "Free look"
+        ]
+      },
+      {
+        "label": "Business terms",
+        "children": [
+          "Reinsurance",
+          "Penetration",
+          "Density",
+          "Solvency"
+        ]
+      },
+      {
+        "label": "Law",
+        "children": [
+          "IRDA Act 1999",
+          "100% FDI",
+          "Bima Bharosa"
+        ]
+      }
+    ]
+  }
+}

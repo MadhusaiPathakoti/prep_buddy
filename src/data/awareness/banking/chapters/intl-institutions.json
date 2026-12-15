@@ -13,12 +13,7 @@
         {
           "type": "bullets",
           "title": "What it does",
-          "items": [
-            "Gives qualifying governments **low-interest loans, zero-interest credits and grants** to support their economies",
-            "Money helps in areas such as **education, healthcare, public administration, infrastructure and private-sector development**",
-            "Shares knowledge through **policy advice, research and analysis, and technical assistance**",
-            "Offers advice and training to both the **public and private** sectors"
-          ]
+          "items": ["Gives qualifying governments **low-interest loans, zero-interest credits and grants** to support their economies", "Money helps in areas such as **education, healthcare, public administration, infrastructure and private-sector development**", "Shares knowledge through **policy advice, research and analysis, and technical assistance**", "Offers advice and training to both the **public and private** sectors"]
         },
         {
           "type": "keyvalue",
@@ -95,7 +90,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "The **IMF** is an organisation of **189 countries** (as per the source) working to foster global monetary cooperation, secure financial stability, ease international trade, promote high employment and sustainable growth, and reduce poverty. It is governed by and accountable to its member countries. Its **headquarters** is in **Washington, D.C.**"
+          "text": "The **IMF** is an organisation of **191 countries** working to foster global monetary cooperation, secure financial stability, ease international trade, promote high employment and sustainable growth, and reduce poverty. It is governed by and accountable to its member countries. Its **headquarters** is in **Washington, D.C.**"
         },
         {
           "type": "timeline",
@@ -157,13 +152,7 @@
         {
           "type": "bullets",
           "title": "The SDR basket (five currencies)",
-          "items": [
-            "US dollar",
-            "Euro",
-            "Chinese Renminbi (added in **2016**)",
-            "Japanese yen",
-            "Pound sterling"
-          ]
+          "items": ["US dollar", "Euro", "Chinese Renminbi (added in **2016**)", "Japanese yen", "Pound sterling"]
         },
         {
           "type": "mnemonic",
@@ -280,13 +269,7 @@
         {
           "type": "bullets",
           "title": "G-20 members (19 countries, besides the EU)",
-          "items": [
-            "Argentina, Australia, Brazil, Canada, China",
-            "France, Germany, India, Indonesia, Italy",
-            "Japan, Mexico, Russia, Saudi Arabia, South Africa",
-            "Republic of Korea, Turkey, United Kingdom, United States",
-            "European Union (the 20th member)"
-          ]
+          "items": ["Argentina, Australia, Brazil, Canada, China", "France, Germany, India, Indonesia, Italy", "Japan, Mexico, Russia, Saudi Arabia, South Africa", "Republic of Korea, Turkey, United Kingdom, United States", "European Union (the 20th member)"]
         },
         {
           "type": "bullets",
@@ -379,25 +362,112 @@
           "text": "Use the headquarters table as a flash card: **Washington** for the big three, **Asia** for ADB, NDB and AIIB, **Geneva** for WTO and G-15, and **Rome** for IFAD."
         }
       ]
+    },
+    {
+      "id": "imf-quotas",
+      "title": "IMF quotas, votes and SDR basket",
+      "icon": "🧾",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "How an IMF quota is worked out",
+          "headers": ["Factor", "Weight"],
+          "rows": [
+            ["GDP", "50%"],
+            ["Openness", "30%"],
+            ["Economic variability", "15%"],
+            ["International reserves", "5%"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Quota facts",
+          "rows": [
+            ["Payment", "25% in SDRs or major currencies; 75% in the member’s own currency"],
+            ["Reserve tranche", "The first 25%: a member can take it without conditions"],
+            ["Change of quotas", "Needs **85%** of votes"],
+            ["Voting share", "USA about 16.5% (so it can **block** big decisions); China about 6%; India about 2.6%"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "SDR basket weights (from August 2022)",
+          "headers": ["Currency", "Weight"],
+          "rows": [
+            ["US dollar", "43.38%"],
+            ["Euro", "29.31%"],
+            ["Chinese renminbi", "12.28%"],
+            ["Japanese yen", "7.59%"],
+            ["Pound sterling", "7.44%"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Who publishes what",
+          "rows": [
+            ["IMF", "World Economic Outlook, Global Financial Stability Report, Fiscal Monitor, External Sector Report"],
+            ["World Bank", "World Development Report, Global Economic Prospects"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "U-E-C-J-P",
+          "phrase": "Dollar, Euro, Chinese renminbi, Japanese yen, Pound: biggest to smallest."
+        }
+      ]
+    },
+    {
+      "id": "dev-banks-more",
+      "title": "NDB, AfDB, EBRD and IsDB",
+      "icon": "🏗️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "More development banks",
+          "headers": ["Bank", "Started", "Head office", "India"],
+          "rows": [
+            ["New Development Bank", "2015", "Shanghai", "Founder member"],
+            ["African Development Bank", "1964", "Abidjan (Ivory Coast)", "Member"],
+            ["European Bank for Reconstruction and Development", "1991", "London", "Member since 2018 (69th)"],
+            ["Islamic Development Bank", "1975", "Jeddah (Saudi Arabia)", "**Not** a member"],
+            ["CAF", "1970", "Caracas (Venezuela)", "Not a member"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "New Development Bank",
+          "rows": [
+            ["Capital", "Authorised capital of US$ 100 billion"],
+            ["Newer members", "Bangladesh, UAE, Egypt and Algeria, among others"],
+            ["President", "Dilma Rousseff"],
+            ["Votes", "The five founders have equal shares"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Asian Development Bank",
+          "rows": [
+            ["Biggest shareholders", "Japan and the USA: about 15.6% each"],
+            ["China", "About 6.4%"],
+            ["India", "About 6.3%"],
+            ["President", "By custom, from Japan"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "India and ICSID",
+          "text": "India is **not** a member of ICSID. It is a member of the other four World Bank Group bodies."
+        },
+        {
+          "type": "mnemonic",
+          "title": "ICSID and IsDB: no India",
+          "phrase": "Two names that start with I and leave India out."
+        }
+      ]
     }
   ],
-  "revision": [
-    "World Bank: headquartered in **Washington, D.C.**; 189 members (as per the source); fights poverty in middle- and low-income countries.",
-    "World Bank Group has **five** members: IBRD, IDA, IFC, ICSID and MIGA.",
-    "IBRD lends to middle-income countries; **IDA** gives interest-free loans to poor countries (soft loan window).",
-    "**IFC** supports the private sector, **ICSID** arbitrates investment disputes, **MIGA** promotes FDI through guarantees.",
-    "IMF and IBRD were created at **Bretton Woods** (1 to 22 July 1944, 44 nations); IMF HQ is **Washington, D.C.**",
-    "IMF voting follows **quotas**; its resources come mainly from members’ quotas; it has **17** departments.",
-    "**SDR** created in **1969** by the IMF; basket of five currencies; the Renminbi was added in **2016**.",
-    "IDA loans run **30 to 38 years** with a 5 to 10 year grace period; IDA serves the 76 poorest countries.",
-    "**ADB**: set up 19 December 1966; HQ Mandaluyong, Manila; 68 members (as per the source).",
-    "**NDB**: set up by BRICS (2014, Fortaleza); BRICS votes never below 55%; HQ **Shanghai**.",
-    "**AIIB**: began January 2016 with 57 founding members; HQ **Beijing**; India a member since 2016.",
-    "G-7 has seven countries; Russia was expelled in **2014**. FATF was founded in **1989** to fight money laundering.",
-    "G-20: 19 countries plus the EU; began in 1999; **India hosted** the 2023 summit. G-15 HQ is **Geneva**.",
-    "E-9 (nine countries) is linked to UNESCO’s **Education For All**.",
-    "European Investment Bank: Luxembourg (1958). WTO: Geneva. IFAD: Rome. World Economic Outlook: IMF."
-  ],
+  "revision": ["World Bank: headquartered in **Washington, D.C.**; 189 members (as per the source); fights poverty in middle- and low-income countries.", "World Bank Group has **five** members: IBRD, IDA, IFC, ICSID and MIGA.", "IBRD lends to middle-income countries; **IDA** gives interest-free loans to poor countries (soft loan window).", "**IFC** supports the private sector, **ICSID** arbitrates investment disputes, **MIGA** promotes FDI through guarantees.", "IMF and IBRD were created at **Bretton Woods** (1 to 22 July 1944, 44 nations); IMF HQ is **Washington, D.C.**", "IMF voting follows **quotas**; its resources come mainly from members’ quotas; it has **17** departments.", "**SDR** created in **1969** by the IMF; basket of five currencies; the Renminbi was added in **2016**.", "IDA loans run **30 to 38 years** with a 5 to 10 year grace period; IDA serves the 76 poorest countries.", "**ADB**: set up 19 December 1966; HQ Mandaluyong, Manila; 68 members (as per the source).", "**NDB**: set up by BRICS (2014, Fortaleza); BRICS votes never below 55%; HQ **Shanghai**.", "**AIIB**: began January 2016 with 57 founding members; HQ **Beijing**; India a member since 2016.", "G-7 has seven countries; Russia was expelled in **2014**. FATF was founded in **1989** to fight money laundering.", "G-20: 19 countries plus the EU; began in 1999; **India hosted** the 2023 summit. G-15 HQ is **Geneva**.", "E-9 (nine countries) is linked to UNESCO’s **Education For All**.", "European Investment Bank: Luxembourg (1958). WTO: Geneva. IFAD: Rome. World Economic Outlook: IMF.", "IMF: 191 members; quota changes need 85% of votes; the USA holds about 16.5%."],
   "mindmap": {
     "center": "World Bank, IMF & Global Banks",
     "branches": [
@@ -411,7 +481,7 @@
       },
       {
         "label": "IMF",
-        "children": ["Bretton Woods 1944", "189 members (per source)", "Quota-based voting", "17 departments", "HQ Washington, D.C."]
+        "children": ["Bretton Woods 1944", "191 members", "Quota-based voting", "17 departments", "HQ Washington, D.C."]
       },
       {
         "label": "SDR",

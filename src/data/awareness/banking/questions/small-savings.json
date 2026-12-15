@@ -1,0 +1,275 @@
+[
+  {
+    "id": "small-savings-01",
+    "q": "What is the original tenure of a Public Provident Fund account?",
+    "options": [
+      "21 years",
+      "5 years",
+      "10 years",
+      "15 years"
+    ],
+    "answer": 3,
+    "explain": "It can be extended in blocks of 5 years.",
+    "section": "ppf-nsc-kvp"
+  },
+  {
+    "id": "small-savings-02",
+    "q": "Which statement about PPF is correct?",
+    "options": [
+      "It is open only to senior citizens",
+      "Joint accounts are not allowed",
+      "Its interest is fully taxable",
+      "There is no annual deposit limit"
+    ],
+    "answer": 1,
+    "explain": "One person can hold one PPF account in their own name. The yearly limit is ₹1.5 lakh.",
+    "section": "ppf-nsc-kvp"
+  },
+  {
+    "id": "small-savings-03",
+    "q": "At an interest rate of 7.5%, a Kisan Vikas Patra doubles in:",
+    "options": [
+      "115 months",
+      "180 months",
+      "124 months",
+      "60 months"
+    ],
+    "answer": 0,
+    "explain": "The period moves with the rate; 124 months applied at 6.9%.",
+    "section": "ppf-nsc-kvp"
+  },
+  {
+    "id": "small-savings-04",
+    "q": "The maturity period of a National Savings Certificate is:",
+    "options": [
+      "10 years",
+      "8 years",
+      "5 years",
+      "3 years"
+    ],
+    "answer": 2,
+    "explain": "It has no maximum investment limit.",
+    "section": "ppf-nsc-kvp"
+  },
+  {
+    "id": "small-savings-05",
+    "q": "How often does the government review small savings interest rates?",
+    "options": [
+      "Every quarter",
+      "Every month",
+      "Every six months",
+      "Once a year"
+    ],
+    "answer": 0,
+    "explain": "Rates are notified for each quarter.",
+    "section": "rates"
+  },
+  {
+    "id": "small-savings-06",
+    "q": "For October to December 2026, which scheme carries 7.1% interest?",
+    "options": [
+      "SSY",
+      "PPF",
+      "SCSS",
+      "NSC"
+    ],
+    "answer": 1,
+    "explain": "SSY and SCSS are at 8.2%, NSC 7.7%, KVP 7.5% and PPF 7.1%.",
+    "section": "rates"
+  },
+  {
+    "id": "small-savings-07",
+    "q": "A Sukanya Samriddhi account can be opened for a girl up to what age?",
+    "options": [
+      "14 years",
+      "5 years",
+      "18 years",
+      "10 years"
+    ],
+    "answer": 3,
+    "explain": "Deposits run for 15 years and the account matures in 21.",
+    "section": "girls-women"
+  },
+  {
+    "id": "small-savings-08",
+    "q": "The minimum yearly deposit in a Sukanya Samriddhi account is:",
+    "options": [
+      "₹1,000",
+      "₹500",
+      "₹250",
+      "₹100"
+    ],
+    "answer": 2,
+    "explain": "The maximum is ₹1.5 lakh a year.",
+    "section": "girls-women"
+  },
+  {
+    "id": "small-savings-09",
+    "q": "Sukanya Samriddhi Yojana was launched as part of which campaign?",
+    "options": [
+      "Swachh Bharat",
+      "Digital India",
+      "Mission Indradhanush",
+      "Beti Bachao Beti Padhao"
+    ],
+    "answer": 3,
+    "explain": "It was launched on 22 January 2015.",
+    "section": "girls-women"
+  },
+  {
+    "id": "small-savings-10",
+    "q": "The Mahila Samman Savings Certificate had a term of:",
+    "options": [
+      "5 years",
+      "1 year",
+      "2 years",
+      "10 years"
+    ],
+    "answer": 2,
+    "explain": "It allowed up to ₹2 lakh at 7.5% and closed to new accounts after 31 March 2025.",
+    "section": "girls-women"
+  },
+  {
+    "id": "small-savings-11",
+    "q": "What is the maximum deposit under the Senior Citizens’ Savings Scheme?",
+    "options": [
+      "₹30 lakh",
+      "₹9 lakh",
+      "₹50 lakh",
+      "₹15 lakh"
+    ],
+    "answer": 0,
+    "explain": "It was doubled from ₹15 lakh in the Union Budget 2023-24.",
+    "section": "seniors-nps"
+  },
+  {
+    "id": "small-savings-12",
+    "q": "For how long can an SCSS account be extended after its 5-year term?",
+    "options": [
+      "1 year",
+      "3 years",
+      "10 years",
+      "5 years"
+    ],
+    "answer": 1,
+    "explain": "An extension is for a block of three years.",
+    "section": "seniors-nps"
+  },
+  {
+    "id": "small-savings-13",
+    "q": "NPS Vatsalya is meant for:",
+    "options": [
+      "Government employees only",
+      "Minors below 18 years",
+      "Widows",
+      "Farmers above 60"
+    ],
+    "answer": 1,
+    "explain": "A parent or guardian runs the account until the child turns 18.",
+    "section": "seniors-nps"
+  },
+  {
+    "id": "small-savings-14",
+    "q": "NPS Vatsalya is regulated by:",
+    "options": [
+      "SEBI",
+      "EPFO",
+      "PFRDA",
+      "IRDAI"
+    ],
+    "answer": 2,
+    "explain": "PFRDA regulates the National Pension System and its variants.",
+    "section": "seniors-nps"
+  },
+  {
+    "id": "small-savings-15",
+    "q": "From 26 March 2025, which deposit under the Gold Monetisation Scheme continues?",
+    "options": [
+      "Medium-term deposit of 5 to 7 years",
+      "Long-term deposit of 12 to 15 years",
+      "All three types",
+      "Short-Term Bank Deposit of 1 to 3 years"
+    ],
+    "answer": 3,
+    "explain": "The medium and long-term government deposits were stopped.",
+    "section": "gold-deposit"
+  },
+  {
+    "id": "small-savings-16",
+    "q": "The minimum quantity of gold that can be deposited under GMS is:",
+    "options": [
+      "10 grams",
+      "50 grams",
+      "1 gram",
+      "100 grams"
+    ],
+    "answer": 0,
+    "explain": "There is no maximum.",
+    "section": "gold-deposit"
+  },
+  {
+    "id": "small-savings-17",
+    "q": "Under the PM Garib Kalyan Deposit Scheme of 2016, what share of the declared income was locked in for four years?",
+    "options": [
+      "10%",
+      "75%",
+      "25%",
+      "50%"
+    ],
+    "answer": 2,
+    "explain": "It earned no interest. About 50% went as tax, surcharge and penalty.",
+    "section": "gold-deposit"
+  },
+  {
+    "id": "small-savings-18",
+    "q": "UJALA is linked to:",
+    "options": [
+      "LED bulbs",
+      "Rural roads",
+      "LPG connections",
+      "Solar pumps"
+    ],
+    "answer": 0,
+    "explain": "It is run by EESL under the Ministry of Power. Ujjwala is the LPG scheme.",
+    "section": "social-schemes"
+  },
+  {
+    "id": "small-savings-19",
+    "q": "The SMILE scheme supports transgender persons and:",
+    "options": [
+      "Dairy farmers",
+      "Street vendors",
+      "Retired soldiers",
+      "People engaged in begging"
+    ],
+    "answer": 3,
+    "explain": "It is run by the Ministry of Social Justice and Empowerment.",
+    "section": "social-schemes"
+  },
+  {
+    "id": "small-savings-20",
+    "q": "NAKSHA is a programme for:",
+    "options": [
+      "Mapping of village homes by drone",
+      "Survey of land in urban areas",
+      "Ocean floor mapping",
+      "Forest fire alerts"
+    ],
+    "answer": 1,
+    "explain": "SVAMITVA is the scheme for homes in villages.",
+    "section": "social-schemes"
+  },
+  {
+    "id": "small-savings-21",
+    "q": "Under PM Matru Vandana Yojana, how much is given for the first child?",
+    "options": [
+      "₹5,000",
+      "₹15,000",
+      "₹11,000",
+      "₹1,000"
+    ],
+    "answer": 0,
+    "explain": "From 2022 a benefit is also given for a second child if she is a girl.",
+    "section": "social-schemes"
+  }
+]

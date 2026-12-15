@@ -49,8 +49,14 @@
           "type": "keyvalue",
           "title": "Two key terms",
           "rows": [
-            ["Overdue", "Any amount due to the bank under a credit facility that is **not paid on the due date** fixed by the bank."],
-            ["Out of order", "An OD/CC account is out of order if the outstanding balance stays **continuously above the sanctioned limit or drawing power**."]
+            [
+              "Overdue",
+              "Any amount due to the bank under a credit facility that is **not paid on the due date** fixed by the bank."
+            ],
+            [
+              "Out of order",
+              "An OD/CC account is out of order if the outstanding balance stays **continuously above the sanctioned limit or drawing power**."
+            ]
           ]
         },
         {
@@ -114,7 +120,10 @@
           "rows": [
             ["Substandard asset", "Has remained an NPA for **12 months or less**"],
             ["Doubtful asset", "Has remained in the substandard category for **12 months**"],
-            ["Loss asset", "Loss identified by the bank's internal or external auditors or the RBI inspection, but **not yet written off wholly**; considered uncollectible, though some salvage value may remain"]
+            [
+              "Loss asset",
+              "Loss identified by the bank's internal or external auditors or the RBI inspection, but **not yet written off wholly**; considered uncollectible, though some salvage value may remain"
+            ]
           ]
         },
         {
@@ -157,8 +166,14 @@
           "rows": [
             ["Loss asset", "Write off; if kept on books, provide **100 per cent** of the outstanding"],
             ["Doubtful asset, unsecured part", "**100 per cent** of the extent not covered by the realisable value of security"],
-            ["Doubtful asset, secured part", "From **20 per cent to 100 per cent** of the secured portion, depending on how long it has been doubtful"],
-            ["Substandard asset", "General provision of **10 per cent** of total outstanding, with no allowance for ECGC cover or security"],
+            [
+              "Doubtful asset, secured part",
+              "From **20 per cent to 100 per cent** of the secured portion, depending on how long it has been doubtful"
+            ],
+            [
+              "Substandard asset",
+              "General provision of **10 per cent** of total outstanding, with no allowance for ECGC cover or security"
+            ],
             ["Unsecured substandard exposure", "Additional 10 per cent, so a total of **20 per cent**"]
           ]
         },
@@ -167,18 +182,30 @@
           "title": "Standard asset provisions (general provisions on funded outstanding)",
           "rows": [
             ["Agriculture and SME direct advances", "**0.25 per cent**"],
-            ["Specific sectors", "**1 per cent** for personal loans, capital-market exposures, residential housing loans beyond Rs 20 lakh and commercial real estate loans"],
+            [
+              "Specific sectors",
+              "**1 per cent** for personal loans, capital-market exposures, residential housing loans beyond Rs 20 lakh and commercial real estate loans"
+            ],
             ["All other advances", "**0.40 per cent**"],
-            ["Additional facilities under a BIFR or term-lender package", "No provision needed for **one year** from the date of disbursement"]
+            [
+              "Additional facilities under a BIFR or term-lender package",
+              "No provision needed for **one year** from the date of disbursement"
+            ]
           ]
         },
         {
           "type": "keyvalue",
           "title": "Unsecured exposure and security",
           "rows": [
-            ["Unsecured exposure", "Exposure where the realisable value of the security is **not more than 10 per cent** ab initio of the outstanding exposure."],
+            [
+              "Unsecured exposure",
+              "Exposure where the realisable value of the security is **not more than 10 per cent** ab initio of the outstanding exposure."
+            ],
             ["Exposure", "Includes all funded and non-funded exposures (including underwriting and similar commitments)."],
-            ["Security", "Only **tangible** security properly discharged to the bank; guarantees, comfort letters and similar items do not count."]
+            [
+              "Security",
+              "Only **tangible** security properly discharged to the bank; guarantees, comfort letters and similar items do not count."
+            ]
           ]
         },
         {
@@ -291,9 +318,15 @@
           "title": "Co-operative banks join SARFAESI",
           "items": [
             ["2002", "Co-operative banks are initially not covered by the definition of banks eligible for SARFAESI."],
-            ["2003", "A **notification** (without amending the law) brings co-operative banks into the class of banks entitled to use SARFAESI."],
+            [
+              "2003",
+              "A **notification** (without amending the law) brings co-operative banks into the class of banks entitled to use SARFAESI."
+            ],
             ["2013", "The Government **amends the Act** to include co-operative banks formally in the definition of banks."],
-            ["5 May 2020", "The **Supreme Court** rules in favour of co-operative banks invoking SARFAESI, settling petitions that questioned the notification and Parliament's power to amend."]
+            [
+              "5 May 2020",
+              "The **Supreme Court** rules in favour of co-operative banks invoking SARFAESI, settling petitions that questioned the notification and Parliament's power to amend."
+            ]
           ]
         },
         {
@@ -317,6 +350,86 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sma-ratios",
+      "title": "SMA, GNPA and NNPA",
+      "icon": "🚦",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Special Mention Accounts: warning before NPA",
+          "headers": ["Stage", "Days overdue"],
+          "rows": [
+            ["SMA-0", "1 to 30 days"],
+            ["SMA-1", "31 to 60 days"],
+            ["SMA-2", "61 to 90 days"],
+            ["NPA", "More than 90 days"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Two NPA ratios",
+          "rows": [
+            ["Gross NPA (GNPA)", "All bad loans, before provisions"],
+            ["Net NPA (NNPA)", "Bad loans **minus** provisions: the risk still left"],
+            ["Latest trend", "GNPA ratio of banks was about **2.1%** in September 2025, the lowest in many years"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "SMA is not NPA",
+          "text": "An SMA is still a **standard** asset. It only gives an early warning."
+        },
+        {
+          "type": "mnemonic",
+          "title": "0-1-2 means 30-60-90",
+          "phrase": "SMA-0 up to 30, SMA-1 up to 60, SMA-2 up to 90 days."
+        }
+      ]
+    },
+    {
+      "id": "resolution-tools",
+      "title": "PCA, bad bank, S4A and IBC",
+      "icon": "🛠️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Tools to fix bad loans",
+          "rows": [
+            [
+              "Prompt Corrective Action (PCA)",
+              "RBI puts limits on a weak bank. It watches **capital, asset quality (net NPA) and leverage**; profitability was dropped in the 2021 revision"
+            ],
+            ["Bad bank", "Buys bad loans so that banks can clean up. India’s is **NARCL** (2021), with IDRCL to manage the assets"],
+            ["S4A", "Splits a debt into a part that can be repaid and a part turned into equity or similar; the owner stays"],
+            ["e-Bkray", "Online auction of property seized by banks"],
+            ["ARC", "Asset Reconstruction Company; the first was **ARCIL** (2002)"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Insolvency and Bankruptcy Code, 2016",
+          "rows": [
+            ["Minimum default", "**₹1 crore** for companies"],
+            ["Time", "180 days, plus 90 more if allowed; 330 days including court time"],
+            ["Companies and LLPs", "National Company Law Tribunal (**NCLT**)"],
+            ["Individuals and partnership firms", "Debt Recovery Tribunal (DRT)"],
+            ["Regulator", "**IBBI**"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "The 4R plan of the Government",
+          "items": ["**Recognise** bad loans honestly", "**Resolve** and recover", "**Recapitalise** banks", "**Reform** banks"]
+        },
+        {
+          "type": "mnemonic",
+          "title": "PCA watches C-A-L",
+          "phrase": "Capital, Asset quality, Leverage."
+        }
+      ]
     }
   ],
   "revision": [
@@ -334,7 +447,9 @@
     "Appeal to DRAT against a DRT decision requires a deposit of 50 per cent of the amount.",
     "SARFAESI does not cover unsecured creditors; gaps were plugged by the Insolvency and Bankruptcy Code, 2016.",
     "ARCs buy distressed assets from banks to clean their books.",
-    "Co-operative banks: notified 2003, Act amended 2013, Supreme Court ruling 5 May 2020."
+    "Co-operative banks: notified 2003, Act amended 2013, Supreme Court ruling 5 May 2020.",
+    "SMA-0: up to 30 days; SMA-1: 31 to 60; SMA-2: 61 to 90; NPA: more than 90.",
+    "IBC: minimum default ₹1 crore; NCLT for companies; DRT for individuals."
   ],
   "mindmap": {
     "center": "NPA & SARFAESI",

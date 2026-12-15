@@ -1,0 +1,479 @@
+{
+  "id": "small-savings",
+  "sections": [
+    {
+      "id": "ppf-nsc-kvp",
+      "title": "PPF, NSC and Kisan Vikas Patra",
+      "icon": "🐖",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Small savings schemes are run by the **Ministry of Finance** through post offices and banks. The government reviews their rates **every quarter**. They are backed by the Government of India."
+        },
+        {
+          "type": "table",
+          "title": "Core schemes",
+          "headers": [
+            "Scheme",
+            "Tenure",
+            "Minimum",
+            "Maximum"
+          ],
+          "rows": [
+            [
+              "Public Provident Fund (1968)",
+              "15 years, then blocks of 5",
+              "₹500 a year",
+              "₹1.5 lakh a year"
+            ],
+            [
+              "National Savings Certificate",
+              "5 years",
+              "₹1,000",
+              "No limit"
+            ],
+            [
+              "Kisan Vikas Patra (1988; again in 2014)",
+              "**115 months**: money doubles at 7.5%",
+              "₹1,000",
+              "No limit"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Points asked in exams",
+          "rows": [
+            [
+              "PPF",
+              "One account per person; **no joint account**; EEE tax status; nomination allowed"
+            ],
+            [
+              "NSC",
+              "Section 80C on deposit; interest is added back each year; resident individuals only"
+            ],
+            [
+              "KVP",
+              "No Section 80C benefit; individuals and trusts"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "KVP: 124 or 115 months?",
+          "text": "The doubling period changes with the rate. 124 months goes with the old 6.9% rate. At the present **7.5%** it is **115 months**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "15-5-115",
+          "phrase": "PPF 15 years, NSC 5 years, KVP 115 months."
+        }
+      ]
+    },
+    {
+      "id": "rates",
+      "title": "Current interest rates",
+      "icon": "📊",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Rates for October to December 2026 (unchanged)",
+          "headers": [
+            "Scheme",
+            "Rate a year"
+          ],
+          "rows": [
+            [
+              "Sukanya Samriddhi Yojana",
+              "8.2%"
+            ],
+            [
+              "Senior Citizens’ Savings Scheme",
+              "8.2%"
+            ],
+            [
+              "National Savings Certificate",
+              "7.7%"
+            ],
+            [
+              "Kisan Vikas Patra",
+              "7.5%"
+            ],
+            [
+              "Public Provident Fund",
+              "7.1%"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Check the quarter",
+          "text": "Rates are announced for each quarter: April, July, October and January. Look up the latest before the exam."
+        },
+        {
+          "type": "mnemonic",
+          "title": "High to low: S-S-N-K-P",
+          "phrase": "Sukanya and Seniors lead; NSC, KVP and PPF follow."
+        }
+      ]
+    },
+    {
+      "id": "girls-women",
+      "title": "Sukanya Samriddhi and Mahila Samman",
+      "icon": "👧",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Sukanya Samriddhi Yojana (SSY)",
+          "rows": [
+            [
+              "Launched",
+              "**22 January 2015**, part of Beti Bachao Beti Padhao"
+            ],
+            [
+              "For",
+              "A girl **up to 10 years** of age; one account per girl"
+            ],
+            [
+              "Deposit",
+              "**₹250 to ₹1.5 lakh** a year, for 15 years"
+            ],
+            [
+              "Maturity",
+              "**21 years** from opening"
+            ],
+            [
+              "Early use",
+              "Up to 50% for higher education after 18 or Class 10; closure for marriage after 18"
+            ],
+            [
+              "Tax",
+              "EEE"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Mahila Samman Savings Certificate (MSSC)",
+          "rows": [
+            [
+              "For",
+              "Women and girls"
+            ],
+            [
+              "Deposit",
+              "Up to **₹2 lakh** for **2 years** at 7.5%"
+            ],
+            [
+              "Status",
+              "Open from 1 April 2023 to **31 March 2025**; no new accounts now"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "10, 15, 18, 21",
+          "text": "Open before **10**; deposit for **15** years; withdraw after **18**; matures in **21** years."
+        },
+        {
+          "type": "mnemonic",
+          "title": "SSY ladder",
+          "phrase": "Ten to open, fifteen to pay, eighteen to study, twenty-one to finish."
+        }
+      ]
+    },
+    {
+      "id": "seniors-nps",
+      "title": "SCSS and NPS Vatsalya",
+      "icon": "👵",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Senior Citizens’ Savings Scheme (SCSS)",
+          "rows": [
+            [
+              "Age",
+              "**60 and above**; 55 to 60 on retirement or VRS; 50 to 60 for retired defence staff"
+            ],
+            [
+              "Tenure",
+              "5 years, extendable by 3"
+            ],
+            [
+              "Deposit",
+              "₹1,000 to **₹30 lakh** (raised in Budget 2023-24)"
+            ],
+            [
+              "Payout",
+              "Interest every quarter"
+            ],
+            [
+              "Tax",
+              "Section 80C on deposit; interest is taxable"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "NPS Vatsalya",
+          "rows": [
+            [
+              "Launched",
+              "18 September 2024"
+            ],
+            [
+              "For",
+              "Children **below 18**, including NRI and OCI children"
+            ],
+            [
+              "Regulator",
+              "**PFRDA**"
+            ],
+            [
+              "Run by",
+              "Parent or guardian, for the child’s benefit"
+            ],
+            [
+              "Contribution",
+              "₹250 a year at least (as revised in 2025; first ₹1,000); no upper limit"
+            ],
+            [
+              "Partial withdrawal",
+              "Up to 25% of contributions after 3 years, for education, illness or disability"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "At 18",
+          "text": "The NPS Vatsalya account can be shifted to a normal NPS account when the child turns 18."
+        },
+        {
+          "type": "mnemonic",
+          "title": "SCSS: 60-5-3-30",
+          "phrase": "Age 60, 5 years plus 3, ₹30 lakh."
+        }
+      ]
+    },
+    {
+      "id": "gold-deposit",
+      "title": "Gold Monetisation and PMGK Deposit Scheme",
+      "icon": "🥇",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Gold Monetisation Scheme (GMS)",
+          "rows": [
+            [
+              "Launched",
+              "November 2015; replaced the Gold Deposit Scheme of 1999"
+            ],
+            [
+              "Aim",
+              "Put idle gold to work; cut gold imports and the current account deficit"
+            ],
+            [
+              "Minimum",
+              "10 grams; no maximum"
+            ],
+            [
+              "Accepted",
+              "Bars, coins and jewellery without stones"
+            ],
+            [
+              "Testing",
+              "Collection and Purity Testing Centres (CPTC)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "GMS deposit types",
+          "headers": [
+            "Type",
+            "Tenure",
+            "Interest",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Short-Term Bank Deposit (STBD)",
+              "1 to 3 years",
+              "Set by the bank",
+              "Open, if the bank wishes"
+            ],
+            [
+              "Medium-Term Government Deposit",
+              "5 to 7 years",
+              "2.25%",
+              "**Stopped from 26 March 2025**"
+            ],
+            [
+              "Long-Term Government Deposit",
+              "12 to 15 years",
+              "2.50%",
+              "**Stopped from 26 March 2025**"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "PM Garib Kalyan Deposit Scheme, 2016",
+          "rows": [
+            [
+              "Opened",
+              "17 December 2016, after demonetisation"
+            ],
+            [
+              "Idea",
+              "Declare unaccounted cash: pay about **50%** as tax, surcharge and penalty"
+            ],
+            [
+              "Lock-in",
+              "**25%** of the declared sum kept in an interest-free deposit for **4 years**"
+            ],
+            [
+              "Later use of the name",
+              "In 2020 PM Garib Kalyan became a relief package: free grain, cash and insurance during COVID-19"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Only Short survives",
+          "phrase": "Of STBD, MTGD and LTGD, only the Short one is still open."
+        }
+      ]
+    },
+    {
+      "id": "social-schemes",
+      "title": "Other social schemes asked in exams",
+      "icon": "🌱",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Scheme, ministry and hook",
+          "headers": [
+            "Scheme",
+            "Ministry",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "PM Matru Vandana Yojana (2017)",
+              "Women and Child Development",
+              "₹5,000 for the first child; also for a second child if a girl"
+            ],
+            [
+              "SMILE (2022)",
+              "Social Justice and Empowerment",
+              "Transgender persons and people who beg"
+            ],
+            [
+              "UJALA (5 January 2015)",
+              "Power",
+              "LED bulbs through EESL"
+            ],
+            [
+              "Sugamya Bharat (3 December 2015)",
+              "Social Justice and Empowerment",
+              "Accessible India for persons with disabilities"
+            ],
+            [
+              "NAKSHA (2025)",
+              "Rural Development (Land Resources)",
+              "Urban land survey and records"
+            ],
+            [
+              "Startup India Seed Fund (2021)",
+              "Commerce and Industry",
+              "Proof of concept and early growth, through incubators"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Links to keep apart",
+          "items": [
+            "**SVAMITVA** maps homes in **villages**; **NAKSHA** maps land in **towns**.",
+            "**PMMVY** is under the Samarthya part of **Mission Shakti**; Beti Bachao is under Sambal.",
+            "**UJALA** is about bulbs; **Ujjwala** is about LPG."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "UJALA is not Ujjwala",
+          "text": "UJALA = LED bulbs, Power Ministry. Ujjwala = LPG for poor women, Petroleum Ministry."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "PPF: 15 years, ₹500 to ₹1.5 lakh a year, no joint account, EEE.",
+    "NSC: 5 years, Section 80C benefit, no maximum.",
+    "KVP: money doubles in 115 months at 7.5%; no 80C benefit.",
+    "Rates for Oct–Dec 2026: SSY and SCSS 8.2%, NSC 7.7%, KVP 7.5%, PPF 7.1%.",
+    "SSY: girl up to 10 years; ₹250 to ₹1.5 lakh; deposit 15 years; matures in 21.",
+    "MSSC: 2 years, ₹2 lakh, 7.5%; closed to new accounts after 31 March 2025.",
+    "SCSS: 60+, 5 years plus 3, maximum ₹30 lakh.",
+    "NPS Vatsalya: for minors, regulated by PFRDA, launched 18 September 2024.",
+    "GMS: medium and long-term deposits stopped from 26 March 2025; only 1 to 3 year deposits remain.",
+    "PMGK Deposit Scheme 2016: 25% of declared money for 4 years without interest.",
+    "UJALA = LED bulbs; Ujjwala = LPG."
+  ],
+  "mindmap": {
+    "center": "Small savings",
+    "branches": [
+      {
+        "label": "Classic",
+        "children": [
+          "PPF: 15 years",
+          "NSC: 5 years",
+          "KVP: 115 months"
+        ]
+      },
+      {
+        "label": "Girls and women",
+        "children": [
+          "SSY: 21 years",
+          "MSSC: closed 2025"
+        ]
+      },
+      {
+        "label": "Seniors",
+        "children": [
+          "SCSS up to ₹30 lakh",
+          "5 + 3 years"
+        ]
+      },
+      {
+        "label": "Children",
+        "children": [
+          "NPS Vatsalya",
+          "PFRDA"
+        ]
+      },
+      {
+        "label": "Gold",
+        "children": [
+          "GMS",
+          "Only 1–3 years open"
+        ]
+      },
+      {
+        "label": "Social",
+        "children": [
+          "PMMVY",
+          "SMILE",
+          "UJALA",
+          "NAKSHA"
+        ]
+      }
+    ]
+  }
+}

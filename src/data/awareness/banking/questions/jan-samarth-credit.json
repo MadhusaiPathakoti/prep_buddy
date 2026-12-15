@@ -1,0 +1,262 @@
+[
+  {
+    "id": "jan-samarth-credit-01",
+    "q": "The Jan Samarth portal is meant for:",
+    "options": [
+      "Booking LPG cylinders",
+      "Searching unclaimed deposits",
+      "Filing income tax returns",
+      "Credit-linked government schemes"
+    ],
+    "answer": 3,
+    "explain": "It connects borrowers to lenders for many government loan schemes.",
+    "section": "jan-samarth"
+  },
+  {
+    "id": "jan-samarth-credit-02",
+    "q": "In which year was the Jan Samarth portal launched?",
+    "options": [
+      "2018",
+      "2024",
+      "2022",
+      "2014"
+    ],
+    "answer": 2,
+    "explain": "It was launched on 6 June 2022.",
+    "section": "jan-samarth"
+  },
+  {
+    "id": "jan-samarth-credit-03",
+    "q": "What guarantee cover does the Credit Guarantee Scheme for Exporters give to lenders?",
+    "options": [
+      "85%",
+      "100%",
+      "50%",
+      "75%"
+    ],
+    "answer": 1,
+    "explain": "The guarantee is full, through NCGTC, and carries no guarantee fee.",
+    "section": "export-startup"
+  },
+  {
+    "id": "jan-samarth-credit-04",
+    "q": "The maximum additional loan per borrower under CGSE is:",
+    "options": [
+      "₹50 crore",
+      "₹10 crore",
+      "₹100 crore",
+      "₹5 crore"
+    ],
+    "answer": 0,
+    "explain": "It is also limited to 20% of the working capital limit.",
+    "section": "export-startup"
+  },
+  {
+    "id": "jan-samarth-credit-05",
+    "q": "The START loan is for start-ups recognised by:",
+    "options": [
+      "SEBI",
+      "SIDBI",
+      "DPIIT",
+      "NABARD"
+    ],
+    "answer": 2,
+    "explain": "The start-up must be up to 10 years old with turnover up to ₹100 crore.",
+    "section": "export-startup"
+  },
+  {
+    "id": "jan-samarth-credit-06",
+    "q": "NCGTC works mainly as a:",
+    "options": [
+      "Crop insurer",
+      "Stock exchange clearing house",
+      "Credit rating agency",
+      "Manager of credit guarantee funds"
+    ],
+    "answer": 3,
+    "explain": "National Credit Guarantee Trustee Company runs several guarantee schemes.",
+    "section": "export-startup"
+  },
+  {
+    "id": "jan-samarth-credit-07",
+    "q": "Up to what amount can a farmer get a KCC loan without collateral?",
+    "options": [
+      "₹2 lakh",
+      "₹1 lakh",
+      "₹50,000",
+      "₹5 lakh"
+    ],
+    "answer": 0,
+    "explain": "The limit was raised from ₹1.6 lakh from 1 January 2025.",
+    "section": "farm-credit"
+  },
+  {
+    "id": "jan-samarth-credit-08",
+    "q": "Which authority regulates electronic Negotiable Warehouse Receipts?",
+    "options": [
+      "SEBI",
+      "WDRA",
+      "APEDA",
+      "FCI"
+    ],
+    "answer": 1,
+    "explain": "Warehousing Development and Regulatory Authority registers the warehouses.",
+    "section": "farm-credit"
+  },
+  {
+    "id": "jan-samarth-credit-09",
+    "q": "Under the Agriculture Infrastructure Fund, interest subvention is:",
+    "options": [
+      "7% on loans up to ₹3 lakh",
+      "3% on loans up to ₹2 crore",
+      "2% on loans up to ₹5 crore",
+      "5% on loans up to ₹1 crore"
+    ],
+    "answer": 1,
+    "explain": "It is available for up to 7 years.",
+    "section": "farm-credit"
+  },
+  {
+    "id": "jan-samarth-credit-10",
+    "q": "A woman agriculture graduate starts an agri-clinic under ACABC. What subsidy rate applies?",
+    "options": [
+      "25%",
+      "50%",
+      "44%",
+      "36%"
+    ],
+    "answer": 2,
+    "explain": "Women, SC, ST and North-East or hill state applicants get 44%; others get 36%.",
+    "section": "farm-credit"
+  },
+  {
+    "id": "jan-samarth-credit-11",
+    "q": "Which is the national nodal agency for PMEGP?",
+    "options": [
+      "KVIC",
+      "NABARD",
+      "KVIB",
+      "SIDBI"
+    ],
+    "answer": 0,
+    "explain": "Khadi and Village Industries Commission runs it under the Ministry of MSME.",
+    "section": "self-employment"
+  },
+  {
+    "id": "jan-samarth-credit-12",
+    "q": "The maximum project cost for a manufacturing unit under PMEGP is:",
+    "options": [
+      "₹20 lakh",
+      "₹1 crore",
+      "₹10 lakh",
+      "₹50 lakh"
+    ],
+    "answer": 3,
+    "explain": "For a service unit it is ₹20 lakh.",
+    "section": "self-employment"
+  },
+  {
+    "id": "jan-samarth-credit-13",
+    "q": "What subsidy does a special-category applicant in a rural area get under PMEGP?",
+    "options": [
+      "25%",
+      "44%",
+      "35%",
+      "15%"
+    ],
+    "answer": 2,
+    "explain": "Special category: 35% rural, 25% urban. General: 25% rural, 15% urban.",
+    "section": "self-employment"
+  },
+  {
+    "id": "jan-samarth-credit-14",
+    "q": "The “Tarun Plus” category of MUDRA loans covers:",
+    "options": [
+      "₹50,000 to ₹5 lakh",
+      "Above ₹10 lakh up to ₹20 lakh",
+      "₹5 lakh to ₹10 lakh",
+      "₹20 lakh to ₹1 crore"
+    ],
+    "answer": 1,
+    "explain": "It is for those who have repaid a Tarun loan.",
+    "section": "self-employment"
+  },
+  {
+    "id": "jan-samarth-credit-15",
+    "q": "The Weaver MUDRA scheme is under which ministry?",
+    "options": [
+      "Ministry of Textiles",
+      "Ministry of Rural Development",
+      "Ministry of MSME",
+      "Ministry of Culture"
+    ],
+    "answer": 0,
+    "explain": "It supports handloom weavers with margin money and cheap loans.",
+    "section": "self-employment"
+  },
+  {
+    "id": "jan-samarth-credit-16",
+    "q": "After the 2025 restructuring, what is the first loan under PM SVANidhi?",
+    "options": [
+      "₹25,000",
+      "₹10,000",
+      "₹5,000",
+      "₹15,000"
+    ],
+    "answer": 3,
+    "explain": "The steps are now ₹15,000, ₹25,000 and ₹50,000.",
+    "section": "urban-vendors"
+  },
+  {
+    "id": "jan-samarth-credit-17",
+    "q": "The lending period of PM SVANidhi has been extended up to:",
+    "options": [
+      "31 March 2035",
+      "31 December 2024",
+      "31 March 2026",
+      "31 March 2030"
+    ],
+    "answer": 3,
+    "explain": "The Cabinet approved this in August 2025 with an outlay of ₹7,332 crore.",
+    "section": "urban-vendors"
+  },
+  {
+    "id": "jan-samarth-credit-18",
+    "q": "NAMASTE, a central scheme, deals with:",
+    "options": [
+      "Mechanised sanitation and safety of workers",
+      "Foreign tourists",
+      "Yoga promotion",
+      "Rural roads"
+    ],
+    "answer": 0,
+    "explain": "It aims to end hazardous manual cleaning of sewers and septic tanks.",
+    "section": "urban-vendors"
+  },
+  {
+    "id": "jan-samarth-credit-19",
+    "q": "DAY-NRLM is run by the Ministry of:",
+    "options": [
+      "Women and Child Development",
+      "Panchayati Raj",
+      "Rural Development",
+      "Agriculture"
+    ],
+    "answer": 2,
+    "explain": "It organises rural poor households into Self-Help Groups.",
+    "section": "shg-nrlm"
+  },
+  {
+    "id": "jan-samarth-credit-20",
+    "q": "Which of these is NOT part of the Panchasutra for SHGs?",
+    "options": [
+      "Regular meetings",
+      "Compulsory insurance",
+      "Proper book-keeping",
+      "Timely repayment"
+    ],
+    "answer": 1,
+    "explain": "The five are meetings, savings, inter-loaning, repayment and books of account.",
+    "section": "shg-nrlm"
+  }
+]

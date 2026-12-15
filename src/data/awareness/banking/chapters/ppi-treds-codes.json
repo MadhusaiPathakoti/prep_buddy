@@ -1,0 +1,730 @@
+{
+  "id": "ppi-treds-codes",
+  "sections": [
+    {
+      "id": "atm-extra",
+      "title": "ATMs: history, colours and on-us rules",
+      "icon": "🏧",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "ATM firsts",
+          "items": [
+            [
+              "1967",
+              "World’s first ATM: Barclays Bank, London; credited to John Shepherd-Barron"
+            ],
+            [
+              "1987",
+              "India’s first ATM: HSBC, Mumbai"
+            ],
+            [
+              "2012",
+              "India’s first talking ATM: Union Bank of India, Ahmedabad"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "ATM colours",
+          "headers": [
+            "Label",
+            "Meant for"
+          ],
+          "rows": [
+            [
+              "White",
+              "Owned and run by a non-bank"
+            ],
+            [
+              "Brown",
+              "Hardware by a service provider; cash and network by a sponsor bank"
+            ],
+            [
+              "Green",
+              "Farm transactions"
+            ],
+            [
+              "Orange",
+              "Share transactions"
+            ],
+            [
+              "Yellow",
+              "E-commerce"
+            ],
+            [
+              "Pink",
+              "Women"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Rules to know",
+          "rows": [
+            [
+              "On-us transaction",
+              "At your **own bank’s** ATM: 5 free a month"
+            ],
+            [
+              "Off-us transaction",
+              "At another bank’s or white label ATM: 3 free in six metros, 5 elsewhere"
+            ],
+            [
+              "Charge beyond the free limit",
+              "Up to **₹23** plus tax (from 1 May 2025)"
+            ],
+            [
+              "Interchange fee",
+              "₹19 financial, ₹7 non-financial (from 1 May 2025; earlier ₹17 and ₹6)"
+            ],
+            [
+              "Failed transaction",
+              "Money back within **T+5** calendar days, then **₹100 a day**, without a claim"
+            ],
+            [
+              "Small notes",
+              "90% of ATMs to dispense ₹100 or ₹200 notes by 31 March 2026 (75% by 30 September 2025)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Customer charge or interchange?",
+          "text": "**₹23** is what the customer may pay. **₹19** is what one bank pays another."
+        },
+        {
+          "type": "mnemonic",
+          "title": "GOY-P",
+          "phrase": "Green Grain, Orange Ownership (shares), Yellow e-commerce, Pink women."
+        }
+      ]
+    },
+    {
+      "id": "card-security",
+      "title": "EMV chips and card tokenisation",
+      "icon": "🔐",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Chip card security",
+          "rows": [
+            [
+              "Magnetic stripe",
+              "Data sits on a strip; easy to skim"
+            ],
+            [
+              "EMV chip and PIN",
+              "Europay, Mastercard, Visa standard; data sits in a chip"
+            ],
+            [
+              "SDA",
+              "Static Data Authentication: basic check"
+            ],
+            [
+              "DDA",
+              "Dynamic Data Authentication: a new signature each time; stops cloning"
+            ],
+            [
+              "CDA",
+              "Combined Data Authentication: the strongest offline check"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Card-on-File Tokenisation (CoFT)",
+          "rows": [
+            [
+              "What it does",
+              "Replaces the card number at a merchant with a **token**"
+            ],
+            [
+              "In force from",
+              "**1 October 2022**; merchants may not store card data"
+            ],
+            [
+              "Consent",
+              "Needs the customer’s explicit consent with an extra factor, usually OTP"
+            ],
+            [
+              "Scope of a token",
+              "Works only for that card, merchant and token requestor"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Two-factor authentication rules",
+          "text": "RBI’s new directions on authentication for digital payments apply from **1 April 2026**. They allow factors other than SMS OTP."
+        },
+        {
+          "type": "mnemonic",
+          "title": "S-D-C",
+          "phrase": "Static, Dynamic, Combined: weak, better, best."
+        }
+      ]
+    },
+    {
+      "id": "ppi",
+      "title": "Prepaid Payment Instruments (PPIs)",
+      "icon": "👛",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **PPI** stores value paid in advance and is used for purchases, transfers or cash withdrawal. Wallets, gift cards and metro cards are examples."
+        },
+        {
+          "type": "table",
+          "title": "PPIs at a glance",
+          "headers": [
+            "Type",
+            "Maximum balance",
+            "Cash withdrawal",
+            "Transfer"
+          ],
+          "rows": [
+            [
+              "Small PPI",
+              "₹10,000",
+              "No",
+              "No"
+            ],
+            [
+              "Full-KYC PPI",
+              "₹2,00,000",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "Gift PPI",
+              "₹10,000 (not reloadable)",
+              "No",
+              "No"
+            ],
+            [
+              "PPI-MTS (metro, bus)",
+              "₹3,000",
+              "No",
+              "No"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "More rules",
+          "items": [
+            "**Closed system** cards (one company’s own gift card) need no RBI approval.",
+            "Banks and authorised non-banks can issue PPIs; full-KYC PPIs must be **interoperable** through UPI or card networks.",
+            "A small PPI that accepts cash loading must become full-KYC within **24 months**, or no more money can be added.",
+            "Larger non-bank issuers must have an **Internal Ombudsman**."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Rules under review",
+          "text": "The RBI issued a draft new Master Direction on PPIs on 22 April 2026. The limits above are from the 2021 Directions; check for a final version before your exam."
+        },
+        {
+          "type": "mnemonic",
+          "title": "10 thousand, 2 lakh, 3 thousand",
+          "phrase": "Small 10,000; Full-KYC 2,00,000; Metro 3,000."
+        }
+      ]
+    },
+    {
+      "id": "e-rupi",
+      "title": "e-RUPI vouchers",
+      "icon": "🎟️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "e-RUPI facts",
+          "rows": [
+            [
+              "Launched",
+              "2 August 2021"
+            ],
+            [
+              "Made by",
+              "NPCI, with the Department of Financial Services, the Health Ministry and the National Health Authority"
+            ],
+            [
+              "Form",
+              "A **prepaid e-voucher** sent as a QR code or SMS string"
+            ],
+            [
+              "Needs",
+              "No bank account, card, app or internet for the user"
+            ],
+            [
+              "Feature",
+              "Person-specific and **purpose-specific**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "e-RUPI versus e₹",
+          "headers": [
+            "Point",
+            "e-RUPI",
+            "e₹ (digital rupee)"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Voucher for one purpose",
+              "Legal tender in digital form"
+            ],
+            [
+              "Issuer",
+              "Issued by banks on NPCI’s platform",
+              "Reserve Bank of India"
+            ],
+            [
+              "Use",
+              "One service, such as a vaccine or medicine",
+              "Any payment"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Do not mix them up",
+          "text": "e-RUPI is **not** a digital currency. The **e₹** is the CBDC."
+        }
+      ]
+    },
+    {
+      "id": "treds",
+      "title": "TReDS: invoices into cash for MSMEs",
+      "icon": "🧾",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Trade Receivables Discounting System (TReDS)** is an RBI-regulated online market where an MSME’s unpaid invoice is sold at a discount to a financier, so the MSME gets its money early."
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "How TReDS works",
+          "items": [
+            [
+              "MSME",
+              "Uploads the invoice"
+            ],
+            [
+              "Buyer",
+              "Accepts it"
+            ],
+            [
+              "Financiers",
+              "Bid on the discount"
+            ],
+            [
+              "MSME",
+              "Picks the best bid"
+            ],
+            [
+              "Due date",
+              "Buyer pays the financier"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Platforms",
+          "headers": [
+            "Platform",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "RXIL",
+              "Promoted by **SIDBI and NSE**; the first"
+            ],
+            [
+              "M1xchange",
+              "Mynd Solutions"
+            ],
+            [
+              "Invoicemart",
+              "Axis Bank and mjunction"
+            ],
+            [
+              "C2treds",
+              "C2FO"
+            ],
+            [
+              "DTX",
+              "KredX"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Rules",
+          "rows": [
+            [
+              "Sellers",
+              "Only **MSMEs**"
+            ],
+            [
+              "Buyers",
+              "Companies, government departments, PSUs"
+            ],
+            [
+              "Financiers",
+              "Banks, NBFC-Factors and others allowed by the RBI"
+            ],
+            [
+              "Fourth participant",
+              "Insurers may cover the financier’s risk"
+            ],
+            [
+              "Who must join",
+              "Companies with turnover above **₹250 crore** and all CPSEs (cut from ₹500 crore in November 2024)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "₹500 crore or ₹250 crore?",
+          "text": "Older notes say ₹500 crore. The Ministry of MSME lowered it to **₹250 crore** by its notification of 7 November 2024."
+        },
+        {
+          "type": "mnemonic",
+          "title": "S-B-F",
+          "phrase": "Seller (MSME), Buyer (corporate), Financier (bank)."
+        }
+      ]
+    },
+    {
+      "id": "cheque-truncation",
+      "title": "Cheque truncation, Positive Pay and faster clearing",
+      "icon": "✍️",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Cheque clearing speeds up",
+          "items": [
+            [
+              "2008",
+              "CTS pilot in New Delhi"
+            ],
+            [
+              "2011-13",
+              "Grid-based CTS: Delhi, Mumbai, Chennai"
+            ],
+            [
+              "1 January 2021",
+              "Positive Pay System starts"
+            ],
+            [
+              "4 October 2025",
+              "Continuous clearing begins; batches end"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Cheque truncation",
+              "The paper stops with the presenting bank; only an **image** travels"
+            ],
+            [
+              "Law",
+              "Negotiable Instruments Act, 1881"
+            ],
+            [
+              "Standard",
+              "CTS-2010: watermark, VOID pantograph and special ink"
+            ],
+            [
+              "MICR code",
+              "**9 digits**: city (3), bank (3), branch (3)"
+            ],
+            [
+              "Positive Pay",
+              "For cheques of **₹50,000 and above** the issuer confirms date, payee and amount to the bank"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Continuous clearing",
+          "text": "Cheques are scanned and sent through the day instead of in one batch, so a customer can get credit in hours."
+        },
+        {
+          "type": "mnemonic",
+          "title": "MICR: City, Bank, Branch",
+          "phrase": "3 + 3 + 3 = 9."
+        }
+      ]
+    },
+    {
+      "id": "id-codes",
+      "title": "Codes and numbers to remember",
+      "icon": "🔢",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "How many characters?",
+          "headers": [
+            "Code",
+            "Length",
+            "Used for"
+          ],
+          "rows": [
+            [
+              "UAN",
+              "12",
+              "One number for life for EPF accounts; EPFO"
+            ],
+            [
+              "PRAN",
+              "12",
+              "National Pension System account"
+            ],
+            [
+              "ISIN",
+              "12",
+              "Identifies a security worldwide; “IN” for India"
+            ],
+            [
+              "Aadhaar",
+              "12",
+              "Resident identity; UIDAI"
+            ],
+            [
+              "PAN",
+              "10",
+              "Income tax: 5 letters, 4 digits, 1 letter"
+            ],
+            [
+              "TAN",
+              "10",
+              "Tax deduction: 4 letters, 5 digits, 1 letter"
+            ],
+            [
+              "IFSC",
+              "11",
+              "Bank branch for NEFT, RTGS, IMPS"
+            ],
+            [
+              "MICR",
+              "9",
+              "Cheque clearing"
+            ],
+            [
+              "SWIFT or BIC",
+              "8 or 11",
+              "International messages"
+            ],
+            [
+              "LEI",
+              "20",
+              "Legal entities"
+            ],
+            [
+              "IIN",
+              "6",
+              "Bank identity in AePS"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other short forms",
+          "rows": [
+            [
+              "UMRN",
+              "Unique Mandate Reference Number, given to every **NACH** mandate"
+            ],
+            [
+              "Bharat Connect",
+              "New name of **BBPS** since August 2024; run by NBBL"
+            ],
+            [
+              "NPCI subsidiaries",
+              "**NIPL** (international), **NBBL** (bill payments), **NBSL** (BHIM)"
+            ],
+            [
+              "APBS",
+              "Aadhaar Payment Bridge System, used for Direct Benefit Transfer"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Four twelves",
+          "phrase": "UAN, PRAN, ISIN and Aadhaar all have 12."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "PAN in card language",
+          "text": "On a card, PAN means **Primary Account Number**. In tax, it is Permanent Account Number."
+        }
+      ]
+    },
+    {
+      "id": "new-models",
+      "title": "BaaS, NFC and offline UPI",
+      "icon": "📲",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "New ways of banking",
+          "rows": [
+            [
+              "BaaS",
+              "Banking as a Service: a licensed bank’s functions offered inside another firm’s app through APIs"
+            ],
+            [
+              "BaaP",
+              "Banking as a Platform: outside firms plug their services into the bank’s system"
+            ],
+            [
+              "White label banking",
+              "A bank’s product sold under another brand"
+            ],
+            [
+              "NFC",
+              "Near Field Communication: short-range link behind tap-and-pay; based on RFID"
+            ],
+            [
+              "ISO 8583",
+              "Message format for card transactions"
+            ],
+            [
+              "ISO 20022",
+              "Newer, richer format used in RTGS and cross-border payments"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "UPI family",
+          "headers": [
+            "Product",
+            "What it does",
+            "Limit"
+          ],
+          "rows": [
+            [
+              "UPI Lite",
+              "Small payments without PIN",
+              "₹1,000 a payment; ₹5,000 balance"
+            ],
+            [
+              "UPI Lite X",
+              "**Offline** payments phone to phone through NFC",
+              "₹500 a payment (as per the study notes)"
+            ],
+            [
+              "UPI 123PAY",
+              "For feature phones",
+              "₹10,000 a payment (raised from ₹5,000)"
+            ],
+            [
+              "UPI cash withdrawal (ICCW)",
+              "Cardless cash at an ATM",
+              "Usually ₹10,000"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Limits change",
+          "text": "UPI limits are revised often. The raised limits above were allowed by the RBI in October 2024."
+        },
+        {
+          "type": "mnemonic",
+          "title": "X for no network",
+          "phrase": "UPI Lite X works even when the network is crossed out."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "World’s first ATM: Barclays, London, 1967. India’s first: HSBC, Mumbai, 1987.",
+    "Beyond free limits a bank may charge up to ₹23 per ATM transaction from 1 May 2025.",
+    "ATM interchange: ₹19 financial, ₹7 non-financial.",
+    "Failed ATM transaction: reversal within T+5 days, then ₹100 a day.",
+    "CoFT has been in force since 1 October 2022; merchants cannot store card numbers.",
+    "DDA and CDA are stronger than SDA in EMV cards.",
+    "Small PPI ₹10,000; full-KYC PPI ₹2,00,000; PPI-MTS ₹3,000.",
+    "e-RUPI is a purpose-specific prepaid voucher; e₹ is the digital rupee.",
+    "TReDS: companies with turnover above ₹250 crore must register.",
+    "RXIL, the first TReDS platform, was promoted by SIDBI and NSE.",
+    "Positive Pay: cheques of ₹50,000 and above.",
+    "12 characters: UAN, PRAN, ISIN, Aadhaar. 10: PAN and TAN. 20: LEI.",
+    "BBPS is now Bharat Connect.",
+    "UPI Lite X works offline; UPI 123PAY is for feature phones."
+  ],
+  "mindmap": {
+    "center": "Payments & codes",
+    "branches": [
+      {
+        "label": "ATMs",
+        "children": [
+          "₹23 charge",
+          "T+5 reversal",
+          "Label colours",
+          "On-us, off-us"
+        ]
+      },
+      {
+        "label": "Cards",
+        "children": [
+          "EMV chip",
+          "CoFT token",
+          "SDA, DDA, CDA"
+        ]
+      },
+      {
+        "label": "PPIs",
+        "children": [
+          "Small ₹10,000",
+          "Full-KYC ₹2 lakh",
+          "Transit ₹3,000"
+        ]
+      },
+      {
+        "label": "TReDS",
+        "children": [
+          "MSME sells invoice",
+          "₹250 crore rule",
+          "RXIL was first"
+        ]
+      },
+      {
+        "label": "Cheques",
+        "children": [
+          "CTS image",
+          "Positive Pay",
+          "Continuous clearing"
+        ]
+      },
+      {
+        "label": "Codes",
+        "children": [
+          "12: UAN, PRAN, ISIN",
+          "10: PAN, TAN",
+          "20: LEI"
+        ]
+      }
+    ]
+  }
+}

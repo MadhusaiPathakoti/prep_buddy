@@ -1,0 +1,554 @@
+{
+  "id": "bank-accounts-kyc",
+  "sections": [
+    {
+      "id": "what-banks-do",
+      "title": "What a bank does: primary and secondary functions",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A bank collects money from the public as **deposits** and puts it to work as **loans and advances**. The gap between loan interest and deposit interest is its main income; fees and service charges come second."
+        },
+        {
+          "type": "table",
+          "title": "Functions of a bank",
+          "headers": [
+            "Function",
+            "What it covers",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Primary",
+              "Accepting deposits; granting loans and advances",
+              "Savings, current, FD, RD; overdraft, cash credit, term loans, bill discounting"
+            ],
+            [
+              "Secondary: agency",
+              "The bank acts as the customer’s agent",
+              "Fund transfer, collecting cheques, pension or dividends, paying bills and premiums, buying and selling shares"
+            ],
+            [
+              "Secondary: utility",
+              "Extra services for convenience",
+              "Letters of credit, lockers, forex help, underwriting, cards, net and mobile banking"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Agency or utility?",
+          "text": "If the bank does something **on your behalf** (collects a cheque, pays a premium) it is an agency function. If it offers a **facility** (locker, letter of credit) it is a utility function."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Primary pair",
+          "phrase": "AD + LA: Accept Deposits, Lend Advances. Everything else is secondary."
+        }
+      ]
+    },
+    {
+      "id": "savings-current",
+      "title": "Savings, current and sweep accounts",
+      "icon": "👛",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Savings versus current account",
+          "headers": [
+            "Point",
+            "Savings account",
+            "Current account"
+          ],
+          "rows": [
+            [
+              "Meant for",
+              "Individuals who want to save",
+              "Businesses, firms, companies, trusts"
+            ],
+            [
+              "Interest",
+              "Paid, usually at a low rate",
+              "Normally none"
+            ],
+            [
+              "Withdrawals",
+              "May be limited in number",
+              "No limit on transactions"
+            ],
+            [
+              "Overdraft",
+              "Not a normal feature",
+              "Commonly available"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Features worth knowing",
+          "rows": [
+            [
+              "Sweep facility",
+              "Balance above a set limit moves automatically into a higher-earning deposit and can flow back when needed."
+            ],
+            [
+              "CASA",
+              "Current Account plus Savings Account: the cheapest money a bank can raise."
+            ],
+            [
+              "Time (term) deposit",
+              "Fixed and recurring deposits; repayable after an agreed period."
+            ],
+            [
+              "Demand deposit",
+              "Savings and current deposits; repayable whenever asked."
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Sweep in one line",
+          "text": "Sweep = savings liquidity with fixed-deposit returns."
+        }
+      ]
+    },
+    {
+      "id": "nomination-bsbd",
+      "title": "Four nominees and the revised BSBD account",
+      "icon": "📝",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "From **1 November 2025**, under the **Banking Laws (Amendment) Act, 2025**, a deposit account can have **up to four nominees**. The aim is quicker settlement after death, and fewer disputes and unclaimed deposits."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Two ways to nominate",
+          "rows": [
+            [
+              "Simultaneous",
+              "All nominees share the money together, each with a stated percentage; the shares must total 100%."
+            ],
+            [
+              "Successive",
+              "Nominees stand in order of priority; the next one steps in only if the earlier one is no longer alive."
+            ],
+            [
+              "Lockers and safe custody",
+              "Only **successive** nomination is allowed."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Basic Savings Bank Deposit (BSBD) account: revised minimum facilities",
+          "items": [
+            "No minimum balance is needed.",
+            "**Unlimited deposits** in a month.",
+            "Free ATM or debit card, with no issue or renewal fee.",
+            "A cheque book of **at least 25 leaves a year**.",
+            "Free internet and mobile banking, plus a passbook or monthly statement.",
+            "At least **four free withdrawals a month**, including ATM withdrawals.",
+            "UPI, IMPS, NEFT and RTGS payments are **not counted** as withdrawals."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "One BSBD only",
+          "text": "A customer may convert a regular savings account into a BSBD account only if they do **not already hold a BSBD account with another bank**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "BSBD numbers: 4 and 25",
+          "phrase": "Four free withdrawals a month, twenty-five cheque leaves a year. Digital payments do not eat into the four."
+        }
+      ]
+    },
+    {
+      "id": "time-deposits",
+      "title": "Fixed, recurring, callable and NBFC deposits",
+      "icon": "⏱️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Term deposit basics",
+          "rows": [
+            [
+              "Fixed deposit",
+              "One lump sum, usually **7 days to 10 years**; a loan can be taken against it."
+            ],
+            [
+              "Recurring deposit",
+              "A fixed sum every month until maturity."
+            ],
+            [
+              "Callable FD",
+              "Can be withdrawn before maturity."
+            ],
+            [
+              "Non-callable FD",
+              "Cannot be withdrawn early; usually pays a little more."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Premature withdrawal of NBFC public deposits within the first three months",
+          "headers": [
+            "Situation",
+            "How much can be withdrawn",
+            "Interest"
+          ],
+          "rows": [
+            [
+              "Tiny deposit (up to ₹10,000)",
+              "Whole amount",
+              "None"
+            ],
+            [
+              "Other deposits, for an emergency expense",
+              "Up to 50% of principal or ₹5 lakh, whichever is **lower**",
+              "None"
+            ],
+            [
+              "Critical illness",
+              "100% of principal",
+              "None"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Maturity notice",
+          "text": "NBFCs must tell the depositor about maturity at least **14 days** in advance. These rules apply from 1 January 2025."
+        }
+      ]
+    },
+    {
+      "id": "special-accounts",
+      "title": "Escrow, EEFC, demat, Nostro, Vostro and Loro",
+      "icon": "🔁",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Special-purpose accounts",
+          "rows": [
+            [
+              "Escrow account",
+              "A third party holds the money until both sides meet the agreed conditions; then it goes to the seller."
+            ],
+            [
+              "EEFC account",
+              "Exchange Earners’ Foreign Currency account: residents who earn forex can keep **100%** of it in foreign currency. It is a **current account only** and earns **no interest**."
+            ],
+            [
+              "Demat account",
+              "Holds securities electronically. The two depositories are **NSDL** (1996) and **CDSL** (1999); it is opened through a Depository Participant."
+            ],
+            [
+              "Trading account",
+              "Used to place buy and sell orders; the demat account stores what you bought."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Correspondent banking accounts",
+          "headers": [
+            "Account",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Nostro",
+              "“Our” account with you",
+              "An Indian bank’s US dollar account with a bank in New York"
+            ],
+            [
+              "Vostro",
+              "“Your” account with us",
+              "A foreign bank’s rupee account with a bank in India"
+            ],
+            [
+              "Loro",
+              "“Their” account with you",
+              "A third bank referring to another bank’s nostro account"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Special Rupee Vostro Account (SRVA)",
+          "text": "Since July 2022 the RBI lets foreign banks open SRVAs with Indian banks so that trade can be invoiced and settled in **rupees**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "N-V-L",
+          "phrase": "Nostro = Ours, Vostro = Yours, Loro = Theirs. Say it as ours, yours, theirs."
+        }
+      ]
+    },
+    {
+      "id": "nri-accounts",
+      "title": "NRO, NRE and FCNR accounts",
+      "icon": "🌍",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "NRI accounts side by side",
+          "headers": [
+            "Point",
+            "NRO",
+            "NRE",
+            "FCNR (B)"
+          ],
+          "rows": [
+            [
+              "Full form",
+              "Non-Resident Ordinary",
+              "Non-Resident External",
+              "Foreign Currency Non-Resident"
+            ],
+            [
+              "Source of money",
+              "Income earned **in India**",
+              "Income earned abroad",
+              "Income earned abroad"
+            ],
+            [
+              "Currency",
+              "Indian rupee",
+              "Indian rupee",
+              "Foreign currency"
+            ],
+            [
+              "Type",
+              "Savings, current, FD, RD",
+              "Savings, current, FD, RD",
+              "**Fixed deposit only** (1 to 5 years)"
+            ],
+            [
+              "Tax on interest in India",
+              "Taxable",
+              "Tax-free",
+              "Tax-free"
+            ],
+            [
+              "Repatriation",
+              "Allowed within limits",
+              "Fully repatriable",
+              "Fully repatriable"
+            ],
+            [
+              "Exchange-rate risk",
+              "With depositor",
+              "With depositor",
+              "None for the depositor"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Rent from a flat in India",
+          "text": "Rent, pension or dividends earned in India go into an **NRO** account, not NRE."
+        },
+        {
+          "type": "mnemonic",
+          "title": "O-E-F",
+          "phrase": "Ordinary = Own-country income, External = Earned abroad, Foreign currency = Fixed deposit."
+        }
+      ]
+    },
+    {
+      "id": "kyc-basics",
+      "title": "KYC: why, when and which documents",
+      "icon": "🪪",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Know Your Customer (KYC)** is the process by which a regulated entity identifies a customer, verifies the details and understands their business. It guards against **money laundering, terrorist financing and proliferation financing**. It rests on the Prevention of Money Laundering Act (PMLA), 2002."
+        },
+        {
+          "type": "bullets",
+          "title": "When KYC is required",
+          "items": [
+            "Opening any account or starting an account-based relationship.",
+            "A walk-in customer’s transaction of **₹50,000 or more**, single or linked.",
+            "Any international money transfer by a walk-in customer.",
+            "When the bank doubts the identity data it holds.",
+            "Selling third-party products, or card dues and prepaid or travel card loads above ₹50,000."
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "The six Officially Valid Documents (OVDs)",
+          "items": [
+            "Passport",
+            "Driving licence",
+            "Proof of possession of Aadhaar",
+            "Voter’s Identity Card",
+            "NREGA job card signed by a State Government officer",
+            "Letter from the National Population Register"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "PAN is not an OVD",
+          "text": "An individual gives **one OVD plus PAN or Form 60**. PAN is needed, but it is not on the OVD list. Aadhaar is mandatory only when the customer wants a benefit or subsidy under Section 7 of the Aadhaar Act."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Six OVDs: P-D-A-V-N-N",
+          "phrase": "People Definitely Ask Very Nice Neighbours: Passport, Driving licence, Aadhaar, Voter card, NREGA card, NPR letter."
+        }
+      ]
+    },
+    {
+      "id": "kyc-process",
+      "title": "V-CIP, CKYCR, re-KYC and small accounts",
+      "icon": "🎥",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "KYC tools",
+          "rows": [
+            [
+              "V-CIP",
+              "Video-based Customer Identification Process: a live, secure, consent-based video call. It is treated **on par with face-to-face** KYC."
+            ],
+            [
+              "CKYCR",
+              "Central KYC Records Registry. It gives each customer a **KYC Identifier**, which other institutions can use to fetch records with consent."
+            ],
+            [
+              "Small account",
+              "For a person with no OVD: needs a self-attested photo, signed or thumb-printed before a bank officer. Valid for **12 months**, extendable if the person has applied for an OVD."
+            ],
+            [
+              "Deemed OVD for address",
+              "Utility bill up to 2 months old, property tax receipt, pension order or employer allotment letter; a proper OVD must follow within **3 months**."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Periodic updation (re-KYC)",
+          "headers": [
+            "Customer risk",
+            "At least once in"
+          ],
+          "rows": [
+            [
+              "High",
+              "2 years"
+            ],
+            [
+              "Medium",
+              "8 years"
+            ],
+            [
+              "Low",
+              "10 years"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Linked rules",
+          "items": [
+            "A savings or current account with no customer-induced transaction for **over two years** is **inoperative**.",
+            "It can be reactivated at any branch, home or non-home, or through V-CIP.",
+            "Drafts or pay orders of **₹50,000 and above** are issued only by debit to an account or against a cheque, not for cash.",
+            "Cheques, drafts and pay orders are not paid after **three months** from the date of issue."
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Re-KYC: 2-8-10",
+          "phrase": "Higher the risk, sooner the check: High 2, Medium 8, Low 10."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Primary functions of a bank: accepting deposits and giving loans. Agency and utility services are secondary.",
+    "Up to four nominees per deposit account from 1 November 2025; simultaneous or successive. Lockers: successive only.",
+    "Revised BSBD: unlimited deposits, 25 cheque leaves a year, four free withdrawals a month; digital payments not counted.",
+    "NBFC deposits up to ₹10,000 can be fully withdrawn within three months; others 50% or ₹5 lakh, whichever is lower.",
+    "EEFC: 100% of forex earnings, current account only, no interest.",
+    "Nostro = ours, Vostro = yours, Loro = theirs.",
+    "SRVA lets trade be invoiced and settled in rupees.",
+    "NRO: Indian income, taxable. NRE: foreign income, tax-free. FCNR: foreign currency, fixed deposit only, no exchange risk.",
+    "KYC triggers: account opening, walk-in transaction of ₹50,000 or more, any cross-border transfer, or doubt about identity.",
+    "Six OVDs: passport, driving licence, Aadhaar, voter card, NREGA job card, NPR letter. PAN is not an OVD.",
+    "Re-KYC: high risk 2 years, medium 8 years, low 10 years.",
+    "V-CIP is treated at par with face-to-face KYC; the KYC Identifier comes from CKYCR.",
+    "Small account: opened without an OVD, valid for 12 months.",
+    "An account with no customer transaction for over two years becomes inoperative."
+  ],
+  "mindmap": {
+    "center": "Accounts & KYC",
+    "branches": [
+      {
+        "label": "Deposit accounts",
+        "children": [
+          "Savings and current",
+          "Sweep facility",
+          "FD and RD",
+          "BSBD"
+        ]
+      },
+      {
+        "label": "Nomination",
+        "children": [
+          "Up to four",
+          "Simultaneous",
+          "Successive"
+        ]
+      },
+      {
+        "label": "Special accounts",
+        "children": [
+          "Escrow",
+          "EEFC",
+          "Demat",
+          "SRVA"
+        ]
+      },
+      {
+        "label": "Correspondent",
+        "children": [
+          "Nostro: ours",
+          "Vostro: yours",
+          "Loro: theirs"
+        ]
+      },
+      {
+        "label": "NRI accounts",
+        "children": [
+          "NRO: Indian income",
+          "NRE: foreign income",
+          "FCNR: foreign currency"
+        ]
+      },
+      {
+        "label": "KYC",
+        "children": [
+          "Six OVDs",
+          "V-CIP",
+          "CKYCR",
+          "Re-KYC 2-8-10"
+        ]
+      }
+    ]
+  }
+}

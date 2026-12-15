@@ -25,7 +25,10 @@
           "title": "Key terms",
           "rows": [
             ["MUDRA", "Micro Units Development and Refinance Agency, set up to develop the micro-enterprise sector."],
-            ["PMMY", "Pradhan Mantri MUDRA Yojana, the scheme under which collateral-free loans are given to non-agricultural micro and small businesses."],
+            [
+              "PMMY",
+              "Pradhan Mantri MUDRA Yojana, the scheme under which collateral-free loans are given to non-agricultural micro and small businesses."
+            ],
             ["Refinance", "Money MUDRA lends to banks, NBFCs and MFIs so that they can lend further to small units."],
             ["Funding the unfunded", "The motto of MUDRA: reach small businesses that regular banks usually do not finance."]
           ]
@@ -135,7 +138,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "MUDRA classifies its clients into **three categories** that signal the **stage of growth and funding need** of the micro unit. The maximum loan allowed depends on the category."
+          "text": "MUDRA began with **three categories**; a fourth, **Tarun Plus**, came in 2024-25. They signal the **stage of growth and funding need** of the micro unit. The maximum loan allowed depends on the category."
         },
         {
           "type": "table",
@@ -144,7 +147,8 @@
           "rows": [
             ["Shishu", "Up to ₹50,000", "40%"],
             ["Kishor", "Above ₹50,000 and up to ₹5 lakh", "35%"],
-            ["Tarun", "Above ₹5 lakh and up to ₹10 lakh", "25%"]
+            ["Tarun", "Above ₹5 lakh and up to ₹10 lakh", "25%"],
+            ["Tarun Plus (from 2024-25)", "Above ₹10 lakh and up to ₹20 lakh", "Not part of the old split"]
           ]
         },
         {
@@ -171,18 +175,19 @@
         {
           "type": "bullets",
           "title": "MUDRA refinances loans to units such as",
-          "items": [
-            "Small manufacturing units",
-            "Shopkeepers",
-            "Fruit and vegetable vendors",
-            "Artisans"
-          ]
+          "items": ["Small manufacturing units", "Shopkeepers", "Fruit and vegetable vendors", "Artisans"]
         },
         {
           "type": "callout",
           "kind": "fact",
           "title": "Spelling",
           "text": "'Kishor' is also written 'Kishore' in many papers. Both refer to the middle category with the ₹5 lakh ceiling."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Tarun Plus",
+          "text": "The limit was raised to **₹20 lakh** in the July 2024 Budget. Tarun Plus is only for those who took a **Tarun loan and repaid it** well."
         }
       ]
     },
@@ -199,8 +204,14 @@
           "type": "keyvalue",
           "title": "Monitoring and the card",
           "rows": [
-            ["PMMY monitoring portal", "MUDRA was made responsible for monitoring the programme by collecting information regularly. Its web portal captures lending data under PMMY in a granular way."],
-            ["MUDRA Card", "A **debit card** issued against the MUDRA loan account for the **working-capital portion** of the loan."],
+            [
+              "PMMY monitoring portal",
+              "MUDRA was made responsible for monitoring the programme by collecting information regularly. Its web portal captures lending data under PMMY in a granular way."
+            ],
+            [
+              "MUDRA Card",
+              "A **debit card** issued against the MUDRA loan account for the **working-capital portion** of the loan."
+            ],
             ["Card limit", "Valid up to the due date of the **overdraft (OD) limit**."],
             ["Card validity", "**5 years**."],
             ["Use", "Allows multiple withdrawals and credits so the borrower can manage working capital efficiently."]
@@ -237,7 +248,8 @@
     "PMMY loans are collateral-free for non-agricultural micro and small businesses.",
     "Lenders: scheduled commercial banks, NBFCs and MFIs; payments banks cannot lend.",
     "MUDRA monitors PMMY through a web portal and can facilitate guarantees for PMMY loans.",
-    "MUDRA Card: debit card on the loan account for the working-capital portion; valid 5 years; limit valid up to OD due date."
+    "MUDRA Card: debit card on the loan account for the working-capital portion; valid 5 years; limit valid up to OD due date.",
+    "Tarun Plus: above ₹10 lakh up to ₹20 lakh, for those who repaid a Tarun loan."
   ],
   "mindmap": {
     "center": "MUDRA Bank",

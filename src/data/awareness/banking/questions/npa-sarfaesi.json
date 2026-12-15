@@ -519,5 +519,83 @@
   "answer": 3,
   "explain": "PMC Bank and CKP Bank are the examples named for RBI restrictions on co-operative banks.",
   "section": "coop-banks-sarfaesi"
+ },
+ {
+  "id": "npa-sarfaesi-41",
+  "q": "A loan is overdue by 45 days. It is classified as:",
+  "options": [
+   "NPA",
+   "SMA-2",
+   "SMA-0",
+   "SMA-1"
+  ],
+  "answer": 3,
+  "explain": "SMA-1 covers 31 to 60 days.",
+  "section": "sma-ratios"
+ },
+ {
+  "id": "npa-sarfaesi-42",
+  "q": "Net NPA is found by taking gross NPA and subtracting:",
+  "options": [
+   "Capital",
+   "Deposits",
+   "Provisions",
+   "Interest income"
+  ],
+  "answer": 2,
+  "explain": "It shows the risk that remains with the bank.",
+  "section": "sma-ratios"
+ },
+ {
+  "id": "npa-sarfaesi-43",
+  "q": "Which was India’s first Asset Reconstruction Company?",
+  "options": [
+   "IDRCL",
+   "ARCIL",
+   "IBBI",
+   "NARCL"
+  ],
+  "answer": 1,
+  "explain": "It was set up in 2002. NARCL is the “bad bank” of 2021.",
+  "section": "resolution-tools"
+ },
+ {
+  "id": "npa-sarfaesi-44",
+  "q": "What is the minimum default to start insolvency against a company under the IBC?",
+  "options": [
+   "₹1 crore",
+   "₹10 lakh",
+   "₹1 lakh",
+   "₹10 crore"
+  ],
+  "answer": 0,
+  "explain": "It was raised from ₹1 lakh in March 2020.",
+  "section": "resolution-tools"
+ },
+ {
+  "id": "npa-sarfaesi-45",
+  "q": "e-Bkray is a platform for:",
+  "options": [
+   "Booking locker space",
+   "Rating borrowers",
+   "Paying loan instalments",
+   "Online auction of properties attached by banks"
+  ],
+  "answer": 3,
+  "explain": "It makes the sale more open and helps banks get a better price.",
+  "section": "resolution-tools"
+ },
+ {
+  "id": "npa-sarfaesi-46",
+  "q": "Which of these does the RBI watch under the revised PCA framework?",
+  "options": [
+   "Number of staff",
+   "Share price",
+   "Net NPA ratio",
+   "Number of branches"
+  ],
+  "answer": 2,
+  "explain": "The three areas are capital, asset quality and leverage.",
+  "section": "resolution-tools"
  }
 ]

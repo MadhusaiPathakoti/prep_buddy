@@ -769,5 +769,109 @@
   "answer": 3,
   "explain": "BCSBI stands for Banking Codes and Standards Board of India, set up for voluntary registration of banks.",
   "section": "banking-structure"
+ },
+ {
+  "id": "types-of-banks-60",
+  "q": "After the May 2025 merger under One State One RRB, how many RRBs does India have?",
+  "options": [
+   "26",
+   "28",
+   "36",
+   "43"
+  ],
+  "answer": 1,
+  "explain": "The number came down from 43 to 28.",
+  "section": "one-state-one-rrb"
+ },
+ {
+  "id": "types-of-banks-61",
+  "q": "Uttar Pradesh Gramin Bank is sponsored by:",
+  "options": [
+   "Canara Bank",
+   "State Bank of India",
+   "Punjab National Bank",
+   "Bank of Baroda"
+  ],
+  "answer": 3,
+  "explain": "Its head office is in Lucknow.",
+  "section": "one-state-one-rrb"
+ },
+ {
+  "id": "types-of-banks-62",
+  "q": "The head office of Karnataka Grameena Bank is in:",
+  "options": [
+   "Bengaluru",
+   "Dharwad",
+   "Ballari",
+   "Mysuru"
+  ],
+  "answer": 2,
+  "explain": "Its sponsor is Canara Bank.",
+  "section": "one-state-one-rrb"
+ },
+ {
+  "id": "types-of-banks-63",
+  "q": "Which RRB has its head office at Malappuram?",
+  "options": [
+   "Kerala Grameena Bank",
+   "Andhra Pradesh Grameena Bank",
+   "Tamil Nadu Grama Bank",
+   "Maharashtra Gramin Bank"
+  ],
+  "answer": 0,
+  "explain": "It is sponsored by Canara Bank.",
+  "section": "one-state-one-rrb"
+ },
+ {
+  "id": "types-of-banks-64",
+  "q": "Which bank sponsors Odisha Grameen Bank?",
+  "options": [
+   "UCO Bank",
+   "Indian Overseas Bank",
+   "Indian Bank",
+   "State Bank of India"
+  ],
+  "answer": 1,
+  "explain": "Its head office is in Bhubaneswar.",
+  "section": "one-state-one-rrb"
+ },
+ {
+  "id": "types-of-banks-65",
+  "q": "An urban co-operative bank with deposits of ₹5,000 crore falls in:",
+  "options": [
+   "Tier 4",
+   "Tier 2",
+   "Tier 3",
+   "Tier 1"
+  ],
+  "answer": 2,
+  "explain": "Tier 3 covers deposits from ₹1,000 crore to ₹10,000 crore.",
+  "section": "ucb-tiers-universal"
+ },
+ {
+  "id": "types-of-banks-66",
+  "q": "What minimum net worth must a small finance bank have to become a universal bank?",
+  "options": [
+   "₹100 crore",
+   "₹300 crore",
+   "₹500 crore",
+   "₹1,000 crore"
+  ],
+  "answer": 3,
+  "explain": "It must also be listed, profitable and have low NPAs.",
+  "section": "ucb-tiers-universal"
+ },
+ {
+  "id": "types-of-banks-67",
+  "q": "Which body is the registrar for the .bank.in domain?",
+  "options": [
+   "IDRBT",
+   "CERT-In",
+   "NPCI",
+   "NASSCOM"
+  ],
+  "answer": 0,
+  "explain": "The domain is meant only for Indian banks.",
+  "section": "ucb-tiers-universal"
  }
 ]

@@ -1,0 +1,531 @@
+{
+  "id": "capital-market-sebi",
+  "sections": [
+    {
+      "id": "evolution-sebi",
+      "title": "Capital market and the rise of SEBI",
+      "icon": "📈",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **capital market** moves long-term savings to companies and governments that need capital. New securities are sold in the **primary market**; after that investors trade them among themselves in the **secondary market**."
+        },
+        {
+          "type": "timeline",
+          "title": "Milestones",
+          "items": [
+            [
+              "1875",
+              "Bombay Stock Exchange, Asia’s oldest"
+            ],
+            [
+              "1947",
+              "Capital Issues (Control) Act; the Controller of Capital Issues (CCI) decides who can raise money"
+            ],
+            [
+              "12 April 1988",
+              "SEBI set up as a non-statutory body"
+            ],
+            [
+              "1992",
+              "Harshad Mehta scam; SEBI gets statutory powers (30 January); CCI abolished; NSE incorporated"
+            ],
+            [
+              "1996",
+              "Depositories Act; NSDL starts (CDSL follows in 1999)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "SEBI board: nine members",
+          "rows": [
+            [
+              "Chairperson",
+              "1, nominated by the Union Government"
+            ],
+            [
+              "Ministry of Finance",
+              "2 officials"
+            ],
+            [
+              "Reserve Bank of India",
+              "1 member"
+            ],
+            [
+              "Others",
+              "5 nominated by the Union Government, at least 3 of them whole-time"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Who hears appeals?",
+          "text": "Appeals against SEBI go to the **Securities Appellate Tribunal (SAT)**, Section 15K of the SEBI Act, 1992. From SAT the next stop is the **Supreme Court**, within 60 days."
+        },
+        {
+          "type": "mnemonic",
+          "title": "1-2-1-5",
+          "phrase": "Chair 1, Finance 2, RBI 1, Others 5: nine at the SEBI table."
+        }
+      ]
+    },
+    {
+      "id": "raising-money",
+      "title": "Ways a company raises money",
+      "icon": "🪙",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Issue methods",
+          "headers": [
+            "Method",
+            "Offered to",
+            "Key point"
+          ],
+          "rows": [
+            [
+              "IPO",
+              "Public",
+              "First public sale by an **unlisted** company"
+            ],
+            [
+              "FPO",
+              "Public",
+              "Further sale by a **listed** company"
+            ],
+            [
+              "Rights issue",
+              "Existing shareholders",
+              "In proportion to holding, usually at a discount"
+            ],
+            [
+              "Bonus issue",
+              "Existing shareholders",
+              "Free shares from reserves; **no new money**"
+            ],
+            [
+              "QIP",
+              "Qualified Institutional Buyers",
+              "Listed company; quick route"
+            ],
+            [
+              "Preferential issue",
+              "Selected investors",
+              "Shares or convertibles at a set price"
+            ],
+            [
+              "Private placement",
+              "Small chosen group",
+              "Fewer rules, faster, cheaper"
+            ],
+            [
+              "ESOP",
+              "Employees",
+              "Right to buy at a set price"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Types of preference shares",
+          "rows": [
+            [
+              "Cumulative",
+              "Missed dividends pile up and are paid later"
+            ],
+            [
+              "Non-cumulative",
+              "A missed dividend is lost"
+            ],
+            [
+              "Participating",
+              "Can share extra profit too"
+            ],
+            [
+              "Convertible",
+              "Can be changed into equity shares"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Rights or bonus?",
+          "text": "Rights shares are **paid for** and bring in capital. Bonus shares are **free** and only move reserves into share capital."
+        },
+        {
+          "type": "mnemonic",
+          "title": "QIB members",
+          "phrase": "Mutual funds, banks, insurers, pension and provident funds, foreign portfolio investors: big, informed money."
+        }
+      ]
+    },
+    {
+      "id": "market-terms",
+      "title": "Stock market terms",
+      "icon": "📚",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Trading terms",
+          "rows": [
+            [
+              "Bull and bear",
+              "A bull expects prices to rise; a bear expects them to fall"
+            ],
+            [
+              "Short selling",
+              "Selling shares you do not own, hoping to buy back cheaper"
+            ],
+            [
+              "Circuit breaker",
+              "An automatic halt when an index moves 10%, 15% or 20%"
+            ],
+            [
+              "Upper and lower circuit",
+              "Daily price limits for a share"
+            ],
+            [
+              "Kerb trading",
+              "Unofficial dealing outside exchange hours or floor"
+            ],
+            [
+              "Insider trading",
+              "Dealing on secret, price-sensitive information; illegal"
+            ],
+            [
+              "Badla",
+              "Old carry-forward system, banned in 2001; “undha badla” is backwardation paid by the seller"
+            ],
+            [
+              "Scrip",
+              "Any security or share traded"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Issue and company terms",
+          "rows": [
+            [
+              "Book building",
+              "Finding the issue price from bids within a price band"
+            ],
+            [
+              "Greenshoe option",
+              "Over-allotment of up to **15%** to steady the price after listing"
+            ],
+            [
+              "Delisting",
+              "Removing a share from an exchange"
+            ],
+            [
+              "Sweat equity",
+              "Shares given to employees or directors for know-how or effort"
+            ],
+            [
+              "At par, premium, discount",
+              "Equal to, above or below the face value"
+            ],
+            [
+              "EBITDA",
+              "Earnings Before Interest, Taxes, **Depreciation and Amortisation**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "EBIT or EBITDA?",
+          "text": "Some notes expand EBITDA as only “interest and taxes”. That is **EBIT**. The DA adds back depreciation and amortisation."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Bull up, Bear down",
+          "phrase": "A bull throws its horns up; a bear swipes its paw down."
+        }
+      ]
+    },
+    {
+      "id": "exchanges-ratings",
+      "title": "Exchanges and rating agencies",
+      "icon": "🏢",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Stock exchanges",
+          "headers": [
+            "Exchange",
+            "Set up",
+            "Index or note"
+          ],
+          "rows": [
+            [
+              "BSE",
+              "1875",
+              "Sensex (30 shares)"
+            ],
+            [
+              "NSE",
+              "1992 (M. J. Pherwani committee)",
+              "Nifty 50; first demutualised exchange in India"
+            ],
+            [
+              "OTCEI",
+              "1990 (as a company)",
+              "First fully computerised; for small companies"
+            ],
+            [
+              "MCX and NCDEX",
+              "2003",
+              "Commodity derivatives"
+            ],
+            [
+              "India INX and NSE IX",
+              "2017",
+              "International exchanges at GIFT City"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Credit rating agencies",
+          "headers": [
+            "Agency",
+            "Year"
+          ],
+          "rows": [
+            [
+              "CRISIL",
+              "1987-88"
+            ],
+            [
+              "ICRA",
+              "1991"
+            ],
+            [
+              "CARE",
+              "1993"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Volume leader",
+          "text": "By turnover, **NSE** leads by far in Indian equity trading. BSE has more listed companies."
+        },
+        {
+          "type": "mnemonic",
+          "title": "C-I-C: 88-91-93",
+          "phrase": "CRISIL, ICRA, CARE in order of birth."
+        }
+      ]
+    },
+    {
+      "id": "mf-2026",
+      "title": "SEBI’s mutual fund categories from 2026",
+      "icon": "🧺",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "On **26 February 2026** SEBI revised the rules on mutual fund categories so that scheme names match what they hold and fewer schemes look alike."
+        },
+        {
+          "type": "table",
+          "title": "What changed",
+          "headers": [
+            "Area",
+            "New rule"
+          ],
+          "rows": [
+            [
+              "Equity funds",
+              "The part outside the core equity holding can also go to gold, silver and InvITs, not only debt"
+            ],
+            [
+              "Sectoral and thematic funds",
+              "Overlap with other equity schemes up to **50%**; existing schemes get time to comply"
+            ],
+            [
+              "Value and contra funds",
+              "A fund house may run **both**, if overlap stays within 50%"
+            ],
+            [
+              "Solution-oriented schemes",
+              "**Dropped**: retirement and children’s funds are to be merged"
+            ],
+            [
+              "Life Cycle Funds",
+              "New: tenure 5 to 30 years in multiples of 5; up to six at a time"
+            ],
+            [
+              "Sectoral debt funds",
+              "New: debt of one sector, such as financial services, energy, infrastructure or housing"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Life Cycle Fund",
+          "text": "A fund with a target year. It holds more equity at first and shifts to safer assets as that year comes near (a “glide path”)."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Life Cycle: 5 to 30, six wheels",
+          "phrase": "Tenure 5, 10, 15, 20, 25 or 30 years: six choices, six funds."
+        }
+      ]
+    },
+    {
+      "id": "commodity-derivatives",
+      "title": "Derivatives and commodities",
+      "icon": "🌾",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **derivative** takes its value from something else: a share, index, currency, interest rate or commodity. It is used to **hedge** risk, to speculate or to balance a portfolio. The main types are forwards, futures, options and swaps."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Commodity derivatives",
+          "rows": [
+            [
+              "Law",
+              "Securities Contracts (Regulation) Act, 1956"
+            ],
+            [
+              "Commodities allowed",
+              "**91**, as per the study notes"
+            ],
+            [
+              "Farm goods",
+              "Wheat, chana, jeera, soybean and others"
+            ],
+            [
+              "Non-farm goods",
+              "Gold, silver, crude oil, natural gas, copper, zinc"
+            ],
+            [
+              "Exchanges",
+              "MCX (mostly metals and energy), NCDEX (mostly farm goods)"
+            ],
+            [
+              "Regulator",
+              "**SEBI**, since the Forward Markets Commission merged with it on 28 September 2015"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "layers",
+          "title": "Three tiers of regulation",
+          "items": [
+            [
+              "Central Government",
+              "Decides eligible commodities and policy"
+            ],
+            [
+              "SEBI",
+              "Regulates market and intermediaries"
+            ],
+            [
+              "Exchanges",
+              "Run trading and check compliance"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "SEBI’s capacity rule (from 11 May 2026)",
+          "rows": [
+            [
+              "Installed capacity",
+              "At least **2 times** the projected peak load (earlier 4 times the peak)"
+            ],
+            [
+              "Warning trigger",
+              "Act at once if use crosses **75%** of capacity"
+            ],
+            [
+              "Oversight",
+              "Standing Committee on Technology (SCOT)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "MCX and NCDEX",
+          "text": "Think **M** for Metals at MCX and **N** for Nature’s produce at NCDEX."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "BSE: 1875. SEBI: set up 1988, statutory powers 1992. Depositories Act: 1996.",
+    "Before SEBI, the Controller of Capital Issues (Act of 1947) approved public issues.",
+    "SEBI board has nine members: 1 chair, 2 Finance, 1 RBI, 5 others.",
+    "SAT hears appeals against SEBI; then the Supreme Court within 60 days.",
+    "Bonus issue brings no new capital; rights issue does.",
+    "QIP is for listed companies and institutional buyers only.",
+    "Greenshoe option: over-allotment of up to 15%.",
+    "Circuit breakers act at 10%, 15% and 20% index moves.",
+    "EBITDA: earnings before interest, taxes, depreciation and amortisation.",
+    "CRISIL, ICRA and CARE are credit rating agencies.",
+    "SEBI dropped solution-oriented funds and added Life Cycle Funds on 26 February 2026.",
+    "Life Cycle Funds: 5 to 30 years, in multiples of 5.",
+    "SEBI has regulated commodity derivatives since FMC merged with it in September 2015."
+  ],
+  "mindmap": {
+    "center": "Capital market",
+    "branches": [
+      {
+        "label": "SEBI",
+        "children": [
+          "Set up 1988",
+          "Statutory 1992",
+          "Nine members",
+          "SAT hears appeals"
+        ]
+      },
+      {
+        "label": "Issues",
+        "children": [
+          "IPO and FPO",
+          "Rights and bonus",
+          "QIP",
+          "Preferential"
+        ]
+      },
+      {
+        "label": "Terms",
+        "children": [
+          "Greenshoe",
+          "Circuit breaker",
+          "Book building",
+          "Short selling"
+        ]
+      },
+      {
+        "label": "Exchanges",
+        "children": [
+          "BSE 1875",
+          "NSE 1992",
+          "MCX and NCDEX"
+        ]
+      },
+      {
+        "label": "Funds 2026",
+        "children": [
+          "Life Cycle Funds",
+          "Sectoral debt funds",
+          "50% overlap cap"
+        ]
+      }
+    ]
+  }
+}

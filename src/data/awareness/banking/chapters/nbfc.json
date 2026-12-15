@@ -22,7 +22,7 @@
           "rows": [
             ["Legal form", "Must be a company registered under the Companies Act (the study material cites the 1956 Act; the 2013 Act has replaced it)."],
             ["Intent", "Wants to start the business of a non-banking financial institution as defined in Section 45-I(a) of the RBI Act, 1934."],
-            ["Minimum Net Owned Fund (NOF)", "₹200 lakh (that is ₹2 crore)."]
+            ["Minimum Net Owned Fund (NOF)", "**₹10 crore** for new NBFCs from **1 October 2022**. The older figure was ₹200 lakh (₹2 crore)."]
           ]
         },
         {
@@ -117,7 +117,7 @@
             ["Infrastructure Finance Company (IFC)", "Lends to infrastructure", "At least 75% of assets in infrastructure loans; NOF ₹300 crore; credit rating A or equivalent; CRAR 15%"],
             ["Systemically Important Core Investment Company (CIC)", "Holds shares and securities of group companies, takes public funds", "Asset size ₹100 crore or more; at least 90% of assets in group-company investments; at least 60% in equity shares of group companies"],
             ["Infrastructure Debt Fund (IDF-NBFC)", "Channels long-term debt into infrastructure projects through rupee or dollar bonds", "Bonds of minimum 5-year maturity; sponsored through Infrastructure Finance Companies"],
-            ["NBFC-MFI", "Non-deposit NBFC for microfinance", "At least 85% of assets are qualifying assets; loan up to ₹50,000 in the first cycle and ₹1,00,000 in later cycles"],
+            ["NBFC-MFI", "Non-deposit NBFC for microfinance", "At least **60%** of assets are qualifying assets since June 2025 (earlier 75%, and 85% before 2022); loans without collateral to households earning up to ₹3 lakh a year"],
             ["NBFC-Factors", "Non-deposit NBFC whose principal business is factoring", "Factoring assets at least 50% of total assets"],
             ["Mortgage Guarantee Company (MGC)", "Gives mortgage guarantees", "At least 90% of turnover or gross income from mortgage guarantee business; NOF ₹100 crore"],
             ["NBFC-NOFHC", "Financial institution through which promoters can set up a new bank", "Holding-company route for a bank"]
@@ -147,11 +147,11 @@
         {
           "type": "mnemonic",
           "title": "Percentages that matter",
-          "phrase": "Sixty asset, seventy-five infra, eighty-five micro, ninety core and mortgage, fifty factors.",
+          "phrase": "Sixty asset and micro, seventy-five infra, ninety core and mortgage, fifty factors.",
           "letters": [
             ["60%", "Asset Finance Company: assets and income from financing physical assets"],
             ["75%", "Infrastructure Finance Company: assets in infrastructure loans"],
-            ["85%", "NBFC-MFI: qualifying assets"],
+            ["60% MFI", "NBFC-MFI: qualifying assets (60% since June 2025; 85% is the old figure)"],
             ["90%", "Core Investment Company (group assets) and Mortgage Guarantee (turnover or income)"],
             ["50%", "NBFC-Factors: factoring assets in total assets"]
           ],
@@ -178,14 +178,7 @@
         {
           "type": "bullets",
           "title": "Important regulations",
-          "items": [
-            "NBFCs may accept or renew public deposits for a minimum of **12 months** and a maximum of **60 months**.",
-            "They cannot accept deposits repayable on demand.",
-            "The interest rate is prescribed by the RBI from time to time; the ceiling then was **12.5% per annum**, paid or compounded at rests not shorter than monthly.",
-            "NBFCs cannot offer gifts, incentives or any other additional benefit to depositors.",
-            "They must have a minimum investment grade credit rating.",
-            "Deposits with NBFCs are **not insured**, and repayment is **not guaranteed by the RBI**."
-          ]
+          "items": ["NBFCs may accept or renew public deposits for a minimum of **12 months** and a maximum of **60 months**.", "They cannot accept deposits repayable on demand.", "The interest rate is prescribed by the RBI from time to time; the ceiling then was **12.5% per annum**, paid or compounded at rests not shorter than monthly.", "NBFCs cannot offer gifts, incentives or any other additional benefit to depositors.", "They must have a minimum investment grade credit rating.", "Deposits with NBFCs are **not insured**, and repayment is **not guaranteed by the RBI**."]
         },
         {
           "type": "mnemonic",
@@ -232,31 +225,84 @@
           "text": "The RBI said that buying a stake of 26% or more in an NBFC, or a change of more than 30% of its directors, needs prior RBI permission."
         }
       ]
+    },
+    {
+      "id": "nbfc-rules-now",
+      "title": "NBFC rules today: layers, NOF and types",
+      "icon": "🧱",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Minimum Net Owned Fund by type",
+          "headers": ["Type of NBFC", "Minimum NOF"],
+          "rows": [
+            ["Most new NBFCs", "₹10 crore"],
+            ["Housing Finance Company", "₹20 crore"],
+            ["Mortgage Guarantee Company", "₹100 crore"],
+            ["Infrastructure Finance Company; Infrastructure Debt Fund", "₹300 crore"],
+            ["Standalone Primary Dealer", "₹150 crore (core only); ₹250 crore (with non-core)"],
+            ["Account Aggregator; P2P platform", "₹2 crore"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "pyramid",
+          "title": "Four layers of NBFCs",
+          "items": [
+            ["Top Layer", "Empty unless RBI sees very high risk"],
+            ["Upper Layer", "Large NBFCs picked by the RBI"],
+            ["Middle Layer", "Deposit takers; assets ₹1,000 crore plus"],
+            ["Base Layer", "Smaller NBFCs, P2P and AA"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Newer types of NBFC",
+          "rows": [
+            ["Investment and Credit Company (ICC)", "One category formed in 2019 by joining asset finance, loan and investment companies"],
+            ["Housing Finance Company (HFC)", "At least 60% of assets in housing finance and 50% in loans to individuals; regulated by the **RBI** since August 2019"],
+            ["Account Aggregator (NBFC-AA)", "Shares a customer’s financial data **with consent**; cannot use the data itself"],
+            ["P2P platform (NBFC-P2P)", "Joins lenders and borrowers online; does not lend its own money"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Who needs no RBI registration?",
+          "items": ["Insurers (IRDAI), stockbrokers, merchant bankers and AIFs (SEBI)", "Nidhi companies (Ministry of Corporate Affairs)", "Chit fund companies (State Governments)"]
+        },
+        {
+          "type": "table",
+          "title": "Infrastructure loans: lower risk weight from 1 April 2026",
+          "headers": ["Borrower has repaid", "Risk weight"],
+          "rows": [
+            ["At least 2% of the project debt", "75%"],
+            ["At least 5% of the project debt", "50%"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Words to know",
+          "rows": [
+            ["Shadow banking", "Lending outside the normal banking system, with lighter rules"],
+            ["Neo bank", "Online-only service that works with a licensed bank; it has no banking licence of its own in India"],
+            ["Complaint against an NBFC", "First the NBFC, then the RBI Ombudsman; HFCs are not covered"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "NOF ladder: 2-10-20-100-300",
+          "phrase": "AA and P2P 2; normal 10; housing 20; guarantee 100; infrastructure 300."
+        }
+      ]
     }
   ],
-  "revision": [
-    "NBFCs lend, invest, lease, do hire-purchase, insurance and chit business; they are regulated by the RBI and are not banks.",
-    "Minimum NOF for NBFC registration: ₹200 lakh; company must fall under Section 45-I(a) of the RBI Act, 1934.",
-    "NBFC features: low capital, easy loans, unsecured lending, rescheduling of loans, support for economic needs.",
-    "NBFCs cannot accept demand deposits, issue cheques on themselves or give DICGC deposit insurance.",
-    "NBFC deposits: minimum 12 months, maximum 60 months; ceiling 12.5% p.a.; no gifts; not insured; no RBI guarantee.",
-    "Asset Finance Company: at least 60% of assets and income from financing physical assets.",
-    "Infrastructure Finance Company: 75% infra assets, NOF ₹300 crore, rating A, CRAR 15%.",
-    "Systemically Important CIC: assets of ₹100 crore or more, 90% in group companies, 60% in group equity.",
-    "NBFC-MFI: 85% qualifying assets; loans up to ₹50,000 first cycle and ₹1,00,000 later cycles.",
-    "NBFC-Factors: factoring assets at least 50% of total assets.",
-    "Mortgage Guarantee Company: 90% of turnover or income from guarantees; NOF ₹100 crore.",
-    "Infrastructure Debt Fund: bonds of minimum 5-year maturity, sponsored through IFCs; NOFHC is the route to set up a bank.",
-    "SEBI regulates CIS; chit funds come under the Chit Funds Act, 1982 administered by states.",
-    "Ponzi and multi-level schemes earn from enrolling members, not from selling products.",
-    "CIBIL score is a 3-digit number used by banks and NBFCs; P2P limit under the 2017 directions was ₹10 lakh each."
-  ],
+  "revision": ["NBFCs lend, invest, lease, do hire-purchase, insurance and chit business; they are regulated by the RBI and are not banks.", "Minimum NOF for a new NBFC: ₹10 crore from 1 October 2022 (earlier ₹200 lakh).", "NBFC features: low capital, easy loans, unsecured lending, rescheduling of loans, support for economic needs.", "NBFCs cannot accept demand deposits, issue cheques on themselves or give DICGC deposit insurance.", "NBFC deposits: minimum 12 months, maximum 60 months; ceiling 12.5% p.a.; no gifts; not insured; no RBI guarantee.", "Asset Finance Company: at least 60% of assets and income from financing physical assets.", "Infrastructure Finance Company: 75% infra assets, NOF ₹300 crore, rating A, CRAR 15%.", "Systemically Important CIC: assets of ₹100 crore or more, 90% in group companies, 60% in group equity.", "NBFC-MFI: at least 60% qualifying assets since June 2025 (earlier 75%, 85% before that).", "NBFC-Factors: factoring assets at least 50% of total assets.", "Mortgage Guarantee Company: 90% of turnover or income from guarantees; NOF ₹100 crore.", "Infrastructure Debt Fund: bonds of minimum 5-year maturity, sponsored through IFCs; NOFHC is the route to set up a bank.", "SEBI regulates CIS; chit funds come under the Chit Funds Act, 1982 administered by states.", "Ponzi and multi-level schemes earn from enrolling members, not from selling products.", "CIBIL score is a 3-digit number used by banks and NBFCs; P2P limit under the 2017 directions was ₹10 lakh each.", "NBFC layers: Base, Middle, Upper and Top; the Top Layer is normally empty."],
   "mindmap": {
     "center": "NBFCs in India",
     "branches": [
       {
         "label": "Meaning and registration",
-        "children": ["RBI-regulated lender", "Company with NOF ₹200 lakh", "Section 45-I(a) RBI Act", "Not agri or trade firms"]
+        "children": ["RBI-regulated lender", "NOF ₹10 crore (new)", "Section 45-I(a) RBI Act", "Not agri or trade firms"]
       },
       {
         "label": "Features",
@@ -268,7 +314,7 @@
       },
       {
         "label": "Types (10)",
-        "children": ["AFC 60%", "IFC 75% and NOF ₹300 cr", "CIC 90% and 60%", "MFI 85%", "Factors 50%", "MGC 90% and ₹100 cr"]
+        "children": ["AFC 60%", "IFC 75% and NOF ₹300 cr", "CIC 90% and 60%", "MFI 60% (was 85%)", "Factors 50%", "MGC 90% and ₹100 cr"]
       },
       {
         "label": "Deposit rules",

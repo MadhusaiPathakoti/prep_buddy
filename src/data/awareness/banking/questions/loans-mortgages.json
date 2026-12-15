@@ -1,0 +1,275 @@
+[
+  {
+    "id": "loans-mortgages-01",
+    "q": "Which of these is a feature of an unsecured loan?",
+    "options": [
+      "It carries a lower rate than a secured loan",
+      "The lender holds collateral",
+      "It is always repayable on demand",
+      "It depends mainly on income and credit score"
+    ],
+    "answer": 3,
+    "explain": "With no collateral, the lender relies on the borrower’s income and credit history and charges more.",
+    "section": "loan-basics"
+  },
+  {
+    "id": "loans-mortgages-02",
+    "q": "A loan given below market rates or with a long grace period is called a:",
+    "options": [
+      "Demand loan",
+      "Bullet loan",
+      "Soft loan",
+      "Subprime loan"
+    ],
+    "answer": 2,
+    "explain": "Soft or concessional loans are common in development finance.",
+    "section": "loan-basics"
+  },
+  {
+    "id": "loans-mortgages-03",
+    "q": "A loan that the lender can recall at any time is a:",
+    "options": [
+      "Term loan",
+      "Demand loan",
+      "Lease loan",
+      "Subsidised loan"
+    ],
+    "answer": 1,
+    "explain": "Demand loans have no fixed repayment schedule.",
+    "section": "loan-basics"
+  },
+  {
+    "id": "loans-mortgages-04",
+    "q": "The tenure of a loan against a fixed deposit:",
+    "options": [
+      "Cannot go beyond the maturity of the deposit",
+      "Has no limit",
+      "Can be double the deposit period",
+      "Is always five years"
+    ],
+    "answer": 0,
+    "explain": "The FD is the security, so the loan must end by the time it matures.",
+    "section": "secured-loans"
+  },
+  {
+    "id": "loans-mortgages-05",
+    "q": "Under the rules effective 1 April 2026, what is the maximum LTV for a consumption gold loan of ₹2 lakh?",
+    "options": [
+      "80%",
+      "85%",
+      "75%",
+      "65%"
+    ],
+    "answer": 1,
+    "explain": "Loans up to ₹2.5 lakh can go up to 85%; above ₹2.5 lakh up to ₹5 lakh 80%; above ₹5 lakh 75%.",
+    "section": "secured-loans"
+  },
+  {
+    "id": "loans-mortgages-06",
+    "q": "Gold worth ₹10 lakh is pledged for a loan at 75% LTV. What is the largest loan possible?",
+    "options": [
+      "₹10 lakh",
+      "₹8.5 lakh",
+      "₹2.5 lakh",
+      "₹7.5 lakh"
+    ],
+    "answer": 3,
+    "explain": "LTV = loan ÷ value, so 75% of ₹10 lakh is ₹7.5 lakh.",
+    "section": "secured-loans"
+  },
+  {
+    "id": "loans-mortgages-07",
+    "q": "In which facility does the bank pay a third party only if its own customer defaults?",
+    "options": [
+      "Bank guarantee",
+      "Letter of credit",
+      "Bill discounting",
+      "Cash credit"
+    ],
+    "answer": 0,
+    "explain": "A guarantee is a back-up promise. A letter of credit is a primary promise to pay on documents.",
+    "section": "business-finance"
+  },
+  {
+    "id": "loans-mortgages-08",
+    "q": "Under a letter of credit, the bank’s assurance of payment is given to the:",
+    "options": [
+      "Carrier",
+      "Buyer",
+      "Seller",
+      "Insurer"
+    ],
+    "answer": 2,
+    "explain": "It protects the seller against the buyer’s failure to pay.",
+    "section": "business-finance"
+  },
+  {
+    "id": "loans-mortgages-09",
+    "q": "The credit limit under the SME Credit Card scheme is up to:",
+    "options": [
+      "₹5 lakh",
+      "₹1 lakh",
+      "₹10 lakh",
+      "₹50 lakh"
+    ],
+    "answer": 2,
+    "explain": "It gives cash credit or a term loan to small traders, units and transport operators.",
+    "section": "business-finance"
+  },
+  {
+    "id": "loans-mortgages-10",
+    "q": "In lease finance, who legally owns the asset during the lease?",
+    "options": [
+      "Guarantor",
+      "Lessor",
+      "Supplier",
+      "Lessee"
+    ],
+    "answer": 1,
+    "explain": "The lessor buys and owns the asset; the lessee pays rent to use it.",
+    "section": "business-finance"
+  },
+  {
+    "id": "loans-mortgages-11",
+    "q": "In which mortgage does the lender take possession and collect rent from the property?",
+    "options": [
+      "English mortgage",
+      "Simple mortgage",
+      "Equitable mortgage",
+      "Usufructuary mortgage"
+    ],
+    "answer": 3,
+    "explain": "Usufruct means the right to use and enjoy the fruits of property.",
+    "section": "mortgage-types"
+  },
+  {
+    "id": "loans-mortgages-12",
+    "q": "In a simple mortgage, possession of the property stays with the:",
+    "options": [
+      "Mortgagor",
+      "Court",
+      "Registrar",
+      "Mortgagee"
+    ],
+    "answer": 0,
+    "explain": "The borrower (mortgagor) keeps possession. The lender can have it sold on default.",
+    "section": "mortgage-types"
+  },
+  {
+    "id": "loans-mortgages-13",
+    "q": "In which mortgage is ownership transferred to the lender and returned after repayment on a fixed date?",
+    "options": [
+      "Usufructuary mortgage",
+      "Simple mortgage",
+      "English mortgage",
+      "Equitable mortgage"
+    ],
+    "answer": 2,
+    "explain": "The absolute transfer, with a promise of re-transfer, marks an English mortgage.",
+    "section": "mortgage-types"
+  },
+  {
+    "id": "loans-mortgages-14",
+    "q": "A mortgage created by depositing title deeds is also called:",
+    "options": [
+      "Anomalous mortgage",
+      "Equitable mortgage",
+      "Reverse mortgage",
+      "Subprime mortgage"
+    ],
+    "answer": 1,
+    "explain": "Title deeds are handed over with intent to create security.",
+    "section": "mortgage-types"
+  },
+  {
+    "id": "loans-mortgages-15",
+    "q": "Loans to borrowers with weak credit histories at higher rates are called:",
+    "options": [
+      "Subvention loans",
+      "Concessional loans",
+      "Prime loans",
+      "Subprime loans"
+    ],
+    "answer": 3,
+    "explain": "Subprime mortgage defaults led to the 2008 crisis in the USA.",
+    "section": "mortgage-types"
+  },
+  {
+    "id": "loans-mortgages-16",
+    "q": "A mortgage is a charge created on:",
+    "options": [
+      "Immovable property",
+      "Bank deposits",
+      "Goods in stock",
+      "Life insurance policies"
+    ],
+    "answer": 0,
+    "explain": "Goods are pledged or hypothecated; policies are assigned; mortgages are for immovable property.",
+    "section": "mortgage-types"
+  },
+  {
+    "id": "loans-mortgages-17",
+    "q": "A home loan with a fixed rate for three years and a floating rate after that is called:",
+    "options": [
+      "Simple mortgage",
+      "English mortgage",
+      "Fixed-rate mortgage",
+      "Adjustable-rate mortgage"
+    ],
+    "answer": 3,
+    "explain": "It begins fixed and later becomes variable.",
+    "section": "mortgage-terms"
+  },
+  {
+    "id": "loans-mortgages-18",
+    "q": "Which body has been the regulator of housing finance companies since August 2019?",
+    "options": [
+      "NHB",
+      "RBI",
+      "SIDBI",
+      "SEBI"
+    ],
+    "answer": 1,
+    "explain": "The power moved from NHB to the RBI. NHB continues with supervision and refinance.",
+    "section": "mortgage-terms"
+  },
+  {
+    "id": "loans-mortgages-19",
+    "q": "The RBI’s Pre-payment Charges on Loans Directions, 2025 apply to loans sanctioned or renewed from:",
+    "options": [
+      "1 January 2026",
+      "1 April 2025",
+      "1 April 2026",
+      "1 July 2025"
+    ],
+    "answer": 0,
+    "explain": "From that date eligible floating-rate loans carry no pre-payment charge.",
+    "section": "loan-rules-2025"
+  },
+  {
+    "id": "loans-mortgages-20",
+    "q": "The 2025 ban on pre-payment charges is aimed at which loans?",
+    "options": [
+      "All fixed-rate loans",
+      "Only gold loans",
+      "Floating-rate loans to individuals and small enterprises",
+      "Loans to large companies"
+    ],
+    "answer": 2,
+    "explain": "Fixed-rate loans may still carry a charge if it is disclosed in the Key Facts Statement.",
+    "section": "loan-rules-2025"
+  },
+  {
+    "id": "loans-mortgages-21",
+    "q": "Which document must disclose loan charges clearly to a borrower?",
+    "options": [
+      "Title deed",
+      "Letter of credit",
+      "Key Facts Statement",
+      "Bill of lading"
+    ],
+    "answer": 2,
+    "explain": "The KFS lists the rate, fees and other key terms in a standard form.",
+    "section": "loan-rules-2025"
+  }
+]

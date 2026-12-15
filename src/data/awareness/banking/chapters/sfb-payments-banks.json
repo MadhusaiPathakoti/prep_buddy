@@ -143,7 +143,7 @@
             ["Minimum paid-up equity", "₹100 crore (as per the original guidelines in the book)"],
             ["Promoter stake", "At least 40% initially, to be brought down to 26% within 12 years of starting business"],
             ["Foreign holding", "As per the FDI policy for private sector banks, as amended from time to time"],
-            ["Priority sector lending", "75% of Adjusted Net Bank Credit (ANBC) must go to PSL-eligible sectors"],
+            ["Priority sector lending", "**60%** of Adjusted Net Bank Credit (ANBC) must go to PSL-eligible sectors from 2025-26 (it was 75%)"],
             ["Loan profile", "At least 50% of the loan portfolio must be loans and advances of up to ₹25 lakh"],
             ["Reserves", "Must maintain CRR and SLR as per RBI norms"]
           ]
@@ -161,16 +161,12 @@
         {
           "type": "bullets",
           "title": "Challenges SFBs face",
-          "items": [
-            "They must compete with existing public sector banks and RRBs.",
-            "Microfinance institutions and NBFCs specialise in micro lending with little banking exposure, so they must hire and train talent from the banking industry.",
-            "The cost of mobilising deposits is higher because they serve rural and underserved segments."
-          ]
+          "items": ["They must compete with existing public sector banks and RRBs.", "Microfinance institutions and NBFCs specialise in micro lending with little banking exposure, so they must hire and train talent from the banking industry.", "The cost of mobilising deposits is higher because they serve rural and underserved segments."]
         },
         {
           "type": "mnemonic",
           "title": "SFB numbers: 75 – 50 – 25",
-          "phrase": "SFB = 75-50-25: 75% to priority sector, 50% of loans small, and the small means up to ₹25 lakh.",
+          "phrase": "SFB = 60-50-25: 60% to priority sector, 50% of loans small, and small means up to ₹25 lakh.",
           "letters": [
             ["75", "% of ANBC to be lent to priority sector"],
             ["50", "% of the loan book must be loans up to ₹25 lakh"],
@@ -230,13 +226,7 @@
         {
           "type": "bullets",
           "title": "Challenges for payments banks",
-          "items": [
-            "Low revenue: with no lending, income initially comes from remittance charges and operating efficiency.",
-            "The 75% government-securities requirement limits earnings from the deposit base.",
-            "Banks already offer most services payments banks can, so a differentiated offer is hard.",
-            "Instruments like Kisan Vikas Patra and gold bonds give better returns.",
-            "Jan Dhan experience shows many no-frills accounts stay dormant, hurting viability."
-          ]
+          "items": ["Low revenue: with no lending, income initially comes from remittance charges and operating efficiency.", "The 75% government-securities requirement limits earnings from the deposit base.", "Banks already offer most services payments banks can, so a differentiated offer is hard.", "Instruments like Kisan Vikas Patra and gold bonds give better returns.", "Jan Dhan experience shows many no-frills accounts stay dormant, hurting viability."]
         },
         {
           "type": "mnemonic",
@@ -272,7 +262,7 @@
             ["Deposits", "Accepts deposits, no per-person cap", "Demand deposits only, capped per person"],
             ["Minimum paid-up equity", "₹100 crore (original norm)", "₹100 crore"],
             ["Promoter stake", "40%, falling to 26% in 12 years", "40% for first five years"],
-            ["Priority sector lending", "75% of ANBC", "Not applicable (no loans)"],
+            ["Priority sector lending", "60% of ANBC (75% till 2024-25)", "Not applicable (no loans)"],
             ["Where funds go", "Loans to small units; CRR/SLR as per norms", "Minimum 75% in government securities"],
             ["Credit cards", "Not highlighted in the book", "Not allowed"],
             ["Area of operation", "No restriction", "Pan-India services via channels and BCs"],
@@ -328,10 +318,7 @@
         {
           "type": "bullets",
           "title": "Two delivery mechanisms",
-          "items": [
-            "Relationship-based banking for individual entrepreneurs and small businesses.",
-            "Group-based models, where several entrepreneurs together apply for loans and other services."
-          ]
+          "items": ["Relationship-based banking for individual entrepreneurs and small businesses.", "Group-based models, where several entrepreneurs together apply for loans and other services."]
         },
         {
           "type": "keyvalue",
@@ -453,14 +440,7 @@
         {
           "type": "bullets",
           "title": "Other guidelines mentioned",
-          "items": [
-            "Branches in urban areas: banks may merge, shift or close them at their own discretion; this freedom is not valid for rural areas.",
-            "Closing, merging or shifting a rural branch or a sole semi-urban branch needs prior approval of the District Level Review Committee (DLRC) or District Consultative Committee (DCC).",
-            "NBFC mergers: NBFCs (deposit-taking and non-deposit-taking) need RBI’s prior approval before buying shares of other NBFCs or merging/acquiring; infringement can cost the registration.",
-            "Prior written RBI clearance is also required before approaching a Court or Tribunal for a merger or amalgamation order.",
-            "Minors above 10 years can open and independently operate savings accounts and use ATM and cheque facilities.",
-            "All minors can open savings, fixed or recurring deposits through a natural or legally appointed guardian; banks decide the minimum documents."
-          ]
+          "items": ["Branches in urban areas: banks may merge, shift or close them at their own discretion; this freedom is not valid for rural areas.", "Closing, merging or shifting a rural branch or a sole semi-urban branch needs prior approval of the District Level Review Committee (DLRC) or District Consultative Committee (DCC).", "NBFC mergers: NBFCs (deposit-taking and non-deposit-taking) need RBI’s prior approval before buying shares of other NBFCs or merging/acquiring; infringement can cost the registration.", "Prior written RBI clearance is also required before approaching a Court or Tribunal for a merger or amalgamation order.", "Minors above 10 years can open and independently operate savings accounts and use ATM and cheque facilities.", "All minors can open savings, fixed or recurring deposits through a natural or legally appointed guardian; banks decide the minimum documents."]
         },
         {
           "type": "mnemonic",
@@ -564,23 +544,7 @@
       ]
     }
   ],
-  "revision": [
-    "RBI released licensing guidelines for payments banks on 27 November 2014; the concept was first discussed in 2007.",
-    "In-principle approvals: payments banks in August 2015 and 10 small finance banks in September 2015.",
-    "SFBs were recommended by the Nachiket Mor Committee on financial inclusion.",
-    "SFB: ₹100 crore minimum paid-up equity (original norm); promoter stake 40% falling to 26% in 12 years.",
-    "SFB must lend 75% of ANBC to priority sector and keep at least 50% of loans at up to ₹25 lakh.",
-    "SFBs can sell forex, mutual funds and insurance and may convert into a full bank; they cannot set up non-banking subsidiaries.",
-    "Payments bank: ₹100 crore capital; at least 75% in government securities and at most 25% with other banks.",
-    "Payments banks hold demand deposits up to ₹2 lakh per person (earlier ₹1 lakh) and promoters keep 40% for five years.",
-    "Payments banks cannot lend, issue credit cards, handle cross-border remittances or accept NRI deposits.",
-    "Airtel was the first to launch a payments bank (Rajasthan, 2017); IPPB was launched on 1 September 2018 and is 100% government owned.",
-    "Micro-loans in India are those below ₹1 lakh; Muhammad Yunus pioneered micro-finance; a JLG has 4-10 members and was started by NABARD.",
-    "Local Area Bank scheme: August 1996, two or three contiguous districts, minimum capital ₹5 crore.",
-    "New private banks (Feb 2013): NOFHC holds 40% for five years then 15% in 12 years; ₹500 crore capital; 25% rural branches; 40% PSL target.",
-    "Minors above 10 years can operate savings accounts independently; accounts become inoperative after two years without transactions.",
-    "Dubai Islamic Bank (1975) was the first full-fledged Islamic bank; Islamic banking forbids interest and promotes profit-and-loss sharing."
-  ],
+  "revision": ["RBI released licensing guidelines for payments banks on 27 November 2014; the concept was first discussed in 2007.", "In-principle approvals: payments banks in August 2015 and 10 small finance banks in September 2015.", "SFBs were recommended by the Nachiket Mor Committee on financial inclusion.", "SFB: ₹100 crore minimum paid-up equity (original norm); promoter stake 40% falling to 26% in 12 years.", "SFB must lend 60% of ANBC to priority sector (75% till 2024-25) and keep 50% of loans at up to ₹25 lakh.", "SFBs can sell forex, mutual funds and insurance and may convert into a full bank; they cannot set up non-banking subsidiaries.", "Payments bank: ₹100 crore capital; at least 75% in government securities and at most 25% with other banks.", "Payments banks hold demand deposits up to ₹2 lakh per person (earlier ₹1 lakh) and promoters keep 40% for five years.", "Payments banks cannot lend, issue credit cards, handle cross-border remittances or accept NRI deposits.", "Airtel was the first to launch a payments bank (Rajasthan, 2017); IPPB was launched on 1 September 2018 and is 100% government owned.", "Micro-loans in India are those below ₹1 lakh; Muhammad Yunus pioneered micro-finance; a JLG has 4-10 members and was started by NABARD.", "Local Area Bank scheme: August 1996, two or three contiguous districts, minimum capital ₹5 crore.", "New private banks (Feb 2013): NOFHC holds 40% for five years then 15% in 12 years; ₹500 crore capital; 25% rural branches; 40% PSL target.", "Minors above 10 years can operate savings accounts independently; accounts become inoperative after two years without transactions.", "Dubai Islamic Bank (1975) was the first full-fledged Islamic bank; Islamic banking forbids interest and promotes profit-and-loss sharing."],
   "mindmap": {
     "center": "SFBs & Payments Banks",
     "branches": [

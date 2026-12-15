@@ -718,5 +718,18 @@
     "answer": 1,
     "explain": "LIC is governed by the Insurance Act 1938, the LIC Act 1956, the LIC Regulations 1959 and the IRDAI regulations.",
     "section": "lic"
+  },
+  {
+    "id": "insurance-56",
+    "q": "Which Act raised the FDI limit in insurers to 100%?",
+    "options": [
+      "IRDA Act, 1999",
+      "Insurance Laws (Amendment) Act, 2015",
+      "General Insurance Business (Nationalisation) Act, 1972",
+      "Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025"
+    ],
+    "answer": 3,
+    "explain": "The 2015 Act had set the limit at 49%.",
+    "section": "reforms-developments"
   }
 ]

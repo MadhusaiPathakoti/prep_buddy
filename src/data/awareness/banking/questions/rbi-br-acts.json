@@ -1,0 +1,275 @@
+[
+  {
+    "id": "rbi-br-acts-01",
+    "q": "What is the maximum number of members on the RBI’s Central Board?",
+    "options": [
+      "21",
+      "15",
+      "18",
+      "25"
+    ],
+    "answer": 0,
+    "explain": "Governor 1, Deputy Governors up to 4, Local Board directors 4, other directors 10, government officials 2.",
+    "section": "rbi-act-basics"
+  },
+  {
+    "id": "rbi-br-acts-02",
+    "q": "For how many years are the nominated directors of the RBI’s Central Board appointed?",
+    "options": [
+      "3 years",
+      "4 years",
+      "2 years",
+      "5 years"
+    ],
+    "answer": 1,
+    "explain": "Section 8 sets a four-year term for nominated directors.",
+    "section": "rbi-act-basics"
+  },
+  {
+    "id": "rbi-br-acts-03",
+    "q": "Under which section can the Central Government give directions to the RBI in the public interest?",
+    "options": [
+      "Section 22 of the RBI Act",
+      "Section 42 of the RBI Act",
+      "Section 35A of the BR Act",
+      "Section 7 of the RBI Act"
+    ],
+    "answer": 3,
+    "explain": "Such directions are given after consulting the Governor.",
+    "section": "rbi-act-basics"
+  },
+  {
+    "id": "rbi-br-acts-04",
+    "q": "Which section of the RBI Act gives it the sole right to issue bank notes?",
+    "options": [
+      "Section 42",
+      "Section 17",
+      "Section 22",
+      "Section 24"
+    ],
+    "answer": 2,
+    "explain": "Section 24 is about the denominations of notes.",
+    "section": "rbi-act-sections"
+  },
+  {
+    "id": "rbi-br-acts-05",
+    "q": "The Cash Reserve Ratio is maintained under which provision?",
+    "options": [
+      "Section 24 of the BR Act, 1949",
+      "Section 17 of the BR Act, 1949",
+      "Section 42 of the RBI Act, 1934",
+      "Section 22 of the RBI Act, 1934"
+    ],
+    "answer": 2,
+    "explain": "SLR is under Section 24 of the BR Act.",
+    "section": "rbi-act-sections"
+  },
+  {
+    "id": "rbi-br-acts-06",
+    "q": "Scheduled banks are listed in which schedule of the RBI Act?",
+    "options": [
+      "Second Schedule",
+      "Third Schedule",
+      "Fifth Schedule",
+      "First Schedule"
+    ],
+    "answer": 0,
+    "explain": "They need paid-up capital and reserves of at least ₹5 lakh.",
+    "section": "rbi-act-sections"
+  },
+  {
+    "id": "rbi-br-acts-07",
+    "q": "NBFCs are registered with the RBI under which section of the RBI Act?",
+    "options": [
+      "Section 58",
+      "Section 42",
+      "Section 45ZB",
+      "Section 45-IA"
+    ],
+    "answer": 3,
+    "explain": "Section 45ZB is about the Monetary Policy Committee.",
+    "section": "rbi-act-sections"
+  },
+  {
+    "id": "rbi-br-acts-08",
+    "q": "Section 58 of the RBI Act deals with the:",
+    "options": [
+      "Cash reserves of banks",
+      "Power of the Central Board to make regulations",
+      "Inspection of banks",
+      "Issue of bank notes"
+    ],
+    "answer": 1,
+    "explain": "The Board can frame regulations with the earlier sanction of the Central Government.",
+    "section": "rbi-act-sections"
+  },
+  {
+    "id": "rbi-br-acts-09",
+    "q": "The Monetary Policy Committee is constituted under:",
+    "options": [
+      "Section 45ZB of the RBI Act",
+      "Section 56 of the BR Act",
+      "Section 21 of the RBI Act",
+      "Section 22 of the BR Act"
+    ],
+    "answer": 0,
+    "explain": "Section 45ZA sets the inflation target and Section 45ZB the committee.",
+    "section": "rbi-act-sections"
+  },
+  {
+    "id": "rbi-br-acts-10",
+    "q": "What was the Banking Regulation Act, 1949 first called?",
+    "options": [
+      "Indian Banks Act",
+      "Bank Nationalisation Act",
+      "Banking Companies Act",
+      "Banking Laws Act"
+    ],
+    "answer": 2,
+    "explain": "The present name applies from 1 March 1966.",
+    "section": "br-act-basics"
+  },
+  {
+    "id": "rbi-br-acts-11",
+    "q": "Under which section of the BR Act does the RBI license banks?",
+    "options": [
+      "Section 35",
+      "Section 22",
+      "Section 17",
+      "Section 24"
+    ],
+    "answer": 1,
+    "explain": "Do not confuse it with Section 22 of the RBI Act, which covers note issue.",
+    "section": "br-act-basics"
+  },
+  {
+    "id": "rbi-br-acts-12",
+    "q": "SLR is prescribed under which section of the BR Act, 1949?",
+    "options": [
+      "Section 42",
+      "Section 22",
+      "Section 56",
+      "Section 24"
+    ],
+    "answer": 3,
+    "explain": "Section 42 belongs to the RBI Act and is about CRR.",
+    "section": "br-act-basics"
+  },
+  {
+    "id": "rbi-br-acts-13",
+    "q": "Which section of the BR Act applies it to co-operative banks?",
+    "options": [
+      "Section 5",
+      "Section 56",
+      "Section 20",
+      "Section 45"
+    ],
+    "answer": 1,
+    "explain": "Section 56 modifies the Act for co-operative banks.",
+    "section": "br-act-basics"
+  },
+  {
+    "id": "rbi-br-acts-14",
+    "q": "Under Section 17 of the BR Act, a bank must transfer at least what share of its profit to the reserve fund?",
+    "options": [
+      "5%",
+      "50%",
+      "20%",
+      "10%"
+    ],
+    "answer": 2,
+    "explain": "The statutory minimum is 20% of each year’s profit.",
+    "section": "br-act-basics"
+  },
+  {
+    "id": "rbi-br-acts-15",
+    "q": "RBI’s power to inspect a bank’s books comes from which section of the BR Act?",
+    "options": [
+      "Section 8",
+      "Section 19",
+      "Section 24",
+      "Section 35"
+    ],
+    "answer": 3,
+    "explain": "Section 35A lets it give directions.",
+    "section": "br-act-basics"
+  },
+  {
+    "id": "rbi-br-acts-16",
+    "q": "Restrictions on bank loans to its own directors are in which section of the BR Act?",
+    "options": [
+      "Section 20",
+      "Section 23",
+      "Section 26A",
+      "Section 6"
+    ],
+    "answer": 0,
+    "explain": "Section 20 restricts loans and advances to directors and their interests.",
+    "section": "br-act-basics"
+  },
+  {
+    "id": "rbi-br-acts-17",
+    "q": "The Banking Laws (Amendment) Act, 2025 raised the “substantial interest” limit from ₹5 lakh to:",
+    "options": [
+      "₹2 crore",
+      "₹10 lakh",
+      "₹50 lakh",
+      "₹5 crore"
+    ],
+    "answer": 0,
+    "explain": "The ₹5 lakh figure had stood since 1968.",
+    "section": "amendments"
+  },
+  {
+    "id": "rbi-br-acts-18",
+    "q": "After the 2025 amendment, the maximum term of a director of a co-operative bank (not chairperson or whole-time) is:",
+    "options": [
+      "12 years",
+      "8 years",
+      "5 years",
+      "10 years"
+    ],
+    "answer": 3,
+    "explain": "It was raised from 8 years to match the Constitution (97th Amendment).",
+    "section": "amendments"
+  },
+  {
+    "id": "rbi-br-acts-19",
+    "q": "Under the 2025 Act, unclaimed dividends of public sector banks can be transferred to the:",
+    "options": [
+      "Consolidated Fund of India",
+      "Senior Citizens’ Welfare Fund",
+      "Investor Education and Protection Fund",
+      "DEA Fund"
+    ],
+    "answer": 2,
+    "explain": "This brings public sector banks in line with other companies.",
+    "section": "amendments"
+  },
+  {
+    "id": "rbi-br-acts-20",
+    "q": "In which city is the Indian Institute of Bank Management located?",
+    "options": [
+      "Hyderabad",
+      "Guwahati",
+      "Pune",
+      "Mumbai"
+    ],
+    "answer": 1,
+    "explain": "IIBM serves the North-East. NIBM is in Pune.",
+    "section": "rbi-institutes"
+  },
+  {
+    "id": "rbi-br-acts-21",
+    "q": "The College of Supervisors was set up by the:",
+    "options": [
+      "Indian Banks’ Association",
+      "NABARD",
+      "Reserve Bank of India",
+      "SEBI"
+    ],
+    "answer": 2,
+    "explain": "It trains staff in regulation and supervision.",
+    "section": "rbi-institutes"
+  }
+]

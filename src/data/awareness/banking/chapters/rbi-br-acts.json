@@ -1,0 +1,473 @@
+{
+  "id": "rbi-br-acts",
+  "sections": [
+    {
+      "id": "rbi-act-basics",
+      "title": "RBI Act, 1934: the bank and its board",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Reserve Bank of India Act, 1934** created the RBI. Under **Section 3** it is a **body corporate**: it has perpetual succession and a common seal, and it can sue and be sued in its own name."
+        },
+        {
+          "type": "table",
+          "title": "Central Board of Directors (Section 8): up to 21 members",
+          "headers": [
+            "Member",
+            "Number",
+            "Type"
+          ],
+          "rows": [
+            [
+              "Governor",
+              "1",
+              "Official; heads the Board"
+            ],
+            [
+              "Deputy Governors",
+              "Up to 4",
+              "Official"
+            ],
+            [
+              "Directors from Local Boards",
+              "4",
+              "Non-official"
+            ],
+            [
+              "Other directors nominated by the Centre",
+              "10",
+              "Non-official"
+            ],
+            [
+              "Government officials",
+              "2",
+              "Non-official"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Keep in mind",
+          "items": [
+            "The Central Government appoints or nominates every member.",
+            "Nominated directors serve **four years**.",
+            "**Section 7** lets the Centre give directions to the RBI in the public interest, after consulting the Governor.",
+            "**Section 9** sets up the Local Boards (West, East, North, South)."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "One official or two?",
+          "text": "Many older notes show one government official and a total of 20. The Act now provides for **two**, which takes the maximum to **21**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "1-4-4-10-2",
+          "phrase": "One Governor, four deputies, four local, ten nominated, two officials: 21."
+        }
+      ]
+    },
+    {
+      "id": "rbi-act-sections",
+      "title": "RBI Act: sections asked in exams",
+      "icon": "📑",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Sections of the RBI Act, 1934",
+          "headers": [
+            "Section",
+            "About"
+          ],
+          "rows": [
+            [
+              "3",
+              "Establishment of the RBI"
+            ],
+            [
+              "7",
+              "Central Government directions to the RBI"
+            ],
+            [
+              "8",
+              "Central Board of Directors"
+            ],
+            [
+              "9",
+              "Local Boards"
+            ],
+            [
+              "17",
+              "Business the RBI may carry on"
+            ],
+            [
+              "18",
+              "Emergency loans and credit in the interest of trade, industry and agriculture"
+            ],
+            [
+              "21",
+              "Management of public debt and government banking business"
+            ],
+            [
+              "22",
+              "**Sole right to issue bank notes**"
+            ],
+            [
+              "24",
+              "Denominations of notes (up to ₹10,000)"
+            ],
+            [
+              "26",
+              "Legal tender character of notes"
+            ],
+            [
+              "28",
+              "Refund of lost, stolen or mutilated notes"
+            ],
+            [
+              "31",
+              "Only the RBI or the Centre can issue demand bills and bearer promissory notes"
+            ],
+            [
+              "42",
+              "**Cash Reserve Ratio (CRR)** of scheduled banks"
+            ],
+            [
+              "45-IA",
+              "Registration of NBFCs"
+            ],
+            [
+              "45ZA and 45ZB",
+              "Inflation target; Monetary Policy Committee"
+            ],
+            [
+              "49",
+              "Publication of the Bank Rate"
+            ],
+            [
+              "58",
+              "Central Board’s power to make regulations"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Second Schedule",
+          "text": "A bank listed in the **Second Schedule** of the RBI Act is a **scheduled bank**. It needs paid-up capital and reserves of at least **₹5 lakh** and must satisfy the RBI about its affairs."
+        },
+        {
+          "type": "mnemonic",
+          "title": "22 notes, 42 reserves",
+          "phrase": "Twenty-two prints it, forty-two keeps it back (CRR)."
+        }
+      ]
+    },
+    {
+      "id": "br-act-basics",
+      "title": "Banking Regulation Act, 1949: the outline",
+      "icon": "📘",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "BR Act at a glance",
+          "rows": [
+            [
+              "In force from",
+              "**16 March 1949**"
+            ],
+            [
+              "First name",
+              "Banking Companies Act, 1949"
+            ],
+            [
+              "Present name from",
+              "1 March 1966"
+            ],
+            [
+              "Extends to",
+              "Whole of India"
+            ],
+            [
+              "Co-operative banks",
+              "Covered from 1 March 1966 through **Section 56**"
+            ],
+            [
+              "Purpose",
+              "Licensing, management control, inspection, depositor protection, mergers and winding up"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Sections of the BR Act, 1949",
+          "headers": [
+            "Section",
+            "About"
+          ],
+          "rows": [
+            [
+              "5(b)",
+              "Meaning of “banking”"
+            ],
+            [
+              "6",
+              "Businesses a bank may do"
+            ],
+            [
+              "8",
+              "Ban on trading in goods"
+            ],
+            [
+              "17",
+              "Transfer of at least **20% of profit** to the reserve fund"
+            ],
+            [
+              "19",
+              "Limits on holding shares and subsidiaries"
+            ],
+            [
+              "20",
+              "Restrictions on loans to directors"
+            ],
+            [
+              "21",
+              "RBI’s power to control advances"
+            ],
+            [
+              "22",
+              "**Licensing of banks**"
+            ],
+            [
+              "23",
+              "Opening and shifting of branches"
+            ],
+            [
+              "24",
+              "**Statutory Liquidity Ratio (SLR)**"
+            ],
+            [
+              "26A",
+              "Depositor Education and Awareness Fund"
+            ],
+            [
+              "35",
+              "Inspection by the RBI"
+            ],
+            [
+              "35A",
+              "RBI’s power to give directions"
+            ],
+            [
+              "45",
+              "Moratorium, reconstruction and amalgamation"
+            ],
+            [
+              "45ZA",
+              "Nomination for deposits"
+            ],
+            [
+              "56",
+              "Application to co-operative banks"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "CRR and SLR sit in different Acts",
+          "text": "**CRR** is in Section **42** of the **RBI Act**. **SLR** is in Section **24** of the **BR Act**. Section 22 of the RBI Act is note issue; Section 22 of the BR Act is bank licensing."
+        },
+        {
+          "type": "mnemonic",
+          "title": "22-22",
+          "phrase": "RBI 22 prints notes; BR 22 permits banks."
+        }
+      ]
+    },
+    {
+      "id": "amendments",
+      "title": "Amendments: 1965, 2020 and 2025",
+      "icon": "🛠️",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "How the law grew",
+          "items": [
+            [
+              "1965 Amendment",
+              "Brought co-operative banks under the RBI from 1 March 1966"
+            ],
+            [
+              "2020 Amendment",
+              "Gave the RBI wider powers over 1,482 urban and 58 multi-state co-operative banks"
+            ],
+            [
+              "2025 Amendment",
+              "Banking Laws (Amendment) Act, 2025; parts in force from 1 August and 1 November 2025"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Banking Laws (Amendment) Act, 2025",
+          "headers": [
+            "Point",
+            "Earlier",
+            "Now"
+          ],
+          "rows": [
+            [
+              "“Substantial interest” limit",
+              "₹5 lakh (since 1968)",
+              "**₹2 crore**"
+            ],
+            [
+              "Maximum term of co-operative bank directors (other than chairperson and whole-time director)",
+              "8 years",
+              "**10 years**"
+            ],
+            [
+              "Nominees per deposit account",
+              "1",
+              "Up to **4** (from 1 November 2025)"
+            ],
+            [
+              "Unclaimed dividends, shares and bond money of PSBs",
+              "Not sent to the IEPF",
+              "Can go to the **IEPF**"
+            ],
+            [
+              "Auditors’ pay in PSBs",
+              "Fixed by the RBI with the Centre",
+              "PSBs can decide"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Five laws in one",
+          "text": "The 2025 Act amends the RBI Act, the BR Act, the SBI Act and the two Bank Nationalisation Acts of 1970 and 1980."
+        },
+        {
+          "type": "mnemonic",
+          "title": "2-10-4 in 2025",
+          "phrase": "₹2 crore, 10 years, 4 nominees."
+        }
+      ]
+    },
+    {
+      "id": "rbi-institutes",
+      "title": "College of Supervisors and IIBM",
+      "icon": "🎓",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Training institutions",
+          "rows": [
+            [
+              "College of Supervisors (CoS)",
+              "Set up by the RBI in 2020 to build skills in **regulation and supervision**"
+            ],
+            [
+              "IIBM, Guwahati",
+              "Indian Institute of Bank Management, set up in 1980 with RBI and public banks for the **North-East**"
+            ],
+            [
+              "NIBM, Pune",
+              "National Institute of Bank Management"
+            ],
+            [
+              "IDRBT, Hyderabad",
+              "Banking technology research"
+            ],
+            [
+              "IGIDR, Mumbai",
+              "Development research; a deemed university"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Link the place",
+          "items": [
+            "NIBM – Pune",
+            "IDRBT – Hyderabad",
+            "IIBM – Guwahati",
+            "IGIDR – Mumbai",
+            "College of Agricultural Banking – Pune"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "NIBM or IIBM?",
+          "text": "**N**IBM is in Pune (National). **I**IBM is in Guwahati (Indian Institute, North-East)."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "RBI Act, 1934, Section 3: the RBI is a body corporate with perpetual succession.",
+    "Central Board: up to 21 members (1 + 4 + 4 + 10 + 2); nominated directors serve four years.",
+    "Section 22 of the RBI Act: sole right to issue notes. Section 24: denominations.",
+    "Section 42 of the RBI Act: CRR. Section 24 of the BR Act: SLR.",
+    "Section 45-IA: NBFC registration. Section 45ZB: Monetary Policy Committee.",
+    "Scheduled bank = listed in the Second Schedule of the RBI Act; minimum ₹5 lakh capital and reserves.",
+    "BR Act in force from 16 March 1949; first called the Banking Companies Act.",
+    "Section 22 of the BR Act: licensing of banks. Section 56: co-operative banks.",
+    "Section 17 of the BR Act: at least 20% of profit goes to the reserve fund.",
+    "2025 Act: substantial interest ₹2 crore, co-op director term 10 years, up to four nominees.",
+    "College of Supervisors: RBI, 2020. IIBM: Guwahati."
+  ],
+  "mindmap": {
+    "center": "RBI & BR Acts",
+    "branches": [
+      {
+        "label": "RBI Act board",
+        "children": [
+          "Section 8",
+          "Up to 21 members",
+          "Section 7 directions"
+        ]
+      },
+      {
+        "label": "RBI Act sections",
+        "children": [
+          "22: note issue",
+          "42: CRR",
+          "45ZB: MPC",
+          "45-IA: NBFC"
+        ]
+      },
+      {
+        "label": "BR Act sections",
+        "children": [
+          "22: licence",
+          "24: SLR",
+          "26A: DEA Fund",
+          "56: co-op banks"
+        ]
+      },
+      {
+        "label": "Amendments",
+        "children": [
+          "1965: co-operatives",
+          "2020: wider powers",
+          "2025: four nominees"
+        ]
+      },
+      {
+        "label": "Institutes",
+        "children": [
+          "College of Supervisors",
+          "NIBM Pune",
+          "IIBM Guwahati"
+        ]
+      }
+    ]
+  }
+}

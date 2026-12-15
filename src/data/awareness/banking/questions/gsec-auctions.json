@@ -1,0 +1,275 @@
+[
+  {
+    "id": "gsec-auctions-01",
+    "q": "Which of these can State Governments issue?",
+    "options": [
+      "Cash Management Bills",
+      "State Development Loans",
+      "91-day Treasury Bills",
+      "364-day Treasury Bills"
+    ],
+    "answer": 1,
+    "explain": "Only the Central Government issues T-bills and CMBs.",
+    "section": "gsec-basics"
+  },
+  {
+    "id": "gsec-auctions-02",
+    "q": "Cash Management Bills have a maturity of:",
+    "options": [
+      "1 to 5 years",
+      "91 to 182 days",
+      "Exactly 364 days",
+      "Less than 91 days"
+    ],
+    "answer": 3,
+    "explain": "They were introduced in 2010 to meet temporary cash mismatches.",
+    "section": "gsec-basics"
+  },
+  {
+    "id": "gsec-auctions-03",
+    "q": "A 91-day T-bill with face value ₹100 is issued at ₹98.20. What does the holder get on maturity?",
+    "options": [
+      "₹100",
+      "₹98.20",
+      "₹101.80",
+      "₹100 plus interest"
+    ],
+    "answer": 0,
+    "explain": "T-bills pay no interest. The gain is the discount of ₹1.80.",
+    "section": "gsec-basics"
+  },
+  {
+    "id": "gsec-auctions-04",
+    "q": "In which bond are both principal and interest protected against inflation?",
+    "options": [
+      "Capital indexed bond",
+      "Zero coupon bond",
+      "Inflation indexed bond",
+      "Fixed rate bond"
+    ],
+    "answer": 2,
+    "explain": "A capital indexed bond protects only the principal.",
+    "section": "gsec-kinds"
+  },
+  {
+    "id": "gsec-auctions-05",
+    "q": "A bond with a put option lets:",
+    "options": [
+      "The RBI cancel it",
+      "The investor sell it back before maturity",
+      "The issuer buy it back early",
+      "The investor convert it to shares"
+    ],
+    "answer": 1,
+    "explain": "A call option is with the issuer; a put option is with the investor.",
+    "section": "gsec-kinds"
+  },
+  {
+    "id": "gsec-auctions-06",
+    "q": "Breaking a bond into separate tradable zero-coupon papers is known as:",
+    "options": [
+      "Repo",
+      "SDL",
+      "NDS-OM",
+      "STRIPS"
+    ],
+    "answer": 3,
+    "explain": "Each coupon and the principal trade separately.",
+    "section": "gsec-kinds"
+  },
+  {
+    "id": "gsec-auctions-07",
+    "q": "UDAY bonds were issued by States to take over the debt of:",
+    "options": [
+      "State road corporations",
+      "Sugar mills",
+      "Power distribution companies",
+      "Regional Rural Banks"
+    ],
+    "answer": 2,
+    "explain": "UDAY was launched by the Ministry of Power in 2015 for DISCOMs.",
+    "section": "gsec-kinds"
+  },
+  {
+    "id": "gsec-auctions-08",
+    "q": "A yield-based auction is generally held when:",
+    "options": [
+      "A new government security is issued",
+      "An existing security is re-issued",
+      "A bond is repaid early",
+      "A T-bill matures"
+    ],
+    "answer": 0,
+    "explain": "The cut-off yield becomes the coupon. Re-issues use price-based auctions.",
+    "section": "auctions"
+  },
+  {
+    "id": "gsec-auctions-09",
+    "q": "In a price-based auction, which bids succeed?",
+    "options": [
+      "Bids at or above the cut-off price",
+      "Only the single highest bid",
+      "Bids at or below the cut-off yield of a new bond",
+      "Bids below the cut-off price"
+    ],
+    "answer": 0,
+    "explain": "Bids are arranged from the highest price down.",
+    "section": "auctions"
+  },
+  {
+    "id": "gsec-auctions-10",
+    "q": "In a multiple price auction, successful bidders pay:",
+    "options": [
+      "The average market price",
+      "The price each one had bid",
+      "The same cut-off price",
+      "The face value"
+    ],
+    "answer": 1,
+    "explain": "In a uniform price auction all pay the cut-off.",
+    "section": "auctions"
+  },
+  {
+    "id": "gsec-auctions-11",
+    "q": "Auctions of government securities are held on which platform?",
+    "options": [
+      "TReDS",
+      "NDS-OM",
+      "e-Kuber",
+      "NEFT"
+    ],
+    "answer": 2,
+    "explain": "e-Kuber is the RBI’s core banking solution. NDS-OM is for secondary trading.",
+    "section": "auctions"
+  },
+  {
+    "id": "gsec-auctions-12",
+    "q": "Exchanging a short-maturity bond for a longer one with the government is a:",
+    "options": [
+      "Reverse repo",
+      "Shut period",
+      "Strip",
+      "Switch auction"
+    ],
+    "answer": 3,
+    "explain": "It helps smooth out the repayment schedule.",
+    "section": "auctions"
+  },
+  {
+    "id": "gsec-auctions-13",
+    "q": "What share of a dated G-Sec issue is reserved for non-competitive bidders?",
+    "options": [
+      "1%",
+      "10%",
+      "25%",
+      "5%"
+    ],
+    "answer": 3,
+    "explain": "It is 10% in the case of SDLs.",
+    "section": "bidding"
+  },
+  {
+    "id": "gsec-auctions-14",
+    "q": "Non-competitive bidders are allotted securities at the:",
+    "options": [
+      "Highest price bid",
+      "Weighted average price or yield of the auction",
+      "Face value",
+      "Lowest price bid"
+    ],
+    "answer": 1,
+    "explain": "They do not quote any price or yield.",
+    "section": "bidding"
+  },
+  {
+    "id": "gsec-auctions-15",
+    "q": "The minimum bid amount in a G-Sec auction is:",
+    "options": [
+      "₹10,000",
+      "₹1,000",
+      "₹1 crore",
+      "₹1 lakh"
+    ],
+    "answer": 0,
+    "explain": "Bids are for ₹10,000 and multiples of it.",
+    "section": "bidding"
+  },
+  {
+    "id": "gsec-auctions-16",
+    "q": "What share of an SDL issue is reserved for non-competitive bidding?",
+    "options": [
+      "20%",
+      "5%",
+      "10%",
+      "2%"
+    ],
+    "answer": 2,
+    "explain": "NCB in SDLs was introduced in 2009. One investor can get up to 1%.",
+    "section": "bidding"
+  },
+  {
+    "id": "gsec-auctions-17",
+    "q": "Under DvP-III, how are trades settled?",
+    "options": [
+      "Both securities and funds on a net basis",
+      "Securities net, funds gross",
+      "Both on a gross basis",
+      "Securities gross, funds net"
+    ],
+    "answer": 0,
+    "explain": "DvP-I is gross-gross and DvP-II is gross securities with net funds.",
+    "section": "settlement"
+  },
+  {
+    "id": "gsec-auctions-18",
+    "q": "Which body acts as central counterparty for G-Sec trades in India?",
+    "options": [
+      "NPCI",
+      "CCIL",
+      "SEBI",
+      "NSDL"
+    ],
+    "answer": 1,
+    "explain": "The Clearing Corporation of India guarantees settlement.",
+    "section": "settlement"
+  },
+  {
+    "id": "gsec-auctions-19",
+    "q": "Outright secondary trades in G-Secs settle on:",
+    "options": [
+      "T+5",
+      "T+0",
+      "T+3",
+      "T+1"
+    ],
+    "answer": 3,
+    "explain": "Repo trades may settle on T+0 or T+1.",
+    "section": "settlement"
+  },
+  {
+    "id": "gsec-auctions-20",
+    "q": "In an SGL account, SGL stands for:",
+    "options": [
+      "Statutory Government Loan",
+      "State Guarantee Ledger",
+      "Subsidiary General Ledger",
+      "Secured Government Liquidity"
+    ],
+    "answer": 2,
+    "explain": "It is an institution’s account for holding G-Secs with the RBI.",
+    "section": "settlement"
+  },
+  {
+    "id": "gsec-auctions-21",
+    "q": "When market interest rates rise, the price of existing fixed-rate bonds:",
+    "options": [
+      "Falls",
+      "Doubles",
+      "Rises",
+      "Stays the same"
+    ],
+    "answer": 0,
+    "explain": "New bonds pay more, so old ones sell for less and their yield goes up.",
+    "section": "who-must-hold"
+  }
+]

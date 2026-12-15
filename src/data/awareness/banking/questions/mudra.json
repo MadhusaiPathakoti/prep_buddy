@@ -35,7 +35,7 @@
   },
   {
     "id": "mudra-04",
-    "q": "Which of the following statements about MUDRA Yojana is correct?",
+    "q": "Which of the following statements about the original design of MUDRA Yojana is correct?",
     "options": [
       "It has three products, Shishu, Kishor and Tarun, which show the stage of growth and funding need of the micro unit",
       "MUDRA was set up in April 2016 as a wholly owned subsidiary of NABARD",
@@ -43,7 +43,7 @@
       "Its loans are meant mainly for agricultural crop production"
     ],
     "answer": 0,
-    "explain": "The three-tier structure (Shishu, Kishor, Tarun) mirrors a business's growth stage. MUDRA was launched in April 2015, was initially linked to SIDBI, and PMMY loans go up to ₹10 lakh for non-farm units.",
+    "explain": "Shishu, Kishor and Tarun mirror a business’s growth stage. Tarun Plus (up to ₹20 lakh) was added in 2024-25. MUDRA was launched in April 2015 and was first linked to SIDBI.",
     "section": "loan-categories"
   },
   {
@@ -91,7 +91,7 @@
     "q": "What is the maximum loan available under the Tarun category of PMMY?",
     "options": ["₹2 lakh", "₹5 lakh", "₹10 lakh", "₹20 lakh"],
     "answer": 2,
-    "explain": "Tarun is the highest tier, covering loans above ₹5 lakh and up to ₹10 lakh.",
+    "explain": "Tarun covers loans above ₹5 lakh and up to ₹10 lakh. Tarun Plus, added in 2024-25, goes up to ₹20 lakh.",
     "section": "loan-categories"
   },
   {
@@ -157,7 +157,7 @@
     "q": "Which of the following is NOT a loan category under PMMY?",
     "options": ["Shishu", "Kishor", "Yuva", "Tarun"],
     "answer": 2,
-    "explain": "The three categories are Shishu, Kishor and Tarun. 'Yuva' is not a PMMY category.",
+    "explain": "The categories are Shishu, Kishor, Tarun and, since 2024-25, Tarun Plus. “Yuva” is not one of them.",
     "section": "loan-categories"
   },
   {
@@ -235,5 +235,18 @@
     "answer": 0,
     "explain": "MUDRA is a refinance agency: it supports lending institutions with low-cost funds rather than dealing directly with the public or acting as supervisor.",
     "section": "objectives-roles"
+  },
+  {
+    "id": "mudra-25",
+    "q": "Who can get a Tarun Plus loan?",
+    "options": [
+      "A borrower who has repaid a Tarun loan",
+      "Only a street vendor",
+      "Any new borrower",
+      "Only a farmer"
+    ],
+    "answer": 0,
+    "explain": "It covers loans above ₹10 lakh and up to ₹20 lakh.",
+    "section": "loan-categories"
   }
 ]

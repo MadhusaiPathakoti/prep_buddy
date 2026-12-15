@@ -1,0 +1,275 @@
+[
+  {
+    "id": "capital-market-sebi-01",
+    "q": "Which authority controlled public issues in India before SEBI?",
+    "options": [
+      "Reserve Bank of India",
+      "Controller of Capital Issues",
+      "Forward Markets Commission",
+      "Company Law Board"
+    ],
+    "answer": 1,
+    "explain": "It worked under the Capital Issues (Control) Act, 1947 and was abolished in 1992.",
+    "section": "evolution-sebi"
+  },
+  {
+    "id": "capital-market-sebi-02",
+    "q": "SEBI received statutory powers in:",
+    "options": [
+      "2002",
+      "1988",
+      "1996",
+      "1992"
+    ],
+    "answer": 3,
+    "explain": "It was set up in 1988 and got statutory powers under the SEBI Act, 1992.",
+    "section": "evolution-sebi"
+  },
+  {
+    "id": "capital-market-sebi-03",
+    "q": "Appeals against SEBI’s orders are heard by the:",
+    "options": [
+      "Securities Appellate Tribunal",
+      "Debt Recovery Tribunal",
+      "Competition Commission of India",
+      "National Company Law Tribunal"
+    ],
+    "answer": 0,
+    "explain": "SAT was created under Section 15K of the SEBI Act.",
+    "section": "evolution-sebi"
+  },
+  {
+    "id": "capital-market-sebi-04",
+    "q": "How many members on the SEBI board come from the Ministry of Finance?",
+    "options": [
+      "Five",
+      "Three",
+      "Two",
+      "One"
+    ],
+    "answer": 2,
+    "explain": "The board has a chairperson, two from the Finance Ministry, one from the RBI and five others.",
+    "section": "evolution-sebi"
+  },
+  {
+    "id": "capital-market-sebi-05",
+    "q": "Which issue brings no fresh capital to the company?",
+    "options": [
+      "Bonus issue",
+      "Qualified institutional placement",
+      "Rights issue",
+      "Follow-on public offer"
+    ],
+    "answer": 0,
+    "explain": "Bonus shares are free and are made out of reserves.",
+    "section": "raising-money"
+  },
+  {
+    "id": "capital-market-sebi-06",
+    "q": "A listed company sells more shares to the public. This is called:",
+    "options": [
+      "IPO",
+      "FPO",
+      "Bonus issue",
+      "ESOP"
+    ],
+    "answer": 1,
+    "explain": "An IPO is the first public sale; a later one is a Further (Follow-on) Public Offer.",
+    "section": "raising-money"
+  },
+  {
+    "id": "capital-market-sebi-07",
+    "q": "A company offers new shares to its present shareholders in proportion to what they hold. This is a:",
+    "options": [
+      "Preferential allotment",
+      "QIP",
+      "Rights issue",
+      "Private placement"
+    ],
+    "answer": 2,
+    "explain": "It is usually priced at a discount and protects existing holders from dilution.",
+    "section": "raising-money"
+  },
+  {
+    "id": "capital-market-sebi-08",
+    "q": "Missed dividends are carried forward in which type of preference share?",
+    "options": [
+      "Non-cumulative",
+      "Convertible",
+      "Redeemable",
+      "Cumulative"
+    ],
+    "answer": 3,
+    "explain": "In a non-cumulative share, a missed dividend is lost.",
+    "section": "raising-money"
+  },
+  {
+    "id": "capital-market-sebi-09",
+    "q": "Selling shares one does not own, hoping to buy them back at a lower price, is called:",
+    "options": [
+      "Book building",
+      "Kerb trading",
+      "Hedging",
+      "Short selling"
+    ],
+    "answer": 3,
+    "explain": "The seller gains if the price falls.",
+    "section": "market-terms"
+  },
+  {
+    "id": "capital-market-sebi-10",
+    "q": "The greenshoe option lets a company over-allot up to what share of the issue?",
+    "options": [
+      "15%",
+      "5%",
+      "25%",
+      "10%"
+    ],
+    "answer": 0,
+    "explain": "It helps to steady the share price just after listing.",
+    "section": "market-terms"
+  },
+  {
+    "id": "capital-market-sebi-11",
+    "q": "In book building, the issue price is found from:",
+    "options": [
+      "The company’s book value alone",
+      "An order by SEBI",
+      "Investors’ bids within a price band",
+      "Last year’s closing price"
+    ],
+    "answer": 2,
+    "explain": "Demand at different prices decides the cut-off price.",
+    "section": "market-terms"
+  },
+  {
+    "id": "capital-market-sebi-12",
+    "q": "What does the “DA” in EBITDA stand for?",
+    "options": [
+      "Dividend and Appreciation",
+      "Depreciation and Amortisation",
+      "Debt and Assets",
+      "Direct Adjustments"
+    ],
+    "answer": 1,
+    "explain": "EBITDA is earnings before interest, taxes, depreciation and amortisation.",
+    "section": "market-terms"
+  },
+  {
+    "id": "capital-market-sebi-13",
+    "q": "An automatic halt in trading when the index moves sharply is a:",
+    "options": [
+      "Badla",
+      "Delisting",
+      "Greenshoe",
+      "Circuit breaker"
+    ],
+    "answer": 3,
+    "explain": "Market-wide circuit breakers act at moves of 10%, 15% and 20%.",
+    "section": "market-terms"
+  },
+  {
+    "id": "capital-market-sebi-14",
+    "q": "Which committee recommended setting up the National Stock Exchange?",
+    "options": [
+      "M. J. Pherwani Committee",
+      "Malhotra Committee",
+      "Rangarajan Committee",
+      "Narasimham Committee"
+    ],
+    "answer": 0,
+    "explain": "NSE was India’s first demutualised exchange. Its benchmark is the Nifty 50.",
+    "section": "exchanges-ratings"
+  },
+  {
+    "id": "capital-market-sebi-15",
+    "q": "Which of these is a credit rating agency?",
+    "options": [
+      "NCDEX",
+      "ICRA",
+      "NSDL",
+      "CCIL"
+    ],
+    "answer": 1,
+    "explain": "CRISIL, ICRA and CARE are rating agencies.",
+    "section": "exchanges-ratings"
+  },
+  {
+    "id": "capital-market-sebi-16",
+    "q": "Which new mutual fund category did SEBI bring in February 2026 in place of solution-oriented funds?",
+    "options": [
+      "Index Funds",
+      "Arbitrage Funds",
+      "Life Cycle Funds",
+      "Overnight Funds"
+    ],
+    "answer": 2,
+    "explain": "Retirement and children’s funds were discontinued as a category.",
+    "section": "mf-2026"
+  },
+  {
+    "id": "capital-market-sebi-17",
+    "q": "What is the longest tenure allowed for a Life Cycle Fund?",
+    "options": [
+      "30 years",
+      "10 years",
+      "20 years",
+      "50 years"
+    ],
+    "answer": 0,
+    "explain": "Tenure is from 5 to 30 years in multiples of five.",
+    "section": "mf-2026"
+  },
+  {
+    "id": "capital-market-sebi-18",
+    "q": "Under SEBI’s 2026 rules, the portfolio overlap of a sectoral or thematic fund with other equity schemes is capped at:",
+    "options": [
+      "25%",
+      "50%",
+      "10%",
+      "75%"
+    ],
+    "answer": 1,
+    "explain": "The cap keeps schemes truly different from each other.",
+    "section": "mf-2026"
+  },
+  {
+    "id": "capital-market-sebi-19",
+    "q": "Who regulates the commodity derivatives market in India?",
+    "options": [
+      "RBI",
+      "Ministry of Agriculture",
+      "SEBI",
+      "NABARD"
+    ],
+    "answer": 2,
+    "explain": "The Forward Markets Commission merged with SEBI on 28 September 2015.",
+    "section": "commodity-derivatives"
+  },
+  {
+    "id": "capital-market-sebi-20",
+    "q": "From 11 May 2026, commodity exchanges must keep installed capacity of at least how many times the projected peak load?",
+    "options": [
+      "1.5 times",
+      "4 times",
+      "3 times",
+      "2 times"
+    ],
+    "answer": 3,
+    "explain": "It was cut from 4 times. Action is needed if use crosses 75% of capacity.",
+    "section": "commodity-derivatives"
+  },
+  {
+    "id": "capital-market-sebi-21",
+    "q": "Which exchange is known mainly for farm commodity derivatives?",
+    "options": [
+      "NSE IX",
+      "BSE",
+      "India INX",
+      "NCDEX"
+    ],
+    "answer": 3,
+    "explain": "National Commodity and Derivatives Exchange deals mostly in farm goods; MCX in metals and energy.",
+    "section": "commodity-derivatives"
+  }
+]
