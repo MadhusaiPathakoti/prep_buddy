@@ -25,6 +25,19 @@ function buildPrompt(genre, difficulty, count) {
       ? '35 to 50 words, containing at least two subordinate or relative clauses, for an advanced-level reader'
       : '20 to 28 words, moderately complex, for a competitive-exam aspirant at intermediate level'
 
+  const hardRules =
+    difficulty === 'hard'
+      ? `
+HARD LEVEL — make the correct order genuinely hard to find (this is the toughest tier, like SBI PO / CAT para-jumble sentences):
+- Use complex structures: a fronted participial or prepositional phrase, an appositive, a parenthetical aside set off by commas, a concessive clause ("although", "notwithstanding", "even as"), inversion, or a "not only ... but also" / "no sooner ... than" correlative. Use at least two of these per sentence.
+- Use advanced, exam-level vocabulary, while keeping the sentence natural and correct.
+- Cut the parts at places where the order is NOT given away by easy signals: avoid starting parts with "and", "but", "because", "which" or "who" unless it is really needed; do not let each part end with a comma that only one other part could follow.
+- At least two different pairs of parts must look like they could go next to each other at first glance (for example two noun phrases that could each be the subject, or two clauses that each could be the main clause), so that only careful reading of grammar and meaning gives the one correct order.
+- Do not put the main verb in the same part as its subject; split them so the reader has to link them up.
+- There must still be exactly ONE grammatical and meaningful order of the 5 parts.
+`
+      : ''
+
   return `You write English "Phrase Rearrangement" practice questions for Indian competitive bank/government exams (like SBI PO/IBPS), where a sentence is split into 5 jumbled parts that the test-taker must reorder.
 
 Generate exactly ${count} DIFFERENT standalone sentences. Each must be ${GENRE_INSTRUCTIONS[genre]}.
@@ -35,7 +48,7 @@ For each sentence, split it into exactly 5 ordered parts/clauses (in correct rea
 - Each part is a self-contained phrase or clause of roughly 5 to 12 words (longer for the "hard" sentence length) — never a single word, never half a word.
 - The parts are not ordered in an obviously-only-one-way manner that makes reconstruction trivial by word count alone — vary where the subject, verb, and modifying clauses fall across the 5 parts.
 - Part 1 starts with a capital letter; the final part ends with the sentence's closing punctuation (usually a period).
-
+${hardRules}
 Respond with ONLY a JSON object (no markdown fences, no extra commentary) in exactly this shape:
 {"sentences": [{"topic": "a 2-4 word topic label", "parts": ["part 1 text", "part 2 text", "part 3 text", "part 4 text", "part 5 text"]}]}
 The "sentences" array must have exactly ${count} items, every item's "parts" array must have exactly 5 non-empty strings, and no two sentences should share the same topic or near-identical wording.`

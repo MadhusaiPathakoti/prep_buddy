@@ -1,5 +1,5 @@
 import { shuffle } from './generators'
-import type { PhraseSentenceSeed } from './phraseRearrangementApi'
+import type { PhraseDifficulty, PhraseSentenceSeed } from './phraseRearrangementApi'
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E'] as const
 export const NO_REARRANGEMENT = 'No rearrangement required'
@@ -42,7 +42,29 @@ function randomDisplayOrder(): number[] {
   return arr
 }
 
-function buildQuestion(seed: PhraseSentenceSeed, timeLimitSec: number, index: number): PhraseRearrangementQuestion {
+function allPermutations(items: string[]): string[] {
+  if (items.length <= 1) return [items.join('')]
+  return items.flatMap((item, i) => allPermutations([...items.slice(0, i), ...items.slice(i + 1)]).map((rest) => item + rest))
+}
+
+const ALL_PERMUTATIONS = allPermutations([...LETTERS])
+
+/**
+ * Hard-level wrong options: "near misses" of the right order instead of random ones. The opening
+ * part (capital letter) and the closing part (full stop) are easy to spot, so a random option is
+ * usually ruled out at a glance. Here every wrong option starts with the same part as the right
+ * order, and as many as possible also end with the same part, so the player has to work out the
+ * middle of the sentence to choose.
+ */
+function nearMissPermutations(correct: string, needed: number): string[] {
+  const usable = ALL_PERMUTATIONS.filter((p) => p !== 'ABCDE' && p !== correct)
+  const sameEnds = shuffle(usable.filter((p) => p[0] === correct[0] && p[4] === correct[4]))
+  const sameStart = shuffle(usable.filter((p) => p[0] === correct[0] && p[4] !== correct[4]))
+  const rest = shuffle(usable.filter((p) => p[0] !== correct[0]))
+  return [...sameEnds, ...sameStart, ...rest].slice(0, needed)
+}
+
+function buildQuestion(seed: PhraseSentenceSeed, timeLimitSec: number, index: number, difficulty: PhraseDifficulty): PhraseRearrangementQuestion {
   const parts = seed.parts
   // About 1 in 5 questions is already in correct order, making "No rearrangement required" the answer.
   const noRearrangementNeeded = Math.random() < 0.2
@@ -60,7 +82,10 @@ function buildQuestion(seed: PhraseSentenceSeed, timeLimitSec: number, index: nu
   // "ABCDE" is excluded from the lettered pool either way — when it IS the correct answer, that
   // meaning is already covered by the fixed "No rearrangement required" choice.
   const neededWrongCount = noRearrangementNeeded ? 4 : 3
-  const wrongPermutations = new Set<string>()
+  // When the sentence is already in order, the right order is ABCDE, so the near misses are close to that.
+  const wrongPermutations = new Set<string>(
+    difficulty === 'hard' ? nearMissPermutations(noRearrangementNeeded ? 'ABCDE' : correctPermutation, neededWrongCount) : [],
+  )
   let guard = 0
   while (wrongPermutations.size < neededWrongCount && guard < 300) {
     guard += 1
@@ -84,8 +109,12 @@ function buildQuestion(seed: PhraseSentenceSeed, timeLimitSec: number, index: nu
   }
 }
 
-export function buildPhraseRearrangementQuestions(seeds: PhraseSentenceSeed[], timeLimitSec: number): PhraseRearrangementQuestion[] {
-  return seeds.map((seed, index) => buildQuestion(seed, timeLimitSec, index))
+export function buildPhraseRearrangementQuestions(
+  seeds: PhraseSentenceSeed[],
+  timeLimitSec: number,
+  difficulty: PhraseDifficulty = 'medium',
+): PhraseRearrangementQuestion[] {
+  return seeds.map((seed, index) => buildQuestion(seed, timeLimitSec, index, difficulty))
 }
 
 /** Reconstructs the sentence text that a given option (a letter-permutation or "No rearrangement required") produces. */

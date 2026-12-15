@@ -17,7 +17,7 @@ const GENRES: { id: PhraseGenre; label: string; icon: string }[] = [
 
 const DIFFICULTIES: { id: PhraseDifficulty; label: string; description: string }[] = [
   { id: 'medium', label: 'Medium', description: '20-28 word sentences' },
-  { id: 'hard', label: 'Hard', description: '35-50 words, with subordinate clauses' },
+  { id: 'hard', label: 'Hard', description: '35-50 words, tricky splits, near-miss options' },
 ]
 
 const QUESTION_COUNTS = [5, 10, 15, 20, 25, 30]
@@ -45,7 +45,7 @@ export default function PhraseRearrangement() {
         setErrorMessage("Couldn't generate any passages right now — please try again in a moment.")
         return
       }
-      setQuestions(buildPhraseRearrangementQuestions(seeds, timePerQuestion))
+      setQuestions(buildPhraseRearrangementQuestions(seeds, timePerQuestion, difficulty))
       setSessionKey((k) => k + 1)
     } catch {
       setStage('error')
