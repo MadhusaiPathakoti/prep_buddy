@@ -1,0 +1,288 @@
+[
+  {
+    "id": "dadra-nagar-haveli-daman-diu-01",
+    "q": "On which date were the UTs of Dadra and Nagar Haveli and Daman and Diu merged?",
+    "options": [
+      "15 August 2019",
+      "26 January 2020",
+      "1 January 2021",
+      "31 October 2019"
+    ],
+    "answer": 1,
+    "explain": "The merger law was passed in December 2019 and took effect on 26 January 2020. 31 October 2019 is when Jammu and Kashmir and Ladakh became UTs.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-02",
+    "q": "What is the capital of the merged UT of Dadra and Nagar Haveli and Daman and Diu?",
+    "options": [
+      "Vapi",
+      "Diu",
+      "Silvassa",
+      "Daman"
+    ],
+    "answer": 3,
+    "explain": "Daman is the capital. Silvassa is the largest city and headquarters of Dadra and Nagar Haveli district. Vapi is a nearby town in Gujarat.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-03",
+    "q": "Which High Court covers the UT of Dadra and Nagar Haveli and Daman and Diu?",
+    "options": [
+      "Bombay High Court",
+      "Rajasthan High Court",
+      "Gujarat High Court",
+      "Delhi High Court"
+    ],
+    "answer": 0,
+    "explain": "The Bombay High Court also covers Maharashtra and Goa. The UT is close to Gujarat but is not under its High Court.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-04",
+    "q": "How many Union Territories does India have after the merger of January 2020?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 2,
+    "explain": "There were 9 after Jammu and Kashmir was reorganised in October 2019. The merger of two UTs brought the number down to 8.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-05",
+    "q": "How many Lok Sabha seats does the UT of Dadra and Nagar Haveli and Daman and Diu have?",
+    "options": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "explain": "One seat is for Dadra and Nagar Haveli and one for Daman and Diu. The UT has no seat in the Rajya Sabha.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-06",
+    "q": "The head of administration of Dadra and Nagar Haveli and Daman and Diu is called:",
+    "options": [
+      "Chief Commissioner",
+      "Lieutenant Governor",
+      "Administrator",
+      "Governor"
+    ],
+    "answer": 2,
+    "explain": "This UT, like Lakshadweep and Chandigarh, has an Administrator. Delhi, Puducherry, Ladakh, Jammu and Kashmir and the Andamans have a Lieutenant Governor.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-07",
+    "q": "Dadra and Nagar Haveli was freed in 1954 from which colonial power?",
+    "options": [
+      "Portugal",
+      "Denmark",
+      "The Netherlands",
+      "France"
+    ],
+    "answer": 0,
+    "explain": "Volunteers freed the area in July and August 1954. It became a Union Territory of India in 1961.",
+    "section": "history"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-08",
+    "q": "Which Constitution amendment made Dadra and Nagar Haveli a Union Territory in 1961?",
+    "options": [
+      "12th Amendment",
+      "10th Amendment",
+      "7th Amendment",
+      "14th Amendment"
+    ],
+    "answer": 1,
+    "explain": "The 10th Amendment added it in 1961. The 12th (1962) added Goa, Daman and Diu, and the 14th (1962) added Puducherry.",
+    "section": "history"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-09",
+    "q": "Daman and Diu was separated from which territory on 30 May 1987?",
+    "options": [
+      "Goa",
+      "Dadra and Nagar Haveli",
+      "Gujarat",
+      "Maharashtra"
+    ],
+    "answer": 0,
+    "explain": "Goa became the 25th state on that day and Daman and Diu stayed on as a separate Union Territory.",
+    "section": "history"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-10",
+    "q": "In which year were Daman and Diu freed from Portuguese rule?",
+    "options": [
+      "1954",
+      "1961",
+      "1974",
+      "1947"
+    ],
+    "answer": 1,
+    "explain": "They were freed along with Goa in Operation Vijay, December 1961. Dadra and Nagar Haveli had become free in 1954.",
+    "section": "history"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-11",
+    "q": "Which river separates Nani Daman from Moti Daman?",
+    "options": [
+      "Vaitarna",
+      "Purna",
+      "Daman Ganga",
+      "Tapi"
+    ],
+    "answer": 2,
+    "explain": "The Daman Ganga rises in the Sahyadri hills and meets the Arabian Sea at Daman.",
+    "section": "geography-nature"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-12",
+    "q": "Diu is an island located off the coast of which region of Gujarat?",
+    "options": [
+      "Dang",
+      "Kutch",
+      "Central Gujarat",
+      "Saurashtra"
+    ],
+    "answer": 3,
+    "explain": "Diu lies at the southern tip of the Saurashtra (Kathiawar) peninsula near Gir Somnath district.",
+    "section": "geography-nature"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-13",
+    "q": "Fudam Bird Sanctuary is located in which Union Territory?",
+    "options": [
+      "Andaman and Nicobar Islands",
+      "Dadra and Nagar Haveli and Daman and Diu",
+      "Lakshadweep",
+      "Puducherry"
+    ],
+    "answer": 1,
+    "explain": "The sanctuary is in Diu and attracts flamingos and other water birds.",
+    "section": "geography-nature"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-14",
+    "q": "Ghoghla, a Blue Flag beach, is located in:",
+    "options": [
+      "Diu",
+      "Daman",
+      "Puducherry",
+      "Goa"
+    ],
+    "answer": 0,
+    "explain": "Ghoghla is in Diu. Eden Beach is the Blue Flag beach of Puducherry.",
+    "section": "geography-nature"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-15",
+    "q": "In 2018, which smart city of a western Union Territory became the first in India to run fully on solar power in the daytime?",
+    "options": [
+      "Chandigarh",
+      "Kavaratti",
+      "Silvassa",
+      "Diu"
+    ],
+    "answer": 3,
+    "explain": "Diu meets its daytime demand from solar parks and rooftop panels.",
+    "section": "geography-nature"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-16",
+    "q": "Tarpa, a circle dance of Dadra and Nagar Haveli, takes its name from:",
+    "options": [
+      "A harvest crop",
+      "A type of mask",
+      "A wind instrument",
+      "A village goddess"
+    ],
+    "answer": 2,
+    "explain": "The tarpa is made from dried gourd, bamboo and palm leaf. Its dance circle is the central theme of Warli painting.",
+    "section": "culture"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-17",
+    "q": "Warli painting, seen in Dadra and Nagar Haveli, is traditionally done with which material?",
+    "options": [
+      "Lac dye",
+      "Gold leaf",
+      "White rice paste",
+      "Castor-oil colour"
+    ],
+    "answer": 2,
+    "explain": "Figures made of circles, triangles and lines are drawn in rice paste on mud walls. Castor-oil colour is used in Rogan art.",
+    "section": "culture"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-18",
+    "q": "Bhawada, a tribal dance of Dadra and Nagar Haveli, is performed with:",
+    "options": [
+      "Umbrellas",
+      "Masks",
+      "Swords",
+      "Earthen pots"
+    ],
+    "answer": 1,
+    "explain": "Kokna performers wear large painted masks of gods, demons and animals.",
+    "section": "culture"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-19",
+    "q": "Which of these tribes is found in Dadra and Nagar Haveli?",
+    "options": [
+      "Toda",
+      "Khasi",
+      "Santhal",
+      "Warli"
+    ],
+    "answer": 3,
+    "explain": "Warli, Dhodia, Kokna and Dubla are its main tribes. Todas live in Tamil Nadu, Santhals in eastern India and Khasis in Meghalaya.",
+    "section": "culture"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-20",
+    "q": "The memorial of the naval ship INS Khukri, lost in the 1971 war, is located at:",
+    "options": [
+      "Diu",
+      "Porbandar",
+      "Daman",
+      "Okha"
+    ],
+    "answer": 0,
+    "explain": "INS Khukri was sunk by a submarine off Diu on 9 December 1971. A scale model of the ship stands at the site.",
+    "section": "heritage-economy"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-21",
+    "q": "Where was the first edition of the Khelo India Beach Games held in May 2025?",
+    "options": [
+      "Goa",
+      "Puducherry",
+      "Diu",
+      "Puri"
+    ],
+    "answer": 2,
+    "explain": "Ghoghla Beach in Diu hosted the first edition from 19 to 24 May 2025.",
+    "section": "heritage-economy"
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu-22",
+    "q": "Panikotha, a stone fort standing in the sea, is located near:",
+    "options": [
+      "Daman",
+      "Goa",
+      "Mumbai",
+      "Diu"
+    ],
+    "answer": 3,
+    "explain": "Panikotha, also called Fortim do Mar, guards the channel near Diu Fort. Murud-Janjira is the famous sea fort of Maharashtra.",
+    "section": "heritage-economy"
+  }
+]

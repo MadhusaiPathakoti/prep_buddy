@@ -1,0 +1,392 @@
+[
+  {
+    "id": "andhra-pradesh-01",
+    "q": "Which city was named the sole capital of Andhra Pradesh by an amendment Act of Parliament in 2026?",
+    "options": [
+      "Visakhapatnam",
+      "Kurnool",
+      "Amaravati",
+      "Vijayawada"
+    ],
+    "answer": 2,
+    "explain": "The Andhra Pradesh Reorganisation (Amendment) Act, 2026 wrote Amaravati into the 2014 law as the capital. The High Court is also at Amaravati.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "andhra-pradesh-02",
+    "q": "How many seats does the Andhra Pradesh Legislative Assembly have?",
+    "options": [
+      "175",
+      "119",
+      "147",
+      "224"
+    ],
+    "answer": 0,
+    "explain": "The Assembly has 175 seats and the Council 58. Telangana has 119, Odisha 147 and Karnataka 224 Assembly seats.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "andhra-pradesh-03",
+    "q": "Which is the state bird of Andhra Pradesh?",
+    "options": [
+      "Indian roller",
+      "House sparrow",
+      "Black francolin",
+      "Rose-ringed parakeet"
+    ],
+    "answer": 3,
+    "explain": "After bifurcation the state chose the rose-ringed parakeet. The Indian roller stayed as the state bird of Telangana.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "andhra-pradesh-04",
+    "q": "Yanam, a small region on the coast of Andhra Pradesh, is administered by:",
+    "options": [
+      "Andaman and Nicobar Islands",
+      "Puducherry",
+      "Lakshadweep",
+      "Tamil Nadu"
+    ],
+    "answer": 1,
+    "explain": "Yanam, near Kakinada, is one of the four regions of Puducherry. Its others are Puducherry, Karaikal and Mahe.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "andhra-pradesh-05",
+    "q": "What was the capital of Andhra State when it was formed on 1 October 1953?",
+    "options": [
+      "Hyderabad",
+      "Kurnool",
+      "Guntur",
+      "Vijayawada"
+    ],
+    "answer": 1,
+    "explain": "Andhra State was carved out of Madras State with Kurnool as its capital. Hyderabad became the capital in 1956.",
+    "section": "history"
+  },
+  {
+    "id": "andhra-pradesh-06",
+    "q": "Whose death after a long fast in December 1952 led to the creation of Andhra State?",
+    "options": [
+      "Tanguturi Prakasam",
+      "Alluri Sitarama Raju",
+      "Pingali Venkayya",
+      "Potti Sriramulu"
+    ],
+    "answer": 3,
+    "explain": "Potti Sriramulu died after fasting for 56 days. Andhra State, formed in 1953, was the first state created on a linguistic basis.",
+    "section": "history"
+  },
+  {
+    "id": "andhra-pradesh-07",
+    "q": "The Rampa rebellion of 1922-24 in the Godavari agency area of present-day Andhra Pradesh was led by:",
+    "options": [
+      "Alluri Sitarama Raju",
+      "Birsa Munda",
+      "Komaram Bheem",
+      "Potti Sriramulu"
+    ],
+    "answer": 0,
+    "explain": "Alluri Sitarama Raju led the hill people against the Madras Forest Act. The new airport at Bhogapuram is named after him.",
+    "section": "history"
+  },
+  {
+    "id": "andhra-pradesh-08",
+    "q": "Pulicat Lake, a brackish lagoon, is shared by Andhra Pradesh and which other state?",
+    "options": [
+      "Odisha",
+      "Karnataka",
+      "Tamil Nadu",
+      "Telangana"
+    ],
+    "answer": 2,
+    "explain": "Pulicat is India's second-largest brackish lagoon after Chilika. Sriharikota island separates it from the Bay of Bengal.",
+    "section": "geography"
+  },
+  {
+    "id": "andhra-pradesh-09",
+    "q": "Kolleru Lake in Andhra Pradesh lies between the deltas of which two rivers?",
+    "options": [
+      "Krishna and Penna",
+      "Godavari and Mahanadi",
+      "Krishna and Godavari",
+      "Penna and Kaveri"
+    ],
+    "answer": 2,
+    "explain": "Kolleru is a large freshwater lake that balances the floods of the two deltas.",
+    "section": "geography"
+  },
+  {
+    "id": "andhra-pradesh-10",
+    "q": "The Penna river, which flows through Andhra Pradesh, rises in the:",
+    "options": [
+      "Nandi Hills, Karnataka",
+      "Nallamala Hills, Andhra Pradesh",
+      "Trimbakeshwar hills, Maharashtra",
+      "Nilgiri Hills, Tamil Nadu"
+    ],
+    "answer": 0,
+    "explain": "The Penna (Pennar) rises in the Nandi Hills and meets the sea in Nellore district. The Godavari rises at Trimbakeshwar.",
+    "section": "geography"
+  },
+  {
+    "id": "andhra-pradesh-11",
+    "q": "Borra Caves are located in which state?",
+    "options": [
+      "Odisha",
+      "Chhattisgarh",
+      "Meghalaya",
+      "Andhra Pradesh"
+    ],
+    "answer": 3,
+    "explain": "The limestone Borra Caves are in the Ananthagiri hills near Araku. The state also has the Belum Caves in Nandyal district.",
+    "section": "geography"
+  },
+  {
+    "id": "andhra-pradesh-12",
+    "q": "The Polavaram project in Andhra Pradesh is being built on which river?",
+    "options": [
+      "Krishna",
+      "Godavari",
+      "Penna",
+      "Tungabhadra"
+    ],
+    "answer": 1,
+    "explain": "Polavaram is a multipurpose national project on the Godavari. Srisailam and Nagarjuna Sagar are on the Krishna.",
+    "section": "dams-power"
+  },
+  {
+    "id": "andhra-pradesh-13",
+    "q": "The Prakasam Barrage across the Krishna is located at:",
+    "options": [
+      "Rajamahendravaram",
+      "Vijayawada",
+      "Kurnool",
+      "Nellore"
+    ],
+    "answer": 1,
+    "explain": "It is named after Tanguturi Prakasam, first Chief Minister of Andhra State. The Dowleswaram Barrage is at Rajamahendravaram on the Godavari.",
+    "section": "dams-power"
+  },
+  {
+    "id": "andhra-pradesh-14",
+    "q": "Somasila Dam in Andhra Pradesh is built on which river?",
+    "options": [
+      "Krishna",
+      "Godavari",
+      "Vamsadhara",
+      "Penna"
+    ],
+    "answer": 3,
+    "explain": "Somasila in Nellore district and Mylavaram in the Kadapa area are both on the Penna.",
+    "section": "dams-power"
+  },
+  {
+    "id": "andhra-pradesh-15",
+    "q": "Kovvada in Srikakulam district of Andhra Pradesh is the proposed site of a:",
+    "options": [
+      "Nuclear power plant",
+      "Wind-solar hybrid park",
+      "Geothermal power plant",
+      "Tidal power plant"
+    ],
+    "answer": 0,
+    "explain": "Kovvada has been chosen for a nuclear power project on the coast of north Andhra.",
+    "section": "dams-power"
+  },
+  {
+    "id": "andhra-pradesh-16",
+    "q": "Nagarjunsagar-Srisailam Tiger Reserve, India's largest tiger reserve, lies in which hills of Andhra Pradesh?",
+    "options": [
+      "Seshachalam Hills",
+      "Horsley Hills",
+      "Nallamala Hills",
+      "Araku Hills"
+    ],
+    "answer": 2,
+    "explain": "The Krishna cuts through this reserve in the Nallamala Hills, home of the Chenchu tribe.",
+    "section": "wildlife"
+  },
+  {
+    "id": "andhra-pradesh-17",
+    "q": "Coringa Wildlife Sanctuary near Kakinada in Andhra Pradesh is known for its:",
+    "options": [
+      "Alpine meadow",
+      "Salt desert",
+      "Mangrove forest",
+      "Shola grassland"
+    ],
+    "answer": 2,
+    "explain": "Coringa protects the mangroves of the Godavari delta. The fishing cat is one of its best-known animals.",
+    "section": "wildlife"
+  },
+  {
+    "id": "andhra-pradesh-18",
+    "q": "Which wetland of Andhra Pradesh was declared a Ramsar site in 2002?",
+    "options": [
+      "Kolleru Lake",
+      "Pulicat Lake",
+      "Kondakarla Ava",
+      "Nelapattu"
+    ],
+    "answer": 0,
+    "explain": "Kolleru Lake is the only Ramsar site of the state (as of December 2026).",
+    "section": "wildlife"
+  },
+  {
+    "id": "andhra-pradesh-19",
+    "q": "Koundinya Wildlife Sanctuary in Chittoor district of Andhra Pradesh is known for:",
+    "options": [
+      "Gharials",
+      "Snow leopards",
+      "Rhinoceroses",
+      "Elephants"
+    ],
+    "answer": 3,
+    "explain": "Koundinya is the elephant sanctuary of the state, close to the Karnataka and Tamil Nadu borders.",
+    "section": "wildlife"
+  },
+  {
+    "id": "andhra-pradesh-20",
+    "q": "Kuchipudi, a classical dance of India, is named after a village in which state?",
+    "options": [
+      "Telangana",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Odisha"
+    ],
+    "answer": 1,
+    "explain": "Kuchipudi village is in the Krishna delta. Siddhendra Yogi is credited with shaping the dance.",
+    "section": "culture"
+  },
+  {
+    "id": "andhra-pradesh-21",
+    "q": "Which GI-tagged Kalamkari of Andhra Pradesh is drawn by hand with a pen (kalam)?",
+    "options": [
+      "Machilipatnam Kalamkari",
+      "Srikalahasti Kalamkari",
+      "Cheriyal scroll",
+      "Pochampally Ikat"
+    ],
+    "answer": 1,
+    "explain": "Srikalahasti work is hand-drawn with a kalam, while Machilipatnam (Pedana) Kalamkari uses wooden printing blocks.",
+    "section": "culture"
+  },
+  {
+    "id": "andhra-pradesh-22",
+    "q": "Dhimsa is a tribal dance of which area of Andhra Pradesh?",
+    "options": [
+      "Krishna delta",
+      "Pulicat coast",
+      "Kadapa basin",
+      "Araku valley"
+    ],
+    "answer": 3,
+    "explain": "Dhimsa is danced in a linked circle by tribal communities of the Araku valley in the Eastern Ghats.",
+    "section": "culture"
+  },
+  {
+    "id": "andhra-pradesh-23",
+    "q": "Kondapalli, famous for its GI-tagged wooden toys, is in which state?",
+    "options": [
+      "Andhra Pradesh",
+      "Telangana",
+      "Karnataka",
+      "Tamil Nadu"
+    ],
+    "answer": 0,
+    "explain": "Kondapalli is near Vijayawada; its toys are made of light tella poniki wood. Nirmal toys are from Telangana and Channapatna toys from Karnataka.",
+    "section": "culture"
+  },
+  {
+    "id": "andhra-pradesh-24",
+    "q": "Which temple in Andhra Pradesh is both a Jyotirlinga and a Shakti Peetha site?",
+    "options": [
+      "Srikalahasti",
+      "Simhachalam",
+      "Srisailam",
+      "Ahobilam"
+    ],
+    "answer": 2,
+    "explain": "Srisailam has the Mallikarjuna Jyotirlinga and the goddess Bhramaramba. Srikalahasti has the Vayu linga.",
+    "section": "heritage"
+  },
+  {
+    "id": "andhra-pradesh-25",
+    "q": "The Veerabhadra Temple of Andhra Pradesh, known for its \"hanging pillar\", is at:",
+    "options": [
+      "Annavaram",
+      "Arasavalli",
+      "Lepakshi",
+      "Mantralayam"
+    ],
+    "answer": 2,
+    "explain": "Lepakshi has Vijayanagara murals and a huge monolithic Nandi. It joined the UNESCO Tentative List in 2022.",
+    "section": "heritage"
+  },
+  {
+    "id": "andhra-pradesh-26",
+    "q": "Mangampeta in Andhra Pradesh is known for its very large deposits of:",
+    "options": [
+      "Barytes",
+      "Mica",
+      "Copper",
+      "Chromite"
+    ],
+    "answer": 0,
+    "explain": "Mangampeta in the Kadapa region has one of the largest barytes deposits in the world. Barytes is used in oil-well drilling mud.",
+    "section": "economy"
+  },
+  {
+    "id": "andhra-pradesh-27",
+    "q": "Which state is the largest producer of shrimp in India?",
+    "options": [
+      "Keralam",
+      "Goa",
+      "Maharashtra",
+      "Andhra Pradesh"
+    ],
+    "answer": 3,
+    "explain": "Andhra Pradesh leads Indian shrimp farming and seafood exports. It also ranks first in egg production.",
+    "section": "economy"
+  },
+  {
+    "id": "andhra-pradesh-28",
+    "q": "The Satish Dhawan Space Centre of ISRO is located at:",
+    "options": [
+      "Thumba, Keralam",
+      "Sriharikota, Andhra Pradesh",
+      "Mahendragiri, Tamil Nadu",
+      "Hassan, Karnataka"
+    ],
+    "answer": 1,
+    "explain": "Sriharikota is the main launch site of ISRO. Thumba is used for sounding rockets and Mahendragiri for engine tests.",
+    "section": "institutions"
+  },
+  {
+    "id": "andhra-pradesh-29",
+    "q": "Where is the headquarters of the Eastern Naval Command of the Indian Navy?",
+    "options": [
+      "Chennai",
+      "Visakhapatnam",
+      "Kolkata",
+      "Kakinada"
+    ],
+    "answer": 1,
+    "explain": "Visakhapatnam in Andhra Pradesh also has the Hindustan Shipyard and DRDO's Naval Science and Technological Laboratory.",
+    "section": "institutions"
+  },
+  {
+    "id": "andhra-pradesh-30",
+    "q": "The new international airport opened at Bhogapuram in Andhra Pradesh in August 2026 is named after:",
+    "options": [
+      "Potti Sriramulu",
+      "N. T. Rama Rao",
+      "P. V. Narasimha Rao",
+      "Alluri Sitarama Raju"
+    ],
+    "answer": 3,
+    "explain": "The airport serves the Visakhapatnam region and carries the name of the leader of the Rampa rebellion.",
+    "section": "institutions"
+  }
+]

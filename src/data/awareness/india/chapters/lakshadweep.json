@@ -1,0 +1,531 @@
+{
+  "id": "lakshadweep",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Lakshadweep at a Glance",
+      "icon": "📍",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Lakshadweep** is an archipelago of **36 islands** in the **Arabian Sea**, off the coast of **Keralam**. With a land area of only **32 sq km**, it is the **smallest union territory** of India and also has the **smallest population**. Its name is usually explained as \"a hundred thousand islands\"."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Basic facts",
+          "rows": [
+            [
+              "Became a union territory",
+              "1 November 1956"
+            ],
+            [
+              "Capital",
+              "Kavaratti"
+            ],
+            [
+              "Area",
+              "32 sq km; a single district"
+            ],
+            [
+              "Population (Census 2011)",
+              "64,473; literacy rate about 91.8%"
+            ],
+            [
+              "Scheduled Tribes (2011)",
+              "About 95% of the people"
+            ],
+            [
+              "Legislature",
+              "None; governed by an Administrator appointed by the President"
+            ],
+            [
+              "Parliament",
+              "1 Lok Sabha seat (reserved for Scheduled Tribes); no Rajya Sabha seat"
+            ],
+            [
+              "High Court",
+              "Under the Kerala High Court, Kochi"
+            ],
+            [
+              "Languages",
+              "Malayalam (official), Jeseri (local dialect), Mahl in Minicoy"
+            ],
+            [
+              "Administrator (Dec 2026)",
+              "Praful Khoda Patel (additional charge)"
+            ],
+            [
+              "Chief Minister",
+              "None"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Symbols",
+          "rows": [
+            [
+              "Bird",
+              "Sooty tern"
+            ],
+            [
+              "Animal",
+              "Butterfly fish"
+            ],
+            [
+              "Tree",
+              "Breadfruit"
+            ],
+            [
+              "Flower",
+              "Neelakurinji (as commonly listed)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Administrator, not Lieutenant Governor",
+          "text": "Lakshadweep, **Chandigarh**, and **Dadra and Nagar Haveli and Daman and Diu** are headed by an **Administrator**. Delhi, Puducherry, Jammu and Kashmir, Ladakh, and the Andaman and Nicobar Islands have a **Lieutenant Governor**."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History of the Islands",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Local tradition says the islands were settled from the Malabar coast in the time of **Cheraman Perumal**. Islam is said to have been brought in the 7th century by **Hazrat Ubaidullah**, whose tomb is at **Andrott**. **Buddhist remains** found there point to an even older past."
+        },
+        {
+          "type": "timeline",
+          "title": "Key events",
+          "items": [
+            [
+              "16th century",
+              "The **Portuguese** raid the islands for coir; the islanders resist"
+            ],
+            [
+              "Later",
+              "The **Arakkal** rulers of Kannur control the islands"
+            ],
+            [
+              "1780s",
+              "The **Amini** group passes to **Tipu Sultan**"
+            ],
+            [
+              "1799",
+              "After Tipu's defeat the British take the Amini group"
+            ],
+            [
+              "Early 1900s",
+              "The remaining islands come fully under the British"
+            ],
+            [
+              "1 Nov 1956",
+              "Union territory of the **Laccadive, Minicoy and Amindivi Islands** formed"
+            ],
+            [
+              "1964",
+              "Headquarters moved from **Kozhikode** to **Kavaratti**"
+            ],
+            [
+              "1 Nov 1973",
+              "Renamed **Lakshadweep**"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "1956 and 1973",
+          "text": "It became a **union territory in 1956** but got the name **Lakshadweep only in 1973**."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Islands, Seas and Wildlife",
+      "icon": "🏝️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "These are India's only **coral atoll** islands. Many have a shallow **lagoon** on the western side. They are flat, at most about **15 m** above the sea, with **no rivers, lakes, hills or waterfalls**. Drinking water comes from a thin lens of fresh groundwater, rain and desalination plants."
+        },
+        {
+          "type": "table",
+          "title": "Main islands",
+          "headers": [
+            "Island",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Kavaratti",
+              "Capital; Ujra Mosque; first desalination plant of its kind"
+            ],
+            [
+              "Andrott",
+              "Largest island; tomb of Hazrat Ubaidullah; has no lagoon"
+            ],
+            [
+              "Minicoy",
+              "Southernmost; Mahl language; lighthouse of 1885"
+            ],
+            [
+              "Agatti",
+              "Only airport"
+            ],
+            [
+              "Bitra",
+              "Smallest inhabited island"
+            ],
+            [
+              "Bangaram",
+              "Beach tourism"
+            ],
+            [
+              "Kalpeni, Kadmat, Amini, Kiltan, Chetlat",
+              "Other inhabited islands"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Sea channels",
+          "headers": [
+            "Channel",
+            "Separates"
+          ],
+          "rows": [
+            [
+              "Nine Degree Channel",
+              "Minicoy from the rest of Lakshadweep"
+            ],
+            [
+              "Eight Degree Channel",
+              "Minicoy from the Maldives"
+            ],
+            [
+              "Ten Degree Channel",
+              "Andaman Islands from the Nicobar Islands"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Degree channels",
+          "phrase": "Eight Maldives, Nine Minicoy, Ten Andaman",
+          "letters": [
+            [
+              "Eight",
+              "Minicoy | Maldives"
+            ],
+            [
+              "Nine",
+              "Rest of Lakshadweep | Minicoy"
+            ],
+            [
+              "Ten",
+              "Andaman | Nicobar (Bay of Bengal)"
+            ]
+          ],
+          "note": "The numbers are the latitudes: 8, 9 and 10 degrees north."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Nature",
+          "rows": [
+            [
+              "Climate",
+              "Tropical, warm and humid; most rain comes from June to September"
+            ],
+            [
+              "Soil",
+              "Coral sand, alkaline and rich in calcium carbonate"
+            ],
+            [
+              "Pitti (Pakshi Pitti)",
+              "Tiny uninhabited island; bird sanctuary where terns nest"
+            ],
+            [
+              "Sea cucumber reserve",
+              "Set up in 2020; described as the first conservation area for sea cucumbers in the world"
+            ],
+            [
+              "National parks, tiger reserves, Ramsar sites",
+              "None (as of December 2026)"
+            ],
+            [
+              "Exclusive Economic Zone",
+              "About 4 lakh sq km of sea"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Largest island or capital?",
+          "text": "**Andrott** is the **largest** island, but **Kavaratti** is the **capital**, and the **airport** is on **Agatti**."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "People, Dances and Faith",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Almost all islanders are **Muslims**, and nearly all are **Scheduled Tribes**. Society is traditionally **matrilineal**: property passes through the mother's line. **Minicoy** is different in language and custom and is close to the Maldives in culture."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Dances",
+          "rows": [
+            [
+              "Lava",
+              "Colourful dance of Minicoy with drums"
+            ],
+            [
+              "Kolkali",
+              "Stick dance by men"
+            ],
+            [
+              "Parichakali",
+              "Dance with mock swords and shields"
+            ],
+            [
+              "Oppana",
+              "Wedding song and dance"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Social groups",
+          "rows": [
+            [
+              "Northern and central islands",
+              "Koya, Malmi, Melacheri"
+            ],
+            [
+              "Minicoy",
+              "Manikfan, Thakrufan, Thakru, Raveri"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Places of faith and history",
+          "rows": [
+            [
+              "Ujra Mosque, Kavaratti",
+              "Finely carved wooden ceiling"
+            ],
+            [
+              "Juma Mosque and tomb of Hazrat Ubaidullah, Andrott",
+              "Pilgrim centre"
+            ],
+            [
+              "Minicoy Lighthouse",
+              "Built by the British in 1885"
+            ],
+            [
+              "Kavaratti and Agatti museums",
+              "Island history"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Crafts and boats",
+          "items": [
+            "Coir and rope making, coconut-shell craft and model **odam** (sailing boats).",
+            "**Jahadhoni**, the long race boats of Minicoy, are rowed in festivals. The **National Minicoy Fest** shows the island's culture.",
+            "Main festivals: Eid-ul-Fitr, Bakrid, Muharram and Milad-un-Nabi."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Mahl = Minicoy",
+          "text": "**Mahl**, a form of **Dhivehi**, the language of the Maldives, is spoken only in **Minicoy**. It is written from right to left in the **Thaana** script."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Economy, Defence and Transport",
+      "icon": "⛵",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The islands live on **coconut, fishing** and **tourism**. **Tuna**, caught by the pole-and-line method, is the main catch. Coconut is the only major crop and gives **coir** and **copra**. All farming here is certified **organic**, the first union territory to reach this."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Economy",
+          "rows": [
+            [
+              "Crop",
+              "Coconut"
+            ],
+            [
+              "Fish",
+              "Tuna; mas is dried and smoked tuna"
+            ],
+            [
+              "Industry",
+              "Coir, tuna canning at Minicoy"
+            ],
+            [
+              "Minerals",
+              "Calcium carbonate sands; no metal mining"
+            ],
+            [
+              "Power",
+              "Mostly diesel, with growing solar power"
+            ],
+            [
+              "GI products",
+              "None so far (December 2026)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Institutions, links and defence",
+          "rows": [
+            [
+              "Agatti Airport",
+              "The only airport; opened in 1988"
+            ],
+            [
+              "Desalination",
+              "India's first low-temperature thermal desalination (LTTD) plant, built by NIOT at Kavaratti in 2005"
+            ],
+            [
+              "Kochi-Lakshadweep submarine cable",
+              "Optical fibre link opened in January 2024"
+            ],
+            [
+              "INS Dweeprakshak",
+              "Naval base at Kavaratti (2012)"
+            ],
+            [
+              "INS Jatayu",
+              "Naval base at Minicoy (March 2024)"
+            ],
+            [
+              "ICAR-CIARI regional station",
+              "Minicoy"
+            ],
+            [
+              "Krishi Vigyan Kendra",
+              "Kavaratti"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Two naval bases",
+          "text": "**INS Dweeprakshak** is at **Kavaratti** and **INS Jatayu** is at **Minicoy**. Ships are supplied mainly from **Kochi**, home of the **Southern Naval Command**."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Corals are protected",
+          "text": "Collecting or selling corals is banned under the **Wildlife (Protection) Act, 1972**, because reefs protect the islands from waves."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Smallest union territory by area (32 sq km) and by population (64,473 in 2011).",
+    "Archipelago of 36 coral islands in the Arabian Sea; a single district.",
+    "Union territory since 1 November 1956; renamed Lakshadweep on 1 November 1973.",
+    "Capital Kavaratti since 1964; before that Kozhikode.",
+    "One Lok Sabha seat, reserved for Scheduled Tribes; no Assembly and no Rajya Sabha seat.",
+    "Headed by an Administrator; under the Kerala High Court.",
+    "Andrott is the largest island; Bitra is the smallest inhabited island.",
+    "Nine Degree Channel: Minicoy and the rest. Eight Degree Channel: Minicoy and the Maldives.",
+    "Minicoy speaks Mahl; the other islands speak Malayalam and Jeseri.",
+    "Only airport: Agatti.",
+    "Symbols: sooty tern, butterfly fish, breadfruit tree.",
+    "Pitti is the bird sanctuary; there is no national park or Ramsar site.",
+    "INS Dweeprakshak is at Kavaratti; INS Jatayu is at Minicoy.",
+    "First LTTD desalination plant: Kavaratti, 2005, by NIOT."
+  ],
+  "mindmap": {
+    "center": "Lakshadweep",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "UT since 1 Nov 1956",
+          "Capital Kavaratti",
+          "32 sq km, 36 islands",
+          "1 Lok Sabha seat (ST)"
+        ]
+      },
+      {
+        "label": "Islands",
+        "children": [
+          "Andrott: largest",
+          "Agatti: airport",
+          "Minicoy: southernmost",
+          "Bitra: smallest inhabited"
+        ]
+      },
+      {
+        "label": "Sea",
+        "children": [
+          "8 Degree: Maldives",
+          "9 Degree: Minicoy",
+          "Coral atolls and lagoons",
+          "Pitti bird sanctuary"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Lava, Kolkali, Parichakali",
+          "Mahl in Minicoy",
+          "Ujra Mosque",
+          "Matrilineal society"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Coconut and coir",
+          "Tuna fishing",
+          "Tourism",
+          "LTTD plant, 2005"
+        ]
+      },
+      {
+        "label": "Defence",
+        "children": [
+          "INS Dweeprakshak: Kavaratti",
+          "INS Jatayu: Minicoy",
+          "Kochi submarine cable"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "INS Jatayu, a naval base, was commissioned on its southernmost island in 2024.",
+    "India's first low-temperature thermal desalination plant was set up here in 2005.",
+    "Mahl, a language close to that of the Maldives, is spoken on one of its islands.",
+    "Its official symbols include the sooty tern and the butterfly fish.",
+    "Its headquarters worked from Kozhikode on the mainland until 1964.",
+    "The Nine Degree Channel cuts its southernmost island off from the rest.",
+    "It is India's smallest union territory, with just 32 sq km of land.",
+    "It is a chain of coral islands in the Arabian Sea with its capital at Kavaratti."
+  ]
+}

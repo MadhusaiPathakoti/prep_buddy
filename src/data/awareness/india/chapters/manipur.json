@@ -1,0 +1,752 @@
+{
+  "id": "manipur",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Manipur at a Glance",
+      "icon": "🦌",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Capital",
+              "Imphal"
+            ],
+            [
+              "Statehood",
+              "21 January 1972 (same day as Meghalaya and Tripura)"
+            ],
+            [
+              "Area",
+              "22,327 sq km"
+            ],
+            [
+              "Districts",
+              "16 (2026)"
+            ],
+            [
+              "Legislature",
+              "Unicameral: Legislative Assembly of 60 seats"
+            ],
+            [
+              "Parliament seats",
+              "Lok Sabha 2, Rajya Sabha 1"
+            ],
+            [
+              "High Court",
+              "Manipur High Court, Imphal (functioning since March 2013; earlier under the Gauhati High Court)"
+            ],
+            [
+              "Official language",
+              "Manipuri (Meiteilon), along with English; Manipuri is in the Eighth Schedule"
+            ],
+            [
+              "Script",
+              "Meetei Mayek"
+            ],
+            [
+              "Neighbours",
+              "Nagaland (north), Mizoram (south), Assam (west), Myanmar (east and south)"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 28.56 lakh"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "About 76.9%"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Ajay Kumar Bhalla"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Yumnam Khemchand Singh"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Sangai (brow-antlered deer)"
+            ],
+            [
+              "Bird",
+              "Nongin (Mrs Hume's pheasant)"
+            ],
+            [
+              "Flower",
+              "Shirui lily (Lilium mackliniae)"
+            ],
+            [
+              "Tree",
+              "Uningthou (Phoebe hainesiana)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Nicknames and firsts",
+          "items": [
+            "Called the **Jewel of India** and the **Switzerland of the East**.",
+            "Widely regarded as the birthplace of **modern polo**: the local game is **Sagol Kangjei**.",
+            "Home to the world's only **floating national park**, Keibul Lamjao.",
+            "**Ima Keithel** (Mothers' Market) in Imphal is run entirely by women."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Three states, one birthday",
+          "text": "Manipur, Meghalaya and Tripura all became states on **21 January 1972**. Manipur and Tripura were **Union Territories** before that; Meghalaya was an **autonomous state within Assam**. Nagaland is older (1963), and Mizoram and Arunachal Pradesh are younger (1987)."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "From Kangla to Statehood",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Timeline",
+          "items": [
+            [
+              "1891",
+              "Anglo-Manipur War. The Battle of Khongjom is fought in April; Bir Tikendrajit is hanged on 13 August (Patriots' Day)."
+            ],
+            [
+              "1904 and 1939",
+              "Nupi Lan, the two \"women's wars\" against colonial policies."
+            ],
+            [
+              "14 April 1944",
+              "The Indian National Army hoists its flag at Moirang, among the first places on mainland India where it was raised."
+            ],
+            [
+              "1944",
+              "Battle of Imphal halts the Japanese advance into India."
+            ],
+            [
+              "1949",
+              "Merger agreement signed on 21 September; Manipur joins the Indian Union on 15 October 1949."
+            ],
+            [
+              "1956",
+              "Becomes a Union Territory."
+            ],
+            [
+              "21 January 1972",
+              "Full statehood."
+            ],
+            [
+              "1992",
+              "71st Amendment adds Manipuri, Konkani and Nepali to the Eighth Schedule."
+            ],
+            [
+              "December 2019",
+              "The Inner Line Permit system is extended to Manipur."
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Historic places",
+          "rows": [
+            [
+              "Kangla Fort, Imphal",
+              "Old seat of the Meitei kings"
+            ],
+            [
+              "Khongjom War Memorial, Thoubal",
+              "Anglo-Manipur War of 1891"
+            ],
+            [
+              "Shaheed Minar, Imphal",
+              "Martyrs of the 1891 war"
+            ],
+            [
+              "INA Martyrs' Memorial Complex, Moirang",
+              "Indian National Army flag-hoisting of 1944"
+            ],
+            [
+              "Red Hill (Maibam Lokpa Ching)",
+              "Second World War battle site; has the India Peace Memorial"
+            ],
+            [
+              "Imphal War Cemetery",
+              "Commonwealth soldiers of the Second World War"
+            ],
+            [
+              "Sekta archaeological site, Imphal East",
+              "Ancient burial mound and museum"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Rani Gaidinliu",
+          "text": "The Naga freedom fighter **Rani Gaidinliu** was born in present-day **Manipur**. She led the Heraka movement as a teenager and was given the title \"Rani\" by **Jawaharlal Nehru**."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Valley, Hills, Rivers and Loktak",
+      "icon": "🏞️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Two physical divisions",
+          "headers": [
+            "Feature",
+            "Imphal Valley",
+            "Surrounding hills"
+          ],
+          "rows": [
+            [
+              "Share of area",
+              "About one-tenth",
+              "About nine-tenths"
+            ],
+            [
+              "Form",
+              "Flat old lakebed, about 790 m high",
+              "Parallel ranges running north to south"
+            ],
+            [
+              "Main rivers",
+              "Imphal, Iril, Thoubal, Nambul",
+              "Barak and its tributaries in the west"
+            ],
+            [
+              "Soil",
+              "Fertile alluvial: paddy, pulses, mustard",
+              "Red and laterite, acidic: pineapple, orange, ginger, jhum farming"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Hills and passes",
+          "rows": [
+            [
+              "Highest peak",
+              "Mount Tempü (Tenipu, also called Mount Iso), 2,994 m, on the Nagaland border"
+            ],
+            [
+              "Barail Range",
+              "Western hills, source area of the Barak"
+            ],
+            [
+              "Eastern hills",
+              "Form the India-Myanmar border"
+            ],
+            [
+              "Shirui peak, Ukhrul",
+              "Only natural home of the Shirui lily"
+            ],
+            [
+              "Mao Gate",
+              "Gateway to Nagaland on the Imphal-Kohima road"
+            ],
+            [
+              "Moreh",
+              "Border trade town facing Tamu in Myanmar; start of the India-Myanmar-Thailand highway"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**Loktak Lake** is the largest freshwater lake in Northeast India. It is famous for **phumdis**, floating mats of vegetation, soil and organic matter. It became a **Ramsar site in 1990** and has been on the **Montreux Record** of threatened wetlands since 1993."
+        },
+        {
+          "type": "bullets",
+          "title": "Other water bodies and falls",
+          "items": [
+            "Rivers: **Barak**, Imphal, Iril, Thoubal, Nambul, Khuga, Jiri, Irang, Makru and Tuivai. The Imphal (Manipur) River drains into Myanmar's **Chindwin** system; the Barak flows on to Assam and Bangladesh.",
+            "Lakes: Loktak, Pumlen Pat, Ikop Pat, Waithou, Loukoi Pat, Zeilad and Kachouphung.",
+            "Waterfalls: Sadu Chiru (Leimaram), Barak, Ngaloi, Khoupum, Taphou and Dilily.",
+            "Geo-heritage: Indo-Myanmar Ophiolite Belt, Loktak basin, **Khangkhui Cave** (Ukhrul) and **Tharon Cave** (Tamenglong)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dam and barrage to river",
+          "headers": [
+            "Project",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Ithai Barrage",
+              "Manipur (Imphal) River",
+              "Keeps Loktak's level high to feed the Loktak power project"
+            ],
+            [
+              "Mapithel Dam",
+              "Thoubal River",
+              "Thoubal Multipurpose Project"
+            ],
+            [
+              "Khuga Dam",
+              "Khuga River",
+              "Churachandpur district"
+            ],
+            [
+              "Singda Dam",
+              "Singda River",
+              "Earthen dam; water supply to Imphal"
+            ],
+            [
+              "Dolaithabi Barrage",
+              "Iril River",
+              "Irrigation"
+            ],
+            [
+              "Tipaimukh Dam",
+              "Barak River",
+              "Proposed; opposed over downstream effects in Bangladesh"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Power stations",
+          "rows": [
+            [
+              "Loktak Hydroelectric Project",
+              "105 MW, run by NHPC; uses Loktak Lake water"
+            ],
+            [
+              "Leimakhong",
+              "36 MW heavy fuel oil station, Kangpokpi district; not in regular operation"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Loktak Lake, Ithai Barrage",
+          "text": "The barrage that controls **Loktak Lake** is the **Ithai Barrage**. Do not confuse it with **Mapithel**, which is on the **Thoubal** river."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Parks, Sanctuaries and Wetlands",
+      "icon": "🦌",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Protected areas and what they are known for",
+          "headers": [
+            "Area",
+            "Type",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Keibul Lamjao",
+              "National Park",
+              "Floating park on Loktak; last natural home of the sangai"
+            ],
+            [
+              "Shirui",
+              "National Park",
+              "Shirui lily, Ukhrul district"
+            ],
+            [
+              "Yangoupokpi-Lokchao",
+              "Wildlife Sanctuary",
+              "Along the Myanmar border near Moreh"
+            ],
+            [
+              "Jiri-Makru",
+              "Wildlife Sanctuary",
+              "Western hills"
+            ],
+            [
+              "Bunning",
+              "Wildlife Sanctuary",
+              "Tamenglong hills"
+            ],
+            [
+              "Zeilad",
+              "Wildlife Sanctuary",
+              "Zeilad Lake, Tamenglong"
+            ],
+            [
+              "Kailam",
+              "Wildlife Sanctuary",
+              "Churachandpur hills"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "More to remember",
+          "items": [
+            "**Loktak** is Manipur's only Ramsar site (2026).",
+            "Bird sanctuaries: **Thinungei** and **Kharungpat**.",
+            "**Tamenglong** is a stopover for migratory **Amur falcons** each winter.",
+            "Manipur has **no tiger reserve**."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Why the park floats",
+          "text": "Keibul Lamjao rests on thick **phumdis**. The sangai walks on this springy mat, so it is nicknamed the **dancing deer**."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Festivals, Tribes and Crafts",
+      "icon": "💃",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Manipuri** is one of India's recognised **classical dances**. Its best-known form is **Ras Lila**, on the theme of Radha and Krishna, linked to King **Bhagyachandra** and Vaishnavism."
+        },
+        {
+          "type": "table",
+          "title": "Dances",
+          "headers": [
+            "Dance",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "Ras Lila",
+              "Classical Manipuri dance in the stiff, barrel-shaped Potloi skirt"
+            ],
+            [
+              "Pung Cholom",
+              "Dancers play the pung (drum) while leaping"
+            ],
+            [
+              "Lai Haraoba / Maibi dance",
+              "Ritual dance to please the gods of the Meitei faith, led by priestesses (maibis)"
+            ],
+            [
+              "Thabal Chongba",
+              "Moonlight group dance during Yaoshang"
+            ],
+            [
+              "Shim Lam",
+              "Fly dance of the hill communities"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Festivals",
+          "headers": [
+            "Festival",
+            "Occasion"
+          ],
+          "rows": [
+            [
+              "Yaoshang",
+              "Five-day spring festival around Holi"
+            ],
+            [
+              "Cheiraoba (Sajibu)",
+              "Meitei New Year"
+            ],
+            [
+              "Ningol Chakouba",
+              "Married daughters are invited to their parental homes for a feast"
+            ],
+            [
+              "Kang Chingba",
+              "Rath Yatra"
+            ],
+            [
+              "Heikru Hidongba",
+              "Ritual boat race"
+            ],
+            [
+              "Lui-Ngai-Ni",
+              "Seed-sowing festival of the Nagas, February"
+            ],
+            [
+              "Gaan-Ngai",
+              "Festival of the Zeliangrong Nagas"
+            ],
+            [
+              "Chavang Kut",
+              "Post-harvest festival of the Kuki-Chin-Mizo groups, 1 November"
+            ],
+            [
+              "Mera Hou Chongba",
+              "Celebrates unity of hill and valley people"
+            ],
+            [
+              "Sangai Festival",
+              "State tourism festival in November"
+            ],
+            [
+              "Shirui Lily Festival",
+              "Ukhrul, when the lily blooms"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI tags and crafts",
+          "rows": [
+            [
+              "Food GIs",
+              "Chak-Hao (black rice), Kachai lemon, Tamenglong orange, Sirarakhong Hathei chilli"
+            ],
+            [
+              "Textile GIs",
+              "Shaphee Lanphee, Wangkhei Phee, Moirang Phee"
+            ],
+            [
+              "Crafts",
+              "Longpi black pottery (Ukhrul), Kauna reed craft, cane and bamboo, wood carving"
+            ],
+            [
+              "Dress",
+              "Phanek and Innaphi (women), Potloi (Ras costume), Tangkhul shawls"
+            ],
+            [
+              "Painting",
+              "Subika art and Vaishnavite painting"
+            ],
+            [
+              "Naga tribes",
+              "Tangkhul, Rongmei (Kabui), Mao, Poumai, Maram, Zeme"
+            ],
+            [
+              "Kuki-Chin-Mizo tribes",
+              "Thadou, Paite, Hmar, Vaiphei, Gangte, Zou"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Food GI tags of Manipur",
+          "phrase": "Black Lemons and Oranges are Chilli",
+          "letters": [
+            [
+              "Black",
+              "Black rice: Chak-Hao"
+            ],
+            [
+              "Lemons",
+              "Kachai lemon (Ukhrul)"
+            ],
+            [
+              "Oranges",
+              "Tamenglong orange"
+            ],
+            [
+              "Chilli",
+              "Sirarakhong Hathei chilli (Ukhrul)"
+            ]
+          ],
+          "note": "For textiles, look for \"phee\" (cloth): Wangkhei Phee, Moirang Phee, Shaphee Lanphee."
+        }
+      ]
+    },
+    {
+      "id": "heritage-institutions",
+      "title": "UNESCO, Temples, Minerals and Institutions",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "UNESCO links",
+          "rows": [
+            [
+              "Intangible Cultural Heritage (2013)",
+              "Sankirtana: ritual singing, drumming and dancing of Manipur"
+            ],
+            [
+              "Tentative World Heritage List (2016)",
+              "Keibul Lamjao Conservation Area"
+            ],
+            [
+              "Inscribed World Heritage Sites",
+              "None so far (2026)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Religious sites",
+          "items": [
+            "Shree Shree **Govindajee Temple**, Imphal: the main Vaishnavite temple.",
+            "**Sanamahi Temple** (traditional Meitei faith), Ibudhou Pakhangba Temple, Bijoy Govinda Temple, Mahabali Hanuman Temple and Kaina hillock.",
+            "Imphal Central Church and Babupara Mosque."
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Institutions and transport",
+          "rows": [
+            [
+              "Central Agricultural University",
+              "Imphal"
+            ],
+            [
+              "National Sports University",
+              "India's first national sports university, Imphal (Act of 2018)"
+            ],
+            [
+              "Medical colleges",
+              "RIMS and JNIMS, Imphal"
+            ],
+            [
+              "Technical",
+              "NIT Manipur and IIIT Manipur"
+            ],
+            [
+              "IBSD",
+              "Institute of Bioresources and Sustainable Development, Imphal"
+            ],
+            [
+              "Airport",
+              "Bir Tikendrajit International Airport, Imphal: the only operational airport"
+            ],
+            [
+              "Railway",
+              "Jiribam-Imphal line; the Noney bridge on it has the world's tallest railway bridge pier"
+            ],
+            [
+              "Sports",
+              "Khuman Lampak complex; Mapal Kangjeibung (old polo ground); Luwangpokpa cricket stadium"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Minerals",
+          "items": [
+            "**Limestone**, **chromite** and serpentinite, mainly in the eastern ophiolite belt (Ukhrul and Chandel side).",
+            "Occurrences of nickel, cobalt, copper, magnetite and platinum group elements."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Sports powerhouse",
+          "text": "**M. C. Mary Kom** (boxing) and **Saikhom Mirabai Chanu** (weightlifting, Tokyo 2020 silver) are both from Manipur."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Manipur became a state on 21 January 1972 with Meghalaya and Tripura.",
+    "Capital Imphal; 60 Assembly seats; 2 Lok Sabha and 1 Rajya Sabha seat.",
+    "State animal is the sangai; state flower is the Shirui lily; state bird is Nongin.",
+    "Keibul Lamjao on Loktak Lake is the world's only floating national park.",
+    "Loktak: largest freshwater lake of the Northeast, Ramsar site since 1990, famous for phumdis.",
+    "Highest peak: Mount Tempü (Iso), 2,994 m, on the Nagaland border.",
+    "Ithai Barrage controls Loktak; Mapithel Dam is on the Thoubal river.",
+    "Tipaimukh Dam is proposed on the Barak river.",
+    "Manipuri is a classical dance; Ras Lila is its best-known form.",
+    "Sankirtana of Manipur has been on UNESCO's intangible heritage list since 2013.",
+    "GI tags: Chak-Hao, Kachai lemon, Tamenglong orange, Hathei chilli, Wangkhei Phee, Moirang Phee.",
+    "INA flag was hoisted at Moirang on 14 April 1944.",
+    "Ima Keithel in Imphal is an all-women market; Sagol Kangjei is the local form of polo.",
+    "Moreh is the border trade town facing Tamu in Myanmar."
+  ],
+  "mindmap": {
+    "center": "Manipur",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Capital: Imphal",
+          "State since 21 Jan 1972",
+          "60 MLAs, 2 LS, 1 RS",
+          "Borders Myanmar"
+        ]
+      },
+      {
+        "label": "Symbols",
+        "children": [
+          "Animal: Sangai",
+          "Bird: Nongin",
+          "Flower: Shirui lily",
+          "Tree: Uningthou"
+        ]
+      },
+      {
+        "label": "Water and dams",
+        "children": [
+          "Loktak: phumdis, Ramsar",
+          "Ithai Barrage",
+          "Mapithel: Thoubal river",
+          "Barak: Tipaimukh (proposed)"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Keibul Lamjao: floating NP",
+          "Shirui National Park",
+          "Amur falcons, Tamenglong"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Ras Lila, Pung Cholom",
+          "Yaoshang, Ningol Chakouba",
+          "Lai Haraoba, Cheiraoba",
+          "Sankirtana (UNESCO 2013)"
+        ]
+      },
+      {
+        "label": "GI and crafts",
+        "children": [
+          "Chak-Hao black rice",
+          "Kachai lemon",
+          "Moirang and Wangkhei Phee",
+          "Longpi pottery"
+        ]
+      },
+      {
+        "label": "History and places",
+        "children": [
+          "Kangla Fort",
+          "Khongjom 1891",
+          "Moirang and the INA",
+          "Ima Keithel"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "A 105 MW NHPC project here depends on a barrage named Ithai.",
+    "Two women's uprisings called Nupi Lan took place here, in 1904 and 1939.",
+    "Its GI-tagged black rice is called Chak-Hao.",
+    "The border town of Moreh here faces Tamu in Myanmar.",
+    "The INA raised its flag at Moirang in this state in 1944.",
+    "The dancing deer, sangai, is its state animal.",
+    "It has the world's only floating national park, on Loktak Lake.",
+    "Its capital is Imphal."
+  ]
+}

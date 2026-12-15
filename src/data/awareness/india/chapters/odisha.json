@@ -1,0 +1,1222 @@
+{
+  "id": "odisha",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Odisha at a Glance",
+      "icon": "📍",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Odisha** lies on the east coast along the **Bay of Bengal**. It became a separate province on **1 April 1936**, the **first province of British India formed on a linguistic basis**. The day is celebrated as **Utkal Divas**. The name was changed from **Orissa** to **Odisha** in **2011**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Basic facts",
+          "rows": [
+            [
+              "State day",
+              "1 April (Utkal Divas, 1936)"
+            ],
+            [
+              "Capital",
+              "Bhubaneswar; the capital was moved from Cuttack in 1948"
+            ],
+            [
+              "Area",
+              "1,55,707 sq km (8th largest state)"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 4.2 crore; literacy rate about 73%"
+            ],
+            [
+              "Districts",
+              "30 (2026) in 3 divisions; Mayurbhanj is the largest and Jagatsinghpur the smallest"
+            ],
+            [
+              "Legislature",
+              "Unicameral; Legislative Assembly of 147 seats"
+            ],
+            [
+              "Parliament",
+              "21 Lok Sabha seats, 10 Rajya Sabha seats"
+            ],
+            [
+              "High Court",
+              "Orissa High Court, Cuttack; set up on 26 July 1948"
+            ],
+            [
+              "Official language",
+              "Odia, a classical language since 2014"
+            ],
+            [
+              "Coastline",
+              "About 575 km as re-measured in 2025 (older figure 485 km)"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Braj Mohan Ram"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Mohan Charan Majhi"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Sambar"
+            ],
+            [
+              "Bird",
+              "Indian roller"
+            ],
+            [
+              "Tree",
+              "Sacred fig (Ashwattha, or peepal)"
+            ],
+            [
+              "Flower",
+              "Ashoka"
+            ],
+            [
+              "Song",
+              "Bande Utkala Janani"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Neighbours",
+          "headers": [
+            "Direction",
+            "Neighbour"
+          ],
+          "rows": [
+            [
+              "North",
+              "Jharkhand"
+            ],
+            [
+              "North-east",
+              "West Bengal"
+            ],
+            [
+              "West",
+              "Chhattisgarh"
+            ],
+            [
+              "South",
+              "Andhra Pradesh"
+            ],
+            [
+              "East",
+              "Bay of Bengal"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "City nicknames",
+          "rows": [
+            [
+              "Bhubaneswar",
+              "Temple City; sports capital of India"
+            ],
+            [
+              "Puri",
+              "Spiritual capital of the state"
+            ],
+            [
+              "Cuttack",
+              "Millennium City and Silver City"
+            ],
+            [
+              "Sambalpur",
+              "Cultural capital of western Odisha"
+            ],
+            [
+              "Berhampur (Brahmapur)",
+              "Silk City"
+            ],
+            [
+              "Rourkela",
+              "Steel City"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "High Court is not in the capital",
+          "text": "The capital is **Bhubaneswar**, but the **High Court** sits at **Cuttack**, the former capital."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "From Kalinga to Odisha",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The region was known as **Kalinga** and **Utkal**. It was a rich sea-trading land whose sailors, the **Sadhabas**, went to Bali, Java and Sumatra."
+        },
+        {
+          "type": "timeline",
+          "title": "Key events",
+          "items": [
+            [
+              "261 BCE",
+              "**Kalinga War**: Ashoka wins, then turns to Buddhism. His rock edict stands at **Dhauli**, near the Daya river"
+            ],
+            [
+              "1st century BCE",
+              "King **Kharavela** of the Mahameghavahana line; his **Hathigumpha inscription** is at Udayagiri, Bhubaneswar"
+            ],
+            [
+              "12th century",
+              "**Anantavarman Chodaganga Deva** begins the present Jagannath Temple at Puri"
+            ],
+            [
+              "13th century",
+              "**Narasimhadeva I** builds the Konark Sun Temple"
+            ],
+            [
+              "1817",
+              "**Paika Rebellion** against the East India Company, led by **Buxi Jagabandhu** at Khurda"
+            ],
+            [
+              "1 April 1936",
+              "Separate province of Orissa formed"
+            ],
+            [
+              "1948",
+              "Capital shifts to Bhubaneswar; High Court opens at Cuttack"
+            ],
+            [
+              "2011",
+              "Orissa becomes **Odisha** and Oriya becomes **Odia** (96th Amendment)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Leaders",
+          "text": "**Madhusudan Das** (Utkal Gaurav) led the demand for a separate province. **Gopabandhu Das** is called **Utkalamani**. **Netaji Subhas Chandra Bose** was born at **Cuttack** in 1897."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Land, Rivers, Lakes and Waterfalls",
+      "icon": "🏞️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Five physical regions",
+          "headers": [
+            "Region",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Coastal plain (Utkal plain)",
+              "Joined deltas of six rivers from the Subarnarekha to the Rushikulya; the rice bowl"
+            ],
+            [
+              "Middle mountains and highlands",
+              "Eastern Ghats; the largest region"
+            ],
+            [
+              "Central plateaus",
+              "Worn-down uplands such as the Keonjhar and Nabarangpur-Jeypore plateaus"
+            ],
+            [
+              "Western rolling uplands",
+              "Bargarh, Balangir and Jharsuguda; drained mainly by the Mahanadi"
+            ],
+            [
+              "Flood plains",
+              "Rich alluvium along the Mahanadi, Brahmani and Baitarani"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Rivers",
+          "headers": [
+            "River",
+            "Origin",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Mahanadi",
+              "Sihawa hills, Chhattisgarh",
+              "Largest river of the state; cuts the Satkosia Gorge"
+            ],
+            [
+              "Brahmani",
+              "Formed at Vedvyas, near Rourkela",
+              "Sankh and South Koel meet here"
+            ],
+            [
+              "Baitarani",
+              "Keonjhar hills",
+              "Shares its delta with the Brahmani"
+            ],
+            [
+              "Subarnarekha",
+              "Near Ranchi, Jharkhand",
+              "Enters the sea in the north"
+            ],
+            [
+              "Budhabalanga",
+              "Similipal hills",
+              "Flows past Baripada and Balasore"
+            ],
+            [
+              "Rushikulya",
+              "Daringbadi hills",
+              "Olive ridley nesting at its mouth"
+            ],
+            [
+              "Vamsadhara and Nagavali",
+              "Kalahandi region",
+              "Rise in the state and reach the sea in Andhra Pradesh"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Six rivers of the coastal plain, north to south",
+          "phrase": "Some Boys Bring Big Mangoes Regularly",
+          "letters": [
+            [
+              "Some",
+              "Subarnarekha"
+            ],
+            [
+              "Boys",
+              "Budhabalanga"
+            ],
+            [
+              "Bring",
+              "Baitarani"
+            ],
+            [
+              "Big",
+              "Brahmani"
+            ],
+            [
+              "Mangoes",
+              "Mahanadi"
+            ],
+            [
+              "Regularly",
+              "Rushikulya"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes",
+          "rows": [
+            [
+              "Chilika",
+              "India's largest brackish lagoon; Puri, Khurda and Ganjam districts"
+            ],
+            [
+              "Ansupa",
+              "Freshwater oxbow lake of the Mahanadi; Cuttack district"
+            ],
+            [
+              "Tampara",
+              "Freshwater lake; Ganjam district"
+            ],
+            [
+              "Kanjia",
+              "Near Nandankanan, Bhubaneswar"
+            ],
+            [
+              "Bindusagar",
+              "Sacred tank beside the Lingaraj Temple"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Waterfall and place",
+          "headers": [
+            "Waterfall",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Barehipani",
+              "Similipal, Mayurbhanj",
+              "399 m in two steps; among India's highest"
+            ],
+            [
+              "Joranda",
+              "Similipal, Mayurbhanj",
+              "Near Barehipani"
+            ],
+            [
+              "Duduma",
+              "Koraput",
+              "On the Machkund river"
+            ],
+            [
+              "Khandadhar",
+              "Sundargarh",
+              "Horse-tail fall"
+            ],
+            [
+              "Koilighugar",
+              "Jharsuguda",
+              "Near the Hirakud reservoir"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Hills",
+          "rows": [
+            [
+              "Deomali, 1,672 m",
+              "Highest peak of the state; Koraput"
+            ],
+            [
+              "Mahendragiri",
+              "Gajapati district; linked with Parashurama"
+            ],
+            [
+              "Meghasani",
+              "Peak of the Similipal hills"
+            ],
+            [
+              "Niyamgiri",
+              "Sacred hills of the Dongria Kondh; bauxite"
+            ],
+            [
+              "Gandhamardan",
+              "Medicinal plants; Bargarh-Balangir"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Soils",
+          "text": "**Red soil** covers the largest area. **Laterite** lies on plateaus and in the Khurda area, **alluvium** along the coast, and **black** and **brown forest** soil in patches."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Hirakud Dam** near **Sambalpur** was one of free India's first multipurpose projects. Opened in **1957** on the **Mahanadi**, it is the **longest earthen dam in India**, about **25.8 km** with its dykes."
+        },
+        {
+          "type": "table",
+          "title": "Dam and river",
+          "headers": [
+            "Dam",
+            "River",
+            "District"
+          ],
+          "rows": [
+            [
+              "Hirakud",
+              "Mahanadi",
+              "Sambalpur"
+            ],
+            [
+              "Rengali",
+              "Brahmani",
+              "Angul"
+            ],
+            [
+              "Upper Kolab",
+              "Kolab (Sabari)",
+              "Koraput"
+            ],
+            [
+              "Indravati",
+              "Indravati",
+              "Kalahandi-Nabarangpur"
+            ],
+            [
+              "Balimela",
+              "Sileru",
+              "Malkangiri"
+            ],
+            [
+              "Jalaput",
+              "Machkund",
+              "Koraput; shared with Andhra Pradesh"
+            ],
+            [
+              "Mandira",
+              "Sankh",
+              "Sundargarh; water for Rourkela steel"
+            ],
+            [
+              "Naraj Barrage",
+              "Mahanadi (Kathajodi head)",
+              "Cuttack"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Thermal and hydro plants",
+          "rows": [
+            [
+              "Talcher Super Thermal (Kaniha)",
+              "NTPC; Angul"
+            ],
+            [
+              "Darlipali",
+              "NTPC; Sundargarh"
+            ],
+            [
+              "Ib Thermal",
+              "State-run; Jharsuguda"
+            ],
+            [
+              "Kamalanga",
+              "Private; Dhenkanal"
+            ],
+            [
+              "Chiplima",
+              "Hydro station on the Hirakud power channel"
+            ],
+            [
+              "Balimela, Upper Indravati, Upper Kolab, Rengali",
+              "Hydro stations at the dams"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Hirakud: length, not height",
+          "text": "**Hirakud** is known for its **length**. The **highest** dam in India is **Tehri** (Bhagirathi, Uttarakhand)."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Parks, Turtles and Ramsar Sites",
+      "icon": "🐊",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "National parks and tiger reserves",
+          "rows": [
+            [
+              "Bhitarkanika National Park",
+              "Kendrapara; mangroves and saltwater crocodiles"
+            ],
+            [
+              "Similipal National Park",
+              "Mayurbhanj; notified in 2025 as the state's second national park"
+            ],
+            [
+              "Similipal Tiger Reserve",
+              "Known for melanistic (black) tigers"
+            ],
+            [
+              "Satkosia Tiger Reserve",
+              "Mahanadi gorge; gharials"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Sanctuaries",
+          "rows": [
+            [
+              "Gahirmatha",
+              "Marine sanctuary; mass nesting of olive ridley turtles"
+            ],
+            [
+              "Chilika (Nalabana)",
+              "Winter birds"
+            ],
+            [
+              "Debrigarh",
+              "Beside the Hirakud reservoir, Bargarh; gaur; proposed tiger reserve"
+            ],
+            [
+              "Sunabeda",
+              "Nuapada"
+            ],
+            [
+              "Kotagarh",
+              "Kandhamal"
+            ],
+            [
+              "Karlapat",
+              "Kalahandi"
+            ],
+            [
+              "Hadgarh",
+              "Keonjhar-Mayurbhanj"
+            ],
+            [
+              "Badrama (Ushakothi)",
+              "Sambalpur"
+            ],
+            [
+              "Tikarpada",
+              "Satkosia area"
+            ],
+            [
+              "Nandankanan",
+              "Zoo near Bhubaneswar, known for white tigers"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Six Ramsar sites (2026)",
+          "headers": [
+            "Site",
+            "Year",
+            "Type"
+          ],
+          "rows": [
+            [
+              "Chilika Lake",
+              "1981",
+              "Brackish lagoon; Irrawaddy dolphins"
+            ],
+            [
+              "Bhitarkanika Mangroves",
+              "2002",
+              "Mangrove"
+            ],
+            [
+              "Satkosia Gorge",
+              "2021",
+              "River gorge"
+            ],
+            [
+              "Ansupa Lake",
+              "2021",
+              "Freshwater lake"
+            ],
+            [
+              "Hirakud Reservoir",
+              "2021",
+              "Man-made reservoir"
+            ],
+            [
+              "Tampara Lake",
+              "2021",
+              "Freshwater lake"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Chilika came first",
+          "text": "**Chilika** and **Keoladeo (Rajasthan)** were India's **first two Ramsar sites**, in **1981**. **Similipal** has been in UNESCO's World Network of Biosphere Reserves since **2009**."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Crocodile or gharial?",
+          "text": "**Bhitarkanika** has **saltwater crocodiles**. **Satkosia** on the Mahanadi has **gharials**. **Gahirmatha** has **olive ridley turtles**."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dance, Festivals, Tribes and GI Tags",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Odissi** is the classical dance of the state. It grew out of temple dance and is known for the **tribhanga** (three-bend) pose. **Kelucharan Mohapatra** helped revive it. **Gotipua** is danced by young boys dressed as girls."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Folk dances",
+          "rows": [
+            [
+              "Mayurbhanj Chhau",
+              "Martial dance without masks"
+            ],
+            [
+              "Dalkhai",
+              "Women's dance of Sambalpur at Dasara"
+            ],
+            [
+              "Ghumura",
+              "Drum dance of Kalahandi"
+            ],
+            [
+              "Dhemsa",
+              "Tribal circle dance of Koraput"
+            ],
+            [
+              "Gotipua",
+              "Acrobatic boys' dance; Raghurajpur and Puri area"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Festival and place",
+          "headers": [
+            "Festival",
+            "Place",
+            "About"
+          ],
+          "rows": [
+            [
+              "Rath Yatra",
+              "Puri",
+              "Chariots of Jagannath, Balabhadra and Subhadra"
+            ],
+            [
+              "Bali Yatra",
+              "Cuttack",
+              "Kartik Purnima fair in memory of sea trade"
+            ],
+            [
+              "Nuakhai",
+              "Western Odisha",
+              "Eating the first rice of the season"
+            ],
+            [
+              "Raja Parba",
+              "Coastal Odisha",
+              "Three-day June festival of womanhood and the earth"
+            ],
+            [
+              "Dhanu Yatra",
+              "Bargarh",
+              "Open-air drama on Krishna and Kansa"
+            ],
+            [
+              "Chhatar Jatra",
+              "Bhawanipatna, Kalahandi",
+              "Goddess Manikeswari"
+            ],
+            [
+              "Konark Dance Festival",
+              "Konark",
+              "Held in early December"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "GI products",
+          "headers": [
+            "Group",
+            "Products"
+          ],
+          "rows": [
+            [
+              "Food",
+              "Odisha Rasagola (2019), Kendrapara Rasabali, Dhenkanal Magji, Similipal Kai (red ant) chutney, Khajuri Guda"
+            ],
+            [
+              "Farm",
+              "Kandhamal Haladi (turmeric), Koraput Kalajeera rice, Nayagarh Kanteimundi brinjal, Ganjam Kewda; Araku coffee shared with Andhra Pradesh"
+            ],
+            [
+              "Textiles",
+              "Sambalpuri Bandha, Kotpad fabric, Khandua, Bomkai, Habaspuri and Berhampur Patta sarees, Kapdaganda shawl"
+            ],
+            [
+              "Crafts",
+              "Pattachitra, Cuttack Rupa Tarakasi (silver filigree), Pipili applique, Konark stone carving, Lanjia Saura painting"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Paintings",
+          "rows": [
+            [
+              "Pattachitra",
+              "Cloth scroll painting on Jagannath themes; Raghurajpur"
+            ],
+            [
+              "Talapatra Chitra",
+              "Palm-leaf engraving"
+            ],
+            [
+              "Saura (Idital)",
+              "Wall art of the Lanjia Saura tribe"
+            ],
+            [
+              "Ganjapa",
+              "Painted round playing cards"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Tribes",
+          "items": [
+            "The state has **62 Scheduled Tribes**, about **23%** of its people (2011), and **13 PVTGs**, the most of any state.",
+            "PVTGs include the **Bonda, Dongria Kondh, Kutia Kondh, Juang, Didayi, Lanjia Saura, Mankidia** and **Birhor**.",
+            "Large tribes: **Kondh, Santhal, Gond** and **Oraon**. The **Kondh** are the biggest.",
+            "**Podu** is shifting cultivation. **Dhangda Basa** is a youth dormitory."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two filigrees, two rasgullas",
+          "text": "**Cuttack** (Odisha) and **Karimnagar** (Telangana) both have GI-tagged silver filigree. **Banglar Rasogolla** (West Bengal, 2017) and **Odisha Rasagola** (2019) have separate GI tags."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "Konark, Puri and Buddhist Sites",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Sun Temple at Konark** is the state's **UNESCO World Heritage Site (1984)**. **Narasimhadeva I** of the Eastern Ganga dynasty built it in the 13th century as a giant stone chariot with **24 wheels** and seven horses. Sailors called it the **Black Pagoda**."
+        },
+        {
+          "type": "table",
+          "title": "Temples",
+          "headers": [
+            "Temple",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Jagannath Temple",
+              "Puri",
+              "One of the Char Dham; called the White Pagoda"
+            ],
+            [
+              "Lingaraj Temple",
+              "Bhubaneswar",
+              "11th century; largest temple of the city"
+            ],
+            [
+              "Mukteswar Temple",
+              "Bhubaneswar",
+              "Carved arch (torana)"
+            ],
+            [
+              "Rajarani Temple",
+              "Bhubaneswar",
+              "Red-gold sandstone; no deity inside"
+            ],
+            [
+              "Parasurameswar Temple",
+              "Bhubaneswar",
+              "7th century; one of the oldest here"
+            ],
+            [
+              "Chausathi Yogini Temple",
+              "Hirapur",
+              "Circular, roofless; another is at Ranipur-Jharial, Balangir"
+            ],
+            [
+              "Leaning Temple of Huma",
+              "Sambalpur",
+              "Tilted Shiva temple by the Mahanadi"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other historic sites",
+          "rows": [
+            [
+              "Dhauli",
+              "Ashokan edict and the Shanti Stupa"
+            ],
+            [
+              "Udayagiri and Khandagiri",
+              "Jain rock-cut caves; Bhubaneswar"
+            ],
+            [
+              "Sisupalgarh",
+              "Ancient fortified city"
+            ],
+            [
+              "Barabati Fort",
+              "Cuttack"
+            ],
+            [
+              "Ratnagiri, Udayagiri, Lalitgiri",
+              "Buddhist \"Diamond Triangle\"; Jajpur and Cuttack districts"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "UNESCO Tentative List",
+          "rows": [
+            [
+              "2014",
+              "Ekamra Kshetra, the temple city of Bhubaneswar"
+            ],
+            [
+              "2014",
+              "Chilika Lake"
+            ],
+            [
+              "2025",
+              "Chausathi Yogini temples (group listing with other states)"
+            ],
+            [
+              "2026",
+              "Diamond Triangle: Ratnagiri, Udayagiri and Lalitgiri"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two Udayagiris in the state",
+          "text": "**Udayagiri near Khandagiri, Bhubaneswar** has **Jain** caves and Kharavela's inscription. **Udayagiri in Jajpur** is a **Buddhist** monastery site. Udayagiri in **Madhya Pradesh** has Gupta-age caves."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Geo-heritage",
+          "text": "The **pillow lava** of **Nomira, Keonjhar** is a national geological heritage site. A large **natural arch** stands in the Kanika range of **Sundargarh**."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Minerals, Industry and Ports",
+      "icon": "⛏️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Odisha is one of India's richest mineral states. It leads the country in **chromite, bauxite** and **iron ore**, and has large **manganese** and **coal** deposits."
+        },
+        {
+          "type": "table",
+          "title": "Mineral and area",
+          "headers": [
+            "Mineral",
+            "Area"
+          ],
+          "rows": [
+            [
+              "Chromite",
+              "Sukinda Valley, Jajpur; nearly all of India's chromite is in this state"
+            ],
+            [
+              "Bauxite",
+              "Panchpatmali, Koraput"
+            ],
+            [
+              "Iron ore",
+              "Keonjhar, Sundargarh"
+            ],
+            [
+              "Manganese",
+              "Keonjhar, Sundargarh"
+            ],
+            [
+              "Coal",
+              "Talcher (Angul), Ib Valley (Jharsuguda)"
+            ],
+            [
+              "Beach sand minerals",
+              "Chhatrapur, Ganjam"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Companies",
+          "rows": [
+            [
+              "NALCO",
+              "Bhubaneswar; mines at Damanjodi, smelter at Angul"
+            ],
+            [
+              "Mahanadi Coalfields Ltd (MCL)",
+              "Sambalpur"
+            ],
+            [
+              "Rourkela Steel Plant (SAIL)",
+              "Built with German help"
+            ],
+            [
+              "HAL engine division",
+              "Sunabeda, Koraput"
+            ],
+            [
+              "Indian Oil refinery",
+              "Paradip"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Ports",
+          "rows": [
+            [
+              "Paradip",
+              "Major port at the mouth of the Mahanadi"
+            ],
+            [
+              "Dhamra",
+              "Bhadrak"
+            ],
+            [
+              "Gopalpur",
+              "Ganjam"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Farming",
+          "items": [
+            "**Rice** is the main crop by far.",
+            "Others: pulses, oilseeds, jute, sugarcane and **turmeric** (Kandhamal).",
+            "The state was the birthplace of the **Millet Mission** model later studied by other states."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Steel plants and partners",
+          "text": "**Rourkela** = Germany. **Bhilai** and **Bokaro** = Soviet Union. **Durgapur** = United Kingdom."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutes, Airports and Stadiums",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Institute and place",
+          "headers": [
+            "Institute",
+            "Place"
+          ],
+          "rows": [
+            [
+              "ICAR-National Rice Research Institute",
+              "Cuttack"
+            ],
+            [
+              "CSIR-Institute of Minerals and Materials Technology",
+              "Bhubaneswar"
+            ],
+            [
+              "ICAR-Central Institute of Freshwater Aquaculture",
+              "Bhubaneswar"
+            ],
+            [
+              "Institute of Life Sciences",
+              "Bhubaneswar"
+            ],
+            [
+              "IIT and AIIMS",
+              "Bhubaneswar"
+            ],
+            [
+              "NISER",
+              "Jatni, near Bhubaneswar"
+            ],
+            [
+              "IISER",
+              "Berhampur"
+            ],
+            [
+              "IIM",
+              "Sambalpur"
+            ],
+            [
+              "NIT",
+              "Rourkela"
+            ],
+            [
+              "Central University of Odisha",
+              "Koraput"
+            ],
+            [
+              "Integrated Test Range (DRDO)",
+              "Chandipur, Balasore"
+            ],
+            [
+              "Aviation Research Centre",
+              "Charbatia, Cuttack"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airports",
+          "rows": [
+            [
+              "Biju Patnaik International Airport",
+              "Bhubaneswar"
+            ],
+            [
+              "Veer Surendra Sai Airport",
+              "Jharsuguda"
+            ],
+            [
+              "Smaller airports",
+              "Jeypore, Utkela (Kalahandi), Rourkela"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Stadiums",
+          "rows": [
+            [
+              "Kalinga Stadium",
+              "Bhubaneswar; hockey, athletics, football"
+            ],
+            [
+              "Birsa Munda Hockey Stadium",
+              "Rourkela; opened for the 2023 Men's Hockey World Cup"
+            ],
+            [
+              "Barabati Stadium",
+              "Cuttack; cricket"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Missile island",
+          "text": "**Dr. A. P. J. Abdul Kalam Island**, earlier called **Wheeler Island**, is a missile test site off the coast of Bhadrak."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Formed on 1 April 1936 (Utkal Divas), the first province on a linguistic basis; renamed Odisha in 2011.",
+    "Capital Bhubaneswar; High Court at Cuttack.",
+    "147 Assembly, 21 Lok Sabha and 10 Rajya Sabha seats; 30 districts.",
+    "Symbols: sambar, Indian roller, sacred fig, Ashoka flower.",
+    "Kalinga War 261 BCE; Kharavela's Hathigumpha inscription; Paika Rebellion 1817.",
+    "Hirakud (Mahanadi, 1957) is the longest earthen dam in India.",
+    "Rengali is on the Brahmani, Balimela on the Sileru, Upper Kolab on the Kolab.",
+    "Highest peak Deomali (1,672 m); highest waterfall Barehipani (399 m).",
+    "Six Ramsar sites: Chilika, Bhitarkanika, Satkosia, Ansupa, Hirakud, Tampara.",
+    "National parks: Bhitarkanika and Similipal (2025). Tiger reserves: Similipal and Satkosia.",
+    "Gahirmatha: olive ridley turtles. Chilika: Irrawaddy dolphins.",
+    "Konark Sun Temple (1984), built by Narasimhadeva I, is the UNESCO World Heritage Site.",
+    "Odissi is classical; Mayurbhanj Chhau uses no masks.",
+    "Bali Yatra = Cuttack, Dhanu Yatra = Bargarh, Nuakhai = western Odisha.",
+    "Sukinda = chromite, Panchpatmali = bauxite, Talcher = coal.",
+    "NALCO is in Bhubaneswar, MCL in Sambalpur; Paradip is the major port."
+  ],
+  "mindmap": {
+    "center": "Odisha",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "1 April 1936, Utkal Divas",
+          "Capital Bhubaneswar",
+          "High Court: Cuttack",
+          "147 MLAs, 21 LS, 10 RS"
+        ]
+      },
+      {
+        "label": "Rivers and dams",
+        "children": [
+          "Mahanadi: Hirakud",
+          "Brahmani: Rengali",
+          "Sileru: Balimela",
+          "Deomali: highest peak"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Bhitarkanika: crocodiles",
+          "Similipal: black tigers",
+          "Gahirmatha: olive ridleys",
+          "Chilika: first Ramsar, 1981"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Odissi, Gotipua",
+          "Mayurbhanj Chhau",
+          "Rath Yatra, Bali Yatra",
+          "Pattachitra, Pipili applique"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Konark: UNESCO 1984",
+          "Jagannath Temple, Puri",
+          "Lingaraj, Bhubaneswar",
+          "Buddhist Diamond Triangle"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Sukinda: chromite",
+          "NALCO, MCL",
+          "Rourkela steel (Germany)",
+          "Paradip Port"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "Rice institute: Cuttack",
+          "IMMT: Bhubaneswar",
+          "ITR: Chandipur",
+          "IIM: Sambalpur"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "A chutney made of red weaver ants from this state has a GI tag.",
+    "It has 13 particularly vulnerable tribal groups, the most of any state.",
+    "Melanistic \"black\" tigers are seen in its Similipal forest.",
+    "The Sukinda Valley here holds most of India's chromite.",
+    "Its Gahirmatha coast is a mass nesting ground of olive ridley turtles.",
+    "It has the Hirakud Dam, India's longest earthen dam.",
+    "Ashoka fought the Kalinga War here.",
+    "The Konark Sun Temple and Puri are here, and Bhubaneswar is its capital."
+  ]
+}

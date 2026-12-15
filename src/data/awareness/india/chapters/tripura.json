@@ -1,0 +1,668 @@
+{
+  "id": "tripura",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Tripura at a Glance",
+      "icon": "🎍",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Capital",
+              "Agartala, on the Haora river"
+            ],
+            [
+              "Statehood",
+              "21 January 1972"
+            ],
+            [
+              "Area",
+              "About 10,491 sq km: third smallest state after Goa and Sikkim"
+            ],
+            [
+              "Districts",
+              "8 (2026)"
+            ],
+            [
+              "Legislature",
+              "Unicameral: Legislative Assembly of 60 seats"
+            ],
+            [
+              "Parliament seats",
+              "Lok Sabha 2, Rajya Sabha 1"
+            ],
+            [
+              "High Court",
+              "Tripura High Court, Agartala (since March 2013; earlier under the Gauhati High Court)"
+            ],
+            [
+              "Official languages",
+              "Bengali, Kokborok and English"
+            ],
+            [
+              "Neighbours",
+              "Bangladesh (north, south and west), Assam (north-east), Mizoram (east)"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 36.74 lakh"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "About 87.2%"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "N. Indrasena Reddy"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Manik Saha"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Phayre's langur (spectacled monkey)"
+            ],
+            [
+              "Bird",
+              "Green imperial pigeon"
+            ],
+            [
+              "Tree",
+              "Agar (Aquilaria malaccensis)"
+            ],
+            [
+              "Flower",
+              "Nageswar (Mesua ferrea)"
+            ],
+            [
+              "Fruit",
+              "Queen pineapple"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Quick facts",
+          "items": [
+            "Bangladesh surrounds Tripura on **three sides**; the land link to the rest of India is through Assam and Mizoram.",
+            "In **June 2025** Tripura was declared the third **fully literate** state under the ULLAS programme, after Mizoram and Goa.",
+            "**Agartala** has India's third international internet gateway, after Mumbai and Chennai."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Not just Assam",
+          "text": "Tripura touches **two** Indian states: **Assam and Mizoram**. It does **not** touch Meghalaya or Manipur."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Manikya Kings to Statehood",
+      "icon": "👑",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Timeline",
+          "items": [
+            [
+              "Medieval period",
+              "The Manikya dynasty rules Tripura. Its court chronicle is the Rajmala."
+            ],
+            [
+              "1901",
+              "Maharaja Radha Kishore Manikya completes the present Ujjayanta Palace."
+            ],
+            [
+              "1947",
+              "Maharaja Bir Bikram Kishore Manikya dies; Regent Maharani Kanchan Prava Devi takes charge."
+            ],
+            [
+              "15 October 1949",
+              "Tripura merges with the Indian Union."
+            ],
+            [
+              "1 November 1956",
+              "Becomes a Union Territory."
+            ],
+            [
+              "21 January 1972",
+              "Becomes a full state."
+            ],
+            [
+              "1985",
+              "The tribal council (TTAADC) comes under the Sixth Schedule."
+            ],
+            [
+              "January 2020",
+              "Bru (Reang) agreement signed to settle displaced families from Mizoram in Tripura."
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Palaces and historic sites",
+          "rows": [
+            [
+              "Ujjayanta Palace, Agartala",
+              "Former royal palace, now the state museum; named by Rabindranath Tagore"
+            ],
+            [
+              "Neermahal",
+              "Water palace in Rudrasagar Lake, Melaghar; built by Bir Bikram in the 1930s"
+            ],
+            [
+              "Unakoti",
+              "Giant rock-cut Shiva images near Kailashahar"
+            ],
+            [
+              "Pilak",
+              "Buddhist and Hindu sculptures, South Tripura"
+            ],
+            [
+              "Chabimura",
+              "Rock carvings on the cliffs of the Gumti"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Three dates of Tripura",
+          "phrase": "Merged 49, UT 56, State 72",
+          "letters": [
+            [
+              "49",
+              "Merger with India, 15 October 1949"
+            ],
+            [
+              "56",
+              "Union Territory, 1 November 1956"
+            ],
+            [
+              "72",
+              "Full state, 21 January 1972"
+            ]
+          ],
+          "note": "Manipur followed the same three steps: 1949, 1956 and 1972."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Hills, Rivers and Lakes",
+      "icon": "⛰️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tripura has parallel **north-south hill ranges** with valleys between them, and plains in the west. From west to east the main ranges are **Baramura, Atharamura, Longtharai, Sakhan and Jampui**. The highest peak, **Betlingchhip** (Thaidawr), is in the **Jampui Hills**, on the Mizoram side; these hills are known for oranges."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Rivers",
+          "rows": [
+            [
+              "Gumti",
+              "Largest river; its dam forms Dumbur Lake"
+            ],
+            [
+              "Haora",
+              "Flows past Agartala"
+            ],
+            [
+              "Khowai, Dhalai, Manu, Juri, Longai",
+              "Flow mainly northwards into Bangladesh or Assam"
+            ],
+            [
+              "Muhuri",
+              "South Tripura"
+            ],
+            [
+              "Feni",
+              "Forms part of the border with Bangladesh"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes",
+          "rows": [
+            [
+              "Rudrasagar",
+              "Melaghar; Ramsar site with the Neermahal palace"
+            ],
+            [
+              "Dumbur",
+              "Reservoir on the Gumti with many small islands"
+            ],
+            [
+              "Kamalasagar",
+              "Beside Kasba Kali Temple, on the Bangladesh border"
+            ],
+            [
+              "Kalyan Sagar",
+              "Temple tank of Tripura Sundari, with old turtles"
+            ],
+            [
+              "Others",
+              "Sepahijala, Amarpur, Jagannath Dighi"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Soil and rain",
+          "items": [
+            "Soils: red loam and sandy loam, reddish yellow-brown sandy, alluvial and lateritic.",
+            "Hot, humid climate with heavy monsoon rain, which suits **rubber**, tea, pineapple and bamboo."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Every river leaves",
+          "text": "No big river enters Tripura from outside. Its rivers are **rain-fed**, rise in its own hills and mostly flow into **Bangladesh**."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Parks, Sanctuaries and Rudrasagar",
+      "icon": "🐒",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Protected areas",
+          "headers": [
+            "Area",
+            "Type",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Clouded Leopard",
+              "National Park",
+              "Inside Sepahijala sanctuary, near Agartala"
+            ],
+            [
+              "Rajbari (Bison)",
+              "National Park",
+              "Indian gaur; inside Trishna sanctuary"
+            ],
+            [
+              "Sepahijala",
+              "Wildlife Sanctuary",
+              "Spectacled langur, lake and zoo"
+            ],
+            [
+              "Trishna",
+              "Wildlife Sanctuary",
+              "Gaur (bison), South Tripura"
+            ],
+            [
+              "Gumti",
+              "Wildlife Sanctuary",
+              "Around Dumbur reservoir"
+            ],
+            [
+              "Rowa",
+              "Wildlife Sanctuary",
+              "Very small forest, North Tripura"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Wetlands and more",
+          "items": [
+            "**Rudrasagar Lake** has been a **Ramsar site since 2005**; it is the only one in Tripura (2026).",
+            "Tripura has **no tiger reserve**."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two Rudra names",
+          "text": "**Rudrasagar** is the lake in Tripura with **Neermahal** in it. **Loktak**, with its floating phumdis, is in Manipur."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Festivals, Tribes and GI Tags",
+      "icon": "💃",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dance to community",
+          "headers": [
+            "Dance",
+            "Community",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Hozagiri",
+              "Reang (Bru)",
+              "Women balance on pitchers with bottles and lamps"
+            ],
+            [
+              "Garia",
+              "Tripuri",
+              "For Baba Garia, after sowing"
+            ],
+            [
+              "Lebang Boomani",
+              "Tripuri",
+              "Shows catching of lebang insects with bamboo clappers"
+            ],
+            [
+              "Bizhu (Biju)",
+              "Chakma",
+              "End of the Bengali year"
+            ],
+            [
+              "Hai-Hak",
+              "Halam",
+              "Harvest thanks to Goddess Lakshmi"
+            ],
+            [
+              "Wangala",
+              "Garo",
+              "Harvest, first rice"
+            ],
+            [
+              "Cheraw",
+              "Lushai",
+              "Bamboo dance"
+            ],
+            [
+              "Sangrai",
+              "Mog",
+              "Bengali year-end festival"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Dance to community",
+          "phrase": "Rings Have Cheerful Music",
+          "letters": [
+            [
+              "Rings",
+              "Reang: Hozagiri"
+            ],
+            [
+              "Have",
+              "Halam: Hai-Hak"
+            ],
+            [
+              "Cheerful",
+              "Chakma: Bizhu"
+            ],
+            [
+              "Music",
+              "Mog: Sangrai"
+            ]
+          ],
+          "note": "First letters of Rings, Have, Cheerful, Music give Reang, Halam, Chakma, Mog."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals",
+          "rows": [
+            [
+              "Kharchi",
+              "July worship of fourteen gods at Chaturdasha Devata Temple, Old Agartala"
+            ],
+            [
+              "Garia Puja",
+              "Tribal festival in April"
+            ],
+            [
+              "Ker Puja",
+              "Guardian deity; held soon after Kharchi"
+            ],
+            [
+              "Diwali Mela",
+              "At Tripura Sundari Temple, Udaipur"
+            ],
+            [
+              "Ashokastami",
+              "At Unakoti"
+            ],
+            [
+              "Neermahal Festival",
+              "Boat race on Rudrasagar Lake"
+            ],
+            [
+              "Pous Sankranti",
+              "At Tirthamukh on the Gumti"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI tags",
+          "rows": [
+            [
+              "Queen pineapple",
+              "Sweet, spiky variety; also the state fruit"
+            ],
+            [
+              "Risa",
+              "Handwoven upper cloth of tribal women"
+            ],
+            [
+              "Pachra-Rignai",
+              "Wrap-around lower cloth"
+            ],
+            [
+              "Matabari Peda",
+              "Milk sweet offered at Tripura Sundari Temple"
+            ],
+            [
+              "Sarinda",
+              "Traditional string instrument, 2026"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Tribes and crafts",
+          "items": [
+            "Tripura has **19 Scheduled Tribes**. The Tripuri are the largest; others include Reang, Jamatia, Chakma, Halam, Mog, Noatia, Kuki and Uchoi.",
+            "**Reang (Bru)** is the only Particularly Vulnerable Tribal Group of the state.",
+            "Crafts: **bamboo and cane** work, handloom, wood carving and terracotta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heritage-economy",
+      "title": "Temples, Economy and Connectivity",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Temples and religious sites",
+          "rows": [
+            [
+              "Tripura Sundari (Matabari), Udaipur",
+              "Built in 1501 by Dhanya Manikya; one of the 51 Shakti Peethas"
+            ],
+            [
+              "Chaturdasha Devata, Old Agartala",
+              "Temple of fourteen gods"
+            ],
+            [
+              "Bhubaneswari, Udaipur",
+              "Appears in Tagore's works Rajarshi and Visarjan"
+            ],
+            [
+              "Kasba Kali Temple",
+              "Hilltop temple above Kamalasagar"
+            ],
+            [
+              "Venuban Vihar, Agartala",
+              "Buddhist temple"
+            ],
+            [
+              "Mahamuni Pagoda, Manu Bankul",
+              "Buddhist pagoda, South Tripura"
+            ],
+            [
+              "Gedu Miah Mosque",
+              "Agartala"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**Unakoti** means \"one less than a crore\". Its rock-cut **Shaivite** sculptures, led by the 30-foot head of Unakotiswara Kal Bhairava, are on UNESCO's **tentative list** (2022). It is often called the Angkor Wat of the Northeast."
+        },
+        {
+          "type": "bullets",
+          "title": "Economy",
+          "items": [
+            "**Natural gas** is the main mineral; glass sand and clay also occur.",
+            "**Palatana** gas-based power plant: 726 MW, run by ONGC Tripura Power Company.",
+            "**Gumti** (Dumbur) is the state's hydel station.",
+            "Tripura is the **second largest producer of natural rubber** in India, after Keralam.",
+            "Other crops: rice, tea, jute, mesta, pineapple, jackfruit and orange."
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Connectivity and institutions",
+          "rows": [
+            [
+              "Maharaja Bir Bikram Airport",
+              "Agartala"
+            ],
+            [
+              "Maitri Setu",
+              "Bridge on the Feni river from Sabroom to Ramgarh in Bangladesh, opened in 2021"
+            ],
+            [
+              "Agartala-Akhaura rail link",
+              "Inaugurated in November 2023"
+            ],
+            [
+              "Institutes",
+              "NIT Agartala, IIIT Agartala, Tripura University"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Famous people",
+          "text": "Gymnast **Dipa Karmakar**, the first Indian woman gymnast at the Olympics (2016), is from Agartala. Composer **S. D. Burman** belonged to the Tripura royal family."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Tripura: merged 1949, Union Territory 1956, state on 21 January 1972.",
+    "Capital Agartala, on the Haora river; 60 Assembly seats; 2 Lok Sabha and 1 Rajya Sabha seat.",
+    "Bangladesh lies on three sides; Assam and Mizoram are the only Indian neighbours.",
+    "State animal: Phayre's langur; bird: green imperial pigeon; fruit: queen pineapple.",
+    "Ujjayanta Palace was named by Rabindranath Tagore.",
+    "Neermahal water palace stands in Rudrasagar Lake, the only Ramsar site.",
+    "Highest peak Betlingchhip is in the Jampui Hills.",
+    "Gumti is the largest river; Dumbur Lake is its reservoir.",
+    "Hozagiri is a Reang dance; Garia and Lebang Boomani are Tripuri.",
+    "Kharchi Puja honours fourteen gods at Old Agartala.",
+    "Unakoti: rock-cut Shaivite images, on the UNESCO tentative list.",
+    "GI: queen pineapple, Risa, Pachra-Rignai, Matabari Peda, Sarinda (2026).",
+    "Second largest natural rubber producer after Keralam.",
+    "Maitri Setu on the Feni links Sabroom with Ramgarh, Bangladesh."
+  ],
+  "mindmap": {
+    "center": "Tripura",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Capital: Agartala",
+          "State since 21 Jan 1972",
+          "60 MLAs, 2 LS, 1 RS",
+          "Bangladesh on three sides"
+        ]
+      },
+      {
+        "label": "Symbols",
+        "children": [
+          "Phayre's langur",
+          "Green imperial pigeon",
+          "Agar tree",
+          "Queen pineapple"
+        ]
+      },
+      {
+        "label": "Land and water",
+        "children": [
+          "Jampui Hills: highest",
+          "Gumti river, Dumbur Lake",
+          "Rudrasagar: Ramsar"
+        ]
+      },
+      {
+        "label": "Palaces and sites",
+        "children": [
+          "Ujjayanta Palace",
+          "Neermahal",
+          "Unakoti",
+          "Tripura Sundari Temple"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Clouded Leopard NP",
+          "Rajbari (Bison) NP",
+          "Sepahijala, Trishna"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Hozagiri: Reang",
+          "Garia: Tripuri",
+          "Kharchi Puja",
+          "Risa, Matabari Peda GI"
+        ]
+      },
+      {
+        "label": "Economy and links",
+        "children": [
+          "Rubber: second in India",
+          "Natural gas, Palatana",
+          "Maitri Setu on the Feni",
+          "Akhaura rail link"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Its royal chronicle is called the Rajmala.",
+    "Reang women here perform Hozagiri, balancing on earthen pitchers.",
+    "A 726 MW gas-based power plant runs here at Palatana.",
+    "Maitri Setu on the Feni river links its town of Sabroom with Bangladesh.",
+    "Rock-cut images at Unakoti, \"one less than a crore\", are found here.",
+    "The Manikya kings ruled it, and Bangladesh surrounds it on three sides.",
+    "The water palace Neermahal stands in Rudrasagar Lake here.",
+    "Its capital is Agartala, with the Ujjayanta Palace."
+  ]
+}

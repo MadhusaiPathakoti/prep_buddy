@@ -1,0 +1,392 @@
+[
+  {
+    "id": "odisha-01",
+    "q": "Utkal Divas, the foundation day of Odisha, is celebrated on:",
+    "options": [
+      "1 May",
+      "1 November",
+      "1 April",
+      "26 January"
+    ],
+    "answer": 2,
+    "explain": "Odisha became a separate province on 1 April 1936, the first in British India to be formed on a linguistic basis.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "odisha-02",
+    "q": "In which city is the High Court of Odisha located?",
+    "options": [
+      "Cuttack",
+      "Bhubaneswar",
+      "Puri",
+      "Sambalpur"
+    ],
+    "answer": 0,
+    "explain": "The High Court opened at Cuttack on 26 July 1948. The capital is Bhubaneswar.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "odisha-03",
+    "q": "How many seats does the Odisha Legislative Assembly have?",
+    "options": [
+      "175",
+      "119",
+      "126",
+      "147"
+    ],
+    "answer": 3,
+    "explain": "Odisha has a single House of 147 members. Andhra Pradesh has 175, Telangana 119 and Assam 126 Assembly seats.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "odisha-04",
+    "q": "Which is the state animal of Odisha?",
+    "options": [
+      "Blackbuck",
+      "Sambar",
+      "Elephant",
+      "Wild buffalo"
+    ],
+    "answer": 1,
+    "explain": "The sambar deer is the state animal. The wild buffalo is the state animal of Chhattisgarh.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "odisha-05",
+    "q": "At which place in Odisha is the rock edict of Ashoka linked with the Kalinga War?",
+    "options": [
+      "Konark",
+      "Dhauli",
+      "Hirapur",
+      "Ratnagiri"
+    ],
+    "answer": 1,
+    "explain": "Dhauli stands by the Daya river near Bhubaneswar. The war was fought in 261 BCE.",
+    "section": "history"
+  },
+  {
+    "id": "odisha-06",
+    "q": "The Paika Rebellion of 1817 in Odisha was led by:",
+    "options": [
+      "Veer Surendra Sai",
+      "Gopabandhu Das",
+      "Madhusudan Das",
+      "Buxi Jagabandhu"
+    ],
+    "answer": 3,
+    "explain": "Buxi Jagabandhu led the Paikas, the landed militia of Khurda, against the East India Company.",
+    "section": "history"
+  },
+  {
+    "id": "odisha-07",
+    "q": "The Hathigumpha inscription at Udayagiri in Odisha describes the deeds of which king?",
+    "options": [
+      "Kharavela",
+      "Ashoka",
+      "Narasimhadeva I",
+      "Anantavarman Chodaganga"
+    ],
+    "answer": 0,
+    "explain": "Kharavela of the Mahameghavahana dynasty ruled Kalinga and was a follower of Jainism.",
+    "section": "history"
+  },
+  {
+    "id": "odisha-08",
+    "q": "Which is the highest mountain peak in Odisha?",
+    "options": [
+      "Mahendragiri",
+      "Meghasani",
+      "Deomali",
+      "Niyamgiri"
+    ],
+    "answer": 2,
+    "explain": "Deomali (1,672 m) is in Koraput district, in the Eastern Ghats.",
+    "section": "geography"
+  },
+  {
+    "id": "odisha-09",
+    "q": "The Brahmani river of Odisha is formed by the meeting of the Sankh and which other river?",
+    "options": [
+      "North Koel",
+      "Baitarani",
+      "South Koel",
+      "Ib"
+    ],
+    "answer": 2,
+    "explain": "The two rivers meet at Vedvyas near Rourkela. The North Koel flows to the Son in Jharkhand.",
+    "section": "geography"
+  },
+  {
+    "id": "odisha-10",
+    "q": "Barehipani, one of India's highest waterfalls, lies in which protected area of Odisha?",
+    "options": [
+      "Similipal",
+      "Satkosia",
+      "Bhitarkanika",
+      "Debrigarh"
+    ],
+    "answer": 0,
+    "explain": "Barehipani (399 m) and Joranda falls are both inside Similipal in Mayurbhanj district.",
+    "section": "geography"
+  },
+  {
+    "id": "odisha-11",
+    "q": "Hirakud Dam in Odisha is built on which river?",
+    "options": [
+      "Brahmani",
+      "Baitarani",
+      "Subarnarekha",
+      "Mahanadi"
+    ],
+    "answer": 3,
+    "explain": "Hirakud, opened in 1957 near Sambalpur, is the longest earthen dam in India.",
+    "section": "dams-power"
+  },
+  {
+    "id": "odisha-12",
+    "q": "Rengali Dam in Odisha is built on which river?",
+    "options": [
+      "Mahanadi",
+      "Brahmani",
+      "Indravati",
+      "Kolab"
+    ],
+    "answer": 1,
+    "explain": "Rengali is in Angul district. Hirakud is on the Mahanadi.",
+    "section": "dams-power"
+  },
+  {
+    "id": "odisha-13",
+    "q": "The Talcher Super Thermal Power Station of NTPC at Kaniha is in which state?",
+    "options": [
+      "Jharkhand",
+      "Odisha",
+      "Chhattisgarh",
+      "West Bengal"
+    ],
+    "answer": 1,
+    "explain": "It is in Angul district and uses coal from the Talcher coalfield.",
+    "section": "dams-power"
+  },
+  {
+    "id": "odisha-14",
+    "q": "Bhitarkanika National Park in Odisha is best known for which animal?",
+    "options": [
+      "Gharial",
+      "Snow leopard",
+      "Asiatic lion",
+      "Saltwater crocodile"
+    ],
+    "answer": 3,
+    "explain": "Bhitarkanika is a mangrove forest in Kendrapara district. Gharials are found at Satkosia on the Mahanadi.",
+    "section": "wildlife"
+  },
+  {
+    "id": "odisha-15",
+    "q": "Gahirmatha on the coast of Odisha is famous for the mass nesting of:",
+    "options": [
+      "Olive ridley turtles",
+      "Flamingos",
+      "Leatherback turtles",
+      "Whale sharks"
+    ],
+    "answer": 0,
+    "explain": "Mass nesting is called arribada. The Rushikulya river mouth and Devi river mouth are other nesting sites in the state.",
+    "section": "wildlife"
+  },
+  {
+    "id": "odisha-16",
+    "q": "Which wetland of Odisha was among India's first two Ramsar sites, declared in 1981?",
+    "options": [
+      "Ansupa Lake",
+      "Tampara Lake",
+      "Chilika Lake",
+      "Hirakud Reservoir"
+    ],
+    "answer": 2,
+    "explain": "Chilika and Keoladeo National Park in Rajasthan were the first two. Ansupa, Tampara and Hirakud were added in 2021.",
+    "section": "wildlife"
+  },
+  {
+    "id": "odisha-17",
+    "q": "Melanistic (black) tigers are found in which tiger reserve of Odisha?",
+    "options": [
+      "Satkosia",
+      "Palamau",
+      "Similipal",
+      "Indravati"
+    ],
+    "answer": 2,
+    "explain": "The dark stripes come from a rare gene. Similipal is also a UNESCO-listed biosphere reserve.",
+    "section": "wildlife"
+  },
+  {
+    "id": "odisha-18",
+    "q": "The tribhanga (three-bend) posture is typical of which classical dance?",
+    "options": [
+      "Odissi",
+      "Bharatanatyam",
+      "Kathakali",
+      "Mohiniyattam"
+    ],
+    "answer": 0,
+    "explain": "Odissi comes from Odisha. Kelucharan Mohapatra was one of its greatest gurus.",
+    "section": "culture"
+  },
+  {
+    "id": "odisha-19",
+    "q": "Bali Yatra, a fair that recalls the ancient sea trade of Odisha with South-East Asia, is held at:",
+    "options": [
+      "Puri",
+      "Bargarh",
+      "Berhampur",
+      "Cuttack"
+    ],
+    "answer": 3,
+    "explain": "It begins on Kartik Purnima on the bank of the Mahanadi. Bargarh is known for Dhanu Yatra.",
+    "section": "culture"
+  },
+  {
+    "id": "odisha-20",
+    "q": "Pipili in Odisha is known for which GI-tagged craft?",
+    "options": [
+      "Silver filigree",
+      "Applique work",
+      "Stone carving",
+      "Palm-leaf engraving"
+    ],
+    "answer": 1,
+    "explain": "Pipili artisans make coloured canopies and umbrellas for temple festivals. Silver filigree is from Cuttack.",
+    "section": "culture"
+  },
+  {
+    "id": "odisha-21",
+    "q": "Nuakhai, the festival of eating the new rice, is mainly celebrated in which part of Odisha?",
+    "options": [
+      "Coastal Odisha",
+      "Western Odisha",
+      "Chilika islands",
+      "Balasore coast"
+    ],
+    "answer": 1,
+    "explain": "Nuakhai falls a day after Ganesh Chaturthi and is the biggest festival of the Sambalpur region.",
+    "section": "culture"
+  },
+  {
+    "id": "odisha-22",
+    "q": "Pattachitra, the traditional cloth-based scroll painting, is practised at which heritage village of Odisha?",
+    "options": [
+      "Hirapur",
+      "Damanjodi",
+      "Chandipur",
+      "Raghurajpur"
+    ],
+    "answer": 3,
+    "explain": "Raghurajpur is near Puri. Its painters, the chitrakars, often show Lord Jagannath and Krishna stories.",
+    "section": "culture"
+  },
+  {
+    "id": "odisha-23",
+    "q": "Who built the Sun Temple at Konark in Odisha?",
+    "options": [
+      "Narasimhadeva I",
+      "Anantavarman Chodaganga",
+      "Kharavela",
+      "Kapilendra Deva"
+    ],
+    "answer": 0,
+    "explain": "The Eastern Ganga king built it in the 13th century. It became a UNESCO World Heritage Site in 1984.",
+    "section": "heritage"
+  },
+  {
+    "id": "odisha-24",
+    "q": "Ratnagiri, Lalitgiri and Udayagiri in Odisha, called the \"Diamond Triangle\", are linked with which religion?",
+    "options": [
+      "Jainism",
+      "Sikhism",
+      "Buddhism",
+      "Zoroastrianism"
+    ],
+    "answer": 2,
+    "explain": "The three sites joined India's UNESCO Tentative List in January 2026.",
+    "section": "heritage"
+  },
+  {
+    "id": "odisha-25",
+    "q": "The Chausathi Yogini Temple at Hirapur is in which state?",
+    "options": [
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Odisha",
+      "Karnataka"
+    ],
+    "answer": 2,
+    "explain": "It is a small circular temple without a roof near Bhubaneswar. Madhya Pradesh has similar temples at Mitaoli and Bhedaghat.",
+    "section": "heritage"
+  },
+  {
+    "id": "odisha-26",
+    "q": "The Sukinda Valley of Odisha is known for the mining of:",
+    "options": [
+      "Chromite",
+      "Mica",
+      "Gold",
+      "Uranium"
+    ],
+    "answer": 0,
+    "explain": "Sukinda in Jajpur district holds most of India's chromite, which is used to make stainless steel.",
+    "section": "economy"
+  },
+  {
+    "id": "odisha-27",
+    "q": "The Rourkela Steel Plant in Odisha was set up with help from:",
+    "options": [
+      "Soviet Union",
+      "United Kingdom",
+      "Japan",
+      "Germany"
+    ],
+    "answer": 3,
+    "explain": "Bhilai was built with Soviet help and Durgapur with British help in the same period.",
+    "section": "economy"
+  },
+  {
+    "id": "odisha-28",
+    "q": "Which is the major port of Odisha, located near the mouth of the Mahanadi?",
+    "options": [
+      "Dhamra",
+      "Paradip",
+      "Gopalpur",
+      "Haldia"
+    ],
+    "answer": 1,
+    "explain": "Paradip is run as a major port under the central government. Dhamra and Gopalpur are non-major ports.",
+    "section": "economy"
+  },
+  {
+    "id": "odisha-29",
+    "q": "The ICAR-National Rice Research Institute is located at:",
+    "options": [
+      "Hyderabad",
+      "Cuttack",
+      "Karnal",
+      "Coimbatore"
+    ],
+    "answer": 1,
+    "explain": "It was set up in 1946 after the Bengal famine, as the Central Rice Research Institute.",
+    "section": "institutions"
+  },
+  {
+    "id": "odisha-30",
+    "q": "DRDO's Integrated Test Range for missiles in Odisha is at:",
+    "options": [
+      "Gopalpur",
+      "Charbatia",
+      "Sunabeda",
+      "Chandipur"
+    ],
+    "answer": 3,
+    "explain": "Chandipur is in Balasore district. Missiles are also tested from Dr. A. P. J. Abdul Kalam Island.",
+    "section": "institutions"
+  }
+]

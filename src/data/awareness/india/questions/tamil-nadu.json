@@ -1,0 +1,392 @@
+[
+  {
+    "id": "tamil-nadu-01",
+    "q": "In which year was Madras State renamed Tamil Nadu?",
+    "options": [
+      "1973",
+      "1996",
+      "1969",
+      "1956"
+    ],
+    "answer": 2,
+    "explain": "The new name took effect on 14 January 1969. In 1956 the borders were redrawn, and in 1996 the city of Madras became Chennai.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "tamil-nadu-02",
+    "q": "Which is the state animal of Tamil Nadu?",
+    "options": [
+      "Asian elephant",
+      "Nilgiri tahr",
+      "Blackbuck",
+      "Gaur"
+    ],
+    "answer": 1,
+    "explain": "The Nilgiri tahr is a mountain goat of the Western Ghats. Mukurthi National Park protects it.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "tamil-nadu-03",
+    "q": "How many members does Tamil Nadu elect to the Lok Sabha?",
+    "options": [
+      "39",
+      "42",
+      "25",
+      "28"
+    ],
+    "answer": 0,
+    "explain": "The state has 39 Lok Sabha seats and 18 Rajya Sabha seats. Its assembly has 234 seats.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "tamil-nadu-04",
+    "q": "Which was the first Indian language to be given classical language status, in 2004?",
+    "options": [
+      "Kannada",
+      "Sanskrit",
+      "Telugu",
+      "Tamil"
+    ],
+    "answer": 3,
+    "explain": "Tamil got the status in 2004 and Sanskrit in 2005. Telugu and Kannada followed in 2008.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "tamil-nadu-05",
+    "q": "Who led the Vedaranyam Salt March of 1930 in present-day Tamil Nadu?",
+    "options": [
+      "Subramania Bharati",
+      "K. Kamaraj",
+      "C. Rajagopalachari",
+      "V. O. Chidambaram Pillai"
+    ],
+    "answer": 2,
+    "explain": "Rajaji marched from Tiruchirappalli to Vedaranyam in support of Gandhi's Dandi March.",
+    "section": "history"
+  },
+  {
+    "id": "tamil-nadu-06",
+    "q": "The sepoy mutiny of 1806 in present-day Tamil Nadu took place at:",
+    "options": [
+      "Vellore",
+      "Gingee",
+      "Thanjavur",
+      "Madurai"
+    ],
+    "answer": 0,
+    "explain": "The sepoys of Vellore Fort rose against new dress rules. It came about 50 years before the Revolt of 1857.",
+    "section": "history"
+  },
+  {
+    "id": "tamil-nadu-07",
+    "q": "Kallanai (Grand Anicut) on the Kaveri in Tamil Nadu was built by which king?",
+    "options": [
+      "Rajaraja Chola I",
+      "Karikala Chola",
+      "Narasimhavarman I",
+      "Rajendra Chola I"
+    ],
+    "answer": 1,
+    "explain": "Karikala was an early Chola king of the Sangam age. Kallanai is among the oldest dams in the world that are still in use.",
+    "section": "geography"
+  },
+  {
+    "id": "tamil-nadu-08",
+    "q": "Mettur Dam, with its Stanley Reservoir, is built on which river?",
+    "options": [
+      "Bhavani",
+      "Vaigai",
+      "Thamirabarani",
+      "Kaveri"
+    ],
+    "answer": 3,
+    "explain": "Mettur Dam in Salem district, Tamil Nadu, was completed in 1934. It feeds the farms of the Kaveri delta.",
+    "section": "geography"
+  },
+  {
+    "id": "tamil-nadu-09",
+    "q": "The Mullaperiyar Dam, operated by Tamil Nadu, is located in which state?",
+    "options": [
+      "Andhra Pradesh",
+      "Karnataka",
+      "Keralam (Kerala)",
+      "Tamil Nadu"
+    ],
+    "answer": 2,
+    "explain": "The dam is in Idukki district on the Periyar river. Tamil Nadu uses its water under a lease signed in 1886.",
+    "section": "geography"
+  },
+  {
+    "id": "tamil-nadu-10",
+    "q": "Which is the highest peak of Tamil Nadu?",
+    "options": [
+      "Agasthyamalai",
+      "Doddabetta",
+      "Mullayanagiri",
+      "Anamudi"
+    ],
+    "answer": 1,
+    "explain": "Doddabetta (2,637 m) is near Ooty. Anamudi, the highest of the Western Ghats, is in Keralam, and Mullayanagiri is in Karnataka.",
+    "section": "geography"
+  },
+  {
+    "id": "tamil-nadu-11",
+    "q": "Tamil Nadu gets most of its rain from which source?",
+    "options": [
+      "Western disturbances",
+      "South-west monsoon",
+      "Mango showers",
+      "North-east monsoon"
+    ],
+    "answer": 3,
+    "explain": "The retreating north-east monsoon picks up moisture over the Bay of Bengal and brings rain from October to December.",
+    "section": "geography"
+  },
+  {
+    "id": "tamil-nadu-12",
+    "q": "Which state has the largest number of Ramsar sites in India (2026)?",
+    "options": [
+      "Tamil Nadu",
+      "Odisha",
+      "Uttar Pradesh",
+      "Punjab"
+    ],
+    "answer": 0,
+    "explain": "Tamil Nadu has 20 sites. Uttar Pradesh is second. The first in Tamil Nadu was Point Calimere in 2002.",
+    "section": "wildlife"
+  },
+  {
+    "id": "tamil-nadu-13",
+    "q": "Which was the first biosphere reserve set up in India, in 1986?",
+    "options": [
+      "Sundarbans",
+      "Nanda Devi",
+      "Nilgiri",
+      "Gulf of Mannar"
+    ],
+    "answer": 2,
+    "explain": "The Nilgiri Biosphere Reserve is shared by Tamil Nadu, Karnataka and Keralam. It joined the UNESCO network in 2000.",
+    "section": "wildlife"
+  },
+  {
+    "id": "tamil-nadu-14",
+    "q": "Kalakkad-Mundanthurai Tiger Reserve is located in which state?",
+    "options": [
+      "Karnataka",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Keralam"
+    ],
+    "answer": 1,
+    "explain": "It was the first tiger reserve of Tamil Nadu. The others are Anamalai, Mudumalai, Sathyamangalam and Srivilliputhur-Megamalai.",
+    "section": "wildlife"
+  },
+  {
+    "id": "tamil-nadu-15",
+    "q": "Guindy National Park, known for blackbuck, lies inside which city?",
+    "options": [
+      "Coimbatore",
+      "Bengaluru",
+      "Hyderabad",
+      "Chennai"
+    ],
+    "answer": 3,
+    "explain": "Guindy in Tamil Nadu is one of the few national parks within a big city. Others are in Mumbai and Hyderabad.",
+    "section": "wildlife"
+  },
+  {
+    "id": "tamil-nadu-16",
+    "q": "Karakattam, in which decorated pots are balanced on the head, is a folk dance of which state?",
+    "options": [
+      "Tamil Nadu",
+      "Odisha",
+      "Keralam",
+      "Maharashtra"
+    ],
+    "answer": 0,
+    "explain": "Karakattam is danced in praise of the rain goddess Mariamman. Other folk arts of the state are Kavadi Attam and Therukoothu.",
+    "section": "culture"
+  },
+  {
+    "id": "tamil-nadu-17",
+    "q": "The Mahamaham festival is held once in 12 years at which town of Tamil Nadu?",
+    "options": [
+      "Rameswaram",
+      "Tiruvannamalai",
+      "Chidambaram",
+      "Kumbakonam"
+    ],
+    "answer": 3,
+    "explain": "Pilgrims bathe in the Mahamaham tank at Kumbakonam. Tiruvannamalai is known for Karthigai Deepam.",
+    "section": "culture"
+  },
+  {
+    "id": "tamil-nadu-18",
+    "q": "Toda embroidery, a GI-tagged craft, comes from which area of Tamil Nadu?",
+    "options": [
+      "Nilgiris",
+      "Chettinad",
+      "Kolli Hills",
+      "Kaveri delta"
+    ],
+    "answer": 0,
+    "explain": "The Toda women of the Nilgiris work red and black threads on white cloth. The Todas also live in barrel-shaped huts.",
+    "section": "culture"
+  },
+  {
+    "id": "tamil-nadu-19",
+    "q": "Madurai in Tamil Nadu has a GI tag for which flower?",
+    "options": [
+      "Lotus",
+      "Jasmine",
+      "Marigold",
+      "Rose"
+    ],
+    "answer": 1,
+    "explain": "Madurai Malli is a thick, strongly scented jasmine. Madurai Sungudi, a tie-and-dye saree, also has the tag.",
+    "section": "culture"
+  },
+  {
+    "id": "tamil-nadu-20",
+    "q": "Swamimalai in Tamil Nadu is famous for which craft?",
+    "options": [
+      "Screw-pine mats",
+      "Handmade tiles",
+      "Bronze icons",
+      "Brass locks"
+    ],
+    "answer": 2,
+    "explain": "The icons are cast by the lost-wax method. Athangudi makes tiles and Dindigul makes locks.",
+    "section": "culture"
+  },
+  {
+    "id": "tamil-nadu-21",
+    "q": "Which temple was the first of the 'Great Living Chola Temples' to become a UNESCO World Heritage Site, in 1987?",
+    "options": [
+      "Gangaikonda Cholapuram Temple",
+      "Brihadeeswarar Temple, Thanjavur",
+      "Airavatesvara Temple, Darasuram",
+      "Shore Temple, Mahabalipuram"
+    ],
+    "answer": 1,
+    "explain": "Rajaraja I built the Thanjavur temple. Darasuram and Gangaikonda Cholapuram were added in 2004. The Shore Temple is a Pallava temple.",
+    "section": "heritage"
+  },
+  {
+    "id": "tamil-nadu-22",
+    "q": "Gingee Fort in Tamil Nadu became part of which UNESCO World Heritage Site in 2025?",
+    "options": [
+      "Maratha Military Landscapes of India",
+      "Great Living Chola Temples",
+      "Hill Forts of India",
+      "Group of Monuments at Mahabalipuram"
+    ],
+    "answer": 0,
+    "explain": "Gingee is the only one of the 12 Maratha forts of this site outside Maharashtra. The Hill Forts site covers Rajasthan.",
+    "section": "heritage"
+  },
+  {
+    "id": "tamil-nadu-23",
+    "q": "The Shore Temple at Mahabalipuram in Tamil Nadu was built under which dynasty?",
+    "options": [
+      "Pandya",
+      "Vijayanagara",
+      "Pallava",
+      "Chola"
+    ],
+    "answer": 2,
+    "explain": "It dates from the reign of Narasimhavarman II in the 8th century. The Mahabalipuram group became a UNESCO site in 1984.",
+    "section": "heritage"
+  },
+  {
+    "id": "tamil-nadu-24",
+    "q": "The Arunachaleswarar Temple at Tiruvannamalai in Tamil Nadu represents which of the five elements?",
+    "options": [
+      "Water",
+      "Earth",
+      "Space",
+      "Fire"
+    ],
+    "answer": 3,
+    "explain": "Jambukeswarar stands for water, Ekambareswarar for earth, Chidambaram for space and Srikalahasti in Andhra Pradesh for air.",
+    "section": "heritage"
+  },
+  {
+    "id": "tamil-nadu-25",
+    "q": "Neyveli in Tamil Nadu is known for the mining of:",
+    "options": [
+      "Manganese",
+      "Lignite",
+      "Mica",
+      "Copper"
+    ],
+    "answer": 1,
+    "explain": "NLC India runs the lignite mines and the power plants at Neyveli in Cuddalore district.",
+    "section": "economy-power"
+  },
+  {
+    "id": "tamil-nadu-26",
+    "q": "The Kudankulam Nuclear Power Plant in Tamil Nadu was built with the help of which country?",
+    "options": [
+      "United States of America",
+      "France",
+      "Russia",
+      "Canada"
+    ],
+    "answer": 2,
+    "explain": "Kudankulam in Tirunelveli has 1,000 MW light water reactors of Russian design and is the largest nuclear station of India.",
+    "section": "economy-power"
+  },
+  {
+    "id": "tamil-nadu-27",
+    "q": "India's 500 MW Prototype Fast Breeder Reactor, which first went critical in April 2026, is at:",
+    "options": [
+      "Kalpakkam",
+      "Kudankulam",
+      "Tarapur",
+      "Kaiga"
+    ],
+    "answer": 0,
+    "explain": "BHAVINI built it at Kalpakkam in Tamil Nadu. It marks the second stage of India's three-stage nuclear programme.",
+    "section": "economy-power"
+  },
+  {
+    "id": "tamil-nadu-28",
+    "q": "The CSIR-Central Electrochemical Research Institute (CECRI) is located at:",
+    "options": [
+      "Coimbatore",
+      "Chennai",
+      "Mysuru",
+      "Karaikudi"
+    ],
+    "answer": 3,
+    "explain": "CECRI is in Sivaganga district of Tamil Nadu. The leather institute (CLRI) is in Chennai and the food institute (CFTRI) is in Mysuru.",
+    "section": "institutions"
+  },
+  {
+    "id": "tamil-nadu-29",
+    "q": "Kamarajar Port, the first major port of India to be run as a company, is located at:",
+    "options": [
+      "Ennore",
+      "Cuddalore",
+      "Nagapattinam",
+      "Thoothukudi"
+    ],
+    "answer": 0,
+    "explain": "Kamarajar Port is just north of Chennai. The port at Thoothukudi is named after V. O. Chidambaranar.",
+    "section": "institutions"
+  },
+  {
+    "id": "tamil-nadu-30",
+    "q": "Kulasekarapattinam in Tamil Nadu is being developed as:",
+    "options": [
+      "A major oil refinery",
+      "The second spaceport of ISRO",
+      "A naval air station",
+      "A nuclear power station"
+    ],
+    "answer": 1,
+    "explain": "It lies in Thoothukudi district. Small rockets can fly straight south from here without crossing Sri Lanka.",
+    "section": "institutions"
+  }
+]

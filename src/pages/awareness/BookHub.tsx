@@ -4,6 +4,7 @@ import { HeroArt } from '../../components/awareness/ChapterHero'
 import { basePath } from '../../lib/awareness/books'
 import { useBook } from '../../lib/awareness/bookContext'
 import { availableChapterIds, getReadChapters, loadAllQuestions } from '../../lib/awareness/data'
+import { getLearnt } from '../../lib/awareness/learnt'
 import { getFavorites } from '../../lib/favorites'
 import { getSummary } from '../../lib/storage'
 
@@ -13,6 +14,7 @@ export default function BookHub() {
   const [total, setTotal] = useState<number | null>(null)
   const [read] = useState(() => getReadChapters(book))
   const [favouriteCount] = useState(() => getFavorites(book.bankKey).size)
+  const [learntCount] = useState(() => Object.keys(getLearnt(book)).length)
   const [summary] = useState(() => getSummary(book.gameId))
   const chaptersOnDisk = availableChapterIds(book).size
 
@@ -59,6 +61,31 @@ export default function BookHub() {
       description: 'Play only your starred questions — or only the ones you starred in the last few days.',
       cta: 'Revise →',
     },
+    {
+      to: `${base}/mindmaps`,
+      icon: '🗺️',
+      title: 'Mind maps',
+      description: `Every ${book.unit?.one ?? 'chapter'} on one page. Flip through them all for a last-minute revision.`,
+      cta: 'View →',
+    },
+    {
+      to: `${base}/questions?learnt=1`,
+      icon: '✅',
+      title: 'Learnt questions',
+      description: 'The questions you have marked as learnt. Check you still know them, or put one back if it has slipped.',
+      cta: 'Review →',
+    },
+    ...(book.guessGame
+      ? [
+          {
+            to: `${base}/guess`,
+            icon: '🕵️',
+            title: 'Guess the State',
+            description: 'Clues appear one at a time, hardest first. Name the state from as few as you can.',
+            cta: 'Play →',
+          },
+        ]
+      : []),
   ]
   const shownIcons = book.chapters.slice(0, 13)
 
@@ -87,10 +114,11 @@ export default function BookHub() {
         </div>
       </div>
 
-      <div className="mb-8 mt-5 grid grid-cols-2 gap-3 text-center sm:grid-cols-4">
+      <div className="mb-8 mt-5 grid grid-cols-2 gap-3 text-center sm:grid-cols-5">
         <Tally label="Chapters read" value={`${[...read].filter((id) => book.chapters.some((c) => c.id === id)).length} / ${chaptersOnDisk || book.chapters.length}`} />
         <Tally label="Questions" value={total === null ? '…' : String(total)} />
         <Tally label="★ Favourites" value={String(favouriteCount)} />
+        <Tally label="✓ Learnt" value={String(learntCount)} />
         <Tally label="Best quiz score" value={summary.bestAccuracy === null ? '—' : `${Math.round(summary.bestAccuracy)}%`} />
       </div>
 

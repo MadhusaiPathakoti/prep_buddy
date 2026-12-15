@@ -1,16 +1,23 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import FavoriteRecencyChips from '../../components/FavoriteRecencyChips'
+import LearntButton from '../../components/awareness/LearntButton'
 import StarButton from '../../components/awareness/StarButton'
 import { basePath } from '../../lib/awareness/books'
 import { useBook } from '../../lib/awareness/bookContext'
 import { loadAllQuestions } from '../../lib/awareness/data'
+import { getLearnt, learntFilterOf, learntParam, matchesLearnt, toggleLearnt, type LearntFilter } from '../../lib/awareness/learnt'
 import { THEMES } from '../../lib/awareness/theme'
 import type { CaBankQuestion } from '../../lib/awareness/types'
 import { formatFavoritedDate, getFavorites, isFavoritedWithin, toggleFavorite } from '../../lib/favorites'
 
 const PAGE = 25
 const LETTERS = ['A', 'B', 'C', 'D']
+const LEARNT_FILTERS: { id: LearntFilter; label: string }[] = [
+  { id: 'all', label: 'All' },
+  { id: 'new', label: 'Not learnt yet' },
+  { id: 'learnt', label: '✓ Learnt' },
+]
 
 export default function QuestionBankPage() {
   const book = useBook()
@@ -19,6 +26,7 @@ export default function QuestionBankPage() {
   const [all, setAll] = useState<CaBankQuestion[] | null>(null)
   const [error, setError] = useState(false)
   const [favorites, setFavorites] = useState(() => getFavorites(book.bankKey))
+  const [learnt, setLearnt] = useState(() => getLearnt(book))
   const [search, setSearch] = useState('')
   const [recency, setRecency] = useState<number | null>(null)
   const [showAnswers, setShowAnswers] = useState(false)
@@ -27,6 +35,7 @@ export default function QuestionBankPage() {
 
   const chapterId = params.get('chapter') ?? ''
   const favOnly = params.get('fav') === '1'
+  const learntFilter = learntFilterOf(params)
 
   useEffect(() => {
     let cancelled = false
@@ -57,9 +66,10 @@ export default function QuestionBankPage() {
       (q) =>
         (!chapterId || q.chapterId === chapterId) &&
         (!favOnly || isFavoritedWithin(favorites, q.id, recency)) &&
+        matchesLearnt(learnt, q.id, learntFilter) &&
         (!needle || q.q.toLowerCase().includes(needle) || q.options.some((o) => o.toLowerCase().includes(needle)) || q.explain.toLowerCase().includes(needle)),
     )
-  }, [all, chapterId, favOnly, favorites, recency, search])
+  }, [all, chapterId, favOnly, favorites, learnt, learntFilter, recency, search])
 
   const back = (
     <Link to={`${base}`} className="text-sm text-slate-400 dark:text-slate-500 hover:text-slate-600">
@@ -84,7 +94,7 @@ export default function QuestionBankPage() {
       {back}
       <h1 className="mt-2 text-3xl font-extrabold text-slate-900 dark:text-slate-100">Question bank</h1>
       <p className="mt-2 text-slate-500 dark:text-slate-400">
-        {all ? `${all.length} questions` : 'Loading…'} from every chapter. Star the ones you want to revise.
+        {all ? `${all.length} questions` : 'Loading…'} from every chapter. Star the ones you want to revise, and mark the ones you have learnt.
       </p>
 
       <div className="mt-6 space-y-4 rounded-3xl bg-white p-5 shadow-sm ring-1 ring-slate-200 dark:bg-slate-800 dark:ring-slate-700">
@@ -119,6 +129,14 @@ export default function QuestionBankPage() {
             {showAnswers ? 'Hide answers' : 'Show all answers'}
           </button>
         </div>
+        <div className="flex flex-wrap gap-2" role="group" aria-label="Learnt or not">
+          {LEARNT_FILTERS.map((f) => (
+            <button key={f.id} onClick={() => setParam('learnt', learntParam(f.id))} aria-pressed={learntFilter === f.id} className={chip(learntFilter === f.id)}>
+              {f.label}
+              {all && f.id !== 'all' ? ` (${all.filter((q) => matchesLearnt(learnt, q.id, f.id)).length})` : ''}
+            </button>
+          ))}
+        </div>
         {favOnly && favorites.size > 0 && (
           <div>
             <div className="mb-2 text-sm font-semibold text-slate-700 dark:text-slate-300">Favourited within</div>
@@ -132,7 +150,7 @@ export default function QuestionBankPage() {
         {filtered.length > 0 && (
           <>
             {' · '}
-            <Link to={`${base}/quiz?${new URLSearchParams({ ...(chapterId ? { chapter: chapterId } : {}), ...(favOnly ? { fav: '1' } : {}), ...(favOnly && recency ? { days: String(recency) } : {}) })}`} className="font-semibold text-indigo-600 underline-offset-2 hover:underline dark:text-indigo-400">
+            <Link to={`${base}/quiz?${new URLSearchParams({ ...(chapterId ? { chapter: chapterId } : {}), ...(favOnly ? { fav: '1' } : {}), ...(favOnly && recency ? { days: String(recency) } : {}), ...(learntFilter !== 'all' ? { learnt: learntParam(learntFilter)! } : {}) })}`} className="font-semibold text-indigo-600 underline-offset-2 hover:underline dark:text-indigo-400">
               Play these →
             </Link>
           </>
@@ -156,7 +174,10 @@ export default function QuestionBankPage() {
                   <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${t.soft} ${t.text}`}>{q.chapterTitle}</span>
                   {q.exam && <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-semibold text-amber-800 dark:bg-amber-500/15 dark:text-amber-300">📝 {q.exam}</span>}
                 </div>
-                <StarButton on={starred} onToggle={() => setFavorites(toggleFavorite(book.bankKey, q.id, favorites))} />
+                <div className="flex shrink-0 items-center gap-1.5">
+                  <LearntButton on={!!learnt[q.id]} onToggle={() => setLearnt(toggleLearnt(book, q.id))} />
+                  <StarButton on={starred} onToggle={() => setFavorites(toggleFavorite(book.bankKey, q.id, favorites))} />
+                </div>
               </div>
               <h2 className="mt-3 font-semibold leading-snug text-slate-900 dark:text-slate-100">{q.q}</h2>
               <ol className="mt-3 space-y-1.5">
@@ -190,7 +211,7 @@ export default function QuestionBankPage() {
         })}
       </div>
 
-      {all && filtered.length === 0 && !(favOnly && favorites.size === 0) && <p className="mt-8 text-center text-slate-400 dark:text-slate-500">No questions match these filters.</p>}
+      {all && filtered.length === 0 && !(favOnly && favorites.size === 0) && <p className="mt-8 text-center text-slate-400 dark:text-slate-500">{learntFilter === 'learnt' && Object.keys(learnt).length === 0 ? 'You haven\'t marked any questions as learnt yet. Tap “Mark as learnt” on a question to add it.' : 'No questions match these filters.'}</p>}
 
       {filtered.length > limit && (
         <button onClick={() => setLimit((l) => l + PAGE)} className="mt-6 w-full rounded-xl bg-slate-100 px-4 py-3 font-semibold text-slate-700 transition hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-300">

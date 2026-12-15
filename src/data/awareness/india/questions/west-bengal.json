@@ -1,0 +1,379 @@
+[
+  {
+    "id": "west-bengal-01",
+    "q": "What is the state animal of West Bengal?",
+    "options": [
+      "Royal Bengal tiger",
+      "One-horned rhinoceros",
+      "Fishing cat",
+      "Red panda"
+    ],
+    "answer": 2,
+    "explain": "The fishing cat is the state animal. The tiger is the national animal, the rhino is the state animal of Assam, and the red panda of Sikkim.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "west-bengal-02",
+    "q": "West Bengal shares an international border with which set of countries?",
+    "options": [
+      "Bangladesh, Nepal and Bhutan",
+      "Bangladesh, Bhutan and Myanmar",
+      "Nepal, Bhutan and China",
+      "Bangladesh, Nepal and China"
+    ],
+    "answer": 0,
+    "explain": "West Bengal touches Bangladesh, Nepal and Bhutan. It has the longest border with Bangladesh among Indian states.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "west-bengal-03",
+    "q": "Which is the oldest high court in India?",
+    "options": [
+      "Allahabad High Court",
+      "Delhi High Court",
+      "Patna High Court",
+      "Calcutta High Court"
+    ],
+    "answer": 3,
+    "explain": "The Calcutta High Court opened on 1 July 1862, before Bombay and Madras in the same year. It also covers the Andaman and Nicobar Islands.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "west-bengal-04",
+    "q": "What is the number of Lok Sabha seats of West Bengal?",
+    "options": [
+      "39",
+      "42",
+      "40",
+      "48"
+    ],
+    "answer": 1,
+    "explain": "West Bengal has 42 seats. Tamil Nadu has 39, Bihar has 40 and Maharashtra has 48.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "west-bengal-05",
+    "q": "Who founded the Brahmo Samaj in Bengal in 1828?",
+    "options": [
+      "Swami Vivekananda",
+      "Raja Ram Mohan Roy",
+      "Ishwar Chandra Vidyasagar",
+      "Keshab Chandra Sen"
+    ],
+    "answer": 1,
+    "explain": "Ram Mohan Roy also worked for the end of sati in 1829. Vidyasagar worked for widow remarriage and Vivekananda founded the Ramakrishna Mission.",
+    "section": "history"
+  },
+  {
+    "id": "west-bengal-06",
+    "q": "The partition of Bengal in 1905 was carried out by which Viceroy?",
+    "options": [
+      "Lord Ripon",
+      "Lord Dalhousie",
+      "Lord Irwin",
+      "Lord Curzon"
+    ],
+    "answer": 3,
+    "explain": "The partition led to the Swadeshi movement. It was cancelled in 1911, under Lord Hardinge.",
+    "section": "history"
+  },
+  {
+    "id": "west-bengal-07",
+    "q": "Sandakphu is the highest point of which state?",
+    "options": [
+      "West Bengal",
+      "Sikkim",
+      "Assam",
+      "Meghalaya"
+    ],
+    "answer": 0,
+    "explain": "Sandakphu (3,636 m) is on the Singalila ridge at the Nepal border in Darjeeling district.",
+    "section": "geography"
+  },
+  {
+    "id": "west-bengal-08",
+    "q": "Which river was once called the 'Sorrow of Bengal' because of its floods?",
+    "options": [
+      "Teesta",
+      "Hooghly",
+      "Damodar",
+      "Subarnarekha"
+    ],
+    "answer": 2,
+    "explain": "Floods of the Damodar led to the Damodar Valley Corporation in 1948. The Kosi is called the Sorrow of Bihar.",
+    "section": "geography"
+  },
+  {
+    "id": "west-bengal-09",
+    "q": "The Sundarbans mangrove forest of West Bengal is shared with which country?",
+    "options": [
+      "Myanmar",
+      "Sri Lanka",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "answer": 3,
+    "explain": "The Sundarbans is the largest mangrove forest in the world, in the Ganga-Brahmaputra-Meghna delta. It is named after the sundari tree.",
+    "section": "geography"
+  },
+  {
+    "id": "west-bengal-10",
+    "q": "The narrow Siliguri Corridor, known as the 'Chicken's Neck', is in which state?",
+    "options": [
+      "Assam",
+      "West Bengal",
+      "Sikkim",
+      "Bihar"
+    ],
+    "answer": 1,
+    "explain": "The corridor links the north-eastern states with the rest of India. It lies between Nepal and Bangladesh.",
+    "section": "geography"
+  },
+  {
+    "id": "west-bengal-11",
+    "q": "The Farakka Barrage in West Bengal is built on which river?",
+    "options": [
+      "Damodar",
+      "Teesta",
+      "Ganga",
+      "Mayurakshi"
+    ],
+    "answer": 2,
+    "explain": "Farakka sends Ganga water into the Bhagirathi-Hooghly to keep Kolkata port free of silt. It was opened in 1975.",
+    "section": "dams-power"
+  },
+  {
+    "id": "west-bengal-12",
+    "q": "The Maithon Dam, on the border of West Bengal and Jharkhand, is on which river?",
+    "options": [
+      "Barakar",
+      "Damodar",
+      "Ajay",
+      "Kangsabati"
+    ],
+    "answer": 0,
+    "explain": "Maithon is on the Barakar, a tributary of the Damodar. Panchet is on the Damodar itself. Both belong to the DVC.",
+    "section": "dams-power"
+  },
+  {
+    "id": "west-bengal-13",
+    "q": "The Mukutmanipur Dam in Bankura district of West Bengal is on which river?",
+    "options": [
+      "Teesta",
+      "Damodar",
+      "Kangsabati",
+      "Rupnarayan"
+    ],
+    "answer": 2,
+    "explain": "Mukutmanipur, also called the Kangsabati Dam, is a long earthen dam used for irrigation.",
+    "section": "dams-power"
+  },
+  {
+    "id": "west-bengal-14",
+    "q": "The Damodar Valley Corporation, India's first multipurpose river valley project, was modelled on a project of which country?",
+    "options": [
+      "USA",
+      "USSR",
+      "France",
+      "Canada"
+    ],
+    "answer": 0,
+    "explain": "The DVC (1948) followed the Tennessee Valley Authority of the USA. It serves West Bengal and Jharkhand.",
+    "section": "dams-power"
+  },
+  {
+    "id": "west-bengal-15",
+    "q": "Jaldapara National Park in West Bengal is best known for which animal?",
+    "options": [
+      "Asiatic lion",
+      "Nilgiri tahr",
+      "Snow leopard",
+      "One-horned rhinoceros"
+    ],
+    "answer": 3,
+    "explain": "Jaldapara and Gorumara in North Bengal both protect the one-horned rhino.",
+    "section": "wildlife"
+  },
+  {
+    "id": "west-bengal-16",
+    "q": "Which pair consists of the tiger reserves of West Bengal?",
+    "options": [
+      "Gorumara and Jaldapara",
+      "Sundarbans and Buxa",
+      "Manas and Nameri",
+      "Simlipal and Satkosia"
+    ],
+    "answer": 1,
+    "explain": "Sundarbans was among the first nine tiger reserves of 1973. Manas and Nameri are in Assam; Simlipal and Satkosia are in Odisha.",
+    "section": "wildlife"
+  },
+  {
+    "id": "west-bengal-17",
+    "q": "Which is the largest Ramsar site of India by area?",
+    "options": [
+      "Chilika Lake, Odisha",
+      "Sundarban Wetland, West Bengal",
+      "Vembanad-Kol Wetland, Keralam",
+      "Sambhar Lake, Rajasthan"
+    ],
+    "answer": 1,
+    "explain": "The Sundarban Wetland was listed in 2019 and covers about 4.23 lakh hectares. East Kolkata Wetlands (2002) is the other site of the state.",
+    "section": "wildlife"
+  },
+  {
+    "id": "west-bengal-18",
+    "q": "Which festival of Kolkata was added to UNESCO's intangible heritage list in 2021?",
+    "options": [
+      "Kali Puja",
+      "Poila Boishakh",
+      "Gangasagar Mela",
+      "Durga Puja"
+    ],
+    "answer": 3,
+    "explain": "Durga Puja in Kolkata was inscribed in December 2021. Chhau dance had been listed in 2010.",
+    "section": "culture"
+  },
+  {
+    "id": "west-bengal-19",
+    "q": "The Chhau dance of Purulia in West Bengal is known for its use of:",
+    "options": [
+      "Large masks",
+      "Lit pots on the head",
+      "Bamboo poles",
+      "Thirteen cymbals"
+    ],
+    "answer": 0,
+    "explain": "Purulia Chhau uses big painted masks made at Charida village. Mayurbhanj Chhau of Odisha is danced without masks.",
+    "section": "culture"
+  },
+  {
+    "id": "west-bengal-20",
+    "q": "Which was the first product in India to receive a GI tag?",
+    "options": [
+      "Banarasi Saree",
+      "Basmati Rice",
+      "Darjeeling Tea",
+      "Pochampally Ikat"
+    ],
+    "answer": 2,
+    "explain": "Darjeeling Tea of West Bengal got the tag in 2004-05, after the GI Act of 1999 came into force in 2003.",
+    "section": "culture"
+  },
+  {
+    "id": "west-bengal-21",
+    "q": "The Toto, one of the smallest tribal groups of India, live at Totopara in which state?",
+    "options": [
+      "Jharkhand",
+      "Assam",
+      "Tripura",
+      "West Bengal"
+    ],
+    "answer": 3,
+    "explain": "Totopara is in Alipurduar district near the Bhutan border. Toto, Birhor and Lodha are particularly vulnerable tribal groups of the state.",
+    "section": "culture"
+  },
+  {
+    "id": "west-bengal-22",
+    "q": "Which site of West Bengal became a UNESCO World Heritage Site in 2023?",
+    "options": [
+      "Victoria Memorial",
+      "Santiniketan",
+      "Bishnupur temples",
+      "Belur Math"
+    ],
+    "answer": 1,
+    "explain": "Santiniketan is linked with Rabindranath Tagore and Visva-Bharati. Bishnupur is still on the tentative list.",
+    "section": "heritage"
+  },
+  {
+    "id": "west-bengal-23",
+    "q": "Bishnupur in West Bengal is famous for temples made of:",
+    "options": [
+      "White marble",
+      "Black granite",
+      "Terracotta",
+      "Green sandstone"
+    ],
+    "answer": 2,
+    "explain": "Stone is scarce in the area, so the Malla kings used brick and terracotta panels. Rasmancha and Jor Bangla are the best-known ones.",
+    "section": "heritage"
+  },
+  {
+    "id": "west-bengal-24",
+    "q": "Hazarduari Palace, the 'palace of a thousand doors', is at which place in West Bengal?",
+    "options": [
+      "Murshidabad",
+      "Cooch Behar",
+      "Bardhaman",
+      "Krishnanagar"
+    ],
+    "answer": 0,
+    "explain": "Hazarduari was built for the Nawab of Bengal in the 19th century. Many of its doors are false.",
+    "section": "heritage"
+  },
+  {
+    "id": "west-bengal-25",
+    "q": "West Bengal is the largest producer in India of which crop?",
+    "options": [
+      "Cotton",
+      "Sugarcane",
+      "Jute",
+      "Coffee"
+    ],
+    "answer": 2,
+    "explain": "Jute needs a hot, wet climate and alluvial soil, as in the Ganga delta. The ICAR jute research institute is at Barrackpore.",
+    "section": "economy"
+  },
+  {
+    "id": "west-bengal-26",
+    "q": "The first Indian Institute of Technology was set up in 1951 at which place in West Bengal?",
+    "options": [
+      "Kharagpur",
+      "Durgapur",
+      "Siliguri",
+      "Shibpur"
+    ],
+    "answer": 0,
+    "explain": "IIT Kharagpur began in the old Hijli detention camp. Durgapur has an NIT and CSIR-CMERI.",
+    "section": "economy"
+  },
+  {
+    "id": "west-bengal-27",
+    "q": "Which is the only major port of India located on a river?",
+    "options": [
+      "Paradip",
+      "Visakhapatnam",
+      "Mormugao",
+      "Kolkata"
+    ],
+    "answer": 3,
+    "explain": "The Syama Prasad Mookerjee Port is on the Hooghly and has docks at Kolkata and Haldia.",
+    "section": "economy"
+  },
+  {
+    "id": "west-bengal-28",
+    "q": "Which metro rail system is run directly by Indian Railways?",
+    "options": [
+      "Delhi Metro",
+      "Kolkata Metro",
+      "Chennai Metro",
+      "Bengaluru Metro"
+    ],
+    "answer": 1,
+    "explain": "Kolkata Metro is India's first metro (1984) and a zone of Indian Railways. It also has the first underwater metro tunnel of the country.",
+    "section": "economy"
+  },
+  {
+    "id": "west-bengal-29",
+    "q": "Which bank has its head office at Kolkata?",
+    "options": [
+      "Canara Bank",
+      "UCO Bank",
+      "Indian Bank",
+      "Bank of Baroda"
+    ],
+    "answer": 1,
+    "explain": "UCO Bank and Bandhan Bank are based at Kolkata. Canara Bank is at Bengaluru, Indian Bank at Chennai and Bank of Baroda at Vadodara.",
+    "section": "economy"
+  }
+]

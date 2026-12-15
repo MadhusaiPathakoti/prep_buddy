@@ -47,6 +47,8 @@ export interface CaChapter {
   /** One-line facts for the "quick revision" box at the end of the chapter. */
   revision: string[]
   mindmap: CaMindmap
+  /** Learn India only: facts for the "Guess the State" game, hardest first, the last one a near giveaway. */
+  clues?: string[]
 }
 
 export interface CaQuestion {

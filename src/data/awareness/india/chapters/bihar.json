@@ -1,0 +1,1291 @@
+{
+  "id": "bihar",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Bihar at a Glance",
+      "icon": "🪷",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Formation",
+              "22 March 1912, separated from the Bengal Presidency (as Bihar and Orissa); celebrated as Bihar Diwas"
+            ],
+            [
+              "Capital",
+              "Patna (ancient Pataliputra), also the largest city"
+            ],
+            [
+              "Area",
+              "94,163 sq km"
+            ],
+            [
+              "Districts",
+              "38, in 9 divisions and 101 sub-divisions (2026)"
+            ],
+            [
+              "High Court",
+              "Patna High Court"
+            ],
+            [
+              "Legislature",
+              "Bicameral: Legislative Assembly 243, Legislative Council 75"
+            ],
+            [
+              "Parliament seats",
+              "Lok Sabha 40, Rajya Sabha 16"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Syed Ata Hasnain"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Samrat Choudhary"
+            ],
+            [
+              "Neighbours",
+              "Uttar Pradesh (west), Jharkhand (south), West Bengal (east), Nepal (north)"
+            ],
+            [
+              "Official language",
+              "Hindi (Urdu is the second official language)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Gaur (Bos gaurus)"
+            ],
+            [
+              "Bird",
+              "House sparrow"
+            ],
+            [
+              "Tree",
+              "Peepal (Ficus religiosa)"
+            ],
+            [
+              "Flower",
+              "Marigold"
+            ],
+            [
+              "Fruit",
+              "Mango"
+            ],
+            [
+              "Fish",
+              "Walking catfish (mangur)"
+            ],
+            [
+              "State song",
+              "Mere Bharat Ke Kanthahaar"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Census 2011 figures",
+          "rows": [
+            [
+              "Population",
+              "10.41 crore; third most populous state (after Uttar Pradesh and Maharashtra)"
+            ],
+            [
+              "Density",
+              "1,106 per sq km: the highest among the states"
+            ],
+            [
+              "Literacy",
+              "61.80% (male 71.20%, female 51.50%): the lowest among the states"
+            ],
+            [
+              "Sex ratio",
+              "918 females per 1,000 males (highest Gopalganj 1,021, lowest Munger 876)"
+            ],
+            [
+              "Urban population",
+              "11.29%, second lowest after Himachal Pradesh"
+            ],
+            [
+              "Most and least populous district",
+              "Patna and Sheikhpura"
+            ],
+            [
+              "Densest and least dense district",
+              "Sheohar (1,880) and Kaimur (488)"
+            ],
+            [
+              "Highest and lowest literacy district",
+              "Rohtas (73.37%) and Purnia (51.08%)"
+            ],
+            [
+              "Largest and smallest district by area",
+              "West Champaran and Sheohar"
+            ],
+            [
+              "Newest district",
+              "Arwal (2001)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Densest state, not densest place",
+          "text": "Bihar has the highest density among **states** (1,106 per sq km, Census 2011). If Union Territories are counted, **Delhi** is far denser. **Uttar Pradesh**, not Bihar, has the largest population."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History and Famous Cities",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bihar takes its name from **vihara**, a Buddhist monastery. Ancient **Magadha** grew here, first from **Rajgir (Rajagriha)** and then from **Pataliputra**, which became the capital of the **Maurya** and **Gupta** empires. **Vaishali**, seat of the Licchavis (Vajji), is remembered as one of the world's earliest republics and as the birthplace of **Mahavira**. **Gautama Buddha** attained enlightenment at **Bodh Gaya**, and **Guru Gobind Singh**, the tenth Sikh Guru, was born at **Patna** in 1666."
+        },
+        {
+          "type": "timeline",
+          "title": "Milestones",
+          "items": [
+            [
+              "1764",
+              "Battle of Buxar: the East India Company defeats Mir Qasim, Shuja-ud-Daula and Shah Alam II"
+            ],
+            [
+              "1857",
+              "Kunwar Singh of Jagdishpur leads the revolt in Bihar"
+            ],
+            [
+              "1912",
+              "Bihar and Orissa province separated from Bengal (22 March)"
+            ],
+            [
+              "1917",
+              "Champaran Satyagraha: Gandhiji's first satyagraha in India, for indigo farmers"
+            ],
+            [
+              "1936",
+              "Orissa becomes a separate province"
+            ],
+            [
+              "2000",
+              "Jharkhand carved out of Bihar on 15 November"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "City nicknames",
+          "rows": [
+            [
+              "Patna",
+              "Pataliputra; city of Patna Sahib"
+            ],
+            [
+              "Gaya",
+              "City of Salvation (pind daan)"
+            ],
+            [
+              "Bodh Gaya",
+              "Land of Enlightenment"
+            ],
+            [
+              "Nalanda",
+              "Land of ancient learning"
+            ],
+            [
+              "Bhagalpur",
+              "Silk City"
+            ],
+            [
+              "Muzaffarpur",
+              "Litchi City"
+            ],
+            [
+              "Hajipur",
+              "Banana City"
+            ],
+            [
+              "Darbhanga",
+              "Cultural capital of Mithila"
+            ],
+            [
+              "Madhubani",
+              "City of Mithila painting"
+            ],
+            [
+              "Begusarai",
+              "Industrial capital of Bihar"
+            ],
+            [
+              "Munger",
+              "Yoga capital (Bihar School of Yoga)"
+            ],
+            [
+              "Sitamarhi",
+              "Birthplace of Goddess Sita"
+            ],
+            [
+              "Rajgir",
+              "City of hills"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Three Buddhist Councils were held in Bihar",
+          "text": "First at **Rajgir** (Ajatashatru), second at **Vaishali** (Kalashoka), third at **Pataliputra** (Ashoka). The fourth was held in **Kashmir** (Kanishka)."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Rivers, Lakes, Waterfalls and Hills",
+      "icon": "🌊",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Ganga** flows from west to east and divides Bihar into a northern and a southern plain. Rivers of **north Bihar** rise in the Himalayas, carry heavy silt and flood often. Rivers of **south Bihar** rise on the plateau and are mostly rain-fed. The **Kosi** is called the **Sorrow of Bihar** because it keeps changing its course and floods."
+        },
+        {
+          "type": "keyvalue",
+          "title": "River groups",
+          "rows": [
+            [
+              "Northern (Himalayan) rivers",
+              "Ghaghara, Gandak, Burhi Gandak, Bagmati, Kosi, Mahananda"
+            ],
+            [
+              "Southern rivers",
+              "Son, Punpun, Falgu, Kiul, Badua, Chandan, Karmanasa"
+            ],
+            [
+              "Boundary with Uttar Pradesh",
+              "Parts of the Gandak, Ghaghara and Karmanasa"
+            ],
+            [
+              "Falgu",
+              "Gaya stands on its bank"
+            ],
+            [
+              "Gandak",
+              "Meets the Ganga near Sonepur and Hajipur"
+            ],
+            [
+              "Son",
+              "Meets the Ganga near Patna"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Lakes and wetlands",
+          "headers": [
+            "Lake",
+            "District",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Kanwar (Kabar) Taal",
+              "Begusarai",
+              "Oxbow lake; Bihar's first Ramsar site"
+            ],
+            [
+              "Baraila Lake",
+              "Vaishali",
+              "Freshwater lake"
+            ],
+            [
+              "Kusheshwar Asthan",
+              "Darbhanga",
+              "Seasonal wetland with migratory birds"
+            ],
+            [
+              "Gogabeel",
+              "Katihar",
+              "Oxbow lake; Ramsar site"
+            ],
+            [
+              "Udaipur Jheel",
+              "West Champaran",
+              "Oxbow lake; Ramsar site"
+            ],
+            [
+              "Moti Jheel",
+              "East Champaran (Motihari)",
+              "Urban lake"
+            ],
+            [
+              "Ghora Katora",
+              "Nalanda (Rajgir)",
+              "Lake among hills with a large Buddha statue"
+            ],
+            [
+              "Muchalinda Lake",
+              "Gaya (Bodh Gaya)",
+              "Linked with the Buddha's meditation"
+            ],
+            [
+              "Harahi Lake",
+              "Darbhanga",
+              "Urban lake"
+            ],
+            [
+              "Matsyagandha Lake",
+              "Saharsa",
+              "Temple lake"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Waterfalls",
+          "headers": [
+            "Waterfall",
+            "District"
+          ],
+          "rows": [
+            [
+              "Kakolat",
+              "Nawada"
+            ],
+            [
+              "Telhar Kund",
+              "Kaimur"
+            ],
+            [
+              "Karkat (Karkatgarh)",
+              "Kaimur"
+            ],
+            [
+              "Dhua Kund and Manjhar Kund",
+              "Rohtas (near Sasaram)"
+            ],
+            [
+              "Tutla Bhawani",
+              "Rohtas"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Important hills",
+          "rows": [
+            [
+              "Barabar Hills (Jehanabad)",
+              "Oldest surviving rock-cut caves in India, from Ashoka's time, given to the Ajivikas"
+            ],
+            [
+              "Gridhrakuta (Vulture Peak), Rajgir",
+              "The Buddha gave many sermons here; Vishwa Shanti Stupa stands nearby"
+            ],
+            [
+              "Mandar Hill, Banka",
+              "Linked with the Samudra Manthan story"
+            ],
+            [
+              "Pretshila, Ramshila and Brahmayoni",
+              "Sacred hills of Gaya"
+            ],
+            [
+              "Pragbodhi (Dungeshwari)",
+              "The Buddha practised austerities here before Bodh Gaya"
+            ],
+            [
+              "Someshwar, West Champaran",
+              "Highest hills of Bihar, on the Nepal border"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Kosi or Damodar?",
+          "text": "**Kosi** is the Sorrow of **Bihar**. **Damodar** was the Sorrow of **Bengal**. Do not mix the two."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Barrages and Power Plants",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "North Bihar is too flat for high dams, so the state relies on **barrages**, which divert river water into canals. Two of the biggest, on the **Kosi** and the **Gandak**, were built under agreements with **Nepal**."
+        },
+        {
+          "type": "table",
+          "title": "Main barrages",
+          "headers": [
+            "Barrage",
+            "River",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Kosi Barrage",
+              "Kosi",
+              "On the India-Nepal border near Birpur (Supaul)"
+            ],
+            [
+              "Gandak Barrage",
+              "Gandak",
+              "Valmikinagar, West Champaran"
+            ],
+            [
+              "Indrapuri Barrage",
+              "Son",
+              "Rohtas district"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Thermal power plants",
+          "headers": [
+            "Plant",
+            "District",
+            "Operator or note"
+          ],
+          "rows": [
+            [
+              "Kahalgaon Super Thermal",
+              "Bhagalpur",
+              "NTPC"
+            ],
+            [
+              "Barh Super Thermal",
+              "Patna",
+              "NTPC"
+            ],
+            [
+              "Nabinagar Super Thermal (NPGCL)",
+              "Aurangabad",
+              "NTPC"
+            ],
+            [
+              "Nabinagar (BRBCL)",
+              "Aurangabad",
+              "NTPC and Railways joint venture"
+            ],
+            [
+              "Kanti",
+              "Muzaffarpur",
+              "NTPC"
+            ],
+            [
+              "Barauni",
+              "Begusarai",
+              "NTPC"
+            ],
+            [
+              "Buxar (Chausa)",
+              "Buxar",
+              "SJVN"
+            ],
+            [
+              "Pirpainti",
+              "Bhagalpur",
+              "Project under development"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other power",
+          "rows": [
+            [
+              "Small hydel projects",
+              "Valmikinagar, Triveni, Agnoor, Nasriganj, Dhelabagh, Jaynagar, Arwal"
+            ],
+            [
+              "Solar",
+              "Kajra (Lakhisarai), known for its battery storage"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "NTPC plants of Bihar",
+          "phrase": "Kind Boys Never Keep Bats",
+          "letters": [
+            [
+              "K",
+              "Kahalgaon (Bhagalpur)"
+            ],
+            [
+              "B",
+              "Barh (Patna)"
+            ],
+            [
+              "N",
+              "Nabinagar (Aurangabad)"
+            ],
+            [
+              "K",
+              "Kanti (Muzaffarpur)"
+            ],
+            [
+              "B",
+              "Barauni (Begusarai)"
+            ]
+          ],
+          "note": "Buxar is the odd one out: it belongs to SJVN."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "National Park, Sanctuaries and Ramsar Sites",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bihar has only **one national park** and **one tiger reserve**, and they are the same forest: **Valmiki** in **West Champaran**, on the Nepal border beside Chitwan National Park. Kaimur has been proposed as the second tiger reserve."
+        },
+        {
+          "type": "table",
+          "title": "Wildlife sanctuaries",
+          "headers": [
+            "Sanctuary",
+            "District",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Vikramshila Gangetic Dolphin Sanctuary",
+              "Bhagalpur",
+              "Ganga stretch from Sultanganj to Kahalgaon; set up for the Gangetic dolphin"
+            ],
+            [
+              "Kaimur",
+              "Kaimur and Rohtas",
+              "Largest sanctuary in Bihar"
+            ],
+            [
+              "Bhimbandh",
+              "Munger",
+              "Hot springs"
+            ],
+            [
+              "Gautam Buddha",
+              "Gaya",
+              "Forest shared with Jharkhand"
+            ],
+            [
+              "Rajgir (Pant)",
+              "Nalanda",
+              "Hill forest"
+            ],
+            [
+              "Kanwar Jheel",
+              "Begusarai",
+              "Water birds"
+            ],
+            [
+              "Udaipur",
+              "West Champaran",
+              "Oxbow lake"
+            ],
+            [
+              "Nagi and Nakti",
+              "Jamui",
+              "Bird sanctuaries on reservoirs"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Ramsar sites: 6 (2026)",
+          "headers": [
+            "Site",
+            "District",
+            "Listed"
+          ],
+          "rows": [
+            [
+              "Kanwar (Kabar) Taal",
+              "Begusarai",
+              "2020"
+            ],
+            [
+              "Nagi Bird Sanctuary",
+              "Jamui",
+              "2023"
+            ],
+            [
+              "Nakti Bird Sanctuary",
+              "Jamui",
+              "2023"
+            ],
+            [
+              "Gokul Jalashay",
+              "Buxar",
+              "2025"
+            ],
+            [
+              "Udaipur Jheel",
+              "West Champaran",
+              "2025"
+            ],
+            [
+              "Gogabeel Lake",
+              "Katihar",
+              "2025"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Six Ramsar sites of Bihar",
+          "phrase": "Kind Nani Never Gave Us Guavas",
+          "letters": [
+            [
+              "K",
+              "Kanwar Taal"
+            ],
+            [
+              "N",
+              "Nagi"
+            ],
+            [
+              "N",
+              "Nakti"
+            ],
+            [
+              "G",
+              "Gokul Jalashay"
+            ],
+            [
+              "U",
+              "Udaipur Jheel"
+            ],
+            [
+              "G",
+              "Gogabeel"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "National aquatic animal",
+          "text": "The **Gangetic dolphin** is India's **National Aquatic Animal**. Patna has a National Dolphin Research Centre."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Festivals, Fairs and Crafts",
+      "icon": "🎨",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Folk dances",
+          "rows": [
+            [
+              "Jat-Jatin",
+              "Mithila; tells the love story of Jat and Jatin"
+            ],
+            [
+              "Jhijhiya",
+              "Mithila; women dance with lit, holed pots on their heads during Navratri"
+            ],
+            [
+              "Bidesia",
+              "Bhojpuri dance-drama made famous by Bhikhari Thakur, on the pain of migration"
+            ],
+            [
+              "Paika",
+              "Martial dance with sword and shield"
+            ],
+            [
+              "Domkach",
+              "Danced by women at weddings"
+            ],
+            [
+              "Kajari",
+              "Rainy season"
+            ],
+            [
+              "Jhumar, Karma, Sohar-Khilona",
+              "Harvest, tribal and childbirth occasions"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Folk songs",
+          "rows": [
+            [
+              "Sohar",
+              "Birth of a child"
+            ],
+            [
+              "Samdaun",
+              "Farewell of the bride"
+            ],
+            [
+              "Chaita and Phagua (Hori)",
+              "Spring and Holi"
+            ],
+            [
+              "Kajri",
+              "Rainy season"
+            ],
+            [
+              "Nachari",
+              "Devotion to Shiva (Vidyapati)"
+            ],
+            [
+              "Others",
+              "Birha, Purbi, Lagni, Jatsari"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals",
+          "rows": [
+            [
+              "Chhath Puja",
+              "Worship of the Sun and Chhathi Maiya; offerings to the setting and the rising sun"
+            ],
+            [
+              "Sama-Chakeva",
+              "Mithila festival of brothers and sisters"
+            ],
+            [
+              "Jitiya (Jivitputrika)",
+              "Mothers fast for their children"
+            ],
+            [
+              "Jur Sital",
+              "Maithili New Year"
+            ],
+            [
+              "Bihula-Bishari Puja",
+              "Bhagalpur; linked with Manjusha art"
+            ],
+            [
+              "Prakash Parv",
+              "Birth anniversary of Guru Gobind Singh, Patna Sahib"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Fairs",
+          "headers": [
+            "Fair",
+            "Place",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Sonepur Mela (Harihar Kshetra)",
+              "Saran",
+              "Famous cattle fair at the Ganga-Gandak confluence, on Kartik Purnima"
+            ],
+            [
+              "Pitripaksha Mela",
+              "Gaya",
+              "Pind daan for ancestors"
+            ],
+            [
+              "Shravani Mela",
+              "Sultanganj (Bhagalpur)",
+              "Kanwariyas carry Ganga water to Deoghar"
+            ],
+            [
+              "Malmas Mela",
+              "Rajgir",
+              "Held in the extra lunar month"
+            ],
+            [
+              "Bounsi Mela",
+              "Banka",
+              "Mandar Hill, Makar Sankranti"
+            ],
+            [
+              "Simaria Mela",
+              "Begusarai",
+              "Bathing in the Ganga during Kartik"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI tags and crafts",
+          "rows": [
+            [
+              "Paintings",
+              "Madhubani (Mithila) painting; Manjusha art of Bhagalpur; Pidhiya painting of Bhojpur (reported 2026)"
+            ],
+            [
+              "Textiles",
+              "Bhagalpuri (tussar) silk, Sujini embroidery, Applique (Khatwa), Bawan Buti sarees of Nalanda (reported 2026)"
+            ],
+            [
+              "Crafts",
+              "Sikki grass products, Patharkatti stone craft of Gaya"
+            ],
+            [
+              "Fruits and crops",
+              "Shahi litchi (Muzaffarpur), Jardalu mango (Bhagalpur), Katarni rice, Marcha rice (West Champaran), Mithila makhana, Magahi paan"
+            ],
+            [
+              "Sweet",
+              "Silao khaja (Nalanda)"
+            ],
+            [
+              "Other crafts",
+              "Tikuli art (Patna), lac, terracotta, papier mache, bell metal"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tribes",
+          "rows": [
+            [
+              "Larger tribes",
+              "Santhal, Gond, Tharu, Oraon"
+            ],
+            [
+              "Others",
+              "Kharwar, Munda, Chero, Korwa, Lohra, Ho, Kharia, Birhor, Mal Paharia"
+            ],
+            [
+              "Tharu",
+              "Live in the Terai of West Champaran"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Madhubani painting",
+          "text": "Also called **Mithila painting**. Made mainly by women with natural colours and fine double lines; styles include **Bharni, Kachni, Tantrik, Godna and Kohbar**."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "UNESCO Sites and Temples",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "UNESCO World Heritage Sites",
+          "headers": [
+            "Site",
+            "Year",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Mahabodhi Temple Complex, Bodh Gaya",
+              "2002",
+              "Where the Buddha attained enlightenment; first temple built by Ashoka"
+            ],
+            [
+              "Nalanda Mahavihara, Nalanda",
+              "2016",
+              "Ancient monastery-university; flourished from the 5th century CE"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**Vikramshila Mahavihara** (Bhagalpur), founded by the Pala king **Dharmapala**, is on the UNESCO **tentative list**. Vaishali figures in the tentative entry for the **Silk Road sites in India**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Temples and religious sites",
+          "rows": [
+            [
+              "Mundeshwari Temple, Kaimur",
+              "Among the oldest temples in India where worship still goes on"
+            ],
+            [
+              "Vishnupad Temple, Gaya",
+              "Footprint of Lord Vishnu; rebuilt by Ahilyabai Holkar"
+            ],
+            [
+              "Takht Sri Harmandir Sahib, Patna",
+              "One of the five Takhts; birthplace of Guru Gobind Singh"
+            ],
+            [
+              "Jal Mandir, Pawapuri",
+              "Lord Mahavira attained Nirvana at Pawapuri"
+            ],
+            [
+              "Deo Sun Temple, Aurangabad",
+              "Sun temple famous during Chhath"
+            ],
+            [
+              "Janki Mandir, Sitamarhi",
+              "Birthplace of Sita"
+            ],
+            [
+              "Hariharnath Temple, Sonepur",
+              "Joint worship of Vishnu and Shiva"
+            ],
+            [
+              "Tara Chandi Temple, Sasaram",
+              "Shakti shrine"
+            ],
+            [
+              "Patan Devi and Mahavir Mandir",
+              "Patna"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Monuments",
+          "rows": [
+            [
+              "Tomb of Sher Shah Suri",
+              "Sasaram, Rohtas; stands in an artificial lake"
+            ],
+            [
+              "Golghar",
+              "Patna granary built in 1786 after the famine of 1770"
+            ],
+            [
+              "Kesaria Stupa",
+              "East Champaran; among the tallest stupas in the world"
+            ],
+            [
+              "Ashokan pillar with single lion",
+              "Kolhua, Vaishali"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Harmandir Sahib: two of them",
+          "text": "**Takht Sri Harmandir Sahib** is at **Patna**. **Sri Harmandir Sahib (Golden Temple)** is at **Amritsar**, where the Takht is the Akal Takht."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Soil, Crops and Minerals",
+      "icon": "🌾",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Agriculture is the main livelihood of most of Bihar's people. The state is the country's largest producer of **makhana (fox nut)** and the leading producer of **litchi**. The **National Makhana Board** was launched from Purnia in **2025**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Soils",
+          "rows": [
+            [
+              "Gangetic alluvium",
+              "Covers most of the plain; old alluvium is bhangar, new alluvium is khadar"
+            ],
+            [
+              "Piedmont swamp soil",
+              "North-western West Champaran"
+            ],
+            [
+              "Terai soil",
+              "Along the Nepal border"
+            ],
+            [
+              "Tal and Karail-Kewal",
+              "Heavy soils of low-lying south Bihar"
+            ],
+            [
+              "Red and yellow soil",
+              "Southern plateau edge (Kaimur, Gaya, Jamui, Banka)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Agro-climatic zones",
+          "items": [
+            "Zone I: North-West Alluvial Plain",
+            "Zone II: North-East Alluvial Plain",
+            "Zone III: South Bihar Alluvial Plain"
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Crops",
+          "rows": [
+            [
+              "Cereals",
+              "Rice, wheat, maize, barley, millets"
+            ],
+            [
+              "Pulses",
+              "Gram, lentil, arhar, moong, urad"
+            ],
+            [
+              "Oilseeds",
+              "Mustard, linseed, til, sunflower"
+            ],
+            [
+              "Commercial crops",
+              "Sugarcane, jute, tobacco, potato, makhana"
+            ],
+            [
+              "Horticulture",
+              "Litchi (Muzaffarpur), banana (Hajipur), mango, guava, onion, tomato"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Minerals",
+          "rows": [
+            [
+              "Pyrite",
+              "Amjhore, Rohtas district"
+            ],
+            [
+              "Limestone",
+              "Kaimur plateau (Rohtas)"
+            ],
+            [
+              "Mica",
+              "Nawada and Jamui"
+            ],
+            [
+              "Gold",
+              "Deposits at Sono, Jamui"
+            ],
+            [
+              "Others",
+              "Magnetite, china clay, quartzite, slate, saltpetre, bauxite"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Why so few minerals?",
+          "text": "Most mineral-rich districts went to **Jharkhand** in 2000. What stayed with Bihar is fertile plain, so the state's strength is farming."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutions, Industry and Airports",
+      "icon": "🎓",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Education and research",
+          "rows": [
+            [
+              "IIT Patna",
+              "At Bihta"
+            ],
+            [
+              "IIM Bodh Gaya",
+              "Management institute (2015)"
+            ],
+            [
+              "Nalanda University",
+              "Rajgir; an international university opened in 2014"
+            ],
+            [
+              "NIPER",
+              "Hajipur"
+            ],
+            [
+              "IIIT",
+              "Bhagalpur"
+            ],
+            [
+              "Dr Rajendra Prasad Central Agricultural University",
+              "Pusa, Samastipur"
+            ],
+            [
+              "Bihar Agricultural University",
+              "Sabour, Bhagalpur"
+            ],
+            [
+              "National Research Centre on Litchi",
+              "Muzaffarpur"
+            ],
+            [
+              "Officers Training Academy",
+              "Gaya"
+            ],
+            [
+              "AIIMS, NIT, CNLU, IGIMS and Shri Krishna Science Centre",
+              "Patna"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Industry",
+          "rows": [
+            [
+              "Barauni Refinery (IOCL)",
+              "Begusarai; built with Soviet help"
+            ],
+            [
+              "Madhepura",
+              "Electric locomotive factory (with Alstom)"
+            ],
+            [
+              "Marhaura, Saran",
+              "Diesel locomotive factory"
+            ],
+            [
+              "Bela, Saran",
+              "Rail Wheel Plant"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airports (2026)",
+          "rows": [
+            [
+              "Patna",
+              "Jay Prakash Narayan Airport"
+            ],
+            [
+              "Gaya",
+              "International airport used by Buddhist pilgrims"
+            ],
+            [
+              "Darbhanga",
+              "Serves the Mithila region"
+            ],
+            [
+              "Purnia",
+              "Commercial flights began in September 2025"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "First President",
+          "text": "**Dr Rajendra Prasad**, India's first President, was born at **Ziradei** in **Siwan** district. The agricultural university at Pusa carries his name."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Bihar was formed on 22 March 1912; Bihar Diwas is celebrated on this day.",
+    "Bicameral legislature: Assembly 243, Council 75; Lok Sabha 40, Rajya Sabha 16.",
+    "Highest population density among states: 1,106 per sq km (Census 2011).",
+    "Lowest literacy among states: 61.80% (Census 2011).",
+    "Kosi is the Sorrow of Bihar; the Kosi and Gandak barrages were built under agreements with Nepal.",
+    "Valmiki in West Champaran is the only national park and the only tiger reserve.",
+    "Vikramshila Gangetic Dolphin Sanctuary is in Bhagalpur, between Sultanganj and Kahalgaon.",
+    "Six Ramsar sites (2026): Kanwar, Nagi, Nakti, Gokul, Udaipur and Gogabeel.",
+    "UNESCO sites: Mahabodhi Temple (2002) and Nalanda Mahavihara (2016).",
+    "Sonepur cattle fair is held at the Ganga-Gandak confluence on Kartik Purnima.",
+    "Bhikhari Thakur made the Bidesia folk theatre famous.",
+    "Muzaffarpur: Shahi litchi; Hajipur: banana; Bhagalpur: tussar silk and Jardalu mango.",
+    "Champaran Satyagraha of 1917 was Gandhiji's first satyagraha in India.",
+    "Barauni refinery is in Begusarai; pyrite is found at Amjhore in Rohtas."
+  ],
+  "mindmap": {
+    "center": "Bihar",
+    "branches": [
+      {
+        "label": "At a glance",
+        "children": [
+          "Formed 22 March 1912",
+          "Capital: Patna",
+          "Assembly 243, Council 75",
+          "Lok Sabha 40, Rajya Sabha 16",
+          "Gaur, sparrow, peepal"
+        ]
+      },
+      {
+        "label": "Rivers and lakes",
+        "children": [
+          "Ganga divides the state",
+          "Kosi: Sorrow of Bihar",
+          "Kanwar Taal, Begusarai",
+          "Kakolat Falls, Nawada"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Valmiki NP and tiger reserve",
+          "Vikramshila dolphin sanctuary",
+          "6 Ramsar sites (2026)",
+          "Kaimur: largest sanctuary"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Chhath Puja",
+          "Bidesia and Jat-Jatin",
+          "Sonepur Mela",
+          "Madhubani painting"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Mahabodhi Temple (2002)",
+          "Nalanda Mahavihara (2016)",
+          "Mundeshwari Temple",
+          "Sher Shah tomb, Sasaram"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Makhana and litchi",
+          "Pyrite at Amjhore",
+          "Barauni refinery",
+          "Madhepura locomotives"
+        ]
+      },
+      {
+        "label": "Power",
+        "children": [
+          "Kahalgaon, Barh (NTPC)",
+          "Nabinagar, Aurangabad",
+          "Buxar (SJVN)",
+          "Kosi and Gandak barrages"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Pyrite is found at Amjhore here, and electric locomotives are built at Madhepura.",
+    "The Sun temple at Deo and the very old Mundeshwari temple stand in this state.",
+    "Kanwar Taal and Gogabeel are Ramsar sites of this state.",
+    "Its only tiger reserve, Valmiki, lies on the Nepal border.",
+    "A famous cattle fair is held here at Sonepur, where the Gandak meets the Ganga.",
+    "Gandhiji began his first satyagraha in India here, at Champaran in 1917.",
+    "Madhubani painting and the ruins of Nalanda belong to this state.",
+    "The Buddha attained enlightenment at Bodh Gaya here; its capital is Patna."
+  ]
+}

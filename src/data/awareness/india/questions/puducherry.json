@@ -1,0 +1,288 @@
+[
+  {
+    "id": "puducherry-01",
+    "q": "Which district of Puducherry is located on the west coast of India?",
+    "options": [
+      "Karaikal",
+      "Puducherry",
+      "Mahe",
+      "Yanam"
+    ],
+    "answer": 2,
+    "explain": "Mahe is on the Malabar Coast, surrounded by Keralam. The other three are near the Bay of Bengal.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "puducherry-02",
+    "q": "Yanam, a district of Puducherry, is surrounded by which state?",
+    "options": [
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Odisha",
+      "Keralam"
+    ],
+    "answer": 1,
+    "explain": "Yanam lies in the Godavari delta of Andhra Pradesh and its main language is Telugu.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "puducherry-03",
+    "q": "Puducherry comes under the jurisdiction of which High Court?",
+    "options": [
+      "Madras High Court",
+      "Keralam High Court",
+      "Karnataka High Court",
+      "Andhra Pradesh High Court"
+    ],
+    "answer": 0,
+    "explain": "The Madras High Court covers Tamil Nadu and the whole Union Territory of Puducherry, including Mahe and Yanam.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "puducherry-04",
+    "q": "In which year was Pondicherry officially renamed Puducherry?",
+    "options": [
+      "2011",
+      "2001",
+      "1996",
+      "2006"
+    ],
+    "answer": 3,
+    "explain": "The change of name came into force in October 2006.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "puducherry-05",
+    "q": "How many elected members does the Puducherry Legislative Assembly have?",
+    "options": [
+      "30",
+      "60",
+      "33",
+      "40"
+    ],
+    "answer": 0,
+    "explain": "The Assembly has 33 seats, but 3 members are nominated by the Central Government.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "puducherry-06",
+    "q": "Which is the state animal of Puducherry?",
+    "options": [
+      "Blackbuck",
+      "Barasingha",
+      "Indian palm squirrel",
+      "Nilgiri tahr"
+    ],
+    "answer": 2,
+    "explain": "The three-striped palm squirrel is the symbol of the UT. Nilgiri tahr is the state animal of Tamil Nadu.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "puducherry-07",
+    "q": "The de facto transfer of Puducherry from France to India took place on:",
+    "options": [
+      "16 August 1962",
+      "1 November 1954",
+      "1 July 1963",
+      "15 August 1947"
+    ],
+    "answer": 1,
+    "explain": "Actual control passed on 1 November 1954. The legal (de jure) transfer followed on 16 August 1962.",
+    "section": "history"
+  },
+  {
+    "id": "puducherry-08",
+    "q": "Which Constitution amendment added Puducherry as a Union Territory?",
+    "options": [
+      "12th Amendment",
+      "16th Amendment",
+      "10th Amendment",
+      "14th Amendment"
+    ],
+    "answer": 3,
+    "explain": "The 14th Amendment (1962) also inserted Article 239A. The 10th dealt with Dadra and Nagar Haveli and the 12th with Goa, Daman and Diu.",
+    "section": "history"
+  },
+  {
+    "id": "puducherry-09",
+    "q": "Which Article of the Constitution allows Parliament to create a legislature for Puducherry?",
+    "options": [
+      "Article 244A",
+      "Article 239AA",
+      "Article 371A",
+      "Article 239A"
+    ],
+    "answer": 3,
+    "explain": "Article 239A covers Puducherry. Article 239AA contains the special provisions for Delhi.",
+    "section": "history"
+  },
+  {
+    "id": "puducherry-10",
+    "q": "Arikamedu, the ancient port with evidence of Roman trade, is located near:",
+    "options": [
+      "Puducherry",
+      "Kochi",
+      "Machilipatnam",
+      "Chennai"
+    ],
+    "answer": 0,
+    "explain": "Roman amphorae, lamps and beads were found at Arikamedu. Mortimer Wheeler dug there in 1945.",
+    "section": "history"
+  },
+  {
+    "id": "puducherry-11",
+    "q": "Who founded the French settlement of Pondicherry in 1674?",
+    "options": [
+      "La Bourdonnais",
+      "Francois Martin",
+      "Dupleix",
+      "Count de Lally"
+    ],
+    "answer": 1,
+    "explain": "Francois Martin was its first Governor. Dupleix became Governor in 1742 and Lally lost at Wandiwash in 1760.",
+    "section": "history"
+  },
+  {
+    "id": "puducherry-12",
+    "q": "The Kizhoor referendum of October 1954 in Puducherry decided on:",
+    "options": [
+      "Statehood",
+      "Joining Tamil Nadu",
+      "Merger with India",
+      "Change of official language"
+    ],
+    "answer": 2,
+    "explain": "Elected representatives voted by a large majority for merger with India. The transfer took place on 1 November 1954.",
+    "section": "history"
+  },
+  {
+    "id": "puducherry-13",
+    "q": "Ousteri (Oussudu), a lake and bird sanctuary, is located in which Union Territory?",
+    "options": [
+      "Puducherry",
+      "Delhi",
+      "Lakshadweep",
+      "Chandigarh"
+    ],
+    "answer": 0,
+    "explain": "Ousteri is the largest lake of Puducherry. Part of it lies in Tamil Nadu. Chandigarh has the Sukhna Lake.",
+    "section": "geography-nature"
+  },
+  {
+    "id": "puducherry-14",
+    "q": "Karaikal district of Puducherry lies in the delta of which river?",
+    "options": [
+      "Krishna",
+      "Cauvery",
+      "Godavari",
+      "Pennar"
+    ],
+    "answer": 1,
+    "explain": "Karaikal is fed by distributaries of the Cauvery. Yanam is in the Godavari delta.",
+    "section": "geography-nature"
+  },
+  {
+    "id": "puducherry-15",
+    "q": "Which is the main food crop of Puducherry?",
+    "options": [
+      "Barley",
+      "Wheat",
+      "Maize",
+      "Rice"
+    ],
+    "answer": 3,
+    "explain": "Rice is grown on the alluvial land of the Puducherry and Karaikal regions.",
+    "section": "geography-nature"
+  },
+  {
+    "id": "puducherry-16",
+    "q": "Garadi, a folk dance linked to the Ramayana, belongs to which Union Territory?",
+    "options": [
+      "Daman and Diu",
+      "Andaman and Nicobar Islands",
+      "Puducherry",
+      "Lakshadweep"
+    ],
+    "answer": 2,
+    "explain": "Dancers represent the Vanaras who rejoiced at Rama's victory over Ravana.",
+    "section": "culture"
+  },
+  {
+    "id": "puducherry-17",
+    "q": "Villianur terracotta, a GI-tagged craft, comes from:",
+    "options": [
+      "Keralam",
+      "Tamil Nadu",
+      "West Bengal",
+      "Puducherry"
+    ],
+    "answer": 3,
+    "explain": "Villianur is near Puducherry town. Tirukanur papier mache is the other GI craft of the UT.",
+    "section": "culture"
+  },
+  {
+    "id": "puducherry-18",
+    "q": "The Mangani (mango) festival of Puducherry is celebrated in which district?",
+    "options": [
+      "Karaikal",
+      "Puducherry",
+      "Yanam",
+      "Mahe"
+    ],
+    "answer": 0,
+    "explain": "It honours Karaikal Ammaiyar, a woman saint among the 63 Nayanars.",
+    "section": "culture"
+  },
+  {
+    "id": "puducherry-19",
+    "q": "In the Masi Magam festival of Puducherry, temple deities are carried to:",
+    "options": [
+      "The fort",
+      "The sea",
+      "A forest shrine",
+      "A hilltop"
+    ],
+    "answer": 1,
+    "explain": "Idols from many temples are taken in procession to the beach for a ceremonial bath.",
+    "section": "culture"
+  },
+  {
+    "id": "puducherry-20",
+    "q": "Auroville, the universal township near Puducherry, was founded in 1968 by:",
+    "options": [
+      "Sister Nivedita",
+      "Sri Aurobindo",
+      "Mirra Alfassa (the Mother)",
+      "Annie Besant"
+    ],
+    "answer": 2,
+    "explain": "Sri Aurobindo had died in 1950. The Mother, his collaborator, founded Auroville; the Matrimandir stands at its centre.",
+    "section": "heritage-institutions"
+  },
+  {
+    "id": "puducherry-21",
+    "q": "JIPMER, a medical institute of national importance, is located in:",
+    "options": [
+      "Chandigarh",
+      "Bengaluru",
+      "New Delhi",
+      "Puducherry"
+    ],
+    "answer": 3,
+    "explain": "JIPMER stands for Jawaharlal Institute of Postgraduate Medical Education and Research. Chandigarh has PGIMER.",
+    "section": "heritage-institutions"
+  },
+  {
+    "id": "puducherry-22",
+    "q": "The Thirunallar temple, famous for its Saturn (Sani) shrine, is in which district of Puducherry?",
+    "options": [
+      "Yanam",
+      "Mahe",
+      "Karaikal",
+      "Puducherry"
+    ],
+    "answer": 2,
+    "explain": "The Dharbaranyeswarar temple at Thirunallar is one of the nine Navagraha temples of the Cauvery delta.",
+    "section": "heritage-institutions"
+  }
+]

@@ -1,0 +1,737 @@
+{
+  "id": "goa",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "At a Glance",
+      "icon": "📌",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "State profile",
+          "rows": [
+            [
+              "Joined the Union",
+              "19 December 1961 (Goa Liberation Day)"
+            ],
+            [
+              "Statehood",
+              "30 May 1987, as the 25th state, when Goa, Daman and Diu was split"
+            ],
+            [
+              "Capital",
+              "Panaji, on the Mandovi"
+            ],
+            [
+              "Largest city",
+              "Vasco da Gama"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Ashok Gajapathi Raju"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Pramod Sawant"
+            ],
+            [
+              "Area",
+              "3,702 sq km, the smallest state of India by area"
+            ],
+            [
+              "Population and literacy (Census 2011)",
+              "About 14.6 lakh; literacy 88.70%"
+            ],
+            [
+              "Districts",
+              "3: North Goa, South Goa and Kushavati (notified on 31 December 2025; headquarters Quepem)"
+            ],
+            [
+              "Legislature",
+              "Unicameral: 40-member Assembly, at Porvorim"
+            ],
+            [
+              "Parliament",
+              "2 Lok Sabha and 1 Rajya Sabha seats"
+            ],
+            [
+              "High Court",
+              "Bombay High Court, with a bench in Goa (Porvorim)"
+            ],
+            [
+              "Official language",
+              "Konkani in Devanagari script; Marathi may also be used for official purposes"
+            ],
+            [
+              "Neighbours",
+              "Maharashtra (north), Karnataka (east and south), Arabian Sea (west)"
+            ],
+            [
+              "Coastline",
+              "About 105 km by the older figure; 193.95 km after the recent re-measurement"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Gaur (Indian bison)"
+            ],
+            [
+              "Bird",
+              "Flame-throated bulbul (ruby-throated yellow bulbul)"
+            ],
+            [
+              "Tree",
+              "Matti (Terminalia crenulata)"
+            ],
+            [
+              "Flower",
+              "Red jasmine, the local name for Plumeria rubra (frangipani)"
+            ],
+            [
+              "Fruit",
+              "Cashew"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Smallest by area, not by population",
+          "text": "Goa is the smallest state by **area**. The state with the smallest **population** is **Sikkim** (Census 2011)."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Two firsts",
+          "text": "Goa follows a common civil law that goes back to the **Portuguese Civil Code of 1867**. In 2022 it became the first state certified **Har Ghar Jal**, with tap water in every rural home."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History: Portuguese Rule to Statehood",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Timeline",
+          "items": [
+            [
+              "10th-14th century",
+              "Kadambas rule; the Tambdi Surla Mahadev Temple belongs to this period"
+            ],
+            [
+              "1510",
+              "Afonso de Albuquerque captures Goa from the Adil Shahi Sultan of Bijapur"
+            ],
+            [
+              "1542",
+              "St Francis Xavier arrives"
+            ],
+            [
+              "1843",
+              "Panaji (Nova Goa) becomes the capital in place of Old Goa"
+            ],
+            [
+              "18 June 1946",
+              "Ram Manohar Lohia launches the civil disobedience movement; now Goa Revolution Day"
+            ],
+            [
+              "18-19 December 1961",
+              "Operation Vijay ends about 450 years of Portuguese rule"
+            ],
+            [
+              "1962",
+              "The 12th Amendment makes Goa, Daman and Diu a Union Territory"
+            ],
+            [
+              "1967",
+              "In the Opinion Poll people reject merger with Maharashtra"
+            ],
+            [
+              "30 May 1987",
+              "Goa becomes the 25th state; Daman and Diu stays a Union Territory"
+            ],
+            [
+              "1992",
+              "Konkani enters the Eighth Schedule through the 71st Amendment"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Liberation and statehood",
+          "phrase": "61 Free, 62 UT, 87 State",
+          "letters": [
+            [
+              "61",
+              "Freed by Operation Vijay, 19 December 1961"
+            ],
+            [
+              "62",
+              "Union Territory under the 12th Amendment"
+            ],
+            [
+              "87",
+              "State on 30 May 1987 (56th Amendment)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two different days",
+          "text": "**Goa Liberation Day** is **19 December** (1961). **Goa Statehood Day** is **30 May** (1987)."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Rivers, Waterfalls, Lakes and Beaches",
+      "icon": "🏖️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Goa lies on the **Konkan coast**. The **Western Ghats** form its eastern edge, where **Sonsogor (about 1,166 m)** is the highest peak. The soils are mostly **laterite**, with alluvial and sandy soils near the rivers and coast."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Rivers",
+          "rows": [
+            [
+              "Mandovi (Mahadayi)",
+              "Rises at Bhimgad in Karnataka; Panaji is on its bank; called the lifeline of Goa"
+            ],
+            [
+              "Zuari",
+              "Longest river flowing within the state; meets the sea near Mormugao"
+            ],
+            [
+              "Cumbarjua Canal",
+              "Links the Mandovi and the Zuari"
+            ],
+            [
+              "Terekhol (Tiracol)",
+              "Northern border with Maharashtra"
+            ],
+            [
+              "Others",
+              "Chapora, Sal, Talpona, Galgibag, Baga, Sinquerim, Mapusa"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Waterfalls, dams and lakes",
+          "rows": [
+            [
+              "Dudhsagar Falls",
+              "On the Mandovi, near the Karnataka border; the name means sea of milk; about 310 m"
+            ],
+            [
+              "Harvalem (Arvalem) Falls",
+              "Near Sanquelim"
+            ],
+            [
+              "Salaulim Dam",
+              "South of the state, known for its round duckbill spillway"
+            ],
+            [
+              "Anjunem Dam",
+              "Sattari, North Goa"
+            ],
+            [
+              "Mayem Lake",
+              "Bicholim"
+            ],
+            [
+              "Carambolim Lake",
+              "Bird lake near Old Goa"
+            ],
+            [
+              "Netravali Bubble Lake",
+              "Called Budbudyanchi Tali; bubbles rise in a temple tank"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Beaches",
+          "rows": [
+            [
+              "North",
+              "Calangute, Baga, Anjuna, Vagator, Candolim"
+            ],
+            [
+              "Near Panaji",
+              "Miramar"
+            ],
+            [
+              "South",
+              "Colva, Palolem"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "The two big rivers",
+          "text": "**Mandovi** and **Zuari** form the main estuary of Goa. **Panaji** is on the Mandovi; **Mormugao Port** is at the mouth of the Zuari."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Wildlife and Wetlands",
+      "icon": "🦬",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Protected areas",
+          "headers": [
+            "Place",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Bhagwan Mahavir Sanctuary and Mollem National Park",
+              "Largest protected area; Dudhsagar Falls; Mollem is the only national park of Goa"
+            ],
+            [
+              "Bondla Wildlife Sanctuary",
+              "The smallest; has a mini zoo"
+            ],
+            [
+              "Cotigao Wildlife Sanctuary",
+              "In Canacona, in the south"
+            ],
+            [
+              "Netravali Wildlife Sanctuary",
+              "Links Cotigao with Mollem"
+            ],
+            [
+              "Mhadei Wildlife Sanctuary",
+              "Sattari, in the north-east; tiger movement"
+            ],
+            [
+              "Dr Salim Ali Bird Sanctuary",
+              "Mangroves on Chorao island in the Mandovi"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Wetland",
+          "rows": [
+            [
+              "Nanda Lake",
+              "First and only Ramsar site of Goa (designated 2022); at Curchorem, beside the Zuari basin"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Bird man link",
+          "text": "A question on the **Salim Ali Bird Sanctuary** points to **Chorao island, Goa**. SACON, the Salim Ali ornithology centre, is at **Coimbatore**, Tamil Nadu."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Festivals, GI Tags and Tribes",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Folk dances",
+          "headers": [
+            "Dance",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Fugdi",
+              "Women dance in circles, often at Ganesh Chaturthi"
+            ],
+            [
+              "Dhalo",
+              "Women's ritual dance on moonlit winter nights"
+            ],
+            [
+              "Dekhni",
+              "Song-dance mixing Indian and Western tunes"
+            ],
+            [
+              "Goff",
+              "Coloured cords are braided and unbraided; spring dance at Shigmo"
+            ],
+            [
+              "Ghode Modni",
+              "Warriors with dummy wooden horses"
+            ],
+            [
+              "Kunbi dance",
+              "Dance of the Kunbi farming community"
+            ],
+            [
+              "Mussal Khel",
+              "Pestle dance, linked with Chandor"
+            ],
+            [
+              "Morulo, Veerabhadra, Romtamel, Lamp dance",
+              "Shown during Shigmo and temple festivals"
+            ],
+            [
+              "Zagor, Kalo",
+              "Folk theatre"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals",
+          "rows": [
+            [
+              "Goa Carnival",
+              "Held before Lent in February or March; led by King Momo"
+            ],
+            [
+              "Shigmo (Shigmotsav)",
+              "Spring festival of Goa, around Holi"
+            ],
+            [
+              "Sao Joao",
+              "June monsoon feast; people jump into wells"
+            ],
+            [
+              "Feast of St Francis Xavier",
+              "3 December, at Old Goa"
+            ],
+            [
+              "Feast of the Three Kings",
+              "6 January"
+            ],
+            [
+              "Others",
+              "Ganesh Chaturthi, Diwali, Christmas"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI products",
+          "rows": [
+            [
+              "Drink and sweets",
+              "Goan cashew feni, Khaje (Khajem), Bebinca"
+            ],
+            [
+              "Cashew",
+              "Goa cashew kernel"
+            ],
+            [
+              "Fruit and vegetables",
+              "Mankurad mango, Myndoli banana, Agsechi Vayingim (Agassaim brinjal), Sat Shiro Bheno (ridged okra), Harmal chilli"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "People, dress and crafts",
+          "rows": [
+            [
+              "Tribes",
+              "Gauda, Kunbi, Velip; also Dhangar and Siddi communities"
+            ],
+            [
+              "Women",
+              "Kunbi saree, nine-yard nav-vari saree, Pano Bhaju (worn for the Mando dance)"
+            ],
+            [
+              "Men",
+              "Pudvem / Kashti, Valkal"
+            ],
+            [
+              "Crafts",
+              "Coconut shell carving, seashell craft, crochet and lace, lacquerware, bamboo, papier-mache"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Feni came first",
+          "text": "**Goan cashew feni** (2009) was the first Goan product, and the first Indian country liquor, to win a **GI tag**."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "Churches, Temples and Forts",
+      "icon": "⛪",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Goa has **one** UNESCO World Heritage Site: **Churches and Convents of Goa (1986)**. It is a group of monuments at **Old Goa (Velha Goa)**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Parts of the UNESCO site",
+          "rows": [
+            [
+              "Basilica of Bom Jesus",
+              "Holds the relics of St Francis Xavier"
+            ],
+            [
+              "Se Cathedral",
+              "Dedicated to St Catherine; one of the largest churches in Asia"
+            ],
+            [
+              "Church and Convent of St Francis of Assisi",
+              "Next to the Se Cathedral"
+            ],
+            [
+              "Church of St Cajetan",
+              "Modelled on St Peter's Basilica, Rome"
+            ],
+            [
+              "Church of Our Lady of the Rosary",
+              "Among the oldest surviving churches there"
+            ],
+            [
+              "Chapel of St Catherine",
+              "Marks the 1510 conquest"
+            ],
+            [
+              "Church of St Augustine",
+              "In ruins; only the tower stands"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Temples and forts",
+          "rows": [
+            [
+              "Shri Mangueshi Temple",
+              "Near Ponda; largest temple of Goa"
+            ],
+            [
+              "Shantadurga Temple",
+              "Kavlem"
+            ],
+            [
+              "Mahalasa Narayani Temple",
+              "Mardol"
+            ],
+            [
+              "Mahadev Temple, Tambdi Surla",
+              "Oldest surviving temple; Kadamba style"
+            ],
+            [
+              "Chandreshwar Bhoothnath Temple",
+              "On a hill near Quepem"
+            ],
+            [
+              "Forts",
+              "Aguada, Chapora, Reis Magos, Terekhol, Cabo de Rama"
+            ],
+            [
+              "Church of the Immaculate Conception",
+              "Landmark of Panaji"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Tentative is not World Heritage",
+          "text": "The **Konkan Geoglyphs** (rock carvings of Ratnagiri and Sindhudurg in Maharashtra, with a site in Goa) are only on the **Tentative List**. They are not yet a World Heritage Site."
+        }
+      ]
+    },
+    {
+      "id": "economy-institutions",
+      "title": "Economy, Transport and Institutions",
+      "icon": "🚢",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Economy",
+          "rows": [
+            [
+              "Main activity",
+              "Tourism, mining, fishing, pharmaceuticals"
+            ],
+            [
+              "Minerals",
+              "Iron ore (most important), manganese, bauxite, limestone"
+            ],
+            [
+              "Food crop",
+              "Rice"
+            ],
+            [
+              "Plantation crops",
+              "Cashew, coconut, kokum"
+            ],
+            [
+              "Other crops",
+              "Sugarcane, groundnut, cowpea, mango, pineapple"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Transport",
+          "rows": [
+            [
+              "Major port",
+              "Mormugao Port, a leading iron ore export port"
+            ],
+            [
+              "Dabolim Airport",
+              "Near Vasco da Gama; shares the naval air base INS Hansa"
+            ],
+            [
+              "Manohar International Airport",
+              "At Mopa, opened December 2022; named after Manohar Parrikar"
+            ],
+            [
+              "Konkan Railway",
+              "Runs through the whole state"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Institutions",
+          "rows": [
+            [
+              "National Centre for Polar and Ocean Research (NCPOR)",
+              "Vasco da Gama; runs India's Antarctic and Arctic missions"
+            ],
+            [
+              "CSIR-National Institute of Oceanography (NIO)",
+              "Dona Paula"
+            ],
+            [
+              "Goa Shipyard Limited",
+              "Defence PSU at Vasco da Gama"
+            ],
+            [
+              "International Film Festival of India (IFFI)",
+              "Held in Goa every year since 2004"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Airport names",
+          "text": "**Mopa** = Manohar International Airport (new, north). **Dabolim** = the older airport in the centre-south."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Goa was freed on 19 December 1961 through Operation Vijay.",
+    "It became the 25th state on 30 May 1987.",
+    "Smallest state by area (3,702 sq km); capital Panaji on the Mandovi.",
+    "Three districts since 31 December 2025: North Goa, South Goa and Kushavati (HQ Quepem).",
+    "Assembly 40, Lok Sabha 2, Rajya Sabha 1; under the Bombay High Court.",
+    "Konkani is the official language; it joined the Eighth Schedule in 1992.",
+    "Symbols: gaur, flame-throated bulbul, matti tree, cashew fruit.",
+    "Dudhsagar Falls is on the Mandovi.",
+    "Mollem is the only national park; Salim Ali Bird Sanctuary is on Chorao island.",
+    "Nanda Lake (2022) is the only Ramsar site.",
+    "UNESCO: Churches and Convents of Goa (1986); Bom Jesus holds St Francis Xavier's relics.",
+    "Fugdi, Dhalo, Dekhni, Goff and Ghode Modni are folk dances of Goa.",
+    "Cashew feni (2009) was the first GI product of Goa; Bebinca and Khaje are also tagged.",
+    "Mormugao is the major port; airports are Dabolim and Mopa (Manohar International).",
+    "NCPOR and NIO are the two big ocean research centres."
+  ],
+  "mindmap": {
+    "center": "Goa",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Capital: Panaji",
+          "Smallest state by area",
+          "3 districts",
+          "Statehood 30 May 1987"
+        ]
+      },
+      {
+        "label": "History",
+        "children": [
+          "Portuguese from 1510",
+          "Operation Vijay 1961",
+          "UT in 1962",
+          "25th state in 1987"
+        ]
+      },
+      {
+        "label": "Nature",
+        "children": [
+          "Mandovi and Zuari",
+          "Dudhsagar Falls",
+          "Mollem National Park",
+          "Nanda Lake Ramsar"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Fugdi, Dhalo, Goff",
+          "Carnival and Shigmo",
+          "Feni, Bebinca GI",
+          "Kunbi saree"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Old Goa churches 1986",
+          "Bom Jesus Basilica",
+          "Se Cathedral",
+          "Tambdi Surla temple"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Tourism",
+          "Iron ore",
+          "Mormugao Port",
+          "Goa Shipyard"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "NCPOR, Vasco",
+          "NIO, Dona Paula",
+          "IFFI host since 2004"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Nanda Lake, designated in 2022, is the only Ramsar site of this state.",
+    "Its folk dance Goff ends with coloured cords woven into a neat braid.",
+    "The layered sweet Bebinca, native to this state, carries a GI tag.",
+    "India's polar research centre, NCPOR, is located in this state.",
+    "The relics of St Francis Xavier lie in the Basilica of Bom Jesus here.",
+    "Operation Vijay of December 1961 ended Portuguese rule over this state.",
+    "It is the smallest state of India by area and is famous for its beaches.",
+    "Its capital is Panaji, on the bank of the Mandovi river."
+  ]
+}

@@ -1,0 +1,314 @@
+[
+  {
+    "id": "andaman-nicobar-01",
+    "q": "What is the new name given in 2024 to Port Blair, the capital of the Andaman and Nicobar Islands?",
+    "options": [
+      "Shaheed Dweep",
+      "Swaraj Dweep",
+      "Netaji Nagar",
+      "Sri Vijaya Puram"
+    ],
+    "answer": 3,
+    "explain": "Port Blair was renamed Sri Vijaya Puram in September 2024. Shaheed Dweep and Swaraj Dweep are the new names (2018) of Neil and Havelock islands.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "andaman-nicobar-02",
+    "q": "The Andaman and Nicobar Islands fall under the jurisdiction of which High Court?",
+    "options": [
+      "Calcutta High Court",
+      "Orissa High Court",
+      "Kerala High Court",
+      "Madras High Court"
+    ],
+    "answer": 0,
+    "explain": "The Calcutta High Court covers West Bengal and these islands, and sits here through a circuit bench. The Kerala High Court covers Lakshadweep.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "andaman-nicobar-03",
+    "q": "Which is the state animal of the Andaman and Nicobar Islands?",
+    "options": [
+      "Gangetic dolphin",
+      "Olive ridley turtle",
+      "Dugong",
+      "Saltwater crocodile"
+    ],
+    "answer": 2,
+    "explain": "The dugong, or sea cow, is a plant-eating sea mammal and the state animal. The state bird is the Andaman wood pigeon.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "andaman-nicobar-04",
+    "q": "How many members do the Andaman and Nicobar Islands send to the Lok Sabha and the Rajya Sabha respectively?",
+    "options": [
+      "2 and 0",
+      "1 and 0",
+      "2 and 1",
+      "1 and 1"
+    ],
+    "answer": 1,
+    "explain": "The whole archipelago is one Lok Sabha constituency. It has no assembly and no Rajya Sabha seat.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "andaman-nicobar-05",
+    "q": "Which Viceroy of India was assassinated at Port Blair in the Andaman Islands in 1872?",
+    "options": [
+      "Lord Mayo",
+      "Lord Ripon",
+      "Lord Lytton",
+      "Lord Northbrook"
+    ],
+    "answer": 0,
+    "explain": "Lord Mayo was killed by the convict Sher Ali Afridi while visiting the penal settlement. He is the only Viceroy to be killed in office.",
+    "section": "history"
+  },
+  {
+    "id": "andaman-nicobar-06",
+    "q": "Havelock Island in the Andamans was renamed in 2018 as:",
+    "options": [
+      "Shaheed Dweep",
+      "Indira Dweep",
+      "Swaraj Dweep",
+      "Netaji Subhas Chandra Bose Dweep"
+    ],
+    "answer": 2,
+    "explain": "Havelock became Swaraj Dweep, Neil became Shaheed Dweep and Ross became Netaji Subhas Chandra Bose Dweep.",
+    "section": "history"
+  },
+  {
+    "id": "andaman-nicobar-07",
+    "q": "In 2023, 21 large unnamed islands of Andaman and Nicobar were named after the winners of which award?",
+    "options": [
+      "Maha Vir Chakra",
+      "Param Vir Chakra",
+      "Bharat Ratna",
+      "Ashoka Chakra"
+    ],
+    "answer": 1,
+    "explain": "The naming took place on 23 January 2023, Netaji's birth anniversary (Parakram Diwas). The Param Vir Chakra is India's highest wartime gallantry award.",
+    "section": "history"
+  },
+  {
+    "id": "andaman-nicobar-08",
+    "q": "Which channel separates the Andaman group of islands from the Nicobar group?",
+    "options": [
+      "Nine Degree Channel",
+      "Duncan Passage",
+      "Six Degree Channel",
+      "Ten Degree Channel"
+    ],
+    "answer": 3,
+    "explain": "The Ten Degree Channel lies between Little Andaman and Car Nicobar. The Nine Degree Channel is in Lakshadweep.",
+    "section": "geography"
+  },
+  {
+    "id": "andaman-nicobar-09",
+    "q": "Duncan Passage lies between which two islands?",
+    "options": [
+      "Little Andaman and Car Nicobar",
+      "North Andaman and Middle Andaman",
+      "South Andaman and Little Andaman",
+      "Great Nicobar and Sumatra"
+    ],
+    "answer": 2,
+    "explain": "Duncan Passage cuts off Little Andaman from the Great Andaman chain. Little Andaman and Car Nicobar are separated by the Ten Degree Channel.",
+    "section": "geography"
+  },
+  {
+    "id": "andaman-nicobar-10",
+    "q": "Which is the highest peak of the Andaman and Nicobar Islands?",
+    "options": [
+      "Mount Thullier",
+      "Saddle Peak",
+      "Mount Manipur",
+      "Mount Diavolo"
+    ],
+    "answer": 1,
+    "explain": "Saddle Peak (732 m) stands in North Andaman. Mount Thullier (642 m) is the highest in the Nicobar group only.",
+    "section": "geography"
+  },
+  {
+    "id": "andaman-nicobar-11",
+    "q": "India's only active volcano is located on:",
+    "options": [
+      "Barren Island",
+      "Narcondam Island",
+      "Viper Island",
+      "Baratang Island"
+    ],
+    "answer": 0,
+    "explain": "Barren Island in the Andaman Sea is the only active volcano in India. Narcondam is dormant, and Baratang has mud volcanoes.",
+    "section": "geography"
+  },
+  {
+    "id": "andaman-nicobar-12",
+    "q": "Indira Point, the southernmost point of India, is located on which island?",
+    "options": [
+      "Little Andaman",
+      "Little Nicobar",
+      "Car Nicobar",
+      "Great Nicobar"
+    ],
+    "answer": 3,
+    "explain": "Indira Point, once called Pygmalion Point, is at the tip of Great Nicobar. It sank by several metres in the 2004 tsunami.",
+    "section": "geography"
+  },
+  {
+    "id": "andaman-nicobar-13",
+    "q": "Which State or Union Territory has the largest number of wildlife sanctuaries in India?",
+    "options": [
+      "Andaman and Nicobar Islands",
+      "Maharashtra",
+      "Madhya Pradesh",
+      "Himachal Pradesh"
+    ],
+    "answer": 0,
+    "explain": "The islands have about 96 sanctuaries, many of them single small islands. Madhya Pradesh leads in the number of national parks and tiger reserves.",
+    "section": "wildlife"
+  },
+  {
+    "id": "andaman-nicobar-14",
+    "q": "Which biosphere reserve in the Andaman and Nicobar Islands joined UNESCO's Man and the Biosphere network in 2013?",
+    "options": [
+      "Ritchie's Archipelago",
+      "Great Nicobar",
+      "Saddle Peak",
+      "Little Andaman"
+    ],
+    "answer": 1,
+    "explain": "The Great Nicobar Biosphere Reserve was added in 2013. It includes Campbell Bay and Galathea national parks.",
+    "section": "wildlife"
+  },
+  {
+    "id": "andaman-nicobar-15",
+    "q": "Mahatma Gandhi Marine National Park, known for its corals, is located in:",
+    "options": [
+      "Tamil Nadu",
+      "Lakshadweep",
+      "Andaman and Nicobar Islands",
+      "Gujarat"
+    ],
+    "answer": 2,
+    "explain": "This park is at Wandoor in South Andaman. Gujarat has the Gulf of Kachchh marine park, and Tamil Nadu has the Gulf of Mannar.",
+    "section": "wildlife"
+  },
+  {
+    "id": "andaman-nicobar-16",
+    "q": "Which tribe of the Andaman and Nicobar Islands is NOT a Particularly Vulnerable Tribal Group (PVTG)?",
+    "options": [
+      "Jarawa",
+      "Onge",
+      "Shompen",
+      "Nicobarese"
+    ],
+    "answer": 3,
+    "explain": "Five of the six tribes are PVTGs. The Nicobarese, the largest tribe, are not in the list.",
+    "section": "tribes-culture"
+  },
+  {
+    "id": "andaman-nicobar-17",
+    "q": "The Shompen tribe lives mainly in the forests of:",
+    "options": [
+      "Great Nicobar",
+      "North Sentinel Island",
+      "Little Andaman",
+      "Strait Island"
+    ],
+    "answer": 0,
+    "explain": "The Shompen are a Mongoloid, semi-nomadic PVTG of Great Nicobar. The Onge live on Little Andaman and the Great Andamanese on Strait Island.",
+    "section": "tribes-culture"
+  },
+  {
+    "id": "andaman-nicobar-18",
+    "q": "'Hodi', a GI-tagged craft of the Andaman and Nicobar Islands, is a kind of:",
+    "options": [
+      "Rice variety",
+      "Virgin coconut oil",
+      "Screw-pine mat",
+      "Outrigger canoe"
+    ],
+    "answer": 3,
+    "explain": "The Hodi is the traditional outrigger canoe of the Nicobarese. The mat is Chatrai-Hileuoi and the coconut oil is Tavi-i-Ngaich.",
+    "section": "tribes-culture"
+  },
+  {
+    "id": "andaman-nicobar-19",
+    "q": "The Ossuary Feast, also known as the Pig Festival, is celebrated by which tribe?",
+    "options": [
+      "Onge",
+      "Nicobarese",
+      "Great Andamanese",
+      "Jarawa"
+    ],
+    "answer": 1,
+    "explain": "The Nicobarese hold this feast in honour of their dead. It includes community dancing and feasting.",
+    "section": "tribes-culture"
+  },
+  {
+    "id": "andaman-nicobar-20",
+    "q": "India's first tri-service theatre command, set up in 2001, is headquartered in:",
+    "options": [
+      "Kochi",
+      "Lakshadweep",
+      "Andaman and Nicobar Islands",
+      "Visakhapatnam"
+    ],
+    "answer": 2,
+    "explain": "The Andaman and Nicobar Command brings the Army, Navy, Air Force and Coast Guard units under one commander at Sri Vijaya Puram.",
+    "section": "heritage-defence"
+  },
+  {
+    "id": "andaman-nicobar-21",
+    "q": "INS Baaz, India's southernmost naval air station, is located at:",
+    "options": [
+      "Campbell Bay",
+      "Kavaratti",
+      "Diglipur",
+      "Car Nicobar"
+    ],
+    "answer": 0,
+    "explain": "INS Baaz at Campbell Bay on Great Nicobar looks over the Six Degree Channel near the Strait of Malacca. Kavaratti, in Lakshadweep, has INS Dweeprakshak.",
+    "section": "heritage-defence"
+  },
+  {
+    "id": "andaman-nicobar-22",
+    "q": "Chatham, near Port Blair in the Andamans, is historically known for its:",
+    "options": [
+      "Salt works",
+      "Lighthouse",
+      "Saw mill",
+      "Cotton mill"
+    ],
+    "answer": 2,
+    "explain": "The Chatham Saw Mill was set up in 1883 and is among the oldest and largest in Asia. It is joined to the capital by a bridge.",
+    "section": "heritage-defence"
+  },
+  {
+    "id": "andaman-nicobar-23",
+    "q": "The Kalpong Hydroelectric Project is located in:",
+    "options": [
+      "Mizoram",
+      "Andaman and Nicobar Islands",
+      "Arunachal Pradesh",
+      "Sikkim"
+    ],
+    "answer": 1,
+    "explain": "The 5.25 MW Kalpong project in North Andaman is the only hydroelectric plant of the islands. The river rises on Saddle Peak.",
+    "section": "economy-power"
+  },
+  {
+    "id": "andaman-nicobar-24",
+    "q": "The planned international container transshipment port on Great Nicobar Island is to be built at:",
+    "options": [
+      "Campbell Bay",
+      "Phoenix Bay",
+      "Cuthbert Bay",
+      "Galathea Bay"
+    ],
+    "answer": 3,
+    "explain": "Galathea Bay lies close to the main East-West shipping route. The wider project also has an airport, a township and a power plant.",
+    "section": "economy-power"
+  }
+]

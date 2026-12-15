@@ -1,11 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useBook } from '../../lib/awareness/bookContext'
 import { shuffle } from '../../lib/awareness/data'
+import { getLearnt, toggleLearnt } from '../../lib/awareness/learnt'
 import type { CaBankQuestion } from '../../lib/awareness/types'
 import { formatTime } from '../../lib/format'
 import { getFavorites, toggleFavorite } from '../../lib/favorites'
 import { addSession } from '../../lib/storage'
 import Stat from '../Stat'
+import LearntButton from './LearntButton'
 import StarButton from './StarButton'
 
 const LETTERS = ['A', 'B', 'C', 'D']
@@ -43,6 +45,7 @@ export default function CaQuizRunner({ questions, onExit, onRestart }: Props) {
   const [results, setResults] = useState<Result[]>([])
   const [finished, setFinished] = useState(false)
   const [favorites, setFavorites] = useState(() => getFavorites(book.bankKey))
+  const [learnt, setLearnt] = useState(() => getLearnt(book))
   const [startTime] = useState(() => Date.now())
   const [elapsedMs, setElapsedMs] = useState(0)
   const savedRef = useRef(false)
@@ -102,6 +105,7 @@ export default function CaQuizRunner({ questions, onExit, onRestart }: Props) {
     return () => window.removeEventListener('keydown', onKey)
   })
 
+  const markLearnt = (id: string) => setLearnt(toggleLearnt(book, id))
   const star = (id: string) => setFavorites(toggleFavorite(book.bankKey, id, favorites))
 
   if (finished) {
@@ -136,7 +140,10 @@ export default function CaQuizRunner({ questions, onExit, onRestart }: Props) {
                       Q{i + 1} · {r.q.chapterTitle}
                       {r.q.exam ? ` · ${r.q.exam}` : ''}
                     </div>
-                    <StarButton on={favorites.has(r.q.id)} onToggle={() => star(r.q.id)} />
+                    <div className="flex shrink-0 items-center gap-1.5">
+                      <LearntButton on={!!learnt[r.q.id]} onToggle={() => markLearnt(r.q.id)} />
+                      <StarButton on={favorites.has(r.q.id)} onToggle={() => star(r.q.id)} />
+                    </div>
                   </div>
                   <p className="mt-1 font-semibold text-slate-900 dark:text-slate-100">{r.q.q}</p>
                   <p className="mt-2 text-sm">
@@ -221,6 +228,9 @@ export default function CaQuizRunner({ questions, onExit, onRestart }: Props) {
               {picked === round.answer ? '✓ Correct!' : `✕ Not quite — the answer is ${LETTERS[round.answer]}.`}
             </div>
             <p className="mt-1">{round.q.explain}</p>
+            <div className="mt-3">
+              <LearntButton on={!!learnt[round.q.id]} onToggle={() => markLearnt(round.q.id)} />
+            </div>
           </div>
         )}
       </div>

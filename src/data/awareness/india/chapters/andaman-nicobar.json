@@ -1,0 +1,930 @@
+{
+  "id": "andaman-nicobar",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Andaman & Nicobar at a Glance",
+      "icon": "🏝️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Status",
+              "Union Territory since 1 November 1956; run by a Lieutenant Governor, with no legislative assembly"
+            ],
+            [
+              "Capital",
+              "Sri Vijaya Puram (called Port Blair until September 2024)"
+            ],
+            [
+              "Lieutenant Governor (Dec 2026)",
+              "Dinesh Sharma"
+            ],
+            [
+              "Chief Minister",
+              "None (no legislature)"
+            ],
+            [
+              "Area",
+              "8,249 sq km, the largest Union Territory after Ladakh and Jammu & Kashmir"
+            ],
+            [
+              "Islands",
+              "About 836 islands, islets and rocks; only a few dozen are inhabited"
+            ],
+            [
+              "Districts (2026)",
+              "3: North and Middle Andaman, South Andaman, Nicobar"
+            ],
+            [
+              "Parliament",
+              "Lok Sabha 1, Rajya Sabha 0"
+            ],
+            [
+              "High Court",
+              "Calcutta High Court, through a circuit bench at Sri Vijaya Puram"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 3.8 lakh"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "86.63%"
+            ],
+            [
+              "Languages",
+              "Hindi and English (official); Bengali is the most spoken mother tongue; also Tamil, Telugu, Malayalam and Nicobarese"
+            ],
+            [
+              "Nickname",
+              "The Emerald Islands"
+            ],
+            [
+              "Nearest foreign neighbours",
+              "Myanmar (Coco Islands) to the north; Indonesia (Sumatra) to the south"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Symbols",
+          "rows": [
+            [
+              "Animal",
+              "Dugong (sea cow)"
+            ],
+            [
+              "Bird",
+              "Andaman wood pigeon"
+            ],
+            [
+              "Tree",
+              "Andaman padauk"
+            ],
+            [
+              "Flower",
+              "Pyinma"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two capitals to keep apart",
+          "text": "The capital was renamed **Sri Vijaya Puram** in September 2024. Older books and the airport bench references still say **Port Blair**. Both names mean the same city, so do not mark them as two different places."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Court link",
+          "text": "The islands have no High Court of their own. They come under the **Calcutta High Court**, like West Bengal. Lakshadweep, the other island UT, comes under the **Kerala High Court**."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History and the Freedom Struggle",
+      "icon": "⛓️",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Key dates",
+          "items": [
+            [
+              "1789",
+              "The British set up a settlement; Port Blair is named after Lt Archibald Blair"
+            ],
+            [
+              "1858",
+              "A penal settlement is opened after the Revolt of 1857"
+            ],
+            [
+              "1872",
+              "Viceroy Lord Mayo is assassinated here by Sher Ali Afridi, the only Viceroy to be killed in office"
+            ],
+            [
+              "1896-1906",
+              "Cellular Jail (\"Kala Pani\") is built; V. D. Savarkar was among its prisoners"
+            ],
+            [
+              "1942-45",
+              "Japanese occupation in the Second World War"
+            ],
+            [
+              "30 December 1943",
+              "Netaji Subhas Chandra Bose hoists the tricolour at Port Blair; he names the islands Shaheed and Swaraj"
+            ],
+            [
+              "1 November 1956",
+              "The islands become a Union Territory"
+            ],
+            [
+              "26 December 2004",
+              "A tsunami strikes; Indira Point sinks by several metres"
+            ],
+            [
+              "2018",
+              "Three islands are renamed on the 75th anniversary of Netaji's flag hoisting"
+            ],
+            [
+              "23 January 2023",
+              "21 large unnamed islands are named after Param Vir Chakra awardees"
+            ],
+            [
+              "September 2024",
+              "Port Blair is renamed Sri Vijaya Puram"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Old name to new name",
+          "headers": [
+            "Old name",
+            "New name",
+            "Year"
+          ],
+          "rows": [
+            [
+              "Ross Island",
+              "Netaji Subhas Chandra Bose Dweep",
+              "2018"
+            ],
+            [
+              "Neil Island",
+              "Shaheed Dweep",
+              "2018"
+            ],
+            [
+              "Havelock Island",
+              "Swaraj Dweep",
+              "2018"
+            ],
+            [
+              "Mount Harriet",
+              "Mount Manipur",
+              "2021"
+            ],
+            [
+              "Port Blair",
+              "Sri Vijaya Puram",
+              "2024"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Which island got which name",
+          "phrase": "Ross is Boss (Bose), Neil is Martyr, Havelock is Free",
+          "letters": [
+            [
+              "Ross",
+              "Netaji Subhas Chandra Bose Dweep"
+            ],
+            [
+              "Neil",
+              "Shaheed (martyr) Dweep"
+            ],
+            [
+              "Havelock",
+              "Swaraj (self-rule) Dweep"
+            ]
+          ],
+          "note": "Shaheed and Swaraj were the names Netaji himself gave the islands in 1943."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Why Mount Manipur?",
+          "text": "Mount Harriet was renamed in **2021** to honour the Manipuri fighters of the **Anglo-Manipur War of 1891** who were exiled here."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Islands, Channels, Peaks and Rivers",
+      "icon": "🗺️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The islands are the raised part of an undersea mountain chain that continues the **Arakan Yoma** of Myanmar. They lie between the Bay of Bengal and the Andaman Sea. The **Ten Degree Channel** divides the Andaman group in the north from the Nicobar group in the south. The coastline was long given as **1,962 km**; the recent re-measurement of India's coast puts it at over 3,000 km."
+        },
+        {
+          "type": "table",
+          "title": "The two groups",
+          "headers": [
+            "Feature",
+            "Andaman group",
+            "Nicobar group"
+          ],
+          "rows": [
+            [
+              "Position",
+              "North of the Ten Degree Channel",
+              "South of the Ten Degree Channel"
+            ],
+            [
+              "Main islands",
+              "North, Middle and South Andaman (Great Andaman); Little Andaman",
+              "Car Nicobar, Nancowry group, Little Nicobar, Great Nicobar"
+            ],
+            [
+              "Largest island",
+              "Middle Andaman",
+              "Great Nicobar"
+            ],
+            [
+              "Highest peak",
+              "Saddle Peak, 732 m (North Andaman); highest in the UT",
+              "Mount Thullier, 642 m (Great Nicobar)"
+            ],
+            [
+              "Main river",
+              "Kalpong (rises on Saddle Peak)",
+              "Galathea, Alexandra, Dogmar, Amrit Kaur (Great Nicobar)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Channels, north to south",
+          "headers": [
+            "Channel",
+            "Separates"
+          ],
+          "rows": [
+            [
+              "Coco Channel",
+              "North Andaman from the Coco Islands of Myanmar"
+            ],
+            [
+              "Duncan Passage",
+              "South Andaman (Rutland Island) from Little Andaman"
+            ],
+            [
+              "Ten Degree Channel",
+              "Little Andaman from Car Nicobar, i.e. the two groups"
+            ],
+            [
+              "Six Degree (Great) Channel",
+              "Great Nicobar from Sumatra, Indonesia"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Channels from north to south",
+          "phrase": "Cool Ducks Take Swims",
+          "letters": [
+            [
+              "C",
+              "Coco Channel (Myanmar side)"
+            ],
+            [
+              "D",
+              "Duncan Passage (Little Andaman)"
+            ],
+            [
+              "T",
+              "Ten Degree Channel (Andaman and Nicobar)"
+            ],
+            [
+              "S",
+              "Six Degree Channel (Indonesia side)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Peaks and special points",
+          "rows": [
+            [
+              "Saddle Peak",
+              "732 m, highest point of the islands, North Andaman"
+            ],
+            [
+              "Narcondam Island",
+              "710 m, dormant volcano"
+            ],
+            [
+              "Mount Thullier",
+              "642 m, highest in Nicobar"
+            ],
+            [
+              "Mount Manipur (Harriet)",
+              "365 m, South Andaman"
+            ],
+            [
+              "Barren Island",
+              "354 m, the only active volcano in India"
+            ],
+            [
+              "Indira Point",
+              "Southernmost point of India, on Great Nicobar; earlier called Pygmalion Point"
+            ],
+            [
+              "Baratang Island",
+              "Mud volcanoes and limestone caves"
+            ],
+            [
+              "Natural Bridge",
+              "Rock arch on Shaheed Dweep (Neil Island)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Water and soil",
+          "rows": [
+            [
+              "Waterfalls",
+              "White Surf and Whisper Wave (Little Andaman), Panchavati (Middle Andaman), Jirkatang"
+            ],
+            [
+              "Reservoirs and lakes",
+              "Dhanikhari Dam (water supply of the capital), Dilthaman Tank, Gandhi Park Lake, Sippighat wetland"
+            ],
+            [
+              "Soils",
+              "Red loamy, laterite, coastal sandy, alluvial, saline mangrove soil"
+            ],
+            [
+              "Coast",
+              "Fringing coral reefs, mangrove creeks and natural harbours"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Active or dormant?",
+          "text": "**Barren Island** is the **active** volcano. **Narcondam** is the **dormant** one. The mud volcanoes of **Baratang** are not magma volcanoes at all: they throw out mud and gas."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Parks, Sanctuaries and the Biosphere",
+      "icon": "🐢",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The islands have **9 national parks** and about **96 wildlife sanctuaries**, the highest number of sanctuaries of any State or UT. Most are tiny islands. There is **no tiger reserve** and **no Ramsar site** here (2026)."
+        },
+        {
+          "type": "table",
+          "title": "The nine national parks",
+          "headers": [
+            "National park",
+            "Where / known for"
+          ],
+          "rows": [
+            [
+              "Saddle Peak",
+              "North Andaman, around the highest peak"
+            ],
+            [
+              "Mahatma Gandhi Marine",
+              "Wandoor, South Andaman; corals"
+            ],
+            [
+              "Rani Jhansi Marine",
+              "Ritchie's Archipelago; corals and dugong"
+            ],
+            [
+              "Mount Manipur (Mount Harriet)",
+              "South Andaman hill forest"
+            ],
+            [
+              "North Button Island",
+              "Small island park"
+            ],
+            [
+              "Middle Button Island",
+              "Small island park"
+            ],
+            [
+              "South Button Island",
+              "Often listed as the smallest national park of India"
+            ],
+            [
+              "Campbell Bay",
+              "Great Nicobar"
+            ],
+            [
+              "Galathea",
+              "Great Nicobar; home of the Nicobar megapode"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Sanctuaries and species",
+          "rows": [
+            [
+              "Narcondam Island Sanctuary",
+              "Narcondam hornbill, found only on this island"
+            ],
+            [
+              "Barren Island Sanctuary",
+              "Around the active volcano"
+            ],
+            [
+              "Interview Island Sanctuary",
+              "Feral elephants"
+            ],
+            [
+              "Cuthbert Bay Sanctuary",
+              "Turtle nesting beach"
+            ],
+            [
+              "Galathea Bay",
+              "Nesting site of the giant leatherback turtle"
+            ],
+            [
+              "Nicobar megapode",
+              "Bird that builds mound nests"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "UNESCO links",
+          "rows": [
+            [
+              "Great Nicobar Biosphere Reserve",
+              "In UNESCO's Man and the Biosphere (MAB) network since 2013"
+            ],
+            [
+              "World Heritage Site",
+              "None yet"
+            ],
+            [
+              "Tentative List (added 2026)",
+              "Andaman Subduction Volcanoes (Barren and Narcondam); Karst-Mud-Volcano Complex of Baratang"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "How to spot the answer",
+          "text": "If a question says \"maximum **wildlife sanctuaries**\", think of these islands. If it says \"maximum **national parks**\", think of **Madhya Pradesh**."
+        }
+      ]
+    },
+    {
+      "id": "tribes-culture",
+      "title": "Tribes, Dances, Festivals and Crafts",
+      "icon": "🪘",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Six Scheduled Tribes live here. Five of them are **Particularly Vulnerable Tribal Groups (PVTGs)**. The sixth, the **Nicobarese**, is the largest and is not a PVTG. Contact with the Sentinelese is banned by law."
+        },
+        {
+          "type": "table",
+          "title": "Tribes of the islands",
+          "headers": [
+            "Tribe",
+            "Stock",
+            "Where they live"
+          ],
+          "rows": [
+            [
+              "Great Andamanese",
+              "Negrito",
+              "Strait Island"
+            ],
+            [
+              "Onge",
+              "Negrito",
+              "Little Andaman (Dugong Creek)"
+            ],
+            [
+              "Jarawa",
+              "Negrito",
+              "West coast of South and Middle Andaman"
+            ],
+            [
+              "Sentinelese",
+              "Negrito",
+              "North Sentinel Island; avoid all contact"
+            ],
+            [
+              "Shompen",
+              "Mongoloid",
+              "Interior forest of Great Nicobar"
+            ],
+            [
+              "Nicobarese (not a PVTG)",
+              "Mongoloid",
+              "Car Nicobar and other Nicobar islands"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The five PVTGs",
+          "phrase": "Great Oaks Just Shade Strangers",
+          "letters": [
+            [
+              "Great",
+              "Great Andamanese"
+            ],
+            [
+              "O",
+              "Onge"
+            ],
+            [
+              "J",
+              "Jarawa"
+            ],
+            [
+              "Sh",
+              "Shompen"
+            ],
+            [
+              "S",
+              "Sentinelese"
+            ]
+          ],
+          "note": "The Nicobarese are left out because they are not a PVTG."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Negrito or Mongoloid?",
+          "text": "The four Andaman tribes are **Negrito**. The two Nicobar tribes, **Shompen and Nicobarese**, are **Mongoloid**. A common wrong option calls the Shompen a Negrito tribe of the Andamans."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Dances and festivals",
+          "rows": [
+            [
+              "Tribal dances",
+              "Nicobarese dance, Onge dance, Jarawa dance, Nicobari bamboo dance"
+            ],
+            [
+              "Dances brought by settlers",
+              "Chhau, Karagattam, Kavadi Attam, Kummi"
+            ],
+            [
+              "Ossuary Feast (Pig Festival)",
+              "Nicobarese; held in honour of the dead"
+            ],
+            [
+              "Island Tourism Festival",
+              "Yearly tourism and culture fair at the capital"
+            ],
+            [
+              "Others",
+              "Monsoon Festival, Beach Festival, Durga Puja, Pongal"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Crafts and art",
+          "rows": [
+            [
+              "Henta",
+              "Carved and painted boards and figures of the Nicobarese, kept to ward off evil spirits"
+            ],
+            [
+              "Padauk wood craft",
+              "Furniture and carvings from the state tree"
+            ],
+            [
+              "Shell craft",
+              "Jewellery, lamps, decorative items"
+            ],
+            [
+              "Cane and bamboo",
+              "Baskets, mats, furniture"
+            ],
+            [
+              "Coconut shell craft",
+              "Bowls, cups, lamps"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "GI tags (seven, granted together)",
+          "headers": [
+            "Product",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "Nicobari Hodi",
+              "Outrigger canoe"
+            ],
+            [
+              "Nicobari Mat (Chatrai-Hileuoi)",
+              "Mat of screw-pine leaves"
+            ],
+            [
+              "Nicobari Hut (Chanvi Pati, Nyi Hupul)",
+              "Traditional round hut"
+            ],
+            [
+              "Nicobari Tavi-i-Ngaich",
+              "Virgin coconut oil"
+            ],
+            [
+              "Nicobar Coconut",
+              "Farm product"
+            ],
+            [
+              "Andaman Karen Musley Rice",
+              "Rice grown by the Karen community"
+            ],
+            [
+              "Andaman Padauk Wood Craft",
+              "Wood craft"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heritage-defence",
+      "title": "Monuments, Defence and Institutions",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Historic places",
+          "rows": [
+            [
+              "Cellular Jail",
+              "Built 1896-1906 with seven wings, three of which survive; a National Memorial since 1979"
+            ],
+            [
+              "Netaji Subhas Chandra Bose Dweep (Ross Island)",
+              "Old British headquarters"
+            ],
+            [
+              "Viper Island",
+              "Older jail and gallows; Sher Ali was hanged here"
+            ],
+            [
+              "Chatham Saw Mill",
+              "1883; among the oldest and largest saw mills in Asia"
+            ],
+            [
+              "Japanese bunkers",
+              "Left from the 1942-45 occupation"
+            ],
+            [
+              "Places of worship",
+              "Vetrimalai Murugan Temple, Ramakrishna Mission, Delanipur Jama Mosque, St Francis Xavier Church"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Defence",
+          "headers": [
+            "Base",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Andaman and Nicobar Command",
+              "Sri Vijaya Puram",
+              "India's first tri-service theatre command (2001)"
+            ],
+            [
+              "INS Utkrosh",
+              "Sri Vijaya Puram",
+              "Naval air station"
+            ],
+            [
+              "INS Kohassa",
+              "Shibpur, North Andaman",
+              "Naval air station in the north"
+            ],
+            [
+              "INS Baaz",
+              "Campbell Bay, Great Nicobar",
+              "Southernmost naval air station of India"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Institutes, transport and stadiums",
+          "rows": [
+            [
+              "ICAR-CIARI",
+              "Central Island Agricultural Research Institute"
+            ],
+            [
+              "ICMR centre",
+              "Regional Medical Research Centre"
+            ],
+            [
+              "Survey centres",
+              "Zoological, Botanical and Anthropological Surveys of India"
+            ],
+            [
+              "Veer Savarkar International Airport",
+              "Sri Vijaya Puram; the only commercial airport"
+            ],
+            [
+              "Great Nicobar airport",
+              "Greenfield project at Chingenh"
+            ],
+            [
+              "Galathea Bay",
+              "Planned international container transshipment port, Great Nicobar"
+            ],
+            [
+              "Stadiums",
+              "Netaji Stadium; Car Nicobar velodrome"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Cellular Jail name",
+          "text": "The jail had only **single cells**, nearly 700 of them, made so that prisoners could not meet or talk. That is why it is called **Cellular** Jail."
+        }
+      ]
+    },
+    {
+      "id": "economy-power",
+      "title": "Power, Minerals and Economy",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Power",
+          "rows": [
+            [
+              "Kalpong Hydroelectric Project",
+              "5.25 MW on the Kalpong river, North Andaman; the only hydro plant of the islands"
+            ],
+            [
+              "Diesel plants",
+              "Bambooflat and Phoenix Bay (South Andaman)"
+            ],
+            [
+              "Solar",
+              "5 MW plant at Garacharma; solar with battery storage near the capital"
+            ],
+            [
+              "Planned",
+              "50 MW LNG-based plant; 450 MVA gas-solar plant in the Great Nicobar project"
+            ],
+            [
+              "Grid",
+              "Each island has a stand-alone system; there is no link to the national grid"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Economy",
+          "items": [
+            "**Tourism, fisheries and coconut** are the main sources of income.",
+            "Farm products: coconut, arecanut, rice, spices and tropical fruit.",
+            "Minerals reported: limestone, chromite, nickel, sulphur (Barren Island) and offshore natural gas.",
+            "The **Great Nicobar project** combines a container port at Galathea Bay, an airport, a township and a power plant.",
+            "Most of the land, over 80%, is under forest cover."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Only one of each",
+          "text": "One river project (**Kalpong**), one commercial airport (**Veer Savarkar**), one Lok Sabha seat, one active volcano (**Barren Island**)."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "UT since 1 November 1956; capital Sri Vijaya Puram (Port Blair until September 2024).",
+    "3 districts, 1 Lok Sabha seat, no Rajya Sabha seat, no assembly.",
+    "High Court: Calcutta High Court, with a circuit bench in the capital.",
+    "Symbols: dugong, Andaman wood pigeon, Andaman padauk, pyinma.",
+    "Saddle Peak (732 m) is the highest point; Mount Thullier (642 m) is the highest in Nicobar.",
+    "Ten Degree Channel separates Andaman from Nicobar; Duncan Passage separates South from Little Andaman.",
+    "Barren Island is India's only active volcano; Narcondam is dormant.",
+    "Indira Point on Great Nicobar is the southernmost point of India.",
+    "Kalpong is the main river and has the only hydro project (5.25 MW).",
+    "9 national parks and about 96 sanctuaries, the most sanctuaries in India.",
+    "Great Nicobar Biosphere Reserve joined UNESCO's MAB network in 2013.",
+    "PVTGs: Great Andamanese, Onge, Jarawa, Sentinelese (Negrito) and Shompen (Mongoloid).",
+    "Ross = Netaji Subhas Chandra Bose Dweep, Neil = Shaheed, Havelock = Swaraj.",
+    "Andaman and Nicobar Command (2001) is India's first tri-service command.",
+    "INS Baaz is at Campbell Bay on Great Nicobar."
+  ],
+  "mindmap": {
+    "center": "Andaman & Nicobar",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Sri Vijaya Puram",
+          "UT since 1 Nov 1956",
+          "3 districts, 1 Lok Sabha seat",
+          "Calcutta High Court"
+        ]
+      },
+      {
+        "label": "Geography",
+        "children": [
+          "Saddle Peak 732 m",
+          "Ten Degree Channel",
+          "Barren Island: active volcano",
+          "Indira Point: southern tip"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "9 national parks",
+          "96 sanctuaries",
+          "Great Nicobar Biosphere (2013)",
+          "Narcondam hornbill"
+        ]
+      },
+      {
+        "label": "Tribes",
+        "children": [
+          "Sentinelese",
+          "Jarawa and Onge",
+          "Great Andamanese",
+          "Shompen",
+          "Nicobarese (not PVTG)"
+        ]
+      },
+      {
+        "label": "History",
+        "children": [
+          "Cellular Jail 1906",
+          "Lord Mayo killed 1872",
+          "Netaji's flag 1943",
+          "Islands renamed 2018"
+        ]
+      },
+      {
+        "label": "Defence",
+        "children": [
+          "Tri-service command 2001",
+          "INS Baaz, Campbell Bay",
+          "INS Utkrosh",
+          "INS Kohassa"
+        ]
+      },
+      {
+        "label": "Crafts and GI",
+        "children": [
+          "Hodi canoe",
+          "Nicobari mat and hut",
+          "Padauk wood craft",
+          "Karen Musley rice"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "A hydro project of just 5.25 MW on the Kalpong river is the only one here.",
+    "Seven local products, including an outrigger canoe called Hodi, got GI tags together.",
+    "My state animal is the dugong and my state tree is the padauk.",
+    "A hornbill found on one small dormant volcano lives nowhere else but here.",
+    "India's first tri-service military command is based here.",
+    "I have more wildlife sanctuaries than any other State or UT, most of them tiny islands.",
+    "India's only active volcano and the country's southernmost point are both mine.",
+    "I am home to the Cellular Jail; my capital was called Port Blair until 2024."
+  ]
+}

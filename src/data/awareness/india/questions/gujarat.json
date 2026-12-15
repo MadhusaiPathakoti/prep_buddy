@@ -1,0 +1,379 @@
+[
+  {
+    "id": "gujarat-01",
+    "q": "Gujarat was formed on 1 May 1960 by the division of which state?",
+    "options": [
+      "Central Provinces",
+      "Madhya Bharat",
+      "Bombay State",
+      "Saurashtra"
+    ],
+    "answer": 2,
+    "explain": "The Bombay Reorganisation Act, 1960 split Bombay State into Gujarat and Maharashtra.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "gujarat-02",
+    "q": "Where is the seat of the Gujarat High Court?",
+    "options": [
+      "Vadodara",
+      "Rajkot",
+      "Gandhinagar",
+      "Ahmedabad"
+    ],
+    "answer": 3,
+    "explain": "The High Court sits at Ahmedabad, although Gandhinagar is the capital. It was set up on 1 May 1960.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "gujarat-03",
+    "q": "Which is the state bird of Gujarat?",
+    "options": [
+      "Greater flamingo",
+      "Great Indian bustard",
+      "Sarus crane",
+      "Indian roller"
+    ],
+    "answer": 0,
+    "explain": "The greater flamingo breeds in the Rann of Kutch. The great Indian bustard is the state bird of Rajasthan and the sarus crane of Uttar Pradesh.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "gujarat-04",
+    "q": "Which Indian state has the longest coastline?",
+    "options": [
+      "Tamil Nadu",
+      "Gujarat",
+      "Maharashtra",
+      "Andhra Pradesh"
+    ],
+    "answer": 1,
+    "explain": "Gujarat has the longest coast because of the Gulfs of Kutch and Khambhat and the Saurashtra peninsula.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "gujarat-05",
+    "q": "Which is the largest district of India by area, located in Gujarat?",
+    "options": [
+      "Bhavnagar",
+      "Junagadh",
+      "Banaskantha",
+      "Kutch"
+    ],
+    "answer": 3,
+    "explain": "Kutch (Kachchh), with its headquarters at Bhuj, covers about 45,674 sq km.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "gujarat-06",
+    "q": "Which Harappan site in Gujarat is famous for its dockyard?",
+    "options": [
+      "Lothal",
+      "Surkotada",
+      "Rangpur",
+      "Dholavira"
+    ],
+    "answer": 0,
+    "explain": "Lothal, near the Bhogavo river, had a brick-built dock. Dholavira is known for water reservoirs and Surkotada for horse remains.",
+    "section": "history"
+  },
+  {
+    "id": "gujarat-07",
+    "q": "The Bardoli Satyagraha of 1928 in Gujarat was led by:",
+    "options": [
+      "Indulal Yagnik",
+      "Vallabhbhai Patel",
+      "Mahatma Gandhi",
+      "Morarji Desai"
+    ],
+    "answer": 1,
+    "explain": "Farmers protested against a steep rise in land revenue. Patel was given the title 'Sardar' after its success.",
+    "section": "history"
+  },
+  {
+    "id": "gujarat-08",
+    "q": "From where in Gujarat did Mahatma Gandhi begin the Dandi March in 1930?",
+    "options": [
+      "Bardoli",
+      "Kheda",
+      "Sabarmati Ashram",
+      "Porbandar"
+    ],
+    "answer": 2,
+    "explain": "The march started on 12 March 1930 from Sabarmati Ashram, Ahmedabad, and reached Dandi (now in Navsari district) on 5 April.",
+    "section": "history"
+  },
+  {
+    "id": "gujarat-09",
+    "q": "The city of Surat in Gujarat stands on the bank of which river?",
+    "options": [
+      "Tapi",
+      "Mahi",
+      "Sabarmati",
+      "Narmada"
+    ],
+    "answer": 0,
+    "explain": "Surat is on the Tapi. Bharuch is on the Narmada and Ahmedabad on the Sabarmati.",
+    "section": "geography"
+  },
+  {
+    "id": "gujarat-10",
+    "q": "Which is the highest hill range of Gujarat?",
+    "options": [
+      "Shatrunjaya",
+      "Saputara",
+      "Girnar",
+      "Pavagadh"
+    ],
+    "answer": 2,
+    "explain": "Girnar near Junagadh rises to the Gorakhnath peak. It also has an edict of Ashoka.",
+    "section": "geography"
+  },
+  {
+    "id": "gujarat-11",
+    "q": "Saputara, the well-known hill station of Gujarat, is in which district?",
+    "options": [
+      "Narmada",
+      "Junagadh",
+      "Valsad",
+      "Dang"
+    ],
+    "answer": 3,
+    "explain": "Saputara lies in the Dang district in the Sahyadri hills, close to the Maharashtra border.",
+    "section": "geography"
+  },
+  {
+    "id": "gujarat-12",
+    "q": "Ukai Dam in Gujarat is built across which river?",
+    "options": [
+      "Banas",
+      "Tapi",
+      "Mahi",
+      "Narmada"
+    ],
+    "answer": 1,
+    "explain": "Its reservoir is called Vallabh Sagar. Sardar Sarovar is on the Narmada, Kadana on the Mahi and Dantiwada on the Banas.",
+    "section": "dams-power"
+  },
+  {
+    "id": "gujarat-13",
+    "q": "The Kakrapar Atomic Power Station is located in which state?",
+    "options": [
+      "Gujarat",
+      "Maharashtra",
+      "Rajasthan",
+      "Karnataka"
+    ],
+    "answer": 0,
+    "explain": "Kakrapar is in Tapi district of Gujarat. India's first home-designed 700 MW reactor started here.",
+    "section": "dams-power"
+  },
+  {
+    "id": "gujarat-14",
+    "q": "The Statue of Unity in Gujarat stands near which dam?",
+    "options": [
+      "Ukai",
+      "Dharoi",
+      "Sardar Sarovar",
+      "Kadana"
+    ],
+    "answer": 2,
+    "explain": "The 182 m statue of Sardar Patel stands beside the Narmada at Kevadia (Ekta Nagar).",
+    "section": "dams-power"
+  },
+  {
+    "id": "gujarat-15",
+    "q": "Which national park of Gujarat is the only wild home of the Asiatic lion?",
+    "options": [
+      "Marine National Park",
+      "Gir",
+      "Velavadar",
+      "Vansda"
+    ],
+    "answer": 1,
+    "explain": "The lion count in Gujarat reached 891 in 2025. Velavadar is known for blackbuck.",
+    "section": "wildlife"
+  },
+  {
+    "id": "gujarat-16",
+    "q": "India's first marine national park was set up in:",
+    "options": [
+      "Gulf of Mannar",
+      "Gulf of Khambhat",
+      "Wandoor",
+      "Gulf of Kachchh"
+    ],
+    "answer": 3,
+    "explain": "The Marine National Park near Jamnagar in Gujarat protects coral reefs and mangroves.",
+    "section": "wildlife"
+  },
+  {
+    "id": "gujarat-17",
+    "q": "The Indian wild ass is protected mainly in which area of Gujarat?",
+    "options": [
+      "Little Rann of Kutch",
+      "Dang forest",
+      "Gir forest",
+      "Velavadar grassland"
+    ],
+    "answer": 0,
+    "explain": "The Wild Ass Sanctuary covers the Little Rann of Kutch. The animal is locally called khur.",
+    "section": "wildlife"
+  },
+  {
+    "id": "gujarat-18",
+    "q": "Chhari-Dhand, added to India's Ramsar list in 2026, is in which district of Gujarat?",
+    "options": [
+      "Vadodara",
+      "Mehsana",
+      "Kutch",
+      "Jamnagar"
+    ],
+    "answer": 2,
+    "explain": "Chhari-Dhand is a wetland near the Banni grassland. Khijadia is in Jamnagar, Thol in Mehsana and Wadhvana in Vadodara.",
+    "section": "wildlife"
+  },
+  {
+    "id": "gujarat-19",
+    "q": "Which dance of Gujarat was added to UNESCO's intangible cultural heritage list in 2023?",
+    "options": [
+      "Tippani",
+      "Garba",
+      "Siddi Dhamal",
+      "Dandiya Raas"
+    ],
+    "answer": 1,
+    "explain": "Garba is performed in circles around a lamp or an image of the goddess during Navratri.",
+    "section": "culture"
+  },
+  {
+    "id": "gujarat-20",
+    "q": "Patola, a famous double ikat silk saree, is linked with which town of Gujarat?",
+    "options": [
+      "Jamnagar",
+      "Surat",
+      "Bhuj",
+      "Patan"
+    ],
+    "answer": 3,
+    "explain": "In double ikat both warp and weft threads are tie-dyed before weaving. Jamnagar is known for bandhani.",
+    "section": "culture"
+  },
+  {
+    "id": "gujarat-21",
+    "q": "Pithora wall painting of Gujarat is a tradition of which community?",
+    "options": [
+      "Siddi",
+      "Padhar",
+      "Rathwa",
+      "Rabari"
+    ],
+    "answer": 2,
+    "explain": "Rathwas of Chhota Udepur paint horses on house walls to fulfil vows to Baba Pithora.",
+    "section": "culture"
+  },
+  {
+    "id": "gujarat-22",
+    "q": "Rann Utsav is organised every winter in which region of Gujarat?",
+    "options": [
+      "Kutch",
+      "Dang",
+      "Saurashtra",
+      "Khambhat"
+    ],
+    "answer": 0,
+    "explain": "The festival is held beside the White Rann near Dhordo village in Kutch.",
+    "section": "culture"
+  },
+  {
+    "id": "gujarat-23",
+    "q": "Which was the first Indian city to be named a UNESCO World Heritage City?",
+    "options": [
+      "Delhi",
+      "Ahmedabad",
+      "Hyderabad",
+      "Jaipur"
+    ],
+    "answer": 1,
+    "explain": "Ahmedabad was inscribed in 2017 for its walled city and pols. Jaipur followed in 2019.",
+    "section": "heritage"
+  },
+  {
+    "id": "gujarat-24",
+    "q": "Rani ki Vav, the stepwell shown on the 100 rupee note, is located at:",
+    "options": [
+      "Modhera, Gujarat",
+      "Abhaneri, Rajasthan",
+      "Champaner, Gujarat",
+      "Patan, Gujarat"
+    ],
+    "answer": 3,
+    "explain": "Queen Udayamati built it in the 11th century in memory of King Bhima I. Abhaneri has the Chand Baori stepwell.",
+    "section": "heritage"
+  },
+  {
+    "id": "gujarat-25",
+    "q": "The Sun Temple of Gujarat is located at which place?",
+    "options": [
+      "Palitana",
+      "Modhera",
+      "Siddhpur",
+      "Dwarka"
+    ],
+    "answer": 1,
+    "explain": "The Modhera temple dates from the reign of the Solanki king Bhima I. Siddhpur has the Rudra Mahalaya ruins.",
+    "section": "heritage"
+  },
+  {
+    "id": "gujarat-26",
+    "q": "India's first International Financial Services Centre (IFSC) is located at:",
+    "options": [
+      "Electronics City, Bengaluru",
+      "HITEC City, Hyderabad",
+      "GIFT City, Gandhinagar",
+      "Bandra Kurla Complex, Mumbai"
+    ],
+    "answer": 2,
+    "explain": "GIFT City in Gujarat hosts the IFSC. It is regulated by the International Financial Services Centres Authority (IFSCA).",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "gujarat-27",
+    "q": "Amul, the dairy cooperative behind India's White Revolution, is based in which city of Gujarat?",
+    "options": [
+      "Anand",
+      "Mehsana",
+      "Surat",
+      "Palanpur"
+    ],
+    "answer": 0,
+    "explain": "The Anand cooperative started in 1946. Verghese Kurien is called the Father of the White Revolution.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "gujarat-28",
+    "q": "Alang in Gujarat is famous for which industry?",
+    "options": [
+      "Dairy",
+      "Diamond polishing",
+      "Brass parts",
+      "Ship-breaking"
+    ],
+    "answer": 3,
+    "explain": "Alang in Bhavnagar district has one of the world's largest ship-breaking yards. Surat is the diamond hub and Jamnagar the brass city.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "gujarat-29",
+    "q": "Deendayal Port was earlier known by which name?",
+    "options": [
+      "Kandla",
+      "Okha",
+      "Pipavav",
+      "Mundra"
+    ],
+    "answer": 0,
+    "explain": "Kandla in Gujarat was renamed Deendayal Port in 2017. It is a major port, while Mundra is a private port.",
+    "section": "economy-institutions"
+  }
+]

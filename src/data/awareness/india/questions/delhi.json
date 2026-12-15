@@ -1,0 +1,288 @@
+[
+  {
+    "id": "delhi-01",
+    "q": "Delhi was given the status of National Capital Territory by which Constitutional Amendment?",
+    "options": [
+      "42nd Amendment",
+      "61st Amendment",
+      "69th Amendment",
+      "73rd Amendment"
+    ],
+    "answer": 2,
+    "explain": "The 69th Amendment Act, 1991 added Articles 239AA and 239AB. The NCT came into effect on 1 February 1992.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "delhi-02",
+    "q": "How many elected seats does the Legislative Assembly of Delhi have?",
+    "options": [
+      "70",
+      "60",
+      "40",
+      "90"
+    ],
+    "answer": 0,
+    "explain": "The Delhi Assembly has 70 seats. Delhi sends 7 members to the Lok Sabha and 3 to the Rajya Sabha.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "delhi-03",
+    "q": "Under Article 239AA, on which of these subjects can the Delhi Assembly NOT make laws?",
+    "options": [
+      "Public health",
+      "School education",
+      "Local markets",
+      "Police"
+    ],
+    "answer": 3,
+    "explain": "Public order, police and land are kept out of the Assembly's powers and stay with the Union.",
+    "section": "history"
+  },
+  {
+    "id": "delhi-04",
+    "q": "Which state or UT had the highest population density in Census 2011?",
+    "options": [
+      "Chandigarh",
+      "Delhi",
+      "Bihar",
+      "West Bengal"
+    ],
+    "answer": 1,
+    "explain": "Delhi had 11,320 persons per sq km, ahead of Chandigarh. Among states, Bihar had the highest density.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "delhi-05",
+    "q": "From 1 January 2026, Delhi is divided into how many revenue districts?",
+    "options": [
+      "9",
+      "13",
+      "11",
+      "15"
+    ],
+    "answer": 1,
+    "explain": "The number rose from 11 to 13. Shahdara was dissolved, and Old Delhi, Central North and Outer North were created.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "delhi-06",
+    "q": "The shift of India's capital from Calcutta to Delhi was announced in which year?",
+    "options": [
+      "1905",
+      "1919",
+      "1931",
+      "1911"
+    ],
+    "answer": 3,
+    "explain": "King George V announced it at the Delhi Durbar on 12 December 1911. New Delhi was inaugurated in February 1931.",
+    "section": "history"
+  },
+  {
+    "id": "delhi-07",
+    "q": "New Delhi was designed by Edwin Lutyens along with which other architect?",
+    "options": [
+      "Herbert Baker",
+      "Le Corbusier",
+      "Laurie Baker",
+      "Otto Koenigsberger"
+    ],
+    "answer": 0,
+    "explain": "Lutyens designed Rashtrapati Bhavan and India Gate, and Baker designed the two Secretariat blocks. Le Corbusier planned Chandigarh.",
+    "section": "history"
+  },
+  {
+    "id": "delhi-08",
+    "q": "Siri, one of the old cities of Delhi, was built by which ruler?",
+    "options": [
+      "Iltutmish",
+      "Firoz Shah Tughlaq",
+      "Alauddin Khalji",
+      "Sher Shah Suri"
+    ],
+    "answer": 2,
+    "explain": "Alauddin Khalji built Siri in the early 14th century. Firoz Shah Tughlaq built Firozabad, now called Feroz Shah Kotla.",
+    "section": "history"
+  },
+  {
+    "id": "delhi-09",
+    "q": "Which of these states is NOT a part of the National Capital Region (NCR)?",
+    "options": [
+      "Haryana",
+      "Uttar Pradesh",
+      "Rajasthan",
+      "Punjab"
+    ],
+    "answer": 3,
+    "explain": "The NCR covers Delhi and parts of Haryana, Uttar Pradesh and Rajasthan. It is planned under the NCR Planning Board Act, 1985.",
+    "section": "ncr"
+  },
+  {
+    "id": "delhi-10",
+    "q": "The Delhi Metro began its passenger service in which year?",
+    "options": [
+      "1984",
+      "2002",
+      "1998",
+      "2010"
+    ],
+    "answer": 1,
+    "explain": "The first corridor, Shahdara to Tis Hazari, opened on 24 December 2002. India's first metro was in Kolkata in 1984.",
+    "section": "ncr"
+  },
+  {
+    "id": "delhi-11",
+    "q": "Who was the first Managing Director of the Delhi Metro Rail Corporation, known as the 'Metro Man'?",
+    "options": [
+      "Verghese Kurien",
+      "Sam Pitroda",
+      "E. Sreedharan",
+      "M. S. Swaminathan"
+    ],
+    "answer": 2,
+    "explain": "E. Sreedharan led DMRC from its start and earlier worked on the Konkan Railway. Verghese Kurien is the 'Milkman of India'.",
+    "section": "ncr"
+  },
+  {
+    "id": "delhi-12",
+    "q": "The Delhi Metro was developed with loan support from which foreign agency?",
+    "options": [
+      "JICA of Japan",
+      "KfW of Germany",
+      "USAID of the USA",
+      "AFD of France"
+    ],
+    "answer": 0,
+    "explain": "The Japan International Cooperation Agency gave long-term, low-interest loans. DMRC is owned equally by the Centre and the Delhi government.",
+    "section": "ncr"
+  },
+  {
+    "id": "delhi-13",
+    "q": "The Delhi Ridge is the northern end of which mountain range?",
+    "options": [
+      "Shivalik",
+      "Vindhya",
+      "Aravalli",
+      "Satpura"
+    ],
+    "answer": 2,
+    "explain": "The Ridge is the last part of the Aravalli Range and acts as the green lungs of the city.",
+    "section": "geography"
+  },
+  {
+    "id": "delhi-14",
+    "q": "Asola Bhatti Wildlife Sanctuary is located in which state or UT?",
+    "options": [
+      "Delhi",
+      "Rajasthan",
+      "Punjab",
+      "Chandigarh"
+    ],
+    "answer": 0,
+    "explain": "Asola Bhatti is on the Southern Ridge of Delhi near the Haryana border. Delhi has no national park.",
+    "section": "geography"
+  },
+  {
+    "id": "delhi-15",
+    "q": "Which of these monuments of Delhi was the last to become a UNESCO World Heritage Site?",
+    "options": [
+      "Humayun's Tomb",
+      "Qutub Minar",
+      "Jantar Mantar",
+      "Red Fort"
+    ],
+    "answer": 3,
+    "explain": "The Red Fort Complex was listed in 2007. Humayun's Tomb and the Qutub Minar were listed in 1993. The Jantar Mantar on the UNESCO list is the one at Jaipur.",
+    "section": "heritage"
+  },
+  {
+    "id": "delhi-16",
+    "q": "The Qutub Minar in Delhi was started by Qutb-ud-din Aibak and completed by:",
+    "options": [
+      "Balban",
+      "Iltutmish",
+      "Razia Sultan",
+      "Alauddin Khalji"
+    ],
+    "answer": 1,
+    "explain": "Iltutmish added the upper storeys. The Iron Pillar of the Gupta age stands in the same complex.",
+    "section": "heritage"
+  },
+  {
+    "id": "delhi-17",
+    "q": "Vijay Ghat in Delhi is the memorial of which Prime Minister?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Lal Bahadur Shastri",
+      "Indira Gandhi",
+      "Charan Singh"
+    ],
+    "answer": 1,
+    "explain": "Vijay Ghat recalls the 1965 war leadership of Shastri. Shanti Van is for Nehru, Shakti Sthal for Indira Gandhi and Kisan Ghat for Charan Singh.",
+    "section": "heritage"
+  },
+  {
+    "id": "delhi-18",
+    "q": "The Lotus Temple in Delhi belongs to which faith?",
+    "options": [
+      "Jain",
+      "Buddhist",
+      "Parsi",
+      "Bahai"
+    ],
+    "answer": 3,
+    "explain": "The Lotus Temple is a Bahai House of Worship opened in 1986. People of all faiths may visit it.",
+    "section": "heritage"
+  },
+  {
+    "id": "delhi-19",
+    "q": "The Jama Masjid in Old Delhi was built by which Mughal emperor?",
+    "options": [
+      "Shah Jahan",
+      "Akbar",
+      "Humayun",
+      "Aurangzeb"
+    ],
+    "answer": 0,
+    "explain": "Shah Jahan built the Jama Masjid and the Red Fort in his new capital, Shahjahanabad.",
+    "section": "heritage"
+  },
+  {
+    "id": "delhi-20",
+    "q": "'Phool Walon ki Sair' is a flower festival held at Mehrauli in which state or UT?",
+    "options": [
+      "Uttar Pradesh",
+      "Rajasthan",
+      "Delhi",
+      "Punjab"
+    ],
+    "answer": 2,
+    "explain": "Flowers are offered at both the Yogmaya temple and the dargah of Bakhtiyar Kaki, so it stands for communal harmony.",
+    "section": "culture"
+  },
+  {
+    "id": "delhi-21",
+    "q": "Which laboratory in Delhi maintains Indian Standard Time?",
+    "options": [
+      "National Institute of Immunology",
+      "Defence Institute of Physiology",
+      "Indian Agricultural Research Institute",
+      "National Physical Laboratory"
+    ],
+    "answer": 3,
+    "explain": "CSIR-NPL keeps India's standards of measurement, including time, with atomic clocks.",
+    "section": "culture"
+  },
+  {
+    "id": "delhi-22",
+    "q": "Which national academy based in Delhi promotes music, dance and drama?",
+    "options": [
+      "Sahitya Akademi",
+      "Sangeet Natak Akademi",
+      "Lalit Kala Akademi",
+      "National Book Trust"
+    ],
+    "answer": 1,
+    "explain": "Sangeet Natak Akademi was set up in 1953. Sahitya Akademi deals with literature and Lalit Kala Akademi with visual arts.",
+    "section": "culture"
+  }
+]

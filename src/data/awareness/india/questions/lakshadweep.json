@@ -1,0 +1,275 @@
+[
+  {
+    "id": "lakshadweep-01",
+    "q": "What is the capital of Lakshadweep?",
+    "options": [
+      "Agatti",
+      "Minicoy",
+      "Kavaratti",
+      "Andrott"
+    ],
+    "answer": 2,
+    "explain": "Kavaratti has been the headquarters since 1964. Agatti has the airport and Andrott is the largest island.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "lakshadweep-02",
+    "q": "Which is the smallest union territory of India by area?",
+    "options": [
+      "Lakshadweep",
+      "Chandigarh",
+      "Puducherry",
+      "Dadra and Nagar Haveli and Daman and Diu"
+    ],
+    "answer": 0,
+    "explain": "Lakshadweep has about 32 sq km of land. Chandigarh has about 114 sq km.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "lakshadweep-03",
+    "q": "Lakshadweep falls under the jurisdiction of which High Court?",
+    "options": [
+      "Madras High Court",
+      "Bombay High Court",
+      "Karnataka High Court",
+      "Kerala High Court"
+    ],
+    "answer": 3,
+    "explain": "The Kerala High Court sits at Kochi. Puducherry is under the Madras High Court.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "lakshadweep-04",
+    "q": "How many seats does Lakshadweep have in the Lok Sabha?",
+    "options": [
+      "Two",
+      "One",
+      "Three",
+      "Five"
+    ],
+    "answer": 1,
+    "explain": "Its single seat is reserved for Scheduled Tribes. It has no seat in the Rajya Sabha.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "lakshadweep-05",
+    "q": "The administrative head of Lakshadweep is called the:",
+    "options": [
+      "Lieutenant Governor",
+      "Administrator",
+      "Governor",
+      "Chief Commissioner"
+    ],
+    "answer": 1,
+    "explain": "The President appoints the Administrator under Article 239. Chandigarh is also headed by an Administrator.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "lakshadweep-06",
+    "q": "Which is the official bird of Lakshadweep?",
+    "options": [
+      "Emerald dove",
+      "Andaman wood pigeon",
+      "Greater flamingo",
+      "Sooty tern"
+    ],
+    "answer": 3,
+    "explain": "Sooty terns nest on Pitti island. The Andaman wood pigeon is the bird of the Andaman and Nicobar Islands.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "lakshadweep-07",
+    "q": "The Laccadive, Minicoy and Amindivi Islands were renamed Lakshadweep in:",
+    "options": [
+      "1973",
+      "1956",
+      "1964",
+      "1987"
+    ],
+    "answer": 0,
+    "explain": "The islands became a union territory in 1956, and the headquarters moved to Kavaratti in 1964.",
+    "section": "history"
+  },
+  {
+    "id": "lakshadweep-08",
+    "q": "From which city was Lakshadweep administered before the headquarters moved to Kavaratti in 1964?",
+    "options": [
+      "Kochi",
+      "Mangaluru",
+      "Kozhikode",
+      "Chennai"
+    ],
+    "answer": 2,
+    "explain": "Kozhikode (Calicut) is on the Malabar coast, the nearest mainland region to the islands.",
+    "section": "history"
+  },
+  {
+    "id": "lakshadweep-09",
+    "q": "The tomb of Hazrat Ubaidullah, linked with the coming of Islam to Lakshadweep, is on which island?",
+    "options": [
+      "Bitra",
+      "Bangaram",
+      "Andrott",
+      "Agatti"
+    ],
+    "answer": 2,
+    "explain": "Tradition says the saint reached the islands in the 7th century. Buddhist remains have also been found at Andrott.",
+    "section": "history"
+  },
+  {
+    "id": "lakshadweep-10",
+    "q": "The islands of Lakshadweep are mainly of which type?",
+    "options": [
+      "Coral islands",
+      "Volcanic islands",
+      "River delta islands",
+      "Glacial islands"
+    ],
+    "answer": 0,
+    "explain": "They are coral atolls in the Arabian Sea. Barren Island in the Andamans is volcanic.",
+    "section": "geography"
+  },
+  {
+    "id": "lakshadweep-11",
+    "q": "Which channel separates Minicoy from the rest of Lakshadweep?",
+    "options": [
+      "Eight Degree Channel",
+      "Ten Degree Channel",
+      "Duncan Passage",
+      "Nine Degree Channel"
+    ],
+    "answer": 3,
+    "explain": "The Eight Degree Channel lies between Minicoy and the Maldives. The Ten Degree Channel divides the Andaman and Nicobar groups.",
+    "section": "geography"
+  },
+  {
+    "id": "lakshadweep-12",
+    "q": "The Eight Degree Channel separates Lakshadweep's Minicoy island from:",
+    "options": [
+      "Sri Lanka",
+      "The Maldives",
+      "The Nicobar Islands",
+      "Mauritius"
+    ],
+    "answer": 1,
+    "explain": "The channels are named after the latitudes on which they lie. The Maldives is south of Minicoy.",
+    "section": "geography"
+  },
+  {
+    "id": "lakshadweep-13",
+    "q": "Which is the largest island of Lakshadweep by area?",
+    "options": [
+      "Kavaratti",
+      "Andrott",
+      "Minicoy",
+      "Bitra"
+    ],
+    "answer": 1,
+    "explain": "Andrott lies east to west and has no lagoon. Bitra is the smallest inhabited island.",
+    "section": "geography"
+  },
+  {
+    "id": "lakshadweep-14",
+    "q": "Pitti island in Lakshadweep is protected as a:",
+    "options": [
+      "Tiger reserve",
+      "Biosphere reserve",
+      "Wild ass sanctuary",
+      "Bird sanctuary"
+    ],
+    "answer": 3,
+    "explain": "Terns nest on this tiny uninhabited island. Lakshadweep has no national park or tiger reserve.",
+    "section": "geography"
+  },
+  {
+    "id": "lakshadweep-15",
+    "q": "Mahl, a language related to Dhivehi of the Maldives, is spoken on which island of Lakshadweep?",
+    "options": [
+      "Minicoy",
+      "Kadmat",
+      "Kalpeni",
+      "Amini"
+    ],
+    "answer": 0,
+    "explain": "The other islands speak Malayalam and its local form, Jeseri. Mahl is written in the Thaana script.",
+    "section": "culture"
+  },
+  {
+    "id": "lakshadweep-16",
+    "q": "Lava is a traditional dance of which union territory?",
+    "options": [
+      "Puducherry",
+      "Ladakh",
+      "Lakshadweep",
+      "Chandigarh"
+    ],
+    "answer": 2,
+    "explain": "Lava is danced in Minicoy. Kolkali and Parichakali are popular in the other islands.",
+    "section": "culture"
+  },
+  {
+    "id": "lakshadweep-17",
+    "q": "The Ujra Mosque, known for its carved wooden ceiling, is on which island of Lakshadweep?",
+    "options": [
+      "Agatti",
+      "Minicoy",
+      "Kavaratti",
+      "Chetlat"
+    ],
+    "answer": 2,
+    "explain": "It is the best known of the many mosques on the capital island.",
+    "section": "culture"
+  },
+  {
+    "id": "lakshadweep-18",
+    "q": "The only airport of Lakshadweep is located on which island?",
+    "options": [
+      "Agatti",
+      "Kavaratti",
+      "Minicoy",
+      "Kalpeni"
+    ],
+    "answer": 0,
+    "explain": "The airstrip at Agatti opened in 1988. Other islands are reached by ship, boat or helicopter.",
+    "section": "economy"
+  },
+  {
+    "id": "lakshadweep-19",
+    "q": "INS Jatayu, commissioned in March 2024, is a naval base on which island of Lakshadweep?",
+    "options": [
+      "Kavaratti",
+      "Andrott",
+      "Agatti",
+      "Minicoy"
+    ],
+    "answer": 3,
+    "explain": "INS Dweeprakshak at Kavaratti was the first naval base in the islands (2012).",
+    "section": "economy"
+  },
+  {
+    "id": "lakshadweep-20",
+    "q": "Which is the main plantation crop of Lakshadweep?",
+    "options": [
+      "Rubber",
+      "Coconut",
+      "Coffee",
+      "Cardamom"
+    ],
+    "answer": 1,
+    "explain": "Coconut supports the coir and copra industries. Tuna fishing is the other main livelihood.",
+    "section": "economy"
+  },
+  {
+    "id": "lakshadweep-21",
+    "q": "India's first low-temperature thermal desalination plant, opened in 2005, was built at:",
+    "options": [
+      "Port Blair",
+      "Kavaratti",
+      "Chennai",
+      "Daman"
+    ],
+    "answer": 1,
+    "explain": "The National Institute of Ocean Technology built it. It uses the difference between warm surface water and cold deep-sea water.",
+    "section": "economy"
+  }
+]

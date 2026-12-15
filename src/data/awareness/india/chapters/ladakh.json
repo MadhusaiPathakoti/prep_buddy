@@ -1,0 +1,770 @@
+{
+  "id": "ladakh",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Ladakh at a Glance",
+      "icon": "🧣",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Status",
+              "Union Territory without a legislature, since 31 October 2019"
+            ],
+            [
+              "Headquarters",
+              "Leh and Kargil"
+            ],
+            [
+              "Area",
+              "About 59,146 sq km under Indian administration: largest UT by area"
+            ],
+            [
+              "Districts",
+              "8 (October 2026): Leh, Kargil, Nubra, Sham, Changthang, Zanskar, Drass and Sankoo"
+            ],
+            [
+              "Parliament seats",
+              "Lok Sabha 1, Rajya Sabha 0"
+            ],
+            [
+              "Legislative Assembly",
+              "None"
+            ],
+            [
+              "High Court",
+              "High Court of Jammu & Kashmir and Ladakh"
+            ],
+            [
+              "Official languages",
+              "English, Hindi, Urdu, Bhoti and Purgi (Regulation of 2025)"
+            ],
+            [
+              "Neighbours",
+              "Tibet, China (east), Himachal Pradesh (south), Jammu & Kashmir (west), Gilgit-Baltistan under Pakistani occupation (north-west)"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 2.74 lakh"
+            ],
+            [
+              "Lieutenant Governor (Dec 2026)",
+              "Vinai Kumar Saxena"
+            ],
+            [
+              "Chief Minister",
+              "No such post"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Symbols",
+          "rows": [
+            [
+              "Animal",
+              "Snow leopard (2021)"
+            ],
+            [
+              "Bird",
+              "Black-necked crane (2021)"
+            ],
+            [
+              "Tree",
+              "Juniper, locally Shukpa (2023)"
+            ],
+            [
+              "Flower",
+              "Himalayan blue poppy, locally Tser-sNon (2023)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Nicknames and firsts",
+          "items": [
+            "Known as the **Land of High Passes** (La = pass, Dakh = land) and as a **cold desert**.",
+            "In **June 2024** it became the first administrative unit to be declared **fully literate** under the ULLAS programme.",
+            "**Drass** is called the gateway to Ladakh and is among the coldest inhabited places in the world."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two kinds of UT",
+          "text": "**Jammu & Kashmir** has an elected Assembly and a Chief Minister. **Ladakh** has neither: the **Lieutenant Governor** administers it for the President, and elected **Hill Development Councils** handle local matters."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Kingdom, Dogra Rule and Union Territory",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Timeline",
+          "items": [
+            [
+              "10th century",
+              "The kingdom of Maryul is founded by the line of Kyide Nyima Gon."
+            ],
+            [
+              "About 1460",
+              "Lhachen Bhagan of Basgo unites Ladakh and begins the Namgyal dynasty."
+            ],
+            [
+              "17th century",
+              "King Sengge Namgyal, the \"Lion King\", builds Leh Palace."
+            ],
+            [
+              "1834",
+              "Dogra general Zorawar Singh begins the conquest of Ladakh."
+            ],
+            [
+              "1842",
+              "Treaty of Chushul ends the Dogra-Tibet war."
+            ],
+            [
+              "1947",
+              "Joins India as part of the state of Jammu and Kashmir."
+            ],
+            [
+              "1962",
+              "Battle of Rezang La, near Chushul, in the India-China war."
+            ],
+            [
+              "1995",
+              "First Autonomous Hill Development Council, at Leh; Kargil's follows in 2003."
+            ],
+            [
+              "1999",
+              "Kargil War; Operation Vijay. Kargil Vijay Diwas is 26 July."
+            ],
+            [
+              "31 October 2019",
+              "Becomes a separate Union Territory."
+            ],
+            [
+              "2026",
+              "Five new districts in April and Sankoo in October take the total to eight."
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Palaces and sites",
+          "rows": [
+            [
+              "Leh Palace",
+              "Nine-storey palace of the Namgyal kings"
+            ],
+            [
+              "Shey Palace",
+              "Former summer capital; large Shakyamuni Buddha"
+            ],
+            [
+              "Stok Palace",
+              "Home of the royal family since the 19th century"
+            ],
+            [
+              "Basgo",
+              "Ruined fort and monastery"
+            ],
+            [
+              "Kargil War Memorial",
+              "At Drass"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The new districts of 2026",
+          "phrase": "Nubra Sham Changes Zanskar Dress Suddenly",
+          "letters": [
+            [
+              "Nubra",
+              "Nubra, headquarters Diskit"
+            ],
+            [
+              "Sham",
+              "Sham, headquarters Khaltse"
+            ],
+            [
+              "Changes",
+              "Changthang, headquarters Nyoma"
+            ],
+            [
+              "Zanskar",
+              "Zanskar, headquarters Padum"
+            ],
+            [
+              "Dress",
+              "Drass"
+            ],
+            [
+              "Suddenly",
+              "Sankoo, the eighth district"
+            ]
+          ],
+          "note": "Nubra, Sham and Changthang came from Leh; Zanskar, Drass and Sankoo came from Kargil."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Ranges, Passes, Rivers and Lakes",
+      "icon": "🏔️",
+      "blocks": [
+        {
+          "type": "figure",
+          "kind": "layers",
+          "title": "Mountain ranges, north to south",
+          "items": [
+            [
+              "Karakoram",
+              "Siachen Glacier, Saser Kangri"
+            ],
+            [
+              "Ladakh Range",
+              "Between the Shyok and the Indus"
+            ],
+            [
+              "Zanskar Range",
+              "South of the Indus"
+            ],
+            [
+              "Great Himalaya",
+              "Nun and Kun; blocks the monsoon"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Passes",
+          "headers": [
+            "Pass",
+            "Links"
+          ],
+          "rows": [
+            [
+              "Mig La",
+              "Near Hanle; world's highest motorable road, 19,400 ft (2025)"
+            ],
+            [
+              "Umling La",
+              "Earlier record holder, 19,024 ft"
+            ],
+            [
+              "Khardung La",
+              "Leh with the Nubra Valley"
+            ],
+            [
+              "Chang La",
+              "Leh with Pangong"
+            ],
+            [
+              "Zoji La",
+              "Drass and Kargil with Srinagar"
+            ],
+            [
+              "Fotu La",
+              "Highest point on the Srinagar-Leh highway"
+            ],
+            [
+              "Karakoram Pass",
+              "Old caravan route to Central Asia"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Rivers and valleys",
+          "rows": [
+            [
+              "Indus",
+              "Main river; Leh lies near its bank"
+            ],
+            [
+              "Zanskar",
+              "Joins the Indus at Nimmu; the frozen river is the Chadar trek"
+            ],
+            [
+              "Shyok",
+              "Tributary of the Indus; the Nubra joins it"
+            ],
+            [
+              "Nubra",
+              "Fed by the Siachen Glacier"
+            ],
+            [
+              "Suru",
+              "Flows past Kargil"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Lakes",
+          "headers": [
+            "Lake",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Pangong Tso",
+              "Long brackish lake shared with Tibet; larger part under China"
+            ],
+            [
+              "Tso Moriri",
+              "High lake in Changthang; Ramsar site"
+            ],
+            [
+              "Tso Kar",
+              "Salt lake; Ramsar site"
+            ],
+            [
+              "Yarab Tso",
+              "Small sacred lake in Nubra"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Climate and land",
+          "items": [
+            "Ladakh lies in the **rain shadow** of the Himalaya: about 10 cm of rain a year, thin air and strong sun.",
+            "**Siachen**, about 76 km long, is the longest glacier in the Karakoram and the world's highest battlefield.",
+            "**Changthang** is a high plateau used by nomadic herders.",
+            "Soils are sandy, stony and low in organic matter; farming depends on glacier melt."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Highest motorable road",
+          "text": "Older books give **Khardung La** or **Umling La**. Since October 2025 the record belongs to **Mig La** (19,400 ft), also in Ladakh and built by the BRO under **Project Himank**."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Hemis, Changthang and Ramsar Sites",
+      "icon": "🐆",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Protected areas and wetlands",
+          "headers": [
+            "Area",
+            "Type",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Hemis",
+              "National Park",
+              "Largest national park in India; snow leopard"
+            ],
+            [
+              "Changthang",
+              "Wildlife Sanctuary",
+              "Kiang (wild ass), black-necked crane"
+            ],
+            [
+              "Karakoram (Nubra-Shyok)",
+              "Wildlife Sanctuary",
+              "Wild yak and Tibetan antelope (chiru)"
+            ],
+            [
+              "Tso Moriri",
+              "Ramsar site, 2002",
+              "Bar-headed goose and crane breeding"
+            ],
+            [
+              "Tso Kar",
+              "Ramsar site, 2020",
+              "Salt and freshwater lakes together"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "More to remember",
+          "items": [
+            "Double-humped **Bactrian camels** are found in the **Nubra** Valley, around Hunder.",
+            "**Hanle** has India's first **Dark Sky Reserve**, the Indian Astronomical Observatory and the **MACE** gamma-ray telescope.",
+            "Ladakh has **no tiger reserve**."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Cold Desert Biosphere Reserve",
+          "text": "The **Cold Desert Biosphere Reserve**, on UNESCO's list since 2025, is in **Himachal Pradesh** (Spiti), not in Ladakh."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Festivals, Dances, Tribes and GI Tags",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Festivals",
+          "headers": [
+            "Festival",
+            "Place / meaning"
+          ],
+          "rows": [
+            [
+              "Hemis",
+              "Hemis Monastery; birth of Guru Padmasambhava; mask dances"
+            ],
+            [
+              "Losar",
+              "Ladakhi New Year, December"
+            ],
+            [
+              "Dosmoche",
+              "Leh; end-of-winter festival to drive away evil"
+            ],
+            [
+              "Sindhu Darshan",
+              "Worship of the Indus near Leh, June"
+            ],
+            [
+              "Yuru Kabgyat",
+              "Lamayuru Monastery"
+            ],
+            [
+              "Phyang Tsedup",
+              "Phyang Monastery"
+            ],
+            [
+              "Matho Nagrang",
+              "Matho Monastery; oracles"
+            ],
+            [
+              "Saka Dawa",
+              "Life events of the Buddha"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Dances",
+          "headers": [
+            "Dance",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Cham",
+              "Masked dance of monks"
+            ],
+            [
+              "Shondol",
+              "Royal dance once performed for the king"
+            ],
+            [
+              "Jabro",
+              "Nomads of Changthang"
+            ],
+            [
+              "Spao",
+              "Warrior dance, hero Gesar"
+            ],
+            [
+              "Mentok Stanmo",
+              "Flower dance"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI tags",
+          "rows": [
+            [
+              "Raktsey Karpo apricot",
+              "White-seeded apricot; first GI of Ladakh"
+            ],
+            [
+              "Ladakhi pashmina",
+              "Fine wool of the Changthangi goat"
+            ],
+            [
+              "Ladakh wood carving",
+              "Shingskos"
+            ],
+            [
+              "Ladakhi seabuckthorn",
+              "Vitamin-rich berry"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tribes and dress",
+          "rows": [
+            [
+              "Bot (Boto)",
+              "Largest group, mainly Buddhist"
+            ],
+            [
+              "Balti and Purigpa",
+              "Mainly in and around Kargil, mostly Muslim"
+            ],
+            [
+              "Changpa",
+              "Nomadic herders of pashmina goats in Changthang"
+            ],
+            [
+              "Brokpa (Drokpa)",
+              "Dard people of Dha-Hanu"
+            ],
+            [
+              "Mon, Beda, Garra",
+              "Traditional musicians and smiths"
+            ],
+            [
+              "Goncha",
+              "Long woollen robe"
+            ],
+            [
+              "Perak",
+              "Women's headdress with turquoise"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "UNESCO chant",
+          "text": "The **Buddhist chanting of Ladakh** has been on UNESCO's list of **Intangible Cultural Heritage since 2012**."
+        }
+      ]
+    },
+    {
+      "id": "heritage-economy",
+      "title": "Monasteries, Power, Minerals and Transport",
+      "icon": "🏯",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Monasteries and shrines",
+          "headers": [
+            "Place",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Hemis",
+              "Richest and best-known gompa; Drukpa order"
+            ],
+            [
+              "Thiksey",
+              "Looks like the Potala Palace; 15 m Maitreya Buddha"
+            ],
+            [
+              "Alchi",
+              "11th-12th century wall paintings"
+            ],
+            [
+              "Lamayuru",
+              "Near the \"moonland\" landscape"
+            ],
+            [
+              "Diskit",
+              "Giant Maitreya statue, Nubra"
+            ],
+            [
+              "Mulbekh",
+              "Rock-cut Maitreya (Chamba), Kargil"
+            ],
+            [
+              "Gurdwara Pathar Sahib",
+              "Near Leh, linked with Guru Nanak"
+            ],
+            [
+              "Jama Masjid, Leh",
+              "17th century"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ladakh has **no inscribed World Heritage Site** (2026). The **Cold Desert Cultural Landscape of India**, which covers Leh-Kargil and Spiti and includes Alchi and Hemis, is on the **tentative list**."
+        },
+        {
+          "type": "table",
+          "title": "Power",
+          "headers": [
+            "Project",
+            "River / place",
+            "Capacity"
+          ],
+          "rows": [
+            [
+              "Nimoo Bazgo",
+              "Indus",
+              "45 MW"
+            ],
+            [
+              "Chutak",
+              "Suru",
+              "44 MW"
+            ],
+            [
+              "Puga Valley",
+              "Changthang",
+              "Geothermal field under development"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Minerals",
+          "rows": [
+            [
+              "Borax and sulphur",
+              "Puga Valley"
+            ],
+            [
+              "Chromite",
+              "Indus suture belt, Drass"
+            ],
+            [
+              "Others",
+              "Limestone, gypsum, copper"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Transport and institutions",
+          "rows": [
+            [
+              "Kushok Bakula Rimpochee Airport",
+              "Leh: India's highest commercial airport, about 3,256 m"
+            ],
+            [
+              "Other airfields",
+              "Kargil, Nyoma and Daulat Beg Oldi (advanced landing ground)"
+            ],
+            [
+              "Zojila Tunnel",
+              "About 13 km; breakthrough in June 2026; will give all-weather access from Kashmir"
+            ],
+            [
+              "Institutes",
+              "University of Ladakh; Central Institute of Buddhist Studies; National Institute of Sowa Rigpa"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Pair the projects",
+          "text": "**Nimoo Bazgo** is on the **Indus**, near Nimmu. **Chutak** is on the **Suru**, near Kargil."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Ladakh became a Union Territory without a legislature on 31 October 2019.",
+    "Largest UT by area; 1 Lok Sabha seat and no Rajya Sabha seat.",
+    "Eight districts since October 2026; Sankoo is the latest.",
+    "Animal: snow leopard; bird: black-necked crane; tree: juniper; flower: Himalayan blue poppy.",
+    "Zorawar Singh began the Dogra conquest of Ladakh in 1834.",
+    "Hemis is the largest national park in India.",
+    "Ramsar sites: Tso Moriri (2002) and Tso Kar (2020).",
+    "Mig La (19,400 ft) has the highest motorable road in the world.",
+    "Siachen Glacier feeds the Nubra river.",
+    "Zanskar joins the Indus at Nimmu; Kargil is on the Suru.",
+    "Nimoo Bazgo is on the Indus; Chutak is on the Suru.",
+    "Hanle has India's first Dark Sky Reserve.",
+    "Buddhist chanting of Ladakh: UNESCO intangible heritage, 2012.",
+    "GI: Raktsey Karpo apricot, Ladakhi pashmina, wood carving, seabuckthorn."
+  ],
+  "mindmap": {
+    "center": "Ladakh",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "UT since 31 Oct 2019",
+          "Leh and Kargil",
+          "No Assembly; LG rules",
+          "8 districts (2026)"
+        ]
+      },
+      {
+        "label": "Symbols",
+        "children": [
+          "Snow leopard",
+          "Black-necked crane",
+          "Juniper",
+          "Himalayan blue poppy"
+        ]
+      },
+      {
+        "label": "Mountains and passes",
+        "children": [
+          "Karakoram, Siachen",
+          "Mig La: 19,400 ft",
+          "Khardung La: Nubra",
+          "Zoji La: Srinagar"
+        ]
+      },
+      {
+        "label": "Rivers and lakes",
+        "children": [
+          "Indus and Zanskar",
+          "Shyok, Nubra, Suru",
+          "Pangong Tso",
+          "Tso Moriri, Tso Kar"
+        ]
+      },
+      {
+        "label": "Wildlife and sky",
+        "children": [
+          "Hemis: largest NP",
+          "Kiang, Bactrian camel",
+          "Hanle Dark Sky Reserve"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Hemis festival, Losar",
+          "Cham, Shondol, Jabro",
+          "Changpa, Brokpa, Balti",
+          "Buddhist chanting (2012)"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Apricot, pashmina GI",
+          "Nimoo Bazgo, Chutak",
+          "Puga geothermal"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "The Shondol dance was once performed here for the king.",
+    "The Dard-speaking Brokpa people live in its Dha-Hanu villages.",
+    "Its GI-tagged Raktsey Karpo apricot has a white seed stone.",
+    "Double-humped Bactrian camels live in its Nubra Valley.",
+    "India's first Dark Sky Reserve is at Hanle here.",
+    "Its Hemis National Park is the largest national park in India.",
+    "The Siachen Glacier and Pangong Tso are here.",
+    "This cold desert Union Territory has its main offices at Leh and Kargil."
+  ]
+}

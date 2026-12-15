@@ -1,0 +1,366 @@
+[
+  {
+    "id": "karnataka-01",
+    "q": "In which year was Mysore State renamed Karnataka?",
+    "options": [
+      "1960",
+      "1956",
+      "1973",
+      "1969"
+    ],
+    "answer": 2,
+    "explain": "The state was formed on 1 November 1956 as Mysore State and renamed Karnataka on 1 November 1973. Kannada Rajyotsava is celebrated on 1 November.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "karnataka-02",
+    "q": "Which is the state bird of Karnataka?",
+    "options": [
+      "Emerald dove",
+      "Indian roller",
+      "Great hornbill",
+      "Indian peafowl"
+    ],
+    "answer": 1,
+    "explain": "The Indian roller (Neelkanth) is the state bird. The state animal is the elephant and the state tree is sandalwood.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "karnataka-03",
+    "q": "Apart from Bengaluru, the Karnataka High Court has permanent benches at which two places?",
+    "options": [
+      "Dharwad and Kalaburagi",
+      "Hubballi and Shivamogga",
+      "Belagavi and Ballari",
+      "Mysuru and Mangaluru"
+    ],
+    "answer": 0,
+    "explain": "The benches at Dharwad and Kalaburagi serve north Karnataka. The court was earlier called the High Court of Mysore.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "karnataka-04",
+    "q": "Which region of Karnataka is popularly called the 'Scotland of India'?",
+    "options": [
+      "Dharwad",
+      "Sakleshpur",
+      "Chitradurga",
+      "Kodagu"
+    ],
+    "answer": 3,
+    "explain": "Kodagu (Coorg) gets the name from its misty green hills. It is also the leading coffee district of the state. Sakleshpur is called the Poor Man's Ooty.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "karnataka-05",
+    "q": "The temples of Belur and Halebidu in Karnataka were built by which dynasty?",
+    "options": [
+      "Hoysalas",
+      "Rashtrakutas",
+      "Vijayanagara rulers",
+      "Western Gangas"
+    ],
+    "answer": 0,
+    "explain": "The Hoysalas built star-shaped soapstone temples. Halebidu, then called Dwarasamudra, was their capital.",
+    "section": "history-dynasties"
+  },
+  {
+    "id": "karnataka-06",
+    "q": "Gol Gumbaz at Vijayapura, Karnataka, is the tomb of which ruler?",
+    "options": [
+      "Tipu Sultan",
+      "Quli Qutb Shah",
+      "Hyder Ali",
+      "Mohammed Adil Shah"
+    ],
+    "answer": 3,
+    "explain": "The 17th century mausoleum of Mohammed Adil Shah is famous for its huge dome and whispering gallery.",
+    "section": "history-dynasties"
+  },
+  {
+    "id": "karnataka-07",
+    "q": "Badami, Aihole and Pattadakal in Karnataka are linked with which dynasty?",
+    "options": [
+      "Pallavas",
+      "Hoysalas",
+      "Early Chalukyas",
+      "Bahmanis"
+    ],
+    "answer": 2,
+    "explain": "These sites on the Malaprabha belt show how Chalukya temple architecture developed. Badami (Vatapi) was the capital.",
+    "section": "history-dynasties"
+  },
+  {
+    "id": "karnataka-08",
+    "q": "The Kaveri river rises at Talakaveri in which district of Karnataka?",
+    "options": [
+      "Shivamogga",
+      "Kodagu",
+      "Hassan",
+      "Chikkamagaluru"
+    ],
+    "answer": 1,
+    "explain": "Talakaveri lies in the Brahmagiri hills of Kodagu. The river flows east through Tamil Nadu to the Bay of Bengal.",
+    "section": "geography"
+  },
+  {
+    "id": "karnataka-09",
+    "q": "Jog Falls in Karnataka is formed by which river?",
+    "options": [
+      "Varahi",
+      "Ghataprabha",
+      "Aghanashini",
+      "Sharavathi"
+    ],
+    "answer": 3,
+    "explain": "Jog (Gersoppa) Falls drops about 253 m on the Sharavathi. Gokak Falls is on the Ghataprabha and Unchalli on the Aghanashini.",
+    "section": "geography"
+  },
+  {
+    "id": "karnataka-10",
+    "q": "Which is the highest peak of Karnataka?",
+    "options": [
+      "Kudremukh",
+      "Pushpagiri",
+      "Mullayanagiri",
+      "Kodachadri"
+    ],
+    "answer": 2,
+    "explain": "Mullayanagiri, about 1,925 m, stands in the Baba Budangiri range of Chikkamagaluru district.",
+    "section": "geography"
+  },
+  {
+    "id": "karnataka-11",
+    "q": "The ruins of Hampi in Karnataka stand on the bank of which river?",
+    "options": [
+      "Tungabhadra",
+      "Kaveri",
+      "Kali",
+      "Bhima"
+    ],
+    "answer": 0,
+    "explain": "Hampi, capital of the Vijayanagara Empire, lies on the Tungabhadra near Hosapete. The Tungabhadra is a tributary of the Krishna.",
+    "section": "geography"
+  },
+  {
+    "id": "karnataka-12",
+    "q": "Krishna Raja Sagar dam in Karnataka is built across which river?",
+    "options": [
+      "Tungabhadra",
+      "Kaveri",
+      "Kabini",
+      "Krishna"
+    ],
+    "answer": 1,
+    "explain": "It is named after King Krishnaraja Wadiyar IV, not the river Krishna. Brindavan Gardens lies below the dam.",
+    "section": "dams-power"
+  },
+  {
+    "id": "karnataka-13",
+    "q": "Almatti dam in Karnataka is built on which river?",
+    "options": [
+      "Kaveri",
+      "Sharavathi",
+      "Kali",
+      "Krishna"
+    ],
+    "answer": 3,
+    "explain": "Almatti is the main reservoir of the Upper Krishna Project. Linganamakki is on the Sharavathi and Supa on the Kali.",
+    "section": "dams-power"
+  },
+  {
+    "id": "karnataka-14",
+    "q": "The Kaiga nuclear power plant is located in which state?",
+    "options": [
+      "Tamil Nadu",
+      "Maharashtra",
+      "Karnataka",
+      "Gujarat"
+    ],
+    "answer": 2,
+    "explain": "Kaiga is in Uttara Kannada district and has four 220 MW units. Kudankulam is in Tamil Nadu, Kakrapar in Gujarat and Tarapur in Maharashtra.",
+    "section": "dams-power"
+  },
+  {
+    "id": "karnataka-15",
+    "q": "Which national park of Karnataka was among the first nine tiger reserves of Project Tiger in 1973?",
+    "options": [
+      "Bandipur",
+      "Anshi",
+      "Kudremukh",
+      "Bannerghatta"
+    ],
+    "answer": 0,
+    "explain": "Bandipur in Chamarajanagar was in the first batch of nine reserves. It is also part of the Nilgiri Biosphere Reserve.",
+    "section": "wildlife"
+  },
+  {
+    "id": "karnataka-16",
+    "q": "Which of these wetlands of Karnataka became a Ramsar site in 2022?",
+    "options": [
+      "Aghanashini Estuary",
+      "Ranganathittu Bird Sanctuary",
+      "Magadi Kere",
+      "Ankasamudra"
+    ],
+    "answer": 1,
+    "explain": "Ranganathittu, a group of islets in the Kaveri, was the state's first Ramsar site. The other three were added in 2024.",
+    "section": "wildlife"
+  },
+  {
+    "id": "karnataka-17",
+    "q": "Ranebennur Wildlife Sanctuary in Karnataka is known for protecting which animal?",
+    "options": [
+      "Sloth bear",
+      "Wild ass",
+      "Blackbuck",
+      "Indian bison"
+    ],
+    "answer": 2,
+    "explain": "Ranebennur protects blackbuck. For sloth bears the state has the Daroji and Gudekote sanctuaries.",
+    "section": "wildlife"
+  },
+  {
+    "id": "karnataka-18",
+    "q": "Yakshagana is a traditional dance drama of which state?",
+    "options": [
+      "Assam",
+      "Gujarat",
+      "Odisha",
+      "Karnataka"
+    ],
+    "answer": 3,
+    "explain": "Yakshagana, famous for its large headgear, is performed through the night in coastal Karnataka.",
+    "section": "culture"
+  },
+  {
+    "id": "karnataka-19",
+    "q": "Kambala, held in coastal Karnataka, is a race of which animal?",
+    "options": [
+      "Buffalo",
+      "Bull",
+      "Horse",
+      "Camel"
+    ],
+    "answer": 0,
+    "explain": "Pairs of buffaloes are run through slushy paddy tracks in Tulu Nadu.",
+    "section": "culture"
+  },
+  {
+    "id": "karnataka-20",
+    "q": "Kasuti, a GI-tagged craft of Karnataka, is a form of:",
+    "options": [
+      "Pottery",
+      "Embroidery",
+      "Metal inlay",
+      "Toy making"
+    ],
+    "answer": 1,
+    "explain": "Kasuti embroidery comes from the Dharwad region and is often done on Ilkal sarees. Bidriware is the state's metal inlay craft.",
+    "section": "culture"
+  },
+  {
+    "id": "karnataka-21",
+    "q": "Which two communities are the Particularly Vulnerable Tribal Groups (PVTGs) of Karnataka?",
+    "options": [
+      "Jenu Kuruba and Koraga",
+      "Toda and Kota",
+      "Siddi and Padhar",
+      "Chenchu and Kolam"
+    ],
+    "answer": 0,
+    "explain": "Jenu Kurubas are traditional honey gatherers. Siddi and Padhar are PVTGs of Gujarat, and Toda and Kota of Tamil Nadu.",
+    "section": "culture"
+  },
+  {
+    "id": "karnataka-22",
+    "q": "Which temple group of Karnataka was added to the UNESCO World Heritage List in 2023?",
+    "options": [
+      "Badami cave temples",
+      "Group of Monuments at Pattadakal",
+      "Group of Monuments at Hampi",
+      "Sacred Ensembles of the Hoysalas"
+    ],
+    "answer": 3,
+    "explain": "The listing covers Belur, Halebidu and Somanathapura. Hampi was listed in 1986 and Pattadakal in 1987.",
+    "section": "heritage"
+  },
+  {
+    "id": "karnataka-23",
+    "q": "The famous stone chariot at Hampi, Karnataka, stands in which temple complex?",
+    "options": [
+      "Virupaksha Temple",
+      "Chennakeshava Temple",
+      "Vittala Temple",
+      "Durga Temple"
+    ],
+    "answer": 2,
+    "explain": "The Vittala Temple is also known for its musical pillars. The stone chariot appears on the 50 rupee note.",
+    "section": "heritage"
+  },
+  {
+    "id": "karnataka-24",
+    "q": "The monolithic Gomateshwara (Bahubali) statue stands at which place in Karnataka?",
+    "options": [
+      "Aihole",
+      "Shravanabelagola",
+      "Murudeshwar",
+      "Sringeri"
+    ],
+    "answer": 1,
+    "explain": "The 17 m statue was raised by the Ganga minister Chavundaraya about 981 CE. The Mahamastakabhisheka is held once in 12 years.",
+    "section": "heritage"
+  },
+  {
+    "id": "karnataka-25",
+    "q": "Which state is the largest producer of coffee in India?",
+    "options": [
+      "Karnataka",
+      "Andhra Pradesh",
+      "Tamil Nadu",
+      "Keralam"
+    ],
+    "answer": 0,
+    "explain": "Karnataka grows about 70% of India's coffee, led by Kodagu and Chikkamagaluru.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "karnataka-26",
+    "q": "Which gold mine in Karnataka is still in operation?",
+    "options": [
+      "Lawa",
+      "Hutti",
+      "Kolar",
+      "Ramagiri"
+    ],
+    "answer": 1,
+    "explain": "Hutti is in Raichur district. Kolar Gold Fields, also in Karnataka, closed in 2001.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "karnataka-27",
+    "q": "The Central Food Technological Research Institute (CFTRI) is located in which city of Karnataka?",
+    "options": [
+      "Dharwad",
+      "Bengaluru",
+      "Mangaluru",
+      "Mysuru"
+    ],
+    "answer": 3,
+    "explain": "CFTRI is a CSIR laboratory in Mysuru. The city also has the Oriental Research Institute, which holds the Arthashastra manuscript.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "karnataka-28",
+    "q": "Which public sector bank has its head office in Bengaluru, Karnataka?",
+    "options": [
+      "Union Bank of India",
+      "Bank of Maharashtra",
+      "Canara Bank",
+      "Indian Bank"
+    ],
+    "answer": 2,
+    "explain": "Canara Bank was founded at Mangaluru in 1906 and is now based in Bengaluru. Indian Bank is in Chennai, Bank of Maharashtra in Pune and Union Bank in Mumbai.",
+    "section": "economy-institutions"
+  }
+]

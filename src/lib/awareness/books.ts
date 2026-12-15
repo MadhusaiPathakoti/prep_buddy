@@ -1,4 +1,5 @@
 import { BANKING_CHAPTERS, COMPUTER_CHAPTERS } from './meta'
+import { INDIA_CHAPTERS } from './metaIndia'
 import { GEOGRAPHY_CHAPTERS, INTERNATIONAL_CHAPTERS, POLITY_CHAPTERS, STATIC_GK_CHAPTERS } from './metaStatic'
 import type { CaChapterMeta } from './types'
 
@@ -22,6 +23,10 @@ export interface BookConfig {
   coverGradient: string
   /** Emoji on the cover spine. */
   coverIcon: string
+  /** What one chapter is called on its card ("state / UT"); "chapter" when missing. */
+  unit?: { one: string; many: string }
+  /** The book has "Guess the State" clues in its chapters. */
+  guessGame?: boolean
 }
 
 export const BOOKS: BookConfig[] = [
@@ -102,6 +107,21 @@ export const BOOKS: BookConfig[] = [
     heroGradient: 'from-rose-500 via-pink-600 to-fuchsia-700',
     coverGradient: 'from-slate-900 via-rose-900 to-fuchsia-800',
     coverIcon: '📚',
+  },
+  {
+    id: 'india',
+    name: 'Learn India',
+    icon: '🧭',
+    blurb: 'All 28 states and 8 union territories, one chapter each: symbols, rivers and dams, parks, dances, festivals, GI tags, heritage and power plants — with mind maps, a question bank, a quiz and a Guess the State game.',
+    tagline: 'Every state and union territory, one chapter each — read it, map it, then guess it.',
+    bankKey: 'learn-india',
+    gameId: 'learn-india',
+    chapters: INDIA_CHAPTERS,
+    heroGradient: 'from-orange-500 via-rose-500 to-emerald-600',
+    coverGradient: 'from-orange-800 via-slate-900 to-emerald-900',
+    coverIcon: '🧭',
+    unit: { one: 'state / UT', many: 'states & UTs' },
+    guessGame: true,
   },
 ]
 

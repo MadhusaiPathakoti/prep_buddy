@@ -1,0 +1,1198 @@
+{
+  "id": "haryana",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Haryana at a Glance",
+      "icon": "📍",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Haryana** was carved out of **Punjab** on **1 November 1966** under the **Punjab Reorganisation Act, 1966**, on the advice of the **Shah Commission**. It became the **17th state** of India. It is landlocked, surrounds **Delhi** on three sides, and shares its capital, **Chandigarh**, with Punjab."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Basic facts",
+          "rows": [
+            [
+              "State formation day",
+              "1 November 1966"
+            ],
+            [
+              "Capital",
+              "Chandigarh, a union territory shared with Punjab; planned by Le Corbusier, a Swiss-born French architect"
+            ],
+            [
+              "Area",
+              "44,212 sq km, about 1.34% of India"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 2.54 crore; literacy rate 75.55%"
+            ],
+            [
+              "Districts",
+              "23 (2026) in 6 divisions; Hansi became the 23rd in December 2025"
+            ],
+            [
+              "Largest and smallest districts",
+              "Sirsa and Faridabad"
+            ],
+            [
+              "Legislature",
+              "Unicameral; Vidhan Sabha of 90 seats"
+            ],
+            [
+              "Parliament",
+              "10 Lok Sabha seats, 5 Rajya Sabha seats"
+            ],
+            [
+              "High Court",
+              "Punjab and Haryana High Court, Chandigarh"
+            ],
+            [
+              "Languages",
+              "Hindi (official), Punjabi (second language)"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Ashim Kumar Ghosh"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Nayab Singh Saini"
+            ],
+            [
+              "First Governor",
+              "Dharma Vira"
+            ],
+            [
+              "First Chief Minister",
+              "Bhagwat Dayal Sharma"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Blackbuck"
+            ],
+            [
+              "Bird",
+              "Black francolin (Kala teetar)"
+            ],
+            [
+              "Tree",
+              "Peepal"
+            ],
+            [
+              "Flower",
+              "Lotus"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Neighbours",
+          "headers": [
+            "Direction",
+            "State or UT"
+          ],
+          "rows": [
+            [
+              "North and north-west",
+              "Punjab, Chandigarh"
+            ],
+            [
+              "North and north-east",
+              "Himachal Pradesh, Uttarakhand"
+            ],
+            [
+              "East",
+              "Uttar Pradesh, Delhi"
+            ],
+            [
+              "South and west",
+              "Rajasthan"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Divisions",
+          "headers": [
+            "Division",
+            "Districts"
+          ],
+          "rows": [
+            [
+              "Ambala",
+              "Ambala, Kurukshetra, Panchkula, Yamunanagar"
+            ],
+            [
+              "Karnal",
+              "Karnal, Kaithal, Panipat"
+            ],
+            [
+              "Rohtak",
+              "Rohtak, Bhiwani, Charkhi Dadri, Jhajjar, Sonipat"
+            ],
+            [
+              "Hisar",
+              "Hisar, Hansi, Fatehabad, Jind, Sirsa"
+            ],
+            [
+              "Gurugram",
+              "Gurugram, Mahendragarh, Rewari"
+            ],
+            [
+              "Faridabad",
+              "Faridabad, Nuh, Palwal"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Haryana in the NCR",
+          "text": "**14 districts** of Haryana are in the **National Capital Region** (2026): Faridabad, Gurugram, Nuh, Palwal, Rewari, Jhajjar, Rohtak, Sonipat, Panipat, Karnal, Jind, Bhiwani, Charkhi Dadri and Mahendragarh."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "One city, three roles",
+          "text": "**Chandigarh** is a **union territory** and the capital of both **Haryana** and **Punjab**. It does not belong to either state."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Ancient Sites and Great Battles",
+      "icon": "⚔️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The plains between the Yamuna and the Ghaggar were a centre of the **Indus Valley Civilisation**. In the 7th century, **Harshavardhana** rose to power from **Thanesar** (Kurukshetra). Because the road to Delhi passes through it, the region saw many decisive battles."
+        },
+        {
+          "type": "table",
+          "title": "Indus Valley sites",
+          "headers": [
+            "Site",
+            "District"
+          ],
+          "rows": [
+            [
+              "Rakhigarhi",
+              "Hisar region; among the largest Harappan sites"
+            ],
+            [
+              "Banawali",
+              "Fatehabad; clay model of a plough found here"
+            ],
+            [
+              "Bhirrana",
+              "Fatehabad; among the oldest Harappan-area sites"
+            ],
+            [
+              "Kunal",
+              "Fatehabad"
+            ],
+            [
+              "Farmana",
+              "Rohtak; large burial ground"
+            ],
+            [
+              "Mitathal",
+              "Bhiwani"
+            ],
+            [
+              "Tigrana",
+              "Bhiwani"
+            ],
+            [
+              "Siswal",
+              "Hisar"
+            ],
+            [
+              "Balu",
+              "Kaithal"
+            ],
+            [
+              "Jognakhera",
+              "Kurukshetra; copper smelting"
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Battles fought in Haryana",
+          "items": [
+            [
+              "1191",
+              "First Battle of **Tarain**: Prithviraj Chauhan defeats Muhammad Ghori"
+            ],
+            [
+              "1192",
+              "Second Battle of **Tarain**: Ghori defeats Prithviraj"
+            ],
+            [
+              "1526",
+              "First Battle of **Panipat**: Babur defeats Ibrahim Lodi"
+            ],
+            [
+              "1556",
+              "Second Battle of **Panipat**: Akbar's army under Bairam Khan defeats Hemu"
+            ],
+            [
+              "1739",
+              "Battle of **Karnal**: Nadir Shah defeats the Mughal emperor Muhammad Shah"
+            ],
+            [
+              "1761",
+              "Third Battle of **Panipat**: Ahmad Shah Abdali defeats the Marathas"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Three battles of Panipat",
+          "phrase": "Big Ideas, Amazing Heroes, All Memorable",
+          "letters": [
+            [
+              "B, I",
+              "Babur beat Ibrahim Lodi, 1526"
+            ],
+            [
+              "A, H",
+              "Akbar beat Hemu, 1556"
+            ],
+            [
+              "A, M",
+              "Abdali beat the Marathas, 1761"
+            ]
+          ],
+          "note": "In each pair the winner comes first. Years: 26, then 30 years later 56, then 1761."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Tarain, not Panipat",
+          "text": "The battles of **1191 and 1192** were fought at **Tarain (Taraori, near Karnal)**. **Panipat** saw the battles of **1526, 1556 and 1761**."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Rivers, Lakes, Land and Soil",
+      "icon": "🏞️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Most of the state is a flat **alluvial plain** between the **Yamuna** and the **Ghaggar**. The **Yamuna** is its only perennial river and forms most of the eastern border. The **Shivalik** hills touch the north-east, the **Aravallis** the south, and sandy land lies in the west."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Land regions",
+          "rows": [
+            [
+              "Shivalik hills",
+              "Panchkula, Ambala, Yamunanagar; Karoh Peak in the Morni Hills is the highest point"
+            ],
+            [
+              "Foothill (piedmont) plain",
+              "Strip below the Shivaliks"
+            ],
+            [
+              "Alluvial plain",
+              "Bangar (old alluvium) and khadar (new alluvium)"
+            ],
+            [
+              "Bagar",
+              "Sandy plain with dunes; Sirsa, Hisar, Bhiwani, Mahendragarh"
+            ],
+            [
+              "Aravalli outliers",
+              "Gurugram, Nuh, Faridabad, Rewari, Mahendragarh"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Rivers",
+          "headers": [
+            "River",
+            "Origin",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Yamuna",
+              "Yamunotri glacier, Uttarakhand",
+              "Eastern border with Uttar Pradesh"
+            ],
+            [
+              "Ghaggar",
+              "Shivalik hills, Himachal Pradesh",
+              "Seasonal; becomes the Hakra beyond Ottu"
+            ],
+            [
+              "Markanda",
+              "Near Nahan, Himachal Pradesh",
+              "Joins the Ghaggar system"
+            ],
+            [
+              "Tangri (Dangri)",
+              "Shivalik hills, Haryana-Himachal border",
+              "Flows past Ambala"
+            ],
+            [
+              "Saraswati (Sarsuti)",
+              "Adi Badri, Yamunanagar",
+              "Ancient river; being revived by the state"
+            ],
+            [
+              "Sahibi",
+              "Aravalli hills, Rajasthan",
+              "Reaches the Yamuna through Delhi's Najafgarh drain"
+            ],
+            [
+              "Krishnavati and Dohan",
+              "Aravalli hills, Rajasthan",
+              "Seasonal; linked with the Sahibi system"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Lake and place",
+          "headers": [
+            "Lake",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Karna Lake",
+              "Karnal"
+            ],
+            [
+              "Tilyar Lake",
+              "Rohtak"
+            ],
+            [
+              "Damdama Lake",
+              "Sohna, Gurugram"
+            ],
+            [
+              "Badkhal Lake and Surajkund",
+              "Faridabad"
+            ],
+            [
+              "Brahma Sarovar and Sannihit Sarovar",
+              "Kurukshetra"
+            ],
+            [
+              "Tikkar Taal",
+              "Morni Hills, Panchkula"
+            ],
+            [
+              "Ottu Lake",
+              "Sirsa"
+            ],
+            [
+              "Bhindawas Lake",
+              "Jhajjar"
+            ],
+            [
+              "Sultanpur Lake",
+              "Gurugram"
+            ],
+            [
+              "Kotla Lake",
+              "Nuh"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Soils",
+          "rows": [
+            [
+              "Alluvial",
+              "Ambala, Karnal, Panipat, Sonipat and most of the north and centre"
+            ],
+            [
+              "Sandy",
+              "Sirsa, Fatehabad, Hisar, Bhiwani, Mahendragarh"
+            ],
+            [
+              "Piedmont",
+              "Panchkula, Ambala, Yamunanagar foothills"
+            ],
+            [
+              "Rocky and gravelly",
+              "Aravalli area: Gurugram, Nuh, Rewari"
+            ],
+            [
+              "Saline-alkaline",
+              "Low-lying parts of Rohtak, Jind and Bhiwani"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Khadar and bangar",
+          "text": "**Khadar** is new alluvium renewed by floods and is more fertile. **Bangar** is older alluvium on higher ground."
+        }
+      ]
+    },
+    {
+      "id": "water-power",
+      "title": "Barrages, Canals and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dam or barrage and river",
+          "headers": [
+            "Work",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Hathnikund Barrage",
+              "Yamuna",
+              "Yamunanagar; replaced the old Tajewala Barrage"
+            ],
+            [
+              "Tajewala Barrage",
+              "Yamuna",
+              "19th-century work, no longer in use"
+            ],
+            [
+              "Kaushalya Dam",
+              "Kaushalya",
+              "Pinjore, Panchkula"
+            ],
+            [
+              "Ottu Barrage",
+              "Ghaggar",
+              "Sirsa"
+            ],
+            [
+              "Anangpur Dam",
+              "Seasonal Aravalli stream",
+              "Faridabad; ancient dam of the Tomar king Anangpal"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Canals",
+          "rows": [
+            [
+              "Western Yamuna Canal",
+              "Oldest canal of the state, first dug by Firoz Shah Tughlaq; starts at Hathnikund"
+            ],
+            [
+              "Bhakra Canal",
+              "Sutlej water from the Nangal side; serves Sirsa, Hisar and Fatehabad"
+            ],
+            [
+              "Gurgaon Canal",
+              "From the Yamuna at Okhla; serves Faridabad, Palwal and Nuh"
+            ],
+            [
+              "Bhiwani and Jawaharlal Nehru canals",
+              "Carry water to the dry south-west, by lift where needed"
+            ],
+            [
+              "Sutlej-Yamuna Link (SYL)",
+              "Planned canal, long disputed with Punjab"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Western or Eastern Yamuna Canal?",
+          "text": "The **Western Yamuna Canal** irrigates **Haryana**. The **Eastern Yamuna Canal** runs on the other bank and irrigates western **Uttar Pradesh**."
+        },
+        {
+          "type": "table",
+          "title": "Power plants",
+          "headers": [
+            "Plant",
+            "Type",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Panipat Thermal Power Station",
+              "Coal",
+              "Panipat"
+            ],
+            [
+              "Deenbandhu Chhotu Ram plant",
+              "Coal",
+              "Yamunanagar"
+            ],
+            [
+              "Rajiv Gandhi plant",
+              "Coal",
+              "Khedar, Hisar"
+            ],
+            [
+              "Indira Gandhi Super Thermal plant",
+              "Coal",
+              "Jhajjar; joint venture of NTPC, Haryana and Delhi"
+            ],
+            [
+              "Western Yamuna Canal station",
+              "Hydro",
+              "Yamunanagar"
+            ],
+            [
+              "Gorakhpur Haryana Anu Vidyut Pariyojana",
+              "Nuclear, under construction",
+              "Gorakhpur village, Fatehabad"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Gorakhpur is in Fatehabad",
+          "text": "The **first nuclear plant of Haryana** is coming up at **Gorakhpur village, Fatehabad district**, with four **700 MW** heavy water reactors. Do not confuse it with Gorakhpur city in Uttar Pradesh."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "National Parks, Wetlands and Breeding Centres",
+      "icon": "🦜",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "National parks",
+          "rows": [
+            [
+              "Sultanpur",
+              "Gurugram; migratory birds; Ramsar site"
+            ],
+            [
+              "Kalesar",
+              "Yamunanagar; sal forest in the Shivalik foothills"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Wildlife sanctuaries",
+          "rows": [
+            [
+              "Panchkula",
+              "Bir Shikargah, Khol Hi-Raitan"
+            ],
+            [
+              "Yamunanagar",
+              "Kalesar"
+            ],
+            [
+              "Jhajjar",
+              "Bhindawas, Khaparwas"
+            ],
+            [
+              "Kurukshetra",
+              "Chhilchhila"
+            ],
+            [
+              "Kaithal and Kurukshetra",
+              "Saraswati (Seonsar forest)"
+            ],
+            [
+              "Rewari",
+              "Nahar"
+            ],
+            [
+              "Sirsa",
+              "Abubshahar"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Breeding centres",
+          "headers": [
+            "Animal",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Vultures",
+              "Pinjore, Panchkula"
+            ],
+            [
+              "Crocodiles",
+              "Bhor Saidan, Kurukshetra"
+            ],
+            [
+              "Pheasants",
+              "Morni, Panchkula"
+            ],
+            [
+              "Chinkara",
+              "Kairu, Bhiwani"
+            ],
+            [
+              "Peacock and chinkara",
+              "Jhabua, Rewari"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Two Ramsar sites",
+          "text": "**Sultanpur National Park (Gurugram)** and **Bhindawas Wildlife Sanctuary (Jhajjar)** became the first Ramsar sites of the state in **2021**. They are its only two (as of December 2026)."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "No tiger reserve",
+          "text": "Haryana has **two national parks** but **no tiger reserve**. Tigers are only occasional visitors to Kalesar from Rajaji (Uttarakhand)."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Fairs, Crafts and GI Tags",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Folk dances and theatre",
+          "rows": [
+            [
+              "Dhamal",
+              "Danced by men in the Ahirwal area, with the been and drums"
+            ],
+            [
+              "Phag",
+              "Danced by farmers in the month of Phalgun"
+            ],
+            [
+              "Daph",
+              "Spring dance to the daph drum"
+            ],
+            [
+              "Loor",
+              "Women's dance around Holi"
+            ],
+            [
+              "Gugga",
+              "Procession dance in honour of Gugga Pir"
+            ],
+            [
+              "Khoria",
+              "Women's dance at weddings"
+            ],
+            [
+              "Ghoomar",
+              "Women's circle dance of the Rajasthan border area"
+            ],
+            [
+              "Jhumar",
+              "Women's dance named after a forehead ornament"
+            ],
+            [
+              "Saang",
+              "Folk theatre with song; Pandit Lakhmi Chand is its most famous name"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Fairs and festivals",
+          "headers": [
+            "Event",
+            "Place or meaning"
+          ],
+          "rows": [
+            [
+              "Surajkund International Crafts Mela",
+              "Faridabad, every February since 1987"
+            ],
+            [
+              "International Gita Mahotsav",
+              "Kurukshetra, around Gita Jayanti"
+            ],
+            [
+              "Pinjore Heritage Festival",
+              "Pinjore Gardens, Panchkula"
+            ],
+            [
+              "Gopal Mochan Fair",
+              "Yamunanagar, at Kartik Purnima"
+            ],
+            [
+              "Masani Fair",
+              "Sheetla Mata temple, Gurugram"
+            ],
+            [
+              "Gugga Naumi",
+              "Honours the snake deity Gugga Pir"
+            ],
+            [
+              "Teej, Gangaur, Lohri, Baisakhi",
+              "Seasonal festivals"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI products",
+          "rows": [
+            [
+              "Phulkari embroidery",
+              "Shared with Punjab and Rajasthan"
+            ],
+            [
+              "Basmati rice",
+              "Shared with other northern states; GI in 2016"
+            ],
+            [
+              "Sirsa Kinnow",
+              "First fruit from the state with a GI tag (2026)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Dress and crafts",
+          "rows": [
+            [
+              "Women",
+              "Daaman (long skirt), kurti and chunder (head cloth)"
+            ],
+            [
+              "Men",
+              "Dhoti, kurta, pagri and jutti"
+            ],
+            [
+              "Panipat",
+              "Durries, carpets and handloom"
+            ],
+            [
+              "Rewari",
+              "Brass ware"
+            ],
+            [
+              "Jhajjar",
+              "Pottery (surahi)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "No Scheduled Tribes",
+          "text": "Haryana has **no notified Scheduled Tribe**. Its main communities include Jats, Ahirs, Gujjars, Rajputs, Rors, Meos and Banias. Punjab, Delhi and Chandigarh have no notified tribes either."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "Temples and Monuments",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Kurukshetra** is called the **Dharmakshetra**, the field of the Mahabharata war. At **Jyotisar** Lord Krishna is believed to have given the **Bhagavad Gita** to Arjuna."
+        },
+        {
+          "type": "table",
+          "title": "Place and district",
+          "headers": [
+            "Site",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Jyotisar",
+              "Kurukshetra",
+              "Birthplace of the Gita"
+            ],
+            [
+              "Brahma Sarovar",
+              "Kurukshetra",
+              "Huge tank; solar eclipse bathing fair"
+            ],
+            [
+              "Sthaneshwar Mahadev Temple",
+              "Thanesar, Kurukshetra",
+              "Shiva"
+            ],
+            [
+              "Bhadrakali (Devikoop) Temple",
+              "Thanesar, Kurukshetra",
+              "Shakti Peetha"
+            ],
+            [
+              "Mata Mansa Devi Temple",
+              "Panchkula",
+              "Major Navaratri fair"
+            ],
+            [
+              "Sheetla Mata Temple",
+              "Gurugram",
+              "Goddess Sheetla"
+            ],
+            [
+              "Agroha Dham",
+              "Hisar",
+              "Linked with Maharaja Agrasen"
+            ],
+            [
+              "Shiv Kund",
+              "Sohna",
+              "Hot sulphur springs"
+            ],
+            [
+              "Surajkund",
+              "Faridabad",
+              "10th-century sun-shaped tank of the Tomar king Surajpal"
+            ],
+            [
+              "Pinjore (Yadavindra) Gardens",
+              "Panchkula",
+              "Mughal-style terraced garden"
+            ],
+            [
+              "Sheikh Chilli's Tomb",
+              "Thanesar",
+              "Marble tomb of a Sufi saint"
+            ],
+            [
+              "Kabuli Bagh Mosque",
+              "Panipat",
+              "Built by Babur after 1526"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Agrasen link",
+          "text": "**Agroha** in Hisar district was the capital of **Maharaja Agrasen**. The **Hisar airport** is named after him."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Farming, Minerals and Industry",
+      "icon": "🌾",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Haryana was a heartland of the **Green Revolution**. **Wheat** and **rice** are its main crops, and it is among the largest contributors of food grain to the **Central Pool**. It is also a major maker of **cars, two-wheelers and tractors**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Crops",
+          "rows": [
+            [
+              "Kharif",
+              "Rice, bajra, jowar, maize, pulses"
+            ],
+            [
+              "Rabi",
+              "Wheat, gram, barley, mustard"
+            ],
+            [
+              "Commercial",
+              "Cotton (Sirsa, Fatehabad, Hisar), sugarcane"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "City and its industry",
+          "headers": [
+            "City",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Gurugram-Manesar",
+              "Cars (Maruti Suzuki), two-wheelers, IT services"
+            ],
+            [
+              "Faridabad",
+              "Tractors and engineering"
+            ],
+            [
+              "Panipat",
+              "Textiles (\"City of Weavers\"); oil refinery; 2G ethanol plant"
+            ],
+            [
+              "Yamunanagar",
+              "Plywood and paper"
+            ],
+            [
+              "Ambala",
+              "Scientific instruments"
+            ],
+            [
+              "Hisar",
+              "Steel"
+            ],
+            [
+              "Karnal",
+              "Basmati rice; \"Rice Bowl of Haryana\""
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Minerals",
+          "items": [
+            "The state is poor in metals. It has **slate, limestone, marble, dolomite, quartz** and **silica sand**, mostly in the Aravalli belt around **Mahendragarh**.",
+            "Minor minerals such as sand, gravel and boulders come from river beds and foothills."
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Head offices in Gurugram",
+          "rows": [
+            [
+              "POWERGRID",
+              "Power transmission"
+            ],
+            [
+              "REC Limited",
+              "Finance for the power sector"
+            ],
+            [
+              "RITES",
+              "Transport consultancy"
+            ],
+            [
+              "International Solar Alliance",
+              "World body for solar energy, launched by India and France"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "ISA in Gurugram",
+          "text": "The **International Solar Alliance (ISA)** has its headquarters at the National Institute of Solar Energy campus, **Gwal Pahari, Gurugram**. It was announced at the Paris climate meeting in **2015**."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutes, Airports and Sports",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Institute and place",
+          "headers": [
+            "Institute",
+            "Place"
+          ],
+          "rows": [
+            [
+              "ICAR-National Dairy Research Institute (NDRI)",
+              "Karnal"
+            ],
+            [
+              "ICAR-Indian Institute of Wheat and Barley Research",
+              "Karnal"
+            ],
+            [
+              "ICAR-National Bureau of Animal Genetic Resources",
+              "Karnal"
+            ],
+            [
+              "ICAR-Central Soil Salinity Research Institute",
+              "Karnal"
+            ],
+            [
+              "ICAR-Central Institute for Research on Buffaloes",
+              "Hisar"
+            ],
+            [
+              "Chaudhary Charan Singh Haryana Agricultural University",
+              "Hisar; one of Asia's largest farm universities"
+            ],
+            [
+              "National Brain Research Centre",
+              "Manesar, Gurugram"
+            ],
+            [
+              "National Cancer Institute (AIIMS)",
+              "Jhajjar"
+            ],
+            [
+              "NIFTEM (food technology)",
+              "Kundli, Sonipat"
+            ],
+            [
+              "NIT",
+              "Kurukshetra"
+            ],
+            [
+              "IIM",
+              "Rohtak"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airports and sports",
+          "rows": [
+            [
+              "Maharaja Agrasen Airport",
+              "Hisar; scheduled flights began in April 2025"
+            ],
+            [
+              "Ambala Air Force Station",
+              "First base of India's Rafale fighters"
+            ],
+            [
+              "Sirsa",
+              "Air Force station"
+            ],
+            [
+              "Karnal, Pinjore (Kalka)",
+              "Airstrips"
+            ],
+            [
+              "Motilal Nehru School of Sports",
+              "Rai, Sonipat"
+            ],
+            [
+              "Chaudhary Bansi Lal Cricket Stadium",
+              "Lahli, Rohtak"
+            ],
+            [
+              "Bhiwani",
+              "Nursery of boxers, called \"Mini Cuba\""
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Karnal cluster",
+          "text": "If an ICAR question offers **dairy, wheat, animal genetics** or **soil salinity**, the city is **Karnal**. If it is **buffaloes**, the city is **Hisar**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Formed on 1 November 1966 from Punjab as the 17th state, on the advice of the Shah Commission.",
+    "Capital Chandigarh, shared with Punjab; common Punjab and Haryana High Court.",
+    "90 Assembly, 10 Lok Sabha and 5 Rajya Sabha seats; 23 districts (2026), Hansi the newest.",
+    "Symbols: blackbuck, black francolin, peepal, lotus.",
+    "Panipat battles: 1526 (Babur-Ibrahim Lodi), 1556 (Akbar-Hemu), 1761 (Abdali-Marathas).",
+    "Tarain battles: 1191 and 1192. Battle of Karnal: 1739, Nadir Shah.",
+    "Indus sites: Rakhigarhi, Banawali, Bhirrana, Kunal, Farmana, Mitathal.",
+    "Yamuna is the only perennial river; Hathnikund Barrage replaced Tajewala.",
+    "National parks: Sultanpur (Gurugram) and Kalesar (Yamunanagar).",
+    "Ramsar sites: Sultanpur and Bhindawas (2021).",
+    "Vulture breeding centre: Pinjore. Crocodile breeding centre: Bhor Saidan.",
+    "Surajkund Crafts Mela: Faridabad, every February since 1987.",
+    "GI: Phulkari and Basmati (shared), Sirsa Kinnow (2026).",
+    "Nuclear plant under construction at Gorakhpur, Fatehabad.",
+    "Karnal: NDRI, wheat, animal genetics and soil salinity institutes. Hisar: buffalo institute and CCSHAU.",
+    "Gurugram: International Solar Alliance, POWERGRID, REC and RITES."
+  ],
+  "mindmap": {
+    "center": "Haryana",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "1 Nov 1966, 17th state",
+          "Capital Chandigarh",
+          "23 districts (2026)",
+          "90 MLAs, 10 LS, 5 RS"
+        ]
+      },
+      {
+        "label": "History",
+        "children": [
+          "Rakhigarhi, Banawali",
+          "Tarain: 1191, 1192",
+          "Panipat: 1526, 1556, 1761",
+          "Karnal: 1739"
+        ]
+      },
+      {
+        "label": "Water and power",
+        "children": [
+          "Yamuna: Hathnikund",
+          "Western Yamuna Canal",
+          "Kaushalya Dam, Pinjore",
+          "Gorakhpur nuclear plant"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Sultanpur (Ramsar)",
+          "Bhindawas (Ramsar)",
+          "Kalesar National Park",
+          "Pinjore vulture centre"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Surajkund Mela",
+          "Phag, Dhamal, Loor, Saang",
+          "Phulkari, Sirsa Kinnow",
+          "Gita Mahotsav"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Wheat, rice, cotton",
+          "Gurugram: cars, IT",
+          "Panipat: textiles",
+          "Ambala: instruments"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "NDRI, wheat: Karnal",
+          "CIRB, CCSHAU: Hisar",
+          "NBRC: Manesar",
+          "ISA: Gurugram"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "A vulture conservation and breeding centre runs at Pinjore in this state.",
+    "A crocodile breeding centre works at Bhor Saidan here.",
+    "The Harappan town of Rakhigarhi lies in its dry western plains.",
+    "The International Solar Alliance has its headquarters in this state.",
+    "A crafts mela has been held beside its sun-shaped Surajkund tank every February since 1987.",
+    "The National Dairy Research Institute is at Karnal here.",
+    "Three battles of Panipat were fought on its soil.",
+    "Carved out of Punjab in 1966, it surrounds Delhi on three sides and has Chandigarh as its capital."
+  ]
+}

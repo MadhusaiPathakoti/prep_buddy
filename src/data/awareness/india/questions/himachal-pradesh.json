@@ -1,0 +1,366 @@
+[
+  {
+    "id": "himachal-pradesh-01",
+    "q": "On which date did Himachal Pradesh become a full-fledged state?",
+    "options": [
+      "1 November 1956",
+      "1 November 1966",
+      "25 January 1971",
+      "15 April 1948"
+    ],
+    "answer": 2,
+    "explain": "Himachal Pradesh was formed on 15 April 1948, became a UT on 1 November 1956 and the 18th state on 25 January 1971.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "himachal-pradesh-02",
+    "q": "Which city is the winter (second) capital of Himachal Pradesh?",
+    "options": [
+      "Dharamshala",
+      "Mandi",
+      "Solan",
+      "Kullu"
+    ],
+    "answer": 0,
+    "explain": "Shimla is the main capital. The winter session of the Assembly is held at Dharamshala in Kangra district.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "himachal-pradesh-03",
+    "q": "The western tragopan is the state bird of which state?",
+    "options": [
+      "Uttarakhand",
+      "Sikkim",
+      "Nagaland",
+      "Himachal Pradesh"
+    ],
+    "answer": 3,
+    "explain": "The western tragopan is locally called Jujurana. Uttarakhand has the Himalayan monal, Sikkim the blood pheasant and Nagaland the Blyth's tragopan.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "himachal-pradesh-04",
+    "q": "Which was the least urbanised state of India in Census 2011?",
+    "options": [
+      "Bihar",
+      "Himachal Pradesh",
+      "Assam",
+      "Odisha"
+    ],
+    "answer": 1,
+    "explain": "Only about 10% of the people of Himachal Pradesh lived in towns. Bihar came next with about 11%.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "himachal-pradesh-05",
+    "q": "Who was the first Chief Minister of Himachal Pradesh, called its maker?",
+    "options": [
+      "Virbhadra Singh",
+      "Y. S. Parmar",
+      "Shanta Kumar",
+      "Prem Kumar Dhumal"
+    ],
+    "answer": 1,
+    "explain": "Dr Y. S. Parmar led the movement for statehood and headed the government in 1971. The farm and forest university at Nauni, Solan is named after him.",
+    "section": "history"
+  },
+  {
+    "id": "himachal-pradesh-06",
+    "q": "The 1972 agreement between Indira Gandhi and Z. A. Bhutto was signed at which place in Himachal Pradesh?",
+    "options": [
+      "Dharamshala",
+      "Manali",
+      "Dalhousie",
+      "Shimla"
+    ],
+    "answer": 3,
+    "explain": "The Shimla Agreement followed the 1971 war. It turned the ceasefire line in Jammu and Kashmir into the Line of Control.",
+    "section": "history"
+  },
+  {
+    "id": "himachal-pradesh-07",
+    "q": "Which pass connects the Lahaul and Spiti valleys of Himachal Pradesh?",
+    "options": [
+      "Kunzum",
+      "Rohtang",
+      "Jalori",
+      "Shipki La"
+    ],
+    "answer": 0,
+    "explain": "Kunzum Pass joins Lahaul with Spiti, near Chandratal lake. Rohtang joins Kullu with Lahaul.",
+    "section": "geography"
+  },
+  {
+    "id": "himachal-pradesh-08",
+    "q": "The Atal Tunnel in Himachal Pradesh passes under which pass?",
+    "options": [
+      "Baralacha La",
+      "Saach",
+      "Rohtang",
+      "Kunzum"
+    ],
+    "answer": 2,
+    "explain": "The 9.02 km tunnel opened on 3 October 2020. It gives Lahaul all-weather access from Manali.",
+    "section": "geography"
+  },
+  {
+    "id": "himachal-pradesh-09",
+    "q": "Reo Purgyil, the highest peak of Himachal Pradesh, is in which district?",
+    "options": [
+      "Chamba",
+      "Kullu",
+      "Sirmaur",
+      "Kinnaur"
+    ],
+    "answer": 3,
+    "explain": "Reo Purgyil (Leo Pargial) is about 6,816 m high and stands near the Tibet border in Kinnaur.",
+    "section": "geography"
+  },
+  {
+    "id": "himachal-pradesh-10",
+    "q": "Khajjiar, known as the 'Mini Switzerland of India', is in which district of Himachal Pradesh?",
+    "options": [
+      "Mandi",
+      "Chamba",
+      "Solan",
+      "Una"
+    ],
+    "answer": 1,
+    "explain": "Khajjiar is a meadow with a small lake, between Dalhousie and Chamba town.",
+    "section": "geography"
+  },
+  {
+    "id": "himachal-pradesh-11",
+    "q": "Gobind Sagar is the reservoir of which dam?",
+    "options": [
+      "Pong Dam",
+      "Pandoh Dam",
+      "Bhakra Dam",
+      "Chamera Dam"
+    ],
+    "answer": 2,
+    "explain": "Gobind Sagar lies in Bilaspur on the Sutlej. The reservoir of Pong Dam on the Beas is Maharana Pratap Sagar.",
+    "section": "rivers-dams"
+  },
+  {
+    "id": "himachal-pradesh-12",
+    "q": "The Chamera hydropower project in Himachal Pradesh is on which river?",
+    "options": [
+      "Ravi",
+      "Beas",
+      "Sutlej",
+      "Chenab"
+    ],
+    "answer": 0,
+    "explain": "Chamera I, II and III are in Chamba district and are run by NHPC. Pong and Pandoh are on the Beas.",
+    "section": "rivers-dams"
+  },
+  {
+    "id": "himachal-pradesh-13",
+    "q": "The Chenab is formed by the meeting of which two streams in Lahaul, Himachal Pradesh?",
+    "options": [
+      "Giri and Tons",
+      "Uhl and Parvati",
+      "Chandra and Bhaga",
+      "Spiti and Baspa"
+    ],
+    "answer": 2,
+    "explain": "Chandra and Bhaga meet at Tandi, so the river is also called Chandrabhaga.",
+    "section": "rivers-dams"
+  },
+  {
+    "id": "himachal-pradesh-14",
+    "q": "The 1,500 MW Nathpa Jhakri hydropower project of Himachal Pradesh is on which river?",
+    "options": [
+      "Sutlej",
+      "Beas",
+      "Ravi",
+      "Yamuna"
+    ],
+    "answer": 0,
+    "explain": "Nathpa Jhakri is run by SJVN. Bhakra and Kol Dam are also on the Sutlej.",
+    "section": "rivers-dams"
+  },
+  {
+    "id": "himachal-pradesh-15",
+    "q": "The Sutlej river enters India through which pass?",
+    "options": [
+      "Nathu La",
+      "Lipulekh",
+      "Zoji La",
+      "Shipki La"
+    ],
+    "answer": 3,
+    "explain": "The Sutlej rises near Rakas Tal in Tibet and enters Kinnaur district of Himachal Pradesh at Shipki La. Nathu La is in Sikkim and Lipulekh in Uttarakhand.",
+    "section": "rivers-dams"
+  },
+  {
+    "id": "himachal-pradesh-16",
+    "q": "Which national park of Himachal Pradesh is a UNESCO World Heritage Site?",
+    "options": [
+      "Pin Valley National Park",
+      "Great Himalayan National Park",
+      "Inderkilla National Park",
+      "Simbalbara National Park"
+    ],
+    "answer": 1,
+    "explain": "Great Himalayan National Park in Kullu was listed as a natural site in 2014.",
+    "section": "wildlife"
+  },
+  {
+    "id": "himachal-pradesh-17",
+    "q": "Pin Valley National Park, a cold-desert home of the snow leopard, is in which state or UT?",
+    "options": [
+      "Ladakh",
+      "Himachal Pradesh",
+      "Uttarakhand",
+      "Sikkim"
+    ],
+    "answer": 1,
+    "explain": "Pin Valley is in the Spiti region. It is a part of the Cold Desert Biosphere Reserve.",
+    "section": "wildlife"
+  },
+  {
+    "id": "himachal-pradesh-18",
+    "q": "Which of the following is a Ramsar site in Himachal Pradesh?",
+    "options": [
+      "Wular Lake",
+      "Tsomoriri",
+      "Asan Barrage",
+      "Renuka Lake"
+    ],
+    "answer": 3,
+    "explain": "Renuka, Pong Dam Lake and Chandratal are the three sites. Wular is in Jammu & Kashmir, Tsomoriri in Ladakh and Asan Barrage in Uttarakhand.",
+    "section": "wildlife"
+  },
+  {
+    "id": "himachal-pradesh-19",
+    "q": "The Minjar Fair of Himachal Pradesh is held at:",
+    "options": [
+      "Chamba",
+      "Rampur",
+      "Mandi",
+      "Bilaspur"
+    ],
+    "answer": 0,
+    "explain": "Minjar stands for the silky flower of maize, and people pray for a good crop. The Lavi trade fair is held at Rampur.",
+    "section": "culture"
+  },
+  {
+    "id": "himachal-pradesh-20",
+    "q": "Nati is a popular folk dance of which state?",
+    "options": [
+      "Uttarakhand",
+      "Punjab",
+      "Himachal Pradesh",
+      "Haryana"
+    ],
+    "answer": 2,
+    "explain": "Nati is a slow group dance of Kullu, Shimla and Sirmaur. Chham is the masked dance of monks in Spiti.",
+    "section": "culture"
+  },
+  {
+    "id": "himachal-pradesh-21",
+    "q": "Chamba Rumal, a GI-tagged craft of Himachal Pradesh, is a form of:",
+    "options": [
+      "Block printing",
+      "Wood carving",
+      "Metal casting",
+      "Embroidery"
+    ],
+    "answer": 3,
+    "explain": "Chamba Rumal uses a double stitch, so the design looks the same on both sides of the cloth.",
+    "section": "culture"
+  },
+  {
+    "id": "himachal-pradesh-22",
+    "q": "The Gaddi tribe, known for herding sheep and goats, lives mainly in which state?",
+    "options": [
+      "Rajasthan",
+      "Himachal Pradesh",
+      "Gujarat",
+      "Sikkim"
+    ],
+    "answer": 1,
+    "explain": "Gaddis live in Chamba and Kangra, around the Dhauladhar range. Kinnauras and Lahaulas are other tribes of the state.",
+    "section": "culture"
+  },
+  {
+    "id": "himachal-pradesh-23",
+    "q": "Tabo Monastery, called the 'Ajanta of the Himalayas', is in which valley of Himachal Pradesh?",
+    "options": [
+      "Kangra",
+      "Kullu",
+      "Spiti",
+      "Pangi"
+    ],
+    "answer": 2,
+    "explain": "Tabo was founded in 996 CE and is known for its wall paintings. Key and Dhankar are other monasteries of Spiti.",
+    "section": "heritage"
+  },
+  {
+    "id": "himachal-pradesh-24",
+    "q": "The hill railway of Himachal Pradesh that is a UNESCO World Heritage Site runs between Shimla and:",
+    "options": [
+      "Kalka",
+      "Pathankot",
+      "Chandigarh",
+      "Una"
+    ],
+    "answer": 0,
+    "explain": "The Kalka-Shimla Railway was added in 2008 to the Mountain Railways of India, along with the Darjeeling and Nilgiri lines.",
+    "section": "heritage"
+  },
+  {
+    "id": "himachal-pradesh-25",
+    "q": "The Hidimba Devi Temple, built of wood in pagoda style, is at which place in Himachal Pradesh?",
+    "options": [
+      "Shimla",
+      "Dharamshala",
+      "Manali",
+      "Chamba"
+    ],
+    "answer": 2,
+    "explain": "The temple stands in a deodar forest and is named after Hidimba, wife of Bhima in the Mahabharata.",
+    "section": "heritage"
+  },
+  {
+    "id": "himachal-pradesh-26",
+    "q": "The ICAR-Central Potato Research Institute is located at:",
+    "options": [
+      "Shimla",
+      "Jalandhar",
+      "Palampur",
+      "Nainital"
+    ],
+    "answer": 0,
+    "explain": "CPRI is at Shimla. Palampur has CSIR-IHBT, which works on Himalayan plants and bioresources.",
+    "section": "economy"
+  },
+  {
+    "id": "himachal-pradesh-27",
+    "q": "Which town of Himachal Pradesh is known as the 'Mushroom City of India'?",
+    "options": [
+      "Mandi",
+      "Hamirpur",
+      "Una",
+      "Solan"
+    ],
+    "answer": 3,
+    "explain": "Solan has the ICAR-Directorate of Mushroom Research. Nearby Baddi is a big centre of medicine making.",
+    "section": "economy"
+  },
+  {
+    "id": "himachal-pradesh-28",
+    "q": "Rock salt is mined at Drang and Gumma in which state?",
+    "options": [
+      "Gujarat",
+      "Himachal Pradesh",
+      "Rajasthan",
+      "Tamil Nadu"
+    ],
+    "answer": 1,
+    "explain": "Drang and Gumma are in Mandi district. Gujarat and Tamil Nadu make salt mainly from sea water.",
+    "section": "economy"
+  }
+]

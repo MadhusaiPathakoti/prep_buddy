@@ -1,0 +1,814 @@
+{
+  "id": "jammu-kashmir",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Jammu & Kashmir at a Glance",
+      "icon": "🏞️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Status",
+              "Union Territory with a legislature, since 31 October 2019"
+            ],
+            [
+              "Capitals",
+              "Srinagar (summer) and Jammu (winter)"
+            ],
+            [
+              "Area",
+              "About 42,241 sq km under Indian administration"
+            ],
+            [
+              "Districts",
+              "20: ten in Jammu division and ten in Kashmir division"
+            ],
+            [
+              "Legislature",
+              "Legislative Assembly with 90 elected seats; the LG may nominate up to 5 more members. No Legislative Council."
+            ],
+            [
+              "Parliament seats",
+              "Lok Sabha 5, Rajya Sabha 4"
+            ],
+            [
+              "High Court",
+              "High Court of Jammu & Kashmir and Ladakh, with wings at Srinagar and Jammu"
+            ],
+            [
+              "Official languages",
+              "Kashmiri, Dogri, Urdu, Hindi and English (Act of 2020)"
+            ],
+            [
+              "Neighbours",
+              "Ladakh (east), Himachal Pradesh and Punjab (south), Pakistan and territory under its occupation (west and north)"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 1.23 crore, excluding Ladakh"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "About 67.2% for the former state, including Ladakh"
+            ],
+            [
+              "Lieutenant Governor (Dec 2026)",
+              "Manoj Sinha"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Omar Abdullah"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Symbols",
+          "rows": [
+            [
+              "Animal",
+              "Hangul (Kashmir stag)"
+            ],
+            [
+              "Bird",
+              "Kalij pheasant (declared in 2021)"
+            ],
+            [
+              "Tree",
+              "Chinar"
+            ],
+            [
+              "Flower",
+              "Lotus"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Firsts and nicknames",
+          "items": [
+            "Kashmir is called **Paradise on Earth**; Jammu is the **City of Temples**.",
+            "Won its first **Ranji Trophy** title in the **2025-26** season, beating Karnataka on first-innings lead.",
+            "**Pampore** is the saffron town; **Pulwama** is known as the Anand of Kashmir for its milk."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Old bird, new bird",
+          "text": "The **black-necked crane** was the bird of the former state. It now belongs to **Ladakh**. The bird of the UT of Jammu & Kashmir is the **Kalij pheasant**."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Kings, Accession and Reorganisation",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Timeline",
+          "items": [
+            [
+              "8th century",
+              "Lalitaditya Muktapida of the Karkota dynasty; Martand Sun Temple."
+            ],
+            [
+              "12th century",
+              "Kalhana writes the Rajatarangini, the chronicle of the kings of Kashmir."
+            ],
+            [
+              "1586",
+              "Akbar annexes Kashmir to the Mughal Empire."
+            ],
+            [
+              "1846",
+              "Treaty of Amritsar: Dogra ruler Gulab Singh gets Kashmir from the British."
+            ],
+            [
+              "1928",
+              "The High Court is set up under Maharaja Hari Singh."
+            ],
+            [
+              "26 October 1947",
+              "Hari Singh signs the Instrument of Accession."
+            ],
+            [
+              "5 August 2019",
+              "Special status under Article 370 is ended."
+            ],
+            [
+              "31 October 2019",
+              "The state is reorganised into two Union Territories: Jammu & Kashmir, and Ladakh."
+            ],
+            [
+              "11 December 2023",
+              "The Supreme Court upholds the 2019 change to Article 370."
+            ],
+            [
+              "2024",
+              "First Assembly election after reorganisation."
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Historic places",
+          "rows": [
+            [
+              "Martand Sun Temple, Anantnag",
+              "Ruined 8th-century temple of Lalitaditya"
+            ],
+            [
+              "Hari Parbat Fort, Srinagar",
+              "Hill fort; outer wall by Akbar"
+            ],
+            [
+              "Pari Mahal, Srinagar",
+              "Terraced garden built by Dara Shikoh"
+            ],
+            [
+              "Mubarak Mandi, Jammu",
+              "Palace of the Dogra kings"
+            ],
+            [
+              "Burzahom, near Srinagar",
+              "Neolithic site with pit dwellings"
+            ],
+            [
+              "Harwan, Srinagar",
+              "Ancient Buddhist monastery with terracotta tiles"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Darbar Move",
+          "text": "The half-yearly shift of government offices between **Srinagar** and **Jammu** was started by the Dogra rulers in **1872**. It was stopped in 2021 and **restored in late 2025**."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Mountains, Passes, Rivers and Lakes",
+      "icon": "🏔️",
+      "blocks": [
+        {
+          "type": "figure",
+          "kind": "layers",
+          "title": "South to north",
+          "items": [
+            [
+              "Outer plains",
+              "Along Punjab; farming belt"
+            ],
+            [
+              "Siwaliks",
+              "Low hills"
+            ],
+            [
+              "Pir Panjal",
+              "Wall between Jammu and the Valley"
+            ],
+            [
+              "Kashmir Valley",
+              "Jhelum basin, Karewa soil"
+            ],
+            [
+              "Great Himalaya",
+              "Zoji La crosses it to Ladakh"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Passes and tunnels",
+          "rows": [
+            [
+              "Banihal Pass",
+              "Pir Panjal; links Jammu with the Kashmir Valley; Jawahar Tunnel runs below it"
+            ],
+            [
+              "Zoji La",
+              "Links Srinagar with Kargil and Leh; a 13 km tunnel achieved breakthrough in June 2026"
+            ],
+            [
+              "Peer Ki Gali",
+              "On the Mughal Road between Poonch and Shopian"
+            ],
+            [
+              "Sinthan Top",
+              "Links Kishtwar with Anantnag"
+            ],
+            [
+              "Chenani-Nashri Tunnel",
+              "About 9 km; named after Dr Syama Prasad Mookerjee"
+            ],
+            [
+              "Sonamarg Tunnel",
+              "Z-Morh; opened in January 2025"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Rivers",
+          "headers": [
+            "River",
+            "Source",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Jhelum",
+              "Verinag spring",
+              "Flows through Srinagar and Wular Lake; also called Vyeth"
+            ],
+            [
+              "Chenab",
+              "Chandra and Bhaga meet at Tandi, Himachal Pradesh",
+              "Main hydropower river of Jammu division"
+            ],
+            [
+              "Ravi",
+              "Bara Bhangal, Himachal Pradesh",
+              "Along the Punjab boundary"
+            ],
+            [
+              "Tawi",
+              "Kailash Kund, near Bhaderwah",
+              "Jammu city stands on it; joins the Chenab"
+            ],
+            [
+              "Kishanganga",
+              "Glaciers north of Sonamarg",
+              "Called Neelum across the Line of Control; joins the Jhelum"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Lakes, peaks, falls and soil",
+          "items": [
+            "Lakes: **Dal** (Srinagar), **Wular** (among Asia's largest freshwater lakes; Bandipora), Manasbal, Gangabal, Tarsar, Marsar, and Surinsar-Mansar (Jammu).",
+            "Peaks: **Kolahoi** and **Harmukh**; Trikuta Hills hold Vaishno Devi.",
+            "Waterfalls: Aharbal (Kulgam), Drung, Noori Chamb (Poonch), Siar Baba (Reasi) and Baba Dhansar.",
+            "**Karewa** (Wudur): lake-formed terraces, ideal for **saffron**, almond and walnut."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Indus and Nun-Kun",
+          "text": "After 2019 the **Indus** flows through **Ladakh**, not the UT of Jammu & Kashmir. **Nun and Kun** peaks and the Karakoram also belong to Ladakh."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and the Chenab Bridge",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dam to river",
+          "headers": [
+            "Project",
+            "River",
+            "Capacity"
+          ],
+          "rows": [
+            [
+              "Salal",
+              "Chenab (Reasi)",
+              "690 MW"
+            ],
+            [
+              "Baglihar",
+              "Chenab (Ramban)",
+              "900 MW"
+            ],
+            [
+              "Dulhasti",
+              "Chenab (Kishtwar)",
+              "390 MW"
+            ],
+            [
+              "Uri I and II",
+              "Jhelum (Baramulla)",
+              "480 MW and 240 MW"
+            ],
+            [
+              "Kishanganga",
+              "Kishanganga (Bandipora)",
+              "330 MW"
+            ],
+            [
+              "Pakal Dul",
+              "Marusudar, a Chenab tributary",
+              "1,000 MW, nearing completion (2026)"
+            ],
+            [
+              "Kiru",
+              "Chenab (Kishtwar)",
+              "624 MW, nearing completion (2026)"
+            ],
+            [
+              "Kwar and Ratle",
+              "Chenab (Kishtwar)",
+              "540 MW and 850 MW, under construction"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Chenab dams",
+          "phrase": "Salt, Butter and Dal on the Chenab",
+          "letters": [
+            [
+              "Salt",
+              "Salal"
+            ],
+            [
+              "Butter",
+              "Baglihar"
+            ],
+            [
+              "Dal",
+              "Dulhasti"
+            ]
+          ],
+          "note": "Uri is on the Jhelum, and Kishanganga is on the river of the same name."
+        },
+        {
+          "type": "text",
+          "text": "The **Chenab Rail Bridge** in **Reasi** district is the **world's highest railway arch bridge**: **359 m** above the river bed. It opened in **June 2025** on the **Udhampur-Srinagar-Baramulla** rail link. On the same line, the **Anji Khad Bridge** is India's first **cable-stayed** railway bridge."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Indus Waters Treaty",
+          "text": "Under the **1960** treaty, the western rivers (**Indus, Jhelum, Chenab**) were given mainly to Pakistan, and the eastern rivers (**Ravi, Beas, Sutlej**) to India. India put the treaty **in abeyance in April 2025**."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Hangul, Markhor and Wetlands",
+      "icon": "🦌",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "National parks",
+          "headers": [
+            "Park",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Dachigam",
+              "Near Srinagar; last main home of the hangul"
+            ],
+            [
+              "Kishtwar",
+              "High-altitude park; snow leopard, brown bear"
+            ],
+            [
+              "Kazinag",
+              "Baramulla, near the Line of Control; markhor"
+            ],
+            [
+              "City Forest (Salim Ali)",
+              "Srinagar; small, and partly turned into a golf course"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Ramsar sites (5 in 2026)",
+          "rows": [
+            [
+              "Wular Lake",
+              "1990; on the Jhelum, Bandipora"
+            ],
+            [
+              "Surinsar-Mansar Lakes",
+              "2005; twin lakes in Jammu division"
+            ],
+            [
+              "Hokera (Hokersar) Wetland",
+              "2005; near Srinagar, migratory birds"
+            ],
+            [
+              "Hygam Wetland",
+              "2022; Baramulla"
+            ],
+            [
+              "Shallbugh Wetland",
+              "2022"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Other protected areas",
+          "items": [
+            "Sanctuaries: Overa-Aru, **Hirpora** (markhor), Limber, Lachipora, Nandini, Jasrota and Ramnagar.",
+            "**Guryul Ravine**, Khonmoh: fossil site recording the Permian mass extinction.",
+            "There is **no tiger reserve** (2026)."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Deer of the Northeast and North",
+          "text": "**Hangul** = Dachigam, Kashmir. **Sangai** = Keibul Lamjao, Manipur. **Barasingha (hard-ground)** = Kanha, Madhya Pradesh."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Fairs, Tribes and Crafts",
+      "icon": "💃",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dances and folk theatre",
+          "headers": [
+            "Form",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Rouf",
+              "Women's spring and Eid dance of the Kashmir Valley"
+            ],
+            [
+              "Dumhal",
+              "Men of the Wattal community, in long robes and tall caps"
+            ],
+            [
+              "Bhand Pather",
+              "Satirical folk theatre"
+            ],
+            [
+              "Bacha Nagma",
+              "Dance by young boys in female dress at weddings"
+            ],
+            [
+              "Kud",
+              "Night dance of Jammu hills to thank the village deity"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Fairs and festivals",
+          "headers": [
+            "Event",
+            "Place / note"
+          ],
+          "rows": [
+            [
+              "Kheer Bhawani Mela",
+              "Tulmulla, Ganderbal; Kashmiri Pandits"
+            ],
+            [
+              "Amarnath Yatra",
+              "Summer pilgrimage to the ice lingam"
+            ],
+            [
+              "Bahu Mela",
+              "Bahu Fort, Jammu"
+            ],
+            [
+              "Jhiri Mela",
+              "Near Jammu; honours the farmer Baba Jitto"
+            ],
+            [
+              "Purmandal Mela",
+              "Samba district"
+            ],
+            [
+              "Tulip Festival",
+              "Indira Gandhi Memorial Tulip Garden, Srinagar"
+            ],
+            [
+              "Saffron Festival",
+              "Pampore"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI tags",
+          "rows": [
+            [
+              "Food",
+              "Kashmir saffron, Mushqbudji rice, Bhaderwah rajmash, Ramban sulai honey, Ramban anardana, Udhampur kaladi (cheese)"
+            ],
+            [
+              "Textiles",
+              "Kashmir pashmina, Kani shawl, Kashmir sozani embroidery, hand-knotted carpet"
+            ],
+            [
+              "Wood and paper",
+              "Papier-mache, Khatamband (wooden ceilings), walnut wood carving, Rajouri Chikri woodcraft"
+            ],
+            [
+              "Painting",
+              "Basohli painting (Kathua)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Tribes, dress and art",
+          "items": [
+            "Tribes: **Gujjar, Bakarwal**, Gaddi and Sippi; in **2024** Pahari Ethnic Group, Paddari, Koli and Gadda Brahmin were added as Scheduled Tribes.",
+            "Dress: **Pheran** (long loose gown), Karakul cap and Taranga (headgear).",
+            "**Basohli** is the bold-coloured early school of Pahari painting."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Seasonal herders",
+          "text": "**Gujjar-Bakarwals** take their flocks up to high meadows in summer and return to the Jammu plains in winter. This is called **transhumance**."
+        }
+      ]
+    },
+    {
+      "id": "heritage-economy",
+      "title": "Shrines, UNESCO, Minerals and Institutions",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Shrines",
+          "rows": [
+            [
+              "Vaishno Devi",
+              "Katra, Reasi district, on the Trikuta Hills"
+            ],
+            [
+              "Amarnath Cave",
+              "Anantnag district; natural ice lingam"
+            ],
+            [
+              "Raghunath and Ranbireshwar",
+              "Jammu city"
+            ],
+            [
+              "Shankaracharya Temple",
+              "Hilltop, Srinagar"
+            ],
+            [
+              "Hazratbal",
+              "Srinagar, on Dal Lake; relic of the Prophet"
+            ],
+            [
+              "Charar-e-Sharif",
+              "Budgam; saint Sheikh Noor-ud-din (Nund Rishi)"
+            ],
+            [
+              "Khanqah-e-Moula, Jamia Masjid",
+              "Srinagar; wooden architecture"
+            ],
+            [
+              "Shiv Khori",
+              "Cave shrine, Reasi"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "UNESCO links",
+          "rows": [
+            [
+              "Creative City",
+              "Srinagar: Crafts and Folk Arts, 2021"
+            ],
+            [
+              "Tentative list",
+              "Mughal Gardens in Kashmir; Neolithic settlement of Burzahom; Harwan (within Silk Road sites)"
+            ],
+            [
+              "World Heritage Sites",
+              "None inscribed (2026)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Minerals",
+          "headers": [
+            "Mineral",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Lithium",
+              "Salal-Haimana area, Reasi: 5.9 million tonnes inferred, announced in 2023"
+            ],
+            [
+              "Sapphire",
+              "Paddar, Kishtwar"
+            ],
+            [
+              "Coal",
+              "Kalakot, Rajouri"
+            ],
+            [
+              "Gypsum",
+              "Uri and Ramban area"
+            ],
+            [
+              "Limestone",
+              "Anantnag and Pulwama"
+            ],
+            [
+              "Lignite",
+              "Nichahoma, Handwara"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Institutions",
+          "rows": [
+            [
+              "Jammu division",
+              "IIT Jammu, IIM Jammu, University of Jammu, AIIMS at Vijaypur (Samba), Central University at Samba, SMVD University at Katra, CSIR-IIIM"
+            ],
+            [
+              "Kashmir division",
+              "NIT Srinagar, University of Kashmir, SKIMS, Central University at Ganderbal, IUST Awantipora, CITH"
+            ],
+            [
+              "Gulmarg",
+              "Indian Institute of Skiing and Mountaineering"
+            ],
+            [
+              "Airports",
+              "Srinagar and Jammu"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Economy in one line",
+          "text": "Kashmir grows most of India's **saffron** and **walnuts** and is its leading **apple** producer. Tourism and handicrafts support many families."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "J&K became a Union Territory with a legislature on 31 October 2019.",
+    "90 elected Assembly seats; 5 Lok Sabha and 4 Rajya Sabha seats; 20 districts.",
+    "Hari Singh signed the Instrument of Accession on 26 October 1947.",
+    "Treaty of Amritsar (1846) gave Kashmir to Gulab Singh.",
+    "Animal: hangul; bird: Kalij pheasant; tree: chinar; flower: lotus.",
+    "Jhelum rises at Verinag and flows through Wular Lake.",
+    "Salal, Baglihar and Dulhasti are on the Chenab; Uri is on the Jhelum.",
+    "Banihal Pass links Jammu with the Valley; Zoji La links Srinagar with Leh.",
+    "Chenab Rail Bridge, 359 m, is the highest railway arch bridge in the world.",
+    "Dachigam: hangul. Kazinag and Hirpora: markhor.",
+    "Ramsar (5): Wular, Surinsar-Mansar, Hokera, Hygam, Shallbugh.",
+    "Karewa soil of Pampore grows GI-tagged saffron.",
+    "Rouf, Dumhal and Bhand Pather are from Kashmir; Kud is from Jammu.",
+    "Srinagar is a UNESCO Creative City of Crafts and Folk Arts (2021).",
+    "Lithium: Salal-Haimana, Reasi. Sapphire: Paddar, Kishtwar."
+  ],
+  "mindmap": {
+    "center": "Jammu & Kashmir",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "UT since 31 Oct 2019",
+          "Srinagar and Jammu",
+          "90 elected MLAs",
+          "5 Lok Sabha, 4 Rajya Sabha"
+        ]
+      },
+      {
+        "label": "Symbols",
+        "children": [
+          "Hangul",
+          "Kalij pheasant",
+          "Chinar",
+          "Lotus"
+        ]
+      },
+      {
+        "label": "Rivers and dams",
+        "children": [
+          "Chenab: Salal, Baglihar",
+          "Jhelum: Uri, Wular",
+          "Kishanganga 330 MW",
+          "Tawi: Jammu city"
+        ]
+      },
+      {
+        "label": "Passes and links",
+        "children": [
+          "Banihal: Jammu to Valley",
+          "Zoji La: to Ladakh",
+          "Chenab Bridge 359 m",
+          "Anji cable-stayed bridge"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Dachigam: hangul",
+          "Kazinag: markhor",
+          "Wular, Hokera: Ramsar"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Rouf, Dumhal, Kud",
+          "Bhand Pather theatre",
+          "Gujjar and Bakarwal",
+          "Basohli painting"
+        ]
+      },
+      {
+        "label": "GI and economy",
+        "children": [
+          "Saffron (Pampore)",
+          "Pashmina, Kani shawl",
+          "Papier-mache",
+          "Lithium at Reasi"
+        ]
+      },
+      {
+        "label": "Shrines",
+        "children": [
+          "Vaishno Devi",
+          "Amarnath",
+          "Hazratbal",
+          "Martand Sun Temple"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "The satirical folk theatre Bhand Pather is performed here.",
+    "Sapphires come from its Paddar area.",
+    "Government offices here shifted twice a year in the \"Darbar Move\".",
+    "Its stag, the hangul, survives mainly in Dachigam National Park.",
+    "Salal and Baglihar dams are both here, on the Chenab.",
+    "The world's highest railway arch bridge stands here.",
+    "India's GI-tagged saffron grows on its Karewa soil at Pampore.",
+    "Srinagar, with Dal Lake, is its summer capital."
+  ]
+}

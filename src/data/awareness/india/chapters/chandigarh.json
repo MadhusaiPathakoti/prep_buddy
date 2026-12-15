@@ -1,0 +1,607 @@
+{
+  "id": "chandigarh",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Chandigarh at a Glance",
+      "icon": "📌",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Chandigarh** is a **Union Territory** and the **joint capital of Punjab and Haryana**. It became a UT on **1 November 1966**, when **Haryana** was carved out of Punjab. The city lies at the foot of the **Shivalik Hills**. Its name means the **fort (garh) of Goddess Chandi**, from the Chandi Mandir temple nearby. It is called the **City Beautiful**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Quick facts",
+          "rows": [
+            [
+              "Union Territory since",
+              "1 November 1966"
+            ],
+            [
+              "Status",
+              "UT without a legislature"
+            ],
+            [
+              "Capital of",
+              "Punjab and Haryana (shared)"
+            ],
+            [
+              "Administrator",
+              "Gulab Chand Kataria (Dec 2026); the Governor of Punjab holds this post"
+            ],
+            [
+              "Chief Minister",
+              "None"
+            ],
+            [
+              "High court",
+              "Punjab and Haryana High Court, at Chandigarh"
+            ],
+            [
+              "Area",
+              "114 sq km"
+            ],
+            [
+              "Districts",
+              "1"
+            ],
+            [
+              "Parliament",
+              "Lok Sabha 1; no Rajya Sabha seat"
+            ],
+            [
+              "Neighbours",
+              "Punjab and Haryana"
+            ],
+            [
+              "Population (Census 2011)",
+              "10,55,450"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "About 86%"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Symbols",
+          "rows": [
+            [
+              "Bird",
+              "Indian grey hornbill"
+            ],
+            [
+              "Animal",
+              "Indian grey mongoose"
+            ],
+            [
+              "Tree",
+              "Mango"
+            ],
+            [
+              "Flower",
+              "Dhak (Palash)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Three roles of one city",
+          "text": "Chandigarh is the capital of **two states** and also a **separate UT**. It belongs to neither Punjab nor Haryana. The **Administrator** is the **Governor of Punjab**, not of Haryana."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "How the City Was Planned",
+      "icon": "📐",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "From village land to City Beautiful",
+          "items": [
+            [
+              "1947",
+              "Partition leaves Lahore in Pakistan; East Punjab needs a new capital"
+            ],
+            [
+              "March 1948",
+              "Site at the Shivalik foothills, then in Ambala district, is chosen"
+            ],
+            [
+              "1950",
+              "First master plan by Albert Mayer, with Matthew Nowicki"
+            ],
+            [
+              "1951",
+              "Le Corbusier takes over after Nowicki's death in an air crash"
+            ],
+            [
+              "1952",
+              "Foundation stone is laid"
+            ],
+            [
+              "1 November 1966",
+              "Chandigarh becomes a Union Territory and a joint capital"
+            ],
+            [
+              "1 June 1984",
+              "The Governor of Punjab starts acting as Administrator"
+            ],
+            [
+              "2016",
+              "Capitol Complex becomes a UNESCO World Heritage Site"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Planners and makers",
+          "headers": [
+            "Person",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Jawaharlal Nehru",
+              "Backed the project; saw it as a symbol of free India"
+            ],
+            [
+              "Le Corbusier",
+              "French-Swiss architect; master plan and Capitol Complex"
+            ],
+            [
+              "Pierre Jeanneret",
+              "His cousin; stayed on as chief architect; furniture and housing"
+            ],
+            [
+              "Maxwell Fry and Jane Drew",
+              "British couple; housing, schools and shops"
+            ],
+            [
+              "Albert Mayer and Matthew Nowicki",
+              "First plan, before Le Corbusier"
+            ],
+            [
+              "Nek Chand",
+              "Creator of the Rock Garden"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "layers",
+          "title": "The city plan as a human body",
+          "items": [
+            [
+              "Head",
+              "Capitol Complex (Sector 1)"
+            ],
+            [
+              "Heart",
+              "City Centre (Sector 17)"
+            ],
+            [
+              "Lungs",
+              "Leisure Valley and green belts"
+            ],
+            [
+              "Intellect",
+              "Colleges and museums"
+            ],
+            [
+              "Arms and legs",
+              "Roads, called the 7 Vs"
+            ],
+            [
+              "Viscera",
+              "Industrial area"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "First plan vs final plan",
+          "text": "The **first** plan was made by **Albert Mayer**. The city as built follows the plan of **Le Corbusier**. If the question says only \"planner of Chandigarh\", the answer is **Le Corbusier**."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "UNESCO Site and Landmarks",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Capitol Complex** is a UNESCO World Heritage Site since **2016**. It is listed as a part of **The Architectural Work of Le Corbusier**, a group of **17 sites in 7 countries**: Argentina, Belgium, France, Germany, India, Japan and Switzerland."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Parts of the Capitol Complex",
+          "rows": [
+            [
+              "Legislative Assembly",
+              "Used by both Punjab and Haryana"
+            ],
+            [
+              "Secretariat",
+              "Offices of both states"
+            ],
+            [
+              "High Court",
+              "Punjab and Haryana High Court"
+            ],
+            [
+              "Open Hand Monument",
+              "26 m high; \"open to give, open to receive\"; emblem of the city"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Landmarks",
+          "headers": [
+            "Place",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Rock Garden",
+              "Made by Nek Chand from waste and broken things; opened in 1976"
+            ],
+            [
+              "Sukhna Lake",
+              "Man-made lake of 1958"
+            ],
+            [
+              "Zakir Hussain Rose Garden",
+              "Among the largest rose gardens of Asia"
+            ],
+            [
+              "Government Museum and Art Gallery",
+              "Gandhara sculptures; building by Le Corbusier"
+            ],
+            [
+              "Le Corbusier Centre",
+              "His papers and drawings"
+            ],
+            [
+              "Other gardens",
+              "Japanese Garden, Terraced Garden, Garden of Fragrance, Butterfly Park"
+            ],
+            [
+              "Sector 17 Plaza",
+              "Main shopping square"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Places of worship in and around the city",
+          "headers": [
+            "Place",
+            "Where it is"
+          ],
+          "rows": [
+            [
+              "Chandi Mandir",
+              "Panchkula district, Haryana; gave the city its name"
+            ],
+            [
+              "Mata Mansa Devi Temple",
+              "Panchkula, Haryana"
+            ],
+            [
+              "Gurudwara Nada Sahib",
+              "Panchkula, Haryana"
+            ],
+            [
+              "ISKCON Temple, Sanatan Dharam Mandir",
+              "Chandigarh"
+            ],
+            [
+              "Christ the King Cathedral",
+              "Chandigarh"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Capitol Complex",
+          "phrase": "SALO (say hello)",
+          "letters": [
+            [
+              "S",
+              "Secretariat"
+            ],
+            [
+              "A",
+              "Assembly"
+            ],
+            [
+              "L",
+              "Law court (the High Court)"
+            ],
+            [
+              "O",
+              "Open Hand Monument"
+            ]
+          ],
+          "note": "Three buildings and one monument, all in Sector 1."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Not really in Chandigarh",
+          "text": "**Mansa Devi Temple** and **Nada Sahib** are in **Panchkula (Haryana)**. The **Chhatbir Zoo** is in **Punjab**. The airport terminal of the city is in **Mohali (Punjab)**."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Lake, Streams, Wildlife and Crops",
+      "icon": "🦆",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Land and water",
+          "rows": [
+            [
+              "Location",
+              "Foot of the Shivalik Hills, the outermost range of the Himalayas"
+            ],
+            [
+              "Sukhna Lake",
+              "Made in 1958 by damming the Sukhna Choe, a seasonal stream"
+            ],
+            [
+              "Other water bodies",
+              "Dhanas Lake; the streams Patiala ki Rao and N-Choe"
+            ],
+            [
+              "Soil",
+              "Mostly alluvial"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Wildlife",
+          "rows": [
+            [
+              "Ramsar site",
+              "Sukhna Wetland (October 2026), the first of the UT"
+            ],
+            [
+              "Sukhna Wildlife Sanctuary",
+              "Forest in the catchment of the lake; sambar, peafowl"
+            ],
+            [
+              "Parrot Bird Sanctuary",
+              "Sector 21; roost of parakeets"
+            ],
+            [
+              "National park",
+              "None"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Farm produce of the area",
+          "items": [
+            "Crops: wheat, paddy, maize, mustard, gram",
+            "Fruit: mango, guava, citrus, papaya, amla",
+            "Very little farmland is left, as most of the UT is urban"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Sukhna, a Ramsar site",
+          "text": "**Sukhna** was named a **Ramsar site in October 2026**, together with **Sauj Jheel** in Uttar Pradesh. They took India's total to **103**. Siltation from the Shivalik hills is the main problem of the lake."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Culture, Institutions and Transport",
+      "icon": "🎓",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Culture",
+          "rows": [
+            [
+              "Folk dances",
+              "Bhangra, Giddha, Jhumar, Luddi, Sammi"
+            ],
+            [
+              "Festivals",
+              "Baisakhi, Lohri, Gurpurab, Teej, Basant Panchami; the Rose Festival in February"
+            ],
+            [
+              "Craft and dress",
+              "Phulkari embroidery, Punjabi jutti, paranda"
+            ],
+            [
+              "Languages",
+              "Hindi and Punjabi; English is the official language"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Bhangra family of dances",
+          "headers": [
+            "Dance",
+            "Who performs it"
+          ],
+          "rows": [
+            [
+              "Bhangra",
+              "Men; linked with Baisakhi and harvest"
+            ],
+            [
+              "Giddha",
+              "Women; clapping and folk verses (boliyan)"
+            ],
+            [
+              "Jhumar",
+              "Men; slow circle dance"
+            ],
+            [
+              "Luddi",
+              "Victory dance"
+            ],
+            [
+              "Sammi",
+              "Women"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Institutions",
+          "headers": [
+            "Institution",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Panjab University",
+              "Began at Lahore in 1882; now in Chandigarh"
+            ],
+            [
+              "PGIMER",
+              "Medical institute of national importance"
+            ],
+            [
+              "Punjab Engineering College (PEC)",
+              "Began at Lahore; aerospace link with Kalpana Chawla"
+            ],
+            [
+              "CSIR-CSIO",
+              "Scientific instruments"
+            ],
+            [
+              "CSIR-IMTECH",
+              "Microbial technology"
+            ],
+            [
+              "TBRL (DRDO)",
+              "Terminal ballistics"
+            ],
+            [
+              "DGRE (DRDO)",
+              "Formed by merging SASE; snow, avalanche and terrain studies"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Transport and sport",
+          "rows": [
+            [
+              "Airport",
+              "Shaheed Bhagat Singh International Airport"
+            ],
+            [
+              "Sector 16 Stadium",
+              "Old international cricket ground"
+            ],
+            [
+              "PCA Stadium",
+              "In nearby Mohali, Punjab"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Official language",
+          "text": "The official language of the UT administration is **English**. Most people speak **Hindi** or **Punjabi**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Union Territory since 1 November 1966; joint capital of Punjab and Haryana.",
+    "Area 114 sq km; one district; no legislature; one Lok Sabha seat.",
+    "The Governor of Punjab is the Administrator (arrangement since June 1984).",
+    "Planned by Le Corbusier; the first plan was by Albert Mayer.",
+    "Foundation stone was laid in 1952; the idea was backed by Nehru.",
+    "Capitol Complex: UNESCO World Heritage Site since 2016.",
+    "The Open Hand Monument is the emblem of the city.",
+    "Rock Garden was made from waste by Nek Chand.",
+    "Sukhna Lake (1958) was made by damming the Sukhna Choe; Ramsar site since October 2026.",
+    "Symbols: Indian grey hornbill, Indian grey mongoose, mango, dhak.",
+    "Punjab and Haryana High Court is at Chandigarh.",
+    "TBRL and DGRE are DRDO labs; CSIO and IMTECH are CSIR labs.",
+    "The airport is named after Shaheed Bhagat Singh."
+  ],
+  "mindmap": {
+    "center": "Chandigarh",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "UT since 1 Nov 1966",
+          "Area 114 sq km",
+          "1 Lok Sabha seat",
+          "Punjab Governor heads it"
+        ]
+      },
+      {
+        "label": "Planning",
+        "children": [
+          "Le Corbusier",
+          "Albert Mayer: first plan",
+          "Pierre Jeanneret",
+          "Foundation stone 1952"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Capitol Complex (2016)",
+          "Open Hand Monument",
+          "Rock Garden: Nek Chand",
+          "Rose Garden"
+        ]
+      },
+      {
+        "label": "Nature",
+        "children": [
+          "Sukhna Lake (1958)",
+          "Ramsar site Oct 2026",
+          "Shivalik foothills",
+          "Grey hornbill"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "Panjab University",
+          "PGIMER",
+          "CSIO and IMTECH",
+          "TBRL and DGRE"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Its symbols include the Indian grey hornbill and the Indian grey mongoose.",
+    "It has a single district, no legislature and one Lok Sabha seat.",
+    "Its lake, made by damming a seasonal choe, became a Ramsar site in October 2026.",
+    "The Governor of a neighbouring state is also its Administrator.",
+    "Nek Chand built a famous garden here out of waste and broken things.",
+    "Its Capitol Complex became a UNESCO site in 2016.",
+    "The French-Swiss architect Le Corbusier planned it.",
+    "It is a Union Territory and the joint capital of Punjab and Haryana."
+  ]
+}

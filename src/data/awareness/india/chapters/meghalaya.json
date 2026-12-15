@@ -1,0 +1,719 @@
+{
+  "id": "meghalaya",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Meghalaya at a Glance",
+      "icon": "🌧️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Capital",
+              "Shillong"
+            ],
+            [
+              "Statehood",
+              "21 January 1972; carved out of Assam"
+            ],
+            [
+              "Area",
+              "22,429 sq km"
+            ],
+            [
+              "Districts",
+              "12 (2026)"
+            ],
+            [
+              "Legislature",
+              "Unicameral: Legislative Assembly of 60 seats"
+            ],
+            [
+              "Parliament seats",
+              "Lok Sabha 2 (Shillong and Tura), Rajya Sabha 1"
+            ],
+            [
+              "High Court",
+              "Meghalaya High Court, Shillong (since March 2013; earlier under the Gauhati High Court)"
+            ],
+            [
+              "Official languages",
+              "English, Khasi and Garo. Khasi and Garo were raised from associate to full official status in 2026."
+            ],
+            [
+              "Neighbours",
+              "Assam (north and east), Bangladesh (south and west)"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 29.67 lakh"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "About 74.4%"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "C. H. Vijayashankar"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Conrad Sangma"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Clouded leopard"
+            ],
+            [
+              "Bird",
+              "Hill myna"
+            ],
+            [
+              "Flower",
+              "Lady's slipper orchid"
+            ],
+            [
+              "Tree",
+              "Gamhar (Gmelina arborea)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Nicknames and firsts",
+          "items": [
+            "Meghalaya means the **Abode of Clouds**; Shillong is called the **Scotland of the East**.",
+            "**Mawsynram** is the wettest place in the world by average annual rainfall (about 11,870 mm).",
+            "**Mawlynnong** is famous as one of the cleanest villages in Asia.",
+            "The whole state, except a small part of Shillong, comes under the **Sixth Schedule**, with three councils: Khasi, Garo and Jaintia Hills."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Only one state touches it",
+          "text": "Meghalaya borders just **one Indian state, Assam**, and one country, **Bangladesh**. Sikkim also touches only one state (West Bengal), but it has three foreign neighbours."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History and Freedom Fighters",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Timeline",
+          "items": [
+            [
+              "1829-1833",
+              "Anglo-Khasi War led by U Tirot Sing, chief of Nongkhlaw, against David Scott's road plan."
+            ],
+            [
+              "1862",
+              "U Kiang Nangbah, the Jaintia leader, is hanged at Jowai on 30 December."
+            ],
+            [
+              "1872",
+              "Pa Togan Nengminza Sangma, the Garo leader, dies fighting the British on 12 December."
+            ],
+            [
+              "1874",
+              "Shillong becomes the capital of the new Chief Commissioner's province of Assam."
+            ],
+            [
+              "2 April 1970",
+              "Meghalaya is created as an autonomous state within Assam."
+            ],
+            [
+              "21 January 1972",
+              "Full statehood."
+            ],
+            [
+              "1972",
+              "Assam shifts its capital from Shillong to Dispur."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Freedom fighter to community",
+          "headers": [
+            "Leader",
+            "Community"
+          ],
+          "rows": [
+            [
+              "U Tirot Sing",
+              "Khasi"
+            ],
+            [
+              "U Kiang Nangbah",
+              "Jaintia (Pnar)"
+            ],
+            [
+              "Pa Togan Sangma",
+              "Garo"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Historic places",
+          "rows": [
+            [
+              "Nartiang Monoliths",
+              "Huge cluster of megaliths raised by the Jaintia kings"
+            ],
+            [
+              "Mawphlang Sacred Grove",
+              "Forest protected by Khasi belief: nothing may be taken out"
+            ],
+            [
+              "David Scott Trail",
+              "Old British horse-cart route through the Khasi Hills"
+            ],
+            [
+              "Kyllang Rock",
+              "Giant granite dome in the Khasi Hills"
+            ],
+            [
+              "Nongsawlia Church, Sohra",
+              "Early Welsh Presbyterian mission church"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Leaders and tribes",
+          "phrase": "Tirot Kept Khasis, Nangbah Joined Jaintias, Togan Guarded Garos",
+          "letters": [
+            [
+              "Tirot",
+              "Khasi leader, 1829-33"
+            ],
+            [
+              "Nangbah",
+              "Jaintia leader, hanged 1862"
+            ],
+            [
+              "Togan",
+              "Garo leader, died 1872"
+            ]
+          ],
+          "note": "Move from the centre of the state to the east, then to the west."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Hills, Rain, Caves and Rivers",
+      "icon": "⛰️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Three hill ranges",
+          "headers": [
+            "Hills",
+            "Position",
+            "Highest point / known for"
+          ],
+          "rows": [
+            [
+              "Garo Hills",
+              "West",
+              "Nokrek Peak, about 1,412 m"
+            ],
+            [
+              "Khasi Hills",
+              "Centre",
+              "Shillong Peak, about 1,965 m: highest in the state"
+            ],
+            [
+              "Jaintia Hills",
+              "East",
+              "Limestone plateaus, caves and coal"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The Meghalaya plateau is a detached part of the **Peninsular (Deccan) plateau**, cut off by the **Malda gap**. Its southern edge drops steeply to the Bangladesh plains. Monsoon winds from the Bay of Bengal are funnelled up this slope, which explains the **orographic rain** at **Mawsynram** and **Cherrapunji (Sohra)**, while Shillong lies in a partial rain shadow."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Rivers",
+          "rows": [
+            [
+              "Umngot",
+              "Crystal-clear river at Dawki, near the Bangladesh border"
+            ],
+            [
+              "Simsang",
+              "Largest river of the Garo Hills; called Someshwari in Bangladesh"
+            ],
+            [
+              "Myntdu",
+              "Jaintia Hills; Leshka power project"
+            ],
+            [
+              "Umiam and Umtrew (Umtru)",
+              "Flow north towards the Brahmaputra; chain of hydel stations"
+            ],
+            [
+              "Kynshi",
+              "West Khasi Hills; called Jadukata in Bangladesh"
+            ],
+            [
+              "Kopili",
+              "Flows along the border with Assam"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Lakes, falls and caves",
+          "items": [
+            "Lakes: **Umiam (Barapani)**, Ward's Lake (Shillong), Thadlaskein and Mawphanlur.",
+            "Waterfalls: **Nohkalikai** (near Sohra, among India's tallest plunge falls), Seven Sisters (Nohsngithiang), Elephant, Dainthlen, Krang Suri, Phe Phe and Wei Sawdong.",
+            "Caves: **Krem Liat Prah** (longest cave in India), **Krem Puri** (very long sandstone cave), Krem Mawmluh and Arwah. Krem means cave in Khasi.",
+            "Soils: red and laterite on the hills, alluvial in the foothills."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "The Meghalayan Age",
+          "text": "The latest age of Earth's history, beginning about **4,200 years ago** with a global drought, is called the **Meghalayan Age** (named in 2018). The evidence came from a stalagmite in **Mawmluh Cave**, near Sohra."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dam to river",
+          "headers": [
+            "Dam",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Umiam",
+              "Umiam",
+              "Reservoir near Shillong, also called Barapani; early storage hydel project of the Northeast"
+            ],
+            [
+              "Myntdu-Leshka",
+              "Myntdu",
+              "126 MW, Jaintia Hills"
+            ],
+            [
+              "Mawphlang",
+              "Umiew",
+              "Drinking water for Greater Shillong"
+            ],
+            [
+              "Kyrdemkulai and Nongkhyllem",
+              "Umtru",
+              "Part of the Umiam-Umtru chain"
+            ],
+            [
+              "Khandong",
+              "Kopili",
+              "Kopili Hydro Project of NEEPCO, on the Assam border"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Power notes",
+          "items": [
+            "Meghalaya depends mainly on **hydropower** and has **no operating thermal power station**.",
+            "**NEEPCO** (North Eastern Electric Power Corporation) has its headquarters in **Shillong**."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Umiam = Barapani",
+          "text": "**Umiam Lake** is man-made. It was formed by damming the Umiam river, and locals call it **Barapani** (big water)."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Parks and Sanctuaries",
+      "icon": "🐆",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Protected areas",
+          "headers": [
+            "Area",
+            "Type",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Balpakram",
+              "National Park",
+              "South Garo Hills; canyon-like gorge, \"land of perpetual winds\""
+            ],
+            [
+              "Nokrek",
+              "National Park and Biosphere Reserve",
+              "Wild citrus Memang Narang; red panda; UNESCO biosphere network since 2009"
+            ],
+            [
+              "Nongkhyllem",
+              "Wildlife Sanctuary",
+              "Ri Bhoi district; hornbills and elephants"
+            ],
+            [
+              "Siju",
+              "Wildlife Sanctuary",
+              "On the Simsang river, close to the Siju bat cave"
+            ],
+            [
+              "Baghmara",
+              "Pitcher Plant Sanctuary",
+              "Insect-eating pitcher plant Nepenthes khasiana"
+            ],
+            [
+              "Narpuh",
+              "Wildlife Sanctuary",
+              "Jaintia Hills"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Zero and zero",
+          "text": "Meghalaya has **no Ramsar site and no tiger reserve** (2026). Umiam Lake is famous, but it is not a Ramsar wetland."
+        },
+        {
+          "type": "text",
+          "text": "The **hoolock gibbon**, India's only ape, lives in the forests of the Garo Hills. Community-owned **sacred groves**, such as Mawphlang, protect rare plants outside the official parks."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Tribes, Dances, Festivals and GI Tags",
+      "icon": "💃",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The three main communities are the **Khasi**, **Jaintia (Pnar)** and **Garo**. All three are **matrilineal**: descent is traced through the mother. Among the Khasis the youngest daughter, the **Khatduh**, inherits the ancestral property."
+        },
+        {
+          "type": "table",
+          "title": "Festival or dance to community",
+          "headers": [
+            "Festival / dance",
+            "Community",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Wangala",
+              "Garo",
+              "Harvest festival for the Sun god Saljong; the 100 Drums festival"
+            ],
+            [
+              "Nongkrem (Ka Pomblang Nongkrem)",
+              "Khasi",
+              "Five-day thanksgiving held at Smit"
+            ],
+            [
+              "Shad Suk Mynsiem",
+              "Khasi",
+              "Spring \"dance of the joyful heart\", Shillong"
+            ],
+            [
+              "Behdienkhlam",
+              "Jaintia (Pnar)",
+              "July, Jowai: drives away plague and evil"
+            ],
+            [
+              "Laho",
+              "Jaintia (Pnar)",
+              "Folk dance during festivals"
+            ],
+            [
+              "Chambil Mesara",
+              "Garo",
+              "Pomelo dance"
+            ],
+            [
+              "Do Dru Sua",
+              "Garo",
+              "Dance imitating doves"
+            ],
+            [
+              "Shad Mastieh",
+              "Khasi",
+              "Men's dance with sword and whisk"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI tags and crafts",
+          "rows": [
+            [
+              "Farm GIs",
+              "Khasi mandarin, Memong (Memang) Narang, Lakadong turmeric"
+            ],
+            [
+              "Textile GIs",
+              "Garo Dakmanda, Ryndia (eri silk), Khasi handloom"
+            ],
+            [
+              "Other GIs",
+              "Larnai pottery, Garo Chubitchi (rice drink)"
+            ],
+            [
+              "Crafts",
+              "Bamboo and cane work, Knup (Khasi rain shield), Khoh (conical basket)"
+            ],
+            [
+              "Dress",
+              "Jainsem and Dhara (Khasi women), Jymphong (Khasi men's sleeveless coat), Dakmanda (Garo women)"
+            ],
+            [
+              "Events",
+              "Shillong Cherry Blossom Festival (November), Me.Gong Festival (Garo Hills)"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Festival to tribe",
+          "phrase": "Wangala-Garo, Nongkrem-Khasi, Behdienkhlam-Jaintia: \"We Go, Now Keep Beating Jugs\"",
+          "letters": [
+            [
+              "We Go",
+              "Wangala: Garo"
+            ],
+            [
+              "Now Keep",
+              "Nongkrem: Khasi"
+            ],
+            [
+              "Beating Jugs",
+              "Behdienkhlam: Jaintia"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heritage-economy",
+      "title": "Root Bridges, Minerals and Institutions",
+      "icon": "🌉",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "UNESCO tentative list",
+          "rows": [
+            [
+              "Living Root Bridges (Jingkieng Jri)",
+              "Added in 2022; nominated in 2026 for World Heritage status"
+            ],
+            [
+              "Garo Hills Conservation Area",
+              "Added in 2018"
+            ],
+            [
+              "Meghalayan Age caves",
+              "Added in 2025"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**Living root bridges** are grown by guiding the aerial roots of the rubber fig tree (**Ficus elastica**) across streams. The best known are the **Double Decker** bridge at **Nongriat** and the one at **Riwai**, near Mawlynnong. **Krem Mawmluh** was among the first 100 geological heritage sites listed by the IUGS in 2022."
+        },
+        {
+          "type": "bullets",
+          "title": "Minerals",
+          "items": [
+            "**Coal** and **limestone** are the main minerals; others are sillimanite, kaolin, glass sand and granite.",
+            "**Uranium** deposits lie at Domiasiat (Kylleng-Pyndengsohiong) in the Khasi Hills.",
+            "**Rat-hole coal mining** was banned by the National Green Tribunal in **2014**."
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Institutions and transport",
+          "rows": [
+            [
+              "In or near Shillong",
+              "IIM Shillong, NIFT, NEHU, NEIGRIHMS, NEIAH"
+            ],
+            [
+              "Umiam",
+              "North Eastern Space Applications Centre (NESAC)"
+            ],
+            [
+              "NIT Meghalaya",
+              "Sohra (permanent campus)"
+            ],
+            [
+              "North Eastern Council (NEC)",
+              "Regional planning body, headquartered in Shillong"
+            ],
+            [
+              "Defence headquarters in Shillong",
+              "Eastern Air Command and Assam Rifles"
+            ],
+            [
+              "Airports",
+              "Shillong (Umroi); Baljek near Tura"
+            ],
+            [
+              "Railway",
+              "Mendipathar: first railway station of the state, 2014"
+            ],
+            [
+              "Stadiums",
+              "Jawaharlal Nehru Stadium, Shillong; P. A. Sangma Stadium, Tura"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Religious sites",
+          "items": [
+            "**Nartiang Durga Temple**, Jaintia Hills: counted among the Shakti Peethas.",
+            "**Mawjymbuin Cave**, Mawsynram: a stalagmite worshipped as a Shivling.",
+            "Cathedral of Mary Help of Christians, Shillong."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Link the headquarters",
+          "text": "For \"which body is headquartered in **Shillong**\" remember: **NEC, NEEPCO, Assam Rifles, Eastern Air Command**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Meghalaya: autonomous state in 1970, full state on 21 January 1972, capital Shillong.",
+    "It touches only Assam in India, and Bangladesh outside.",
+    "State animal: clouded leopard; state flower: lady's slipper orchid.",
+    "Garo Hills in the west, Khasi in the centre, Jaintia in the east.",
+    "Highest peak: Shillong Peak, about 1,965 m, in the Khasi Hills.",
+    "Mawsynram is the wettest place on Earth by average annual rainfall.",
+    "Meghalayan Age began about 4,200 years ago; evidence from Mawmluh Cave.",
+    "Umiam (Barapani) is a man-made lake near Shillong.",
+    "Myntdu-Leshka: 126 MW hydel project in the Jaintia Hills.",
+    "Nokrek is a biosphere reserve known for the wild citrus Memang Narang.",
+    "Wangala is Garo, Nongkrem is Khasi, Behdienkhlam is Jaintia.",
+    "GI: Lakadong turmeric, Khasi mandarin, Memang Narang, Garo Dakmanda, Larnai pottery, Ryndia.",
+    "Living root bridges are made from Ficus elastica; nominated to UNESCO in 2026.",
+    "The state has no Ramsar site and no tiger reserve (2026)."
+  ],
+  "mindmap": {
+    "center": "Meghalaya",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Capital: Shillong",
+          "State since 21 Jan 1972",
+          "60 MLAs, 2 LS, 1 RS",
+          "Borders Assam, Bangladesh"
+        ]
+      },
+      {
+        "label": "Hills",
+        "children": [
+          "Garo: west, Nokrek",
+          "Khasi: centre, Shillong Peak",
+          "Jaintia: east, caves"
+        ]
+      },
+      {
+        "label": "Rain and caves",
+        "children": [
+          "Mawsynram: wettest",
+          "Mawmluh: Meghalayan Age",
+          "Krem Liat Prah: longest",
+          "Nohkalikai Falls"
+        ]
+      },
+      {
+        "label": "Rivers and dams",
+        "children": [
+          "Umiam (Barapani)",
+          "Myntdu-Leshka 126 MW",
+          "Umngot at Dawki",
+          "Simsang: Garo Hills"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Nokrek: biosphere, citrus",
+          "Balpakram",
+          "Siju and bat cave",
+          "Baghmara: pitcher plant"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Wangala: Garo",
+          "Nongkrem: Khasi",
+          "Behdienkhlam: Jaintia",
+          "Matrilineal society"
+        ]
+      },
+      {
+        "label": "GI tags",
+        "children": [
+          "Lakadong turmeric",
+          "Khasi mandarin",
+          "Garo Dakmanda",
+          "Ryndia, Larnai pottery"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "NEC, NEEPCO",
+          "IIM and NEHU",
+          "NESAC, Umiam",
+          "Eastern Air Command"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "The pitcher plant has its own sanctuary here, at Baghmara.",
+    "Pa Togan Sangma and U Tirot Sing fought the British in these hills.",
+    "Its Lakadong turmeric has a GI tag.",
+    "The Behdienkhlam festival at Jowai drives away plague and evil.",
+    "The current geological age of the Earth is named after a cave record from this state.",
+    "People here grow living bridges from the roots of rubber fig trees.",
+    "Mawsynram, the wettest place in the world, is here.",
+    "Its name means Abode of Clouds and its capital is Shillong."
+  ]
+}

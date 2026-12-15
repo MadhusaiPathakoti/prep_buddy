@@ -1,0 +1,551 @@
+{
+  "id": "dadra-nagar-haveli-daman-diu",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "At a Glance",
+      "icon": "📌",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "UT profile",
+          "rows": [
+            [
+              "Formation",
+              "26 January 2020, when two Union Territories (Dadra and Nagar Haveli; Daman and Diu) were merged into one"
+            ],
+            [
+              "Law",
+              "Dadra and Nagar Haveli and Daman and Diu (Merger of Union Territories) Act, 2019"
+            ],
+            [
+              "Capital",
+              "Daman"
+            ],
+            [
+              "Largest city",
+              "Silvassa, headquarters of Dadra and Nagar Haveli"
+            ],
+            [
+              "Administrator (Dec 2026)",
+              "Praful Khoda Patel"
+            ],
+            [
+              "Chief Minister and Assembly",
+              "None; governed by the Centre through the Administrator"
+            ],
+            [
+              "Area",
+              "603 sq km"
+            ],
+            [
+              "Population (Census 2011, the two old UTs together)",
+              "About 5.87 lakh"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "Dadra and Nagar Haveli 76.24%; Daman and Diu 87.10%"
+            ],
+            [
+              "Districts",
+              "3: Daman, Diu, and Dadra and Nagar Haveli"
+            ],
+            [
+              "Parliament",
+              "2 Lok Sabha seats; no Rajya Sabha seat"
+            ],
+            [
+              "High Court",
+              "Bombay High Court"
+            ],
+            [
+              "Languages",
+              "Gujarati, Hindi, Marathi, English; Portuguese is still known to a few families"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "The four pieces",
+          "headers": [
+            "Piece",
+            "Where it is"
+          ],
+          "rows": [
+            [
+              "Dadra",
+              "Small enclave inside Gujarat"
+            ],
+            [
+              "Nagar Haveli",
+              "C-shaped area between Gujarat and Maharashtra; main town Silvassa"
+            ],
+            [
+              "Daman",
+              "On the Gujarat coast near Vapi, at the mouth of the Daman Ganga"
+            ],
+            [
+              "Diu",
+              "Island off the southern tip of Saurashtra, close to Gir Somnath district"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Capital vs largest city",
+          "text": "The capital is **Daman**, not Silvassa. **Silvassa** was the capital of the old UT of Dadra and Nagar Haveli and is the largest city of the merged UT."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "How many Union Territories?",
+          "text": "India had 9 UTs after Jammu and Kashmir was reorganised on 31 October 2019. This merger on **26 January 2020** brought the number to **8**."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "From Portuguese Rule to Merger",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "All four pieces were **Portuguese** possessions ruled from Goa. Dadra and Nagar Haveli broke free first, in **1954**, through local volunteers. Daman and Diu stayed under Portugal until **Operation Vijay** in December **1961**."
+        },
+        {
+          "type": "timeline",
+          "title": "Timeline",
+          "items": [
+            [
+              "1509",
+              "Battle of Diu: the Portuguese defeat a combined fleet and gain control of the Arabian Sea routes"
+            ],
+            [
+              "1535",
+              "The Portuguese get Diu from Sultan Bahadur Shah of Gujarat and start the fort"
+            ],
+            [
+              "1559",
+              "Daman comes under Portuguese control"
+            ],
+            [
+              "1783-85",
+              "Nagar Haveli and Dadra pass from the Marathas to the Portuguese"
+            ],
+            [
+              "July-August 1954",
+              "Volunteers free Dadra and then Nagar Haveli; 2 August is Liberation Day"
+            ],
+            [
+              "11 August 1961",
+              "Dadra and Nagar Haveli becomes a Union Territory (10th Amendment)"
+            ],
+            [
+              "19 December 1961",
+              "Daman and Diu is freed along with Goa"
+            ],
+            [
+              "1962",
+              "Goa, Daman and Diu becomes one UT (12th Amendment)"
+            ],
+            [
+              "30 May 1987",
+              "Goa becomes a state; Daman and Diu becomes a separate UT"
+            ],
+            [
+              "26 January 2020",
+              "The two UTs are merged"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Amendments in order",
+          "phrase": "Ten for Dadra, Twelve for Diu",
+          "letters": [
+            [
+              "Ten",
+              "10th Amendment, 1961: Dadra and Nagar Haveli"
+            ],
+            [
+              "Twelve",
+              "12th Amendment, 1962: Goa, Daman and Diu"
+            ]
+          ],
+          "note": "Both were once ruled from Goa, but Dadra and Nagar Haveli came in first."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Prime Minister for a day",
+          "text": "Between 1954 and 1961 the area was run by a local **Varishta Panchayat**. In August 1961 an IAS officer, **K. G. Badlani**, was named its \"Prime Minister\" so that he could sign the agreement of merger with India."
+        }
+      ]
+    },
+    {
+      "id": "geography-nature",
+      "title": "Rivers, Coast and Wildlife",
+      "icon": "🏝️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Rivers and water",
+          "rows": [
+            [
+              "Daman Ganga",
+              "Main river; rises in the Sahyadri hills of Maharashtra and enters the Arabian Sea at Daman"
+            ],
+            [
+              "Nani and Moti Daman",
+              "Little Daman (north) and Big Daman (south), on the two banks of the Daman Ganga"
+            ],
+            [
+              "Madhuban Dam",
+              "On the Daman Ganga; its backwater forms Dudhni lake"
+            ],
+            [
+              "Diu channel",
+              "Narrow strip of water between Diu island and the mainland"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Beaches and caves",
+          "rows": [
+            [
+              "Diu",
+              "Nagoa, Ghoghla (Blue Flag beach), Jallandhar"
+            ],
+            [
+              "Daman",
+              "Devka, Jampore"
+            ],
+            [
+              "Naida Caves",
+              "Old quarry caves near Diu Fort"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Wildlife",
+          "rows": [
+            [
+              "Dadra and Nagar Haveli Wildlife Sanctuary",
+              "Forest with sambar, chital and leopard"
+            ],
+            [
+              "Vasona Lion Safari and Satmaliya Deer Park",
+              "Near Silvassa"
+            ],
+            [
+              "Fudam Bird Sanctuary",
+              "Diu; flamingos and other water birds"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Soil and crops",
+          "rows": [
+            [
+              "Soils",
+              "Coastal alluvial, medium black, gravelly shallow, saline coastal and sandy"
+            ],
+            [
+              "Food crops",
+              "Paddy, ragi, jowar, tur, urad"
+            ],
+            [
+              "Cash crops",
+              "Sugarcane, groundnut, niger"
+            ],
+            [
+              "Fruit",
+              "Mango, chikoo, guava, coconut, banana"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Solar Diu",
+          "text": "**Diu** became the first Union Territory area and the first **smart city** to run fully on **solar power in the daytime** (2018)."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Tribes, Dances and Crafts",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dance and place",
+          "headers": [
+            "Dance",
+            "Where",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Tarpa",
+              "Dadra and Nagar Haveli",
+              "Circle dance to the tarpa, a wind instrument of gourd and bamboo; Warli and Kokna people"
+            ],
+            [
+              "Bhawada",
+              "Dadra and Nagar Haveli",
+              "Masked dance of the Kokna people"
+            ],
+            [
+              "Tur and Thali",
+              "Dadra and Nagar Haveli",
+              "Drum and metal plate"
+            ],
+            [
+              "Dhol",
+              "Dadra and Nagar Haveli",
+              "Drum dance with acrobatics"
+            ],
+            [
+              "Gheria",
+              "Dadra and Nagar Haveli",
+              "Stick dance of the Dublas at Navratri and Diwali"
+            ],
+            [
+              "Mando, Verdigao, Vira",
+              "Daman and Diu",
+              "Portuguese-influenced dances"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tribes",
+          "rows": [
+            [
+              "Dadra and Nagar Haveli",
+              "Warli, Dhodia, Dubla, Kokna, Naika, Kathodi"
+            ],
+            [
+              "Daman and Diu",
+              "Dubla, Dhodia, Varli, Naikda, Siddi"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Crafts and dress",
+          "rows": [
+            [
+              "Warli painting",
+              "White rice-paste figures of circles, triangles and lines on mud walls; GI tag shared with Maharashtra and Gujarat"
+            ],
+            [
+              "Dadra and Nagar Haveli crafts",
+              "Bamboo craft, cane weaving, leather slippers, wood carving"
+            ],
+            [
+              "Daman and Diu crafts",
+              "Mat weaving; tortoise-shell and ivory work were old crafts, and trade in these is now banned"
+            ],
+            [
+              "Dress of tribal women",
+              "Lugden (saree) with padar and silver ornaments"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Warli, the key word",
+          "text": "**Warli** is a **tribe and a painting style**. The central theme is the **tarpa dance** shown as a spiral of people."
+        }
+      ]
+    },
+    {
+      "id": "heritage-economy",
+      "title": "Forts, Churches and Economy",
+      "icon": "🏰",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Forts and monuments",
+          "headers": [
+            "Place",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Diu Fort",
+              "Diu; Portuguese sea fort of the 16th century"
+            ],
+            [
+              "Panikotha (Fortim do Mar)",
+              "Stone fort in the sea off Diu"
+            ],
+            [
+              "Moti Daman Fort",
+              "Daman, south bank"
+            ],
+            [
+              "St Jerome Fort",
+              "Nani Daman, north bank"
+            ],
+            [
+              "INS Khukri Memorial",
+              "Diu; for the frigate lost on 9 December 1971"
+            ],
+            [
+              "Tribal Museum",
+              "Silvassa"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Temples and churches",
+          "rows": [
+            [
+              "Gangeshwar Mahadev",
+              "Diu; five Shivlingas washed by the tide"
+            ],
+            [
+              "Bindrabin Temple",
+              "Dadra and Nagar Haveli; Shiva temple"
+            ],
+            [
+              "Swaminarayan Temple",
+              "Silvassa"
+            ],
+            [
+              "Somnath Mahadev Temple",
+              "Daman"
+            ],
+            [
+              "Bom Jesus Church",
+              "Moti Daman"
+            ],
+            [
+              "St Paul's and St Thomas Church",
+              "Diu; St Thomas houses a museum"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Economy and institutions",
+          "rows": [
+            [
+              "Industry",
+              "Silvassa and Daman have textile yarn, plastics and engineering units"
+            ],
+            [
+              "Fishing and tourism",
+              "Main activities of coastal Daman and Diu"
+            ],
+            [
+              "NAMO Medical Education and Research Institute",
+              "Silvassa"
+            ],
+            [
+              "Khelo India Beach Games",
+              "First edition held at Ghoghla Beach, Diu, in May 2025"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two Bom Jesus churches",
+          "text": "The **Basilica of Bom Jesus** with St Francis Xavier's relics is in **Old Goa**. The **Bom Jesus Church** of this UT is in **Moti Daman**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Two UTs were merged on 26 January 2020; India now has 8 Union Territories.",
+    "Capital: Daman. Largest city: Silvassa.",
+    "Three districts: Daman, Diu, and Dadra and Nagar Haveli.",
+    "No Assembly and no Chief Minister; an Administrator runs the UT.",
+    "Two Lok Sabha seats, no Rajya Sabha seat; under the Bombay High Court.",
+    "Dadra and Nagar Haveli: freed in 1954, UT in 1961 (10th Amendment).",
+    "Daman and Diu: freed on 19 December 1961; separate UT from 30 May 1987.",
+    "Daman Ganga divides Nani Daman and Moti Daman.",
+    "Diu is an island off Saurashtra; Nagar Haveli is C-shaped.",
+    "Tarpa dance and Warli painting are the signature tribal arts.",
+    "Fudam Bird Sanctuary is in Diu.",
+    "Ghoghla Beach, Diu, hosted the first Khelo India Beach Games in May 2025."
+  ],
+  "mindmap": {
+    "center": "DNH and Daman-Diu",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Merged 26 January 2020",
+          "Capital: Daman",
+          "3 districts",
+          "Area 603 sq km"
+        ]
+      },
+      {
+        "label": "Administration",
+        "children": [
+          "Administrator, no CM",
+          "2 Lok Sabha seats",
+          "Bombay High Court"
+        ]
+      },
+      {
+        "label": "History",
+        "children": [
+          "Portuguese rule",
+          "DNH free in 1954",
+          "Daman-Diu free in 1961",
+          "Split from Goa 1987"
+        ]
+      },
+      {
+        "label": "Geography",
+        "children": [
+          "Daman Ganga river",
+          "Diu: island",
+          "Nagar Haveli: C-shaped",
+          "Ghoghla, Nagoa beaches"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Tarpa dance",
+          "Warli painting",
+          "Bhawada mask dance",
+          "Warli, Dhodia, Kokna"
+        ]
+      },
+      {
+        "label": "Landmarks",
+        "children": [
+          "Diu Fort",
+          "Panikotha sea fort",
+          "INS Khukri Memorial",
+          "Fudam Bird Sanctuary"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "An IAS officer, K. G. Badlani, was once named \"Prime Minister\" of a part of this UT.",
+    "The Fudam Bird Sanctuary is in this Union Territory.",
+    "The memorial to INS Khukri, lost in the 1971 war, stands on an island of this UT.",
+    "The first Khelo India Beach Games were held here, on Ghoghla Beach, in May 2025.",
+    "One part of it is an island off Saurashtra; another is an enclave inside Gujarat.",
+    "This UT has an Administrator, no Assembly, and comes under the Bombay High Court.",
+    "Silvassa is the largest city of this Union Territory.",
+    "Two UTs joined on 26 January 2020 to create it, with the capital at Daman."
+  ]
+}

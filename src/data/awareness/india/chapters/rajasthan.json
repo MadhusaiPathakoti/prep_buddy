@@ -1,0 +1,1618 @@
+{
+  "id": "rajasthan",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Rajasthan at a Glance",
+      "icon": "📌",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Rajasthan** is the **largest state of India by area (3,42,239 sq km)**, about a tenth of the country. It lies in the north-west and shares a **1,070 km** border with **Pakistan**, along the **Radcliffe Line**. The **Thar Desert** covers about **61%** of the state, to the west of the **Aravalli Range**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Quick facts",
+          "rows": [
+            [
+              "Rajasthan Day",
+              "30 March (Greater Rajasthan was formed on 30 March 1949)"
+            ],
+            [
+              "Capital",
+              "Jaipur"
+            ],
+            [
+              "High court",
+              "Principal seat at Jodhpur; bench at Jaipur"
+            ],
+            [
+              "Area",
+              "3,42,239 sq km; largest state"
+            ],
+            [
+              "Districts",
+              "41 districts in 7 divisions (2026)"
+            ],
+            [
+              "Governor",
+              "Haribhau Bagade (Dec 2026)"
+            ],
+            [
+              "Chief Minister",
+              "Bhajan Lal Sharma (Dec 2026)"
+            ],
+            [
+              "Legislature",
+              "Unicameral; 200 assembly seats"
+            ],
+            [
+              "Parliament",
+              "Lok Sabha 25; Rajya Sabha 10"
+            ],
+            [
+              "Official language",
+              "Hindi"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 6.85 crore"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "66.1%"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Neighbours and border length",
+          "headers": [
+            "Neighbour",
+            "Length",
+            "Side"
+          ],
+          "rows": [
+            [
+              "Madhya Pradesh",
+              "About 1,600 km (longest)",
+              "South-east"
+            ],
+            [
+              "Haryana",
+              "About 1,262 km",
+              "North-east"
+            ],
+            [
+              "Pakistan",
+              "1,070 km",
+              "West and north-west"
+            ],
+            [
+              "Gujarat",
+              "About 1,022 km",
+              "South-west"
+            ],
+            [
+              "Uttar Pradesh",
+              "About 877 km",
+              "East"
+            ],
+            [
+              "Punjab",
+              "About 89 km (shortest)",
+              "North"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Five neighbouring states",
+          "phrase": "Pink Havelis Under Moonlit Glow",
+          "letters": [
+            [
+              "P",
+              "Punjab"
+            ],
+            [
+              "H",
+              "Haryana"
+            ],
+            [
+              "U",
+              "Uttar Pradesh"
+            ],
+            [
+              "M",
+              "Madhya Pradesh"
+            ],
+            [
+              "G",
+              "Gujarat"
+            ]
+          ],
+          "note": "Clockwise from the north. Pakistan closes the circle in the west."
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Bird",
+              "Great Indian bustard (Godawan)"
+            ],
+            [
+              "Animal",
+              "Chinkara (wildlife) and camel (livestock)"
+            ],
+            [
+              "Tree",
+              "Khejri, the \"desert tree\""
+            ],
+            [
+              "Flower",
+              "Rohida"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Extremes",
+          "rows": [
+            [
+              "Largest / westernmost district",
+              "Jaisalmer"
+            ],
+            [
+              "Smallest / easternmost district",
+              "Dholpur"
+            ],
+            [
+              "Northernmost / southernmost district",
+              "Sri Ganganagar / Banswara"
+            ],
+            [
+              "Wettest / driest district",
+              "Jhalawar / Jaisalmer"
+            ],
+            [
+              "Length and width",
+              "826 km north-south; 869 km east-west"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Jaipur or Jodhpur?",
+          "text": "The capital is **Jaipur**, but the principal seat of the high court is **Jodhpur**. Jaipur has only a bench."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History, Integration and Famous Titles",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Ancient sites",
+          "headers": [
+            "Site",
+            "Place",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Kalibangan",
+              "Hanumangarh, on the Ghaggar",
+              "Harappan; earliest ploughed field and fire altars"
+            ],
+            [
+              "Ahar",
+              "Udaipur",
+              "Copper-age Ahar-Banas culture"
+            ],
+            [
+              "Gilund, Balathal, Ojiyana",
+              "Mewar region",
+              "Other Ahar-Banas sites"
+            ],
+            [
+              "Bagor",
+              "Bhilwara",
+              "Mesolithic site with early animal herding"
+            ],
+            [
+              "Bairat (Viratnagar)",
+              "Jaipur region",
+              "Ashokan edict and Buddhist remains"
+            ],
+            [
+              "Sunari",
+              "Jhunjhunu",
+              "Ancient iron furnaces"
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "How Rajasthan was formed (1948-1956)",
+          "items": [
+            [
+              "1527",
+              "Battle of Khanwa: Babur defeats Rana Sanga"
+            ],
+            [
+              "1576",
+              "Battle of Haldighati: Maharana Pratap against Akbar's army led by Man Singh"
+            ],
+            [
+              "18 March 1948",
+              "Matsya Union: Alwar, Bharatpur, Dholpur and Karauli"
+            ],
+            [
+              "25 March 1948",
+              "Rajasthan Union of Kota, Bundi, Jhalawar and other states"
+            ],
+            [
+              "18 April 1948",
+              "Udaipur (Mewar) joins: United State of Rajasthan"
+            ],
+            [
+              "30 March 1949",
+              "Jaipur, Jodhpur, Bikaner and Jaisalmer join: Greater Rajasthan"
+            ],
+            [
+              "29 August 1949",
+              "Rajasthan High Court is inaugurated"
+            ],
+            [
+              "1 November 1956",
+              "Ajmer, Abu and Sunel Tappa are added; the present state is complete"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Cities and their titles",
+          "headers": [
+            "Title",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Pink City; Paris of India",
+              "Jaipur"
+            ],
+            [
+              "Golden City",
+              "Jaisalmer"
+            ],
+            [
+              "Sun City; Blue City",
+              "Jodhpur"
+            ],
+            [
+              "City of Lakes; Venice of the East",
+              "Udaipur"
+            ],
+            [
+              "City of Stepwells",
+              "Bundi"
+            ],
+            [
+              "City of Bells",
+              "Jhalrapatan"
+            ],
+            [
+              "City of Hundred Islands",
+              "Banswara"
+            ],
+            [
+              "Textile City; Manchester of Rajasthan",
+              "Bhilwara"
+            ],
+            [
+              "Tirtharaj (king of pilgrim places)",
+              "Pushkar"
+            ],
+            [
+              "Pride of forts",
+              "Chittorgarh"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "People and other titles",
+          "rows": [
+            [
+              "Bhagirath of modern India",
+              "Maharaja Ganga Singh of Bikaner (Gang Canal)"
+            ],
+            [
+              "Abul Fazl of Rajputana",
+              "Muhnot Nainsi"
+            ],
+            [
+              "Gandhi's fifth son",
+              "Jamnalal Bajaj"
+            ],
+            [
+              "Gandhi of Vagad",
+              "Bhogilal Pandya"
+            ],
+            [
+              "Mona Lisa of Rajasthan",
+              "Bani Thani, a Kishangarh painting"
+            ],
+            [
+              "Thermopylae of Mewar",
+              "Haldighati (called so by James Tod)"
+            ],
+            [
+              "Founder of Jaipur",
+              "Sawai Jai Singh II, 1727; architect Vidyadhar Bhattacharya"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "New names announced in 2026",
+          "text": "In **February 2026** the state government announced old names for three places: **Mount Abu → Abu Raj**, **Jahazpur → Yagyapur** and **Kaman → Kamvan**. Most exam questions still use the older names."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Land, Rivers, Lakes and Soils",
+      "icon": "🏜️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Four physical regions",
+          "headers": [
+            "Region",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Western Sandy Plain (Thar)",
+              "About 61% of the area; bajra, sand dunes"
+            ],
+            [
+              "Aravalli Range",
+              "Very old fold mountains; natural divider of the state"
+            ],
+            [
+              "Eastern Plains",
+              "Most fertile; Banas and Chambal basins"
+            ],
+            [
+              "South-Eastern Plateau (Hadoti)",
+              "Black soil; Kota, Bundi, Baran, Jhalawar"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**Guru Shikhar (1,722 m)** near Mount Abu in **Sirohi** is the highest peak of the state and of the **Aravalli Range**. Other high peaks are **Ser, Dilwara, Jarga, Achalgarh, Kumbhalgarh** and **Raghunathgarh**. The Aravallis act as a water divide between rivers going to the Bay of Bengal and to the Arabian Sea."
+        },
+        {
+          "type": "table",
+          "title": "Rivers by drainage",
+          "headers": [
+            "Drains to",
+            "Rivers"
+          ],
+          "rows": [
+            [
+              "Bay of Bengal",
+              "Chambal, Banas, Berach, Banganga"
+            ],
+            [
+              "Arabian Sea",
+              "Luni, Mahi, Sabarmati, West Banas"
+            ],
+            [
+              "Inland (never reaches the sea)",
+              "Ghaggar, Kantli, Kakni, Sabi"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Rivers to remember",
+          "headers": [
+            "River",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Chambal",
+              "Main perennial river; Kamdhenu of Rajasthan; joins the Yamuna"
+            ],
+            [
+              "Banas",
+              "Longest river flowing entirely in the state; called the Hope of the Forest"
+            ],
+            [
+              "Luni",
+              "Main desert river; rises near Ajmer, ends in the Rann of Kachchh; water turns salty downstream"
+            ],
+            [
+              "Mahi",
+              "Ganga of Vagad; crosses the Tropic of Cancer twice"
+            ],
+            [
+              "Ghaggar",
+              "Seasonal inland river; Kalibangan stands on it"
+            ],
+            [
+              "Som, Mahi, Jakham",
+              "Meet at Beneshwar (Dungarpur)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Lakes",
+          "headers": [
+            "Lake",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Sambhar",
+              "Near Jaipur",
+              "Largest inland salt lake of India; Ramsar site"
+            ],
+            [
+              "Didwana, Pachpadra",
+              "Didwana; Balotra",
+              "Salt lakes"
+            ],
+            [
+              "Jaisamand (Dhebar)",
+              "Salumber / Udaipur",
+              "Large artificial lake built by Maharana Jai Singh"
+            ],
+            [
+              "Pichola, Fateh Sagar",
+              "Udaipur",
+              "Lake Palace stands in Pichola"
+            ],
+            [
+              "Ana Sagar",
+              "Ajmer",
+              "Built by Anaji (Arnoraja) Chauhan"
+            ],
+            [
+              "Pushkar",
+              "Ajmer",
+              "Sacred lake; Brahma temple"
+            ],
+            [
+              "Nakki",
+              "Mount Abu",
+              "Highest lake of the state"
+            ],
+            [
+              "Kaylana, Balsamand",
+              "Jodhpur",
+              "Artificial lakes"
+            ],
+            [
+              "Siliserh",
+              "Alwar",
+              "Ramsar site (2025)"
+            ],
+            [
+              "Man Sagar",
+              "Jaipur",
+              "Jal Mahal stands in it"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Waterfalls and soils",
+          "rows": [
+            [
+              "Chulia Falls",
+              "On the Chambal near Rawatbhata"
+            ],
+            [
+              "Menal and Bhimlat Falls",
+              "Menal near the Bhilwara-Chittorgarh border; Bhimlat in Bundi"
+            ],
+            [
+              "Desert soil",
+              "West; sandy and low in organic matter"
+            ],
+            [
+              "Black soil",
+              "Hadoti plateau; cotton and soybean"
+            ],
+            [
+              "Alluvial soil",
+              "Eastern plains and the Ghaggar plain"
+            ],
+            [
+              "Red-yellow, red loamy, mixed red and black soil",
+              "Southern and central districts"
+            ],
+            [
+              "Saline soil",
+              "Reh or Kallar patches"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Longest river: read the words",
+          "text": "**Banas** is the longest river flowing **entirely within** Rajasthan. **Chambal** is longer but passes through Madhya Pradesh and Uttar Pradesh too. **Luni** is the main river of the **desert**."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams, Canals and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Chambal Valley Project, upstream to downstream",
+          "items": [
+            [
+              "Gandhi Sagar",
+              "In Madhya Pradesh"
+            ],
+            [
+              "Rana Pratap Sagar",
+              "Rawatbhata, Chittorgarh"
+            ],
+            [
+              "Jawahar Sagar",
+              "Near Kota"
+            ],
+            [
+              "Kota Barrage",
+              "Feeds irrigation canals"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Dam and river",
+          "headers": [
+            "Dam",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Rana Pratap Sagar",
+              "Chambal",
+              "Cools the nuclear plant at Rawatbhata"
+            ],
+            [
+              "Bisalpur",
+              "Banas",
+              "Tonk; drinking water for Jaipur and Ajmer"
+            ],
+            [
+              "Mahi Bajaj Sagar",
+              "Mahi",
+              "Banswara; with Gujarat"
+            ],
+            [
+              "Jakham",
+              "Jakham",
+              "Pratapgarh"
+            ],
+            [
+              "Som Kamla Amba",
+              "Som",
+              "Dungarpur"
+            ],
+            [
+              "Jawai",
+              "Jawai",
+              "Pali; Amrit Sarovar of Marwar"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The **Indira Gandhi Canal**, the longest canal of India, starts from **Harike Barrage** in Punjab, where the **Beas and Sutlej** meet. It waters **Sri Ganganagar, Hanumangarh, Bikaner and Jaisalmer**. The older **Gang Canal (1927)** was built by Maharaja Ganga Singh."
+        },
+        {
+          "type": "table",
+          "title": "Power plants",
+          "headers": [
+            "Plant",
+            "Type",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Suratgarh",
+              "Coal; first super thermal station of the state",
+              "Sri Ganganagar"
+            ],
+            [
+              "Kota",
+              "Coal; first coal station of the state",
+              "Kota, on the Chambal"
+            ],
+            [
+              "Chhabra and Kawai",
+              "Coal",
+              "Baran"
+            ],
+            [
+              "Kalisindh",
+              "Coal",
+              "Jhalawar"
+            ],
+            [
+              "Barsingsar",
+              "Lignite (NLC)",
+              "Bikaner"
+            ],
+            [
+              "Jalipa-Kapurdi (JSW)",
+              "Lignite",
+              "Barmer"
+            ],
+            [
+              "Jawahar Sagar, Mahi Bajaj Sagar",
+              "Hydro",
+              "Kota; Banswara"
+            ],
+            [
+              "Bhadla Solar Park",
+              "Solar; 2,245 MW, among the largest in the world",
+              "Phalodi (earlier in Jodhpur)"
+            ],
+            [
+              "Dhirubhai Ambani Solar Park",
+              "Solar",
+              "Pokaran, Jaisalmer"
+            ],
+            [
+              "Rajasthan Atomic Power Station",
+              "Nuclear; heavy-water reactors",
+              "Rawatbhata"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Rawatbhata",
+          "text": "**Rawatbhata** is the second oldest nuclear power site of India after **Tarapur** (Maharashtra). Its first reactors were planned with help from **Canada**."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Parks, Tiger Reserves and Wetlands",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "National parks and sanctuaries",
+          "headers": [
+            "Place",
+            "District",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Ranthambore National Park",
+              "Sawai Madhopur",
+              "Tigers around a hill fort"
+            ],
+            [
+              "Keoladeo Ghana National Park",
+              "Bharatpur",
+              "Migratory birds; UNESCO site (1985)"
+            ],
+            [
+              "Desert National Park",
+              "Jaisalmer and Barmer",
+              "Great Indian bustard"
+            ],
+            [
+              "Mukundara Hills (Darrah)",
+              "Kota",
+              "Hill forest; tiger reserve"
+            ],
+            [
+              "Sariska",
+              "Alwar",
+              "Tigers brought back from 2008"
+            ],
+            [
+              "Tal Chhapar Sanctuary",
+              "Churu",
+              "Blackbuck"
+            ],
+            [
+              "Kumbhalgarh Sanctuary",
+              "Rajsamand region",
+              "Wolves"
+            ],
+            [
+              "Mount Abu Sanctuary",
+              "Sirohi",
+              "Hill forest"
+            ],
+            [
+              "National Chambal Sanctuary",
+              "Kota to Dholpur",
+              "Gharial"
+            ],
+            [
+              "Jawai Leopard Reserve",
+              "Pali",
+              "Leopards on granite hills"
+            ],
+            [
+              "Others",
+              "Various",
+              "Bassi, Bhainsrorgarh, Jamwa Ramgarh, Kailadevi, Bandh Baretha"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Five tiger reserves",
+          "phrase": "Royal Stripes Make Rajasthan Dazzling",
+          "letters": [
+            [
+              "R",
+              "Ranthambore"
+            ],
+            [
+              "S",
+              "Sariska"
+            ],
+            [
+              "M",
+              "Mukundara Hills"
+            ],
+            [
+              "R",
+              "Ramgarh Vishdhari (Bundi)"
+            ],
+            [
+              "D",
+              "Dholpur-Karauli"
+            ]
+          ],
+          "note": "Dholpur-Karauli, cleared in 2023, is the newest of the five."
+        },
+        {
+          "type": "table",
+          "title": "Ramsar sites (2026)",
+          "headers": [
+            "Wetland",
+            "Place",
+            "Listed"
+          ],
+          "rows": [
+            [
+              "Keoladeo Ghana",
+              "Bharatpur",
+              "1981; with Chilika, the first in India"
+            ],
+            [
+              "Sambhar Lake",
+              "Near Jaipur",
+              "1990"
+            ],
+            [
+              "Khichan",
+              "Phalodi",
+              "2025; demoiselle cranes"
+            ],
+            [
+              "Menar",
+              "Udaipur",
+              "2025; bird village"
+            ],
+            [
+              "Siliserh Lake",
+              "Alwar",
+              "2025"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Conservation and geo-heritage",
+          "rows": [
+            [
+              "Khejarli (1730)",
+              "Amrita Devi and 363 Bishnois died protecting khejri trees near Jodhpur"
+            ],
+            [
+              "Conservation reserves",
+              "Jorbeed (Bikaner, vultures), Bisalpur (Tonk), Gudha Vishnoiyan (Jodhpur), Sundhamata (Jalore-Sirohi), Shakambhari (Sikar-Jhunjhunu)"
+            ],
+            [
+              "Geo-heritage",
+              "Akal Fossil Wood Park (Jaisalmer), Sendra Granite (Pali), Ramgarh crater (Baran)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Sambhar vs Keoladeo",
+          "text": "**Keoladeo** is both a **Ramsar site** and a **UNESCO World Heritage Site**. **Sambhar Lake** is only a **Ramsar site**."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Fairs, Paintings and Tribes",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dance and community",
+          "headers": [
+            "Dance",
+            "Community / area"
+          ],
+          "rows": [
+            [
+              "Ghoomar",
+              "Women of Rajput origin; state-wide folk dance"
+            ],
+            [
+              "Kalbelia",
+              "Kalbelia snake charmers; UNESCO list (2010)"
+            ],
+            [
+              "Gair",
+              "Bhil community; men with sticks, around Holi"
+            ],
+            [
+              "Walar",
+              "Garasia tribe, Sirohi"
+            ],
+            [
+              "Chari",
+              "Gujjar women of Kishangarh; lit pots on the head"
+            ],
+            [
+              "Terah Taali",
+              "Kamad community; thirteen cymbals; linked with Ramdevji"
+            ],
+            [
+              "Fire dance",
+              "Jasnathi sect, Katariyasar (Bikaner)"
+            ],
+            [
+              "Kachhi Ghodi",
+              "Dummy horse dance; Shekhawati"
+            ],
+            [
+              "Bhavai",
+              "Balancing many pots on the head"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Fairs and festivals",
+          "headers": [
+            "Fair",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Pushkar Camel Fair",
+              "Pushkar, Ajmer (Kartik Purnima)"
+            ],
+            [
+              "Urs of Khwaja Moinuddin Chishti",
+              "Ajmer"
+            ],
+            [
+              "Beneshwar Fair",
+              "Dungarpur; the Kumbh of tribals"
+            ],
+            [
+              "Desert (Maru) Festival",
+              "Jaisalmer"
+            ],
+            [
+              "Camel Festival",
+              "Bikaner"
+            ],
+            [
+              "Nagaur Fair",
+              "Nagaur; cattle fair"
+            ],
+            [
+              "Gangaur and Teej",
+              "Jaipur is the main centre"
+            ],
+            [
+              "Ramdevra Fair",
+              "Jaisalmer"
+            ],
+            [
+              "Mewar Festival",
+              "Udaipur"
+            ],
+            [
+              "Braj Holi Festival",
+              "Bharatpur"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Schools of painting",
+          "headers": [
+            "School",
+            "Centres"
+          ],
+          "rows": [
+            [
+              "Mewar",
+              "Udaipur, Chavand, Nathdwara, Devgarh"
+            ],
+            [
+              "Marwar",
+              "Jodhpur, Bikaner, Kishangarh, Jaisalmer"
+            ],
+            [
+              "Hadoti",
+              "Bundi, Kota"
+            ],
+            [
+              "Dhundhar",
+              "Amber, Jaipur, Alwar, Shekhawati"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Music, puppets and scrolls",
+          "rows": [
+            [
+              "Maand",
+              "Classical-style folk singing of the desert"
+            ],
+            [
+              "Kathputli",
+              "String puppets"
+            ],
+            [
+              "Phad",
+              "Painted cloth scroll of Pabuji or Devnarayan, sung by Bhopas"
+            ],
+            [
+              "Bani Thani",
+              "Kishangarh painting by Nihal Chand"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tribes",
+          "rows": [
+            [
+              "Main tribes",
+              "Meena, Bhil, Garasia, Sahariya, Kathodi, Damor"
+            ],
+            [
+              "Particularly vulnerable tribal group",
+              "Sahariya (Baran)"
+            ],
+            [
+              "Nomadic groups",
+              "Banjara, Gadia Lohar, Kalbelia"
+            ],
+            [
+              "Denotified groups",
+              "Sansi, Kanjar"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Match the dance correctly",
+          "text": "**Fire dance** belongs to the **Jasnathi** sect of Bikaner, **Terah Taali** to the **Kamad** community and **Walar** to the **Garasia** tribe. **Chari** (Gujjar) uses lit pots, while **Bhavai** is about balancing a tall stack of pots."
+        }
+      ]
+    },
+    {
+      "id": "crafts",
+      "title": "Crafts, Textiles and GI Tags",
+      "icon": "🧵",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Craft and its home",
+          "headers": [
+            "Craft",
+            "Place",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "Blue Pottery",
+              "Jaipur",
+              "Made from quartz powder, not clay"
+            ],
+            [
+              "Molela clay work",
+              "Rajsamand",
+              "Terracotta plaques of gods"
+            ],
+            [
+              "Pokaran Pottery",
+              "Jaisalmer",
+              "Red clay pots"
+            ],
+            [
+              "Thewa",
+              "Pratapgarh",
+              "Gold work on coloured glass"
+            ],
+            [
+              "Meenakari",
+              "Jaipur",
+              "Enamel on gold and silver"
+            ],
+            [
+              "Usta work",
+              "Bikaner",
+              "Gold painting, famous on camel leather"
+            ],
+            [
+              "Koftgari",
+              "Udaipur",
+              "Gold or silver inlay on steel"
+            ],
+            [
+              "Pichhwai",
+              "Nathdwara",
+              "Cloth painting of Shrinathji"
+            ],
+            [
+              "Phad",
+              "Shahpura, Bhilwara",
+              "Story scroll painting"
+            ],
+            [
+              "Kavad",
+              "Bassi, Chittorgarh",
+              "Folding wooden story box"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Textiles and prints",
+          "headers": [
+            "Textile",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Sanganeri print",
+              "Sanganer, Jaipur; fine prints on a white base"
+            ],
+            [
+              "Bagru print",
+              "Bagru, Jaipur; natural dyes"
+            ],
+            [
+              "Ajrakh print",
+              "Barmer; indigo and red geometry"
+            ],
+            [
+              "Dabu print",
+              "Akola, Chittorgarh; mud resist"
+            ],
+            [
+              "Kota Doria",
+              "Kaithun, Kota; light checked weave"
+            ],
+            [
+              "Bandhej (tie and dye)",
+              "Jodhpur and Jaipur"
+            ],
+            [
+              "Leheriya",
+              "Wave pattern; monsoon and Teej"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "GI-tagged products",
+          "items": [
+            "**Crafts**: Blue Pottery, Molela clay work, Kathputli, Thewa, Pokaran Pottery, Pichhwai, Koftgari, Usta Kala",
+            "**Textiles**: Sanganeri and Bagru prints, Kota Doria, Bandhej, Phulkari (with Punjab and Haryana)",
+            "**Food and farm**: Bikaneri Bhujia, Sojat Mehndi (Pali)",
+            "**Stone**: Makrana Marble"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Two prints of Jaipur",
+          "text": "**Sanganeri** prints are usually on a **white** base. **Bagru** prints are usually on a **dyed or earthy** base."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "Forts, Temples and UNESCO Sites",
+      "icon": "🏰",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "UNESCO World Heritage Sites",
+          "headers": [
+            "Site",
+            "Year",
+            "Type"
+          ],
+          "rows": [
+            [
+              "Keoladeo National Park",
+              "1985",
+              "Natural"
+            ],
+            [
+              "Jantar Mantar, Jaipur",
+              "2010",
+              "Cultural"
+            ],
+            [
+              "Hill Forts of Rajasthan (six forts)",
+              "2013",
+              "Cultural"
+            ],
+            [
+              "Jaipur City",
+              "2019",
+              "Cultural"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Six hill forts of UNESCO",
+          "phrase": "Great Rajas Kept All Jewels Carefully",
+          "letters": [
+            [
+              "G",
+              "Gagron (Jhalawar)"
+            ],
+            [
+              "R",
+              "Ranthambore (Sawai Madhopur)"
+            ],
+            [
+              "K",
+              "Kumbhalgarh (Rajsamand)"
+            ],
+            [
+              "A",
+              "Amber (Jaipur)"
+            ],
+            [
+              "J",
+              "Jaisalmer"
+            ],
+            [
+              "C",
+              "Chittorgarh"
+            ]
+          ],
+          "note": "All six were listed together in 2013."
+        },
+        {
+          "type": "table",
+          "title": "Forts",
+          "headers": [
+            "Fort",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Chittorgarh",
+              "Largest fort; Vijay Stambh built by Rana Kumbha; Kirti Stambh"
+            ],
+            [
+              "Kumbhalgarh",
+              "Very long wall; birthplace of Maharana Pratap"
+            ],
+            [
+              "Gagron",
+              "Water fort at the meeting of the Ahu and Kali Sindh"
+            ],
+            [
+              "Jaisalmer (Sonar Quila)",
+              "Living fort of yellow sandstone"
+            ],
+            [
+              "Amber",
+              "Built by Man Singh I; Sheesh Mahal"
+            ],
+            [
+              "Mehrangarh",
+              "Jodhpur; built by Rao Jodha"
+            ],
+            [
+              "Taragarh",
+              "Bundi; murals in the palace"
+            ],
+            [
+              "Junagarh",
+              "Bikaner; a fort on flat land"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Temples and shrines",
+          "headers": [
+            "Temple",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Dilwara Jain Temples",
+              "Mount Abu, Sirohi; fine marble carving"
+            ],
+            [
+              "Ranakpur Jain Temple",
+              "Pali; 1,444 pillars"
+            ],
+            [
+              "Brahma Temple",
+              "Pushkar"
+            ],
+            [
+              "Dargah of Khwaja Moinuddin Chishti",
+              "Ajmer"
+            ],
+            [
+              "Karni Mata",
+              "Deshnoke, Bikaner; temple of rats"
+            ],
+            [
+              "Shrinathji",
+              "Nathdwara, Rajsamand"
+            ],
+            [
+              "Eklingji",
+              "Udaipur"
+            ],
+            [
+              "Khatu Shyamji",
+              "Sikar"
+            ],
+            [
+              "Govind Dev Ji",
+              "Jaipur"
+            ],
+            [
+              "Kiradu Temples",
+              "Barmer"
+            ],
+            [
+              "Osian temples, Sachiya Mata",
+              "Jodhpur district"
+            ],
+            [
+              "Harshat Mata",
+              "Abhaneri, Dausa; near Chand Baori stepwell"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Not every fort is a UNESCO site",
+          "text": "**Mehrangarh (Jodhpur)**, **Taragarh (Bundi)** and **Junagarh (Bikaner)** are famous, but they are **not** among the six UNESCO hill forts."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Minerals, Crops and Institutions",
+      "icon": "⛏️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Minerals and mines",
+          "headers": [
+            "Mineral",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Lead, zinc and silver",
+              "Rampura Agucha (Bhilwara), Zawar (Udaipur), Rajpura-Dariba (Rajsamand)"
+            ],
+            [
+              "Copper",
+              "Khetri (Jhunjhunu), Kho-Dariba (Alwar)"
+            ],
+            [
+              "Iron ore",
+              "Morija-Banol (Jaipur), Dabla (Sikar), Nathra ki Pal (Udaipur)"
+            ],
+            [
+              "Rock phosphate",
+              "Jhamarkotra (Udaipur)"
+            ],
+            [
+              "Gypsum",
+              "Nagaur, Bikaner and other western districts"
+            ],
+            [
+              "Wollastonite",
+              "Leading producer in India"
+            ],
+            [
+              "Lignite",
+              "Barmer, Bikaner, Nagaur"
+            ],
+            [
+              "Crude oil",
+              "Barmer-Sanchore basin (Mangala field)"
+            ],
+            [
+              "Natural gas",
+              "Jaisalmer basin"
+            ],
+            [
+              "White marble",
+              "Makrana; used in the Taj Mahal"
+            ],
+            [
+              "Other stones",
+              "Kota stone, Jaisalmer yellow stone, Jalore granite, Karauli-Dholpur red sandstone, Bansi Paharpur pink stone"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Farming",
+          "items": [
+            "The state is a leading producer of **bajra**, **rapeseed-mustard** and **guar**",
+            "**Khejri** gives sangri, fodder and shade to desert fields",
+            "Spices: **cumin, coriander, fenugreek**; also **isabgol**",
+            "**Jalore-Barmer** grows cumin; **Sri Ganganagar** is the canal-fed food basket"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Institutions",
+          "headers": [
+            "Institution",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Central Arid Zone Research Institute (CAZRI)",
+              "Jodhpur"
+            ],
+            [
+              "Arid Forest Research Institute (AFRI)",
+              "Jodhpur"
+            ],
+            [
+              "Central Sheep and Wool Research Institute",
+              "Avikanagar, Tonk"
+            ],
+            [
+              "National Research Centre on Camel",
+              "Bikaner"
+            ],
+            [
+              "National Research Centre on Seed Spices",
+              "Tabiji, Ajmer"
+            ],
+            [
+              "CSIR-CEERI",
+              "Pilani, Jhunjhunu"
+            ],
+            [
+              "Defence Laboratory (DRDO)",
+              "Jodhpur"
+            ],
+            [
+              "IIT and AIIMS",
+              "Jodhpur"
+            ],
+            [
+              "IIM",
+              "Udaipur"
+            ],
+            [
+              "MNIT",
+              "Jaipur"
+            ],
+            [
+              "Central University of Rajasthan",
+              "Kishangarh, Ajmer"
+            ],
+            [
+              "Hindustan Zinc (head office)",
+              "Udaipur"
+            ],
+            [
+              "Rajasthan Sahitya Akademi",
+              "Udaipur"
+            ],
+            [
+              "Maulana Abul Kalam Azad Arabic Persian Research Institute",
+              "Tonk"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airports and stadiums",
+          "rows": [
+            [
+              "International airport",
+              "Jaipur"
+            ],
+            [
+              "Other airports",
+              "Jodhpur, Udaipur (Maharana Pratap Airport), Jaisalmer, Bikaner, Kishangarh"
+            ],
+            [
+              "Sawai Mansingh Stadium",
+              "Jaipur; cricket"
+            ],
+            [
+              "Barkatullah Khan Stadium",
+              "Jodhpur; cricket"
+            ],
+            [
+              "Pokaran",
+              "Nuclear tests of 1974 and 1998, Jaisalmer district"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Zinc capital",
+          "text": "**Rampura Agucha** in Bhilwara is among the **largest zinc mines in the world**. It is run by **Hindustan Zinc**, which has its head office at **Udaipur**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Largest state of India by area (3,42,239 sq km); 1,070 km border with Pakistan.",
+    "Capital Jaipur; principal seat of the high court Jodhpur.",
+    "Seats: Assembly 200, Lok Sabha 25, Rajya Sabha 10; 41 districts, 7 divisions (2026).",
+    "Symbols: great Indian bustard, chinkara and camel, khejri, rohida.",
+    "Guru Shikhar (1,722 m) is the highest peak of the Aravallis.",
+    "Banas is the longest river entirely inside the state; Luni is the desert river.",
+    "Chambal dams: Gandhi Sagar (MP), Rana Pratap Sagar, Jawahar Sagar, Kota Barrage.",
+    "Bisalpur dam is on the Banas; Mahi Bajaj Sagar is on the Mahi.",
+    "Nuclear plant: Rawatbhata. Solar park: Bhadla.",
+    "Tiger reserves: Ranthambore, Sariska, Mukundara, Ramgarh Vishdhari, Dholpur-Karauli.",
+    "Ramsar sites: Keoladeo, Sambhar, Khichan, Menar, Siliserh.",
+    "UNESCO hill forts (2013): Chittorgarh, Kumbhalgarh, Ranthambore, Gagron, Amber, Jaisalmer.",
+    "Kalbelia dance is on the UNESCO intangible heritage list (2010).",
+    "Thewa art is from Pratapgarh; Kota Doria from Kaithun; Blue Pottery from Jaipur.",
+    "Rampura Agucha: zinc; Khetri: copper; Jhamarkotra: rock phosphate; Makrana: marble.",
+    "CAZRI is at Jodhpur; the camel research centre is at Bikaner."
+  ],
+  "mindmap": {
+    "center": "Rajasthan",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Largest state by area",
+          "Capital Jaipur",
+          "High court at Jodhpur",
+          "200 / 25 / 10 seats",
+          "41 districts (2026)"
+        ]
+      },
+      {
+        "label": "Land and water",
+        "children": [
+          "Guru Shikhar 1,722 m",
+          "Banas: longest inside",
+          "Luni: desert river",
+          "Sambhar salt lake"
+        ]
+      },
+      {
+        "label": "Dams and power",
+        "children": [
+          "Bisalpur: Banas",
+          "Mahi Bajaj Sagar: Mahi",
+          "Rawatbhata: nuclear",
+          "Bhadla: solar"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "5 tiger reserves",
+          "5 Ramsar sites",
+          "Desert NP: bustard",
+          "Tal Chhapar: blackbuck"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Ghoomar, Kalbelia",
+          "Pushkar Fair",
+          "Bani Thani: Kishangarh",
+          "Beneshwar Fair"
+        ]
+      },
+      {
+        "label": "Crafts",
+        "children": [
+          "Thewa: Pratapgarh",
+          "Blue Pottery: Jaipur",
+          "Kota Doria: Kaithun",
+          "Sojat Mehndi"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "6 hill forts (2013)",
+          "Jantar Mantar (2010)",
+          "Jaipur City (2019)",
+          "Dilwara temples"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Rampura Agucha: zinc",
+          "Khetri: copper",
+          "Barmer: crude oil",
+          "CAZRI: Jodhpur"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Gold work on coloured glass, called Thewa, comes from a small district of this state.",
+    "Gagron, a water fort at the meeting of two rivers, is one of its UNESCO sites.",
+    "The camel research centre of the country is located here.",
+    "The Luni river of this state ends in a salty marsh without reaching the sea.",
+    "Khejri is its state tree and rohida is its state flower.",
+    "Its Kalbelia dance of snake charmers is on the UNESCO list.",
+    "Most of the Thar Desert lies here, and it is the largest state by area.",
+    "The Pink City, Jaipur, is its capital."
+  ]
+}

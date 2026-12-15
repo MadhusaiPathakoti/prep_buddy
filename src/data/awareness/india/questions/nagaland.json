@@ -1,0 +1,340 @@
+[
+  {
+    "id": "nagaland-01",
+    "q": "Nagaland became a state of India on 1 December 1963. Which number state was it?",
+    "options": [
+      "16th",
+      "22nd",
+      "15th",
+      "23rd"
+    ],
+    "answer": 0,
+    "explain": "Nagaland was the 16th state and was carved out of Assam. Maharashtra and Gujarat had come before it in 1960.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "nagaland-02",
+    "q": "Which is the official language of Nagaland?",
+    "options": [
+      "Angami",
+      "Nagamese",
+      "Ao",
+      "English"
+    ],
+    "answer": 3,
+    "explain": "English is the only official language. Nagamese, based on Assamese, is spoken between tribes but has no official status.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "nagaland-03",
+    "q": "Blyth's tragopan is the state bird of which state?",
+    "options": [
+      "Mizoram",
+      "Nagaland",
+      "Manipur",
+      "Arunachal Pradesh"
+    ],
+    "answer": 1,
+    "explain": "Many expect the hornbill because of the festival, but the state bird is Blyth's tragopan. Manipur has Mrs Hume's pheasant (Nongin), like Mizoram.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "nagaland-04",
+    "q": "Which district was added in 2024 as the 17th district of Nagaland?",
+    "options": [
+      "Shamator",
+      "Niuland",
+      "Meluri",
+      "Noklak"
+    ],
+    "answer": 2,
+    "explain": "Meluri was carved out of Phek and is home to the Pochury tribe.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "nagaland-05",
+    "q": "Under which article does an Act of Parliament on customary law or land not apply to Nagaland unless its assembly agrees?",
+    "options": [
+      "Article 371G",
+      "Article 371B",
+      "Article 371D",
+      "Article 371A"
+    ],
+    "answer": 3,
+    "explain": "Article 371A was added by the 13th Amendment in 1962. Article 371B is for Assam and 371G for Mizoram.",
+    "section": "history"
+  },
+  {
+    "id": "nagaland-06",
+    "q": "The Battle of Kohima (1944) in present-day Nagaland was fought mainly between the British-led forces and:",
+    "options": [
+      "China",
+      "Japan",
+      "The Soviet Union",
+      "Germany"
+    ],
+    "answer": 1,
+    "explain": "The Allied forces stopped the Japanese advance into India here. The fallen rest in the Kohima War Cemetery.",
+    "section": "history"
+  },
+  {
+    "id": "nagaland-07",
+    "q": "The mushroom-shaped stone pillars at Dimapur, Nagaland, are remains of which kingdom?",
+    "options": [
+      "Ahom",
+      "Jaintia",
+      "Kachari",
+      "Koch"
+    ],
+    "answer": 2,
+    "explain": "Dimapur was once the capital of the Dimasa Kachari kingdom. The kingdom later moved to Maibang and Khaspur in Assam.",
+    "section": "history"
+  },
+  {
+    "id": "nagaland-08",
+    "q": "Mount Saramati is the highest peak of which state?",
+    "options": [
+      "Nagaland",
+      "Tripura",
+      "Meghalaya",
+      "Manipur"
+    ],
+    "answer": 0,
+    "explain": "Saramati (about 3,840 m) is in Kiphire district on the Myanmar border. Japfü near Kohima is the second highest.",
+    "section": "geography"
+  },
+  {
+    "id": "nagaland-09",
+    "q": "Which is the longest river of Nagaland?",
+    "options": [
+      "Dikhu",
+      "Doyang",
+      "Tizu",
+      "Milak"
+    ],
+    "answer": 1,
+    "explain": "The Doyang flows through Wokha and joins the Dhansiri. A 75 MW hydro project stands on it.",
+    "section": "geography"
+  },
+  {
+    "id": "nagaland-10",
+    "q": "Dzükou Valley, known for its lilies, lies on the border of Nagaland and:",
+    "options": [
+      "Manipur",
+      "Arunachal Pradesh",
+      "Myanmar",
+      "Assam"
+    ],
+    "answer": 0,
+    "explain": "Dzükou is south of Kohima. The Dzükou lily grows in this valley.",
+    "section": "geography"
+  },
+  {
+    "id": "nagaland-11",
+    "q": "Shilloi Lake is located in which state?",
+    "options": [
+      "Mizoram",
+      "Meghalaya",
+      "Tripura",
+      "Nagaland"
+    ],
+    "answer": 3,
+    "explain": "Shilloi Lake in Phek district is the largest natural lake of Nagaland.",
+    "section": "geography"
+  },
+  {
+    "id": "nagaland-12",
+    "q": "Which is the only national park of Nagaland?",
+    "options": [
+      "Murlen",
+      "Mouling",
+      "Ntangki",
+      "Balpakram"
+    ],
+    "answer": 2,
+    "explain": "Ntangki (Intanki) is in Peren district. Murlen is in Mizoram, Mouling in Arunachal Pradesh and Balpakram in Meghalaya.",
+    "section": "wildlife"
+  },
+  {
+    "id": "nagaland-13",
+    "q": "Pangti village and the Doyang Reservoir in Nagaland are famous for which migratory bird?",
+    "options": [
+      "Siberian crane",
+      "Greater flamingo",
+      "Bar-headed goose",
+      "Amur falcon"
+    ],
+    "answer": 3,
+    "explain": "The falcons stop here in October-November on the way from East Asia to southern Africa.",
+    "section": "wildlife"
+  },
+  {
+    "id": "nagaland-14",
+    "q": "Khonoma in Nagaland, known as India's first green village, runs a community sanctuary for which bird?",
+    "options": [
+      "Sarus crane",
+      "Great hornbill",
+      "Blyth's tragopan",
+      "Amur falcon"
+    ],
+    "answer": 2,
+    "explain": "The village gave up hunting and set up the Khonoma Nature Conservation and Tragopan Sanctuary in 1998.",
+    "section": "wildlife"
+  },
+  {
+    "id": "nagaland-15",
+    "q": "The Hornbill Festival of Nagaland is held every year from 1 to 10 December at:",
+    "options": [
+      "Kisama",
+      "Wokha",
+      "Tuensang",
+      "Mon"
+    ],
+    "answer": 0,
+    "explain": "Kisama Heritage Village is near Kohima. The festival began in 2000 and is called the Festival of Festivals.",
+    "section": "festivals"
+  },
+  {
+    "id": "nagaland-16",
+    "q": "Sekrenyi is the main festival of which Naga tribe?",
+    "options": [
+      "Konyak",
+      "Angami",
+      "Lotha",
+      "Ao"
+    ],
+    "answer": 1,
+    "explain": "Sekrenyi is a purification festival held in February by the Angamis of the Kohima area.",
+    "section": "festivals"
+  },
+  {
+    "id": "nagaland-17",
+    "q": "Aoling is the spring festival of which tribe of Nagaland?",
+    "options": [
+      "Sangtam",
+      "Ao",
+      "Phom",
+      "Konyak"
+    ],
+    "answer": 3,
+    "explain": "The Konyaks of Mon district celebrate Aoling in April. The festival of the Ao tribe is Moatsü.",
+    "section": "festivals"
+  },
+  {
+    "id": "nagaland-18",
+    "q": "Moatsü, celebrated in May after sowing, is a festival of which tribe of Nagaland?",
+    "options": [
+      "Angami",
+      "Sümi",
+      "Ao",
+      "Rengma"
+    ],
+    "answer": 2,
+    "explain": "The Aos live mainly in Mokokchung district. The Sümis celebrate Tuluni in July.",
+    "section": "festivals"
+  },
+  {
+    "id": "nagaland-19",
+    "q": "Tokhü Emong, a harvest festival held in November, belongs to which tribe of Nagaland?",
+    "options": [
+      "Yimkhiung",
+      "Lotha",
+      "Chang",
+      "Konyak"
+    ],
+    "answer": 1,
+    "explain": "The Lothas live mainly in Wokha district. The Changs hold Naknyulem and the Yimkhiungs hold Metemneo.",
+    "section": "festivals"
+  },
+  {
+    "id": "nagaland-20",
+    "q": "Chang Lo, also called Sua Lua, is a folk dance of which state?",
+    "options": [
+      "Nagaland",
+      "Mizoram",
+      "Manipur",
+      "Sikkim"
+    ],
+    "answer": 0,
+    "explain": "The Chang tribe danced it to celebrate victory over enemies.",
+    "section": "festivals"
+  },
+  {
+    "id": "nagaland-21",
+    "q": "Tree Tomato, Sweet Cucumber and King Chilli (Mircha) are GI-tagged farm products of which state?",
+    "options": [
+      "Tripura",
+      "Mizoram",
+      "Nagaland",
+      "Meghalaya"
+    ],
+    "answer": 2,
+    "explain": "Besides these three, the Chakhesang Shawl also has a GI tag from Nagaland.",
+    "section": "crafts-gi"
+  },
+  {
+    "id": "nagaland-22",
+    "q": "Tsüngkotepsü, a well-known warrior shawl of Nagaland, belongs to which tribe?",
+    "options": [
+      "Ao",
+      "Angami",
+      "Konyak",
+      "Zeliang"
+    ],
+    "answer": 0,
+    "explain": "The shawl has a white band with painted figures such as the mithun and the tiger. It was worn by men who had proved their bravery.",
+    "section": "crafts-gi"
+  },
+  {
+    "id": "nagaland-23",
+    "q": "The Doyang Hydroelectric Project (75 MW) is located in which state?",
+    "options": [
+      "Arunachal Pradesh",
+      "Nagaland",
+      "Assam",
+      "Manipur"
+    ],
+    "answer": 1,
+    "explain": "Doyang is a NEEPCO project in Wokha district. Manipur has the Loktak project.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "nagaland-24",
+    "q": "The ICAR-National Research Centre on Mithun is located at:",
+    "options": [
+      "Lembucherra",
+      "Dirang",
+      "Umiam",
+      "Medziphema"
+    ],
+    "answer": 3,
+    "explain": "Medziphema is in Nagaland. The centre on yak is at Dirang in Arunachal Pradesh.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "nagaland-25",
+    "q": "The Naga Hill Ophiolite, added to UNESCO's Tentative List in 2025, is located in which district of Nagaland?",
+    "options": [
+      "Mokokchung",
+      "Dimapur",
+      "Kohima",
+      "Kiphire"
+    ],
+    "answer": 3,
+    "explain": "An ophiolite is old ocean floor found on land. The belt also holds nickel, cobalt and chromium.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "nagaland-26",
+    "q": "Which is the only working airport of Nagaland (2026)?",
+    "options": [
+      "Kohima",
+      "Dimapur",
+      "Mokokchung",
+      "Tuensang"
+    ],
+    "answer": 1,
+    "explain": "An airport for Kohima has been planned at Chiethu. Dimapur also has the main railway station of the state.",
+    "section": "economy-institutions"
+  }
+]

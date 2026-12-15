@@ -23,7 +23,7 @@ export default function GeneralAwareness() {
             <h2 className="mt-4 text-xl font-bold text-slate-900 dark:text-slate-100">{b.name}</h2>
             <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{b.blurb}</p>
             <div className="mt-4 flex items-center justify-between text-sm">
-              <span className="font-medium text-slate-400 dark:text-slate-500">{b.chapters.length} chapters · book · question bank · quiz</span>
+              <span className="font-medium text-slate-400 dark:text-slate-500">{b.chapters.length} {b.unit?.many ?? 'chapters'} · book · question bank · {b.guessGame ? 'games' : 'quiz'}</span>
               <span className="font-semibold text-indigo-600 dark:text-indigo-400 transition group-hover:translate-x-0.5">Open →</span>
             </div>
           </Link>

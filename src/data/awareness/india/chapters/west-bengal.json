@@ -1,0 +1,1185 @@
+{
+  "id": "west-bengal",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "West Bengal at a Glance",
+      "icon": "📌",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**West Bengal** stretches from the **Himalayas** in the north to the **Bay of Bengal** in the south. It was formed on **15 August 1947**, when **Bengal was partitioned**. It touches **three countries: Bangladesh, Nepal and Bhutan**, and has the **longest border with Bangladesh** of any state."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Quick facts",
+          "rows": [
+            [
+              "Formation",
+              "15 August 1947"
+            ],
+            [
+              "Capital",
+              "Kolkata"
+            ],
+            [
+              "High court",
+              "Calcutta High Court (1862), the oldest in India; also covers the Andaman and Nicobar Islands"
+            ],
+            [
+              "Area",
+              "88,752 sq km"
+            ],
+            [
+              "Districts",
+              "23 in 5 divisions (2026); five more were proposed in the 2026-27 state budget"
+            ],
+            [
+              "Governor",
+              "R. N. Ravi (Dec 2026)"
+            ],
+            [
+              "Chief Minister",
+              "Suvendu Adhikari (Dec 2026)"
+            ],
+            [
+              "Legislature",
+              "Unicameral; 294 assembly seats"
+            ],
+            [
+              "Parliament",
+              "Lok Sabha 42; Rajya Sabha 16"
+            ],
+            [
+              "Neighbouring states",
+              "Sikkim, Assam, Bihar, Jharkhand and Odisha"
+            ],
+            [
+              "Official languages",
+              "Bengali and English; Nepali also in the Darjeeling hills"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 9.13 crore"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "76.3%"
+            ],
+            [
+              "Density (Census 2011)",
+              "1,028 persons per sq km; second among states after Bihar"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Fishing cat"
+            ],
+            [
+              "Bird",
+              "White-throated kingfisher"
+            ],
+            [
+              "Fish",
+              "Hilsa (Ilish)"
+            ],
+            [
+              "Tree",
+              "Chhatim (devil tree)"
+            ],
+            [
+              "Flower",
+              "Shiuli (night-flowering jasmine)"
+            ],
+            [
+              "Fruit",
+              "Mango"
+            ],
+            [
+              "Song",
+              "Banglar Mati Banglar Jol, by Rabindranath Tagore"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "The tiger is not the state animal",
+          "text": "The state is famous for the **Royal Bengal tiger**, but its **state animal is the fishing cat**. The tiger is the **national** animal."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History, Reformers and Literature",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "From Plassey to the present state",
+          "items": [
+            [
+              "1757",
+              "Battle of Plassey: Robert Clive defeats Siraj-ud-Daulah"
+            ],
+            [
+              "1772-1911",
+              "Calcutta is the capital of British India"
+            ],
+            [
+              "1905",
+              "Partition of Bengal by Lord Curzon; Swadeshi movement"
+            ],
+            [
+              "1911",
+              "Partition is cancelled; shift of capital to Delhi is announced"
+            ],
+            [
+              "1947",
+              "Bengal is divided between India and Pakistan"
+            ],
+            [
+              "1950",
+              "Cooch Behar joins the state"
+            ],
+            [
+              "1954",
+              "The former French town of Chandannagar joins"
+            ],
+            [
+              "1956",
+              "Purulia and some areas of Bihar are added"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Reformers and thinkers",
+          "headers": [
+            "Person",
+            "Remember for"
+          ],
+          "rows": [
+            [
+              "Raja Ram Mohan Roy",
+              "Brahmo Samaj (1828); fight against sati"
+            ],
+            [
+              "Ishwar Chandra Vidyasagar",
+              "Widow Remarriage Act, 1856"
+            ],
+            [
+              "Swami Vivekananda",
+              "Ramakrishna Mission (1897); Belur Math"
+            ],
+            [
+              "Bankim Chandra Chattopadhyay",
+              "Vande Mataram, in the novel Anandamath"
+            ],
+            [
+              "Rabindranath Tagore",
+              "Nobel Prize (1913) for Gitanjali; Jana Gana Mana; Visva-Bharati"
+            ],
+            [
+              "Kazi Nazrul Islam",
+              "Rebel poet"
+            ],
+            [
+              "Sarat Chandra Chattopadhyay",
+              "Devdas, Pather Dabi"
+            ],
+            [
+              "Michael Madhusudan Dutt",
+              "Meghnad Badh Kavya"
+            ],
+            [
+              "Abanindranath Tagore",
+              "Bengal School of Art; Bharat Mata painting"
+            ],
+            [
+              "Satyajit Ray",
+              "Pather Panchali; honorary Oscar (1992)"
+            ],
+            [
+              "Amartya Sen",
+              "Nobel Prize in Economics (1998)"
+            ],
+            [
+              "Mother Teresa",
+              "Missionaries of Charity; Nobel Peace Prize (1979)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Firsts of Kolkata",
+          "text": "India's first **metro rail** (1984), first **museum** (Indian Museum, 1814) and the oldest **high court** (1862) are all in **Kolkata**."
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "State day",
+          "text": "The assembly vote of **20 June 1947** led to the creation of West Bengal, so that date is marked as **Paschimbanga Divas**. The state itself came into being on **15 August 1947**."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Rivers, Delta, Hills and Soils",
+      "icon": "🌊",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Regions",
+          "headers": [
+            "Region",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Darjeeling Himalaya",
+              "Tea, Sandakphu, toy train"
+            ],
+            [
+              "Terai and Dooars",
+              "Foothill forests and tea; gateway to Bhutan"
+            ],
+            [
+              "North Bengal plain",
+              "Teesta basin; Malda mangoes"
+            ],
+            [
+              "Rarh region",
+              "West of the Bhagirathi; Damodar, Ajay"
+            ],
+            [
+              "Western plateau",
+              "Purulia, Bankura; red laterite soil"
+            ],
+            [
+              "Ganga delta and Sundarbans",
+              "Mangroves and tidal creeks"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Rivers",
+          "headers": [
+            "River",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Ganga",
+              "Splits near Farakka into the Bhagirathi-Hooghly and the Padma (Bangladesh)"
+            ],
+            [
+              "Hooghly",
+              "Kolkata and Haldia ports"
+            ],
+            [
+              "Damodar",
+              "Once called the Sorrow of Bengal; DVC projects"
+            ],
+            [
+              "Teesta",
+              "From Sikkim; joins the Brahmaputra in Bangladesh"
+            ],
+            [
+              "Mayurakshi, Ajay",
+              "Come from Jharkhand; flow through Birbhum"
+            ],
+            [
+              "Rupnarayan",
+              "Kolaghat; joins the Hooghly"
+            ],
+            [
+              "Subarnarekha",
+              "Touches the south-west of the state"
+            ],
+            [
+              "Kangsabati",
+              "Mukutmanipur dam"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The **Sundarbans** is the largest **mangrove forest** in the world, shared with **Bangladesh**. It lies in the delta of the **Ganga, Brahmaputra and Meghna**, the largest delta in the world. In India it covers parts of **South and North 24 Parganas**. It is named after the **sundari** tree. Highest point of the state: **Sandakphu (3,636 m)** on the Singalila ridge."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes, beaches and soils",
+          "rows": [
+            [
+              "Lakes",
+              "Rabindra Sarovar, Santragachi (bird lake, Howrah), Mirik (Darjeeling hills), Mukutmanipur"
+            ],
+            [
+              "Beaches",
+              "Digha, Mandarmani, Tajpur, Bakkhali, Henry's Island"
+            ],
+            [
+              "Alluvial soil",
+              "Ganga plain and delta; rice and jute"
+            ],
+            [
+              "Laterite and red soil",
+              "Purulia, Bankura, Birbhum"
+            ],
+            [
+              "Terai and brown forest soil",
+              "North Bengal; tea"
+            ],
+            [
+              "Coastal saline soil",
+              "Sundarbans"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Chicken's Neck",
+          "text": "The **Siliguri Corridor**, only about **20-22 km** wide at its narrowest, lies in this state. It joins the North-East with the rest of India."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams, Barrages and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dam or barrage and river",
+          "headers": [
+            "Project",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Farakka Barrage",
+              "Ganga",
+              "Sends water to the Hooghly to save Kolkata port; opened in 1975"
+            ],
+            [
+              "Durgapur Barrage",
+              "Damodar",
+              "Built by DVC"
+            ],
+            [
+              "Panchet Dam",
+              "Damodar",
+              "On the Jharkhand border"
+            ],
+            [
+              "Maithon Dam",
+              "Barakar",
+              "On the Jharkhand border; DVC"
+            ],
+            [
+              "Mukutmanipur Dam",
+              "Kangsabati",
+              "Bankura; long earthen dam"
+            ],
+            [
+              "Teesta Barrage",
+              "Teesta",
+              "Gajoldoba, Jalpaiguri"
+            ],
+            [
+              "Tilpara Barrage",
+              "Mayurakshi",
+              "Suri, Birbhum"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Four main dams of the DVC",
+          "phrase": "Tiny Kids Make Paper",
+          "letters": [
+            [
+              "T",
+              "Tilaiya (Barakar), Jharkhand"
+            ],
+            [
+              "K",
+              "Konar (Konar), Jharkhand"
+            ],
+            [
+              "M",
+              "Maithon (Barakar), border"
+            ],
+            [
+              "P",
+              "Panchet (Damodar), border"
+            ]
+          ],
+          "note": "The Damodar Valley Corporation (1948), modelled on the Tennessee Valley Authority of the USA, was the first multipurpose river project of free India."
+        },
+        {
+          "type": "table",
+          "title": "Thermal power stations",
+          "headers": [
+            "Plant",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Farakka (NTPC)",
+              "Murshidabad"
+            ],
+            [
+              "Sagardighi",
+              "Murshidabad"
+            ],
+            [
+              "Kolaghat",
+              "Purba Medinipur"
+            ],
+            [
+              "Bakreswar",
+              "Birbhum"
+            ],
+            [
+              "Bandel",
+              "Hooghly"
+            ],
+            [
+              "Santaldih",
+              "Purulia"
+            ],
+            [
+              "Raghunathpur (DVC)",
+              "Purulia"
+            ],
+            [
+              "Mejia (DVC)",
+              "Bankura"
+            ],
+            [
+              "Durgapur",
+              "Paschim Bardhaman"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Hydel power",
+          "rows": [
+            [
+              "Purulia Pumped Storage",
+              "900 MW; largest hydel station of the state; Ayodhya hills"
+            ],
+            [
+              "Sidrapong (1897)",
+              "Near Darjeeling; first hydroelectric plant of India"
+            ],
+            [
+              "Jaldhaka, Rammam",
+              "Darjeeling-Kalimpong hills"
+            ],
+            [
+              "Teesta Low Dam projects",
+              "NHPC, Kalimpong"
+            ],
+            [
+              "Teesta Canal Falls",
+              "Small plants on the canal"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Massanjore is in Jharkhand",
+          "text": "The **Massanjore (Canada) Dam** on the **Mayurakshi** supplies water to West Bengal, but it stands in **Dumka, Jharkhand**. **Maithon** is on the **Barakar**, not on the Damodar."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Parks, Reserves and Wetlands",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "National parks",
+          "headers": [
+            "Park",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Sundarbans",
+              "Royal Bengal tiger, estuarine crocodile; UNESCO site"
+            ],
+            [
+              "Buxa",
+              "Tiger reserve near Bhutan; Alipurduar"
+            ],
+            [
+              "Gorumara",
+              "One-horned rhino; Jalpaiguri"
+            ],
+            [
+              "Jaldapara",
+              "Largest rhino population of the state; Alipurduar"
+            ],
+            [
+              "Neora Valley",
+              "Red panda; Kalimpong"
+            ],
+            [
+              "Singalila",
+              "Red panda, highest park; Darjeeling"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Six national parks",
+          "phrase": "Some Bengalis Grow Jute Near Sea",
+          "letters": [
+            [
+              "S",
+              "Sundarbans"
+            ],
+            [
+              "B",
+              "Buxa"
+            ],
+            [
+              "G",
+              "Gorumara"
+            ],
+            [
+              "J",
+              "Jaldapara"
+            ],
+            [
+              "N",
+              "Neora Valley"
+            ],
+            [
+              "S",
+              "Singalila"
+            ]
+          ],
+          "note": "All except the Sundarbans are in the north of the state."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Reserves and wetlands",
+          "rows": [
+            [
+              "Tiger reserves",
+              "Sundarbans (one of the first nine, 1973) and Buxa"
+            ],
+            [
+              "Biosphere reserve",
+              "Sundarbans; in the UNESCO network since 2001"
+            ],
+            [
+              "Ramsar sites (2026)",
+              "East Kolkata Wetlands (2002) and Sundarban Wetland (2019)"
+            ],
+            [
+              "Sundarban Wetland",
+              "Largest Ramsar site of India"
+            ],
+            [
+              "East Kolkata Wetlands",
+              "Clean the waste water of the city through fish ponds and farms"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Sanctuaries",
+          "headers": [
+            "Sanctuary",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Raiganj (Kulik)",
+              "Large colony of Asian openbill storks"
+            ],
+            [
+              "Chapramari",
+              "Elephants and gaur, near Gorumara"
+            ],
+            [
+              "Mahananda",
+              "Elephants near Siliguri"
+            ],
+            [
+              "Senchal",
+              "One of the oldest in India; Darjeeling"
+            ],
+            [
+              "Sajnakhali, Lothian, Haliday Island",
+              "Sundarbans area"
+            ],
+            [
+              "Ballabhpur",
+              "Deer park near Santiniketan"
+            ],
+            [
+              "Bethuadahari, Bibhutibhushan, Ramnabagan",
+              "Deer sanctuaries of the south"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Rhinos live here too",
+          "text": "One-horned rhinos are not only in Assam. **Jaldapara** and **Gorumara** in North Bengal also have them."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dance, Festivals, Crafts and Tribes",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dance, music and theatre",
+          "headers": [
+            "Form",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Purulia Chhau",
+              "Masked martial dance; Chhau is on the UNESCO list (2010)"
+            ],
+            [
+              "Gambhira",
+              "Malda; social comment"
+            ],
+            [
+              "Baul songs",
+              "Wandering singers; Birbhum; ektara"
+            ],
+            [
+              "Rabindra Sangeet",
+              "Songs of Tagore"
+            ],
+            [
+              "Nazrul Geeti",
+              "Songs of Kazi Nazrul Islam"
+            ],
+            [
+              "Jatra",
+              "Folk theatre"
+            ],
+            [
+              "Santhal dance, Brita, Raibenshe, Lathi",
+              "Other folk dances"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals",
+          "rows": [
+            [
+              "Durga Puja",
+              "Kolkata; UNESCO intangible heritage list (2021)"
+            ],
+            [
+              "Poila Boishakh",
+              "Bengali new year, mid-April"
+            ],
+            [
+              "Nabanna",
+              "Harvest festival"
+            ],
+            [
+              "Jagaddhatri Puja",
+              "Chandannagar and Krishnanagar"
+            ],
+            [
+              "Gangasagar Mela",
+              "Makar Sankranti at Sagar Island"
+            ],
+            [
+              "Poush Mela, Basanta Utsav",
+              "Santiniketan"
+            ],
+            [
+              "Others",
+              "Kali Puja, Saraswati Puja, Dol Jatra, Rath Yatra, Bhai Phonta"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "GI tags to remember",
+          "headers": [
+            "Group",
+            "Products"
+          ],
+          "rows": [
+            [
+              "Tea and sweets",
+              "Darjeeling Tea (first GI of India, 2004-05), Banglar Rasogolla, Sitabhog and Mihidana (Bardhaman), Joynagar Moa"
+            ],
+            [
+              "Sarees and needlework",
+              "Baluchari, Santipuri, Dhaniakhali, Tangail, Garad; Nakshi Kantha"
+            ],
+            [
+              "Crafts",
+              "Bankura Panchmura terracotta, Bengal Dokra, Bengal Patachitra, Madur Kathi mats, Purulia Chhau Mask, Kushmandi Wooden Mask, Santiniketan leather goods"
+            ],
+            [
+              "Rice",
+              "Gobindobhog, Tulaipanji"
+            ],
+            [
+              "Mango",
+              "Himsagar, Fazli and Laxmanbhog of Malda"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Crafts, dress and tribes",
+          "rows": [
+            [
+              "Sholapith",
+              "White pith craft for crowns and idols"
+            ],
+            [
+              "Bankura horse",
+              "Terracotta horse of Panchmura; logo of the All India Handicrafts Board"
+            ],
+            [
+              "Conch shell craft",
+              "Bangles (shankha) of Bishnupur and Kolkata"
+            ],
+            [
+              "Dress",
+              "Tant and Garad sarees; dhoti and kurta"
+            ],
+            [
+              "Tribes",
+              "Santhal (largest), Oraon, Munda, Bhumij, Lepcha, Bhutia, Rabha, Mech"
+            ],
+            [
+              "Particularly vulnerable tribal groups",
+              "Birhor, Toto (Totopara, Alipurduar) and Lodha"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "First GI tag",
+          "text": "**Darjeeling Tea** was the **first product in India** to get a GI tag."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "UNESCO Sites, Temples and Monuments",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "UNESCO World Heritage Sites",
+          "headers": [
+            "Site",
+            "Year",
+            "Type"
+          ],
+          "rows": [
+            [
+              "Sundarbans National Park",
+              "1987",
+              "Natural"
+            ],
+            [
+              "Darjeeling Himalayan Railway",
+              "1999",
+              "Cultural; first of the Mountain Railways of India"
+            ],
+            [
+              "Santiniketan",
+              "2023",
+              "Cultural; founded by Debendranath Tagore, grown by Rabindranath"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other heritage lists",
+          "rows": [
+            [
+              "Tentative list",
+              "Temples of Bishnupur and Neora Valley National Park"
+            ],
+            [
+              "Intangible heritage",
+              "Durga Puja in Kolkata (2021); Chhau dance (2010, shared with Jharkhand and Odisha)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Temples and religious places",
+          "headers": [
+            "Place",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Dakshineswar Kali Temple",
+              "Built by Rani Rashmoni; Sri Ramakrishna"
+            ],
+            [
+              "Kalighat",
+              "Shakti Peetha in Kolkata"
+            ],
+            [
+              "Belur Math",
+              "Head office of the Ramakrishna Mission"
+            ],
+            [
+              "Mayapur",
+              "World headquarters of ISKCON; Nadia"
+            ],
+            [
+              "Tarapith",
+              "Birbhum"
+            ],
+            [
+              "Bishnupur temples",
+              "Terracotta temples of the Malla kings: Rasmancha, Jor Bangla, Madan Mohan, Shyam Rai"
+            ],
+            [
+              "Ambika Kalna",
+              "108 Shiva temples"
+            ],
+            [
+              "Furfura Sharif",
+              "Dargah in Hooghly"
+            ],
+            [
+              "Bandel Church",
+              "Portuguese-age basilica, Hooghly"
+            ],
+            [
+              "St. Paul's Cathedral; Nakhoda Mosque",
+              "Kolkata"
+            ],
+            [
+              "Ghoom Monastery",
+              "Darjeeling"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Monuments",
+          "headers": [
+            "Monument",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Victoria Memorial",
+              "White marble hall, opened in 1921"
+            ],
+            [
+              "Howrah Bridge (Rabindra Setu)",
+              "Cantilever bridge of 1943 over the Hooghly; no nuts and bolts"
+            ],
+            [
+              "Hazarduari Palace",
+              "Murshidabad; palace of a thousand doors"
+            ],
+            [
+              "Adina Mosque",
+              "Pandua, Malda; built by Sikandar Shah"
+            ],
+            [
+              "Bara Sona Masjid, Firoz Minar",
+              "Gour, Malda"
+            ],
+            [
+              "Cooch Behar Palace",
+              "Built on European lines"
+            ],
+            [
+              "Fort William, Writers' Building, Marble Palace",
+              "Kolkata"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two Setus of Kolkata",
+          "text": "**Rabindra Setu** is the **Howrah Bridge** (cantilever, 1943). **Vidyasagar Setu** is the second Hooghly bridge (cable-stayed, 1992)."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Crops, Minerals, Institutions and Transport",
+      "icon": "🚢",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Crops and minerals",
+          "items": [
+            "**Jute**: largest producer in India",
+            "**Rice**: among the top producers; seasons are **Aus, Aman and Boro**",
+            "**Tea**: second to Assam; Darjeeling, Terai and Dooars",
+            "Also potato, mango, pineapple, vegetables and fish",
+            "**Coal**: Raniganj, where coal mining in India began in **1774**; Deocha-Pachami block in Birbhum",
+            "Others: fire clay, china clay, dolomite, limestone"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Industry and head offices",
+          "headers": [
+            "Place",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Durgapur, Burnpur",
+              "Steel plants of SAIL"
+            ],
+            [
+              "Chittaranjan",
+              "Locomotive works"
+            ],
+            [
+              "Haldia",
+              "Refinery, petrochemicals and dock"
+            ],
+            [
+              "Hooghly belt",
+              "Jute mills"
+            ],
+            [
+              "Kolkata head offices",
+              "UCO Bank, Bandhan Bank, Coal India, Tea Board, DVC, Garden Reach Shipbuilders (GRSE)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Institutions",
+          "headers": [
+            "Institution",
+            "Place"
+          ],
+          "rows": [
+            [
+              "IIT Kharagpur (1951)",
+              "First IIT; Kharagpur"
+            ],
+            [
+              "IIM Calcutta (1961)",
+              "Joka, Kolkata"
+            ],
+            [
+              "Indian Statistical Institute",
+              "Kolkata"
+            ],
+            [
+              "Visva-Bharati",
+              "Santiniketan"
+            ],
+            [
+              "CSIR-CGCRI (glass and ceramics), CSIR-IICB",
+              "Kolkata"
+            ],
+            [
+              "CSIR-CMERI (mechanical engineering)",
+              "Durgapur"
+            ],
+            [
+              "ICAR-CRIJAF (jute)",
+              "Barrackpore"
+            ],
+            [
+              "Geological, Botanical, Zoological and Anthropological Surveys of India",
+              "Kolkata"
+            ],
+            [
+              "National Library of India",
+              "Kolkata; largest library of India"
+            ],
+            [
+              "Asiatic Society (1784)",
+              "Kolkata; founded by William Jones"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Ports, airports and sport",
+          "rows": [
+            [
+              "Syama Prasad Mookerjee Port",
+              "Kolkata and Haldia; only riverine major port of India"
+            ],
+            [
+              "Airports",
+              "Netaji Subhas Chandra Bose (Kolkata), Bagdogra (near Siliguri), Kazi Nazrul Islam (Andal-Durgapur)"
+            ],
+            [
+              "Stadiums",
+              "Eden Gardens (cricket) and Salt Lake Stadium (football), Kolkata"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Kolkata Metro",
+          "rows": [
+            [
+              "Started",
+              "24 October 1984; first metro of India"
+            ],
+            [
+              "Run by",
+              "Indian Railways, the only such metro"
+            ],
+            [
+              "Underwater tunnel",
+              "Below the Hooghly, opened in March 2024; first in India"
+            ],
+            [
+              "Howrah station",
+              "India's deepest metro station, about 33 m"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Bank exam favourite",
+          "text": "**UCO Bank** and **Bandhan Bank** have their head offices at **Kolkata**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Formed on 15 August 1947; touches Bangladesh, Nepal and Bhutan.",
+    "Seats: Assembly 294, Lok Sabha 42, Rajya Sabha 16; 23 districts (2026).",
+    "State animal is the fishing cat, not the tiger; state tree is chhatim.",
+    "Calcutta High Court (1862) is the oldest high court and covers Andaman and Nicobar.",
+    "Farakka Barrage is on the Ganga; Maithon is on the Barakar; Panchet is on the Damodar.",
+    "DVC (1948) was the first multipurpose river project of free India.",
+    "Highest point: Sandakphu (3,636 m).",
+    "Parks: Sundarbans, Buxa, Gorumara, Jaldapara, Neora Valley, Singalila.",
+    "Ramsar sites: East Kolkata Wetlands and Sundarban Wetland, the largest in India.",
+    "UNESCO: Sundarbans (1987), Darjeeling Railway (1999), Santiniketan (2023).",
+    "Durga Puja joined the UNESCO intangible heritage list in 2021.",
+    "Darjeeling Tea was India's first GI-tagged product.",
+    "Largest producer of jute; coal mining began at Raniganj in 1774.",
+    "IIT Kharagpur (1951) is the first IIT; CMERI is at Durgapur.",
+    "Kolkata Metro (1984) is the first in India and is run by Indian Railways.",
+    "Kolkata is the only riverine major port; UCO and Bandhan Bank are based there."
+  ],
+  "mindmap": {
+    "center": "West Bengal",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Formed 15 Aug 1947",
+          "294 / 42 / 16 seats",
+          "Fishing cat, kingfisher",
+          "3 foreign neighbours"
+        ]
+      },
+      {
+        "label": "Rivers and dams",
+        "children": [
+          "Farakka: Ganga",
+          "Maithon: Barakar",
+          "Panchet: Damodar",
+          "Mukutmanipur: Kangsabati"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Sundarbans: tiger",
+          "Jaldapara: rhino",
+          "Singalila: red panda",
+          "2 Ramsar sites"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Durga Puja (UNESCO)",
+          "Purulia Chhau",
+          "Baul songs",
+          "Darjeeling Tea GI"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Santiniketan (2023)",
+          "Darjeeling Railway (1999)",
+          "Bishnupur terracotta",
+          "Victoria Memorial"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Jute: No. 1",
+          "Raniganj coal",
+          "Durgapur steel",
+          "Haldia port"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "IIT Kharagpur: first IIT",
+          "CMERI Durgapur",
+          "GSI, BSI, ZSI in Kolkata",
+          "First metro (1984)"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "The fishing cat is its state animal and the chhatim is its state tree.",
+    "The first hydroelectric plant of India was set up here at Sidrapong in 1897.",
+    "Terracotta temples of the Malla kings stand at Bishnupur in this state.",
+    "It touches three countries: Bangladesh, Nepal and Bhutan.",
+    "Santiniketan, a UNESCO World Heritage Site since 2023, is here.",
+    "It is the largest producer of jute in India.",
+    "Durga Puja here is on the UNESCO list, and Darjeeling tea grows in its hills.",
+    "The Howrah Bridge leads to its capital, Kolkata."
+  ]
+}

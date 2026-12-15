@@ -1,0 +1,366 @@
+[
+  {
+    "id": "assam-01",
+    "q": "The Gauhati High Court has jurisdiction over Assam and which three other states?",
+    "options": [
+      "Nagaland, Mizoram and Arunachal Pradesh",
+      "Meghalaya, Tripura and Arunachal Pradesh",
+      "Manipur, Mizoram and Tripura",
+      "Meghalaya, Nagaland and Manipur"
+    ],
+    "answer": 0,
+    "explain": "Manipur, Meghalaya and Tripura got their own High Courts in 2013. The other four states still share the Gauhati High Court.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "assam-02",
+    "q": "Which is the state bird of Assam?",
+    "options": [
+      "Mrs Hume's pheasant",
+      "Great hornbill",
+      "Blyth's tragopan",
+      "White-winged duck"
+    ],
+    "answer": 3,
+    "explain": "The white-winged duck (deo hanh) is the state bird of Assam. The hornbill belongs to Arunachal Pradesh, the tragopan to Nagaland and the pheasant to Mizoram.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "assam-03",
+    "q": "How many seats does the Assam Legislative Assembly have?",
+    "options": [
+      "140",
+      "126",
+      "60",
+      "119"
+    ],
+    "answer": 1,
+    "explain": "Assam has a single-house legislature with 126 seats. It sends 14 members to the Lok Sabha and 7 to the Rajya Sabha.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "assam-04",
+    "q": "Who led the Ahom army to victory over the Mughals in the Battle of Saraighat (1671)?",
+    "options": [
+      "Maniram Dewan",
+      "Sukaphaa",
+      "Lachit Borphukan",
+      "Chilarai"
+    ],
+    "answer": 2,
+    "explain": "Lachit Borphukan defeated the Mughal force under Raja Ram Singh on the Brahmaputra. The best NDA cadet gets a gold medal in his name.",
+    "section": "history"
+  },
+  {
+    "id": "assam-05",
+    "q": "By which treaty of 1826 did Assam come under British control?",
+    "options": [
+      "Treaty of Bassein",
+      "Treaty of Yandabo",
+      "Treaty of Sagauli",
+      "Treaty of Salbai"
+    ],
+    "answer": 1,
+    "explain": "The Treaty of Yandabo ended the First Anglo-Burmese War. The Treaty of Sagauli (1816) was with Nepal.",
+    "section": "history"
+  },
+  {
+    "id": "assam-06",
+    "q": "The ruins of Madan Kamdev, often called the 'Khajuraho' of its state, are located in:",
+    "options": [
+      "Odisha",
+      "Tripura",
+      "Assam",
+      "Manipur"
+    ],
+    "answer": 2,
+    "explain": "Madan Kamdev is in Kamrup district of Assam. The state's other old sites include Da-Parbatia at Tezpur and Surya Pahar at Goalpara.",
+    "section": "history"
+  },
+  {
+    "id": "assam-07",
+    "q": "Majuli, the largest river island in the world, is located in which river?",
+    "options": [
+      "Brahmaputra",
+      "Barak",
+      "Subansiri",
+      "Ganga"
+    ],
+    "answer": 0,
+    "explain": "Majuli in Assam lies in the Brahmaputra. In 2016 it became India's first river-island district, and it is known for its satras.",
+    "section": "geography"
+  },
+  {
+    "id": "assam-08",
+    "q": "Near the Bangladesh border, the Barak river of Assam splits into which two rivers?",
+    "options": [
+      "Jamuna and Padma",
+      "Teesta and Torsa",
+      "Dibang and Lohit",
+      "Surma and Kushiyara"
+    ],
+    "answer": 3,
+    "explain": "The Barak rises in the Manipur hills and divides into the Surma and the Kushiyara, which later form the Meghna.",
+    "section": "geography"
+  },
+  {
+    "id": "assam-09",
+    "q": "National Waterway 2 covers which stretch of the Brahmaputra in Assam?",
+    "options": [
+      "Dhubri to Sadiya",
+      "Dibrugarh to Goalpara",
+      "Jorhat to Tezpur",
+      "Guwahati to Silchar"
+    ],
+    "answer": 0,
+    "explain": "NW-2 is 891 km long. NW-1 is the Ganga from Prayagraj to Haldia, and the Barak is NW-16.",
+    "section": "geography"
+  },
+  {
+    "id": "assam-10",
+    "q": "The Jia Bharali, the Manas and the Subansiri rivers of Assam are tributaries of the Brahmaputra from its:",
+    "options": [
+      "Source region in Tibet",
+      "Delta region",
+      "South bank",
+      "North bank"
+    ],
+    "answer": 3,
+    "explain": "These rivers come down from the Himalaya and join from the north. The Kopili, the Dhansiri and the Burhi Dihing join from the south.",
+    "section": "geography"
+  },
+  {
+    "id": "assam-11",
+    "q": "Which is the only Ramsar site of Assam (2026)?",
+    "options": [
+      "Haflong Lake",
+      "Deepor Beel",
+      "Son Beel",
+      "Chandubi Lake"
+    ],
+    "answer": 1,
+    "explain": "Deepor Beel near Guwahati was listed in 2002. It is also a bird sanctuary.",
+    "section": "wildlife"
+  },
+  {
+    "id": "assam-12",
+    "q": "Which of these national parks of Assam is NOT a tiger reserve?",
+    "options": [
+      "Manas",
+      "Orang",
+      "Dibru-Saikhowa",
+      "Nameri"
+    ],
+    "answer": 2,
+    "explain": "The tiger reserves are Kaziranga, Manas, Nameri and Orang (remember KMnO4). Dibru-Saikhowa is known for feral horses.",
+    "section": "wildlife"
+  },
+  {
+    "id": "assam-13",
+    "q": "Sikhna Jwhwlao National Park, notified in 2025, is in which state?",
+    "options": [
+      "Assam",
+      "Arunachal Pradesh",
+      "Meghalaya",
+      "Nagaland"
+    ],
+    "answer": 0,
+    "explain": "It is the eighth national park of Assam and lies in Kokrajhar and Chirang districts of Bodoland, between Manas and Raimona.",
+    "section": "wildlife"
+  },
+  {
+    "id": "assam-14",
+    "q": "The Hollongapar Sanctuary in Assam is best known for which animal?",
+    "options": [
+      "Wild water buffalo",
+      "Golden langur",
+      "Pygmy hog",
+      "Hoolock gibbon"
+    ],
+    "answer": 3,
+    "explain": "Hollongapar in Jorhat protects the western hoolock gibbon. Gibbons are the only apes found in India.",
+    "section": "wildlife"
+  },
+  {
+    "id": "assam-15",
+    "q": "The classical dance Sattriya of Assam was introduced by:",
+    "options": [
+      "Bhupen Hazarika",
+      "Srimanta Sankardeva",
+      "Madhavdeva",
+      "Jyoti Prasad Agarwala"
+    ],
+    "answer": 1,
+    "explain": "Sankardeva created it in the satras in the 15th-16th century. The Sangeet Natak Akademi recognised it as a classical dance in 2000.",
+    "section": "culture"
+  },
+  {
+    "id": "assam-16",
+    "q": "Bagurumba, known as the butterfly dance, is performed by which community of Assam?",
+    "options": [
+      "Tiwa",
+      "Mising",
+      "Bodo",
+      "Karbi"
+    ],
+    "answer": 2,
+    "explain": "Bagurumba is danced by Bodo women in colourful dokhona. The Karbis have Chomangkan and the Misings have Oinitom.",
+    "section": "culture"
+  },
+  {
+    "id": "assam-17",
+    "q": "Ali-Aye-Ligang, a sowing festival of Assam, is celebrated by which tribe?",
+    "options": [
+      "Mising",
+      "Dimasa",
+      "Karbi",
+      "Bodo"
+    ],
+    "answer": 0,
+    "explain": "The Misings celebrate it in February. The spring festival of the Bodos is Baishagu.",
+    "section": "culture"
+  },
+  {
+    "id": "assam-18",
+    "q": "The Jonbeel Mela of Assam is famous for which practice?",
+    "options": [
+      "Boat racing",
+      "Camel trading",
+      "Barter trade",
+      "Elephant racing"
+    ],
+    "answer": 2,
+    "explain": "At this fair in Morigaon, hill and plains people swap goods without money. It is linked to the Tiwa community.",
+    "section": "culture"
+  },
+  {
+    "id": "assam-19",
+    "q": "Judima, the first traditional brew of the Northeast to get a GI tag, is made by which community of Assam?",
+    "options": [
+      "Bodo",
+      "Deuri",
+      "Mising",
+      "Dimasa"
+    ],
+    "answer": 3,
+    "explain": "Judima is a rice wine of the Dimasa people of Dima Hasao. It got the GI tag in 2021.",
+    "section": "culture"
+  },
+  {
+    "id": "assam-20",
+    "q": "The Moidams of Charaideo in Assam, a UNESCO World Heritage Site, are:",
+    "options": [
+      "Cave temples of the Guptas",
+      "Burial mounds of Ahom kings",
+      "Step wells of the Kacharis",
+      "Monasteries of the Palas"
+    ],
+    "answer": 1,
+    "explain": "The mounds were listed in 2024 as the 43rd Indian site and the first cultural site from the Northeast.",
+    "section": "heritage"
+  },
+  {
+    "id": "assam-21",
+    "q": "The Ambubachi Mela is held every year at which temple?",
+    "options": [
+      "Umananda Temple, Guwahati",
+      "Kamakhya Temple, Guwahati",
+      "Govindaji Temple, Imphal",
+      "Tripura Sundari Temple, Udaipur"
+    ],
+    "answer": 1,
+    "explain": "Ambubachi is held in June at Kamakhya on Nilachal Hill in Assam. Kamakhya is one of the main Shakti Peeths.",
+    "section": "heritage"
+  },
+  {
+    "id": "assam-22",
+    "q": "Kaziranga National Park and Manas Wildlife Sanctuary became UNESCO World Heritage Sites in which year?",
+    "options": [
+      "1987",
+      "2004",
+      "1992",
+      "1985"
+    ],
+    "answer": 3,
+    "explain": "Both Assam sites were listed in 1985, the same year as Keoladeo National Park in Rajasthan.",
+    "section": "heritage"
+  },
+  {
+    "id": "assam-23",
+    "q": "The oldest working oil refinery in Asia is at:",
+    "options": [
+      "Digboi",
+      "Barauni",
+      "Bongaigaon",
+      "Numaligarh"
+    ],
+    "answer": 0,
+    "explain": "Digboi in Tinsukia district of Assam has run since 1901. Oil was first struck there in 1889.",
+    "section": "economy-power"
+  },
+  {
+    "id": "assam-24",
+    "q": "Bongaigaon Thermal Power Station (750 MW) of NTPC is located in which state?",
+    "options": [
+      "Bihar",
+      "Tripura",
+      "Assam",
+      "West Bengal"
+    ],
+    "answer": 2,
+    "explain": "The plant is at Salakati in Kokrajhar district and is the largest thermal plant of Assam.",
+    "section": "economy-power"
+  },
+  {
+    "id": "assam-25",
+    "q": "The Lower Kopili Hydroelectric Project, opened in 2026, has a capacity of 120 MW and is in which state?",
+    "options": [
+      "Arunachal Pradesh",
+      "Manipur",
+      "Assam",
+      "Meghalaya"
+    ],
+    "answer": 2,
+    "explain": "Lower Kopili is in the Dima Hasao area of Assam. The Kopili is a south-bank tributary of the Brahmaputra.",
+    "section": "economy-power"
+  },
+  {
+    "id": "assam-26",
+    "q": "Which is the first bridge built across the Brahmaputra in Assam, opened in 1962?",
+    "options": [
+      "Naranarayan Setu",
+      "Saraighat Bridge",
+      "Kolia Bhomora Setu",
+      "Bogibeel Bridge"
+    ],
+    "answer": 1,
+    "explain": "The Saraighat rail-cum-road bridge at Guwahati opened in 1962. Bogibeel (2018) is the longest rail-cum-road bridge of India.",
+    "section": "institutions"
+  },
+  {
+    "id": "assam-27",
+    "q": "The Tocklai Tea Research Institute is located at:",
+    "options": [
+      "Darjeeling",
+      "Coonoor",
+      "Palampur",
+      "Jorhat"
+    ],
+    "answer": 3,
+    "explain": "Tocklai at Jorhat, Assam, dates from 1911 and is the oldest tea research station in the world.",
+    "section": "institutions"
+  },
+  {
+    "id": "assam-28",
+    "q": "The Dr Bhupen Hazarika Setu (Dhola-Sadiya bridge) in Assam crosses which river?",
+    "options": [
+      "Lohit",
+      "Dibang",
+      "Manas",
+      "Subansiri"
+    ],
+    "answer": 0,
+    "explain": "The 9.15 km bridge over the Lohit opened in 2017. It improves the link between Assam and eastern Arunachal Pradesh.",
+    "section": "institutions"
+  }
+]

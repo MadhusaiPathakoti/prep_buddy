@@ -1,0 +1,1218 @@
+{
+  "id": "maharashtra",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "At a Glance",
+      "icon": "📌",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "State profile",
+          "rows": [
+            [
+              "Formation",
+              "1 May 1960 (Maharashtra Day), from the old Bombay State"
+            ],
+            [
+              "Capital",
+              "Mumbai; winter session of the legislature at Nagpur"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Jishnu Dev Varma"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Devendra Fadnavis"
+            ],
+            [
+              "Area",
+              "3,07,713 sq km (3rd largest state)"
+            ],
+            [
+              "Population and literacy (Census 2011)",
+              "About 11.24 crore, second after Uttar Pradesh; literacy 82.34%"
+            ],
+            [
+              "Districts",
+              "36 in 6 divisions (Konkan, Pune, Nashik, Chhatrapati Sambhajinagar, Amravati, Nagpur)"
+            ],
+            [
+              "Largest and smallest district (area)",
+              "Ahilyanagar (earlier Ahmednagar); Mumbai City"
+            ],
+            [
+              "Legislature",
+              "Bicameral: Assembly 288, Council 78"
+            ],
+            [
+              "Parliament",
+              "48 Lok Sabha and 19 Rajya Sabha seats"
+            ],
+            [
+              "High Court",
+              "Bombay High Court (1862), also for Goa and the UT of Dadra and Nagar Haveli and Daman and Diu"
+            ],
+            [
+              "Official language",
+              "Marathi; classical language since October 2024"
+            ],
+            [
+              "Neighbours",
+              "Gujarat, Madhya Pradesh, Chhattisgarh, Telangana, Karnataka, Goa; UT of Dadra and Nagar Haveli and Daman and Diu"
+            ],
+            [
+              "Longest and shortest state border",
+              "Madhya Pradesh; Goa"
+            ],
+            [
+              "Coastline",
+              "877.97 km after the recent re-measurement (720 km in older books)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Indian giant squirrel (Shekru)"
+            ],
+            [
+              "Bird",
+              "Yellow-footed green pigeon (Hariyal)"
+            ],
+            [
+              "Tree",
+              "Mango"
+            ],
+            [
+              "Flower",
+              "Jarul (Tamhan)"
+            ],
+            [
+              "Butterfly",
+              "Blue Mormon"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Cities and nicknames",
+          "headers": [
+            "City",
+            "Known as"
+          ],
+          "rows": [
+            [
+              "Mumbai",
+              "Financial Capital of India; City of Seven Islands; Maya Nagari"
+            ],
+            [
+              "Pune",
+              "Oxford of the East; Queen of the Deccan"
+            ],
+            [
+              "Nagpur",
+              "Orange City; Tiger Capital of India"
+            ],
+            [
+              "Nashik",
+              "Wine Capital of India"
+            ],
+            [
+              "Thane",
+              "City of Lakes"
+            ],
+            [
+              "Kolhapur",
+              "City of Wrestlers"
+            ],
+            [
+              "Jalgaon",
+              "Banana City"
+            ],
+            [
+              "Yavatmal, Akola",
+              "Cotton City"
+            ],
+            [
+              "Ichalkaranji",
+              "Manchester of Maharashtra"
+            ],
+            [
+              "Navi Mumbai",
+              "Flamingo City"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "High Court benches",
+          "rows": [
+            [
+              "Principal seat",
+              "Mumbai"
+            ],
+            [
+              "Benches",
+              "Nagpur, Chhatrapati Sambhajinagar (Aurangabad) and Goa (Porvorim)"
+            ],
+            [
+              "Circuit bench",
+              "Kolhapur, since August 2025"
+            ],
+            [
+              "Sanctioned strength",
+              "94 judges (71 permanent and 23 additional)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "New names of old districts",
+          "text": "**Aurangabad** is now **Chhatrapati Sambhajinagar**, **Osmanabad** is **Dharashiv** and **Ahmednagar** is **Ahilyanagar**. Exams may use either name."
+        }
+      ]
+    },
+    {
+      "id": "history-forts",
+      "title": "History and Forts",
+      "icon": "🏯",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Timeline",
+          "items": [
+            [
+              "1st century BCE-2nd century CE",
+              "Satavahanas rule from Pratishthana (Paithan)"
+            ],
+            [
+              "5th century CE",
+              "Vakatakas support the later caves of Ajanta"
+            ],
+            [
+              "8th century CE",
+              "Rashtrakuta king Krishna I has the Kailasa Temple cut at Ellora"
+            ],
+            [
+              "12th-14th century",
+              "Yadavas rule from Devagiri (Daulatabad)"
+            ],
+            [
+              "1630",
+              "Chhatrapati Shivaji Maharaj is born at Shivneri Fort"
+            ],
+            [
+              "6 June 1674",
+              "Shivaji is crowned at Raigad"
+            ],
+            [
+              "1761",
+              "Third Battle of Panipat checks Maratha power"
+            ],
+            [
+              "1818",
+              "Peshwa rule of Pune ends after the Third Anglo-Maratha War"
+            ],
+            [
+              "1885",
+              "First session of the Indian National Congress, at Bombay"
+            ],
+            [
+              "8 August 1942",
+              "Quit India call at Gowalia Tank, Bombay"
+            ],
+            [
+              "1 May 1960",
+              "Maharashtra is formed"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Fort and fact",
+          "headers": [
+            "Fort",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Shivneri",
+              "Birthplace of Shivaji, near Junnar"
+            ],
+            [
+              "Torna",
+              "First fort taken by Shivaji"
+            ],
+            [
+              "Rajgad",
+              "His first capital"
+            ],
+            [
+              "Raigad",
+              "Later capital; coronation 1674"
+            ],
+            [
+              "Pratapgad",
+              "Meeting with Afzal Khan, 1659"
+            ],
+            [
+              "Sinhagad",
+              "Tanaji Malusare, 1670; near Pune"
+            ],
+            [
+              "Sindhudurg",
+              "Sea fort at Malvan, built by Shivaji"
+            ],
+            [
+              "Murud-Janjira",
+              "Sea fort of the Siddis, never captured by the Marathas"
+            ],
+            [
+              "Daulatabad",
+              "Hill fort; capital of Muhammad bin Tughlaq for a time"
+            ],
+            [
+              "Panhala",
+              "Near Kolhapur"
+            ],
+            [
+              "Lohagad, Vijaydurg",
+              "Near Lonavala; on the Sindhudurg coast"
+            ],
+            [
+              "Ahmednagar Fort",
+              "Nehru wrote The Discovery of India in jail here"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Shivaji: born to crowned",
+          "phrase": "Shiva Took Raj, then Rai",
+          "letters": [
+            [
+              "Shiva",
+              "Shivneri: born, 1630"
+            ],
+            [
+              "Took",
+              "Torna: first fort won"
+            ],
+            [
+              "Raj",
+              "Rajgad: first capital"
+            ],
+            [
+              "Rai",
+              "Raigad: crowned, 1674"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Rajgad or Raigad?",
+          "text": "**Rajgad** (Pune district) was the **first capital**. **Raigad** was the **later capital**, where the coronation of 1674 took place."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Rivers, Lakes, Waterfalls and Hills",
+      "icon": "🏞️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "From west to east the state has the **Konkan coast**, the **Western Ghats (Sahyadri)** and the **Deccan Plateau**, which is covered with black soil from the Deccan Traps. **Marathwada** and parts of the plateau are drought-prone. The highest peak is **Kalsubai (1,646 m)**, followed by **Salher** and **Harishchandragad**."
+        },
+        {
+          "type": "table",
+          "title": "Rivers",
+          "headers": [
+            "River",
+            "Source",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Godavari",
+              "Trimbakeshwar, Nashik",
+              "Longest peninsular river (1,465 km); Dakshin Ganga"
+            ],
+            [
+              "Krishna",
+              "Mahabaleshwar, Satara",
+              "Koyna and Panchganga join it"
+            ],
+            [
+              "Bhima",
+              "Bhimashankar, Pune district",
+              "Tributary of the Krishna; called Chandrabhaga at Pandharpur"
+            ],
+            [
+              "Tapi",
+              "Multai, Madhya Pradesh",
+              "Flows west through Khandesh"
+            ],
+            [
+              "Wardha and Wainganga",
+              "Madhya Pradesh",
+              "Join to form the Pranahita"
+            ],
+            [
+              "Ulhas, Savitri",
+              "Western Ghats",
+              "Short west-flowing rivers of the Konkan"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "City and river",
+          "headers": [
+            "City",
+            "River"
+          ],
+          "rows": [
+            [
+              "Nashik, Nanded, Paithan",
+              "Godavari"
+            ],
+            [
+              "Pune",
+              "Mula and Mutha"
+            ],
+            [
+              "Kolhapur",
+              "Panchaganga"
+            ],
+            [
+              "Sangli",
+              "Krishna"
+            ],
+            [
+              "Karad",
+              "Krishna and Koyna meet"
+            ],
+            [
+              "Pandharpur",
+              "Bhima (Chandrabhaga)"
+            ],
+            [
+              "Malegaon",
+              "Girna"
+            ],
+            [
+              "Mahad",
+              "Savitri"
+            ],
+            [
+              "Karjat",
+              "Ulhas"
+            ],
+            [
+              "Sironcha",
+              "Pranahita meets the Godavari"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Lakes",
+          "headers": [
+            "Lake",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Lonar",
+              "Buldhana; crater made by a meteorite in basalt rock; salty and alkaline"
+            ],
+            [
+              "Powai, Vihar",
+              "Mumbai"
+            ],
+            [
+              "Upvan",
+              "Thane"
+            ],
+            [
+              "Ambazari, Futala, Gorewada, Shukrawari",
+              "Nagpur"
+            ],
+            [
+              "Venna",
+              "Mahabaleshwar"
+            ],
+            [
+              "Rankala",
+              "Kolhapur"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Waterfalls and hill stations",
+          "rows": [
+            [
+              "Randha Falls",
+              "Pravara river, Bhandardara"
+            ],
+            [
+              "Lingmala Falls",
+              "Mahabaleshwar"
+            ],
+            [
+              "Kune Falls",
+              "Lonavala"
+            ],
+            [
+              "Vajrai Falls",
+              "Satara"
+            ],
+            [
+              "Someshwar Falls",
+              "Godavari, Nashik"
+            ],
+            [
+              "Hill stations",
+              "Mahabaleshwar, Panchgani, Matheran, Lonavala-Khandala, Chikhaldara (Amravati)"
+            ],
+            [
+              "Ranges",
+              "Sahyadri, Satpura, Ajanta, Balaghat"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two falls called Dudhsagar",
+          "text": "**Someshwar Falls** at Nashik is locally called Dudhsagar. The famous **Dudhsagar Falls** is in **Goa**, on the Mandovi."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dam and river",
+          "headers": [
+            "Dam",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Koyna",
+              "Koyna",
+              "Shivsagar lake; largest hydel project of the state"
+            ],
+            [
+              "Jayakwadi",
+              "Godavari",
+              "Nath Sagar, at Paithan"
+            ],
+            [
+              "Ujjani",
+              "Bhima",
+              "Solapur; flamingos visit the backwater"
+            ],
+            [
+              "Isapur",
+              "Penganga",
+              "Vidarbha-Marathwada border"
+            ],
+            [
+              "Totladoh",
+              "Pench",
+              "Nagpur, inside Pench forest"
+            ],
+            [
+              "Bhandardara (Wilson Dam)",
+              "Pravara",
+              "Ahilyanagar district"
+            ],
+            [
+              "Gosikhurd",
+              "Wainganga",
+              "Bhandara"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Power stations",
+          "headers": [
+            "Type",
+            "Plants"
+          ],
+          "rows": [
+            [
+              "Nuclear",
+              "Tarapur, Palghar district: India's first (1969)"
+            ],
+            [
+              "Nuclear, planned",
+              "Jaitapur, Ratnagiri district"
+            ],
+            [
+              "Thermal",
+              "Chandrapur, Koradi (Nagpur), Tiroda (Gondia), Bhusawal, Amravati"
+            ],
+            [
+              "Hydro",
+              "Koyna"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Dam and river pairs",
+          "phrase": "Jay Goes, Uj Bends, Total Pence",
+          "letters": [
+            [
+              "Jay Goes",
+              "Jayakwadi on the Godavari"
+            ],
+            [
+              "Uj Bends",
+              "Ujjani on the Bhima"
+            ],
+            [
+              "Total Pence",
+              "Totladoh on the Pench"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "First and planned",
+          "text": "**Tarapur (1969)** was India's first nuclear power station, built with help from the United States. **Jaitapur** is planned with French reactors."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Wildlife and Wetlands",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Tiger reserves (6, as of 2026)",
+          "headers": [
+            "Reserve",
+            "District / area"
+          ],
+          "rows": [
+            [
+              "Melghat",
+              "Amravati; among the first nine of 1973"
+            ],
+            [
+              "Tadoba-Andhari",
+              "Chandrapur; the best-known for sightings"
+            ],
+            [
+              "Pench",
+              "Nagpur; continues in Madhya Pradesh"
+            ],
+            [
+              "Sahyadri",
+              "Koyna and Chandoli; only one in the Western Ghats of the state"
+            ],
+            [
+              "Navegaon-Nagzira",
+              "Gondia and Bhandara"
+            ],
+            [
+              "Bor",
+              "Wardha; one of the smallest in India"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "National parks (6)",
+          "rows": [
+            [
+              "Tadoba",
+              "Chandrapur; the oldest in the state (1955)"
+            ],
+            [
+              "Gugamal",
+              "Core of Melghat"
+            ],
+            [
+              "Pench (Jawaharlal Nehru)",
+              "Nagpur"
+            ],
+            [
+              "Navegaon",
+              "Gondia"
+            ],
+            [
+              "Sanjay Gandhi",
+              "Inside Mumbai; leopards and Kanheri Caves"
+            ],
+            [
+              "Chandoli",
+              "Sangli side of the Sahyadri"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Sanctuaries to know",
+          "rows": [
+            [
+              "Great Indian Bustard Sanctuary",
+              "Solapur and Ahilyanagar (Nannaj)"
+            ],
+            [
+              "Deulgaon-Rehekuri",
+              "Blackbuck"
+            ],
+            [
+              "Bhimashankar",
+              "Indian giant squirrel"
+            ],
+            [
+              "Jayakwadi",
+              "Water birds"
+            ],
+            [
+              "Forest sanctuaries",
+              "Bhamragarh, Chaprala, Andhari, Kalsubai-Harishchandragad, Gautala-Autramghat, Dnyanganga, Aner Dam, Amba Barwa"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Ramsar sites",
+          "headers": [
+            "Site",
+            "Where",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Nandur Madhameshwar",
+              "Nashik",
+              "First of the state; at the Godavari-Kadwa meeting point"
+            ],
+            [
+              "Lonar Lake",
+              "Buldhana",
+              "Crater lake (2020)"
+            ],
+            [
+              "Thane Creek",
+              "Thane and Mumbai",
+              "Flamingos (2022)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Nagpur: Tiger Capital",
+          "text": "Nagpur is called the **Tiger Capital** because **Pench, Tadoba, Bor, Melghat and Navegaon-Nagzira** are all within reach of the city."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Festivals, GI Tags and Tribes",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Folk dances and arts",
+          "headers": [
+            "Form",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Lavani",
+              "Fast song and dance to the dholki; nine-yard saree"
+            ],
+            [
+              "Tamasha",
+              "Folk theatre that includes Lavani"
+            ],
+            [
+              "Koli",
+              "Dance of the fishing community"
+            ],
+            [
+              "Dhangari Gaja",
+              "Dance of the Dhangar shepherds"
+            ],
+            [
+              "Dindi",
+              "Devotional dance of the Pandharpur pilgrims"
+            ],
+            [
+              "Kala",
+              "Krishna's play, with the human pyramid and pot"
+            ],
+            [
+              "Powada",
+              "Ballads on the deeds of Shivaji"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals",
+          "rows": [
+            [
+              "Ganesh Chaturthi",
+              "Public celebration started by Lokmanya Tilak in the 1890s"
+            ],
+            [
+              "Gudi Padwa",
+              "Marathi New Year"
+            ],
+            [
+              "Ashadhi Ekadashi",
+              "Pandharpur Wari of the Warkaris"
+            ],
+            [
+              "Pola",
+              "Bullocks are honoured"
+            ],
+            [
+              "Narali Purnima",
+              "Fishermen offer coconuts to the sea"
+            ],
+            [
+              "Others",
+              "Nag Panchami, Kojagiri Purnima, Bhau Beej, Mangala Gauri"
+            ],
+            [
+              "Cultural events",
+              "Ellora Festival; Banganga Festival, Mumbai"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "GI products",
+          "headers": [
+            "Group",
+            "Products"
+          ],
+          "rows": [
+            [
+              "Textiles and dress",
+              "Paithani saree, Karvat Kati saree, Solapur chaddar and terry towel, Puneri pagadi"
+            ],
+            [
+              "Footwear and art",
+              "Kolhapuri chappal (shared with Karnataka), Warli painting"
+            ],
+            [
+              "Fruit",
+              "Nagpur orange, Alphonso (Hapus) mango, Nashik grapes, Mahabaleshwar strawberry, Jalgaon banana, Solapur pomegranate, Beed custard apple, Purandar fig, Jalna sweet orange, Dahanu Gholvad chikoo, Marathwada Kesar mango"
+            ],
+            [
+              "Grain and pulses",
+              "Ajara Ghansal and Ambemohar rice, Mangalwedha jowar, Navapur tur dal, Waghya Ghevada"
+            ],
+            [
+              "Spices and others",
+              "Sangli and Waigaon turmeric, Bhiwapur chilli, Lasalgaon onion, Kolhapur jaggery, Sangli raisins, Vengurla cashew, Sindhudurg and Ratnagiri kokum, Jalgaon Bharit brinjal, Nashik valley wine"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Painting, crafts and tribes",
+          "rows": [
+            [
+              "Painting",
+              "Warli (tribal), Ajanta murals, Chitrakathi of Pinguli"
+            ],
+            [
+              "Crafts",
+              "Himroo and Mashru weaving (Chhatrapati Sambhajinagar), Sawantwadi wooden toys, Kolhapuri jewellery, Nath (nose ring)"
+            ],
+            [
+              "PVTGs",
+              "Katkari, Kolam, Maria Gond"
+            ],
+            [
+              "Other tribes",
+              "Bhil, Gond, Warli, Mahadeo Koli, Korku"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Paithani or Patola?",
+          "text": "**Paithani** (peacock and lotus on a gold border) is from **Paithan and Yeola, Maharashtra**. **Patola** (double ikat) is from **Patan, Gujarat**."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "UNESCO Sites, Caves and Temples",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "UNESCO World Heritage Sites (7)",
+          "headers": [
+            "Site",
+            "Year",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Ajanta Caves",
+              "1983",
+              "30 Buddhist caves with murals; Waghora river"
+            ],
+            [
+              "Ellora Caves",
+              "1983",
+              "34 caves: Buddhist, Hindu and Jain"
+            ],
+            [
+              "Elephanta Caves",
+              "1987",
+              "Three-headed Shiva; island off Mumbai"
+            ],
+            [
+              "Chhatrapati Shivaji Terminus",
+              "2004",
+              "Victorian Gothic station by F. W. Stevens"
+            ],
+            [
+              "Western Ghats (shared)",
+              "2012",
+              "Kaas, Koyna, Chandoli, Radhanagari"
+            ],
+            [
+              "Victorian Gothic and Art Deco Ensembles of Mumbai",
+              "2018",
+              "Around Oval Maidan; includes the High Court"
+            ],
+            [
+              "Maratha Military Landscapes of India",
+              "2025",
+              "12 forts: 11 here and Gingee in Tamil Nadu"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Five Jyotirlingas of the state",
+          "rows": [
+            [
+              "Trimbakeshwar",
+              "Nashik"
+            ],
+            [
+              "Bhimashankar",
+              "Pune district"
+            ],
+            [
+              "Grishneshwar",
+              "Near Ellora"
+            ],
+            [
+              "Aundha Nagnath",
+              "Hingoli (by local tradition)"
+            ],
+            [
+              "Parli Vaijnath",
+              "Beed (by local tradition)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Temples and monuments",
+          "rows": [
+            [
+              "Pandharpur",
+              "Vitthal temple; Warkari bhakti movement of Dnyaneshwar and Tukaram"
+            ],
+            [
+              "Shirdi",
+              "Sai Baba"
+            ],
+            [
+              "Kolhapur",
+              "Mahalaxmi (Ambabai) Temple"
+            ],
+            [
+              "Tuljapur",
+              "Tulja Bhavani Temple, Dharashiv district"
+            ],
+            [
+              "Markandeshwar",
+              "Gadchiroli; called the Khajuraho of Vidarbha"
+            ],
+            [
+              "Ter",
+              "Trivikrama Temple, one of the oldest brick temples"
+            ],
+            [
+              "Bibi Ka Maqbara",
+              "Built for Aurangzeb's wife by their son Azam Shah"
+            ],
+            [
+              "Gateway of India",
+              "Marks the 1911 visit of King George V"
+            ],
+            [
+              "Buddhist caves",
+              "Karla, Bhaja, Bedse, Kanheri, Pandavleni"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Ajanta is Buddhist only; Ellora is mixed",
+          "text": "**Ajanta** = Buddhist caves famous for **paintings**. **Ellora** = three religions, famous for **sculpture** and the monolithic **Kailasa Temple (Cave 16)**."
+        }
+      ]
+    },
+    {
+      "id": "economy-institutions",
+      "title": "Economy, Banks and Institutions",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Farm and minerals",
+          "rows": [
+            [
+              "Soils",
+              "Black (regur) over most of the plateau; laterite in the Konkan; red in the east"
+            ],
+            [
+              "Crops",
+              "Sugarcane, cotton, soybean, jowar, onion, grapes, orange"
+            ],
+            [
+              "Coal",
+              "Chandrapur, Nagpur and Yavatmal (Wardha valley)"
+            ],
+            [
+              "Manganese",
+              "Nagpur and Bhandara; MOIL is based in Nagpur"
+            ],
+            [
+              "Iron ore and bauxite",
+              "Gadchiroli; Kolhapur and Ratnagiri"
+            ],
+            [
+              "Oil",
+              "Mumbai High, offshore"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Who has its head office where",
+          "headers": [
+            "City",
+            "Institution"
+          ],
+          "rows": [
+            [
+              "Mumbai: regulators",
+              "RBI, SEBI"
+            ],
+            [
+              "Mumbai: markets",
+              "BSE (1875, the oldest in Asia), NSE, NPCI"
+            ],
+            [
+              "Mumbai: banks",
+              "State Bank of India, Bank of India, Central Bank of India, Union Bank of India"
+            ],
+            [
+              "Mumbai: development finance and insurance",
+              "NABARD, EXIM Bank, LIC"
+            ],
+            [
+              "Pune",
+              "Bank of Maharashtra"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Institutes",
+          "headers": [
+            "City",
+            "Institutes"
+          ],
+          "rows": [
+            [
+              "Mumbai",
+              "BARC, TIFR, IIT Bombay, Tata Memorial"
+            ],
+            [
+              "Pune",
+              "National Defence Academy (Khadakwasla), National Institute of Virology, CSIR-National Chemical Laboratory, FTII"
+            ],
+            [
+              "Nagpur",
+              "Indian Bureau of Mines, CSIR-NEERI, National Civil Defence College"
+            ],
+            [
+              "Nashik",
+              "Currency Note Press; HAL aircraft division (Ozar)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Transport and sport",
+          "rows": [
+            [
+              "Major ports",
+              "Mumbai; Jawaharlal Nehru Port (Nhava Sheva), a leading container port; Vadhavan (Palghar), being built"
+            ],
+            [
+              "Airports",
+              "Chhatrapati Shivaji Maharaj (Mumbai), Navi Mumbai (opened October 2025), Dr Babasaheb Ambedkar (Nagpur), Pune, Nashik (Ozar), Chhatrapati Sambhajinagar"
+            ],
+            [
+              "Expressway",
+              "Samruddhi Mahamarg, Mumbai to Nagpur"
+            ],
+            [
+              "Stadiums",
+              "Wankhede (Mumbai), DY Patil (Navi Mumbai), Vidarbha Cricket Association (Nagpur)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Not every financial body is in Mumbai",
+          "text": "**SIDBI** has its head office in **Lucknow**, **IRDAI** in **Hyderabad** and **PFRDA** in **New Delhi**. **RBI, SEBI and NABARD** are in **Mumbai**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Formed on 1 May 1960; capital Mumbai, winter session at Nagpur.",
+    "288 Assembly, 78 Council, 48 Lok Sabha and 19 Rajya Sabha seats.",
+    "36 districts: largest Ahilyanagar, smallest Mumbai City.",
+    "Symbols: giant squirrel, yellow-footed green pigeon, mango, jarul.",
+    "Highest peak: Kalsubai (1,646 m).",
+    "Godavari rises at Trimbakeshwar, Krishna at Mahabaleshwar, Bhima at Bhimashankar.",
+    "Jayakwadi is on the Godavari, Ujjani on the Bhima, Koyna on the Koyna.",
+    "Tarapur (1969) was India's first nuclear power station.",
+    "Six tiger reserves: Melghat, Tadoba-Andhari, Pench, Sahyadri, Navegaon-Nagzira, Bor.",
+    "Ramsar sites: Nandur Madhameshwar, Lonar and Thane Creek.",
+    "Seven UNESCO sites; the latest is Maratha Military Landscapes (2025).",
+    "Kailasa Temple at Ellora was cut under Rashtrakuta king Krishna I.",
+    "Shivaji: born at Shivneri (1630), crowned at Raigad (1674).",
+    "Lavani, Tamasha, Koli and Dhangari Gaja are its folk forms.",
+    "PVTGs: Katkari, Kolam, Maria Gond.",
+    "Mumbai has RBI, SEBI, NABARD, BSE, NSE and SBI; Pune has Bank of Maharashtra."
+  ],
+  "mindmap": {
+    "center": "Maharashtra",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "1 May 1960",
+          "Capital: Mumbai",
+          "36 districts",
+          "288 MLAs, 78 MLCs",
+          "Giant squirrel, jarul"
+        ]
+      },
+      {
+        "label": "Forts",
+        "children": [
+          "Shivneri: birth",
+          "Rajgad: first capital",
+          "Raigad: coronation",
+          "Janjira: Siddi sea fort"
+        ]
+      },
+      {
+        "label": "Rivers and dams",
+        "children": [
+          "Jayakwadi: Godavari",
+          "Ujjani: Bhima",
+          "Koyna: Koyna",
+          "Totladoh: Pench"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "6 tiger reserves",
+          "Tadoba: oldest park",
+          "Lonar crater lake",
+          "Thane Creek flamingos"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Lavani, Tamasha",
+          "Ganeshotsav, Gudi Padwa",
+          "Warli painting",
+          "Paithani saree"
+        ]
+      },
+      {
+        "label": "UNESCO",
+        "children": [
+          "Ajanta, Ellora 1983",
+          "Elephanta 1987",
+          "CST 2004",
+          "Mumbai Art Deco 2018",
+          "Maratha forts 2025"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "RBI, SEBI, NABARD",
+          "BSE and NSE",
+          "Tarapur nuclear",
+          "Nagpur orange"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Its state butterfly is the Blue Mormon, and its state animal is the Indian giant squirrel.",
+    "Lonar, a salty lake in a meteorite crater, is in this state.",
+    "Jayakwadi Dam at Paithan stores the Godavari in this state.",
+    "India's first nuclear power station, Tarapur, stands in this state.",
+    "Lavani and Tamasha are the famous folk arts of this state.",
+    "The Kailasa Temple at Ellora, cut from a single rock, is in this state.",
+    "Raigad, where Shivaji was crowned in 1674, is in this state.",
+    "Its capital, Mumbai, is the financial capital of India."
+  ]
+}

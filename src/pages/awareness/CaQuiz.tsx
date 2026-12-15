@@ -5,6 +5,7 @@ import CaQuizRunner from '../../components/awareness/CaQuizRunner'
 import { basePath } from '../../lib/awareness/books'
 import { useBook } from '../../lib/awareness/bookContext'
 import { loadAllQuestions, shuffle } from '../../lib/awareness/data'
+import { getLearnt, learntFilterOf, matchesLearnt, type LearntFilter } from '../../lib/awareness/learnt'
 import type { CaBankQuestion } from '../../lib/awareness/types'
 import { FAVORITE_RECENCY_DAYS, getFavorites, isFavoritedWithin } from '../../lib/favorites'
 
@@ -70,12 +71,15 @@ function Setup({ all, back, initial }: { all: CaBankQuestion[]; back: React.Reac
   const [count, setCount] = useState(20)
   const [favoritesOnly, setFavoritesOnly] = useState(initial.get('fav') === '1')
   const [recency, setRecency] = useState<number | null>(FAVORITE_RECENCY_DAYS.includes(startDays) ? startDays : null)
+  const [learntFilter, setLearntFilter] = useState<LearntFilter>(() => learntFilterOf(initial))
   const [questions, setQuestions] = useState<CaBankQuestion[] | null>(null)
   const [sessionKey, setSessionKey] = useState(0)
 
   const favorites = getFavorites(book.bankKey)
   const hasFavorites = favorites.size > 0
-  const pool = all.filter((q) => selected.has(q.chapterId) && (!favoritesOnly || isFavoritedWithin(favorites, q.id, recency)))
+  const learnt = getLearnt(book)
+  const learntCount = all.filter((q) => learnt[q.id]).length
+  const pool = all.filter((q) => selected.has(q.chapterId) && (!favoritesOnly || isFavoritedWithin(favorites, q.id, recency)) && matchesLearnt(learnt, q.id, learntFilter))
   const asked = count === 0 ? pool.length : Math.min(count, pool.length)
   const canStart = pool.length > 0
   const allSelected = selected.size === chaptersAvailable.length
@@ -151,6 +155,24 @@ function Setup({ all, back, initial }: { all: CaBankQuestion[]; back: React.Reac
               <FavoriteRecencyChips value={recency} onChange={setRecency} />
             </div>
           </>
+        )}
+
+        <h2 className="mt-6 font-semibold text-slate-800 dark:text-slate-200">Learnt or not</h2>
+        <div className="mt-3 flex flex-wrap gap-2">
+          <button onClick={() => setLearntFilter('all')} aria-pressed={learntFilter === 'all'} className={chip(learntFilter === 'all')}>
+            All
+          </button>
+          <button onClick={() => setLearntFilter('new')} aria-pressed={learntFilter === 'new'} className={chip(learntFilter === 'new')}>
+            Not learnt yet
+          </button>
+          <button onClick={() => setLearntFilter('learnt')} aria-pressed={learntFilter === 'learnt'} className={chip(learntFilter === 'learnt')}>
+            ✓ Only learnt ({learntCount})
+          </button>
+        </div>
+        {learntFilter === 'learnt' && learntCount === 0 && (
+          <p className="mt-3 rounded-lg bg-amber-50 px-4 py-3 text-sm text-amber-700 dark:bg-amber-500/10 dark:text-amber-300">
+            You haven't marked any questions as learnt yet. Tap “Mark as learnt” on a question in the bank, or after answering it in a quiz.
+          </p>
         )}
 
         <h2 className="mt-6 font-semibold text-slate-800 dark:text-slate-200">Number of questions</h2>

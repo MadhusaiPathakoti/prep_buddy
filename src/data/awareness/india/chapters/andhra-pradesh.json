@@ -1,0 +1,1094 @@
+{
+  "id": "andhra-pradesh",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Andhra Pradesh at a Glance",
+      "icon": "📍",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Andhra Pradesh** lies on the south-east coast of India. It took shape on **1 November 1956** and, in its present form, on **2 June 2014** when **Telangana** was separated. Its capital is **Amaravati**, on the Krishna river."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Basic facts",
+          "rows": [
+            [
+              "State formation day",
+              "1 November 1956"
+            ],
+            [
+              "Capital",
+              "Amaravati; named in law as the sole capital by the Andhra Pradesh Reorganisation (Amendment) Act, 2026"
+            ],
+            [
+              "Area",
+              "About 1,62,970 sq km (7th largest). The older figure 1,60,205 sq km leaves out the mandals moved from Telangana in 2014"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 4.96 crore (present area)"
+            ],
+            [
+              "Districts",
+              "28 (2026); Markapuram and Polavaram were added at the end of 2025"
+            ],
+            [
+              "Legislature",
+              "Bicameral: Assembly 175 seats, Council 58 seats"
+            ],
+            [
+              "Parliament",
+              "25 Lok Sabha seats, 11 Rajya Sabha seats"
+            ],
+            [
+              "High Court",
+              "Andhra Pradesh High Court at Nelapadu, Amaravati; separate since 1 January 2019"
+            ],
+            [
+              "Languages",
+              "Telugu (official), Urdu (second official)"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "S. Abdul Nazeer"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "N. Chandrababu Naidu"
+            ],
+            [
+              "Coastline",
+              "1,053 km as re-measured in 2025 (older figure 974 km); third among states after Gujarat and Tamil Nadu"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Blackbuck"
+            ],
+            [
+              "Bird",
+              "Rose-ringed parakeet"
+            ],
+            [
+              "Tree",
+              "Neem"
+            ],
+            [
+              "Flower",
+              "Jasmine"
+            ],
+            [
+              "Fruit",
+              "Mango (Banganapalle)"
+            ],
+            [
+              "Song",
+              "Maa Telugu Talliki"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Neighbours",
+          "headers": [
+            "Direction",
+            "Neighbour"
+          ],
+          "rows": [
+            [
+              "North-west",
+              "Telangana"
+            ],
+            [
+              "North",
+              "Chhattisgarh"
+            ],
+            [
+              "North-east",
+              "Odisha"
+            ],
+            [
+              "West",
+              "Karnataka"
+            ],
+            [
+              "South",
+              "Tamil Nadu"
+            ],
+            [
+              "East",
+              "Bay of Bengal"
+            ],
+            [
+              "Enclave on the coast",
+              "Yanam, a part of Puducherry"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Coastline rank has changed",
+          "text": "Older books call Andhra Pradesh the state with the **second-longest** coastline (974 km). After the re-measurement released in **2025** the order is **Gujarat (2,340 km), Tamil Nadu (1,069 km), Andhra Pradesh (1,053 km)**."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History and Formation",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Satavahanas**, the **Ikshvakus** of Nagarjunakonda, the **Eastern Chalukyas** of Vengi, the **Kakatiyas**, the **Reddis** and **Vijayanagara** ruled parts of the region. Under the British, coastal Andhra and Rayalaseema belonged to the **Madras Presidency**."
+        },
+        {
+          "type": "timeline",
+          "title": "Road to the present state",
+          "items": [
+            [
+              "1922-24",
+              "**Alluri Sitarama Raju** leads the **Rampa rebellion** in the Godavari agency area"
+            ],
+            [
+              "1937",
+              "**Sri Bagh Pact** between leaders of coastal Andhra and Rayalaseema"
+            ],
+            [
+              "15 Dec 1952",
+              "**Potti Sriramulu** dies after a 56-day fast for a separate Andhra"
+            ],
+            [
+              "1 Oct 1953",
+              "**Andhra State** formed out of Madras State, capital **Kurnool**; first state created on a linguistic basis"
+            ],
+            [
+              "1 Nov 1956",
+              "Andhra State joins the Telangana region of Hyderabad State to form **Andhra Pradesh**, capital **Hyderabad**"
+            ],
+            [
+              "2 June 2014",
+              "Telangana separated; Hyderabad becomes the common capital for up to 10 years"
+            ],
+            [
+              "1 Jan 2019",
+              "Separate High Courts begin for the two states"
+            ],
+            [
+              "April 2026",
+              "Act of Parliament names **Amaravati** as the capital"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Andhra State or Andhra Pradesh?",
+          "text": "**Andhra State (1 October 1953, capital Kurnool)** was the first **linguistic** state. **Andhra Pradesh (1 November 1956)** came under the **States Reorganisation Act, 1956**. Read the question carefully."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Flag designer",
+          "text": "**Pingali Venkayya**, who designed the flag on which the national flag is based, was born at **Bhatlapenumarru** near Machilipatnam."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Rivers, Lakes, Hills and Soil",
+      "icon": "🏞️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The state has three belts: **Coastal Andhra**, the dry **Rayalaseema** in the south-west, and the **Eastern Ghats** between the coast and the interior. The deltas of the **Godavari** and the **Krishna** are its rice bowl."
+        },
+        {
+          "type": "table",
+          "title": "Main rivers",
+          "headers": [
+            "River",
+            "Origin",
+            "Tributaries"
+          ],
+          "rows": [
+            [
+              "Godavari (1,465 km)",
+              "Trimbakeshwar, Maharashtra",
+              "Pranhita, Indravati, Sabari, Manjira"
+            ],
+            [
+              "Krishna (about 1,400 km)",
+              "Near Mahabaleshwar, Maharashtra",
+              "Tungabhadra, Bhima, Ghataprabha, Malaprabha, Musi"
+            ],
+            [
+              "Penna (597 km)",
+              "Nandi Hills, Karnataka",
+              "Jayamangali, Kunderu, Sagileru, Chitravathi, Papaghni, Cheyyeru"
+            ],
+            [
+              "Tungabhadra (531 km)",
+              "Tunga and Bhadra meet at Koodli, Karnataka",
+              "Varada, Vedavathi (Hagari); itself joins the Krishna"
+            ],
+            [
+              "Vamsadhara",
+              "Kalahandi, Odisha",
+              "Mahendratanaya"
+            ],
+            [
+              "Nagavali",
+              "Lakhbahal, Odisha",
+              "Jhanjavati, Vegavati, Suvarnamukhi"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes, falls and caves",
+          "rows": [
+            [
+              "Kolleru Lake",
+              "Large freshwater lake between the Krishna and Godavari deltas; Ramsar site"
+            ],
+            [
+              "Pulicat Lake",
+              "India's second-largest brackish lagoon after Chilika; shared with Tamil Nadu"
+            ],
+            [
+              "Kondakarla Ava",
+              "Freshwater lake near Visakhapatnam"
+            ],
+            [
+              "Talakona Falls",
+              "In Sri Venkateswara National Park; among the highest falls of the state"
+            ],
+            [
+              "Ethipothala Falls",
+              "On the Chandravanka, near Nagarjuna Sagar"
+            ],
+            [
+              "Katiki Falls",
+              "On the Gosthani, near Borra Caves"
+            ],
+            [
+              "Borra Caves",
+              "Limestone caves in the Ananthagiri hills near Araku"
+            ],
+            [
+              "Belum Caves",
+              "Long cave system open to visitors, Nandyal district"
+            ],
+            [
+              "Gandikota",
+              "Gorge of the Penna, called the \"Grand Canyon of India\""
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Hills",
+          "rows": [
+            [
+              "Nallamala",
+              "Home of the Chenchu tribe and of the tiger reserve"
+            ],
+            [
+              "Seshachalam",
+              "Tirumala shrine; red sanders; biosphere reserve"
+            ],
+            [
+              "Velikonda, Palakonda, Erramala",
+              "Ranges of Rayalaseema and the south"
+            ],
+            [
+              "Araku and Ananthagiri",
+              "Coffee-growing hills of the Eastern Ghats"
+            ],
+            [
+              "Arma Konda (Jindhagada)",
+              "Highest part of the Eastern Ghats, above 1,600 m"
+            ],
+            [
+              "Horsley Hills",
+              "Hill station near Madanapalle"
+            ],
+            [
+              "Lambasingi",
+              "Very cold winters; called the \"Kashmir of Andhra\""
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Soils",
+          "text": "**Red soil** is the most widespread. **Black cotton soil** is found in the dry uplands and the river valleys, **alluvium** in the deltas, and **laterite** and **coastal sandy** soil in small pockets."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams, Barrages and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Project and river",
+          "headers": [
+            "Project",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Polavaram",
+              "Godavari",
+              "National project under construction"
+            ],
+            [
+              "Dowleswaram (Sir Arthur Cotton) Barrage",
+              "Godavari",
+              "Rajamahendravaram; irrigates the delta"
+            ],
+            [
+              "Srisailam",
+              "Krishna",
+              "Deep gorge in the Nallamala hills; shared with Telangana"
+            ],
+            [
+              "Nagarjuna Sagar",
+              "Krishna",
+              "Large masonry dam; shared with Telangana"
+            ],
+            [
+              "Pulichintala",
+              "Krishna",
+              "Balancing reservoir for the delta"
+            ],
+            [
+              "Prakasam Barrage",
+              "Krishna",
+              "Vijayawada"
+            ],
+            [
+              "Somasila",
+              "Penna",
+              "Nellore district"
+            ],
+            [
+              "Mylavaram",
+              "Penna",
+              "Near Jammalamadugu, Kadapa district"
+            ],
+            [
+              "Tatipudi",
+              "Gosthani",
+              "Vizianagaram district"
+            ],
+            [
+              "Machkund",
+              "Machkund (Sileru)",
+              "Hydel project shared with Odisha"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Krishna projects, upstream to downstream",
+          "phrase": "Sri Nag Pulls Prakash",
+          "letters": [
+            [
+              "Sri",
+              "Srisailam Dam"
+            ],
+            [
+              "Nag",
+              "Nagarjuna Sagar Dam"
+            ],
+            [
+              "Pulls",
+              "Pulichintala project"
+            ],
+            [
+              "Prakash",
+              "Prakasam Barrage, Vijayawada"
+            ]
+          ],
+          "note": "All four stand on the Krishna. Polavaram and Dowleswaram are on the Godavari."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Power plants",
+          "rows": [
+            [
+              "Dr. Narla Tata Rao thermal plant",
+              "Ibrahimpatnam, near Vijayawada"
+            ],
+            [
+              "Rayalaseema thermal plant",
+              "Kadapa district"
+            ],
+            [
+              "Sri Damodaram Sanjeevaiah thermal plant",
+              "Near Krishnapatnam, Nellore district"
+            ],
+            [
+              "Simhadri",
+              "NTPC thermal plant, near Visakhapatnam"
+            ],
+            [
+              "Srisailam right bank, Nagarjuna Sagar right canal, Machkund",
+              "Hydel power houses"
+            ],
+            [
+              "Kurnool Ultra Mega Solar Park",
+              "1,000 MW solar park"
+            ],
+            [
+              "Kovvada, Srikakulam district",
+              "Proposed nuclear power project"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Linking rivers",
+          "text": "The **Pattiseema lift scheme (2015)** sends Godavari water through the Polavaram right canal into the **Krishna**, an early case of river linking in India."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "National Parks, Sanctuaries and Wetlands",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The state has **three national parks** and **one tiger reserve**. **Nagarjunsagar-Srisailam Tiger Reserve** in the **Nallamala hills** is the **largest tiger reserve in India** by area."
+        },
+        {
+          "type": "keyvalue",
+          "title": "National parks",
+          "rows": [
+            [
+              "Sri Venkateswara",
+              "Tirupati area; Seshachalam hills, red sanders"
+            ],
+            [
+              "Papikonda",
+              "Hills on both sides of the Godavari gorge"
+            ],
+            [
+              "Rajiv Gandhi (Rameswaram)",
+              "Small park by the Penna, Kadapa district"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Sanctuary and what it is known for",
+          "headers": [
+            "Sanctuary",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Coringa",
+              "Mangroves of the Godavari delta near Kakinada; fishing cat"
+            ],
+            [
+              "Krishna",
+              "Mangroves of the Krishna delta"
+            ],
+            [
+              "Koundinya",
+              "Elephants; Chittoor district"
+            ],
+            [
+              "Rollapadu",
+              "Great Indian bustard and lesser florican"
+            ],
+            [
+              "Sri Lankamalleswara",
+              "Jerdon's courser, a very rare bird; Kadapa area"
+            ],
+            [
+              "Kolleru",
+              "Pelicans and migratory birds"
+            ],
+            [
+              "Pulicat Lake Bird Sanctuary",
+              "Flamingos"
+            ],
+            [
+              "Nelapattu",
+              "Nesting place of the spot-billed pelican"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Ramsar and biosphere",
+          "text": "**Kolleru Lake (2002)** is the state's only Ramsar site (as of December 2026). **Seshachalam Hills**, notified in **2010**, is its biosphere reserve."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Pulicat is not a Ramsar site of the state",
+          "text": "**Kolleru** is a **freshwater** lake and a Ramsar site. **Pulicat** is a **brackish lagoon** and has no Ramsar tag (as of December 2026)."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dance, Festivals, Crafts and GI Tags",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Kuchipudi**, one of India's classical dances, is named after a village in the Krishna delta. **Siddhendra Yogi** gave it its form. Dancers are known for **Tarangam**, danced on the rim of a brass plate."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Dance and folk art",
+          "rows": [
+            [
+              "Kuchipudi",
+              "Classical dance-drama"
+            ],
+            [
+              "Vilasini Natyam",
+              "Dance tradition of the temple and court dancers"
+            ],
+            [
+              "Dhimsa",
+              "Tribal group dance of the Araku valley"
+            ],
+            [
+              "Butta Bommalu",
+              "Dance with large basket-like masks; West Godavari area"
+            ],
+            [
+              "Tappeta Gullu",
+              "Drum dance of Srikakulam and Vizianagaram"
+            ],
+            [
+              "Burrakatha",
+              "Story-telling by a team of three with a tambura"
+            ],
+            [
+              "Harikatha",
+              "Solo story-telling with music"
+            ],
+            [
+              "Tholu Bommalata",
+              "Leather shadow puppetry"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals",
+          "rows": [
+            [
+              "Ugadi",
+              "Telugu New Year; Ugadi pachadi has six tastes"
+            ],
+            [
+              "Sankranti (Pongal)",
+              "The biggest harvest festival"
+            ],
+            [
+              "Brahmotsavam",
+              "Nine-day festival at Tirumala"
+            ],
+            [
+              "Visakha Utsav",
+              "Tourism festival of Visakhapatnam"
+            ],
+            [
+              "Lumbini Festival",
+              "Buddhist heritage festival at Nagarjuna Sagar"
+            ],
+            [
+              "Rottela Panduga",
+              "Exchange of rotis at a dargah in Nellore"
+            ],
+            [
+              "Flamingo Festival",
+              "Nelapattu and Pulicat"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "GI products",
+          "headers": [
+            "Group",
+            "Products"
+          ],
+          "rows": [
+            [
+              "Farm",
+              "Guntur Sannam chilli, Banaganapalle mango, Araku Valley Arabica coffee (shared with Odisha)"
+            ],
+            [
+              "Food",
+              "Tirupati laddu, Bandar laddu, Atreyapuram pootharekulu"
+            ],
+            [
+              "Painting",
+              "Srikalahasti Kalamkari (pen-drawn), Machilipatnam Kalamkari (block-printed)"
+            ],
+            [
+              "Toys and crafts",
+              "Kondapalli bommalu, Etikoppaka toys, Budithi bell and brass, Udayagiri wooden cutlery, Bobbili veena, leather puppetry"
+            ],
+            [
+              "Textiles",
+              "Uppada Jamdani, Venkatagiri, Mangalagiri and Dharmavaram sarees"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Dress and tribes",
+          "items": [
+            "Men wear the **pancha (dhoti)** and **angavastram**. Women wear the saree; girls wear the **langa voni** (half saree).",
+            "The state has **34 Scheduled Tribes**, about **5.5%** of its people (2011).",
+            "Vulnerable tribal groups (PVTGs): **Chenchu, Konda Reddi, Konda Savara, Gadaba, Porja** and **Khond** groups.",
+            "**Ponduru** in Srikakulam is famous for fine khadi."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Andhra or Telangana?",
+          "text": "**Kondapalli toys, Kalamkari, Uppada** and **Venkatagiri** belong to **Andhra Pradesh**. **Pochampally ikat, Cheriyal scrolls, Nirmal toys** and **Gadwal sarees** belong to **Telangana**."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "Temples and Buddhist Sites",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Temple and place",
+          "headers": [
+            "Temple",
+            "Place",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Venkateswara Temple",
+              "Tirumala",
+              "Lord Venkateswara; among the most visited temples in the world"
+            ],
+            [
+              "Mallikarjuna Temple",
+              "Srisailam",
+              "Both a Jyotirlinga and a Shakti Peetha"
+            ],
+            [
+              "Srikalahasteeswara Temple",
+              "Srikalahasti",
+              "Vayu (air) linga, one of the five element lingas"
+            ],
+            [
+              "Kanaka Durga Temple",
+              "Vijayawada",
+              "On Indrakeeladri hill by the Krishna"
+            ],
+            [
+              "Varaha Lakshmi Narasimha Temple",
+              "Simhachalam, Visakhapatnam",
+              "Deity covered in sandal paste"
+            ],
+            [
+              "Ahobilam",
+              "Nandyal district",
+              "Nine shrines of Narasimha"
+            ],
+            [
+              "Satyanarayana Swamy Temple",
+              "Annavaram, Kakinada district",
+              "Satyanarayana vratam"
+            ],
+            [
+              "Veerabhadra Temple",
+              "Lepakshi",
+              "Hanging pillar, Vijayanagara murals, monolithic Nandi"
+            ],
+            [
+              "Surya Temple",
+              "Arasavalli, Srikakulam",
+              "Sun god"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Buddhist sites",
+          "rows": [
+            [
+              "Amaravati",
+              "Ruins of the Mahachaitya (great stupa)"
+            ],
+            [
+              "Nagarjunakonda",
+              "Island museum in the Nagarjuna Sagar lake"
+            ],
+            [
+              "Bavikonda and Thotlakonda",
+              "Hilltop monasteries near Visakhapatnam"
+            ],
+            [
+              "Undavalli",
+              "Rock-cut caves near Vijayawada"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "UNESCO Tentative List",
+          "rows": [
+            [
+              "2022",
+              "Veerabhadra Temple and monolithic bull, Lepakshi"
+            ],
+            [
+              "2025",
+              "Natural heritage of the Tirumala Hills"
+            ],
+            [
+              "2025",
+              "Erra Matti Dibbalu, the red sand hills near Visakhapatnam"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Geo-heritage sites",
+          "rows": [
+            [
+              "Erra Matti Dibbalu",
+              "Between Visakhapatnam and Bhimunipatnam"
+            ],
+            [
+              "Natural arch (Silathoranam)",
+              "Tirumala Hills"
+            ],
+            [
+              "Eparchaean unconformity",
+              "Tirumala ghat road"
+            ],
+            [
+              "Bedded barytes",
+              "Mangampeta"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Tentative is not World Heritage",
+          "text": "A place on the **Tentative List** has only been proposed by India. It becomes a **World Heritage Site** when the UNESCO committee inscribes it."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Farming, Minerals and Industry",
+      "icon": "🌶️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Andhra Pradesh is India's top producer of **shrimp**, **eggs** and **chillies**, and it leads in **fruit**, **cocoa** and **lime** as well. Rice is the main food crop. **Guntur** has one of Asia's largest chilli markets."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Crops",
+          "rows": [
+            [
+              "Food crops",
+              "Rice, maize, jowar, bajra, ragi, red gram, black gram"
+            ],
+            [
+              "Commercial crops",
+              "Chilli, tobacco, cotton, sugarcane"
+            ],
+            [
+              "Oilseeds",
+              "Groundnut (Anantapur area), sunflower, oil palm"
+            ],
+            [
+              "Fruits",
+              "Mango, banana, citrus, papaya"
+            ],
+            [
+              "Plantation",
+              "Araku coffee, cashew, cocoa"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Mineral and area",
+          "headers": [
+            "Mineral",
+            "Area"
+          ],
+          "rows": [
+            [
+              "Barytes",
+              "Mangampeta, Kadapa region; among the largest deposits in the world"
+            ],
+            [
+              "Bauxite",
+              "Eastern Ghats of the Visakhapatnam-Araku region"
+            ],
+            [
+              "Uranium",
+              "Tummalapalle, Kadapa district"
+            ],
+            [
+              "Black galaxy granite",
+              "Chimakurthy, Prakasam district"
+            ],
+            [
+              "Diamond",
+              "Vajrakarur area, Anantapur district"
+            ],
+            [
+              "Beach sand minerals",
+              "Srikakulam-Visakhapatnam coast"
+            ],
+            [
+              "Natural gas",
+              "Krishna-Godavari basin"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Industry",
+          "rows": [
+            [
+              "Rashtriya Ispat Nigam (RINL)",
+              "Visakhapatnam; India's first shore-based integrated steel plant"
+            ],
+            [
+              "Hindustan Shipyard",
+              "Visakhapatnam"
+            ],
+            [
+              "Utkarsha Aluminium Dhatu Nigam",
+              "Nellore; joint venture of NALCO and MIDHANI"
+            ],
+            [
+              "Sri City",
+              "Industrial city near the Tamil Nadu border"
+            ],
+            [
+              "Kia Motors",
+              "Penukonda, Sri Sathya Sai district"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Barytes = Mangampeta",
+          "text": "Andhra Pradesh holds most of India's **barytes**, which is used in **drilling mud** for oil wells."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Space, Research, Ports and Airports",
+      "icon": "🚀",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Institutions",
+          "rows": [
+            [
+              "Satish Dhawan Space Centre (SHAR)",
+              "Sriharikota; ISRO's launch site"
+            ],
+            [
+              "National Atmospheric Research Laboratory",
+              "Gadanki, near Tirupati"
+            ],
+            [
+              "Naval Science and Technological Laboratory (DRDO)",
+              "Visakhapatnam"
+            ],
+            [
+              "ICAR-Indian Institute of Oil Palm Research",
+              "Pedavegi, near Eluru"
+            ],
+            [
+              "ICAR-National Institute for Research on Commercial Agriculture",
+              "Rajamahendravaram; formerly the Central Tobacco Research Institute"
+            ],
+            [
+              "IIT and IISER",
+              "Tirupati"
+            ],
+            [
+              "IIM",
+              "Visakhapatnam"
+            ],
+            [
+              "AIIMS",
+              "Mangalagiri"
+            ],
+            [
+              "Eastern Naval Command",
+              "Headquarters at Visakhapatnam"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Ports and airports",
+          "rows": [
+            [
+              "Visakhapatnam Port",
+              "The only major port of the state; natural harbour sheltered by the Dolphin's Nose hill"
+            ],
+            [
+              "Other ports",
+              "Gangavaram, Krishnapatnam, Kakinada, Machilipatnam (under development)"
+            ],
+            [
+              "Alluri Sitarama Raju International Airport",
+              "Bhogapuram, near Visakhapatnam; opened in August 2026"
+            ],
+            [
+              "Other airports",
+              "Vijayawada, Tirupati, Rajamahendravaram, Kadapa, Kurnool"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Sriharikota",
+          "text": "Sriharikota is a barrier island between **Pulicat Lake** and the **Bay of Bengal**. The space centre is named after **Satish Dhawan**, a former ISRO chairman."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Andhra State: 1 October 1953, capital Kurnool. Andhra Pradesh: 1 November 1956. Present form: 2 June 2014.",
+    "Amaravati was named the sole capital by an Act of Parliament in April 2026.",
+    "175 Assembly seats, 58 Council seats, 25 Lok Sabha seats, 11 Rajya Sabha seats.",
+    "Coastline: 1,053 km (re-measured), third after Gujarat and Tamil Nadu.",
+    "Symbols: blackbuck, rose-ringed parakeet, neem, jasmine.",
+    "Krishna: Srisailam, Nagarjuna Sagar, Pulichintala, Prakasam Barrage. Godavari: Polavaram, Dowleswaram.",
+    "Kolleru is a freshwater lake and the only Ramsar site; Pulicat is a brackish lagoon.",
+    "Nagarjunsagar-Srisailam is the largest tiger reserve in India.",
+    "National parks: Sri Venkateswara, Papikonda, Rajiv Gandhi (Rameswaram).",
+    "Kuchipudi is the classical dance; Dhimsa is the tribal dance of Araku.",
+    "Kalamkari: Srikalahasti is pen-drawn, Machilipatnam is block-printed.",
+    "Srisailam is both a Jyotirlinga and a Shakti Peetha; Srikalahasti has the Vayu linga.",
+    "Lepakshi (2022), Tirumala Hills and Erra Matti Dibbalu (2025) are on the UNESCO Tentative List.",
+    "Mangampeta = barytes; Tummalapalle = uranium; Kovvada = proposed nuclear plant.",
+    "First in shrimp, eggs and chillies.",
+    "Sriharikota has the Satish Dhawan Space Centre; Visakhapatnam has the Eastern Naval Command and RINL."
+  ],
+  "mindmap": {
+    "center": "Andhra Pradesh",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "1 Nov 1956; split 2 June 2014",
+          "Capital Amaravati",
+          "175 MLAs, 58 MLCs",
+          "25 Lok Sabha, 11 Rajya Sabha"
+        ]
+      },
+      {
+        "label": "Rivers and dams",
+        "children": [
+          "Krishna: Srisailam, N. Sagar",
+          "Godavari: Polavaram",
+          "Penna: Somasila",
+          "Prakasam Barrage: Vijayawada"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Largest tiger reserve: NSTR",
+          "Kolleru: Ramsar 2002",
+          "Coringa: mangroves",
+          "Seshachalam biosphere"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Kuchipudi, Dhimsa",
+          "Kalamkari, Kondapalli toys",
+          "Ugadi, Sankranti",
+          "Tirupati laddu (GI)"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Tirumala, Srisailam",
+          "Lepakshi (tentative list)",
+          "Amaravati stupa",
+          "Erra Matti Dibbalu"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Shrimp, eggs, chilli: first",
+          "Mangampeta: barytes",
+          "RINL, Hindustan Shipyard",
+          "Krishna-Godavari gas"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "SHAR, Sriharikota",
+          "NSTL, Visakhapatnam",
+          "IIT, IISER: Tirupati",
+          "AIIMS Mangalagiri"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Its Mangampeta mine holds one of the largest barytes deposits in the world.",
+    "The rare Jerdon's courser bird lives in the scrub forest of its Kadapa area.",
+    "The coastal enclave of Yanam is surrounded by this state.",
+    "Veena-making in Bobbili and wooden toys from Kondapalli are its crafts.",
+    "Its freshwater Kolleru Lake lies between the deltas of two great rivers.",
+    "India's main spaceport stands on its barrier island of Sriharikota.",
+    "The village of Kuchipudi gave its name to a classical dance here.",
+    "Lord Venkateswara's hill shrine at Tirumala is here, and its capital is Amaravati."
+  ]
+}

@@ -1,0 +1,379 @@
+[
+  {
+    "id": "maharashtra-01",
+    "q": "When was the state of Maharashtra formed?",
+    "options": [
+      "1 November 1956",
+      "1 May 1960",
+      "1 November 1966",
+      "15 August 1947"
+    ],
+    "answer": 1,
+    "explain": "Bombay State was divided into Maharashtra and Gujarat on 1 May 1960. The day is celebrated as Maharashtra Day.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "maharashtra-02",
+    "q": "Which is the state animal of Maharashtra?",
+    "options": [
+      "Gaur",
+      "Blackbuck",
+      "Leopard",
+      "Indian giant squirrel"
+    ],
+    "answer": 3,
+    "explain": "The giant squirrel, locally called Shekru, is protected in the Bhimashankar sanctuary. The state bird is the yellow-footed green pigeon.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "maharashtra-03",
+    "q": "The winter session of the Maharashtra legislature is held in which city?",
+    "options": [
+      "Nagpur",
+      "Nashik",
+      "Kolhapur",
+      "Pune"
+    ],
+    "answer": 0,
+    "explain": "Nagpur is called the winter capital. The Nagpur Pact of 1953 led to this arrangement.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "maharashtra-04",
+    "q": "How many Lok Sabha seats does Maharashtra have?",
+    "options": [
+      "39",
+      "42",
+      "48",
+      "80"
+    ],
+    "answer": 2,
+    "explain": "Maharashtra has 48 seats, second only to Uttar Pradesh with 80. It has 19 Rajya Sabha seats.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "maharashtra-05",
+    "q": "Aurangabad in Maharashtra has been renamed as:",
+    "options": [
+      "Ahilyanagar",
+      "Chhatrapati Sambhajinagar",
+      "Dharashiv",
+      "Devagiri"
+    ],
+    "answer": 1,
+    "explain": "Osmanabad was renamed Dharashiv and Ahmednagar became Ahilyanagar.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "maharashtra-06",
+    "q": "At which fort in Maharashtra was Chhatrapati Shivaji Maharaj crowned in 1674?",
+    "options": [
+      "Pratapgad",
+      "Shivneri",
+      "Rajgad",
+      "Raigad"
+    ],
+    "answer": 3,
+    "explain": "The coronation took place on 6 June 1674 at Raigad. Shivneri was his birthplace and Rajgad his first capital.",
+    "section": "history-forts"
+  },
+  {
+    "id": "maharashtra-07",
+    "q": "Murud-Janjira, a sea fort on the coast of Maharashtra, was held by which rulers?",
+    "options": [
+      "Siddis",
+      "Adil Shahis",
+      "Marathas",
+      "Portuguese"
+    ],
+    "answer": 0,
+    "explain": "The Siddis of Janjira kept the fort against repeated Maratha attacks. Sindhudurg was the sea fort built by Shivaji.",
+    "section": "history-forts"
+  },
+  {
+    "id": "maharashtra-08",
+    "q": "Where was the first session of the Indian National Congress held in 1885?",
+    "options": [
+      "Madras",
+      "Poona",
+      "Bombay",
+      "Calcutta"
+    ],
+    "answer": 2,
+    "explain": "It met at Gokuldas Tejpal Sanskrit College, Bombay, with W. C. Bonnerjee as President. It was first planned for Poona.",
+    "section": "history-forts"
+  },
+  {
+    "id": "maharashtra-09",
+    "q": "The Godavari river rises at which place in Maharashtra?",
+    "options": [
+      "Pandharpur",
+      "Mahabaleshwar",
+      "Trimbakeshwar",
+      "Bhimashankar"
+    ],
+    "answer": 2,
+    "explain": "The Godavari starts at Trimbakeshwar in Nashik district. The Krishna rises at Mahabaleshwar and the Bhima at Bhimashankar.",
+    "section": "geography"
+  },
+  {
+    "id": "maharashtra-10",
+    "q": "Which is the highest peak of Maharashtra?",
+    "options": [
+      "Kalsubai",
+      "Salher",
+      "Harishchandragad",
+      "Mahabaleshwar"
+    ],
+    "answer": 0,
+    "explain": "Kalsubai rises to 1,646 m in the Sahyadri. Salher is the second highest.",
+    "section": "geography"
+  },
+  {
+    "id": "maharashtra-11",
+    "q": "Lonar Lake in Maharashtra was formed by:",
+    "options": [
+      "A dam",
+      "A volcanic eruption",
+      "A river cut-off",
+      "A meteorite impact"
+    ],
+    "answer": 3,
+    "explain": "Lonar in Buldhana district is a crater in basalt rock with salty, alkaline water. It is also a Ramsar site.",
+    "section": "geography"
+  },
+  {
+    "id": "maharashtra-12",
+    "q": "The city of Kolhapur in Maharashtra stands on the bank of which river?",
+    "options": [
+      "Savitri",
+      "Panchaganga",
+      "Godavari",
+      "Girna"
+    ],
+    "answer": 1,
+    "explain": "The Panchaganga is a tributary of the Krishna. Nashik is on the Godavari, Malegaon on the Girna and Mahad on the Savitri.",
+    "section": "geography"
+  },
+  {
+    "id": "maharashtra-13",
+    "q": "Jayakwadi Dam in Maharashtra is built across which river?",
+    "options": [
+      "Bhima",
+      "Godavari",
+      "Krishna",
+      "Tapi"
+    ],
+    "answer": 1,
+    "explain": "The dam at Paithan forms the Nath Sagar reservoir and irrigates Marathwada.",
+    "section": "dams-power"
+  },
+  {
+    "id": "maharashtra-14",
+    "q": "Where was India's first nuclear power station set up?",
+    "options": [
+      "Rawatbhata, Rajasthan",
+      "Kalpakkam, Tamil Nadu",
+      "Tarapur, Maharashtra",
+      "Narora, Uttar Pradesh"
+    ],
+    "answer": 2,
+    "explain": "Tarapur in Palghar district began commercial operation in 1969.",
+    "section": "dams-power"
+  },
+  {
+    "id": "maharashtra-15",
+    "q": "Ujjani Dam in Solapur district of Maharashtra is on which river?",
+    "options": [
+      "Bhima",
+      "Pench",
+      "Godavari",
+      "Koyna"
+    ],
+    "answer": 0,
+    "explain": "The Bhima is a tributary of the Krishna. The backwater of Ujjani attracts flamingos.",
+    "section": "dams-power"
+  },
+  {
+    "id": "maharashtra-16",
+    "q": "Which tiger reserve of Maharashtra was among the first nine under Project Tiger in 1973?",
+    "options": [
+      "Sahyadri",
+      "Bor",
+      "Navegaon-Nagzira",
+      "Melghat"
+    ],
+    "answer": 3,
+    "explain": "Melghat in Amravati district is one of the original nine. Gugamal National Park forms its core.",
+    "section": "wildlife"
+  },
+  {
+    "id": "maharashtra-17",
+    "q": "Tadoba-Andhari Tiger Reserve is located in which district of Maharashtra?",
+    "options": [
+      "Gondia",
+      "Chandrapur",
+      "Wardha",
+      "Amravati"
+    ],
+    "answer": 1,
+    "explain": "Tadoba, made a national park in 1955, is the oldest in the state. Bor is in Wardha and Melghat in Amravati.",
+    "section": "wildlife"
+  },
+  {
+    "id": "maharashtra-18",
+    "q": "Which wetland was the first Ramsar site of Maharashtra?",
+    "options": [
+      "Lonar Lake",
+      "Thane Creek",
+      "Nandur Madhameshwar",
+      "Powai Lake"
+    ],
+    "answer": 2,
+    "explain": "Nandur Madhameshwar in Nashik district was listed first. Lonar followed in 2020 and Thane Creek in 2022.",
+    "section": "wildlife"
+  },
+  {
+    "id": "maharashtra-19",
+    "q": "Lavani is a folk dance form of which state?",
+    "options": [
+      "Maharashtra",
+      "Odisha",
+      "Gujarat",
+      "Rajasthan"
+    ],
+    "answer": 0,
+    "explain": "Lavani is performed to the beat of the dholki and is a key part of the Tamasha theatre.",
+    "section": "culture"
+  },
+  {
+    "id": "maharashtra-20",
+    "q": "The Pandharpur Wari pilgrimage of Maharashtra ends on which day?",
+    "options": [
+      "Gudi Padwa",
+      "Narali Purnima",
+      "Ganesh Chaturthi",
+      "Ashadhi Ekadashi"
+    ],
+    "answer": 3,
+    "explain": "Warkaris walk to the Vitthal temple at Pandharpur on the Bhima. Gudi Padwa is the Marathi New Year.",
+    "section": "culture"
+  },
+  {
+    "id": "maharashtra-21",
+    "q": "Paithani, a GI-tagged saree with a gold border, belongs to which state?",
+    "options": [
+      "Gujarat",
+      "Maharashtra",
+      "Tamil Nadu",
+      "Karnataka"
+    ],
+    "answer": 1,
+    "explain": "It takes its name from Paithan on the Godavari. Yeola is now its main weaving centre.",
+    "section": "culture"
+  },
+  {
+    "id": "maharashtra-22",
+    "q": "Which of these is a Particularly Vulnerable Tribal Group (PVTG) of Maharashtra?",
+    "options": [
+      "Warli",
+      "Mahadeo Koli",
+      "Katkari",
+      "Bhil"
+    ],
+    "answer": 2,
+    "explain": "Katkari, Kolam and Maria Gond are the PVTGs of Maharashtra. The others are major tribes but not PVTGs.",
+    "section": "culture"
+  },
+  {
+    "id": "maharashtra-23",
+    "q": "Ajanta and Ellora Caves in Maharashtra were added to the UNESCO World Heritage List in:",
+    "options": [
+      "1983",
+      "1987",
+      "2004",
+      "1986"
+    ],
+    "answer": 0,
+    "explain": "They were listed in 1983 with the Taj Mahal and Agra Fort, the first Indian sites. Elephanta followed in 1987.",
+    "section": "heritage"
+  },
+  {
+    "id": "maharashtra-24",
+    "q": "The Kailasa Temple at Ellora was built under which dynasty?",
+    "options": [
+      "Vakataka",
+      "Satavahana",
+      "Yadava",
+      "Rashtrakuta"
+    ],
+    "answer": 3,
+    "explain": "King Krishna I had this temple (Cave 16) carved from a single rock in the 8th century.",
+    "section": "heritage"
+  },
+  {
+    "id": "maharashtra-25",
+    "q": "The 'Maratha Military Landscapes of India', a UNESCO site listed in 2025, includes forts of Maharashtra and which other state?",
+    "options": [
+      "Goa",
+      "Gujarat",
+      "Tamil Nadu",
+      "Karnataka"
+    ],
+    "answer": 2,
+    "explain": "It has 12 forts: 11 in Maharashtra and Gingee Fort in Tamil Nadu.",
+    "section": "heritage"
+  },
+  {
+    "id": "maharashtra-26",
+    "q": "Where is the head office of NABARD?",
+    "options": [
+      "Hyderabad",
+      "Lucknow",
+      "New Delhi",
+      "Mumbai"
+    ],
+    "answer": 3,
+    "explain": "NABARD, set up in 1982, is based in Mumbai, like RBI and SEBI. SIDBI is based in Lucknow.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "maharashtra-27",
+    "q": "Which public sector bank has its head office in Pune?",
+    "options": [
+      "Bank of Maharashtra",
+      "Union Bank of India",
+      "Bank of India",
+      "Central Bank of India"
+    ],
+    "answer": 0,
+    "explain": "Bank of Maharashtra was registered in Pune in 1935. The other three have their head offices in Mumbai.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "maharashtra-28",
+    "q": "The National Defence Academy (NDA) is located at which place?",
+    "options": [
+      "Ezhimala",
+      "Khadakwasla, near Pune",
+      "Dehradun",
+      "Dundigal"
+    ],
+    "answer": 1,
+    "explain": "NDA trains cadets of the Army, Navy and Air Force together. Dehradun has the IMA, Ezhimala the Naval Academy and Dundigal the Air Force Academy.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "maharashtra-29",
+    "q": "The Indian Bureau of Mines has its headquarters in which city of Maharashtra?",
+    "options": [
+      "Pune",
+      "Mumbai",
+      "Nagpur",
+      "Nashik"
+    ],
+    "answer": 2,
+    "explain": "Nagpur also has the National Civil Defence College, CSIR-NEERI and MOIL, the manganese company.",
+    "section": "economy-institutions"
+  }
+]

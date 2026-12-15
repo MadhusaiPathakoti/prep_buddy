@@ -1,0 +1,275 @@
+[
+  {
+    "id": "chandigarh-01",
+    "q": "Chandigarh became a Union Territory on:",
+    "options": [
+      "1 November 1956",
+      "26 January 1950",
+      "1 November 1966",
+      "25 January 1971"
+    ],
+    "answer": 2,
+    "explain": "Chandigarh became a UT on 1 November 1966, when Punjab was reorganised and Haryana was formed.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "chandigarh-02",
+    "q": "Chandigarh serves as the joint capital of which two states?",
+    "options": [
+      "Punjab and Haryana",
+      "Haryana and Himachal Pradesh",
+      "Punjab and Himachal Pradesh",
+      "Haryana and Uttarakhand"
+    ],
+    "answer": 0,
+    "explain": "Chandigarh is a separate UT and also the shared capital of Punjab and Haryana.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "chandigarh-03",
+    "q": "Who acts as the Administrator of the Union Territory of Chandigarh?",
+    "options": [
+      "Governor of Haryana",
+      "Lieutenant Governor of Delhi",
+      "Chief Justice of the High Court",
+      "Governor of Punjab"
+    ],
+    "answer": 3,
+    "explain": "The Governor of Punjab has held this charge since June 1984. Chandigarh has no Chief Minister.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "chandigarh-04",
+    "q": "What is the area of the Union Territory of Chandigarh?",
+    "options": [
+      "32 sq km",
+      "114 sq km",
+      "490 sq km",
+      "1,484 sq km"
+    ],
+    "answer": 1,
+    "explain": "Chandigarh covers 114 sq km. Lakshadweep is the smallest UT (32 sq km), Puducherry covers about 490 sq km and Delhi about 1,484 sq km.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "chandigarh-05",
+    "q": "What is the official bird of Chandigarh?",
+    "options": [
+      "House sparrow",
+      "Indian grey hornbill",
+      "Northern goshawk",
+      "Great Indian bustard"
+    ],
+    "answer": 1,
+    "explain": "The Indian grey hornbill is the bird of Chandigarh. The house sparrow is the bird of Delhi and the northern goshawk of Punjab.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "chandigarh-06",
+    "q": "How many members does Chandigarh elect to the Lok Sabha?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "1"
+    ],
+    "answer": 3,
+    "explain": "Chandigarh has one Lok Sabha seat and no seat in the Rajya Sabha.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "chandigarh-07",
+    "q": "Which architect prepared the master plan on which Chandigarh was built?",
+    "options": [
+      "Le Corbusier",
+      "Edwin Lutyens",
+      "Herbert Baker",
+      "Louis Kahn"
+    ],
+    "answer": 0,
+    "explain": "Le Corbusier took over in 1951 from Albert Mayer, who had made the first plan. Lutyens and Baker designed New Delhi.",
+    "section": "history"
+  },
+  {
+    "id": "chandigarh-08",
+    "q": "Who prepared the first master plan of Chandigarh, before Le Corbusier?",
+    "options": [
+      "Charles Correa",
+      "Laurie Baker",
+      "Albert Mayer",
+      "Edwin Lutyens"
+    ],
+    "answer": 2,
+    "explain": "American planner Albert Mayer worked with Matthew Nowicki. After Nowicki died in an air crash, Le Corbusier was brought in.",
+    "section": "history"
+  },
+  {
+    "id": "chandigarh-09",
+    "q": "Chandigarh was planned after 1947 mainly because which capital city of undivided Punjab went to Pakistan?",
+    "options": [
+      "Karachi",
+      "Peshawar",
+      "Rawalpindi",
+      "Lahore"
+    ],
+    "answer": 3,
+    "explain": "Lahore was the capital of undivided Punjab. East Punjab needed a new capital, and the site was chosen in 1948.",
+    "section": "history"
+  },
+  {
+    "id": "chandigarh-10",
+    "q": "The name 'Chandigarh' comes from the fort of which goddess?",
+    "options": [
+      "Saraswati",
+      "Chandi",
+      "Mansa",
+      "Naina"
+    ],
+    "answer": 1,
+    "explain": "The city is named after the Chandi Mandir nearby; 'garh' means fort. Mansa Devi is a different temple, at Panchkula.",
+    "section": "history"
+  },
+  {
+    "id": "chandigarh-11",
+    "q": "Which site in Chandigarh is a UNESCO World Heritage Site?",
+    "options": [
+      "Rock Garden",
+      "Sukhna Lake",
+      "Capitol Complex",
+      "Sector 17 Plaza"
+    ],
+    "answer": 2,
+    "explain": "The Capitol Complex was listed in 2016 as a part of the Architectural Work of Le Corbusier, which covers 17 sites in 7 countries.",
+    "section": "heritage"
+  },
+  {
+    "id": "chandigarh-12",
+    "q": "The Rock Garden of Chandigarh, made from waste material, was created by:",
+    "options": [
+      "Nek Chand",
+      "Pierre Jeanneret",
+      "Satish Gujral",
+      "M. S. Randhawa"
+    ],
+    "answer": 0,
+    "explain": "Nek Chand, a road inspector, built it secretly for years before it opened in 1976.",
+    "section": "heritage"
+  },
+  {
+    "id": "chandigarh-13",
+    "q": "Which monument in the Capitol Complex is used as the emblem of Chandigarh?",
+    "options": [
+      "Martyrs' Column",
+      "Tower of Shadows",
+      "Open Hand Monument",
+      "Geometric Hill"
+    ],
+    "answer": 2,
+    "explain": "The Open Hand, designed by Le Corbusier, means 'open to give, open to receive'. It is 26 m high and turns with the wind.",
+    "section": "heritage"
+  },
+  {
+    "id": "chandigarh-14",
+    "q": "The rose garden of Chandigarh is named after which President of India?",
+    "options": [
+      "Zakir Hussain",
+      "Rajendra Prasad",
+      "S. Radhakrishnan",
+      "V. V. Giri"
+    ],
+    "answer": 0,
+    "explain": "The Zakir Hussain Rose Garden in Sector 16 is among the largest rose gardens in Asia and hosts the yearly Rose Festival.",
+    "section": "heritage"
+  },
+  {
+    "id": "chandigarh-15",
+    "q": "Sukhna Lake in Chandigarh was created in 1958 by damming a seasonal stream that comes down from the:",
+    "options": [
+      "Aravalli Hills",
+      "Pir Panjal Range",
+      "Dhauladhar Range",
+      "Shivalik Hills"
+    ],
+    "answer": 3,
+    "explain": "The Sukhna Choe comes down from the Shivalik Hills. Silt from these soft hills is the main problem of the lake.",
+    "section": "geography"
+  },
+  {
+    "id": "chandigarh-16",
+    "q": "Which wetland, added to the Ramsar list in October 2026, is the first Ramsar site of Chandigarh?",
+    "options": [
+      "Harike Wetland",
+      "Sukhna Wetland",
+      "Bhindawas Wetland",
+      "Ropar Wetland"
+    ],
+    "answer": 1,
+    "explain": "Sukhna was listed along with Sauj Jheel of Uttar Pradesh. Harike and Ropar are in Punjab; Bhindawas is in Haryana.",
+    "section": "geography"
+  },
+  {
+    "id": "chandigarh-17",
+    "q": "Chandigarh lies at the foothills of which range?",
+    "options": [
+      "Aravalli",
+      "Shivalik",
+      "Zanskar",
+      "Vindhya"
+    ],
+    "answer": 1,
+    "explain": "The Shivaliks are the outermost and youngest range of the Himalayas.",
+    "section": "geography"
+  },
+  {
+    "id": "chandigarh-18",
+    "q": "CSIR-IMTECH, a research institute in Chandigarh, works in which field?",
+    "options": [
+      "Marine fisheries",
+      "Aerospace engines",
+      "Glass and ceramics",
+      "Microbial technology"
+    ],
+    "answer": 3,
+    "explain": "IMTECH is the Institute of Microbial Technology. CSIR-CSIO, also in Chandigarh, works on scientific instruments.",
+    "section": "culture"
+  },
+  {
+    "id": "chandigarh-19",
+    "q": "The Terminal Ballistics Research Laboratory (TBRL) in Chandigarh belongs to which organisation?",
+    "options": [
+      "DRDO",
+      "ISRO",
+      "CSIR",
+      "ICMR"
+    ],
+    "answer": 0,
+    "explain": "TBRL tests armour, warheads and explosives for DRDO. DGRE, another DRDO lab in the city, studies snow and avalanches.",
+    "section": "culture"
+  },
+  {
+    "id": "chandigarh-20",
+    "q": "The international airport at Chandigarh is named after:",
+    "options": [
+      "Maharaja Ranjit Singh",
+      "Lala Lajpat Rai",
+      "Shaheed Bhagat Singh",
+      "Guru Ram Das"
+    ],
+    "answer": 2,
+    "explain": "The airport was named after Shaheed Bhagat Singh in 2022. Guru Ram Das airport is at Amritsar.",
+    "section": "culture"
+  },
+  {
+    "id": "chandigarh-21",
+    "q": "Giddha, a folk dance of the Punjab and Chandigarh region, is traditionally performed by:",
+    "options": [
+      "Men",
+      "Children",
+      "Nihang warriors",
+      "Women"
+    ],
+    "answer": 3,
+    "explain": "Giddha is a women's dance with clapping and folk verses called boliyan. Bhangra is traditionally a men's dance.",
+    "section": "culture"
+  }
+]

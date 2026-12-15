@@ -1,0 +1,392 @@
+[
+  {
+    "id": "rajasthan-01",
+    "q": "Which is the largest state of India by area?",
+    "options": [
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Rajasthan",
+      "Uttar Pradesh"
+    ],
+    "answer": 2,
+    "explain": "Rajasthan covers 3,42,239 sq km, about a tenth of India. Madhya Pradesh is second and Maharashtra is third.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "rajasthan-02",
+    "q": "The principal seat of the Rajasthan High Court is at:",
+    "options": [
+      "Jodhpur",
+      "Jaipur",
+      "Udaipur",
+      "Ajmer"
+    ],
+    "answer": 0,
+    "explain": "The main seat is at Jodhpur and there is a bench at Jaipur, the capital. The court was inaugurated on 29 August 1949.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "rajasthan-03",
+    "q": "What is the state bird of Rajasthan?",
+    "options": [
+      "Sarus crane",
+      "Demoiselle crane",
+      "Indian peafowl",
+      "Great Indian bustard"
+    ],
+    "answer": 3,
+    "explain": "The great Indian bustard, locally called Godawan, is critically endangered. Desert National Park near Jaisalmer is its main home.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "rajasthan-04",
+    "q": "With which neighbouring state does Rajasthan share its shortest border?",
+    "options": [
+      "Haryana",
+      "Punjab",
+      "Uttar Pradesh",
+      "Gujarat"
+    ],
+    "answer": 1,
+    "explain": "The border with Punjab is only about 89 km. The longest border is with Madhya Pradesh, about 1,600 km.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "rajasthan-05",
+    "q": "The Harappan site of Kalibangan, known for an early ploughed field, is in which state?",
+    "options": [
+      "Gujarat",
+      "Rajasthan",
+      "Haryana",
+      "Punjab"
+    ],
+    "answer": 1,
+    "explain": "Kalibangan lies on the Ghaggar in Hanumangarh district. Fire altars were also found there.",
+    "section": "history"
+  },
+  {
+    "id": "rajasthan-06",
+    "q": "Which city of Rajasthan is known as the 'City of Lakes'?",
+    "options": [
+      "Jaisalmer",
+      "Jodhpur",
+      "Bundi",
+      "Udaipur"
+    ],
+    "answer": 3,
+    "explain": "Udaipur has Pichola and Fateh Sagar lakes. Jaisalmer is the Golden City and Jodhpur is the Sun City.",
+    "section": "history"
+  },
+  {
+    "id": "rajasthan-07",
+    "q": "On which date in 1949 was Greater Rajasthan formed, the event behind Rajasthan Day?",
+    "options": [
+      "30 March",
+      "26 January",
+      "15 August",
+      "1 November"
+    ],
+    "answer": 0,
+    "explain": "On 30 March 1949 Jaipur, Jodhpur, Bikaner and Jaisalmer joined the union of states. The present state was completed on 1 November 1956.",
+    "section": "history"
+  },
+  {
+    "id": "rajasthan-08",
+    "q": "Guru Shikhar, the highest peak of the Aravalli Range, is in which district of Rajasthan?",
+    "options": [
+      "Udaipur",
+      "Rajsamand",
+      "Sirohi",
+      "Alwar"
+    ],
+    "answer": 2,
+    "explain": "Guru Shikhar (1,722 m) is near Mount Abu in Sirohi district. The Dilwara Jain temples are also near Mount Abu.",
+    "section": "geography"
+  },
+  {
+    "id": "rajasthan-09",
+    "q": "Which is the longest river that flows entirely within Rajasthan?",
+    "options": [
+      "Chambal",
+      "Mahi",
+      "Ghaggar",
+      "Banas"
+    ],
+    "answer": 3,
+    "explain": "The Banas rises in the Aravallis and joins the Chambal, all inside Rajasthan. Chambal, Mahi and Ghaggar also flow through other states.",
+    "section": "geography"
+  },
+  {
+    "id": "rajasthan-10",
+    "q": "Which river of the Thar Desert in Rajasthan ends in the Rann of Kachchh?",
+    "options": [
+      "Banganga",
+      "Luni",
+      "Berach",
+      "Sabarmati"
+    ],
+    "answer": 1,
+    "explain": "The Luni rises near Ajmer and flows south-west through the desert. Its water turns salty in the lower course.",
+    "section": "geography"
+  },
+  {
+    "id": "rajasthan-11",
+    "q": "Sambhar Lake in Rajasthan is best described as India's largest:",
+    "options": [
+      "Freshwater lake",
+      "Artificial lake",
+      "Inland salt lake",
+      "High-altitude lake"
+    ],
+    "answer": 2,
+    "explain": "Sambhar, near Jaipur, is India's largest inland salt lake and a Ramsar site since 1990. Chilika in Odisha is a coastal lagoon.",
+    "section": "geography"
+  },
+  {
+    "id": "rajasthan-12",
+    "q": "The Bisalpur Dam in Rajasthan is built on which river?",
+    "options": [
+      "Banas",
+      "Chambal",
+      "Mahi",
+      "Luni"
+    ],
+    "answer": 0,
+    "explain": "Bisalpur is in Tonk district and supplies drinking water to Jaipur and Ajmer. Rana Pratap Sagar is on the Chambal.",
+    "section": "dams-power"
+  },
+  {
+    "id": "rajasthan-13",
+    "q": "Which of these dams of the Chambal Valley Project is NOT located in Rajasthan?",
+    "options": [
+      "Rana Pratap Sagar",
+      "Jawahar Sagar",
+      "Gandhi Sagar",
+      "Kota Barrage"
+    ],
+    "answer": 2,
+    "explain": "Gandhi Sagar is the uppermost dam and lies in Madhya Pradesh. The other three are downstream in Rajasthan.",
+    "section": "dams-power"
+  },
+  {
+    "id": "rajasthan-14",
+    "q": "The nuclear power station at Rawatbhata is located in which state?",
+    "options": [
+      "Rajasthan",
+      "Gujarat",
+      "Maharashtra",
+      "Uttar Pradesh"
+    ],
+    "answer": 0,
+    "explain": "The Rajasthan Atomic Power Station at Rawatbhata uses water of the Rana Pratap Sagar. Kakrapar is in Gujarat and Narora is in Uttar Pradesh.",
+    "section": "dams-power"
+  },
+  {
+    "id": "rajasthan-15",
+    "q": "The Bhadla park in Rajasthan is famous for producing which type of power?",
+    "options": [
+      "Wind",
+      "Nuclear",
+      "Hydro",
+      "Solar"
+    ],
+    "answer": 3,
+    "explain": "Bhadla Solar Park (2,245 MW) is among the largest solar parks in the world. It lies in the dry Phalodi area.",
+    "section": "dams-power"
+  },
+  {
+    "id": "rajasthan-16",
+    "q": "Keoladeo National Park, a UNESCO World Heritage Site, is located at:",
+    "options": [
+      "Alwar",
+      "Bharatpur",
+      "Kota",
+      "Sawai Madhopur"
+    ],
+    "answer": 1,
+    "explain": "Keoladeo Ghana at Bharatpur is known for migratory birds. It became a Ramsar site in 1981 and a World Heritage Site in 1985.",
+    "section": "wildlife"
+  },
+  {
+    "id": "rajasthan-17",
+    "q": "Which of the following tiger reserves is in Rajasthan?",
+    "options": [
+      "Satkosia",
+      "Ramgarh Vishdhari",
+      "Panna",
+      "Melghat"
+    ],
+    "answer": 1,
+    "explain": "Ramgarh Vishdhari is in Bundi district. Satkosia is in Odisha, Panna in Madhya Pradesh and Melghat in Maharashtra.",
+    "section": "wildlife"
+  },
+  {
+    "id": "rajasthan-18",
+    "q": "Tal Chhapar Sanctuary in Rajasthan is best known for which animal?",
+    "options": [
+      "Asiatic lion",
+      "Gharial",
+      "Swamp deer",
+      "Blackbuck"
+    ],
+    "answer": 3,
+    "explain": "Tal Chhapar is a flat grassland sanctuary in Churu district. Gharials are found in the National Chambal Sanctuary.",
+    "section": "wildlife"
+  },
+  {
+    "id": "rajasthan-19",
+    "q": "Khichan, a Ramsar site of Rajasthan added in 2025, is famous for which visiting bird?",
+    "options": [
+      "Demoiselle crane",
+      "Siberian crane",
+      "Flamingo",
+      "Painted stork"
+    ],
+    "answer": 0,
+    "explain": "Thousands of demoiselle cranes, locally called kurja, winter at Khichan in Phalodi. Menar in Udaipur was added in the same year.",
+    "section": "wildlife"
+  },
+  {
+    "id": "rajasthan-20",
+    "q": "The Kalbelia dance, inscribed on UNESCO's intangible heritage list, belongs to which state?",
+    "options": [
+      "Gujarat",
+      "Punjab",
+      "Rajasthan",
+      "Madhya Pradesh"
+    ],
+    "answer": 2,
+    "explain": "Kalbelia is the dance of the snake-charmer community of the same name. It was inscribed in 2010.",
+    "section": "culture"
+  },
+  {
+    "id": "rajasthan-21",
+    "q": "The Terah Taali dance of Rajasthan is traditionally performed by which community?",
+    "options": [
+      "Garasia",
+      "Gujjar",
+      "Jasnathi",
+      "Kamad"
+    ],
+    "answer": 3,
+    "explain": "Kamad women play thirteen small cymbals tied to the body, in praise of Ramdevji. Walar is the dance of the Garasias and Chari of the Gujjars.",
+    "section": "culture"
+  },
+  {
+    "id": "rajasthan-22",
+    "q": "The painting 'Bani Thani', often called the Mona Lisa of India, belongs to which style?",
+    "options": [
+      "Kangra",
+      "Kishangarh",
+      "Madhubani",
+      "Kalighat"
+    ],
+    "answer": 1,
+    "explain": "Bani Thani was painted by Nihal Chand at Kishangarh in Rajasthan. Kishangarh is a part of the Marwar school.",
+    "section": "culture"
+  },
+  {
+    "id": "rajasthan-23",
+    "q": "The Beneshwar Fair, a large tribal fair of Rajasthan, is held in which district?",
+    "options": [
+      "Ajmer",
+      "Bikaner",
+      "Dungarpur",
+      "Nagaur"
+    ],
+    "answer": 2,
+    "explain": "Beneshwar lies where the Som, Mahi and Jakham meet. The Pushkar fair is in Ajmer district and the Camel Festival is at Bikaner.",
+    "section": "culture"
+  },
+  {
+    "id": "rajasthan-24",
+    "q": "Thewa, the art of gold work on coloured glass, comes from which place in Rajasthan?",
+    "options": [
+      "Pratapgarh",
+      "Bikaner",
+      "Barmer",
+      "Kota"
+    ],
+    "answer": 0,
+    "explain": "Thewa of Pratapgarh has a GI tag. Bikaner is known for Usta work, Barmer for Ajrakh prints and Kota for Doria fabric.",
+    "section": "crafts"
+  },
+  {
+    "id": "rajasthan-25",
+    "q": "Which of the following is a GI-tagged product of Rajasthan?",
+    "options": [
+      "Pochampally Ikat",
+      "Chamba Rumal",
+      "Sojat Mehndi",
+      "Kolhapuri Chappal"
+    ],
+    "answer": 2,
+    "explain": "Sojat in Pali district is known for henna. Pochampally Ikat is from Telangana, Chamba Rumal from Himachal Pradesh, and Kolhapuri Chappal from Maharashtra and Karnataka.",
+    "section": "crafts"
+  },
+  {
+    "id": "rajasthan-26",
+    "q": "Which of these forts is NOT one of the six UNESCO 'Hill Forts of Rajasthan'?",
+    "options": [
+      "Mehrangarh",
+      "Gagron",
+      "Amber",
+      "Kumbhalgarh"
+    ],
+    "answer": 0,
+    "explain": "The six are Chittorgarh, Kumbhalgarh, Ranthambore, Gagron, Amber and Jaisalmer, listed in 2013. Mehrangarh at Jodhpur is not in the group.",
+    "section": "heritage"
+  },
+  {
+    "id": "rajasthan-27",
+    "q": "The Dilwara temples near Mount Abu in Rajasthan are sacred to which religion?",
+    "options": [
+      "Buddhism",
+      "Sikhism",
+      "Zoroastrianism",
+      "Jainism"
+    ],
+    "answer": 3,
+    "explain": "Dilwara is a group of Jain temples known for delicate marble carving. Another great Jain temple is at Ranakpur in Pali district.",
+    "section": "heritage"
+  },
+  {
+    "id": "rajasthan-28",
+    "q": "Rampura Agucha in Rajasthan is a famous mine of which mineral?",
+    "options": [
+      "Copper",
+      "Zinc and lead",
+      "Iron ore",
+      "Coal"
+    ],
+    "answer": 1,
+    "explain": "Rampura Agucha in Bhilwara is among the largest zinc mines in the world. Khetri is the well-known copper area.",
+    "section": "economy"
+  },
+  {
+    "id": "rajasthan-29",
+    "q": "The Central Arid Zone Research Institute (CAZRI) is located at:",
+    "options": [
+      "Bikaner",
+      "Jodhpur",
+      "Jaisalmer",
+      "Hisar"
+    ],
+    "answer": 1,
+    "explain": "CAZRI at Jodhpur works on farming and desert control in dry areas. The National Research Centre on Camel is at Bikaner.",
+    "section": "economy"
+  },
+  {
+    "id": "rajasthan-30",
+    "q": "White marble for the Taj Mahal came from which place in Rajasthan?",
+    "options": [
+      "Kota",
+      "Jalore",
+      "Dholpur",
+      "Makrana"
+    ],
+    "answer": 3,
+    "explain": "Makrana marble has a GI tag. Kota is known for limestone slabs, Jalore for granite and Dholpur for red sandstone.",
+    "section": "economy"
+  }
+]

@@ -167,6 +167,8 @@ const BookIndex = lazy(() => import('./pages/awareness/BookIndex'))
 const ChapterPage = lazy(() => import('./pages/awareness/ChapterPage'))
 const QuestionBankPage = lazy(() => import('./pages/awareness/QuestionBankPage'))
 const CaQuiz = lazy(() => import('./pages/awareness/CaQuiz'))
+const MindMapsPage = lazy(() => import('./pages/awareness/MindMapsPage'))
+const GuessState = lazy(() => import('./pages/awareness/GuessState'))
 const DailyHome = lazy(() => import('./pages/daily/DailyHome'))
 const DailyQuiz = lazy(() => import('./pages/daily/DailyQuiz'))
 const TypingHub = lazy(() => import('./pages/typing/TypingHub'))
@@ -333,6 +335,8 @@ export default function App() {
             <Route path="book/:chapterId" element={<ChapterPage />} />
             <Route path="questions" element={<QuestionBankPage />} />
             <Route path="quiz" element={<CaQuiz />} />
+            <Route path="mindmaps" element={<MindMapsPage />} />
+            <Route path="guess" element={<GuessState />} />
           </Route>
           <Route path="/timepass" element={<Timepass />} />
           <Route path="/timepass/sudoku" element={<Sudoku />} />

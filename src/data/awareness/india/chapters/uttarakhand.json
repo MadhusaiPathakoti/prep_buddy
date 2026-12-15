@@ -1,0 +1,1352 @@
+{
+  "id": "uttarakhand",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Uttarakhand at a Glance",
+      "icon": "🏔️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Formation",
+              "9 November 2000, from Uttar Pradesh; the 27th state of India"
+            ],
+            [
+              "Earlier name",
+              "Uttaranchal, changed to Uttarakhand from January 2007"
+            ],
+            [
+              "Capitals",
+              "Dehradun (winter) and Bhararisain, Gairsain (summer)"
+            ],
+            [
+              "Area",
+              "53,483 sq km"
+            ],
+            [
+              "Districts",
+              "13 in two divisions, Garhwal and Kumaon (2026)"
+            ],
+            [
+              "High Court",
+              "Nainital (a shift to Haldwani was approved in 2026)"
+            ],
+            [
+              "Legislature",
+              "Unicameral: Legislative Assembly 70"
+            ],
+            [
+              "Parliament seats",
+              "Lok Sabha 5, Rajya Sabha 3"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Dhal Singh Bisen"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Pushkar Singh Dhami"
+            ],
+            [
+              "Neighbours",
+              "Himachal Pradesh (north-west), Uttar Pradesh (south), Tibet/China (north), Nepal (east)"
+            ],
+            [
+              "Languages",
+              "Hindi (official), Sanskrit (second official)"
+            ],
+            [
+              "Nickname",
+              "Devbhoomi (Land of the Gods)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Musk deer"
+            ],
+            [
+              "Bird",
+              "Himalayan monal"
+            ],
+            [
+              "Tree",
+              "Buransh (rhododendron)"
+            ],
+            [
+              "Flower",
+              "Brahma Kamal"
+            ],
+            [
+              "Butterfly",
+              "Common peacock"
+            ],
+            [
+              "Sport",
+              "Football"
+            ],
+            [
+              "Emblem",
+              "White diamond with a blue border: Himalayan peaks, four flowing rivers and the Ashoka lions on top"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Census 2011 figures",
+          "rows": [
+            [
+              "Population",
+              "1.01 crore"
+            ],
+            [
+              "Literacy",
+              "78.82%"
+            ],
+            [
+              "Sex ratio",
+              "963 females per 1,000 males"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Firsts",
+          "rows": [
+            [
+              "First Governor",
+              "Surjit Singh Barnala"
+            ],
+            [
+              "First Chief Minister",
+              "Nityanand Swami"
+            ],
+            [
+              "Uniform Civil Code",
+              "First state in independent India to bring one into force (27 January 2025)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Three new states of November 2000",
+          "text": "**Chhattisgarh** 1 November, **Uttarakhand** 9 November, **Jharkhand** 15 November. The order runs C, U, J."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Birthdays of the three states of 2000",
+          "phrase": "Come, Unite, Join: 1, 9, 15",
+          "letters": [
+            [
+              "Come",
+              "Chhattisgarh, 1 November"
+            ],
+            [
+              "Unite",
+              "Uttarakhand, 9 November"
+            ],
+            [
+              "Join",
+              "Jharkhand, 15 November"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rivers",
+      "title": "Rivers, Prayags and Lakes",
+      "icon": "🌊",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Ganga** gets its name only at **Devprayag**, where the **Bhagirathi** (from Gaumukh, the snout of the Gangotri glacier) meets the **Alaknanda** (from the Satopanth and Bhagirathi Kharak glaciers). On its way the Alaknanda meets four other rivers. Together these five meeting points are the **Panch Prayag**."
+        },
+        {
+          "type": "table",
+          "title": "Panch Prayag (from the top down)",
+          "headers": [
+            "Prayag",
+            "Alaknanda meets",
+            "District"
+          ],
+          "rows": [
+            [
+              "Vishnuprayag",
+              "Dhauliganga",
+              "Chamoli"
+            ],
+            [
+              "Nandprayag",
+              "Nandakini",
+              "Chamoli"
+            ],
+            [
+              "Karnaprayag",
+              "Pindar",
+              "Chamoli"
+            ],
+            [
+              "Rudraprayag",
+              "Mandakini",
+              "Rudraprayag"
+            ],
+            [
+              "Devprayag",
+              "Bhagirathi; becomes the Ganga",
+              "Tehri Garhwal"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Panch Prayag in order, going downstream",
+          "phrase": "Very Nice Kids Run Daily",
+          "letters": [
+            [
+              "V",
+              "Vishnuprayag (Dhauliganga)"
+            ],
+            [
+              "N",
+              "Nandprayag (Nandakini)"
+            ],
+            [
+              "K",
+              "Karnaprayag (Pindar)"
+            ],
+            [
+              "R",
+              "Rudraprayag (Mandakini)"
+            ],
+            [
+              "D",
+              "Devprayag (Bhagirathi)"
+            ]
+          ],
+          "note": "Pindar: P comes with Karna; Mandakini flows down from Kedarnath."
+        },
+        {
+          "type": "table",
+          "title": "Other rivers",
+          "headers": [
+            "River",
+            "Source",
+            "Key fact"
+          ],
+          "rows": [
+            [
+              "Yamuna (1,376 km)",
+              "Yamunotri glacier, Uttarkashi",
+              "Longest tributary of the Ganga"
+            ],
+            [
+              "Tons",
+              "Near Bandarpunch",
+              "Largest tributary of the Yamuna"
+            ],
+            [
+              "Mandakini",
+              "Chorabari glacier, Kedarnath",
+              "Meets the Alaknanda at Rudraprayag"
+            ],
+            [
+              "Pindar",
+              "Pindari glacier, Bageshwar",
+              "Meets the Alaknanda at Karnaprayag"
+            ],
+            [
+              "Ramganga (West)",
+              "Dudhatoli range, Pauri Garhwal",
+              "Flows through Corbett National Park"
+            ],
+            [
+              "Ramganga (East)",
+              "Namik glacier, Pithoragarh",
+              "Joins the Saryu"
+            ],
+            [
+              "Saryu",
+              "Sarmul, Bageshwar",
+              "Joins the Kali at Pancheshwar"
+            ],
+            [
+              "Kali (Sharda)",
+              "Kalapani area, Pithoragarh",
+              "Forms the India-Nepal border"
+            ],
+            [
+              "Gori Ganga",
+              "Milam glacier, Pithoragarh",
+              "Joins the Kali at Jauljibi"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes",
+          "rows": [
+            [
+              "Nainital district (lake district)",
+              "Naini, Bhimtal, Sattal, Naukuchiatal"
+            ],
+            [
+              "Roopkund, Chamoli",
+              "Skeleton Lake"
+            ],
+            [
+              "Hemkund, Chamoli",
+              "Beside the Hemkund Sahib Gurdwara"
+            ],
+            [
+              "Deoria Tal, Rudraprayag",
+              "Reflects Chaukhamba"
+            ],
+            [
+              "Dodital and Kedar Tal",
+              "Uttarkashi"
+            ],
+            [
+              "Sahastra Tal and Masar Tal",
+              "Tehri Garhwal"
+            ],
+            [
+              "Satopanth, Chamoli",
+              "Triangular glacial lake"
+            ],
+            [
+              "Nanak Sagar",
+              "Udham Singh Nagar; reservoir"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two Ramgangas",
+          "text": "**Ramganga West** starts in the **Dudhatoli** hills and passes through **Corbett**. **Ramganga East** starts from the **Namik glacier** and joins the **Saryu**. Many books mix their sources."
+        }
+      ]
+    },
+    {
+      "id": "mountains",
+      "title": "Peaks, Passes and Glaciers",
+      "icon": "⛰️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Nanda Devi** (7,816 m) in **Chamoli** is the **second highest mountain in India** and the highest that lies wholly inside the country. **Kangchenjunga** is higher, but it stands on the Nepal border in Sikkim."
+        },
+        {
+          "type": "table",
+          "title": "Peaks",
+          "headers": [
+            "Peak",
+            "District or area"
+          ],
+          "rows": [
+            [
+              "Nanda Devi",
+              "Chamoli"
+            ],
+            [
+              "Kamet (7,756 m)",
+              "Chamoli; third highest in India in many lists"
+            ],
+            [
+              "Mana Peak",
+              "Chamoli"
+            ],
+            [
+              "Trisul",
+              "Bageshwar-Chamoli; shaped like a trident"
+            ],
+            [
+              "Dunagiri",
+              "Chamoli"
+            ],
+            [
+              "Neelkanth",
+              "Chamoli, near Badrinath"
+            ],
+            [
+              "Chaukhamba",
+              "Chamoli-Rudraprayag; Gangotri group"
+            ],
+            [
+              "Satopanth, Meru, Shivling",
+              "Gangotri group"
+            ],
+            [
+              "Bandarpunch, Swargarohini, Kalanag",
+              "Uttarkashi"
+            ],
+            [
+              "Panchachuli",
+              "Pithoragarh; five peaks"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Passes",
+          "headers": [
+            "Pass",
+            "District",
+            "Connects"
+          ],
+          "rows": [
+            [
+              "Lipulekh",
+              "Pithoragarh",
+              "India-China-Nepal tri-junction area; Kailash Mansarovar Yatra"
+            ],
+            [
+              "Mana",
+              "Chamoli",
+              "Tibet; near Badrinath"
+            ],
+            [
+              "Niti",
+              "Chamoli",
+              "Tibet"
+            ],
+            [
+              "Lampiya Dhura",
+              "Pithoragarh",
+              "Tibet"
+            ],
+            [
+              "Kungri Bingri and Unta Dhura",
+              "Pithoragarh",
+              "Johar valley and Tibet"
+            ],
+            [
+              "Sin La",
+              "Pithoragarh",
+              "Darma and Kuthi valleys"
+            ],
+            [
+              "Borasu",
+              "Uttarkashi",
+              "Har Ki Dun and Kinnaur (Himachal Pradesh)"
+            ],
+            [
+              "Kalindi",
+              "Uttarkashi-Chamoli",
+              "Gangotri and Badrinath"
+            ],
+            [
+              "Auden's Col",
+              "Uttarkashi-Tehri",
+              "Rudugaira and Bhilangna valleys"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Passes to Tibet",
+          "phrase": "Mountain Nomads Love Kangri",
+          "letters": [
+            [
+              "M",
+              "Mana (Chamoli)"
+            ],
+            [
+              "N",
+              "Niti (Chamoli)"
+            ],
+            [
+              "L",
+              "Lipulekh (Pithoragarh)"
+            ],
+            [
+              "K",
+              "Kungri Bingri (Pithoragarh)"
+            ]
+          ],
+          "note": "M and N are both in Chamoli; L and K are both in Pithoragarh."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Lipulekh or Shipki La?",
+          "text": "**Lipulekh, Mana and Niti** are in **Uttarakhand**. **Shipki La** is in **Himachal Pradesh**, and **Nathu La** is in **Sikkim**."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Hydropower",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Tehri Dam** on the **Bhagirathi** is **260.5 m** high and is the **tallest dam in India**. It is run by **THDC India Limited**, based in **Rishikesh**. The old town of Tehri went under the reservoir, so New Tehri was built. The social worker **Sunderlal Bahuguna** led a long protest against it."
+        },
+        {
+          "type": "table",
+          "title": "Dams and projects",
+          "headers": [
+            "Project",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Tehri",
+              "Bhagirathi",
+              "Highest dam in India; 1,000 MW plus a pumped storage plant"
+            ],
+            [
+              "Koteshwar",
+              "Bhagirathi",
+              "Below Tehri"
+            ],
+            [
+              "Maneri",
+              "Bhagirathi",
+              "Uttarkashi; Maneri Bhali project"
+            ],
+            [
+              "Srinagar Hydro",
+              "Alaknanda",
+              "Pauri and Tehri Garhwal"
+            ],
+            [
+              "Vishnugad-Pipalkoti",
+              "Alaknanda",
+              "THDC, Chamoli"
+            ],
+            [
+              "Tapovan-Vishnugad",
+              "Dhauliganga",
+              "NTPC, Chamoli; hit by the 2021 flood"
+            ],
+            [
+              "Dhauliganga",
+              "Dhauliganga (East)",
+              "NHPC, Pithoragarh"
+            ],
+            [
+              "Lakhwar",
+              "Yamuna",
+              "Multi-purpose project near Dehradun"
+            ],
+            [
+              "Ramganga (Kalagarh)",
+              "Ramganga West",
+              "Edge of Corbett"
+            ],
+            [
+              "Tumaria",
+              "Phika",
+              "Udham Singh Nagar"
+            ],
+            [
+              "Tanakpur",
+              "Sharda",
+              "Champawat"
+            ],
+            [
+              "Asan Barrage",
+              "Asan and Yamuna",
+              "Dehradun; now a Ramsar site"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Small and old plants",
+          "rows": [
+            [
+              "Galogi",
+              "Near Mussoorie; started in 1907, among India's oldest hydel plants"
+            ],
+            [
+              "Sobla",
+              "Pithoragarh"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Tallest and longest",
+          "text": "**Tehri** is the **tallest** dam in India. **Hirakud** (Odisha) is the **longest**. **Bhakra** (Himachal Pradesh) is the second tallest."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Parks, Reserves and Forests",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "National parks: 6",
+          "headers": [
+            "Park",
+            "District",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Jim Corbett",
+              "Nainital, Pauri Garhwal",
+              "India's first national park (1936, as Hailey); Project Tiger launched here in 1973"
+            ],
+            [
+              "Rajaji",
+              "Haridwar, Dehradun, Pauri",
+              "Elephants"
+            ],
+            [
+              "Nanda Devi",
+              "Chamoli",
+              "UNESCO site (1988); snow leopard"
+            ],
+            [
+              "Valley of Flowers",
+              "Chamoli",
+              "UNESCO site (added 2005); alpine flowers"
+            ],
+            [
+              "Gangotri",
+              "Uttarkashi",
+              "High-altitude; snow leopard"
+            ],
+            [
+              "Govind Pashu Vihar",
+              "Uttarkashi",
+              "Snow leopard; Har Ki Dun valley"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Six national parks",
+          "phrase": "Nice Views Can Really Give Goosebumps",
+          "letters": [
+            [
+              "N",
+              "Nanda Devi"
+            ],
+            [
+              "V",
+              "Valley of Flowers"
+            ],
+            [
+              "C",
+              "Corbett"
+            ],
+            [
+              "R",
+              "Rajaji"
+            ],
+            [
+              "G",
+              "Gangotri"
+            ],
+            [
+              "G",
+              "Govind"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Reserves and Ramsar site (2026)",
+          "rows": [
+            [
+              "Tiger reserves",
+              "Corbett and Rajaji"
+            ],
+            [
+              "Biosphere reserve",
+              "Nanda Devi (in the UNESCO network since 2004)"
+            ],
+            [
+              "Ramsar site",
+              "Asan Conservation Reserve, Dehradun (2020): the first and only one in the state"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Wildlife sanctuaries",
+          "headers": [
+            "Sanctuary",
+            "District"
+          ],
+          "rows": [
+            [
+              "Askot",
+              "Pithoragarh; musk deer"
+            ],
+            [
+              "Kedarnath",
+              "Chamoli and Rudraprayag; the largest"
+            ],
+            [
+              "Binsar",
+              "Almora"
+            ],
+            [
+              "Nandhaur",
+              "Nainital and Champawat"
+            ],
+            [
+              "Sonanadi",
+              "Pauri Garhwal"
+            ],
+            [
+              "Govind",
+              "Uttarkashi"
+            ],
+            [
+              "Mussoorie (Benog)",
+              "Dehradun"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Chipko Movement",
+          "text": "Began in **1973** in **Chamoli** to stop the cutting of trees. **Gaura Devi** and the women of **Reni** village hugged trees in 1974. Leaders: **Chandi Prasad Bhatt** and **Sunderlal Bahuguna**."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Festivals, Tribes and GI Tags",
+      "icon": "🪔",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Dances and folk forms",
+          "rows": [
+            [
+              "Chholiya",
+              "Kumaon; sword dance at weddings"
+            ],
+            [
+              "Jhora and Chanchari",
+              "Kumaon; group dances in a circle"
+            ],
+            [
+              "Chhapeli",
+              "Kumaon; pair dance"
+            ],
+            [
+              "Thadiya, Chaunphula, Jhumelo",
+              "Garhwal; spring dances"
+            ],
+            [
+              "Pandav Nritya",
+              "Garhwal; stories of the Mahabharata"
+            ],
+            [
+              "Langvir Nritya",
+              "Garhwal; acrobats on a pole"
+            ],
+            [
+              "Barada Nati",
+              "Jaunsar-Bawar"
+            ],
+            [
+              "Jagar",
+              "Ritual singing to call local gods"
+            ],
+            [
+              "Ramman",
+              "Masked ritual theatre of Saloor-Dungra, Chamoli"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals",
+          "rows": [
+            [
+              "Harela",
+              "Kumaon; greenery and sowing before the rains"
+            ],
+            [
+              "Phool Dei",
+              "Children put flowers on doorsteps in spring"
+            ],
+            [
+              "Ghughutiya (Kale Kauva)",
+              "Makar Sankranti in Kumaon; sweets for crows"
+            ],
+            [
+              "Ghee Sankranti (Olgia)",
+              "Harvest; eating ghee"
+            ],
+            [
+              "Egaas (Budhi Diwali)",
+              "Eleven days after Diwali; Garhwal"
+            ],
+            [
+              "Bhitauli",
+              "Brothers send gifts to married sisters"
+            ],
+            [
+              "Khatarua",
+              "Kumaon; linked with cattle"
+            ],
+            [
+              "Hill Jatra",
+              "Pithoragarh; masks and farming"
+            ],
+            [
+              "Kandali",
+              "Chaundas valley, Pithoragarh; every 12 years"
+            ],
+            [
+              "Nanda Devi Raj Jat",
+              "Long foot pilgrimage, about every 12 years"
+            ],
+            [
+              "Kumbh Mela",
+              "Haridwar"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "GI tags by type",
+          "items": [
+            "**First GI of the state**: Tejpat (Indian bay leaf)",
+            "**Farm products**: Basmati rice, Mandua, Jhangora, Red rice, Gahat, Kala Bhat, Munsiyari white rajma, Pahari Tor, Almora Lakhori chilli, Berinag tea",
+            "**Fruits and drinks**: Ramnagar litchi, Ramgarh peach (Aadu), Malta, Buransh sharbat",
+            "**Crafts**: Aipan art, Ringal (bamboo) craft, Bhotia dan (carpets), Thulma, Tamta copper products, Likhai wood carving, Rangwali Pichhoda, Chamoli Ramman masks, Nainital candles, Bichhu buti (nettle) fabric"
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tribes: 5",
+          "rows": [
+            [
+              "Jaunsari",
+              "Jaunsar-Bawar, Dehradun; the largest with the Tharu"
+            ],
+            [
+              "Tharu and Buksa",
+              "Terai of Udham Singh Nagar"
+            ],
+            [
+              "Bhotia",
+              "High valleys on the Tibet border"
+            ],
+            [
+              "Raji (Van Raut)",
+              "Pithoragarh; a very small group"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Arts and dress",
+          "rows": [
+            [
+              "Aipan",
+              "Ritual floor art of Kumaon: white rice paste on red geru"
+            ],
+            [
+              "Garhwal painting",
+              "Miniature school; Mola Ram is its best-known painter"
+            ],
+            [
+              "Women",
+              "Ghagra, Rangwali Pichhoda, large nath, hansli"
+            ],
+            [
+              "Men",
+              "Churidar, woollen coat, Pahadi topi"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "UNESCO living heritage",
+          "text": "**Ramman** of Chamoli entered UNESCO's Intangible Cultural Heritage list in **2009**."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "UNESCO Sites, Char Dham and Temples",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The state has **one UNESCO World Heritage Site**: **Nanda Devi and Valley of Flowers National Parks**. Nanda Devi was listed in **1988** and the Valley of Flowers was added in **2005**. It is a **natural** site."
+        },
+        {
+          "type": "table",
+          "title": "Char Dham of Uttarakhand",
+          "headers": [
+            "Dham",
+            "Deity",
+            "District",
+            "River"
+          ],
+          "rows": [
+            [
+              "Yamunotri",
+              "Yamuna",
+              "Uttarkashi",
+              "Yamuna"
+            ],
+            [
+              "Gangotri",
+              "Ganga",
+              "Uttarkashi",
+              "Bhagirathi"
+            ],
+            [
+              "Kedarnath",
+              "Shiva (Jyotirlinga)",
+              "Rudraprayag",
+              "Mandakini"
+            ],
+            [
+              "Badrinath",
+              "Vishnu",
+              "Chamoli",
+              "Alaknanda"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Panch Kedar",
+          "rows": [
+            [
+              "The five",
+              "Kedarnath, Tungnath, Rudranath, Madhyamaheshwar, Kalpeshwar"
+            ],
+            [
+              "Tungnath, Rudraprayag",
+              "Highest Shiva temple in the world"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other temples",
+          "rows": [
+            [
+              "Jageshwar group and Chitai Golu Devta",
+              "Almora"
+            ],
+            [
+              "Katarmal Sun Temple",
+              "Almora"
+            ],
+            [
+              "Baijnath",
+              "Bageshwar"
+            ],
+            [
+              "Baleshwar",
+              "Champawat"
+            ],
+            [
+              "Kainchi Dham",
+              "Nainital; Neem Karoli Baba"
+            ],
+            [
+              "Neelkanth Mahadev and Tarkeshwar",
+              "Pauri Garhwal"
+            ],
+            [
+              "Dhari Devi",
+              "Near Srinagar, on the Alaknanda"
+            ],
+            [
+              "Surkanda Devi",
+              "Tehri Garhwal"
+            ],
+            [
+              "Triyuginarayan, Kartik Swami, Omkareshwar (Ukhimath)",
+              "Rudraprayag"
+            ],
+            [
+              "Mahasu Devta (Hanol) and Lakhamandal",
+              "Dehradun"
+            ],
+            [
+              "Vishwanath",
+              "Uttarkashi"
+            ],
+            [
+              "Har Ki Pauri, Mansa Devi, Chandi Devi, Maya Devi, Daksh Mahadev",
+              "Haridwar"
+            ],
+            [
+              "Hemkund Sahib",
+              "Chamoli; Sikh shrine"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two Char Dhams",
+          "text": "The **Chhota Char Dham** is the four shrines in Uttarakhand. The **all-India Char Dham** is **Badrinath, Dwarka, Puri and Rameswaram**. Only Badrinath is in both."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Soil, Crops and Minerals",
+      "icon": "🌾",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Farming is done on **terraces** in the hills and on flat land in the **Terai**. **Udham Singh Nagar** is called the rice bowl of the state. Tourism, pilgrimage, hydropower and the factories of Haridwar and Pantnagar support the economy."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Soils",
+          "rows": [
+            [
+              "Terai and alluvial",
+              "Southern plains; fertile"
+            ],
+            [
+              "Bhabar",
+              "Gravelly foothill belt where small streams sink"
+            ],
+            [
+              "Brown forest and podzolic",
+              "Middle hills"
+            ],
+            [
+              "Alpine meadow",
+              "High bugyals (grasslands)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Crops",
+          "rows": [
+            [
+              "Cereals and millets",
+              "Wheat, rice, maize, mandua (finger millet), jhangora (barnyard millet)"
+            ],
+            [
+              "Pulses",
+              "Lentil, gahat (horse gram), urad, rajma"
+            ],
+            [
+              "Cash crops",
+              "Sugarcane, tea"
+            ],
+            [
+              "Fruits",
+              "Apple, plum, peach, walnut, litchi"
+            ],
+            [
+              "Medicinal and aromatic",
+              "Kutki, chirayta, lemongrass, rosemary, lavender"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Minerals",
+          "rows": [
+            [
+              "Magnesite and soapstone (talc)",
+              "Bageshwar, Pithoragarh, Almora, Chamoli"
+            ],
+            [
+              "Limestone and marble",
+              "Dehradun and the Mussoorie hills"
+            ],
+            [
+              "Rock phosphate",
+              "Dehradun (Maldeota) and Tehri"
+            ],
+            [
+              "Copper and base metals",
+              "Askot, Pithoragarh"
+            ],
+            [
+              "Others",
+              "Dolomite, barytes, gypsum, graphite, slate"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Word to know",
+          "text": "**Bugyal** means a high mountain meadow. Examples are **Auli, Bedni and Dayara**. Auli is also a ski resort."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutions and Airports",
+      "icon": "🎓",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Research and training institutes",
+          "headers": [
+            "Institute",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Forest Research Institute (FRI)",
+              "Dehradun"
+            ],
+            [
+              "Wildlife Institute of India (WII)",
+              "Dehradun"
+            ],
+            [
+              "Forest Survey of India and Survey of India",
+              "Dehradun"
+            ],
+            [
+              "Indian Institute of Remote Sensing (ISRO)",
+              "Dehradun"
+            ],
+            [
+              "Indian Institute of Petroleum (CSIR)",
+              "Dehradun"
+            ],
+            [
+              "Indian Military Academy and Rashtriya Indian Military College",
+              "Dehradun"
+            ],
+            [
+              "DEAL and IRDE (DRDO)",
+              "Dehradun"
+            ],
+            [
+              "Indian Institute of Soil and Water Conservation",
+              "Dehradun"
+            ],
+            [
+              "Wadia Institute of Himalayan Geology",
+              "Dehradun"
+            ],
+            [
+              "Lal Bahadur Shastri National Academy of Administration; ITM (DRDO)",
+              "Mussoorie"
+            ],
+            [
+              "IIT Roorkee; Central Building Research Institute; National Institute of Hydrology",
+              "Roorkee"
+            ],
+            [
+              "IIM",
+              "Kashipur"
+            ],
+            [
+              "AIIMS",
+              "Rishikesh"
+            ],
+            [
+              "ARIES (astronomy)",
+              "Nainital"
+            ],
+            [
+              "Directorate of Coldwater Fisheries Research",
+              "Bhimtal"
+            ],
+            [
+              "DIBER (DRDO)",
+              "Haldwani"
+            ],
+            [
+              "NIT Uttarakhand",
+              "Srinagar (Garhwal)"
+            ],
+            [
+              "G. B. Pant University of Agriculture and Technology",
+              "Pantnagar; India's first agricultural university (1960)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "PSUs",
+          "rows": [
+            [
+              "THDC India Limited",
+              "Rishikesh"
+            ],
+            [
+              "BHEL plant",
+              "Haridwar"
+            ],
+            [
+              "ONGC",
+              "Major offices at Dehradun"
+            ],
+            [
+              "Indian Medicines Pharmaceutical Corporation",
+              "Mohan, Almora district"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airports",
+          "rows": [
+            [
+              "Jolly Grant",
+              "Dehradun"
+            ],
+            [
+              "Pantnagar",
+              "Udham Singh Nagar"
+            ],
+            [
+              "Naini Saini",
+              "Pithoragarh"
+            ],
+            [
+              "Gauchar",
+              "Chamoli"
+            ],
+            [
+              "Chinyalisaur",
+              "Uttarkashi"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Dehradun cluster",
+          "text": "Forest, wildlife, survey and military training institutes: think **Dehradun**. Building, water and engineering: think **Roorkee**. IAS training: **Mussoorie**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Formed on 9 November 2000 as Uttaranchal; renamed Uttarakhand in 2007.",
+    "Winter capital Dehradun, summer capital Gairsain (Bhararisain); High Court at Nainital.",
+    "Assembly 70, Lok Sabha 5, Rajya Sabha 3; 13 districts (2026).",
+    "Bhagirathi and Alaknanda meet at Devprayag to form the Ganga.",
+    "Tehri Dam on the Bhagirathi (260.5 m) is the tallest dam in India.",
+    "Nanda Devi is the highest peak lying wholly within India.",
+    "Lipulekh, Mana and Niti passes lead to Tibet.",
+    "Jim Corbett (1936) is India's first national park; Project Tiger began there in 1973.",
+    "Asan Conservation Reserve is its only Ramsar site (2026).",
+    "UNESCO site: Nanda Devi (1988) and Valley of Flowers (2005).",
+    "Char Dham: Yamunotri, Gangotri, Kedarnath, Badrinath.",
+    "Ramman is on the UNESCO Intangible Heritage list (2009).",
+    "State animal: musk deer; bird: monal; flower: Brahma Kamal; tree: buransh.",
+    "First state in independent India to bring a Uniform Civil Code into force (2025).",
+    "G. B. Pant University at Pantnagar is India's first agricultural university."
+  ],
+  "mindmap": {
+    "center": "Uttarakhand",
+    "branches": [
+      {
+        "label": "At a glance",
+        "children": [
+          "Formed 9 November 2000",
+          "Dehradun and Gairsain",
+          "Assembly 70 seats",
+          "Lok Sabha 5, Rajya Sabha 3",
+          "Monal, musk deer, buransh"
+        ]
+      },
+      {
+        "label": "Rivers",
+        "children": [
+          "Panch Prayag",
+          "Ganga begins at Devprayag",
+          "Kali: border with Nepal",
+          "Naini, Bhimtal, Roopkund"
+        ]
+      },
+      {
+        "label": "Mountains",
+        "children": [
+          "Nanda Devi (7,816 m)",
+          "Kamet, Trisul, Panchachuli",
+          "Lipulekh, Mana, Niti passes"
+        ]
+      },
+      {
+        "label": "Dams",
+        "children": [
+          "Tehri: tallest in India",
+          "Koteshwar, Maneri",
+          "Dhauliganga (NHPC)",
+          "Lakhwar on the Yamuna"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Corbett: first national park",
+          "Rajaji: elephants",
+          "Asan: only Ramsar site",
+          "Valley of Flowers"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Chholiya sword dance",
+          "Harela and Phool Dei",
+          "Ramman (UNESCO 2009)",
+          "Aipan art"
+        ]
+      },
+      {
+        "label": "Temples",
+        "children": [
+          "Char Dham",
+          "Tungnath",
+          "Jageshwar, Katarmal",
+          "Haridwar ghats"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "FRI and WII, Dehradun",
+          "IIT Roorkee",
+          "LBSNAA, Mussoorie",
+          "ARIES, Nainital"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Masked actors perform Ramman in the village of Saloor-Dungra in this state.",
+    "Its floor art Aipan is drawn with white rice paste on red ochre.",
+    "The Central Building Research Institute and the National Institute of Hydrology are here.",
+    "Skeletons lie in and around its high mountain lake Roopkund.",
+    "India's first national park was set up in this state in 1936.",
+    "The tallest dam of India stands here, at Tehri.",
+    "The Bhagirathi and the Alaknanda meet in this state to form the Ganga.",
+    "Badrinath and Kedarnath are in this state; its winter capital is Dehradun."
+  ]
+}

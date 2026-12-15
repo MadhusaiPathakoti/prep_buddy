@@ -1,0 +1,1063 @@
+{
+  "id": "arunachal-pradesh",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Arunachal Pradesh at a Glance",
+      "icon": "🌄",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Formation",
+              "Union Territory on 20 January 1972; 24th state of India on 20 February 1987"
+            ],
+            [
+              "Earlier name",
+              "North-East Frontier Agency (NEFA)"
+            ],
+            [
+              "Capital",
+              "Itanagar"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Kaiwalya Trivikram Parnaik"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Pema Khandu"
+            ],
+            [
+              "Area",
+              "83,743 sq km, the largest state of the Northeast"
+            ],
+            [
+              "Districts (2026)",
+              "28, counting the Itanagar capital complex; Keyi Panyor and Bichom were added in 2024"
+            ],
+            [
+              "Legislature",
+              "Unicameral, 60 seats"
+            ],
+            [
+              "Parliament",
+              "Lok Sabha 2 (Arunachal West, Arunachal East), Rajya Sabha 1"
+            ],
+            [
+              "High Court",
+              "Gauhati High Court, with a permanent bench at Naharlagun near Itanagar"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 13.84 lakh; density 17 per sq km, the lowest of all states"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "65.38%"
+            ],
+            [
+              "Official language",
+              "English; Nyishi, Adi, Apatani, Monpa and many others are spoken"
+            ],
+            [
+              "Neighbouring states",
+              "Assam and Nagaland"
+            ],
+            [
+              "Neighbouring countries",
+              "Bhutan (west), China (north), Myanmar (east)"
+            ],
+            [
+              "Nicknames",
+              "Land of the Dawn-Lit Mountains; Orchid State of India"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Mithun (gayal)"
+            ],
+            [
+              "Bird",
+              "Great hornbill"
+            ],
+            [
+              "Tree",
+              "Hollong"
+            ],
+            [
+              "Flower",
+              "Foxtail orchid"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Orchid and hollong are shared",
+          "text": "The **foxtail orchid** and the **hollong** are state symbols of both **Arunachal Pradesh and Assam**. The **mithun** is the state animal of both **Arunachal Pradesh and Nagaland**. Only the **great hornbill** points to Arunachal alone in the Northeast."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "First light",
+          "text": "The village of **Dong** in Anjaw district is known as the place in India that sees the first sunrise."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "From NEFA to Statehood",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Key dates",
+          "items": [
+            [
+              "1680-81",
+              "Tawang Monastery is founded by Merak Lama Lodre Gyatso"
+            ],
+            [
+              "1914",
+              "Shimla Convention draws the McMahon Line between India and Tibet"
+            ],
+            [
+              "1954",
+              "The area is named the North-East Frontier Agency (NEFA)"
+            ],
+            [
+              "1962",
+              "War with China; battles at Nuranang, Bum La and Walong"
+            ],
+            [
+              "20 January 1972",
+              "NEFA becomes a Union Territory with the name Arunachal Pradesh"
+            ],
+            [
+              "20 February 1987",
+              "Statehood as the 24th state, on the same day as Mizoram (23rd)"
+            ],
+            [
+              "2024",
+              "Sela Tunnel opens on the road to Tawang"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Memorials and old sites",
+          "rows": [
+            [
+              "Jaswant Garh War Memorial",
+              "Near Sela Pass; Rifleman Jaswant Singh Rawat, 1962 war"
+            ],
+            [
+              "Joginder Singh Memorial",
+              "Bum La, Tawang; Subedar Joginder Singh, Param Vir Chakra, 1962"
+            ],
+            [
+              "Jairampur War Cemetery",
+              "Changlang; Second World War"
+            ],
+            [
+              "Bhismaknagar Fort",
+              "Lower Dibang Valley; linked to the Chutiya and Idu Mishmi past"
+            ],
+            [
+              "Ita Fort",
+              "Old brick fort that gave Itanagar its name"
+            ],
+            [
+              "Thembang",
+              "Fortified Monpa village, West Kameng"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Special provision",
+          "text": "**Article 371H** gives the Governor of Arunachal Pradesh a special responsibility for law and order. Compare **371A** for Nagaland and **371G** for Mizoram."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Mountains, Passes, Rivers and Lakes",
+      "icon": "🏔️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Relief, south to north and east",
+          "headers": [
+            "Zone",
+            "Height",
+            "What it is like"
+          ],
+          "rows": [
+            [
+              "Sub-Himalaya (Siwalik)",
+              "Up to about 1,000 m",
+              "Foothills next to Assam; tropical forest"
+            ],
+            [
+              "Lesser Himalaya",
+              "1,000 to 3,500 m",
+              "Steep slopes, deep valleys; pine and oak"
+            ],
+            [
+              "Greater Himalaya",
+              "Above 3,500 m",
+              "Snow peaks and glaciers"
+            ],
+            [
+              "Purvanchal (Patkai)",
+              "Lower, forested",
+              "Tirap, Changlang and Longding; border with Myanmar"
+            ],
+            [
+              "Mishmi Hills",
+              "High and rugged",
+              "Dibang Valley, Lohit and Anjaw in the east"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Peaks",
+          "rows": [
+            [
+              "Kangto",
+              "About 7,060 m; highest peak of the state and of the Northeast outside Sikkim"
+            ],
+            [
+              "Nyegi Kangsang",
+              "About 7,047 m"
+            ],
+            [
+              "Gorichen",
+              "About 6,488 m; Tawang and West Kameng"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Passes",
+          "headers": [
+            "Pass",
+            "Where",
+            "Link"
+          ],
+          "rows": [
+            [
+              "Sela",
+              "Tawang and West Kameng",
+              "Dirang to Tawang; the Sela Tunnel (2024) gives all-weather access"
+            ],
+            [
+              "Bum La",
+              "Tawang",
+              "To Tibet (China); border meeting point"
+            ],
+            [
+              "Bomdi La",
+              "West Kameng",
+              "On the road from the plains to Tawang"
+            ],
+            [
+              "Diphu",
+              "Anjaw",
+              "Near the India-China-Myanmar meeting point"
+            ],
+            [
+              "Pangsau",
+              "Changlang",
+              "To Myanmar on the old Stilwell (Ledo) Road"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Rivers, west to east",
+          "headers": [
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Kameng",
+              "West; called Jia Bharali in Assam"
+            ],
+            [
+              "Subansiri",
+              "The \"Gold River\"; largest tributary of the Brahmaputra"
+            ],
+            [
+              "Siang (Dihang)",
+              "Comes from Tibet, where it is the Yarlung Tsangpo"
+            ],
+            [
+              "Dibang",
+              "Dibang Valley; land of the Idu Mishmi"
+            ],
+            [
+              "Lohit",
+              "East; Parashuram Kund is on its bank"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Rivers from west to east",
+          "phrase": "Kind Sue Sings During Lunch",
+          "letters": [
+            [
+              "K",
+              "Kameng"
+            ],
+            [
+              "Su",
+              "Subansiri"
+            ],
+            [
+              "Si",
+              "Siang"
+            ],
+            [
+              "D",
+              "Dibang"
+            ],
+            [
+              "L",
+              "Lohit"
+            ]
+          ],
+          "note": "The last three (Siang, Dibang, Lohit) meet to form the Brahmaputra in Assam."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes and waterfalls",
+          "rows": [
+            [
+              "Sela Lake",
+              "Beside Sela Pass"
+            ],
+            [
+              "Sangetsar Tso (Madhuri Lake)",
+              "Tawang; formed after an earthquake"
+            ],
+            [
+              "Pankang Teng Tso",
+              "Tawang"
+            ],
+            [
+              "Ganga Lake (Gyakar Sinyi)",
+              "Near Itanagar"
+            ],
+            [
+              "Glaw Lake",
+              "Lohit, inside Kamlang; Ramsar site"
+            ],
+            [
+              "Nuranang (Jang) Falls",
+              "Tawang"
+            ],
+            [
+              "Chumi Gyatse Falls",
+              "Tawang, near the China border; sacred to Buddhists"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Soils",
+          "items": [
+            "Hill and forest soils are **acidic** and rich in humus: good for **apple, kiwi and orange**.",
+            "**Alluvial** soil in the Siang, Subansiri and Lohit valleys suits paddy.",
+            "**Red and laterite** soils in the foothills suit tea and banana.",
+            "Steep slopes and **jhum** farming cause heavy soil loss."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Hydropower projects",
+          "headers": [
+            "Project",
+            "River",
+            "Capacity and status"
+          ],
+          "rows": [
+            [
+              "Ranganadi",
+              "Ranganadi",
+              "405 MW, NEEPCO, running"
+            ],
+            [
+              "Kameng",
+              "Bichom and Tenga",
+              "600 MW, NEEPCO, running; largest working plant fully inside the state"
+            ],
+            [
+              "Pare",
+              "Dikrong",
+              "110 MW, NEEPCO, running"
+            ],
+            [
+              "Subansiri Lower",
+              "Subansiri, on the Assam border",
+              "2,000 MW, NHPC; units started from December 2025"
+            ],
+            [
+              "Dibang Multipurpose",
+              "Dibang",
+              "2,880 MW, NHPC, under construction"
+            ],
+            [
+              "Etalin",
+              "Dri and Tangon",
+              "3,097 MW, proposed"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Subansiri or Dibang?",
+          "text": "**Subansiri Lower (2,000 MW)** has started to produce power. **Dibang (2,880 MW)** is bigger but is still being built. Both are NHPC projects."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other energy",
+          "rows": [
+            [
+              "Hydropower potential",
+              "Among the highest of all Indian states"
+            ],
+            [
+              "Geothermal",
+              "Dirang, West Kameng: first geothermal production well of the Northeast (2025)"
+            ],
+            [
+              "Coal power",
+              "No large coal-based plant"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Parks, Tiger Reserves and Wetlands",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "National parks and tiger reserves",
+          "headers": [
+            "Name",
+            "Type",
+            "Where and known for"
+          ],
+          "rows": [
+            [
+              "Namdapha",
+              "National park and tiger reserve",
+              "Changlang; very wide range of heights; Namdapha flying squirrel"
+            ],
+            [
+              "Mouling",
+              "National park",
+              "Upper Siang"
+            ],
+            [
+              "Pakke (Pakhui)",
+              "Tiger reserve",
+              "Foothills of western Arunachal; hornbill nest protection"
+            ],
+            [
+              "Kamlang",
+              "Tiger reserve",
+              "Lohit; has Glaw Lake"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The three tiger reserves",
+          "phrase": "No Panic, Keep calm",
+          "letters": [
+            [
+              "N",
+              "Namdapha"
+            ],
+            [
+              "P",
+              "Pakke"
+            ],
+            [
+              "K",
+              "Kamlang"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Sanctuaries and reserves",
+          "rows": [
+            [
+              "Dihang-Dibang Biosphere Reserve",
+              "Upper Siang and Dibang Valley area, set up in 1998"
+            ],
+            [
+              "Eaglenest",
+              "West Kameng; the bird Bugun liocichla"
+            ],
+            [
+              "Sessa Orchid Sanctuary",
+              "West Kameng; orchids"
+            ],
+            [
+              "D'Ering Memorial",
+              "East Siang; river islands and water birds"
+            ],
+            [
+              "Dibang",
+              "Dibang Valley; largest sanctuary of the state"
+            ],
+            [
+              "Mehao",
+              "Lower Dibang Valley"
+            ],
+            [
+              "Talle Valley",
+              "Lower Subansiri, near Ziro"
+            ],
+            [
+              "Itanagar, Kane",
+              "Papum Pare and West Siang area"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "A new Ramsar site",
+          "text": "**Glaw Lake** in Lohit district became the **first Ramsar site of Arunachal Pradesh** in **August 2026** and the 101st of India. It lies inside **Kamlang** and is sacred to the **Mishmi** people."
+        }
+      ]
+    },
+    {
+      "id": "tribes-culture",
+      "title": "Tribes, Festivals and Dances",
+      "icon": "💃",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Tribal groups",
+          "headers": [
+            "Group",
+            "Tribes",
+            "Faith"
+          ],
+          "rows": [
+            [
+              "West",
+              "Monpa, Sherdukpen",
+              "Buddhism"
+            ],
+            [
+              "Centre (Tani group)",
+              "Nyishi, Apatani, Adi, Galo, Tagin",
+              "Donyi-Polo, the worship of sun and moon"
+            ],
+            [
+              "East",
+              "Idu, Digaru and Miju Mishmi",
+              "Local faiths"
+            ],
+            [
+              "South-east (Patkai)",
+              "Nocte, Wancho, Tangsa",
+              "Local faiths, Vaishnavism, Christianity"
+            ],
+            [
+              "Lohit and Namsai plains",
+              "Khamti, Singpho",
+              "Theravada Buddhism"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Festivals",
+          "headers": [
+            "Festival",
+            "Tribe",
+            "When"
+          ],
+          "rows": [
+            [
+              "Losar",
+              "Monpa",
+              "February-March; new year"
+            ],
+            [
+              "Torgya",
+              "Monpa, Tawang Monastery",
+              "January"
+            ],
+            [
+              "Nyokum",
+              "Nyishi",
+              "February"
+            ],
+            [
+              "Mopin",
+              "Galo",
+              "April"
+            ],
+            [
+              "Solung",
+              "Adi",
+              "September"
+            ],
+            [
+              "Dree",
+              "Apatani",
+              "July"
+            ],
+            [
+              "Reh",
+              "Idu Mishmi",
+              "February"
+            ],
+            [
+              "Boori Boot",
+              "Tagin",
+              "February"
+            ],
+            [
+              "Sangken",
+              "Khamti",
+              "April; water festival"
+            ],
+            [
+              "Chalo Loku",
+              "Nocte",
+              "November"
+            ],
+            [
+              "Ziro Festival of Music",
+              "Held in the Apatani valley",
+              "September"
+            ],
+            [
+              "Parashuram Kund Mela",
+              "Pilgrims from all over India",
+              "Makar Sankranti (January)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Mopin is Galo, Solung is Adi",
+          "text": "Both are farming festivals of the Siang region and are often mixed up. **Mopin = Galo (April)**, **Solung = Adi (September)**, **Dree = Apatani (July)**, **Nyokum = Nyishi (February)**."
+        },
+        {
+          "type": "table",
+          "title": "Dances",
+          "headers": [
+            "Dance",
+            "Tribe"
+          ],
+          "rows": [
+            [
+              "Aji Lhamu; Lion and Peacock dance",
+              "Monpa"
+            ],
+            [
+              "Bardo Chham",
+              "Sherdukpen"
+            ],
+            [
+              "Ponung; Tapu (war dance)",
+              "Adi"
+            ],
+            [
+              "Popir",
+              "Galo"
+            ],
+            [
+              "Chalo",
+              "Nocte"
+            ],
+            [
+              "Buiya",
+              "Digaru Mishmi"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Dress and crafts",
+          "rows": [
+            [
+              "Nyishi",
+              "Cane helmet (bopa) decorated with a hornbill beak, now often an artificial one"
+            ],
+            [
+              "Adi",
+              "Gale, a wrap-around skirt"
+            ],
+            [
+              "Monpa",
+              "Chuba, a woollen robe"
+            ],
+            [
+              "Painting",
+              "Thangka and monastery wall painting"
+            ],
+            [
+              "Monpa handmade paper (Mon Shugu)",
+              "Made from the bark of a local shrub"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gi-heritage",
+      "title": "GI Tags, Monasteries and Temples",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "GI tags",
+          "headers": [
+            "Product",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "Arunachal Yak Churpi",
+              "Yak milk cheese"
+            ],
+            [
+              "Khaw Tai (Khamti rice)",
+              "Sticky rice of Namsai"
+            ],
+            [
+              "Adi Kekir",
+              "Ginger"
+            ],
+            [
+              "Wakro Orange",
+              "Orange of Lohit district"
+            ],
+            [
+              "Singpho Phalap",
+              "Smoked tea of the Singphos"
+            ],
+            [
+              "Adi Apong and Marua Apo",
+              "Traditional drinks from rice and millet"
+            ],
+            [
+              "Wancho Wooden Craft",
+              "Wood carving of Longding"
+            ],
+            [
+              "Arunachal Pradesh Dao",
+              "Hand-forged blade"
+            ],
+            [
+              "Monpa Handmade Paper",
+              "Paper of Tawang and West Kameng"
+            ],
+            [
+              "Textiles",
+              "Idu Mishmi, Apatani, Nyishi, Adi, Galo, Tangsa, Monpa, Khamti"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Religious places",
+          "headers": [
+            "Place",
+            "Where",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Tawang Monastery",
+              "Tawang",
+              "Largest Buddhist monastery in India"
+            ],
+            [
+              "Urgelling Monastery",
+              "Tawang",
+              "Birthplace of the 6th Dalai Lama"
+            ],
+            [
+              "Gorsam Chorten",
+              "Zemithang, Tawang",
+              "Large white stupa"
+            ],
+            [
+              "Golden Pagoda",
+              "Namsai",
+              "Theravada Buddhist"
+            ],
+            [
+              "Parashuram Kund",
+              "Lohit",
+              "Holy bath on Makar Sankranti"
+            ],
+            [
+              "Malinithan",
+              "Likabali",
+              "Ruins of an old Hindu temple"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "UNESCO Tentative List",
+          "rows": [
+            [
+              "Apatani Cultural Landscape",
+              "Ziro valley; rice and fish are grown together"
+            ],
+            [
+              "Thembang Fortified Village",
+              "West Kameng"
+            ],
+            [
+              "Namdapha National Park",
+              "Changlang"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "No World Heritage Site yet",
+          "text": "Arunachal Pradesh has **no** UNESCO World Heritage Site (2026). The three names above are on the **Tentative** List only."
+        }
+      ]
+    },
+    {
+      "id": "economy-institutions",
+      "title": "Minerals, Institutes and Airports",
+      "icon": "🏫",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Minerals",
+          "headers": [
+            "Mineral",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Oil and gas",
+              "Kharsang, Ningru and Kumchai, Changlang"
+            ],
+            [
+              "Coal",
+              "Namchik-Namphuk coalfield, Changlang"
+            ],
+            [
+              "Limestone",
+              "Tidding (Lohit side), Menga (Upper Subansiri)"
+            ],
+            [
+              "Dolomite",
+              "West Kameng"
+            ],
+            [
+              "Marble",
+              "Lohit"
+            ],
+            [
+              "Graphite",
+              "Lohit, Upper Subansiri, West Siang; one of the largest resources in India"
+            ],
+            [
+              "Vanadium",
+              "Papum Pare"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Institutes",
+          "rows": [
+            [
+              "Rajiv Gandhi University",
+              "Rono Hills, Doimukh; central university"
+            ],
+            [
+              "NERIST",
+              "Nirjuli"
+            ],
+            [
+              "NIT Arunachal Pradesh",
+              "Papum Pare"
+            ],
+            [
+              "ICAR-National Research Centre on Yak",
+              "Dirang, West Kameng"
+            ],
+            [
+              "College of Horticulture and Forestry (CAU)",
+              "Pasighat"
+            ],
+            [
+              "Jawaharlal Nehru State Museum",
+              "Itanagar"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airports and stadiums",
+          "rows": [
+            [
+              "Donyi Polo Airport",
+              "Hollongi, Itanagar; greenfield airport opened in November 2022"
+            ],
+            [
+              "Other airports",
+              "Pasighat, Tezu, Ziro"
+            ],
+            [
+              "Stadiums",
+              "Golden Jubilee Outdoor Stadium, Yupia; Rajiv Gandhi Stadium, Naharlagun"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Yak or mithun?",
+          "text": "**Yak** research: **Dirang, Arunachal Pradesh**. **Mithun** research: **Medziphema, Nagaland**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Known as NEFA from 1954; UT 20 January 1972; 24th state 20 February 1987.",
+    "Capital Itanagar; assembly 60, Lok Sabha 2, Rajya Sabha 1.",
+    "Largest state of the Northeast; lowest population density of all states (17, Census 2011).",
+    "Borders Bhutan, China and Myanmar, and the states Assam and Nagaland.",
+    "Symbols: mithun, great hornbill, hollong, foxtail orchid.",
+    "Kangto (about 7,060 m) is the highest peak.",
+    "Rivers west to east: Kameng, Subansiri, Siang, Dibang, Lohit.",
+    "Sela Pass leads to Tawang; the Sela Tunnel opened in 2024.",
+    "Hydro: Ranganadi 405 MW, Kameng 600 MW, Pare 110 MW, Dibang 2,880 MW (being built).",
+    "Tiger reserves: Namdapha, Pakke, Kamlang. National parks: Namdapha, Mouling.",
+    "Glaw Lake became the first Ramsar site of the state in August 2026.",
+    "Mopin: Galo. Solung: Adi. Dree: Apatani. Nyokum: Nyishi. Losar: Monpa.",
+    "Tawang Monastery is the largest Buddhist monastery in India.",
+    "Parashuram Kund Mela is held on the Lohit on Makar Sankranti.",
+    "National Research Centre on Yak is at Dirang.",
+    "Donyi Polo Airport at Hollongi opened in 2022."
+  ],
+  "mindmap": {
+    "center": "Arunachal Pradesh",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Capital Itanagar",
+          "NEFA until 1972",
+          "24th state, 1987",
+          "Mithun and great hornbill"
+        ]
+      },
+      {
+        "label": "Geography",
+        "children": [
+          "Kangto, about 7,060 m",
+          "Sela and Bum La passes",
+          "Siang, Dibang, Lohit",
+          "Neighbours: 3 countries"
+        ]
+      },
+      {
+        "label": "Power",
+        "children": [
+          "Ranganadi 405 MW",
+          "Kameng 600 MW",
+          "Dibang 2,880 MW",
+          "Dirang geothermal well"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Namdapha",
+          "Pakke",
+          "Kamlang",
+          "Glaw Lake: Ramsar 2026",
+          "Mouling National Park"
+        ]
+      },
+      {
+        "label": "Festivals",
+        "children": [
+          "Mopin: Galo",
+          "Solung: Adi",
+          "Dree: Apatani",
+          "Nyokum: Nyishi",
+          "Losar: Monpa"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Tawang Monastery",
+          "Golden Pagoda, Namsai",
+          "Parashuram Kund",
+          "Apatani landscape"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "Yak centre, Dirang",
+          "NERIST, Nirjuli",
+          "Donyi Polo Airport"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "The national research centre on the yak is at Dirang in my hills.",
+    "Dree, Solung, Mopin and Nyokum are festivals of my tribes.",
+    "Glaw Lake became my first Ramsar site in August 2026.",
+    "My tribes in the centre follow Donyi-Polo, the worship of the sun and the moon.",
+    "I was called NEFA until 1972 and became the 24th state in 1987.",
+    "Namdapha, Pakke and Kamlang are my three tiger reserves.",
+    "The country's largest Buddhist monastery, Tawang, is mine, beyond the Sela Pass.",
+    "I am the largest state of the Northeast, I see the first sunrise, and my capital is Itanagar."
+  ]
+}

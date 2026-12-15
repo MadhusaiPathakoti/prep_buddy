@@ -1,0 +1,1184 @@
+{
+  "id": "telangana",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Telangana at a Glance",
+      "icon": "📍",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Telangana** was separated from **Andhra Pradesh** on **2 June 2014** under the **Andhra Pradesh Reorganisation Act, 2014**. It became the **29th state**, and India has had **28 states** since Jammu and Kashmir became a union territory in 2019. It is a landlocked state on the **Deccan Plateau**, with **Hyderabad** as its capital."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Basic facts",
+          "rows": [
+            [
+              "State formation day",
+              "2 June 2014"
+            ],
+            [
+              "Capital",
+              "Hyderabad, on the Musi river"
+            ],
+            [
+              "Area",
+              "1,12,077 sq km"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 3.5 crore; literacy rate about 66.5%"
+            ],
+            [
+              "Districts",
+              "33 (2026); Bhadradri Kothagudem is the largest by area and Hyderabad the smallest"
+            ],
+            [
+              "Legislature",
+              "Bicameral: Assembly 119 seats, Council 40 seats"
+            ],
+            [
+              "Parliament",
+              "17 Lok Sabha seats, 7 Rajya Sabha seats"
+            ],
+            [
+              "High Court",
+              "High Court for the State of Telangana, Hyderabad; separate since 1 January 2019"
+            ],
+            [
+              "Official languages",
+              "Telugu and Urdu (second official)"
+            ],
+            [
+              "Tribal languages",
+              "Gondi, Kolami, Koya, Lambadi"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Shiv Pratap Shukla"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Revanth Reddy"
+            ],
+            [
+              "First Chief Minister",
+              "K. Chandrashekar Rao"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Bird",
+              "Indian roller (Palapitta)"
+            ],
+            [
+              "Animal",
+              "Spotted deer (Jinka)"
+            ],
+            [
+              "Tree",
+              "Prosopis cineraria (Jammi chettu, or khejri)"
+            ],
+            [
+              "Flower",
+              "Senna auriculata (Tangedu)"
+            ],
+            [
+              "Song",
+              "Jaya Jaya He Telangana, adopted in 2024"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "State symbols in the local names",
+          "phrase": "Pay Just for Jam and Tea",
+          "letters": [
+            [
+              "Pay",
+              "Palapitta, the Indian roller (bird)"
+            ],
+            [
+              "Just",
+              "Jinka, the spotted deer (animal)"
+            ],
+            [
+              "Jam",
+              "Jammi chettu (tree)"
+            ],
+            [
+              "Tea",
+              "Tangedu (flower)"
+            ]
+          ],
+          "note": "Tangedu is also used in Bathukamma flower stacks, and the jammi tree is worshipped at Dasara."
+        },
+        {
+          "type": "table",
+          "title": "Neighbours",
+          "headers": [
+            "Direction",
+            "State"
+          ],
+          "rows": [
+            [
+              "North",
+              "Maharashtra"
+            ],
+            [
+              "North-east",
+              "Chhattisgarh"
+            ],
+            [
+              "West",
+              "Karnataka"
+            ],
+            [
+              "South and east",
+              "Andhra Pradesh"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "29th or 28th?",
+          "text": "At birth in 2014 Telangana was the **29th** state. India now has **28 states**, because **Jammu and Kashmir** stopped being a state on **31 October 2019**."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History and Statehood",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Power in the region passed from the **Satavahanas** to the **Kakatiyas of Warangal**, then to the **Qutb Shahis of Golconda** and finally to the **Asaf Jahi Nizams of Hyderabad**."
+        },
+        {
+          "type": "timeline",
+          "title": "Key events",
+          "items": [
+            [
+              "12th-14th century",
+              "**Kakatiya** rule from **Orugallu (Warangal)**. Queen **Rudrama Devi** was a famous ruler; the dynasty fell in 1323"
+            ],
+            [
+              "1518",
+              "**Qutb Shahi** kingdom founded at Golconda"
+            ],
+            [
+              "1591",
+              "**Muhammad Quli Qutb Shah** founds **Hyderabad** and builds the **Charminar**"
+            ],
+            [
+              "1687",
+              "Aurangzeb captures Golconda"
+            ],
+            [
+              "1724",
+              "**Nizam-ul-Mulk Asaf Jah I** starts the Asaf Jahi line"
+            ],
+            [
+              "1940",
+              "**Komaram Bheem**, the Gond leader known for \"Jal, Jangal, Zameen\", is killed"
+            ],
+            [
+              "1946-51",
+              "Telangana armed peasant struggle"
+            ],
+            [
+              "September 1948",
+              "**Operation Polo** brings Hyderabad State into India"
+            ],
+            [
+              "18 April 1951",
+              "**Vinoba Bhave** starts the **Bhoodan** movement at **Pochampally**"
+            ],
+            [
+              "1 Nov 1956",
+              "Merged with Andhra State to form Andhra Pradesh"
+            ],
+            [
+              "1969",
+              "First large agitation for a separate Telangana"
+            ],
+            [
+              "2 June 2014",
+              "Telangana becomes a state"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "The last Nizam",
+          "text": "**Mir Osman Ali Khan** was the seventh and last ruling Nizam. The **High Court building** by the Musi, the Osmania University and the Nizam Sagar dam date from his rule."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Rivers, Lakes, Waterfalls and Hills",
+      "icon": "🏞️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Two great rivers drain the state: the **Godavari** in the north and the **Krishna** in the south. The **Manjira** joins the Godavari, and the **Musi**, on which Hyderabad stands, joins the Krishna."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Rivers",
+          "rows": [
+            [
+              "Godavari",
+              "Tributaries here: Manjira, Pranahita, Maner (Manair), Kadam, Kinnerasani"
+            ],
+            [
+              "Krishna",
+              "Tributaries here: Bhima, Musi, Dindi, Munneru, Tungabhadra"
+            ],
+            [
+              "Musi",
+              "Rises in the Ananthagiri Hills, Vikarabad"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Lake and place",
+          "headers": [
+            "Lake",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Hussain Sagar",
+              "Hyderabad",
+              "Monolithic Buddha statue; links Hyderabad and Secunderabad"
+            ],
+            [
+              "Laknavaram",
+              "Mulugu district",
+              "Kakatiya-era lake with hanging bridges"
+            ],
+            [
+              "Ramappa",
+              "Mulugu district",
+              "Kakatiya-era lake beside the temple"
+            ],
+            [
+              "Pakhal",
+              "Warangal district",
+              "Built by the Kakatiya king Ganapati Deva"
+            ],
+            [
+              "Pocharam",
+              "Medak-Kamareddy border",
+              "Reservoir next to a wildlife sanctuary"
+            ],
+            [
+              "Shamirpet",
+              "Near Hyderabad",
+              "Nizam-period lake"
+            ],
+            [
+              "Ameenpur",
+              "Near Hyderabad, Sangareddy district",
+              "Biodiversity heritage site"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Waterfall and place",
+          "headers": [
+            "Waterfall",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Kuntala",
+              "Adilabad district, Kadam river",
+              "Highest in the state"
+            ],
+            [
+              "Pochera",
+              "Adilabad district",
+              "Wide and short fall near Kuntala"
+            ],
+            [
+              "Kanakai",
+              "Adilabad district",
+              "Also called Kanakadurga falls"
+            ],
+            [
+              "Bogatha",
+              "Mulugu district",
+              "Called the \"Niagara of Telangana\""
+            ],
+            [
+              "Mallela Theertham",
+              "Nagarkurnool district",
+              "In the Nallamala forest"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Hills",
+          "rows": [
+            [
+              "Doli Gutta, 965 m",
+              "Highest point of the state, on the Chhattisgarh border"
+            ],
+            [
+              "Satmala (Nirmal, Sirpur hills)",
+              "Northern ranges"
+            ],
+            [
+              "Nallamala (Amrabad)",
+              "South; tiger country"
+            ],
+            [
+              "Ananthagiri Hills",
+              "Vikarabad; source of the Musi"
+            ],
+            [
+              "Rachakonda",
+              "Hills and fort near Hyderabad"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Soils",
+          "text": "**Red soils**, locally called **chalka** and **dubba**, are the most widespread. **Black cotton soil (regadi)** suits cotton in the north and west. Laterite and alluvium cover small areas."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Not in this state",
+          "text": "**Ethipothala, Talakona** and **Katiki** falls and **Kapila Theertham** are in **Andhra Pradesh**. **Sahasrakund** falls are in **Maharashtra**."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Thermal Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dam and river",
+          "headers": [
+            "Project",
+            "River",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Sriram Sagar (Pochampad)",
+              "Godavari",
+              "Nizamabad-Nirmal border"
+            ],
+            [
+              "Sadarmat Barrage",
+              "Godavari",
+              "Nirmal district"
+            ],
+            [
+              "Medigadda Barrage",
+              "Godavari",
+              "Part of the Kaleshwaram lift irrigation project"
+            ],
+            [
+              "Singur",
+              "Manjira",
+              "Sangareddy district; drinking water for Hyderabad"
+            ],
+            [
+              "Nizam Sagar",
+              "Manjira",
+              "Kamareddy district; built in the Nizam's time"
+            ],
+            [
+              "Lower Manair",
+              "Maner (Manair)",
+              "Karimnagar"
+            ],
+            [
+              "Osman Sagar (Gandipet)",
+              "Musi",
+              "Near Hyderabad"
+            ],
+            [
+              "Himayat Sagar",
+              "Esi",
+              "Near Hyderabad"
+            ],
+            [
+              "Jurala (Priyadarshini)",
+              "Krishna",
+              "Jogulamba Gadwal district"
+            ],
+            [
+              "Nagarjuna Sagar",
+              "Krishna",
+              "Nalgonda district; shared with Andhra Pradesh"
+            ],
+            [
+              "Srisailam",
+              "Krishna",
+              "Left bank power house is in Telangana"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Singur and Nizam Sagar",
+          "text": "Both stand on the **Manjira**, which is a **tributary of the Godavari**. They are in the Godavari basin, but not on the main river. **Sriram Sagar** is on the **Godavari** itself."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Thermal power plants",
+          "rows": [
+            [
+              "NTPC Ramagundam and Telangana STPP",
+              "Ramagundam, Peddapalli district"
+            ],
+            [
+              "Kakatiya",
+              "Chelpur, Jayashankar Bhupalpally district"
+            ],
+            [
+              "Yadadri",
+              "Dameracherla, Nalgonda district"
+            ],
+            [
+              "Kothagudem",
+              "Paloncha, Bhadradri Kothagudem district"
+            ],
+            [
+              "Bhadradri",
+              "Manuguru, Bhadradri Kothagudem district"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Kaleshwaram",
+          "text": "The **Kaleshwaram** project lifts **Godavari** water stage by stage from **Medigadda**, below the meeting point with the **Pranahita**. It is one of the largest lift irrigation schemes in the world."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "National Parks, Sanctuaries and Tiger Reserves",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "National parks",
+          "rows": [
+            [
+              "Kasu Brahmananda Reddy (KBR)",
+              "In the middle of Hyderabad; peacocks"
+            ],
+            [
+              "Mahavir Harina Vanasthali",
+              "Hyderabad outskirts; blackbuck"
+            ],
+            [
+              "Mrugavani",
+              "Near Chilkur; spotted deer"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Tiger reserves",
+          "headers": [
+            "Reserve",
+            "Area",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Amrabad",
+              "Nagarkurnool-Nalgonda; Nallamala hills",
+              "Was part of Nagarjunsagar-Srisailam before 2014; one of India's largest reserves"
+            ],
+            [
+              "Kawal",
+              "Adilabad, Nirmal, Mancherial, Asifabad area",
+              "Linked by a forest corridor to Tadoba in Maharashtra"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Wildlife sanctuaries",
+          "rows": [
+            [
+              "Manjeera",
+              "Sangareddy; mugger crocodiles"
+            ],
+            [
+              "Siwaram (Lanja Madugu)",
+              "Godavari bank; crocodiles"
+            ],
+            [
+              "Kinnerasani",
+              "Bhadradri Kothagudem"
+            ],
+            [
+              "Eturnagaram",
+              "Mulugu"
+            ],
+            [
+              "Pakhal",
+              "Warangal and Mahabubabad area"
+            ],
+            [
+              "Pocharam",
+              "Medak and Kamareddy"
+            ],
+            [
+              "Pranahita",
+              "Mancherial; blackbuck"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "No Ramsar site yet",
+          "text": "Telangana has **no Ramsar site** (as of December 2026). Wetlands such as **Manjeera, Pakhal, Pocharam, Kinnerasani** and **Ramappa Lake** have been suggested for the tag."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Festivals, Dances, Crafts and GI Tags",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Bathukamma**, the floral festival of women, and **Bonalu** are the two state festivals. The **Medaram Jatara** of the Koya people is one of the largest tribal gatherings in the world."
+        },
+        {
+          "type": "table",
+          "title": "Festival and what it is",
+          "headers": [
+            "Festival",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Bathukamma",
+              "Nine days around Navaratri; women stack seasonal flowers and dance round them"
+            ],
+            [
+              "Bonalu",
+              "Offerings of cooked rice to Goddess Mahakali in the month of Ashada; Hyderabad and Secunderabad"
+            ],
+            [
+              "Medaram (Sammakka-Saralamma) Jatara",
+              "Every two years in Mulugu district; honours a tribal mother and daughter who fought the Kakatiyas"
+            ],
+            [
+              "Nagoba Jatara",
+              "Gond fair at Keslapur, Adilabad"
+            ],
+            [
+              "Deccan Festival",
+              "Culture of Hyderabad: music, food and pearls"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Dance and folk art",
+          "rows": [
+            [
+              "Perini Sivatandavam",
+              "Warrior dance of the Kakatiya age, revived by Nataraja Ramakrishna"
+            ],
+            [
+              "Gussadi (Dandari)",
+              "Raj Gond dance with peacock-feather headgear at Diwali"
+            ],
+            [
+              "Lambadi",
+              "Dance of the Banjara women in mirror-work dress"
+            ],
+            [
+              "Mathuri",
+              "Dance of the Mathura community of Adilabad"
+            ],
+            [
+              "Dhamal",
+              "Dance of the Siddi community of Hyderabad"
+            ],
+            [
+              "Oggu Katha",
+              "Ballad of Mallanna, sung by the Oggu performers"
+            ],
+            [
+              "Burra Katha",
+              "Story-telling by a team of three"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "GI products",
+          "headers": [
+            "Product",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Pochampally Ikat",
+              "Bhoodan Pochampally",
+              "Tie-and-dye weave; GI in 2005"
+            ],
+            [
+              "Cheriyal scroll painting",
+              "Cheriyal, Siddipet",
+              "Nakashi artists; long picture stories"
+            ],
+            [
+              "Karimnagar silver filigree",
+              "Karimnagar",
+              "Fine silver wire work (tarkashi)"
+            ],
+            [
+              "Pembarthi metal craft",
+              "Pembarthi, Jangaon",
+              "Sheet brass work"
+            ],
+            [
+              "Nirmal toys, furniture and paintings",
+              "Nirmal",
+              "Light ponki wood"
+            ],
+            [
+              "Gadwal saree",
+              "Gadwal",
+              "Cotton body with silk border"
+            ],
+            [
+              "Siddipet Gollabhama saree",
+              "Siddipet",
+              "Milkmaid motif"
+            ],
+            [
+              "Narayanpet saree",
+              "Narayanpet",
+              "Checked body; shared with Maharashtra"
+            ],
+            [
+              "Adilabad Dokra",
+              "Adilabad",
+              "Lost-wax metal casting; GI in 2018"
+            ],
+            [
+              "Warangal durries",
+              "Warangal",
+              "GI in 2018"
+            ],
+            [
+              "Telia Rumal",
+              "Puttapaka",
+              "Oil-treated yarn; GI in 2020"
+            ],
+            [
+              "Tandur red gram",
+              "Vikarabad",
+              "GI in 2022"
+            ],
+            [
+              "Hyderabad haleem and lac bangles",
+              "Hyderabad",
+              "Lac bangles got the tag in 2024"
+            ],
+            [
+              "Warangal Chapata chilli",
+              "Warangal",
+              "GI in 2025"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Tribes and dress",
+          "items": [
+            "Main tribes: **Lambadi (Banjara), Koya, Gond, Kolam, Chenchu, Thoti**.",
+            "Vulnerable groups (PVTGs): **Chenchu, Kolam, Thoti** and **Konda Reddi**.",
+            "Men: pancha (dhoti), kurta and the **Hyderabadi sherwani**. Women: saree and **langa voni** (half saree)."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two crafts that are not from here",
+          "text": "**Kondapalli toys** belong to **Andhra Pradesh**. **Bidriware** is named after **Bidar in Karnataka**, though it is made in Hyderabad as well."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "UNESCO Site, Forts and Temples",
+      "icon": "🏰",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Rudreshwara (Ramappa) Temple** at **Palampet, Mulugu district**, became a **UNESCO World Heritage Site in 2021**, the first of the state. **Recharla Rudra**, a general of the Kakatiya king **Ganapati Deva**, built it around **1213**. It is known for its **floating bricks**, its sandbox foundation and its bracket figures, and it carries the name of its sculptor, **Ramappa**."
+        },
+        {
+          "type": "table",
+          "title": "Historic places",
+          "headers": [
+            "Monument",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Charminar",
+              "Hyderabad",
+              "1591; Muhammad Quli Qutb Shah"
+            ],
+            [
+              "Golconda Fort",
+              "Hyderabad",
+              "Known for its echo system and diamond trade"
+            ],
+            [
+              "Chowmahalla Palace",
+              "Hyderabad",
+              "Seat of the Asaf Jahi Nizams"
+            ],
+            [
+              "Falaknuma Palace",
+              "Hyderabad",
+              "Built by Viqar-ul-Umra; now a Taj hotel"
+            ],
+            [
+              "Purani Haveli",
+              "Hyderabad",
+              "Nizam's museum"
+            ],
+            [
+              "Warangal Fort",
+              "Warangal",
+              "Kakatiya Kala Thoranam (stone gateways)"
+            ],
+            [
+              "Thousand Pillar Temple",
+              "Hanamkonda",
+              "Built by the Kakatiya king Rudra Deva, 1163"
+            ],
+            [
+              "Bhuvanagiri (Bhongir) Fort",
+              "Yadadri Bhuvanagiri",
+              "On a single giant rock"
+            ],
+            [
+              "Khammam Fort",
+              "Khammam",
+              "Hill fort in the town"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Temples",
+          "rows": [
+            [
+              "Yadadri",
+              "Yadadri Bhuvanagiri; Lakshmi Narasimha"
+            ],
+            [
+              "Bhadrachalam",
+              "Rama temple on the Godavari, built by Kancherla Gopanna (Bhakta Ramadasu)"
+            ],
+            [
+              "Alampur Jogulamba",
+              "Jogulamba Gadwal; a Shakti Peetha near the Tungabhadra"
+            ],
+            [
+              "Basar Gnana Saraswathi",
+              "Nirmal; on the Godavari"
+            ],
+            [
+              "Vemulawada Raja Rajeshwara",
+              "Rajanna Sircilla"
+            ],
+            [
+              "Kaleshwaram",
+              "Jayashankar Bhupalpally; two lingas on one base"
+            ],
+            [
+              "Kondagattu Anjaneya",
+              "Jagtial"
+            ],
+            [
+              "Chilkur Balaji",
+              "Ranga Reddy; called \"Visa Balaji\""
+            ],
+            [
+              "Keesaragutta",
+              "Medchal-Malkajgiri; Shiva"
+            ],
+            [
+              "Birla Mandir",
+              "Hyderabad; white marble"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "UNESCO Tentative List",
+          "rows": [
+            [
+              "2010",
+              "Qutb Shahi monuments of Hyderabad"
+            ],
+            [
+              "2025",
+              "Mudumal megalithic menhirs, Narayanpet district"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Kakatiya trio",
+          "text": "Three Kakatiya sites were proposed together as \"the Glorious Kakatiya\": **Warangal Fort, Thousand Pillar Temple** and **Ramappa Temple**. Only **Ramappa** was inscribed, in **2021**."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Coal, Crops and Companies",
+      "icon": "🏭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Telangana is the main **coal** state of South India. **Singareni Collieries**, based at **Kothagudem**, is owned by the **state (51%) and the Centre (49%)**. Hyderabad is a hub for **software, medicines and vaccines**, and is called the **City of Pearls**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Minerals",
+          "rows": [
+            [
+              "Coal",
+              "Godavari valley: Kothagudem, Ramagundam, Bhupalpally"
+            ],
+            [
+              "Limestone",
+              "Nalgonda and Tandur areas"
+            ],
+            [
+              "Uranium",
+              "Nalgonda area"
+            ],
+            [
+              "Iron ore",
+              "Bayyaram, Mahabubabad"
+            ],
+            [
+              "Granite",
+              "Karimnagar, Khammam"
+            ],
+            [
+              "Others",
+              "Barytes, dolomite, mica, quartz, feldspar, manganese"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Crops",
+          "rows": [
+            [
+              "Rice",
+              "Main food crop; the state is among the top producers"
+            ],
+            [
+              "Cotton",
+              "Main cash crop"
+            ],
+            [
+              "Turmeric",
+              "Nizamabad; headquarters of the National Turmeric Board (2025)"
+            ],
+            [
+              "Chilli",
+              "Warangal and Khammam"
+            ],
+            [
+              "Red gram",
+              "Tandur"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Companies in Hyderabad",
+          "headers": [
+            "Company",
+            "Makes"
+          ],
+          "rows": [
+            [
+              "Bharat Dynamics Ltd (BDL)",
+              "Missiles"
+            ],
+            [
+              "Mishra Dhatu Nigam (MIDHANI)",
+              "Special metals and alloys"
+            ],
+            [
+              "Electronics Corporation of India (ECIL)",
+              "Electronics, including voting machines"
+            ],
+            [
+              "Nuclear Fuel Complex",
+              "Fuel for nuclear reactors"
+            ],
+            [
+              "NMDC",
+              "Head office of the iron ore company"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "For bank exams",
+          "text": "Hyderabad is the headquarters of **IRDAI**, the insurance regulator, and of **IDRBT**, the banking technology institute set up by the **RBI** in **1996**."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutes, Airport and Stadiums",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Defence and science",
+          "rows": [
+            [
+              "Dr. APJ Abdul Kalam Missile Complex",
+              "DRDO hub in Hyderabad: DRDL, RCI and ASL"
+            ],
+            [
+              "DRDL",
+              "Develops missiles"
+            ],
+            [
+              "Research Centre Imarat (RCI)",
+              "Guidance, navigation and control systems"
+            ],
+            [
+              "CSIR-NGRI",
+              "Geophysics"
+            ],
+            [
+              "CSIR-CCMB",
+              "Cell and molecular biology"
+            ],
+            [
+              "CDFD",
+              "DNA fingerprinting; under the Department of Biotechnology"
+            ],
+            [
+              "NRSC (ISRO)",
+              "Remote sensing"
+            ],
+            [
+              "INCOIS",
+              "Ocean information and tsunami warnings"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Health, farming and training",
+          "rows": [
+            [
+              "ICMR-National Institute of Nutrition",
+              "Hyderabad"
+            ],
+            [
+              "ICAR-CRIDA",
+              "Dryland agriculture; Hyderabad"
+            ],
+            [
+              "ICRISAT",
+              "Patancheru; crops of the semi-arid tropics"
+            ],
+            [
+              "Sardar Vallabhbhai Patel National Police Academy",
+              "Hyderabad; trains IPS officers"
+            ],
+            [
+              "NIRDPR",
+              "Rural development; Hyderabad"
+            ],
+            [
+              "IIT Hyderabad",
+              "Kandi, Sangareddy district"
+            ],
+            [
+              "NIT Warangal",
+              "The first Regional Engineering College (1959)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airport and stadiums",
+          "rows": [
+            [
+              "Rajiv Gandhi International Airport",
+              "Shamshabad, Hyderabad"
+            ],
+            [
+              "Rajiv Gandhi International Cricket Stadium",
+              "Uppal"
+            ],
+            [
+              "G.M.C. Balayogi Athletic Stadium",
+              "Gachibowli"
+            ],
+            [
+              "Lal Bahadur Shastri Stadium",
+              "Central Hyderabad"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Survey of India",
+          "text": "The **Survey of India** has its headquarters at **Dehradun**. Hyderabad has its **training institute**, long known as the Indian Institute of Surveying and Mapping."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Formed on 2 June 2014 under the Andhra Pradesh Reorganisation Act, 2014.",
+    "33 districts, 119 Assembly seats, 40 Council seats, 17 Lok Sabha seats, 7 Rajya Sabha seats.",
+    "Symbols: Indian roller, spotted deer, jammi tree, tangedu flower.",
+    "Separate High Court since 1 January 2019.",
+    "Sriram Sagar is on the Godavari; Singur and Nizam Sagar are on the Manjira.",
+    "Kuntala (Kadam river, Adilabad) is the highest waterfall; Bogatha is in Mulugu.",
+    "Tiger reserves: Amrabad and Kawal. No Ramsar site (December 2026).",
+    "National parks: KBR, Mahavir Harina Vanasthali, Mrugavani, all in and around Hyderabad.",
+    "Ramappa Temple, Palampet: UNESCO World Heritage Site since 2021.",
+    "State festivals: Bathukamma and Bonalu; Medaram Jatara is held every two years.",
+    "Perini is the Kakatiya warrior dance; Gussadi is the Gond dance of Adilabad.",
+    "Pochampally = ikat and Bhoodan (1951); Cheriyal = scrolls; Pembarthi = brass; Karimnagar = silver filigree.",
+    "Charminar was built in 1591 by Muhammad Quli Qutb Shah.",
+    "Singareni Collieries: Kothagudem; 51% state, 49% Centre.",
+    "IRDAI, IDRBT, NMDC, BDL and the National Police Academy are in Hyderabad.",
+    "Operation Polo, September 1948, brought Hyderabad State into India."
+  ],
+  "mindmap": {
+    "center": "Telangana",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Formed 2 June 2014",
+          "Capital Hyderabad",
+          "33 districts",
+          "119 MLAs, 40 MLCs",
+          "17 Lok Sabha, 7 Rajya Sabha"
+        ]
+      },
+      {
+        "label": "Rivers and dams",
+        "children": [
+          "Godavari: Sriram Sagar",
+          "Manjira: Singur, Nizam Sagar",
+          "Krishna: Jurala, N. Sagar",
+          "Kaleshwaram lift project"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Amrabad Tiger Reserve",
+          "Kawal Tiger Reserve",
+          "KBR, Mrugavani parks",
+          "Manjeera: crocodiles"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Bathukamma, Bonalu",
+          "Medaram Jatara",
+          "Perini, Gussadi",
+          "Pochampally, Cheriyal GI"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Ramappa Temple: UNESCO 2021",
+          "Charminar, Golconda",
+          "Thousand Pillar Temple",
+          "Bhadrachalam, Yadadri"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Singareni coal",
+          "Nizamabad turmeric",
+          "BDL, MIDHANI, ECIL",
+          "IRDAI, IDRBT"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "Missile Complex (DRDO)",
+          "CCMB, NGRI, CDFD",
+          "National Police Academy",
+          "ICRISAT, NIN, CRIDA"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Gond men here dance the Gussadi in huge peacock-feather headgear at Diwali.",
+    "Megalithic standing stones at Mudumal, on the UNESCO Tentative List, are in this state.",
+    "A Koya tribal fair at Medaram draws lakhs of people here every two years.",
+    "Vinoba Bhave began the Bhoodan movement in one of its weaving villages in 1951.",
+    "Its 13th-century Ramappa Temple, with floating bricks, is a World Heritage Site.",
+    "Women stack flowers for its state festival, Bathukamma.",
+    "It became a state on 2 June 2014.",
+    "The Charminar stands in its capital, Hyderabad."
+  ]
+}

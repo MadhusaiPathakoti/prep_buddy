@@ -1,0 +1,583 @@
+{
+  "id": "puducherry",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "At a Glance",
+      "icon": "📌",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "UT profile",
+          "rows": [
+            [
+              "De facto transfer from France",
+              "1 November 1954 (Liberation Day)"
+            ],
+            [
+              "De jure transfer",
+              "16 August 1962"
+            ],
+            [
+              "Union Territory",
+              "Formally from 1 July 1963, under the Government of Union Territories Act, 1963"
+            ],
+            [
+              "Name",
+              "Changed from Pondicherry to Puducherry in 2006"
+            ],
+            [
+              "Capital and largest city",
+              "Puducherry"
+            ],
+            [
+              "Lieutenant Governor (Dec 2026)",
+              "K. Kailashnathan"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "N. Rangaswamy"
+            ],
+            [
+              "Area",
+              "479 sq km"
+            ],
+            [
+              "Population and literacy (Census 2011)",
+              "12,47,953; literacy about 86%"
+            ],
+            [
+              "Districts",
+              "4: Puducherry, Karaikal, Mahe, Yanam"
+            ],
+            [
+              "Legislature",
+              "Unicameral: 33 seats, of which 30 are elected and 3 are nominated by the Centre"
+            ],
+            [
+              "Parliament",
+              "1 Lok Sabha and 1 Rajya Sabha seat"
+            ],
+            [
+              "High Court",
+              "Madras High Court"
+            ],
+            [
+              "Languages",
+              "Tamil, Telugu, Malayalam, English and French"
+            ],
+            [
+              "Nicknames",
+              "French Riviera of the East; India's Little France"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Four districts beside three states",
+          "headers": [
+            "District",
+            "Surrounded by",
+            "Coast",
+            "Main language"
+          ],
+          "rows": [
+            [
+              "Puducherry",
+              "Tamil Nadu",
+              "Bay of Bengal (Coromandel)",
+              "Tamil"
+            ],
+            [
+              "Karaikal",
+              "Tamil Nadu",
+              "Bay of Bengal (Coromandel)",
+              "Tamil"
+            ],
+            [
+              "Yanam",
+              "Andhra Pradesh",
+              "Near the Bay of Bengal, on the Godavari delta",
+              "Telugu"
+            ],
+            [
+              "Mahe",
+              "Keralam",
+              "Arabian Sea (Malabar)",
+              "Malayalam"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Symbols",
+          "rows": [
+            [
+              "Animal",
+              "Indian palm squirrel"
+            ],
+            [
+              "Bird",
+              "Koel"
+            ],
+            [
+              "Tree",
+              "Bael"
+            ],
+            [
+              "Flower",
+              "Cannonball tree flower"
+            ],
+            [
+              "Song",
+              "Tamil Thai Valthu"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Four pieces of Puducherry",
+          "phrase": "Please Keep My Yacht",
+          "letters": [
+            [
+              "Please",
+              "Puducherry (beside Tamil Nadu)"
+            ],
+            [
+              "Keep",
+              "Karaikal (beside Tamil Nadu)"
+            ],
+            [
+              "My",
+              "Mahe (beside Keralam, west coast)"
+            ],
+            [
+              "Yacht",
+              "Yanam (beside Andhra Pradesh)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "The odd one out is Mahe",
+          "text": "Three districts are on the **east** side near the Bay of Bengal. Only **Mahe** is on the **west coast (Arabian Sea)**. **Yanam** is beside **Andhra Pradesh**, not Odisha or Telangana."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "French Rule and Merger",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Timeline",
+          "items": [
+            [
+              "1st century BCE-CE",
+              "Arikamedu trades with Rome; it was dug by Mortimer Wheeler in 1945"
+            ],
+            [
+              "1674",
+              "Francois Martin founds the French settlement of Pondicherry"
+            ],
+            [
+              "1742-1754",
+              "Dupleix is Governor; French and English fight the Carnatic Wars"
+            ],
+            [
+              "1761",
+              "The English capture the town after the Battle of Wandiwash (1760)"
+            ],
+            [
+              "1816",
+              "The town returns to France and stays French for the next 138 years"
+            ],
+            [
+              "1910",
+              "Sri Aurobindo arrives; the Ashram is founded in 1926"
+            ],
+            [
+              "18 October 1954",
+              "Kizhoor referendum: elected members vote for merger with India"
+            ],
+            [
+              "1 November 1954",
+              "De facto transfer to India"
+            ],
+            [
+              "28 May 1956",
+              "Treaty of Cession is signed"
+            ],
+            [
+              "16 August 1962",
+              "De jure transfer after the French Parliament ratifies the treaty"
+            ],
+            [
+              "1 July 1963",
+              "Union Territory with its own legislature"
+            ],
+            [
+              "2006",
+              "Pondicherry becomes Puducherry"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "The law behind it",
+          "items": [
+            "The **14th Amendment (1962)** added Puducherry to the Constitution as a Union Territory.",
+            "**Article 239A** (inserted by the same amendment) lets Parliament create a legislature for the UT.",
+            "UTs with an Assembly are **Delhi, Puducherry and Jammu and Kashmir**."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "De facto vs de jure",
+          "text": "**1 November 1954** = actual control (**de facto**). **16 August 1962** = legal transfer (**de jure**). **1 July 1963** = Union Territory with a legislature."
+        }
+      ]
+    },
+    {
+      "id": "geography-nature",
+      "title": "Rivers, Lakes, Soil and Minerals",
+      "icon": "🏞️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Rivers and lakes",
+          "rows": [
+            [
+              "Puducherry region",
+              "Gingee (Sankaraparani), Pennaiyar (South Pennar), Malattar"
+            ],
+            [
+              "Karaikal",
+              "Distributaries of the Cauvery delta"
+            ],
+            [
+              "Yanam",
+              "Godavari (Gautami branch)"
+            ],
+            [
+              "Mahe",
+              "Mahe river and Moolakadavu"
+            ],
+            [
+              "Ousteri (Oussudu) Lake",
+              "Largest lake; bird sanctuary shared with Tamil Nadu"
+            ],
+            [
+              "Bahour Lake",
+              "Second largest; a Chola-period irrigation tank"
+            ],
+            [
+              "Others",
+              "Kanagan, Velrampet, Periyakalapet lakes"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Soil, crops and minerals",
+          "rows": [
+            [
+              "Soils",
+              "Alluvial, black, red ferruginous, calcareous and sandy"
+            ],
+            [
+              "Food crops",
+              "Rice (main), bajra, ragi, pulses"
+            ],
+            [
+              "Cash crops",
+              "Sugarcane, cotton, coconut, groundnut and gingelly"
+            ],
+            [
+              "Minerals",
+              "Lignite, limestone, clays, garnet sands"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "One lake, three names",
+          "text": "**Ousteri, Oussudu and Osudu** are the same lake. It is the key **bird sanctuary** of the Union Territory."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Festivals and GI Crafts",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Folk dances",
+          "headers": [
+            "Dance",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Garadi",
+              "Linked to the Ramayana: Vanaras dance to celebrate Rama's victory; special to Puducherry"
+            ],
+            [
+              "Karagattam",
+              "Pot balanced on the head"
+            ],
+            [
+              "Mayilattam",
+              "Peacock dress"
+            ],
+            [
+              "Oyilattam",
+              "Graceful group dance with scarves"
+            ],
+            [
+              "Kummi",
+              "Women clap in a circle"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals",
+          "rows": [
+            [
+              "Masi Magam",
+              "Temple deities are carried to the sea (February-March)"
+            ],
+            [
+              "Bastille Day",
+              "14 July, marked by the French community"
+            ],
+            [
+              "Mangani Festival",
+              "Mango festival of Karaikal, for the saint Karaikal Ammaiyar"
+            ],
+            [
+              "Kandoori Festival",
+              "Dargah festival of Karaikal"
+            ],
+            [
+              "Fire Walking Festival",
+              "Draupadi Amman temples"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI tags, crafts and dress",
+          "rows": [
+            [
+              "Villianur terracotta works",
+              "GI tag"
+            ],
+            [
+              "Tirukanur papier mache craft",
+              "GI tag"
+            ],
+            [
+              "Other crafts",
+              "Bronze castings, Kamatchi vilakku (lamp), handmade paper, carpets, cane furniture"
+            ],
+            [
+              "Dress",
+              "Men: veshti and angavastram. Women: saree, pavada-dhavani"
+            ],
+            [
+              "Tribe",
+              "Irular"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Reverse question",
+          "text": "If you see **Garadi dance**, **Villianur terracotta** or **Tirukanur papier mache**, the answer is **Puducherry**."
+        }
+      ]
+    },
+    {
+      "id": "heritage-institutions",
+      "title": "Heritage, Auroville and Institutions",
+      "icon": "🥖",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The old town follows a French grid plan, the **bastide**. A canal divides the **White Town (French quarter)** from the Tamil quarter, and many houses show a **Franco-Tamil** style."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Temples, churches and sights",
+          "rows": [
+            [
+              "Manakula Vinayagar Temple",
+              "Ganesha temple in White Town"
+            ],
+            [
+              "Thirukameeswarar Temple",
+              "Villianur"
+            ],
+            [
+              "Thirunallar Temple (Dharbaranyeswarar)",
+              "Karaikal; Shiva temple famous for its Saturn (Sani) shrine"
+            ],
+            [
+              "Basilica of the Sacred Heart of Jesus",
+              "Gothic church"
+            ],
+            [
+              "Aayi Mandapam",
+              "White monument in Bharathi Park"
+            ],
+            [
+              "Arikamedu",
+              "Ancient port with Roman amphorae and beads, at Ariyankuppam"
+            ],
+            [
+              "Eden Beach",
+              "Blue Flag beach"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Institutions",
+          "rows": [
+            [
+              "Sri Aurobindo Ashram",
+              "Founded in 1926 by Sri Aurobindo and the Mother (Mirra Alfassa)"
+            ],
+            [
+              "Auroville",
+              "Founded on 28 February 1968 by the Mother; Matrimandir at its centre"
+            ],
+            [
+              "JIPMER",
+              "Medical institute of national importance"
+            ],
+            [
+              "Pondicherry University; NIT Puducherry",
+              "University at Kalapet; NIT at Karaikal"
+            ],
+            [
+              "French Institute, Ecole francaise d'Extreme-Orient, Alliance Francaise",
+              "French research and culture bodies"
+            ],
+            [
+              "Karaikal Port",
+              "Private deep-water port"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Auroville is mostly in Tamil Nadu",
+          "text": "**Auroville** is close to Puducherry town and is always linked with it, but most of its land is in **Viluppuram district of Tamil Nadu**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Four districts: Puducherry, Karaikal (Tamil Nadu side), Yanam (Andhra Pradesh side), Mahe (Keralam side).",
+    "Only Mahe lies on the west coast.",
+    "French rule ended de facto on 1 November 1954 and de jure on 16 August 1962.",
+    "Union Territory with legislature from 1 July 1963; renamed Puducherry in 2006.",
+    "Added by the 14th Amendment; its legislature rests on Article 239A.",
+    "Assembly has 33 seats: 30 elected and 3 nominated.",
+    "One Lok Sabha and one Rajya Sabha seat; under the Madras High Court.",
+    "Symbols: palm squirrel, koel, bael tree, cannonball flower.",
+    "Arikamedu was a port that traded with Rome.",
+    "Ousteri (Oussudu) is the largest lake and a bird sanctuary.",
+    "GI crafts: Villianur terracotta and Tirukanur papier mache.",
+    "Garadi is the folk dance linked to the Ramayana.",
+    "Auroville was founded in 1968 by the Mother, Mirra Alfassa; its centre is the Matrimandir."
+  ],
+  "mindmap": {
+    "center": "Puducherry",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "4 districts",
+          "UT from 1 July 1963",
+          "Renamed in 2006",
+          "Madras High Court"
+        ]
+      },
+      {
+        "label": "Districts",
+        "children": [
+          "Puducherry: Tamil Nadu",
+          "Karaikal: Tamil Nadu",
+          "Mahe: Keralam",
+          "Yanam: Andhra Pradesh"
+        ]
+      },
+      {
+        "label": "French past",
+        "children": [
+          "Founded 1674",
+          "Dupleix",
+          "De facto 1954",
+          "De jure 1962"
+        ]
+      },
+      {
+        "label": "Government",
+        "children": [
+          "30 elected, 3 nominated",
+          "1 Lok Sabha seat",
+          "1 Rajya Sabha seat",
+          "Article 239A"
+        ]
+      },
+      {
+        "label": "Nature",
+        "children": [
+          "Ousteri Lake",
+          "Gingee river",
+          "Bahour Lake",
+          "Eden Beach: Blue Flag"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Garadi dance",
+          "Masi Magam",
+          "Villianur terracotta",
+          "Tirukanur papier mache"
+        ]
+      },
+      {
+        "label": "Landmarks",
+        "children": [
+          "Arikamedu port",
+          "Aurobindo Ashram",
+          "Auroville nearby",
+          "JIPMER"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Villianur terracotta and Tirukanur papier mache are GI crafts of this UT.",
+    "Garadi, a folk dance about the Vanaras of the Ramayana, belongs to this UT.",
+    "Arikamedu, an ancient port that traded with Rome, is in this UT.",
+    "It has an elected Assembly but comes under the Madras High Court.",
+    "The towns of Karaikal and Yanam are parts of this Union Territory.",
+    "One of its four pieces, Mahe, lies on the opposite coast of India.",
+    "It was the headquarters of the French in India until 1954.",
+    "Sri Aurobindo Ashram is here, and the UT got its present name in 2006."
+  ]
+}

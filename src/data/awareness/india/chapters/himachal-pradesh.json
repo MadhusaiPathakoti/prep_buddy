@@ -1,0 +1,1230 @@
+{
+  "id": "himachal-pradesh",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Himachal Pradesh at a Glance",
+      "icon": "📌",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Himachal Pradesh** is a hill state of the western Himalayas. It became a **Union Territory on 1 November 1956** and a **full state, the 18th of India, on 25 January 1971**. It is called **Dev Bhoomi** (land of gods) and **Veer Bhoomi** (land of the brave), and is also known as the **Apple State**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Quick facts",
+          "rows": [
+            [
+              "Statehood Day",
+              "25 January (1971)"
+            ],
+            [
+              "Capital",
+              "Shimla; Dharamshala is the winter (second) capital"
+            ],
+            [
+              "High court",
+              "At Shimla, set up in 1971"
+            ],
+            [
+              "Area",
+              "55,673 sq km"
+            ],
+            [
+              "Districts",
+              "12"
+            ],
+            [
+              "Governor",
+              "Kavinder Gupta (Dec 2026)"
+            ],
+            [
+              "Chief Minister",
+              "Sukhvinder Singh Sukhu (Dec 2026)"
+            ],
+            [
+              "Legislature",
+              "Unicameral; 68 assembly seats"
+            ],
+            [
+              "Parliament",
+              "Lok Sabha 4; Rajya Sabha 3"
+            ],
+            [
+              "Neighbours",
+              "Jammu & Kashmir, Ladakh, Punjab, Haryana, Uttarakhand, a short touch with Uttar Pradesh, and Tibet (China)"
+            ],
+            [
+              "Official languages",
+              "Hindi; Sanskrit is the second official language"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 68.6 lakh"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "82.8%"
+            ],
+            [
+              "Urban share (Census 2011)",
+              "About 10%, the lowest among states"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Snow leopard"
+            ],
+            [
+              "Bird",
+              "Western tragopan (Jujurana)"
+            ],
+            [
+              "Tree",
+              "Deodar"
+            ],
+            [
+              "Flower",
+              "Pink rhododendron"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "1956 or 1971?",
+          "text": "**1 November 1956** is when Himachal Pradesh became a **Union Territory**. Its **Statehood Day is 25 January**, from **1971**. Haryana and Punjab, in contrast, celebrate 1 November 1966."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "How the State Was Formed",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Steps to statehood",
+          "items": [
+            [
+              "1864",
+              "Shimla becomes the summer capital of British India"
+            ],
+            [
+              "1905",
+              "Great Kangra earthquake"
+            ],
+            [
+              "15 April 1948",
+              "About 30 princely hill states join to form Himachal Pradesh (celebrated as Himachal Day)"
+            ],
+            [
+              "1954",
+              "Bilaspur is merged"
+            ],
+            [
+              "1 November 1956",
+              "Becomes a Union Territory"
+            ],
+            [
+              "1 November 1966",
+              "Hill areas of Punjab such as Kangra, Kullu, Lahaul-Spiti and Shimla are added"
+            ],
+            [
+              "25 January 1971",
+              "Becomes the 18th state; its own high court begins"
+            ],
+            [
+              "1972",
+              "Shimla Agreement between Indira Gandhi and Z. A. Bhutto"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "People and places",
+          "rows": [
+            [
+              "First Chief Minister",
+              "Y. S. Parmar, called the maker of Himachal"
+            ],
+            [
+              "First voter of independent India",
+              "Shyam Saran Negi of Kalpa, Kinnaur"
+            ],
+            [
+              "Viceregal Lodge, Shimla",
+              "Rashtrapati Niwas; now home of the Indian Institute of Advanced Study"
+            ],
+            [
+              "McLeod Ganj",
+              "Near Dharamshala; seat of the Dalai Lama and the Tibetan administration in exile"
+            ],
+            [
+              "Samuel Stokes",
+              "American who started Delicious apple growing at Kotgarh"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "High court before 1971",
+          "text": "Before statehood, the **Delhi High Court** had a **Himachal bench at Shimla** (from 1967). The state got its own high court on **25 January 1971**."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Ranges, Passes, Lakes and Falls",
+      "icon": "🏔️",
+      "blocks": [
+        {
+          "type": "figure",
+          "kind": "layers",
+          "title": "Four zones, north to south",
+          "items": [
+            [
+              "Trans-Himalaya",
+              "Zanskar range; cold desert of Spiti and Kinnaur"
+            ],
+            [
+              "Greater Himalaya",
+              "Snow peaks; Bara Shigri glacier"
+            ],
+            [
+              "Lesser Himalaya",
+              "Dhauladhar and Pir Panjal; Shimla, Kullu"
+            ],
+            [
+              "Shivalik",
+              "Low hills; Una, Hamirpur, Sirmaur, Solan"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Peaks",
+          "headers": [
+            "Peak",
+            "Place",
+            "Height"
+          ],
+          "rows": [
+            [
+              "Reo Purgyil (Leo Pargial)",
+              "Kinnaur",
+              "About 6,816 m; highest in the state"
+            ],
+            [
+              "Deo Tibba",
+              "Kullu",
+              "About 6,001 m"
+            ],
+            [
+              "Hanuman Tibba",
+              "Kullu region",
+              "About 5,900 m"
+            ],
+            [
+              "Manimahesh Kailash",
+              "Chamba",
+              "About 5,650 m"
+            ],
+            [
+              "Churdhar",
+              "Sirmaur-Shimla",
+              "3,647 m; highest of the outer hills"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Passes",
+          "headers": [
+            "Pass",
+            "Connects"
+          ],
+          "rows": [
+            [
+              "Rohtang",
+              "Kullu and Lahaul"
+            ],
+            [
+              "Kunzum",
+              "Lahaul and Spiti"
+            ],
+            [
+              "Baralacha La",
+              "Lahaul and Ladakh"
+            ],
+            [
+              "Shipki La",
+              "Kinnaur and Tibet; the Sutlej enters India here"
+            ],
+            [
+              "Jalori",
+              "Inner and outer Kullu"
+            ],
+            [
+              "Saach",
+              "Chamba and Pangi valley"
+            ],
+            [
+              "Indrahar",
+              "Kangra and Chamba, over the Dhauladhar"
+            ],
+            [
+              "Bhaba (Pin Bhaba)",
+              "Kinnaur and Spiti"
+            ],
+            [
+              "Lamkhaga",
+              "Kinnaur and Uttarakhand"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Atal Tunnel",
+          "rows": [
+            [
+              "Where",
+              "Under the Rohtang Pass, on the Manali-Leh road; Pir Panjal Range"
+            ],
+            [
+              "Length",
+              "9.02 km"
+            ],
+            [
+              "Opened",
+              "3 October 2020"
+            ],
+            [
+              "Record",
+              "World's longest single-tube highway tunnel above 10,000 feet"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Natural lakes",
+          "headers": [
+            "Lake",
+            "District"
+          ],
+          "rows": [
+            [
+              "Chandratal, Suraj Tal",
+              "Lahaul and Spiti"
+            ],
+            [
+              "Renuka",
+              "Sirmaur; largest natural lake of the state"
+            ],
+            [
+              "Prashar, Rewalsar",
+              "Mandi"
+            ],
+            [
+              "Khajjiar, Manimahesh, Lama Dal",
+              "Chamba"
+            ],
+            [
+              "Nako",
+              "Kinnaur"
+            ],
+            [
+              "Bhrigu",
+              "Kullu"
+            ],
+            [
+              "Kareri, Dal (McLeod Ganj)",
+              "Kangra"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Waterfalls",
+          "headers": [
+            "Waterfall",
+            "District"
+          ],
+          "rows": [
+            [
+              "Jogini, Rahala",
+              "Kullu (near Manali)"
+            ],
+            [
+              "Bhagsunag",
+              "Kangra (McLeod Ganj)"
+            ],
+            [
+              "Satdhara",
+              "Chamba (Dalhousie)"
+            ],
+            [
+              "Chadwick",
+              "Shimla"
+            ],
+            [
+              "Sissu",
+              "Lahaul"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Mini Switzerland",
+          "text": "**Khajjiar** in Chamba, a meadow ringed by deodars, is called the **Mini Switzerland of India**."
+        }
+      ]
+    },
+    {
+      "id": "rivers-dams",
+      "title": "Rivers, Dams and Hydropower",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "mnemonic",
+          "title": "Five rivers of Himachal",
+          "phrase": "Some Bears Run Chasing Yaks",
+          "letters": [
+            [
+              "S",
+              "Sutlej"
+            ],
+            [
+              "B",
+              "Beas"
+            ],
+            [
+              "R",
+              "Ravi"
+            ],
+            [
+              "C",
+              "Chenab"
+            ],
+            [
+              "Y",
+              "Yamuna"
+            ]
+          ],
+          "note": "The first four are Indus-system rivers; the Yamuna belongs to the Ganga system."
+        },
+        {
+          "type": "table",
+          "title": "Rivers",
+          "headers": [
+            "River",
+            "Origin",
+            "Course in the state"
+          ],
+          "rows": [
+            [
+              "Sutlej",
+              "Rakas Tal, near Mansarovar, Tibet",
+              "Enters at Shipki La; Kinnaur, Shimla, Kullu, Mandi, Bilaspur"
+            ],
+            [
+              "Beas",
+              "Beas Kund, near Rohtang Pass",
+              "Kullu, Mandi, Hamirpur, Kangra"
+            ],
+            [
+              "Chenab",
+              "Meeting of Chandra and Bhaga at Tandi",
+              "Lahaul and Pangi (Chamba)"
+            ],
+            [
+              "Ravi",
+              "Bara Bangal, Kangra",
+              "Chamba"
+            ],
+            [
+              "Yamuna",
+              "Yamunotri, Uttarakhand",
+              "Border of Sirmaur; Giri and Tons are tributaries"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Dam and river",
+          "headers": [
+            "Dam",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Bhakra",
+              "Sutlej",
+              "Bilaspur; 226 m high; reservoir Gobind Sagar"
+            ],
+            [
+              "Nathpa Jhakri",
+              "Sutlej",
+              "1,500 MW; run by SJVN"
+            ],
+            [
+              "Kol Dam",
+              "Sutlej",
+              "800 MW; run by NTPC"
+            ],
+            [
+              "Pong",
+              "Beas",
+              "Kangra; reservoir Maharana Pratap Sagar"
+            ],
+            [
+              "Pandoh",
+              "Beas",
+              "Mandi; sends Beas water to the Sutlej"
+            ],
+            [
+              "Chamera I, II, III",
+              "Ravi",
+              "Chamba; run by NHPC"
+            ],
+            [
+              "Larji",
+              "Beas",
+              "Kullu"
+            ],
+            [
+              "Renuka (planned)",
+              "Giri",
+              "Sirmaur; water for Delhi"
+            ],
+            [
+              "Kishau (planned)",
+              "Tons",
+              "On the Uttarakhand border"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other hydel stations",
+          "rows": [
+            [
+              "Shanan (1932)",
+              "Jogindernagar, Mandi; on the Uhl; one of the oldest in India"
+            ],
+            [
+              "Bassi",
+              "Mandi; uses the tail water of Shanan"
+            ],
+            [
+              "Sanjay Vidyut Pariyojana",
+              "Kinnaur; on the Bhaba stream; underground"
+            ],
+            [
+              "Karcham Wangtoo",
+              "Kinnaur; Sutlej"
+            ],
+            [
+              "Girinagar; Binwa; Andhra",
+              "Sirmaur; Kangra (Baijnath); Shimla"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Bhakra and Nangal",
+          "text": "**Bhakra Dam** is in **Himachal Pradesh (Bilaspur)**. **Nangal Dam**, a few kilometres downstream, is in **Punjab**. Both are on the **Sutlej**."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Hydropower state",
+          "text": "Power in Himachal is almost fully **hydro**. There is **no large coal plant and no nuclear plant**. NTPC is present through the **Kol Dam** hydro project."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Parks and Wetlands",
+      "icon": "🐆",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "National parks",
+          "headers": [
+            "Park",
+            "District",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Great Himalayan",
+              "Kullu",
+              "UNESCO site (2014); western tragopan, musk deer"
+            ],
+            [
+              "Pin Valley",
+              "Lahaul and Spiti",
+              "Cold desert; snow leopard, ibex"
+            ],
+            [
+              "Inderkilla",
+              "Kullu",
+              "High forest and meadows"
+            ],
+            [
+              "Khirganga",
+              "Kullu",
+              "Parvati valley"
+            ],
+            [
+              "Simbalbara (Col. Sher Jung)",
+              "Sirmaur",
+              "Sal forest of the Shivaliks"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Five national parks",
+          "phrase": "Keep In Perfect Snow Gear",
+          "letters": [
+            [
+              "K",
+              "Khirganga"
+            ],
+            [
+              "I",
+              "Inderkilla"
+            ],
+            [
+              "P",
+              "Pin Valley"
+            ],
+            [
+              "S",
+              "Simbalbara"
+            ],
+            [
+              "G",
+              "Great Himalayan"
+            ]
+          ],
+          "note": "Three of the five are in Kullu: Khirganga, Inderkilla and Great Himalayan."
+        },
+        {
+          "type": "table",
+          "title": "Ramsar sites (2026)",
+          "headers": [
+            "Wetland",
+            "District",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Chandratal",
+              "Lahaul and Spiti",
+              "Moon-shaped high lake near Kunzum Pass"
+            ],
+            [
+              "Pong Dam Lake",
+              "Kangra",
+              "Man-made; bar-headed geese"
+            ],
+            [
+              "Renuka",
+              "Sirmaur",
+              "One of the smallest Ramsar sites of India"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "More",
+          "rows": [
+            [
+              "Cold Desert Biosphere Reserve",
+              "In the UNESCO world network since September 2025"
+            ],
+            [
+              "Sanctuaries",
+              "Kibber (Spiti), Churdhar (Sirmaur), Kugti (Chamba), Lippa Asrang (Kinnaur), Pong Dam Lake (Kangra)"
+            ],
+            [
+              "Geo-heritage site",
+              "Siwalik Fossil Park, Saketi (Sirmaur)"
+            ],
+            [
+              "Tiger reserve",
+              "None"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Remember Ramsar as CPR",
+          "text": "**C**handratal, **P**ong, **R**enuka: the three wetlands of Himachal in one word."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Fairs, Dances, Crafts and Tribes",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Fairs and festivals",
+          "headers": [
+            "Fair",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Kullu Dussehra",
+              "Kullu",
+              "Begins on Vijayadashami, when others end; Lord Raghunath"
+            ],
+            [
+              "Minjar Fair",
+              "Chamba",
+              "Prayer for a good maize crop"
+            ],
+            [
+              "Lavi Fair",
+              "Rampur, Shimla",
+              "Old trade fair with Tibet; wool and dry fruit"
+            ],
+            [
+              "Shivratri Fair",
+              "Mandi",
+              "Hill deities gather"
+            ],
+            [
+              "Renuka Fair",
+              "Sirmaur",
+              "Meeting of Parshuram with his mother"
+            ],
+            [
+              "Nalwari Fair",
+              "Bilaspur",
+              "Cattle fair"
+            ],
+            [
+              "Losar",
+              "Lahaul-Spiti, Kinnaur",
+              "Tibetan new year"
+            ],
+            [
+              "Fagli",
+              "Lahaul, Kinnaur, Kullu",
+              "End of winter"
+            ],
+            [
+              "Ladarcha Fair",
+              "Kaza, Spiti",
+              "Trade fair"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Dances",
+          "headers": [
+            "Dance",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Nati",
+              "Best-known group dance; Kullu, Shimla, Sirmaur"
+            ],
+            [
+              "Chham",
+              "Masked dance of Buddhist monks; Spiti"
+            ],
+            [
+              "Kayang, Bakayang",
+              "Kinnaur"
+            ],
+            [
+              "Dangi",
+              "Chamba"
+            ],
+            [
+              "Thoda",
+              "Archery and dance together; Shimla, Sirmaur"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Pahari painting",
+          "rows": [
+            [
+              "Kangra school",
+              "GI tag; soft colours and Radha-Krishna themes; flourished under Raja Sansar Chand"
+            ],
+            [
+              "Other centres in the state",
+              "Guler, Chamba, Mandi, Kullu, Bilaspur"
+            ],
+            [
+              "Basohli",
+              "Oldest bold style; the town is in Jammu and Kashmir"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "GI tags: 17 products (July 2026)",
+          "headers": [
+            "Group",
+            "Products"
+          ],
+          "rows": [
+            [
+              "Textiles",
+              "Kullu Shawl, Kinnauri Shawl, Chamba Rumal, Lahauli Knitted Socks and Gloves, Sirmauri Loiya, Kinnauri Topi"
+            ],
+            [
+              "Craft and art",
+              "Kangra Painting, Chamba Chappal, Chamba Metal Art, Kinnauri Jewellery"
+            ],
+            [
+              "Farm and food",
+              "Kangra Tea, Himachali Kala Zeera, Himachali Chulli Oil, Seabuckthorn of Spiti, Salooni Safed Makka, Sepuvadi of Mandi, Kinnauri Apple"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Tribes",
+          "headers": [
+            "Tribe",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Gaddi",
+              "Chamba and Kangra; shepherds"
+            ],
+            [
+              "Gujjar",
+              "Chamba, Kangra; buffalo herders"
+            ],
+            [
+              "Kinnaura",
+              "Kinnaur"
+            ],
+            [
+              "Lahaula",
+              "Lahaul valley"
+            ],
+            [
+              "Swangla",
+              "Pattan valley, Lahaul"
+            ],
+            [
+              "Pangwala",
+              "Pangi valley, Chamba"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Dress and instruments",
+          "rows": [
+            [
+              "Headwear",
+              "Kullu cap, Bushahri cap, Dhatu scarf of women"
+            ],
+            [
+              "Wool garments",
+              "Pattu (Kullu women), Chola (Gaddi men)"
+            ],
+            [
+              "Instruments",
+              "Karnal and Ransingha (long horns), Nagara, Dhol, Shehnai"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Chamba Rumal is not a painting",
+          "text": "**Chamba Rumal** is **embroidery** that looks the same on both sides. The **painting** with a GI tag is **Kangra Painting**."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "UNESCO, Temples and Forts",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "UNESCO",
+          "rows": [
+            [
+              "World Heritage, cultural",
+              "Kalka-Shimla Railway (2008), part of the Mountain Railways of India"
+            ],
+            [
+              "World Heritage, natural",
+              "Great Himalayan National Park (2014)"
+            ],
+            [
+              "Tentative list",
+              "Cold Desert Cultural Landscape (Spiti region)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Temples",
+          "headers": [
+            "Temple",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Jwalamukhi",
+              "Kangra",
+              "Natural flame"
+            ],
+            [
+              "Bajreshwari, Chamunda",
+              "Kangra",
+              "Shakti shrines"
+            ],
+            [
+              "Naina Devi",
+              "Bilaspur",
+              "Hill above Gobind Sagar"
+            ],
+            [
+              "Chintpurni",
+              "Una",
+              "Shakti shrine"
+            ],
+            [
+              "Baijnath",
+              "Kangra",
+              "Shiva"
+            ],
+            [
+              "Hidimba Devi",
+              "Manali",
+              "Wooden pagoda style"
+            ],
+            [
+              "Masrur",
+              "Kangra",
+              "Rock-cut group of temples"
+            ],
+            [
+              "Laxmi Narayan group",
+              "Chamba",
+              "Stone shikhara temples"
+            ],
+            [
+              "Chaurasi temples",
+              "Bharmour, Chamba",
+              "84 shrines; old capital of Chamba"
+            ],
+            [
+              "Panchvaktra, Trilokinath",
+              "Mandi",
+              "Mandi is called Chhoti Kashi"
+            ],
+            [
+              "Bhimakali",
+              "Sarahan, Shimla",
+              "Wood and stone tower style"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Monasteries and forts",
+          "headers": [
+            "Place",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Tabo",
+              "Spiti; founded in 996 CE; Ajanta of the Himalayas"
+            ],
+            [
+              "Key (Ki)",
+              "Spiti; largest monastery of the valley"
+            ],
+            [
+              "Dhankar",
+              "Spiti; fort-like monastery"
+            ],
+            [
+              "Kangra Fort",
+              "Largest fort in the Himalayas; Katoch rulers"
+            ],
+            [
+              "Nurpur Fort",
+              "Kangra region"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Two very different UNESCO sites",
+          "text": "**Kalka-Shimla Railway** runs from **Haryana** to Himachal, so it is shared. **Great Himalayan National Park** is fully in **Kullu**."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Crops, Minerals and Institutions",
+      "icon": "🍎",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Farming and minerals",
+          "items": [
+            "**Apple** is the main cash crop: Shimla, Kullu, Kinnaur",
+            "**Solan** is the Mushroom City of India",
+            "**Kangra** valley grows tea; **Lahaul** grows seed potato",
+            "**Rock salt** is mined at Drang and Gumma in Mandi",
+            "**Limestone** feeds cement plants at Darlaghat, Barmana and Rajban",
+            "Other minerals: gypsum, barytes, slate, silica sand, dolomite"
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Soils",
+          "rows": [
+            [
+              "Low-hill soil",
+              "Shivalik belt; shallow"
+            ],
+            [
+              "Mid-hill soil",
+              "Loam; good for potato and maize"
+            ],
+            [
+              "High-hill soil",
+              "Rich in humus"
+            ],
+            [
+              "Mountain soil",
+              "Upper slopes; apple and temperate fruit"
+            ],
+            [
+              "Dry-hill soil",
+              "Trans-Himalayan zone: Lahaul-Spiti, Kinnaur"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Institutions",
+          "headers": [
+            "Institution",
+            "Place"
+          ],
+          "rows": [
+            [
+              "CSIR-IHBT (Himalayan bioresources)",
+              "Palampur, Kangra"
+            ],
+            [
+              "ICAR-Central Potato Research Institute",
+              "Shimla"
+            ],
+            [
+              "ICAR-Directorate of Mushroom Research",
+              "Solan"
+            ],
+            [
+              "Central Research Institute (vaccines)",
+              "Kasauli, Solan"
+            ],
+            [
+              "Himalayan Forest Research Institute",
+              "Shimla"
+            ],
+            [
+              "Indian Institute of Advanced Study",
+              "Shimla"
+            ],
+            [
+              "IIT Mandi",
+              "Kamand, Mandi"
+            ],
+            [
+              "NIT",
+              "Hamirpur"
+            ],
+            [
+              "AIIMS",
+              "Bilaspur"
+            ],
+            [
+              "IIM",
+              "Sirmaur"
+            ],
+            [
+              "Snow and avalanche centre (DGRE, earlier SASE)",
+              "Manali"
+            ],
+            [
+              "Pharma industry hub",
+              "Baddi, Solan"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airports and stadiums",
+          "rows": [
+            [
+              "Airports",
+              "Gaggal (Kangra), Jubbarhatti (Shimla), Bhuntar (Kullu)"
+            ],
+            [
+              "HPCA Stadium",
+              "Dharamshala; cricket with a Dhauladhar view"
+            ],
+            [
+              "Chail cricket ground",
+              "Solan; known as the highest cricket ground in the world"
+            ],
+            [
+              "Shilaroo",
+              "High-altitude training centre, Shimla district"
+            ],
+            [
+              "Luhnu ground",
+              "Bilaspur"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Rock salt",
+          "text": "**Mandi** district is known for India's **rock salt** mines at **Drang and Gumma**. Most other salt in India comes from sea water or salt lakes."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "UT on 1 November 1956; full state on 25 January 1971 (18th state).",
+    "Capital Shimla; winter capital Dharamshala; high court at Shimla.",
+    "Seats: Assembly 68, Lok Sabha 4, Rajya Sabha 3; 12 districts.",
+    "Symbols: snow leopard, western tragopan, deodar, pink rhododendron.",
+    "Least urbanised state in Census 2011 (about 10% urban).",
+    "Highest peak: Reo Purgyil (about 6,816 m) in Kinnaur.",
+    "Rivers: Sutlej, Beas, Ravi, Chenab and Yamuna.",
+    "Bhakra (Sutlej): Gobind Sagar. Pong (Beas): Maharana Pratap Sagar.",
+    "Chamera is on the Ravi; Nathpa Jhakri and Kol Dam are on the Sutlej.",
+    "Rohtang joins Kullu and Lahaul; Kunzum joins Lahaul and Spiti.",
+    "Atal Tunnel: 9.02 km, under Rohtang, opened on 3 October 2020.",
+    "Ramsar sites: Chandratal, Pong, Renuka.",
+    "UNESCO: Kalka-Shimla Railway (2008), Great Himalayan National Park (2014).",
+    "Minjar fair: Chamba; Lavi fair: Rampur; Kullu Dussehra starts on Vijayadashami.",
+    "Tabo monastery (996 CE) is called the Ajanta of the Himalayas.",
+    "CPRI: Shimla; IHBT: Palampur; CRI: Kasauli; mushroom research: Solan."
+  ],
+  "mindmap": {
+    "center": "Himachal Pradesh",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "State on 25 Jan 1971",
+          "Shimla and Dharamshala",
+          "68 / 4 / 3 seats",
+          "12 districts"
+        ]
+      },
+      {
+        "label": "Land",
+        "children": [
+          "Reo Purgyil: highest",
+          "Rohtang, Kunzum passes",
+          "Atal Tunnel 9.02 km",
+          "Pir Panjal, Dhauladhar"
+        ]
+      },
+      {
+        "label": "Rivers and dams",
+        "children": [
+          "Bhakra: Sutlej",
+          "Pong, Pandoh: Beas",
+          "Chamera: Ravi",
+          "Nathpa Jhakri: 1,500 MW"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Great Himalayan NP",
+          "Pin Valley: snow leopard",
+          "Chandratal, Pong, Renuka",
+          "Bird: western tragopan"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Nati dance",
+          "Kullu Dussehra",
+          "Minjar, Lavi fairs",
+          "Gaddi, Kinnaura tribes"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Kalka-Shimla Railway",
+          "Tabo, Key monasteries",
+          "Jwalamukhi temple",
+          "Kangra Fort"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Apple State",
+          "Solan: mushrooms",
+          "Rock salt: Mandi",
+          "IHBT: Palampur"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Rock salt is mined at Drang and Gumma in this state.",
+    "Its state bird is the western tragopan, called the king of birds.",
+    "Chandratal, Pong and Renuka are its Ramsar sites.",
+    "Tabo, called the Ajanta of the Himalayas, is a monastery here.",
+    "It was the least urbanised state in Census 2011.",
+    "The Bhakra Dam and its lake, Gobind Sagar, lie here.",
+    "The Atal Tunnel under the Rohtang Pass is in this state.",
+    "A toy train from Kalka climbs to its capital, Shimla."
+  ]
+}

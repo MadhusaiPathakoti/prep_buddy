@@ -1,0 +1,366 @@
+[
+  {
+    "id": "arunachal-pradesh-01",
+    "q": "By what name was Arunachal Pradesh known before 1972?",
+    "options": [
+      "Lushai Hills District",
+      "North-East Frontier Agency",
+      "United Khasi-Jaintia Hills",
+      "Naga Hills Tuensang Area"
+    ],
+    "answer": 1,
+    "explain": "The name NEFA was used from 1954. In 1972 the area became a Union Territory called Arunachal Pradesh.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "arunachal-pradesh-02",
+    "q": "Arunachal Pradesh became the 24th state of India on 20 February 1987. Which other state was formed on the same day?",
+    "options": [
+      "Mizoram",
+      "Meghalaya",
+      "Goa",
+      "Sikkim"
+    ],
+    "answer": 0,
+    "explain": "Mizoram is counted as the 23rd and Arunachal Pradesh as the 24th state. Goa became the 25th in May 1987.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "arunachal-pradesh-03",
+    "q": "Which state had the lowest population density in India as per Census 2011?",
+    "options": [
+      "Sikkim",
+      "Mizoram",
+      "Arunachal Pradesh",
+      "Himachal Pradesh"
+    ],
+    "answer": 2,
+    "explain": "Arunachal Pradesh had just 17 persons per sq km. Mizoram came next among states with 52.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "arunachal-pradesh-04",
+    "q": "Which is the state animal of Arunachal Pradesh?",
+    "options": [
+      "Red panda",
+      "Yak",
+      "Serow",
+      "Mithun"
+    ],
+    "answer": 3,
+    "explain": "The mithun (gayal) is also the state animal of Nagaland. The red panda belongs to Sikkim and the serow to Mizoram.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "arunachal-pradesh-05",
+    "q": "The McMahon Line, which separates Arunachal Pradesh from Tibet, came out of which agreement?",
+    "options": [
+      "Shimla Convention of 1914",
+      "Treaty of Sagauli of 1816",
+      "Panchsheel Agreement of 1954",
+      "Treaty of Yandabo of 1826"
+    ],
+    "answer": 0,
+    "explain": "The line was drawn at Shimla between British India and Tibet. China does not accept it.",
+    "section": "history"
+  },
+  {
+    "id": "arunachal-pradesh-06",
+    "q": "Which article of the Constitution has special provisions for Arunachal Pradesh?",
+    "options": [
+      "Article 371F",
+      "Article 371H",
+      "Article 371A",
+      "Article 371C"
+    ],
+    "answer": 1,
+    "explain": "Under Article 371H the Governor has a special responsibility for law and order. 371A is for Nagaland, 371C for Manipur and 371F for Sikkim.",
+    "section": "history"
+  },
+  {
+    "id": "arunachal-pradesh-07",
+    "q": "The Jaswant Garh War Memorial in Arunachal Pradesh honours a soldier of which war?",
+    "options": [
+      "India-Pakistan War of 1965",
+      "India-Pakistan War of 1971",
+      "India-China War of 1962",
+      "Kargil War of 1999"
+    ],
+    "answer": 2,
+    "explain": "Rifleman Jaswant Singh Rawat held a post at Nuranang near Sela Pass in 1962. He was awarded the Maha Vir Chakra.",
+    "section": "history"
+  },
+  {
+    "id": "arunachal-pradesh-08",
+    "q": "Which is the highest peak of Arunachal Pradesh?",
+    "options": [
+      "Saramati",
+      "Gorichen",
+      "Phawngpui",
+      "Kangto"
+    ],
+    "answer": 3,
+    "explain": "Kangto is about 7,060 m high and lies on the border with Tibet. Saramati is in Nagaland and Phawngpui in Mizoram.",
+    "section": "geography"
+  },
+  {
+    "id": "arunachal-pradesh-09",
+    "q": "Sela Pass in Arunachal Pradesh gives road access to which town?",
+    "options": [
+      "Ziro",
+      "Tawang",
+      "Tezu",
+      "Pasighat"
+    ],
+    "answer": 1,
+    "explain": "Sela lies between Dirang and Tawang. The Sela Tunnel, opened in March 2024, keeps the road usable in all weather.",
+    "section": "geography"
+  },
+  {
+    "id": "arunachal-pradesh-10",
+    "q": "Which is the correct order of the rivers of Arunachal Pradesh from west to east?",
+    "options": [
+      "Kameng, Subansiri, Siang, Dibang, Lohit",
+      "Subansiri, Kameng, Siang, Lohit, Dibang",
+      "Siang, Kameng, Subansiri, Lohit, Dibang",
+      "Lohit, Dibang, Siang, Subansiri, Kameng"
+    ],
+    "answer": 0,
+    "explain": "Remember \"Kind Sue Sings During Lunch\". The Siang, Dibang and Lohit meet to form the Brahmaputra.",
+    "section": "geography"
+  },
+  {
+    "id": "arunachal-pradesh-11",
+    "q": "The Yarlung Tsangpo of Tibet is known by which name when it enters Arunachal Pradesh?",
+    "options": [
+      "Lohit",
+      "Subansiri",
+      "Siang",
+      "Kameng"
+    ],
+    "answer": 2,
+    "explain": "It is called the Siang or Dihang here. It becomes the Brahmaputra in Assam and the Jamuna in Bangladesh.",
+    "section": "geography"
+  },
+  {
+    "id": "arunachal-pradesh-12",
+    "q": "Pangsau Pass, on the old Stilwell Road, connects Arunachal Pradesh with which country?",
+    "options": [
+      "China",
+      "Bangladesh",
+      "Bhutan",
+      "Myanmar"
+    ],
+    "answer": 3,
+    "explain": "Pangsau is in the Patkai hills of Changlang district. Bum La in Tawang leads to Tibet in China.",
+    "section": "geography"
+  },
+  {
+    "id": "arunachal-pradesh-13",
+    "q": "The 2,880 MW Dibang Multipurpose Project is being built in which state?",
+    "options": [
+      "Sikkim",
+      "Assam",
+      "Arunachal Pradesh",
+      "Himachal Pradesh"
+    ],
+    "answer": 2,
+    "explain": "NHPC is building it on the Dibang river in Lower Dibang Valley. It will also help to control floods in Assam.",
+    "section": "dams-power"
+  },
+  {
+    "id": "arunachal-pradesh-14",
+    "q": "Ranganadi Hydroelectric Project (405 MW) is located in which state?",
+    "options": [
+      "Manipur",
+      "Arunachal Pradesh",
+      "Tripura",
+      "Meghalaya"
+    ],
+    "answer": 1,
+    "explain": "Ranganadi is a NEEPCO plant. NEEPCO also runs the Kameng (600 MW) and Pare (110 MW) plants in the state.",
+    "section": "dams-power"
+  },
+  {
+    "id": "arunachal-pradesh-15",
+    "q": "The first geothermal production well of Northeast India was drilled in 2025 at:",
+    "options": [
+      "Dirang",
+      "Ziro",
+      "Haflong",
+      "Champhai"
+    ],
+    "answer": 0,
+    "explain": "Dirang in West Kameng, Arunachal Pradesh, has hot springs. Puga in Ladakh is another well-known geothermal area.",
+    "section": "dams-power"
+  },
+  {
+    "id": "arunachal-pradesh-16",
+    "q": "Which lake became the first Ramsar site of Arunachal Pradesh in August 2026?",
+    "options": [
+      "Sela Lake",
+      "Sangetsar Lake",
+      "Pankang Teng Tso",
+      "Glaw Lake"
+    ],
+    "answer": 3,
+    "explain": "Glaw Lake lies inside the Kamlang sanctuary in Lohit district. It is sacred to the Mishmi people.",
+    "section": "wildlife"
+  },
+  {
+    "id": "arunachal-pradesh-17",
+    "q": "Namdapha National Park and Tiger Reserve is located in which state?",
+    "options": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Nagaland",
+      "Mizoram"
+    ],
+    "answer": 0,
+    "explain": "Namdapha is in Changlang district near Myanmar. The other tiger reserves of the state are Pakke and Kamlang.",
+    "section": "wildlife"
+  },
+  {
+    "id": "arunachal-pradesh-18",
+    "q": "Which of these is NOT a tiger reserve of Arunachal Pradesh?",
+    "options": [
+      "Pakke",
+      "Kamlang",
+      "Nameri",
+      "Namdapha"
+    ],
+    "answer": 2,
+    "explain": "Nameri is in Assam and touches Pakke across the border. Arunachal Pradesh has three tiger reserves.",
+    "section": "wildlife"
+  },
+  {
+    "id": "arunachal-pradesh-19",
+    "q": "The Mopin festival of Arunachal Pradesh is celebrated by which tribe?",
+    "options": [
+      "Apatani",
+      "Nyishi",
+      "Monpa",
+      "Galo"
+    ],
+    "answer": 3,
+    "explain": "Mopin is the harvest festival of the Galos in April. The Adis celebrate Solung and the Apatanis celebrate Dree.",
+    "section": "tribes-culture"
+  },
+  {
+    "id": "arunachal-pradesh-20",
+    "q": "Dree is an agricultural festival of which tribe of Arunachal Pradesh?",
+    "options": [
+      "Idu Mishmi",
+      "Apatani",
+      "Nocte",
+      "Khamti"
+    ],
+    "answer": 1,
+    "explain": "The Apatanis of Ziro valley hold Dree in July. They are known for growing rice and fish in the same fields.",
+    "section": "tribes-culture"
+  },
+  {
+    "id": "arunachal-pradesh-21",
+    "q": "Losar, the new year festival, is mainly celebrated in Arunachal Pradesh by the:",
+    "options": [
+      "Monpa",
+      "Galo",
+      "Wancho",
+      "Nyishi"
+    ],
+    "answer": 0,
+    "explain": "The Monpas of Tawang and West Kameng are Buddhists. Losar falls in February or March.",
+    "section": "tribes-culture"
+  },
+  {
+    "id": "arunachal-pradesh-22",
+    "q": "Bardo Chham, a masked dance of Arunachal Pradesh, belongs to which tribe?",
+    "options": [
+      "Digaru Mishmi",
+      "Sherdukpen",
+      "Nocte",
+      "Adi"
+    ],
+    "answer": 1,
+    "explain": "Bardo Chham shows the fight between good and evil. The Adis are known for Ponung and the Noctes for Chalo.",
+    "section": "tribes-culture"
+  },
+  {
+    "id": "arunachal-pradesh-23",
+    "q": "'Donyi-Polo', followed by many tribes of Arunachal Pradesh, is the worship of:",
+    "options": [
+      "Wind and Rain",
+      "Earth and Sky",
+      "Fire and Water",
+      "Sun and Moon"
+    ],
+    "answer": 3,
+    "explain": "Donyi means the sun and Polo means the moon. The airport of Itanagar is also called Donyi Polo.",
+    "section": "tribes-culture"
+  },
+  {
+    "id": "arunachal-pradesh-24",
+    "q": "Which is the largest Buddhist monastery in India?",
+    "options": [
+      "Rumtek Monastery",
+      "Tabo Monastery",
+      "Tawang Monastery",
+      "Hemis Monastery"
+    ],
+    "answer": 2,
+    "explain": "Tawang Monastery in Arunachal Pradesh dates from 1680-81. Hemis is in Ladakh, Rumtek in Sikkim and Tabo in Himachal Pradesh.",
+    "section": "gi-heritage"
+  },
+  {
+    "id": "arunachal-pradesh-25",
+    "q": "Yak Churpi, Khaw Tai rice and Adi Kekir ginger are GI-tagged products of which state?",
+    "options": [
+      "Arunachal Pradesh",
+      "Meghalaya",
+      "Nagaland",
+      "Sikkim"
+    ],
+    "answer": 0,
+    "explain": "Churpi is a yak milk cheese, Khaw Tai is Khamti sticky rice and Adi Kekir is a ginger.",
+    "section": "gi-heritage"
+  },
+  {
+    "id": "arunachal-pradesh-26",
+    "q": "Parashuram Kund, where pilgrims bathe on Makar Sankranti, is on the bank of which river?",
+    "options": [
+      "Kameng",
+      "Lohit",
+      "Siang",
+      "Dibang"
+    ],
+    "answer": 1,
+    "explain": "The holy site is in Lohit district of Arunachal Pradesh. The fair is held every January.",
+    "section": "gi-heritage"
+  },
+  {
+    "id": "arunachal-pradesh-27",
+    "q": "The ICAR-National Research Centre on Yak is located at:",
+    "options": [
+      "Gangtok",
+      "Medziphema",
+      "Dirang",
+      "Leh"
+    ],
+    "answer": 2,
+    "explain": "Dirang is in West Kameng district of Arunachal Pradesh. The research centre on mithun is at Medziphema in Nagaland.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "arunachal-pradesh-28",
+    "q": "Donyi Polo Airport, opened in 2022, serves which state capital?",
+    "options": [
+      "Kohima",
+      "Gangtok",
+      "Imphal",
+      "Itanagar"
+    ],
+    "answer": 3,
+    "explain": "The greenfield airport is at Hollongi in Arunachal Pradesh. The other airports of the state are Pasighat, Tezu and Ziro.",
+    "section": "economy-institutions"
+  }
+]

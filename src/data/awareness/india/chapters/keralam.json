@@ -1,0 +1,1109 @@
+{
+  "id": "keralam",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Keralam at a Glance",
+      "icon": "📌",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Keralam (formerly Kerala)** lies at the south-western tip of India, between the **Arabian Sea** and the **Western Ghats (Sahyadri)**. The state was formed on **1 November 1956** under the **States Reorganisation Act, 1956**, by joining **Travancore-Cochin** with the **Malabar** district and **Kasaragod**. Its name was changed from Kerala to Keralam with effect from **25 August 2026** under **Article 3** of the Constitution."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Quick facts",
+          "rows": [
+            [
+              "Formation day",
+              "1 November 1956 (Kerala Piravi)"
+            ],
+            [
+              "Capital",
+              "Thiruvananthapuram"
+            ],
+            [
+              "High court",
+              "At Kochi (Ernakulam); it also covers Lakshadweep"
+            ],
+            [
+              "Area",
+              "38,863 sq km"
+            ],
+            [
+              "Districts",
+              "14"
+            ],
+            [
+              "Governor",
+              "Om Prakash Mathur (Dec 2026)"
+            ],
+            [
+              "Chief Minister",
+              "V. D. Satheesan (Dec 2026)"
+            ],
+            [
+              "Legislature",
+              "Unicameral; 140 assembly seats"
+            ],
+            [
+              "Parliament",
+              "Lok Sabha 20; Rajya Sabha 9"
+            ],
+            [
+              "Neighbours",
+              "Karnataka and Tamil Nadu; Mahi (part of Puducherry) is an enclave inside the state"
+            ],
+            [
+              "Main language",
+              "Malayalam (a classical language since 2013)"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 3.34 crore"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "94.0%, the highest among states"
+            ],
+            [
+              "Sex ratio (Census 2011)",
+              "1,084 females per 1,000 males, the highest among states"
+            ],
+            [
+              "Nickname",
+              "God's Own Country; Spice Garden of India"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Indian elephant"
+            ],
+            [
+              "Bird",
+              "Great hornbill"
+            ],
+            [
+              "Butterfly",
+              "Malabar banded peacock / Buddha Mayoori (Papilio buddha)"
+            ],
+            [
+              "Fish",
+              "Green chromide (Karimeen)"
+            ],
+            [
+              "Flower",
+              "Golden shower (Kanikonna)"
+            ],
+            [
+              "Fruit",
+              "Jackfruit"
+            ],
+            [
+              "Tree",
+              "Coconut"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Capital and high court are in different cities",
+          "text": "The capital is **Thiruvananthapuram**, but the high court sits at **Kochi (Ernakulam)**. Do not mix up **Mahi** either: it is surrounded by Keralam but belongs to the UT of **Puducherry**."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Formation, New Name and Firsts",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "From Travancore-Cochin to Keralam",
+          "items": [
+            [
+              "1498",
+              "Vasco da Gama lands near Kozhikode (Kappad), opening the sea route from Europe"
+            ],
+            [
+              "1924-25",
+              "Vaikom Satyagraha against caste curbs on roads around the Vaikom temple"
+            ],
+            [
+              "1936",
+              "Temple Entry Proclamation in Travancore"
+            ],
+            [
+              "1949",
+              "Travancore and Cochin merge into Travancore-Cochin"
+            ],
+            [
+              "1 Nov 1956",
+              "The state is formed on linguistic lines"
+            ],
+            [
+              "1957",
+              "E. M. S. Namboodiripad heads the first elected communist government in an Indian state"
+            ],
+            [
+              "2024",
+              "State Assembly passes a resolution asking for the name Keralam"
+            ],
+            [
+              "August 2026",
+              "Parliament passes the Kerala (Alteration of Name) Act, 2026; the new name takes effect on 25 August 2026"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "How a state is renamed (Article 3)",
+          "items": [
+            [
+              "State Assembly",
+              "Resolution asks for the new name"
+            ],
+            [
+              "Union Cabinet",
+              "Approves; the Bill needs the President's nod"
+            ],
+            [
+              "State views",
+              "President refers the Bill to the state legislature"
+            ],
+            [
+              "Parliament",
+              "Passes the Bill by simple majority"
+            ],
+            [
+              "Notification",
+              "Centre notifies the date of effect"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Firsts of the state",
+          "items": [
+            "First state declared **fully literate** (1991)",
+            "India's first **technology park**: Technopark, Thiruvananthapuram (1990)",
+            "India's first **water metro**: Kochi Water Metro (2023)",
+            "World's first fully **solar-powered airport**: Cochin International Airport (2015)",
+            "**Kudumbashree** (1998), the women's poverty eradication mission built on neighbourhood groups",
+            "**Kozhikode**: India's first UNESCO **City of Literature** (2023)"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Article 3",
+          "text": "A state's name, area or boundaries are changed by Parliament under **Article 3** through a **simple majority**. It is not treated as an amendment under Article 368."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Rivers, Lakes, Land and Soils",
+      "icon": "🌊",
+      "blocks": [
+        {
+          "type": "figure",
+          "kind": "layers",
+          "title": "Three natural regions, east to west",
+          "items": [
+            [
+              "Malanad (highland)",
+              "Western Ghats; tea, coffee, cardamom"
+            ],
+            [
+              "Edanad (midland)",
+              "Rolling hills; rubber, spices, tapioca"
+            ],
+            [
+              "Coastal plain",
+              "Paddy, coconut, backwaters"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**Anamudi (2,695 m)** in Idukki district is the highest peak of the state and of the Western Ghats, and the highest in India outside the Himalayas. The **Palakkad Gap** is the main break in the Western Ghats and links Keralam with Tamil Nadu. Most of the rivers flow west into the Arabian Sea; only **Kabini, Bhavani and Pambar** flow east to join the Kaveri system."
+        },
+        {
+          "type": "table",
+          "title": "Important rivers",
+          "headers": [
+            "River",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Periyar",
+              "Longest river; Idukki dam and Periyar Tiger Reserve"
+            ],
+            [
+              "Bharathapuzha (Nila)",
+              "Second longest; Kalamandalam stands near its bank"
+            ],
+            [
+              "Pamba",
+              "Sabarimala and the Aranmula boat race"
+            ],
+            [
+              "Chaliyar",
+              "Nilambur teak; meets the sea at Beypore"
+            ],
+            [
+              "Chalakudy",
+              "Athirappilly and Vazhachal waterfalls"
+            ],
+            [
+              "Kabini",
+              "East-flowing; rises in Wayanad and joins the Kaveri"
+            ],
+            [
+              "Neyyar",
+              "Southernmost river; Neyyar sanctuary"
+            ],
+            [
+              "Others",
+              "Kadalundi, Valapattanam, Achankovil, Kallada, Kuttiyadi, Muvattupuzha, Meenachil"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Important lakes",
+          "headers": [
+            "Lake",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Vembanad",
+              "Longest lake in India; Kumarakom, Pathiramanal island, Ramsar site"
+            ],
+            [
+              "Ashtamudi",
+              "Eight-armed lake in Kollam; gateway to the backwaters; Ramsar site"
+            ],
+            [
+              "Sasthamkotta",
+              "Largest freshwater lake of the state (Kollam); Ramsar site"
+            ],
+            [
+              "Pookode",
+              "Natural freshwater lake in Wayanad"
+            ],
+            [
+              "Vellayani",
+              "Freshwater lake near Thiruvananthapuram"
+            ],
+            [
+              "Punnamada",
+              "Part of the Vembanad system; Nehru Trophy Boat Race, Alappuzha"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Soils",
+          "items": [
+            "**Laterite**: the most widespread, in the midland",
+            "**Coastal and mixed alluvium**: coast and river banks",
+            "**Acid saline and Kari soils**: Kuttanad wetlands (Kari soil is black and peaty)",
+            "**Red soil**: mostly the south; **forest and hill soils**: the Ghats",
+            "**Black cotton soil**: a small patch at Chittur, Palakkad"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Kuttanad",
+          "text": "**Kuttanad**, the rice bowl of the state, is known for **farming below sea level**. The FAO lists it as a **Globally Important Agricultural Heritage System**."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Power Plants",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dam and river",
+          "headers": [
+            "Dam",
+            "River / basin",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Idukki",
+              "Periyar",
+              "Arch dam between Kuravan and Kurathi hills"
+            ],
+            [
+              "Cheruthoni and Kulamavu",
+              "Periyar basin",
+              "Built with Idukki to form one reservoir"
+            ],
+            [
+              "Mullaperiyar",
+              "Periyar",
+              "In Keralam, but operated by Tamil Nadu"
+            ],
+            [
+              "Bhoothathankettu",
+              "Periyar",
+              "Barrage near Thattekkad"
+            ],
+            [
+              "Banasura Sagar",
+              "Kabini basin",
+              "Largest earth dam in India (Wayanad)"
+            ],
+            [
+              "Malampuzha",
+              "Bharathapuzha basin",
+              "Garden and reservoir in Palakkad"
+            ],
+            [
+              "Pazhassi",
+              "Valapattanam",
+              "Irrigation project in Kannur"
+            ],
+            [
+              "Kakkayam, Peruvannamuzhi",
+              "Kuttiyadi",
+              "Kozhikode district"
+            ],
+            [
+              "Aruvikkara",
+              "Karamana",
+              "Drinking water for the capital"
+            ],
+            [
+              "Malankara",
+              "Muvattupuzha basin",
+              "Near Thodupuzha"
+            ],
+            [
+              "Vazhani",
+              "Wadakkanchery",
+              "Thrissur district"
+            ],
+            [
+              "Neyyar",
+              "Neyyar",
+              "Near the sanctuary of the same name"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Power plants",
+          "headers": [
+            "Plant",
+            "Type",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Idukki",
+              "Hydro",
+              "Biggest in the state, 780 MW, Periyar"
+            ],
+            [
+              "Sabarigiri",
+              "Hydro",
+              "Second biggest; Pamba basin"
+            ],
+            [
+              "Pallivasal",
+              "Hydro",
+              "First hydel project of the state (1940), near Munnar"
+            ],
+            [
+              "Kuttiyadi",
+              "Hydro",
+              "Kozhikode district"
+            ],
+            [
+              "Sholayar and Poringalkuthu",
+              "Hydro",
+              "Chalakudy basin"
+            ],
+            [
+              "Idamalayar, Lower Periyar, Neriamangalam",
+              "Hydro",
+              "Periyar basin"
+            ],
+            [
+              "Panniar, Sengulam, Kakkad",
+              "Hydro",
+              "Other state-run stations"
+            ],
+            [
+              "Kayamkulam",
+              "Thermal",
+              "NTPC gas/naphtha plant, Alappuzha"
+            ],
+            [
+              "Brahmapuram, Kozhikode",
+              "Thermal",
+              "Diesel plants"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Mullaperiyar dam",
+          "text": "**Mullaperiyar** stands inside Keralam on the **Periyar**, yet it is **operated by Tamil Nadu**, which diverts the water east to the Vaigai basin."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "No coal, no nuclear plant",
+          "text": "The state has **no nuclear plant** and no coal-fired station. It depends mainly on **hydropower** and on power bought from outside."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Wildlife and Wetlands",
+      "icon": "🐘",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "National parks",
+          "headers": [
+            "Park",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Eravikulam",
+              "Nilgiri tahr; Anamudi peak; neelakurinji"
+            ],
+            [
+              "Silent Valley",
+              "Lion-tailed macaque; Kunthipuzha river; saved by a people's movement"
+            ],
+            [
+              "Anamudi Shola",
+              "Shola forest near Munnar"
+            ],
+            [
+              "Mathikettan Shola",
+              "Shola forest in Idukki"
+            ],
+            [
+              "Pampadum Shola",
+              "Smallest park; Nilgiri marten"
+            ],
+            [
+              "Periyar",
+              "Elephants and tigers around the lake at Thekkady"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "National parks of Keralam",
+          "phrase": "My Pet PEAS",
+          "letters": [
+            [
+              "My",
+              "Mathikettan Shola"
+            ],
+            [
+              "Pet",
+              "Pampadum Shola"
+            ],
+            [
+              "P",
+              "Periyar"
+            ],
+            [
+              "E",
+              "Eravikulam"
+            ],
+            [
+              "A",
+              "Anamudi Shola"
+            ],
+            [
+              "S",
+              "Silent Valley"
+            ]
+          ],
+          "note": "Silent Valley is in Palakkad district. The others are in Idukki; Periyar also spreads into Pathanamthitta."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Reserves and wetlands",
+          "rows": [
+            [
+              "Tiger reserves",
+              "Periyar and Parambikulam"
+            ],
+            [
+              "Biosphere reserves",
+              "Nilgiri (shared with Tamil Nadu and Karnataka) and Agasthyamalai (shared with Tamil Nadu)"
+            ],
+            [
+              "Ramsar sites (2026)",
+              "Ashtamudi, Sasthamkotta and Vembanad-Kol, all listed in 2002"
+            ],
+            [
+              "National geo-heritage sites",
+              "Laterite near Angadipuram (Malappuram) and Varkala Cliff"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Sanctuaries",
+          "headers": [
+            "Sanctuary",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Thattekkad",
+              "First bird sanctuary of the state; linked with Salim Ali"
+            ],
+            [
+              "Parambikulam",
+              "Kannimara, a giant old teak tree"
+            ],
+            [
+              "Wayanad",
+              "Elephants; part of the Nilgiri Biosphere Reserve"
+            ],
+            [
+              "Chinnar",
+              "Rain-shadow forest; grizzled giant squirrel"
+            ],
+            [
+              "Shendurney",
+              "Named after the endemic chenkurinji tree"
+            ],
+            [
+              "Kurinjimala",
+              "Protects neelakurinji, which blooms once in 12 years"
+            ],
+            [
+              "Mangalavanam",
+              "Bird refuge in the heart of Kochi"
+            ],
+            [
+              "Kumarakom",
+              "Birds on the Vembanad shore"
+            ],
+            [
+              "Choolannur",
+              "Peafowl sanctuary, Palakkad"
+            ],
+            [
+              "Others",
+              "Neyyar, Peppara, Peechi-Vazhani, Chimmony, Idukki, Aralam"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dance, Festivals, Crafts and Tribes",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dance and performing arts",
+          "headers": [
+            "Art form",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Kathakali",
+              "Classical dance-drama with rich make-up; traditionally performed by men"
+            ],
+            [
+              "Mohiniyattam",
+              "Classical dance of the enchantress; performed by women"
+            ],
+            [
+              "Koodiyattam",
+              "Sanskrit theatre of the Chakyars; UNESCO intangible heritage"
+            ],
+            [
+              "Mudiyettu",
+              "Ritual theatre on Kali and Darika; UNESCO intangible heritage"
+            ],
+            [
+              "Theyyam",
+              "Ritual dance of Kannur and Kasaragod"
+            ],
+            [
+              "Ottanthullal",
+              "Satirical solo art created by Kunchan Nambiar"
+            ],
+            [
+              "Krishnanattam",
+              "Story of Krishna; Guruvayur temple"
+            ],
+            [
+              "Margamkali",
+              "Syrian Christians"
+            ],
+            [
+              "Oppana",
+              "Mappila Muslim weddings"
+            ],
+            [
+              "Thiruvathirakali",
+              "Women dancing in a circle around a lamp"
+            ],
+            [
+              "Kalaripayattu",
+              "Martial art"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals",
+          "rows": [
+            [
+              "Onam",
+              "Harvest festival in the month of Chingam; welcomes King Mahabali; flower carpets (pookalam) and Onasadya"
+            ],
+            [
+              "Vishu",
+              "Malayali new year in April; Vishukkani"
+            ],
+            [
+              "Thrissur Pooram",
+              "Elephants, drums and fireworks at the Vadakkunnathan temple"
+            ],
+            [
+              "Attukal Pongala",
+              "Huge gathering of women at the Attukal Bhagavathy temple, Thiruvananthapuram"
+            ],
+            [
+              "Nehru Trophy Boat Race",
+              "Snake boats (chundan vallam) on Punnamada Lake, Alappuzha"
+            ],
+            [
+              "Makaravilakku",
+              "Sabarimala, in January"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "GI tags to remember",
+          "headers": [
+            "Group",
+            "Products"
+          ],
+          "rows": [
+            [
+              "Crafts",
+              "Aranmula Kannadi, Alleppey Coir, Payyanur Pavithra Ring, Screw Pine Craft, Brass Broidered Coconut Shell Craft"
+            ],
+            [
+              "Textiles",
+              "Balaramapuram, Kasaragod and Kuthampully sarees; Chendamangalam dhoties; Cannanore Home Furnishings"
+            ],
+            [
+              "Rice",
+              "Palakkadan Matta, Navara, Pokkali, Kaipad, Wayanad Jeerakasala and Gandhakasala"
+            ],
+            [
+              "Spices and beverages",
+              "Malabar Pepper, Alleppey Green Cardamom, Wayanad Robusta Coffee, Edayur Chilli"
+            ],
+            [
+              "Fruit and other farm goods",
+              "Vazhakulam Pineapple, Chengalikodan Banana, Kuttiattoor Mango, Kodungallur Pottuvellari, Tirur Betel Leaf, Nilambur Teak"
+            ],
+            [
+              "Attappady produce",
+              "Attappady Thuvara (red gram) and Attappady Aattukombu Avara (beans)"
+            ],
+            [
+              "Jaggery",
+              "Marayoor and Central Travancore"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Attire and tribes",
+          "rows": [
+            [
+              "Traditional dress",
+              "Mundu for men; mundum neriyathum / Kasavu saree (cream with gold border) for women"
+            ],
+            [
+              "Other crafts",
+              "Bell metal of Mannar, Nettur Petti (jewel box), Nilavilakku brass lamps, mural painting, rosewood carving"
+            ],
+            [
+              "Tribes",
+              "Paniya (largest), Kurichiya, Adiyan, Irular, Mannan, Malayarayan, Oorali, Mudugar"
+            ],
+            [
+              "Particularly vulnerable tribal groups",
+              "Cholanaikkan, Kattunayakan, Kadar, Kurumba, Koraga"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Koodiyattam is theatre, not a classical dance",
+          "text": "The two **classical dances** of the state are **Kathakali** and **Mohiniyattam**. **Koodiyattam** is **Sanskrit theatre**, proclaimed by UNESCO in **2001** as a masterpiece of intangible heritage."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Aranmula Kannadi",
+          "text": "The **Aranmula Kannadi** is a mirror made of a **metal alloy**, not glass. It reflects from the front surface, so there is no double image."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "Temples, Churches, Mosques and UNESCO",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Temples",
+          "headers": [
+            "Temple",
+            "Place",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Sree Padmanabhaswamy",
+              "Thiruvananthapuram",
+              "Vishnu on the serpent Ananta; famous vaults"
+            ],
+            [
+              "Sabarimala",
+              "Pathanamthitta",
+              "Lord Ayyappa; hill shrine in the Periyar forests"
+            ],
+            [
+              "Guruvayur",
+              "Thrissur",
+              "Sri Krishna; \"Dwarka of the South\""
+            ],
+            [
+              "Vadakkunnathan",
+              "Thrissur",
+              "Shiva; Thrissur Pooram"
+            ],
+            [
+              "Chottanikkara",
+              "Ernakulam",
+              "Bhagavathy"
+            ],
+            [
+              "Vaikom Mahadeva",
+              "Kottayam",
+              "Vaikom Satyagraha"
+            ],
+            [
+              "Ambalapuzha",
+              "Alappuzha",
+              "Krishna; milk payasam"
+            ],
+            [
+              "Mannarasala",
+              "Alappuzha",
+              "Serpent worship"
+            ],
+            [
+              "Thirunelli",
+              "Wayanad",
+              "Vishnu; ancestral rites"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Other places of worship",
+          "headers": [
+            "Place",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "St. Francis Church, Fort Kochi",
+              "Oldest European church in India; Vasco da Gama was first buried here"
+            ],
+            [
+              "Cheraman Juma Masjid, Kodungallur",
+              "By tradition the first mosque of India"
+            ],
+            [
+              "Palayoor Church, Thrissur",
+              "By tradition founded by St. Thomas"
+            ],
+            [
+              "Basilica of Our Lady of Dolours, Thrissur",
+              "Known as Puthenpally; one of the tallest churches in India"
+            ],
+            [
+              "Paradesi Synagogue, Mattancherry",
+              "Old synagogue in Jew Town, built in 1568"
+            ],
+            [
+              "Beemapally Mosque",
+              "Thiruvananthapuram coast"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "UNESCO",
+          "rows": [
+            [
+              "World Heritage",
+              "Western Ghats (2012), shared with other states; includes areas such as Periyar, Silent Valley and Eravikulam"
+            ],
+            [
+              "Tentative list",
+              "Mattancherry Palace (Dutch Palace) and the Natural Heritage of Varkala"
+            ],
+            [
+              "Intangible heritage",
+              "Koodiyattam and Mudiyettu"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Forts worth one line",
+          "text": "**Bekal Fort** (Kasaragod) is the largest fort of the state. **St. Angelo Fort** (Kannur) was built by the Portuguese, and **Palakkad Fort** is linked with Hyder Ali."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Crops, Minerals, Institutions and Ports",
+      "icon": "🚢",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "Crops and minerals",
+          "items": [
+            "**Rubber**: the state is India's largest producer",
+            "**Plantation crops**: coconut, arecanut, tea, coffee, cocoa, cashew",
+            "**Spices**: black pepper, cardamom, ginger, turmeric, clove, nutmeg",
+            "**Food crops**: rice, tapioca, banana, jackfruit, pineapple",
+            "**Beach sand minerals** at Chavara (Kollam): ilmenite, rutile, zircon, sillimanite, garnet and **monazite**, an ore of **thorium**",
+            "Other minerals: china clay, laterite, bauxite, quartz"
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Institutions and where they are",
+          "headers": [
+            "Place",
+            "Institutions"
+          ],
+          "rows": [
+            [
+              "Thiruvananthapuram",
+              "Vikram Sarabhai Space Centre, Liquid Propulsion Systems Centre, IIST, IISER, Sree Chitra Tirunal Institute, CSIR-NIIST, Central Tuber Crops Research Institute"
+            ],
+            [
+              "Kochi",
+              "Cochin Shipyard, NPOL (DRDO), CMFRI, CIFT, CUSAT, Spices Board, Coir Board, Coconut Development Board, Southern Naval Command"
+            ],
+            [
+              "Kozhikode",
+              "IIM, NIT Calicut, Indian Institute of Spices Research"
+            ],
+            [
+              "Kottayam",
+              "Rubber Board and Rubber Research Institute of India"
+            ],
+            [
+              "Kasaragod",
+              "Central Plantation Crops Research Institute"
+            ],
+            [
+              "Kannur",
+              "Indian Naval Academy, Ezhimala"
+            ],
+            [
+              "Palakkad",
+              "IIT Palakkad"
+            ],
+            [
+              "Cheruthuruthy (Thrissur)",
+              "Kerala Kalamandalam, founded by poet Vallathol (1930)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Ports, airports and sport",
+          "rows": [
+            [
+              "Major port",
+              "Kochi (Cochin Port)"
+            ],
+            [
+              "Vizhinjam",
+              "India's first deep-water container transshipment port, near Thiruvananthapuram; commissioned in May 2025"
+            ],
+            [
+              "Beypore",
+              "Old port near Kozhikode; famous for wooden ships called Uru"
+            ],
+            [
+              "International airports",
+              "Thiruvananthapuram, Kochi, Kozhikode and Kannur"
+            ],
+            [
+              "Banks based here",
+              "Federal Bank (Aluva); South Indian Bank, CSB Bank, Dhanlaxmi Bank and ESAF Small Finance Bank (Thrissur)"
+            ],
+            [
+              "Stadiums",
+              "Greenfield Stadium, Thiruvananthapuram; Jawaharlal Nehru Stadium, Kochi"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Kochi vs Vizhinjam",
+          "text": "**Kochi** is the **major port** (run under the Centre). **Vizhinjam** is bigger news, but legally it is a **state government port** built with the Adani group, not one of the major ports."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "INS Vikrant",
+          "text": "India's first indigenous aircraft carrier, **INS Vikrant**, was built at **Cochin Shipyard** and commissioned in **September 2022**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Formed 1 November 1956; renamed Keralam from 25 August 2026 under Article 3.",
+    "Capital Thiruvananthapuram; high court at Kochi, which also covers Lakshadweep.",
+    "Seats: Assembly 140, Lok Sabha 20, Rajya Sabha 9; neighbours Karnataka and Tamil Nadu.",
+    "Highest literacy (94%) and sex ratio (1,084) among states in Census 2011.",
+    "Anamudi (2,695 m) is the highest peak in India outside the Himalayas.",
+    "Periyar is the longest river; Kabini, Bhavani and Pambar flow east.",
+    "Vembanad is India's longest lake; Sasthamkotta is the state's largest freshwater lake.",
+    "Idukki is an arch dam on the Periyar; Banasura Sagar is India's largest earth dam.",
+    "Ramsar sites: Ashtamudi, Sasthamkotta, Vembanad-Kol (all 2002).",
+    "Tiger reserves: Periyar and Parambikulam. Eravikulam is the home of the Nilgiri tahr.",
+    "Classical dances: Kathakali and Mohiniyattam. Koodiyattam is Sanskrit theatre (UNESCO).",
+    "Oppana: Mappila Muslims; Margamkali: Syrian Christians; Theyyam: Kannur and Kasaragod.",
+    "Aranmula Kannadi is a GI-tagged mirror made of metal alloy.",
+    "Chavara beach sand holds monazite, an ore of thorium.",
+    "Kochi is the major port; Vizhinjam is India's first deep-water transshipment port."
+  ],
+  "mindmap": {
+    "center": "Keralam",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Formed 1 Nov 1956",
+          "Renamed 25 Aug 2026",
+          "Capital Thiruvananthapuram",
+          "High court at Kochi",
+          "140 / 20 / 9 seats"
+        ]
+      },
+      {
+        "label": "Water",
+        "children": [
+          "Periyar: longest river",
+          "Vembanad: longest lake",
+          "Sasthamkotta: freshwater",
+          "Kabini flows east"
+        ]
+      },
+      {
+        "label": "Dams and power",
+        "children": [
+          "Idukki arch dam: Periyar",
+          "Banasura Sagar: earth dam",
+          "Pallivasal: first hydel",
+          "Kayamkulam: NTPC"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Eravikulam: Nilgiri tahr",
+          "Silent Valley: macaque",
+          "Periyar, Parambikulam TRs",
+          "3 Ramsar sites"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Kathakali, Mohiniyattam",
+          "Koodiyattam: UNESCO",
+          "Onam, Vishu",
+          "Aranmula Kannadi GI"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Western Ghats (2012)",
+          "Padmanabhaswamy temple",
+          "Sabarimala",
+          "St. Francis Church"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "VSSC, LPSC, IIST",
+          "Cochin Shipyard",
+          "Kochi major port",
+          "Vizhinjam port"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "A GI-tagged mirror from this state is made of metal alloy instead of glass.",
+    "India's largest earth dam, Banasura Sagar, stands in this state.",
+    "Its Silent Valley was saved from a dam project and protects the lion-tailed macaque.",
+    "Koodiyattam, a Sanskrit theatre form on UNESCO's list, belongs to this state.",
+    "An arch dam here stands between two hills called Kuravan and Kurathi.",
+    "It had the highest literacy rate of all states in Census 2011.",
+    "Snake boats race on Punnamada Lake here, and Onam is its biggest festival.",
+    "Known as God's Own Country, its capital is Thiruvananthapuram."
+  ]
+}

@@ -1,0 +1,1556 @@
+{
+  "id": "uttar-pradesh",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Uttar Pradesh at a Glance",
+      "icon": "🕌",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Formation",
+              "Named Uttar Pradesh on 24 January 1950 (celebrated as UP Diwas); boundaries reorganised on 1 November 1956"
+            ],
+            [
+              "Capital",
+              "Lucknow"
+            ],
+            [
+              "Area",
+              "2,40,928 sq km; fourth largest state"
+            ],
+            [
+              "Districts",
+              "75 (2026), in 18 divisions"
+            ],
+            [
+              "High Court",
+              "Allahabad High Court at Prayagraj, with a bench at Lucknow"
+            ],
+            [
+              "Legislature",
+              "Bicameral: Vidhan Sabha 403, Vidhan Parishad 100"
+            ],
+            [
+              "Parliament seats",
+              "Lok Sabha 80, Rajya Sabha 31: the most of any state in both Houses"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Anandiben Patel"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Yogi Adityanath"
+            ],
+            [
+              "Neighbours",
+              "8 states: Uttarakhand, Himachal Pradesh, Haryana, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, Bihar; plus Delhi (UT) and Nepal"
+            ],
+            [
+              "Languages",
+              "Hindi (official), Urdu (additional official)"
+            ],
+            [
+              "Extent",
+              "About 650 km east to west and 240 km north to south"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Swamp deer (barasingha)"
+            ],
+            [
+              "Bird",
+              "Sarus crane"
+            ],
+            [
+              "Tree",
+              "Ashoka"
+            ],
+            [
+              "Flower",
+              "Palash"
+            ],
+            [
+              "Dance",
+              "Kathak"
+            ],
+            [
+              "Sport",
+              "Field hockey"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Census 2011 figures",
+          "rows": [
+            [
+              "Population",
+              "19.98 crore: the most populous state"
+            ],
+            [
+              "Literacy",
+              "67.68%"
+            ],
+            [
+              "Sex ratio",
+              "912 females per 1,000 males"
+            ],
+            [
+              "Density",
+              "829 per sq km"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Firsts",
+          "rows": [
+            [
+              "First Governor",
+              "Sarojini Naidu, also the first woman Governor of independent India"
+            ],
+            [
+              "First Chief Minister",
+              "Govind Ballabh Pant"
+            ],
+            [
+              "First woman Chief Minister in India",
+              "Sucheta Kripalani (Uttar Pradesh, 1963)"
+            ],
+            [
+              "First Speaker of the Vidhan Sabha",
+              "Purushottam Das Tandon"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Count the neighbours",
+          "text": "Uttar Pradesh touches **8 states and 1 Union Territory (Delhi)**, more states than any other state in India. It also shares a border with **Nepal**. Punjab and West Bengal are not its neighbours."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Names, Capitals and Past",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "How the name changed",
+          "items": [
+            [
+              "1836",
+              "North-Western Provinces"
+            ],
+            [
+              "1877",
+              "North-Western Provinces and Oudh under one head"
+            ],
+            [
+              "1902",
+              "United Provinces of Agra and Oudh"
+            ],
+            [
+              "1937",
+              "United Provinces"
+            ],
+            [
+              "24 January 1950",
+              "Uttar Pradesh"
+            ],
+            [
+              "9 November 2000",
+              "13 districts leave to form Uttaranchal (now Uttarakhand)"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Shift of the capital",
+          "items": [
+            [
+              "Agra",
+              "1836"
+            ],
+            [
+              "Allahabad (Prayagraj)",
+              "1858"
+            ],
+            [
+              "Lucknow",
+              "Shift began in 1921, complete by 1935"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Names of the state",
+          "phrase": "New Owners Unite Uttar",
+          "letters": [
+            [
+              "New",
+              "North-Western Provinces (1836)"
+            ],
+            [
+              "Owners",
+              "Oudh joined (1877)"
+            ],
+            [
+              "Unite",
+              "United Provinces (1902, 1937)"
+            ],
+            [
+              "Uttar",
+              "Uttar Pradesh (1950)"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The region holds many of India's oldest stories: **Ayodhya** (Rama), **Mathura** (Krishna), **Sarnath** (the Buddha's first sermon), **Kushinagar** (his Mahaparinirvana) and **Shravasti** (where he spent many rainy seasons). In the **Revolt of 1857**, the main centres were **Meerut** (10 May), **Kanpur** (Nana Saheb), **Lucknow** (Begum Hazrat Mahal) and **Jhansi** (Rani Lakshmibai). **Chauri Chaura** (Gorakhpur, 1922) led Gandhiji to withdraw the Non-Cooperation Movement, and the **Kakori** train action took place near Lucknow in 1925."
+        },
+        {
+          "type": "keyvalue",
+          "title": "City nicknames",
+          "rows": [
+            [
+              "Agra",
+              "City of the Taj"
+            ],
+            [
+              "Lucknow",
+              "City of Nawabs"
+            ],
+            [
+              "Kanpur",
+              "Leather city; once called the Manchester of the East"
+            ],
+            [
+              "Moradabad",
+              "Pital Nagri (Brass City)"
+            ],
+            [
+              "Firozabad",
+              "City of glass bangles"
+            ],
+            [
+              "Aligarh",
+              "City of locks"
+            ],
+            [
+              "Kannauj",
+              "Perfume capital of India"
+            ],
+            [
+              "Varanasi",
+              "Kashi; among the oldest living cities"
+            ],
+            [
+              "Prayagraj",
+              "Sangam city"
+            ],
+            [
+              "Meerut",
+              "Sports goods and scissors"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rivers",
+      "title": "Rivers, Lakes and Dams",
+      "icon": "🌊",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Ganga** enters the plains at Haridwar in Uttarakhand and then crosses Uttar Pradesh from north-west to south-east. At **Prayagraj** it meets the **Yamuna**; the mythical **Saraswati** completes the **Triveni Sangam**."
+        },
+        {
+          "type": "table",
+          "title": "Major rivers",
+          "headers": [
+            "River",
+            "Source",
+            "Where it ends"
+          ],
+          "rows": [
+            [
+              "Ganga (2,525 km)",
+              "Gangotri glacier, Uttarakhand",
+              "Bay of Bengal"
+            ],
+            [
+              "Yamuna (1,376 km)",
+              "Yamunotri glacier, Uttarakhand",
+              "Ganga at Prayagraj"
+            ],
+            [
+              "Gomti (960 km)",
+              "Gomat Tal, Pilibhit district",
+              "Ganga near Varanasi-Ghazipur; Lucknow is on it"
+            ],
+            [
+              "Ghaghara (1,080 km)",
+              "Tibet; called Karnali in Nepal",
+              "Ganga in Bihar; Ayodhya is on it, as Saryu"
+            ],
+            [
+              "Ramganga",
+              "Dudhatoli hills, Uttarakhand",
+              "Ganga near Kannauj"
+            ],
+            [
+              "Rapti",
+              "Nepal hills",
+              "Ghaghara; Gorakhpur is on it"
+            ],
+            [
+              "Chambal (960 km)",
+              "Janapav hills, Madhya Pradesh",
+              "Yamuna near Etawah"
+            ],
+            [
+              "Betwa (590 km)",
+              "Vindhya range, Madhya Pradesh",
+              "Yamuna near Hamirpur"
+            ],
+            [
+              "Ken (427 km)",
+              "Kaimur hills, Madhya Pradesh",
+              "Yamuna near Banda"
+            ],
+            [
+              "Son (784 km)",
+              "Amarkantak, Madhya Pradesh",
+              "Ganga near Patna"
+            ],
+            [
+              "Sharda (Kali)",
+              "Uttarakhand Himalayas",
+              "Ghaghara"
+            ],
+            [
+              "Varuna",
+              "Plains near Prayagraj",
+              "Ganga at Varanasi"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Banks and tributaries",
+          "rows": [
+            [
+              "Ganga, right bank",
+              "Yamuna, Tamsa (Tons), Son"
+            ],
+            [
+              "Ganga, left bank",
+              "Ramganga, Gomti, Ghaghara, Gandak"
+            ],
+            [
+              "Yamuna, right bank",
+              "Chambal, Sind, Betwa, Ken"
+            ],
+            [
+              "Yamuna, left bank",
+              "Hindon"
+            ],
+            [
+              "Ghaghara",
+              "Sharda (right), Rapti (left)"
+            ],
+            [
+              "Varanasi",
+              "The name joins two streams: Varuna and Assi"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Right-bank tributaries of the Yamuna, west to east",
+          "phrase": "Clever Sindhu Bakes Kebabs",
+          "letters": [
+            [
+              "C",
+              "Chambal"
+            ],
+            [
+              "S",
+              "Sind"
+            ],
+            [
+              "B",
+              "Betwa"
+            ],
+            [
+              "K",
+              "Ken"
+            ]
+          ],
+          "note": "All four come from the south, through Madhya Pradesh."
+        },
+        {
+          "type": "table",
+          "title": "Dams",
+          "headers": [
+            "Dam",
+            "River",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Rihand Dam (Govind Ballabh Pant Sagar)",
+              "Rihand",
+              "Pipri, Sonbhadra"
+            ],
+            [
+              "Matatila",
+              "Betwa",
+              "Lalitpur"
+            ],
+            [
+              "Parichha",
+              "Betwa",
+              "Jhansi"
+            ],
+            [
+              "Govind Sagar and Shahzad",
+              "Shahzad",
+              "Lalitpur"
+            ],
+            [
+              "Jamni",
+              "Jamni",
+              "Lalitpur"
+            ],
+            [
+              "Rohini",
+              "Rohini",
+              "Lalitpur"
+            ],
+            [
+              "Sharda Sagar",
+              "Sharda",
+              "Pilibhit"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes",
+          "rows": [
+            [
+              "Ramgarh Tal",
+              "Gorakhpur"
+            ],
+            [
+              "Bakhira Jheel",
+              "Sant Kabir Nagar"
+            ],
+            [
+              "Keetham Lake (Sur Sarovar)",
+              "Agra"
+            ],
+            [
+              "Surha Tal",
+              "Ballia; oxbow lake"
+            ],
+            [
+              "Nawabganj Jheel",
+              "Unnao"
+            ],
+            [
+              "Parvati Arga",
+              "Gonda"
+            ],
+            [
+              "Belasagar",
+              "Mahoba"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two lakes named after Govind",
+          "text": "**Govind Ballabh Pant Sagar** (Rihand Dam, Sonbhadra) is one of India's largest man-made lakes. **Gobind Sagar** behind the **Bhakra Dam** is in **Himachal Pradesh**."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Parks, Tiger Reserves and Ramsar Sites",
+      "icon": "🦏",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Dudhwa** in **Lakhimpur Kheri** is the only national park of Uttar Pradesh. It lies in the **Terai** grasslands near Nepal and is known for **swamp deer**. **One-horned rhinos** were brought back here in **1984**."
+        },
+        {
+          "type": "table",
+          "title": "Tiger reserves (2026)",
+          "headers": [
+            "Reserve",
+            "District",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Dudhwa",
+              "Lakhimpur Kheri and Bahraich",
+              "Includes Dudhwa NP, Kishanpur and Katarniaghat"
+            ],
+            [
+              "Pilibhit",
+              "Pilibhit and Shahjahanpur",
+              "Notified in 2014"
+            ],
+            [
+              "Ranipur",
+              "Chitrakoot",
+              "Notified in 2022; in Bundelkhand"
+            ],
+            [
+              "Amangarh",
+              "Bijnor",
+              "Buffer of the Corbett Tiger Reserve, at times counted separately"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Sanctuaries",
+          "headers": [
+            "Sanctuary",
+            "District",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Katarniaghat",
+              "Bahraich",
+              "Gharial and Gangetic dolphin"
+            ],
+            [
+              "National Chambal",
+              "Agra and Etawah",
+              "Gharial; shared with Rajasthan and Madhya Pradesh"
+            ],
+            [
+              "Chandraprabha",
+              "Chandauli",
+              "Waterfalls; Asiatic lions were once released here"
+            ],
+            [
+              "Hastinapur",
+              "Meerut and nearby districts",
+              "Swamp deer"
+            ],
+            [
+              "Kaimur",
+              "Mirzapur and Sonbhadra",
+              "Rock shelters"
+            ],
+            [
+              "Suhelwa",
+              "Balrampur and Shravasti",
+              "Nepal border forest"
+            ],
+            [
+              "Okhla Bird Sanctuary",
+              "Gautam Buddha Nagar",
+              "Yamuna birds"
+            ],
+            [
+              "Sur Sarovar",
+              "Agra",
+              "Birds and a bear rescue centre"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Ramsar sites: 14 (October 2026)",
+          "headers": [
+            "Site",
+            "District or river"
+          ],
+          "rows": [
+            [
+              "Upper Ganga (Brijghat to Narora)",
+              "River Ganga; the first in the state (2005)"
+            ],
+            [
+              "Nawabganj",
+              "Unnao"
+            ],
+            [
+              "Sandi",
+              "Hardoi"
+            ],
+            [
+              "Samaspur",
+              "Rae Bareli"
+            ],
+            [
+              "Saman",
+              "Mainpuri"
+            ],
+            [
+              "Sarsai Nawar Jheel",
+              "Etawah"
+            ],
+            [
+              "Parvati Arga",
+              "Gonda"
+            ],
+            [
+              "Sur Sarovar (Keetham)",
+              "Agra"
+            ],
+            [
+              "Haiderpur",
+              "Muzaffarnagar and Bijnor"
+            ],
+            [
+              "Bakhira",
+              "Sant Kabir Nagar"
+            ],
+            [
+              "Patna Bird Sanctuary",
+              "Etah (2026)"
+            ],
+            [
+              "Shekha Jheel",
+              "Aligarh (2026)"
+            ],
+            [
+              "Jai Prakash Narayan Sanctuary (Surha Tal)",
+              "Ballia (2026); India's 100th Ramsar site"
+            ],
+            [
+              "Sauj Jheel",
+              "Mainpuri (2026)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Patna that is not in Bihar",
+          "text": "**Patna Bird Sanctuary** is in **Etah district of Uttar Pradesh**. It has nothing to do with the city of Patna."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dance, Music and Festivals",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Kathak** grew from the **kathakars**, storytellers of north India, and was shaped in temples and later in the courts of Lucknow. Its gharanas are **Lucknow, Jaipur and Banaras**. Famous names include **Birju Maharaj** (Lucknow) and **Sitara Devi**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Folk forms",
+          "rows": [
+            [
+              "Nautanki",
+              "Folk theatre; Kanpur and Hathras styles"
+            ],
+            [
+              "Raslila",
+              "Braj; stories of Krishna"
+            ],
+            [
+              "Charkula",
+              "Braj; women balance lit lamps on the head"
+            ],
+            [
+              "Rasiya",
+              "Love songs of Braj"
+            ],
+            [
+              "Birha and Purbi",
+              "Songs of separation; eastern UP"
+            ],
+            [
+              "Kajri",
+              "Rainy season; Mirzapur is famous for it"
+            ],
+            [
+              "Chaiti",
+              "Month of Chaitra"
+            ],
+            [
+              "Sohar",
+              "Birth of a child"
+            ],
+            [
+              "Hori and Phag",
+              "Holi"
+            ],
+            [
+              "Ramlila",
+              "Enacted at Ramnagar, Varanasi"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals",
+          "rows": [
+            [
+              "Lathmar Holi",
+              "Barsana and Nandgaon (Mathura)"
+            ],
+            [
+              "Dev Deepawali",
+              "Varanasi, Kartik Purnima"
+            ],
+            [
+              "Deepotsav",
+              "Ayodhya, eve of Diwali"
+            ],
+            [
+              "Janmashtami",
+              "Mathura and Vrindavan"
+            ],
+            [
+              "Ganga Mahotsav",
+              "Varanasi"
+            ],
+            [
+              "Taj Mahotsav",
+              "Agra"
+            ],
+            [
+              "Lucknow Mahotsav",
+              "Lucknow"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Fairs",
+          "rows": [
+            [
+              "Kumbh Mela",
+              "Prayagraj; full Kumbh every 12 years, Ardh Kumbh every 6; Maha Kumbh in 2025"
+            ],
+            [
+              "Magh Mela",
+              "Prayagraj, every year"
+            ],
+            [
+              "Bateshwar Mela",
+              "Agra; cattle fair"
+            ],
+            [
+              "Nauchandi Mela",
+              "Meerut"
+            ],
+            [
+              "Deva Mela",
+              "Barabanki; shrine of Haji Waris Ali Shah"
+            ],
+            [
+              "Garhmukteshwar Mela",
+              "Hapur; Kartik Purnima"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tribes and dress",
+          "rows": [
+            [
+              "Tharu",
+              "Terai (Lakhimpur Kheri, Balrampur); the largest of the Terai tribes"
+            ],
+            [
+              "Buksa and Raji",
+              "Terai and foothills"
+            ],
+            [
+              "Gond, Kharwar, Baiga, Agaria, Korwa",
+              "Mostly Sonbhadra and the south-east"
+            ],
+            [
+              "Saharia",
+              "Lalitpur"
+            ],
+            [
+              "Women",
+              "Banarasi saree, ghagra-choli, chikan wear"
+            ],
+            [
+              "Men",
+              "Dhoti-kurta, sherwani, achkan, angarkha"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "UNESCO cultural tags",
+          "text": "**Kumbh Mela** (2017) and **Ramlila** (2008) are on the Intangible Cultural Heritage list. **Varanasi** is a UNESCO Creative City of **Music** (2015) and **Lucknow** of **Gastronomy** (2025)."
+        }
+      ]
+    },
+    {
+      "id": "crafts-gi",
+      "title": "Crafts and GI Tags",
+      "icon": "🧵",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Uttar Pradesh is among the states with the most **GI tags**. Its **One District One Product (ODOP)** scheme of **2018** gave each district one product to promote, and the idea was later adopted across India."
+        },
+        {
+          "type": "table",
+          "title": "GI-tagged crafts and their places",
+          "headers": [
+            "Product",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Brocades and sarees",
+              "Varanasi (Banaras)",
+              "Silk with gold and silver zari"
+            ],
+            [
+              "Gulabi Meenakari",
+              "Varanasi",
+              "Pink enamel work"
+            ],
+            [
+              "Chikan craft",
+              "Lucknow",
+              "White thread embroidery"
+            ],
+            [
+              "Zardozi",
+              "Lucknow",
+              "Metal thread embroidery"
+            ],
+            [
+              "Carpets",
+              "Bhadohi-Mirzapur",
+              "Hand-knotted"
+            ],
+            [
+              "Glass",
+              "Firozabad",
+              "Bangles"
+            ],
+            [
+              "Brass metal craft",
+              "Moradabad",
+              "Brassware"
+            ],
+            [
+              "Black pottery",
+              "Nizamabad, Azamgarh",
+              "Silver patterns on black clay"
+            ],
+            [
+              "Terracotta",
+              "Gorakhpur",
+              "Clay animals"
+            ],
+            [
+              "Pottery",
+              "Khurja, Bulandshahr",
+              "Glazed ceramics"
+            ],
+            [
+              "Wood craft",
+              "Saharanpur",
+              "Carving"
+            ],
+            [
+              "Saddlery",
+              "Kanpur",
+              "Leather"
+            ],
+            [
+              "Perfume (attar)",
+              "Kannauj",
+              "Natural fragrances"
+            ],
+            [
+              "Scissors",
+              "Meerut",
+              "Hand-made"
+            ],
+            [
+              "Prints",
+              "Farrukhabad",
+              "Block printing"
+            ],
+            [
+              "Durrie and stone inlay",
+              "Agra",
+              "Floor coverings; pietra dura"
+            ],
+            [
+              "Sanjhi craft",
+              "Mathura",
+              "Paper stencil art"
+            ],
+            [
+              "Flute",
+              "Pilibhit",
+              "Bamboo bansuri"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI-tagged foods and farm products",
+          "rows": [
+            [
+              "Kalanamak rice",
+              "Siddharthnagar and nearby Terai; the Buddha's rice"
+            ],
+            [
+              "Dussehri mango",
+              "Malihabad, Lucknow"
+            ],
+            [
+              "Surkha guava",
+              "Prayagraj (Allahabad)"
+            ],
+            [
+              "Tiranga barfi, thandai, red stuffed chilli",
+              "Varanasi"
+            ],
+            [
+              "Imarti",
+              "Jaunpur"
+            ],
+            [
+              "Kathia wheat",
+              "Bundelkhand"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Black pottery and blue pottery",
+          "text": "**Nizamabad** black pottery is from **Uttar Pradesh**. **Blue pottery** is from **Jaipur**, and **Longpi** black pottery is from **Manipur**."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "UNESCO Sites and Temples",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "UNESCO World Heritage Sites: 4",
+          "headers": [
+            "Site",
+            "Year",
+            "Built by or linked with"
+          ],
+          "rows": [
+            [
+              "Agra Fort",
+              "1983",
+              "Rebuilt in red sandstone by Akbar"
+            ],
+            [
+              "Taj Mahal",
+              "1983",
+              "Shah Jahan, for Mumtaz Mahal"
+            ],
+            [
+              "Fatehpur Sikri",
+              "1986",
+              "Akbar; Buland Darwaza and Salim Chishti's tomb"
+            ],
+            [
+              "Ancient Buddhist Site of Sarnath",
+              "2026",
+              "The Buddha's first sermon; India's 45th World Heritage Site"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Hindu temples",
+          "rows": [
+            [
+              "Shri Ram Janmabhoomi Mandir, Hanuman Garhi, Kanak Bhawan",
+              "Ayodhya"
+            ],
+            [
+              "Kashi Vishwanath (Jyotirlinga), Sankat Mochan",
+              "Varanasi"
+            ],
+            [
+              "Krishna Janmabhoomi",
+              "Mathura"
+            ],
+            [
+              "Banke Bihari, Prem Mandir, ISKCON",
+              "Vrindavan"
+            ],
+            [
+              "Vindhyavasini Devi",
+              "Vindhyachal, Mirzapur"
+            ],
+            [
+              "Shakumbhari Devi",
+              "Saharanpur"
+            ],
+            [
+              "Devi Patan",
+              "Balrampur"
+            ],
+            [
+              "Gorakhnath",
+              "Gorakhpur"
+            ],
+            [
+              "Lete Hue Hanuman",
+              "Prayagraj"
+            ],
+            [
+              "Bateshwar temples",
+              "Agra district"
+            ],
+            [
+              "Dashavatara Temple",
+              "Deogarh, Lalitpur; Gupta age"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Buddhist and other sites",
+          "rows": [
+            [
+              "Dhamek Stupa, Mulagandha Kuti Vihar, Lion Capital of Ashoka",
+              "Sarnath"
+            ],
+            [
+              "Mahaparinirvana Temple",
+              "Kushinagar"
+            ],
+            [
+              "Jetavana monastery",
+              "Shravasti"
+            ],
+            [
+              "Sankisa",
+              "Farrukhabad; the Buddha's descent from heaven"
+            ],
+            [
+              "Bara Imambara and Rumi Darwaza",
+              "Lucknow"
+            ],
+            [
+              "Akbar's tomb",
+              "Sikandra, Agra"
+            ],
+            [
+              "Jhansi Fort",
+              "Jhansi"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "First sermon or last breath?",
+          "text": "**Sarnath**: first sermon. **Kushinagar**: death (Mahaparinirvana). Both are in Uttar Pradesh. **Bodh Gaya** (enlightenment) is in **Bihar** and **Lumbini** (birth) is in **Nepal**."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Soil, Crops, Minerals and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Uttar Pradesh is India's leading producer of **wheat, sugarcane, potato and milk**. Alluvial soil covers most of the state, while **Bundelkhand** in the south has black and red soils and less water."
+        },
+        {
+          "type": "table",
+          "title": "Soils and zones",
+          "headers": [
+            "Soil",
+            "Where found"
+          ],
+          "rows": [
+            [
+              "Alluvial",
+              "Tarai-Bhabar, western, central and eastern plains"
+            ],
+            [
+              "Black (Mar and Kabar)",
+              "Bundelkhand"
+            ],
+            [
+              "Sandy loam",
+              "Bundelkhand"
+            ],
+            [
+              "Red",
+              "Vindhyan zone (Mirzapur, Sonbhadra)"
+            ],
+            [
+              "Usar (salt-affected)",
+              "Patches in the plains"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Crops by season",
+          "rows": [
+            [
+              "Kharif",
+              "Paddy, maize, bajra, jowar, arhar, soybean, groundnut"
+            ],
+            [
+              "Rabi",
+              "Wheat, barley, gram, lentil, pea, mustard, linseed"
+            ],
+            [
+              "Zaid",
+              "Maize, urad, moong, sunflower"
+            ],
+            [
+              "Annual cash crop",
+              "Sugarcane"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Nine agro-climatic zones",
+          "items": [
+            "Tarai and Bhabar; Western Plain; Mid-Western Plain",
+            "South-Western Semi-Arid; Central Plain; Bundelkhand",
+            "North-Eastern Plain; Eastern Plain; Vindhyan"
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Minerals",
+          "rows": [
+            [
+              "Coal",
+              "Singrauli field, Sonbhadra"
+            ],
+            [
+              "Limestone",
+              "Sonbhadra and Mirzapur"
+            ],
+            [
+              "Diaspore and pyrophyllite",
+              "Jhansi and Lalitpur"
+            ],
+            [
+              "Rock phosphate",
+              "Lalitpur"
+            ],
+            [
+              "Silica sand",
+              "Shankargarh, Prayagraj"
+            ],
+            [
+              "Andalusite and sillimanite",
+              "Sonbhadra"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Power plants",
+          "headers": [
+            "Plant",
+            "Type",
+            "District"
+          ],
+          "rows": [
+            [
+              "Narora",
+              "Nuclear",
+              "Bulandshahr, on the Ganga"
+            ],
+            [
+              "Singrauli (Shaktinagar)",
+              "Thermal; NTPC's first plant",
+              "Sonbhadra"
+            ],
+            [
+              "Rihand",
+              "Thermal, NTPC",
+              "Sonbhadra"
+            ],
+            [
+              "Anpara and Obra",
+              "Thermal, state-owned",
+              "Sonbhadra"
+            ],
+            [
+              "Dadri",
+              "Thermal, NTPC",
+              "Gautam Buddha Nagar"
+            ],
+            [
+              "Unchahar",
+              "Thermal, NTPC",
+              "Rae Bareli"
+            ],
+            [
+              "Tanda",
+              "Thermal, NTPC",
+              "Ambedkar Nagar"
+            ],
+            [
+              "Parichha",
+              "Thermal",
+              "Jhansi"
+            ],
+            [
+              "Harduaganj",
+              "Thermal",
+              "Aligarh"
+            ],
+            [
+              "Jawaharpur",
+              "Thermal",
+              "Etah"
+            ],
+            [
+              "Panki",
+              "Thermal",
+              "Kanpur"
+            ],
+            [
+              "Rihand (Pipri) Dam",
+              "Hydel",
+              "Sonbhadra"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Energy capital",
+          "text": "**Sonbhadra** is called the **energy capital of India** because of its cluster of coal mines and power plants. It is also the only Indian district that touches **four states**."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutions, PSUs and Airports",
+      "icon": "🎓",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Education and research",
+          "headers": [
+            "Institute",
+            "Place"
+          ],
+          "rows": [
+            [
+              "IIT Kanpur; IIT (BHU)",
+              "Kanpur; Varanasi"
+            ],
+            [
+              "IIM",
+              "Lucknow"
+            ],
+            [
+              "AIIMS",
+              "Gorakhpur and Rae Bareli"
+            ],
+            [
+              "SGPGI and Dr Ram Manohar Lohia Institute",
+              "Lucknow"
+            ],
+            [
+              "IIIT",
+              "Prayagraj and Lucknow"
+            ],
+            [
+              "Aligarh Muslim University",
+              "Aligarh"
+            ],
+            [
+              "Rajiv Gandhi Institute of Petroleum Technology",
+              "Amethi district (Jais)"
+            ],
+            [
+              "Indian Veterinary Research Institute (IVRI)",
+              "Izatnagar, Bareilly"
+            ],
+            [
+              "CSIR labs: CDRI, NBRI, CIMAP, IITR",
+              "Lucknow"
+            ],
+            [
+              "Indian Institute of Sugarcane Research",
+              "Lucknow"
+            ],
+            [
+              "National Sugar Institute",
+              "Kanpur"
+            ],
+            [
+              "DMSRDE (DRDO)",
+              "Kanpur"
+            ],
+            [
+              "Indian Institute of Pulses Research",
+              "Kanpur"
+            ],
+            [
+              "Indian Institute of Vegetable Research",
+              "Varanasi"
+            ],
+            [
+              "Grassland and Fodder Research Institute",
+              "Jhansi"
+            ],
+            [
+              "RDSO (Railways)",
+              "Lucknow"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "PSUs and factories",
+          "rows": [
+            [
+              "National Fertilizers Limited",
+              "Noida (corporate office)"
+            ],
+            [
+              "Advanced Weapons and Equipment India Limited",
+              "Kanpur"
+            ],
+            [
+              "National Handloom Development Corporation",
+              "Greater Noida"
+            ],
+            [
+              "Projects and Development India Limited",
+              "Noida"
+            ],
+            [
+              "Bharat Immunologicals and Biologicals (BIBCOL)",
+              "Bulandshahr"
+            ],
+            [
+              "Banaras Locomotive Works",
+              "Varanasi"
+            ],
+            [
+              "Modern Coach Factory",
+              "Rae Bareli"
+            ],
+            [
+              "Mathura Refinery",
+              "IOCL"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airports (2026)",
+          "rows": [
+            [
+              "Chaudhary Charan Singh International",
+              "Lucknow"
+            ],
+            [
+              "Lal Bahadur Shastri International",
+              "Varanasi"
+            ],
+            [
+              "Maharishi Valmiki International",
+              "Ayodhya"
+            ],
+            [
+              "Kushinagar International",
+              "Kushinagar"
+            ],
+            [
+              "Noida International (Jewar)",
+              "Gautam Buddha Nagar; inaugurated in March 2026, flights from June 2026"
+            ],
+            [
+              "Hindon",
+              "Ghaziabad"
+            ],
+            [
+              "Others",
+              "Prayagraj, Kanpur, Gorakhpur, Agra, Bareilly, Sarsawa (Saharanpur)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Stadiums",
+          "rows": [
+            [
+              "Green Park",
+              "Kanpur"
+            ],
+            [
+              "Bharat Ratna Atal Bihari Vajpayee Ekana Stadium",
+              "Lucknow"
+            ],
+            [
+              "Buddh International Circuit",
+              "Greater Noida; motor racing"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Two CSIR names that look alike",
+          "text": "**IITR** (Indian Institute of **Toxicology** Research) is in **Lucknow**; it was earlier called the Industrial Toxicology Research Centre. It is not an IIT."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "UP Diwas is 24 January: the name Uttar Pradesh was adopted that day in 1950.",
+    "Largest state legislature: Vidhan Sabha 403, Vidhan Parishad 100.",
+    "Lok Sabha 80 and Rajya Sabha 31: the highest for any state.",
+    "Borders 8 states, Delhi and Nepal.",
+    "High Court at Prayagraj (Allahabad) with a bench at Lucknow.",
+    "Sarojini Naidu was its first Governor; Sucheta Kripalani was India's first woman Chief Minister.",
+    "Rihand Dam in Sonbhadra forms Govind Ballabh Pant Sagar.",
+    "Dudhwa is the only national park; tiger reserves include Dudhwa, Pilibhit and Ranipur.",
+    "14 Ramsar sites (October 2026); Surha Tal in Ballia is India's 100th.",
+    "UNESCO sites: Agra Fort, Taj Mahal (1983), Fatehpur Sikri (1986), Sarnath (2026).",
+    "Narora nuclear plant is on the Ganga in Bulandshahr.",
+    "Lucknow: chikan; Moradabad: brass; Firozabad: glass; Kannauj: perfume; Khurja: pottery.",
+    "State animal: swamp deer; bird: sarus crane; dance: Kathak.",
+    "Barsana is known for Lathmar Holi; Barabanki for the Deva Mela.",
+    "Leads India in wheat, sugarcane, potato and milk."
+  ],
+  "mindmap": {
+    "center": "Uttar Pradesh",
+    "branches": [
+      {
+        "label": "At a glance",
+        "children": [
+          "Named on 24 January 1950",
+          "Capital: Lucknow",
+          "Vidhan Sabha 403",
+          "Lok Sabha 80, Rajya Sabha 31",
+          "Swamp deer, sarus crane"
+        ]
+      },
+      {
+        "label": "Rivers and dams",
+        "children": [
+          "Sangam at Prayagraj",
+          "Gomti: Lucknow",
+          "Rihand Dam, Sonbhadra",
+          "Matatila Dam: Betwa"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Dudhwa National Park",
+          "Pilibhit, Ranipur reserves",
+          "14 Ramsar sites (2026)",
+          "National Chambal: gharial"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Kathak",
+          "Lathmar Holi, Barsana",
+          "Kumbh Mela, Prayagraj",
+          "Nautanki and Raslila"
+        ]
+      },
+      {
+        "label": "Crafts",
+        "children": [
+          "Lucknow chikan",
+          "Banarasi sarees",
+          "Moradabad brass",
+          "Kannauj perfume"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Taj Mahal, Agra Fort",
+          "Fatehpur Sikri",
+          "Sarnath (2026)",
+          "Kushinagar, Shravasti"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Wheat, sugarcane, potato",
+          "Sonbhadra: energy capital",
+          "Narora nuclear plant",
+          "Mathura refinery"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "IIT Kanpur, IIT (BHU)",
+          "IIM Lucknow",
+          "IVRI Bareilly",
+          "Noida Airport, Jewar"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Black pottery comes from Nizamabad and glazed pottery from Khurja in this state.",
+    "It has a Patna Bird Sanctuary, though the city of Patna lies in another state.",
+    "The Narora nuclear plant stands on the Ganga here.",
+    "One-horned rhinos were brought back to Dudhwa National Park in this state.",
+    "Women chase men with sticks in the Lathmar Holi of Barsana here.",
+    "It sends the most members to the Lok Sabha: 80.",
+    "The Ganga meets the Yamuna here, at the site of a great Kumbh Mela.",
+    "The Taj Mahal stands in this state, and its capital is Lucknow."
+  ]
+}

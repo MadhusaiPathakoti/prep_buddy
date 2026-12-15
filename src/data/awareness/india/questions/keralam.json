@@ -1,0 +1,366 @@
+[
+  {
+    "id": "keralam-01",
+    "q": "Which city is the seat of the High Court of Keralam (formerly Kerala)?",
+    "options": [
+      "Thiruvananthapuram",
+      "Kozhikode",
+      "Kochi",
+      "Thrissur"
+    ],
+    "answer": 2,
+    "explain": "The high court sits at Kochi (Ernakulam), while the capital is Thiruvananthapuram. The same court also covers the UT of Lakshadweep.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "keralam-02",
+    "q": "The change of a state's name from Kerala to Keralam in 2026 was made by Parliament using its power under which Article of the Constitution?",
+    "options": [
+      "Article 3",
+      "Article 1",
+      "Article 352",
+      "Article 371"
+    ],
+    "answer": 0,
+    "explain": "Article 3 lets Parliament form new states and alter the area, boundaries or name of a state by a simple majority. The new name took effect on 25 August 2026.",
+    "section": "history"
+  },
+  {
+    "id": "keralam-03",
+    "q": "The state now called Keralam was formed on 1 November 1956 mainly by joining Malabar with which earlier state?",
+    "options": [
+      "Mysore",
+      "Coorg",
+      "Hyderabad",
+      "Travancore-Cochin"
+    ],
+    "answer": 3,
+    "explain": "Travancore and Cochin had merged in 1949. In 1956 Malabar district and Kasaragod were added on the basis of the Malayalam language.",
+    "section": "history"
+  },
+  {
+    "id": "keralam-04",
+    "q": "Which enclave of the Union Territory of Puducherry lies within Keralam?",
+    "options": [
+      "Yanam",
+      "Mahi",
+      "Karaikal",
+      "Daman"
+    ],
+    "answer": 1,
+    "explain": "Mahi (Mayyazhi) is on the Malabar coast. Yanam lies within Andhra Pradesh and Karaikal within Tamil Nadu.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "keralam-05",
+    "q": "What is the state fruit of Keralam?",
+    "options": [
+      "Pineapple",
+      "Jackfruit",
+      "Banana",
+      "Mango"
+    ],
+    "answer": 1,
+    "explain": "Jackfruit was declared the state fruit in 2018. Coconut is the state tree and the Indian elephant is the state animal.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "keralam-06",
+    "q": "Which is the longest river of Keralam?",
+    "options": [
+      "Bharathapuzha",
+      "Pamba",
+      "Chaliyar",
+      "Periyar"
+    ],
+    "answer": 3,
+    "explain": "The Periyar is the longest river and feeds the Idukki project. Bharathapuzha (Nila) is the second longest.",
+    "section": "geography"
+  },
+  {
+    "id": "keralam-07",
+    "q": "Which of these rivers of Keralam flows east to join the Kaveri system?",
+    "options": [
+      "Kabini",
+      "Pamba",
+      "Chalakudy",
+      "Neyyar"
+    ],
+    "answer": 0,
+    "explain": "Kabini, Bhavani and Pambar are the three east-flowing rivers of the state. The other rivers drain west into the Arabian Sea.",
+    "section": "geography"
+  },
+  {
+    "id": "keralam-08",
+    "q": "Anamudi, the highest peak of the Western Ghats, is located in which state?",
+    "options": [
+      "Tamil Nadu",
+      "Karnataka",
+      "Keralam",
+      "Goa"
+    ],
+    "answer": 2,
+    "explain": "Anamudi (2,695 m) is in Idukki district of Keralam. It is the highest peak in India outside the Himalayas. Doddabetta is in Tamil Nadu.",
+    "section": "geography"
+  },
+  {
+    "id": "keralam-09",
+    "q": "Which region of Keralam is famous for paddy farming below sea level?",
+    "options": [
+      "Wayanad",
+      "Attappady",
+      "Munnar",
+      "Kuttanad"
+    ],
+    "answer": 3,
+    "explain": "Kuttanad, near Vembanad Lake, is called the rice bowl of the state. It is listed by FAO as an agricultural heritage system.",
+    "section": "geography"
+  },
+  {
+    "id": "keralam-10",
+    "q": "Which is the largest freshwater lake in Keralam?",
+    "options": [
+      "Vellayani Lake",
+      "Sasthamkotta Lake",
+      "Punnamada Lake",
+      "Pookode Lake"
+    ],
+    "answer": 1,
+    "explain": "Sasthamkotta in Kollam district is the largest freshwater lake. Vembanad is bigger and is India's longest lake, but it is a brackish backwater.",
+    "section": "geography"
+  },
+  {
+    "id": "keralam-11",
+    "q": "The Idukki arch dam in Keralam is built across which river?",
+    "options": [
+      "Pamba",
+      "Bharathapuzha",
+      "Periyar",
+      "Kabini"
+    ],
+    "answer": 2,
+    "explain": "The Idukki dam stands across the Periyar between the Kuravan and Kurathi hills. Its hydro station is the biggest in the state (780 MW).",
+    "section": "dams-power"
+  },
+  {
+    "id": "keralam-12",
+    "q": "Banasura Sagar, known as the largest earth dam in India, is located in which district of Keralam?",
+    "options": [
+      "Wayanad",
+      "Idukki",
+      "Palakkad",
+      "Kannur"
+    ],
+    "answer": 0,
+    "explain": "Banasura Sagar is in Wayanad, in the Kabini basin. Malampuzha dam is in Palakkad and Pazhassi dam is in Kannur.",
+    "section": "dams-power"
+  },
+  {
+    "id": "keralam-13",
+    "q": "Which dam located in Keralam is operated by Tamil Nadu?",
+    "options": [
+      "Malampuzha Dam",
+      "Pazhassi Dam",
+      "Mullaperiyar Dam",
+      "Banasura Sagar Dam"
+    ],
+    "answer": 2,
+    "explain": "Mullaperiyar is on the Periyar in Idukki district. Tamil Nadu operates it and takes water east to the Vaigai basin.",
+    "section": "dams-power"
+  },
+  {
+    "id": "keralam-14",
+    "q": "Eravikulam National Park in Keralam is best known for which animal?",
+    "options": [
+      "Nilgiri tahr",
+      "Asiatic lion",
+      "One-horned rhinoceros",
+      "Hangul"
+    ],
+    "answer": 0,
+    "explain": "Eravikulam, near Munnar, protects the largest population of Nilgiri tahr. Anamudi peak lies inside it.",
+    "section": "wildlife"
+  },
+  {
+    "id": "keralam-15",
+    "q": "Silent Valley National Park, a home of the lion-tailed macaque, is in which district of Keralam?",
+    "options": [
+      "Idukki",
+      "Wayanad",
+      "Kollam",
+      "Palakkad"
+    ],
+    "answer": 3,
+    "explain": "Silent Valley is in Palakkad district and the Kunthipuzha flows through it. Most of the other national parks of the state are in Idukki.",
+    "section": "wildlife"
+  },
+  {
+    "id": "keralam-16",
+    "q": "Which pair consists of the tiger reserves of Keralam?",
+    "options": [
+      "Silent Valley and Wayanad",
+      "Periyar and Parambikulam",
+      "Mudumalai and Anamalai",
+      "Bandipur and Nagarahole"
+    ],
+    "answer": 1,
+    "explain": "Periyar and Parambikulam are the two tiger reserves. Mudumalai and Anamalai are in Tamil Nadu; Bandipur and Nagarahole are in Karnataka.",
+    "section": "wildlife"
+  },
+  {
+    "id": "keralam-17",
+    "q": "Which of the following is a Ramsar site in Keralam?",
+    "options": [
+      "Pulicat Lake",
+      "Ashtamudi Wetland",
+      "Kolleru Lake",
+      "Point Calimere"
+    ],
+    "answer": 1,
+    "explain": "Ashtamudi, Sasthamkotta and Vembanad-Kol are the Ramsar sites of the state. Kolleru is in Andhra Pradesh and Point Calimere is in Tamil Nadu.",
+    "section": "wildlife"
+  },
+  {
+    "id": "keralam-18",
+    "q": "Koodiyattam, recognised by UNESCO as intangible cultural heritage, is a form of:",
+    "options": [
+      "Martial art of Manipur",
+      "Puppet show of Rajasthan",
+      "Mask dance of Ladakh",
+      "Sanskrit theatre of Keralam"
+    ],
+    "answer": 3,
+    "explain": "Koodiyattam is performed by the Chakyar community in temple theatres called koothambalam. UNESCO proclaimed it in 2001.",
+    "section": "culture"
+  },
+  {
+    "id": "keralam-19",
+    "q": "Oppana, a song and dance form of Keralam, is linked with the weddings of which community?",
+    "options": [
+      "Mappila Muslims",
+      "Syrian Christians",
+      "Namboodiris",
+      "Cochin Jews"
+    ],
+    "answer": 0,
+    "explain": "Oppana is sung around the bride at Mappila Muslim weddings in Malabar. Margamkali belongs to the Syrian Christians.",
+    "section": "culture"
+  },
+  {
+    "id": "keralam-20",
+    "q": "Aranmula Kannadi, a GI-tagged product of Keralam, is a:",
+    "options": [
+      "Coir mat",
+      "Cotton saree",
+      "Metal-alloy mirror",
+      "Wooden boat"
+    ],
+    "answer": 2,
+    "explain": "Aranmula Kannadi is a hand-polished mirror made from a metal alloy in Pathanamthitta district. It is not made of glass.",
+    "section": "culture"
+  },
+  {
+    "id": "keralam-21",
+    "q": "Onam, the harvest festival of Keralam, celebrates the yearly return of which legendary king?",
+    "options": [
+      "Harishchandra",
+      "Parashurama",
+      "Vikramaditya",
+      "Mahabali"
+    ],
+    "answer": 3,
+    "explain": "Onam falls in the Malayalam month of Chingam and welcomes King Mahabali. Vishu is the new year festival in April.",
+    "section": "culture"
+  },
+  {
+    "id": "keralam-22",
+    "q": "The Thrissur Pooram festival of Keralam is held at which temple?",
+    "options": [
+      "Guruvayur Temple",
+      "Vadakkunnathan Temple",
+      "Sabarimala Temple",
+      "Sree Padmanabhaswamy Temple"
+    ],
+    "answer": 1,
+    "explain": "The Pooram takes place at the Vadakkunnathan (Shiva) temple ground in Thrissur. It is known for rows of decorated elephants and fireworks.",
+    "section": "heritage"
+  },
+  {
+    "id": "keralam-23",
+    "q": "In which church of Keralam was Vasco da Gama first buried?",
+    "options": [
+      "Palayoor Church, Thrissur",
+      "Our Lady of Lourdes Cathedral, Thrissur",
+      "St. Francis Church, Fort Kochi",
+      "Basilica of Our Lady of Dolours, Thrissur"
+    ],
+    "answer": 2,
+    "explain": "Vasco da Gama died at Kochi in 1524 and was buried at St. Francis Church. His remains were later taken to Portugal.",
+    "section": "heritage"
+  },
+  {
+    "id": "keralam-24",
+    "q": "Monazite, found in the beach sands of Chavara in Keralam, is an important source of:",
+    "options": [
+      "Thorium",
+      "Copper",
+      "Lithium",
+      "Zinc"
+    ],
+    "answer": 0,
+    "explain": "Monazite contains thorium, the fuel planned for the third stage of India's nuclear programme. Chavara sand also has ilmenite, rutile and zircon.",
+    "section": "economy"
+  },
+  {
+    "id": "keralam-25",
+    "q": "India's first indigenous aircraft carrier, INS Vikrant, was built at which shipyard?",
+    "options": [
+      "Mazagon Dock, Mumbai",
+      "Garden Reach Shipbuilders, Kolkata",
+      "Cochin Shipyard, Kochi",
+      "Hindustan Shipyard, Visakhapatnam"
+    ],
+    "answer": 2,
+    "explain": "Cochin Shipyard Limited built INS Vikrant, commissioned in September 2022. The Southern Naval Command is also based at Kochi.",
+    "section": "economy"
+  },
+  {
+    "id": "keralam-26",
+    "q": "The Vikram Sarabhai Space Centre of ISRO is located at:",
+    "options": [
+      "Thiruvananthapuram",
+      "Sriharikota",
+      "Bengaluru",
+      "Mahendragiri"
+    ],
+    "answer": 0,
+    "explain": "VSSC at Thiruvananthapuram develops launch vehicles. The launch centre is at Sriharikota and ISRO headquarters is at Bengaluru.",
+    "section": "economy"
+  },
+  {
+    "id": "keralam-27",
+    "q": "Which state is the largest producer of natural rubber in India?",
+    "options": [
+      "Assam",
+      "Tripura",
+      "Tamil Nadu",
+      "Keralam"
+    ],
+    "answer": 3,
+    "explain": "Keralam grows most of India's natural rubber, and the Rubber Board is at Kottayam. Tripura is the second largest producer.",
+    "section": "economy"
+  },
+  {
+    "id": "keralam-28",
+    "q": "Vizhinjam, India's first deep-water container transshipment port, is in which state?",
+    "options": [
+      "Tamil Nadu",
+      "Keralam",
+      "Andhra Pradesh",
+      "Maharashtra"
+    ],
+    "answer": 1,
+    "explain": "Vizhinjam is near Thiruvananthapuram and was commissioned in May 2025. It is a state government port; Kochi is the major port of the state.",
+    "section": "economy"
+  }
+]

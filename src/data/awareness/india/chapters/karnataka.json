@@ -1,0 +1,1204 @@
+{
+  "id": "karnataka",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "At a Glance",
+      "icon": "📌",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "State profile",
+          "rows": [
+            [
+              "Formation",
+              "1 November 1956 as Mysore State; renamed Karnataka on 1 November 1973. 1 November is celebrated as Kannada Rajyotsava"
+            ],
+            [
+              "Capital",
+              "Bengaluru"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Sudha Yadav"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "D. K. Shivakumar"
+            ],
+            [
+              "Area",
+              "1,91,791 sq km (6th largest state)"
+            ],
+            [
+              "Population and literacy (Census 2011)",
+              "About 6.11 crore; literacy 75.36%"
+            ],
+            [
+              "Districts",
+              "31 in 4 divisions (Bengaluru, Mysuru, Belagavi, Kalaburagi). Vijayanagara, carved out of Ballari, became the 31st in 2021"
+            ],
+            [
+              "Largest and smallest district (area)",
+              "Belagavi; Bengaluru Urban"
+            ],
+            [
+              "Legislature",
+              "Bicameral: Assembly 224, Council 75"
+            ],
+            [
+              "Parliament",
+              "28 Lok Sabha and 12 Rajya Sabha seats"
+            ],
+            [
+              "High Court",
+              "Karnataka High Court, Bengaluru (earlier the High Court of Mysore); permanent benches at Dharwad and Kalaburagi"
+            ],
+            [
+              "Languages",
+              "Kannada (official; classical language since 2008); also Tulu, Konkani, Kodava, Telugu, Tamil, Urdu"
+            ],
+            [
+              "Neighbours",
+              "Maharashtra, Goa, Telangana, Andhra Pradesh, Tamil Nadu, Keralam; Arabian Sea on the west"
+            ],
+            [
+              "Coastline",
+              "320 km by the traditional figure; 343.30 km after the recent re-measurement"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Indian elephant"
+            ],
+            [
+              "Bird",
+              "Indian roller (Neelkanth)"
+            ],
+            [
+              "Tree",
+              "Sandalwood"
+            ],
+            [
+              "Flower",
+              "Lotus"
+            ],
+            [
+              "Emblem",
+              "Gandaberunda, the mythical two-headed bird"
+            ],
+            [
+              "State song",
+              "Jaya Bharata Jananiya Tanujate, by Kuvempu"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Cities and their nicknames",
+          "headers": [
+            "City / area",
+            "Known as"
+          ],
+          "rows": [
+            [
+              "Bengaluru",
+              "Silicon Valley of India, Garden City, Science City, Electronic Capital of India"
+            ],
+            [
+              "Mysuru",
+              "Sandalwood City, Cultural Capital of Karnataka, City of Palaces"
+            ],
+            [
+              "Kodagu (Coorg)",
+              "Scotland of India"
+            ],
+            [
+              "Mangaluru",
+              "Cradle of Indian Banking, Ice Cream Capital, Gateway of Karnataka"
+            ],
+            [
+              "Chitradurga",
+              "Fort City (Kote Nadu)"
+            ],
+            [
+              "Shivamogga",
+              "Gateway of Malenadu"
+            ],
+            [
+              "Dharwad",
+              "Home of universities; Dharwad pedha"
+            ],
+            [
+              "Sakleshpur",
+              "Poor Man's Ooty"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "1956 is not the year of the name",
+          "text": "The state was **formed in 1956** but was called **Mysore State** until **1973**. If the question asks when it was *renamed* Karnataka, the answer is **1 November 1973**."
+        },
+        {
+          "type": "bullets",
+          "title": "Border districts worth knowing",
+          "items": [
+            "**Belagavi** touches Maharashtra and Goa.",
+            "**Bidar** and **Kalaburagi** touch Maharashtra and Telangana.",
+            "**Raichur** touches Telangana and Andhra Pradesh; **Kolar** touches Andhra Pradesh and Tamil Nadu.",
+            "**Chamarajanagar** touches Tamil Nadu and Keralam.",
+            "The longest land border is with **Maharashtra**."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history-dynasties",
+      "title": "History and Dynasties",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Dynasties in order",
+          "items": [
+            [
+              "3rd century BCE",
+              "Chandragupta Maurya is said to have spent his last days at Shravanabelagola as a Jain ascetic"
+            ],
+            [
+              "345-540 CE",
+              "Kadambas of Banavasi, the first dynasty to use Kannada in administration"
+            ],
+            [
+              "350-1000 CE",
+              "Western Gangas; Chavundaraya raises the Gomateshwara statue about 981 CE"
+            ],
+            [
+              "543-753 CE",
+              "Chalukyas of Badami: Badami, Aihole and Pattadakal. Pulakeshin II defeats Harsha"
+            ],
+            [
+              "753-973 CE",
+              "Rashtrakutas of Manyakheta (Malkhed, Kalaburagi)"
+            ],
+            [
+              "11th-14th century",
+              "Hoysalas of Dwarasamudra (Halebidu): star-shaped soapstone temples"
+            ],
+            [
+              "1336-1646",
+              "Vijayanagara Empire, founded by Harihara and Bukka; capital Hampi"
+            ],
+            [
+              "1347 onwards",
+              "Bahmani Sultanate at Kalaburagi and then Bidar; later the Adil Shahis of Vijayapura"
+            ],
+            [
+              "1761-1799",
+              "Hyder Ali and Tipu Sultan rule from Srirangapatna; Tipu dies in the Fourth Anglo-Mysore War (1799)"
+            ],
+            [
+              "1956 and 1973",
+              "Kannada-speaking areas unite as Mysore State; renamed Karnataka"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Place and builder",
+          "headers": [
+            "Place",
+            "Dynasty / ruler"
+          ],
+          "rows": [
+            [
+              "Badami, Aihole, Pattadakal",
+              "Early (Badami) Chalukyas"
+            ],
+            [
+              "Shravanabelagola",
+              "Western Gangas"
+            ],
+            [
+              "Belur, Halebidu, Somanathapura",
+              "Hoysalas"
+            ],
+            [
+              "Hampi",
+              "Vijayanagara Empire"
+            ],
+            [
+              "Gol Gumbaz, Vijayapura (Bijapur)",
+              "Adil Shahis: tomb of Mohammed Adil Shah"
+            ],
+            [
+              "Bidar Fort",
+              "Bahmani and Barid Shahi Sultanates"
+            ],
+            [
+              "Srirangapatna",
+              "Tipu Sultan"
+            ],
+            [
+              "Mysuru Palace",
+              "Wadiyars"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Order of the big dynasties",
+          "phrase": "Kind Gangas Chalk Rocks, Hoysalas Visit",
+          "letters": [
+            [
+              "Kind",
+              "Kadambas (Banavasi)"
+            ],
+            [
+              "Gangas",
+              "Western Gangas (Talakadu)"
+            ],
+            [
+              "Chalk",
+              "Chalukyas (Badami)"
+            ],
+            [
+              "Rocks",
+              "Rashtrakutas (Manyakheta)"
+            ],
+            [
+              "Hoysalas",
+              "Hoysalas (Halebidu)"
+            ],
+            [
+              "Visit",
+              "Vijayanagara (Hampi)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "An early lead in electricity",
+          "text": "The **Shivanasamudra** hydel station on the Kaveri (1902) first sent power to the **Kolar Gold Fields**. In **1905** Bengaluru became the first city in Asia to have **electric streetlights**."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Rivers, Waterfalls, Lakes and Hills",
+      "icon": "🏞️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Most of Karnataka lies on the **Deccan Plateau**. From west to east there are three belts: the narrow **coastal plain (Karavali)**, the **Western Ghats or Malnad**, and the **eastern plains (Bayaluseeme / Maidan)**. The climate is tropical monsoon on the coast and Ghats and tropical savanna to semi-arid inland. The highest peak is **Mullayanagiri (about 1,925 m)** in Chikkamagaluru."
+        },
+        {
+          "type": "table",
+          "title": "River systems",
+          "headers": [
+            "River",
+            "Rises at",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Kaveri",
+              "Talakaveri, Brahmagiri hills, Kodagu",
+              "Dakshina Ganga of the state; tributaries Hemavathi, Harangi, Kabini, Shimsha, Arkavathi"
+            ],
+            [
+              "Krishna",
+              "Near Mahabaleshwar, Maharashtra",
+              "Tributaries here: Bhima, Ghataprabha, Malaprabha, Tungabhadra"
+            ],
+            [
+              "Tungabhadra",
+              "Tunga and Bhadra meet at Koodli, Shivamogga",
+              "Hampi stands on its bank"
+            ],
+            [
+              "Pennar (Uttara Pinakini)",
+              "Nandi Hills, Chikkaballapur",
+              "Flows on to Andhra Pradesh"
+            ],
+            [
+              "Sharavathi",
+              "Western Ghats, Shivamogga district",
+              "Flows west; Jog Falls"
+            ],
+            [
+              "Kali",
+              "Western Ghats, Uttara Kannada",
+              "Flows west past Kaiga to Karwar"
+            ],
+            [
+              "Netravati",
+              "Western Ghats",
+              "Flows west to Mangaluru"
+            ],
+            [
+              "Mahadayi",
+              "Bhimgad, Belagavi district",
+              "Becomes the Mandovi in Goa"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Waterfall and river",
+          "headers": [
+            "Waterfall",
+            "River"
+          ],
+          "rows": [
+            [
+              "Jog (Gersoppa) Falls, 253 m",
+              "Sharavathi"
+            ],
+            [
+              "Kunchikal Falls",
+              "Varahi"
+            ],
+            [
+              "Shivanasamudra (Gaganachukki, Bharachukki)",
+              "Kaveri"
+            ],
+            [
+              "Gokak Falls",
+              "Ghataprabha"
+            ],
+            [
+              "Magod Falls",
+              "Bedti (Gangavalli)"
+            ],
+            [
+              "Unchalli (Keppa / Lushington) Falls",
+              "Aghanashini"
+            ],
+            [
+              "Barkana Falls",
+              "Sita"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "City and river",
+          "headers": [
+            "City",
+            "River"
+          ],
+          "rows": [
+            [
+              "Shivamogga",
+              "Tunga"
+            ],
+            [
+              "Bhadravathi",
+              "Bhadra"
+            ],
+            [
+              "Hosapete (Hospet), Hampi",
+              "Tungabhadra"
+            ],
+            [
+              "Srirangapatna",
+              "Kaveri"
+            ],
+            [
+              "Bagalkot",
+              "Ghataprabha"
+            ],
+            [
+              "Mangaluru",
+              "Netravati and Gurupura"
+            ],
+            [
+              "Karwar",
+              "Kali"
+            ],
+            [
+              "Honnavar",
+              "Sharavathi"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Hills and lakes",
+          "rows": [
+            [
+              "Peaks",
+              "Mullayanagiri, Baba Budangiri, Kudremukh, Kodachadri, Pushpagiri (Kumara Parvatha)"
+            ],
+            [
+              "Savandurga",
+              "Near Magadi; counted among the largest monolith hills in Asia"
+            ],
+            [
+              "Madhugiri",
+              "Tumakuru district; another giant monolith with a hill fort"
+            ],
+            [
+              "Nandi Hills",
+              "Chikkaballapur; hill fort and river source"
+            ],
+            [
+              "Chamundi Hills",
+              "Mysuru; Chamundeshwari temple and the giant Nandi"
+            ],
+            [
+              "Vindhyagiri and Chandragiri",
+              "The two hills of Shravanabelagola: Gomateshwara statue on the first, Chandragupta Maurya link on the second"
+            ],
+            [
+              "Bengaluru lakes",
+              "Bellandur, Madiwala, Nagavara, Hesaraghatta"
+            ],
+            [
+              "Other lakes",
+              "Pampa Sarovar (Anegundi), Lingambudhi (Mysuru), Pilikula (Mangaluru)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Highest vs most famous waterfall",
+          "text": "**Kunchikal Falls (Varahi river)** is usually listed as India's highest tiered waterfall. **Jog Falls (Sharavathi river)** is the more famous one. Jog is formed by four streams: **Raja, Rani, Roarer and Rocket**."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dam and river",
+          "headers": [
+            "Dam",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Krishna Raja Sagar (KRS)",
+              "Kaveri",
+              "Near Mysuru; Sir M. Visvesvaraya; Brindavan Gardens"
+            ],
+            [
+              "Almatti (Lal Bahadur Shastri Sagar)",
+              "Krishna",
+              "Upper Krishna Project"
+            ],
+            [
+              "Narayanpur (Basava Sagar)",
+              "Krishna",
+              "Downstream of Almatti"
+            ],
+            [
+              "Tungabhadra",
+              "Tungabhadra",
+              "Near Hosapete; shared with Andhra Pradesh and Telangana"
+            ],
+            [
+              "Linganamakki",
+              "Sharavathi",
+              "Feeds the Sharavathi hydel station"
+            ],
+            [
+              "Supa",
+              "Kali",
+              "Uttara Kannada"
+            ],
+            [
+              "Hemavathi (Gorur)",
+              "Hemavathi",
+              "Hassan; tributary of the Kaveri"
+            ],
+            [
+              "Kabini",
+              "Kabini",
+              "Near the Nagarahole forest"
+            ],
+            [
+              "Vani Vilasa Sagara (Mari Kanive)",
+              "Vedavathi",
+              "Chitradurga; one of the state's oldest dams"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Power stations",
+          "headers": [
+            "Type",
+            "Plants"
+          ],
+          "rows": [
+            [
+              "Nuclear",
+              "Kaiga, Uttara Kannada: 4 x 220 MW running; units 5 and 6 (700 MW each) under construction since 2026"
+            ],
+            [
+              "Thermal",
+              "Raichur, Yermarus (Raichur district), Ballari"
+            ],
+            [
+              "Hydro",
+              "Sharavathi, Nagjhari (Kali river), Almatti, Shivanasamudra"
+            ],
+            [
+              "Solar",
+              "Pavagada solar park, Tumakuru district"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Dams on their rivers",
+          "phrase": "KRS Kept Kaveri; Almatti Kept Krishna; Supa Kept Kali",
+          "letters": [
+            [
+              "KRS",
+              "Krishna Raja Sagar on the Kaveri"
+            ],
+            [
+              "Almatti",
+              "Almatti on the Krishna"
+            ],
+            [
+              "Supa",
+              "Supa on the Kali"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Krishna Raja Sagar is NOT on the Krishna",
+          "text": "Despite the name, **Krishna Raja Sagar** stands on the **Kaveri**. It is named after King **Krishnaraja Wadiyar IV**. The big dam on the **Krishna** is **Almatti**."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Wildlife and Wetlands",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "National parks (5)",
+          "headers": [
+            "Park",
+            "Where",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Bandipur",
+              "Chamarajanagar",
+              "Tiger reserve since 1973, one of the first nine under Project Tiger"
+            ],
+            [
+              "Nagarahole (Rajiv Gandhi)",
+              "Kodagu and Mysuru",
+              "Tigers and large elephant herds near the Kabini"
+            ],
+            [
+              "Anshi",
+              "Uttara Kannada",
+              "Part of Kali Tiger Reserve; black panthers"
+            ],
+            [
+              "Bannerghatta",
+              "Near Bengaluru",
+              "Zoo, safari and India's first butterfly park"
+            ],
+            [
+              "Kudremukh",
+              "Chikkamagaluru and nearby",
+              "Lion-tailed macaque; shola grassland"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tiger reserves (5, as of 2026)",
+          "rows": [
+            [
+              "Bandipur",
+              "Chamarajanagar"
+            ],
+            [
+              "Nagarahole",
+              "Kodagu and Mysuru"
+            ],
+            [
+              "Bhadra",
+              "Chikkamagaluru and Shivamogga"
+            ],
+            [
+              "Kali (earlier Anshi-Dandeli)",
+              "Uttara Kannada"
+            ],
+            [
+              "BRT (Biligiri Rangaswamy Temple)",
+              "Chamarajanagar; home of the Soliga tribe"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Ramsar sites",
+          "headers": [
+            "Site",
+            "Designated"
+          ],
+          "rows": [
+            [
+              "Ranganathittu Bird Sanctuary, on the Kaveri",
+              "2022"
+            ],
+            [
+              "Magadi Kere Conservation Reserve, Gadag",
+              "2024"
+            ],
+            [
+              "Ankasamudra Bird Conservation Reserve, Vijayanagara",
+              "2024"
+            ],
+            [
+              "Aghanashini Estuary, Uttara Kannada",
+              "2024"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Wildlife sanctuaries by theme",
+          "rows": [
+            [
+              "Blackbuck",
+              "Ranebennur"
+            ],
+            [
+              "Sloth bear",
+              "Daroji, Gudekote"
+            ],
+            [
+              "Chinkara",
+              "Yadahalli"
+            ],
+            [
+              "Birds",
+              "Ranganathittu, Ghataprabha"
+            ],
+            [
+              "Vultures",
+              "Ramadevara Betta, the first vulture sanctuary in India"
+            ],
+            [
+              "Western Ghats forests",
+              "Talakaveri, Brahmagiri, Pushpagiri, Someshwara, Mookambika, Sharavathi Valley, Shettihalli, Bhimgad"
+            ],
+            [
+              "Southern and dry forests",
+              "Cauvery, Malai Mahadeshwara, Melkote, Rangayyanadurga, Bukkapatna, Kamasandra"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Elephants and the Nilgiris",
+          "text": "Karnataka has the **largest elephant population** of any Indian state. Bandipur and Nagarahole are part of the **Nilgiri Biosphere Reserve**, shared with Tamil Nadu and Keralam."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Festivals, Crafts and Tribes",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Folk dance and its setting",
+          "headers": [
+            "Form",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "Yakshagana",
+              "Night-long dance drama of the coast with large headgear"
+            ],
+            [
+              "Dollu Kunitha",
+              "Vigorous drum dance of the Kuruba community"
+            ],
+            [
+              "Huli Vesha",
+              "Tiger-mask dance of coastal Karnataka at Dasara"
+            ],
+            [
+              "Bhuta Kola",
+              "Spirit worship dance of Tulu Nadu"
+            ],
+            [
+              "Veeragase",
+              "Shaiva dance celebrating Veerabhadra"
+            ],
+            [
+              "Kamsale",
+              "Cymbal dance by devotees of Male Mahadeshwara"
+            ],
+            [
+              "Togalu Gombeyaata",
+              "Leather shadow puppetry"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals",
+          "rows": [
+            [
+              "Mysuru Dasara",
+              "The state festival (Nada Habba): ten days ending with the Jamboo Savari elephant procession"
+            ],
+            [
+              "Ugadi",
+              "Kannada New Year"
+            ],
+            [
+              "Kambala",
+              "Buffalo race in slushy fields of the coast"
+            ],
+            [
+              "Karaga",
+              "Night procession in Bengaluru linked to Draupadi"
+            ],
+            [
+              "Hampi Utsav",
+              "Cultural festival at the Vijayanagara ruins"
+            ],
+            [
+              "Pattadakal Dance Festival",
+              "Classical dance before the Chalukya temples"
+            ],
+            [
+              "Mahamastakabhisheka",
+              "Head-anointing of Gomateshwara once in 12 years"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "GI products",
+          "headers": [
+            "Group",
+            "Products"
+          ],
+          "rows": [
+            [
+              "Textiles",
+              "Mysore silk, Ilkal sarees, Molakalmuru sarees, Udupi sarees, Guledgudd khana, Navalgund durries"
+            ],
+            [
+              "Embroidery",
+              "Kasuti (Dharwad region), Sandur Lambani"
+            ],
+            [
+              "Crafts",
+              "Channapatna toys, Bidriware (Bidar), Kinhal toys, Mysore rosewood inlay, Ganjifa cards, Mysore paintings, bronzeware"
+            ],
+            [
+              "Sandalwood range",
+              "Mysore sandal soap, sandalwood oil, agarbathi"
+            ],
+            [
+              "Coffee",
+              "Coorg Arabica, Chikmagalur Arabica, Baba Budangiri Arabica, Monsooned Malabar"
+            ],
+            [
+              "Fruit",
+              "Coorg orange, Nanjanagud banana, Kamalapur red banana, Appemidi and Kari Ishad mango, Devanahalli pomelo, Indi lime, Bangalore blue grapes"
+            ],
+            [
+              "Spices and food",
+              "Byadagi chilli, Coorg green cardamom, Malabar pepper, Sirsi supari, Dharwad pedha, Gulbarga tur dal, Udupi mattu gulla brinjal, Bangalore rose onion"
+            ],
+            [
+              "Flowers and leaf",
+              "Mysore, Udupi and Hadagali jasmine; Mysore betel leaf"
+            ],
+            [
+              "Shared",
+              "Kolhapuri chappal (with Maharashtra)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Painting, dress and tribes",
+          "rows": [
+            [
+              "Painting",
+              "Mysore painting, Badami cave murals, Chittara art (Shivamogga region)"
+            ],
+            [
+              "Women",
+              "Mysore silk saree, Ilkal saree, langa davani, Kodava saree (pleats at the back)"
+            ],
+            [
+              "Men",
+              "Panche (dhoti), angavastram, Mysuru peta (turban)"
+            ],
+            [
+              "PVTGs",
+              "Jenu Kuruba and Koraga"
+            ],
+            [
+              "Other tribes",
+              "Soliga, Yerava, Iruliga, Hakki-Pikki, Gond, Siddi (people of African origin, in Uttara Kannada)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "UNESCO Sites and Temples",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "UNESCO World Heritage Sites",
+          "headers": [
+            "Site",
+            "Year",
+            "Type"
+          ],
+          "rows": [
+            [
+              "Group of Monuments at Hampi",
+              "1986",
+              "Cultural"
+            ],
+            [
+              "Group of Monuments at Pattadakal",
+              "1987",
+              "Cultural"
+            ],
+            [
+              "Western Ghats (shared)",
+              "2012",
+              "Natural"
+            ],
+            [
+              "Sacred Ensembles of the Hoysalas",
+              "2023",
+              "Cultural"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Temples to pair",
+          "headers": [
+            "Place",
+            "Temple"
+          ],
+          "rows": [
+            [
+              "Belur",
+              "Chennakeshava Temple"
+            ],
+            [
+              "Halebidu",
+              "Hoysaleswara Temple"
+            ],
+            [
+              "Somanathapura",
+              "Keshava Temple"
+            ],
+            [
+              "Hampi",
+              "Virupaksha Temple; Vittala Temple with the stone chariot"
+            ],
+            [
+              "Pattadakal",
+              "Virupaksha, Mallikarjuna, Papanatha, Galaganatha"
+            ],
+            [
+              "Aihole",
+              "Durga Temple, Lad Khan Temple"
+            ],
+            [
+              "Badami",
+              "Rock-cut caves 1 to 4"
+            ],
+            [
+              "Sringeri",
+              "Sharada Peetham (founded by Adi Shankara) and Vidyashankara Temple"
+            ],
+            [
+              "Udupi",
+              "Sri Krishna Temple with the Kanakana Kindi window"
+            ],
+            [
+              "Murudeshwar",
+              "Tall Shiva statue and Raja Gopura by the sea"
+            ],
+            [
+              "Gokarna",
+              "Mahabaleshwara Temple"
+            ],
+            [
+              "Dharmasthala",
+              "Manjunatha Temple"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "The Hoysala trio",
+          "text": "The 2023 UNESCO listing covers exactly three temples: **Belur, Halebidu and Somanathapura**. It became India's **42nd** World Heritage Site."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other landmarks",
+          "rows": [
+            [
+              "Gomateshwara, Shravanabelagola",
+              "About 57 ft (17 m) monolithic statue of Bahubali"
+            ],
+            [
+              "Gol Gumbaz, Vijayapura",
+              "One of the largest domes in the world, with a whispering gallery"
+            ],
+            [
+              "Lalbagh rock, Bengaluru",
+              "Peninsular gneiss about 3,000 million years old; National Geological Monument"
+            ],
+            [
+              "St Mary's Islands, near Udupi",
+              "Columnar basalt; National Geological Monument"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-institutions",
+      "title": "Economy and Institutions",
+      "icon": "🏭",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Farm, soil and minerals",
+          "rows": [
+            [
+              "Soils",
+              "Red (largest area), black (north), laterite (Ghats), coastal alluvial"
+            ],
+            [
+              "Coffee",
+              "Largest producer in India; Kodagu leads, then Chikkamagaluru and Hassan"
+            ],
+            [
+              "Silk",
+              "Leading raw silk state"
+            ],
+            [
+              "Gold",
+              "Hutti mine (Raichur) is working; Kolar Gold Fields closed in 2001"
+            ],
+            [
+              "Iron ore",
+              "Ballari-Sandur belt; also Kudremukh, where mining has stopped"
+            ],
+            [
+              "Other minerals",
+              "Manganese, chromite, copper, limestone, dolomite, bauxite, granite"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Institutes",
+          "headers": [
+            "City",
+            "Institutes"
+          ],
+          "rows": [
+            [
+              "Bengaluru: science",
+              "IISc, ISRO headquarters, JNCASR, Raman Research Institute, Indian Institute of Astrophysics, NCBS"
+            ],
+            [
+              "Bengaluru: defence and aviation",
+              "HAL, BEL, NAL, ADA (designed LCA Tejas), GTRE (DRDO aircraft engine lab)"
+            ],
+            [
+              "Bengaluru: other",
+              "NIMHANS, IIM Bangalore, NLSIU"
+            ],
+            [
+              "Mysuru",
+              "CFTRI (food technology), Oriental Research Institute (1891; holds the Arthashastra manuscript)"
+            ],
+            [
+              "Surathkal and Dharwad",
+              "NIT Karnataka; IIT Dharwad"
+            ],
+            [
+              "Hampi",
+              "Kannada University"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Transport and sport",
+          "rows": [
+            [
+              "International airports",
+              "Kempegowda (Bengaluru), Mangaluru"
+            ],
+            [
+              "Other airports",
+              "Mysuru, Hubballi, Belagavi, Kalaburagi, Bidar, Shivamogga"
+            ],
+            [
+              "Major port",
+              "New Mangalore Port, Panambur"
+            ],
+            [
+              "Stadiums",
+              "M. Chinnaswamy (cricket), Sree Kanteerava and KSHA Hockey Stadium in Bengaluru; Mangala Stadium, Mangaluru"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Banking angle",
+          "text": "Coastal Karnataka is the **Cradle of Indian Banking**: **Canara Bank**, **Syndicate Bank**, **Corporation Bank**, **Vijaya Bank** and **Karnataka Bank** all began there. Today **Canara Bank** has its head office in **Bengaluru** and Karnataka Bank in **Mangaluru**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Formed as Mysore State on 1 November 1956; renamed Karnataka on 1 November 1973.",
+    "Capital Bengaluru; 224 Assembly, 75 Council, 28 Lok Sabha and 12 Rajya Sabha seats.",
+    "Symbols: elephant, Indian roller, sandalwood tree, lotus.",
+    "High Court at Bengaluru with benches at Dharwad and Kalaburagi.",
+    "Highest peak: Mullayanagiri (about 1,925 m), Chikkamagaluru.",
+    "Kaveri rises at Talakaveri (Kodagu); KRS dam is on the Kaveri, Almatti on the Krishna.",
+    "Jog Falls is on the Sharavathi; Kunchikal Falls on the Varahi.",
+    "Kaiga nuclear plant is in Uttara Kannada district on the Kali river.",
+    "Five national parks: Bandipur, Nagarahole, Anshi, Bannerghatta, Kudremukh.",
+    "Five tiger reserves: Bandipur, Nagarahole, Bhadra, Kali, BRT.",
+    "Ramsar sites: Ranganathittu (2022), Magadi Kere, Ankasamudra and Aghanashini (2024).",
+    "UNESCO: Hampi 1986, Pattadakal 1987, Western Ghats 2012, Hoysala temples 2023.",
+    "Yakshagana is the dance drama of the coast; Dollu Kunitha is a drum dance.",
+    "PVTGs of Karnataka: Jenu Kuruba and Koraga.",
+    "India's largest coffee producer; Kodagu is the top coffee district.",
+    "Hutti is the working gold mine; Kolar Gold Fields closed in 2001."
+  ],
+  "mindmap": {
+    "center": "Karnataka",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Capital: Bengaluru",
+          "1956, renamed 1973",
+          "31 districts",
+          "Elephant, roller, lotus",
+          "Benches: Dharwad, Kalaburagi"
+        ]
+      },
+      {
+        "label": "Dynasties",
+        "children": [
+          "Chalukyas: Badami",
+          "Hoysalas: Belur, Halebidu",
+          "Vijayanagara: Hampi",
+          "Tipu: Srirangapatna"
+        ]
+      },
+      {
+        "label": "Rivers and dams",
+        "children": [
+          "KRS: Kaveri",
+          "Almatti: Krishna",
+          "Supa: Kali",
+          "Jog Falls: Sharavathi",
+          "Kunchikal: Varahi"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "5 national parks",
+          "5 tiger reserves",
+          "4 Ramsar sites",
+          "Most elephants in India"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Yakshagana",
+          "Mysuru Dasara",
+          "Kambala",
+          "Bidriware, Channapatna",
+          "Mysore silk, Ilkal"
+        ]
+      },
+      {
+        "label": "UNESCO",
+        "children": [
+          "Hampi 1986",
+          "Pattadakal 1987",
+          "Western Ghats 2012",
+          "Hoysala temples 2023"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "No. 1 in coffee",
+          "Hutti gold",
+          "Kaiga nuclear",
+          "New Mangalore Port",
+          "IISc, ISRO, HAL"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "The Varahi river tumbles down the tiered Kunchikal Falls in this state.",
+    "Its two particularly vulnerable tribal groups are the Jenu Kuruba and the Koraga.",
+    "Channapatna's lacquered wooden toys and Bidri metalware are both made in this state.",
+    "Coffee is said to have first reached India on this state's Baba Budangiri hills.",
+    "The Kaiga nuclear power station stands in this state, close to the Kali river.",
+    "The giant monolithic Gomateshwara statue at Shravanabelagola is in this state.",
+    "You visit this state to see Jog Falls and the Vijayanagara ruins at Hampi.",
+    "Its capital, Bengaluru, is called the Silicon Valley of India."
+  ]
+}

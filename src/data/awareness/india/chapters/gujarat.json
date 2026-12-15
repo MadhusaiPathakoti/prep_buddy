@@ -1,0 +1,1073 @@
+{
+  "id": "gujarat",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "At a Glance",
+      "icon": "📌",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "State profile",
+          "rows": [
+            [
+              "Formation",
+              "1 May 1960, when Bombay State was split into Gujarat and Maharashtra"
+            ],
+            [
+              "Capital",
+              "Gandhinagar (Ahmedabad was the first capital; the government moved in 1970)"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Acharya Devvrat"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Bhupendrabhai Patel"
+            ],
+            [
+              "Area",
+              "1,96,024 sq km (5th largest state)"
+            ],
+            [
+              "Population and literacy (Census 2011)",
+              "About 6.04 crore; literacy 78.03%"
+            ],
+            [
+              "Districts",
+              "34 (2026). Vav-Tharad, carved out of Banaskantha with headquarters at Tharad, came into being in October 2025"
+            ],
+            [
+              "Largest district",
+              "Kutch (Kachchh), also the largest district of India"
+            ],
+            [
+              "Legislature",
+              "Unicameral: 182-member Assembly"
+            ],
+            [
+              "Parliament",
+              "26 Lok Sabha and 11 Rajya Sabha seats"
+            ],
+            [
+              "High Court",
+              "Gujarat High Court, Ahmedabad (Sola), set up on 1 May 1960"
+            ],
+            [
+              "Official language",
+              "Gujarati; also Hindi, Kutchi, Sindhi, Urdu"
+            ],
+            [
+              "Neighbours",
+              "Rajasthan, Madhya Pradesh, Maharashtra; UT of Dadra and Nagar Haveli and Daman and Diu; Pakistan on the north-west"
+            ],
+            [
+              "Coastline",
+              "Longest of any state: 2,340.62 km after the recent re-measurement (about 1,600 km in older books)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Asiatic lion"
+            ],
+            [
+              "Bird",
+              "Greater flamingo"
+            ],
+            [
+              "Tree",
+              "Banyan"
+            ],
+            [
+              "Flower",
+              "Marigold (galgota)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Cities and nicknames",
+          "headers": [
+            "City",
+            "Known as"
+          ],
+          "rows": [
+            [
+              "Ahmedabad",
+              "Manchester of India; Boston of India"
+            ],
+            [
+              "Surat",
+              "Diamond City; Silk City"
+            ],
+            [
+              "Anand",
+              "Milk Capital of India (Amul)"
+            ],
+            [
+              "Jamnagar",
+              "Brass City; petroleum capital"
+            ],
+            [
+              "Vadodara",
+              "Sanskari Nagari (cultural capital)"
+            ],
+            [
+              "Bardoli",
+              "Butter City; famous for the 1928 satyagraha"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Capital and High Court are in different cities",
+          "text": "The capital is **Gandhinagar**, but the **High Court** is at **Ahmedabad**. Gujarat has **no Legislative Council**; its twin state Maharashtra has one."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Harappan Sites and History",
+      "icon": "🏺",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Indus Valley sites of Gujarat",
+          "headers": [
+            "Site",
+            "Where",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Dholavira",
+              "Khadir island, Kutch",
+              "Water reservoirs, signboard, three-part city; UNESCO site"
+            ],
+            [
+              "Lothal",
+              "Near Ahmedabad, on the Bhogavo",
+              "Dockyard, bead making, rice husk"
+            ],
+            [
+              "Surkotada",
+              "Kutch",
+              "Horse remains"
+            ],
+            [
+              "Rangpur",
+              "Surendranagar area",
+              "Rice husk; late Harappan layers"
+            ],
+            [
+              "Desalpur",
+              "Kutch",
+              "Fortified town"
+            ],
+            [
+              "Nageshwar",
+              "Coast of Saurashtra",
+              "Shell-working centre"
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Timeline",
+          "items": [
+            [
+              "3rd century BCE",
+              "Ashoka's rock edict at Girnar, Junagadh; Rudradaman adds his Sanskrit inscription in about 150 CE"
+            ],
+            [
+              "10th-13th century",
+              "Chaulukya (Solanki) kings rule from Patan; Modhera Sun Temple and Rani ki Vav"
+            ],
+            [
+              "1411",
+              "Ahmad Shah I founds Ahmedabad"
+            ],
+            [
+              "1612-13",
+              "The English set up their factory at Surat"
+            ],
+            [
+              "1869",
+              "Mahatma Gandhi is born at Porbandar (Kirti Mandir)"
+            ],
+            [
+              "1918",
+              "Kheda Satyagraha"
+            ],
+            [
+              "1928",
+              "Bardoli Satyagraha; Vallabhbhai Patel gets the title Sardar"
+            ],
+            [
+              "12 March 1930",
+              "Dandi March starts from Sabarmati Ashram, Ahmedabad"
+            ],
+            [
+              "1 May 1960",
+              "Gujarat State is formed"
+            ],
+            [
+              "2001",
+              "Bhuj earthquake, 26 January"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Harappan sites of Gujarat",
+          "phrase": "Dear Lord Surely Runs Desert Nights",
+          "letters": [
+            [
+              "Dear",
+              "Dholavira"
+            ],
+            [
+              "Lord",
+              "Lothal"
+            ],
+            [
+              "Surely",
+              "Surkotada"
+            ],
+            [
+              "Runs",
+              "Rangpur"
+            ],
+            [
+              "Desert",
+              "Desalpur"
+            ],
+            [
+              "Nights",
+              "Nageshwar"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Dock vs reservoir",
+          "text": "**Lothal** = dockyard. **Dholavira** = water management and the big signboard. Both are asked again and again."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Rivers, Lakes, Hills and Waterfalls",
+      "icon": "🏞️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Gujarat has three broad parts: the desert and salt marsh of **Kutch**, the peninsula of **Saurashtra (Kathiawar)** and the **mainland plains** beside the Gulf of Khambhat. The **Tropic of Cancer** crosses the state. Kutch and the north are arid, Saurashtra is semi-arid, and the south is humid. The highest point is the **Gorakhnath peak of Girnar** near Junagadh."
+        },
+        {
+          "type": "table",
+          "title": "Rivers",
+          "headers": [
+            "River",
+            "Source",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Narmada (Rewa)",
+              "Amarkantak, Madhya Pradesh",
+              "1,312 km; flows west in a rift valley; meets the sea near Bharuch"
+            ],
+            [
+              "Tapi",
+              "Satpura hills, Madhya Pradesh",
+              "Surat is on its bank"
+            ],
+            [
+              "Sabarmati",
+              "Aravalli hills, Rajasthan",
+              "Ahmedabad and Gandhinagar"
+            ],
+            [
+              "Mahi",
+              "Vindhyas, Madhya Pradesh",
+              "Crosses the Tropic of Cancer twice"
+            ],
+            [
+              "Machchhu",
+              "Saurashtra",
+              "Morbi; the dam failed in 1979"
+            ],
+            [
+              "Rupen, Banas, Saraswati",
+              "North Gujarat and Rajasthan side",
+              "Fade out in the Rann of Kutch without reaching the sea"
+            ],
+            [
+              "Hiran, Kim",
+              "Gir forest; south Gujarat",
+              "Smaller rivers"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes and waterfalls",
+          "rows": [
+            [
+              "Kankaria and Chandola",
+              "Ahmedabad"
+            ],
+            [
+              "Hamirsar",
+              "Bhuj"
+            ],
+            [
+              "Narayan Sarovar",
+              "Kutch; one of the five sacred lakes (Panch Sarovar)"
+            ],
+            [
+              "Ten Talav",
+              "Dabhoi, Vadodara district"
+            ],
+            [
+              "Gira and Girmal Falls",
+              "Dang district"
+            ],
+            [
+              "Zarwani and Ninai Falls",
+              "Narmada district"
+            ],
+            [
+              "Hathni Mata Falls",
+              "Panchmahal district"
+            ],
+            [
+              "Jamjir Falls",
+              "Gir Somnath district"
+            ],
+            [
+              "Zanzari Falls",
+              "Vatrak river, near Dehgam"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Hills",
+          "rows": [
+            [
+              "Girnar",
+              "Highest hills; Jain and Hindu pilgrimage, Junagadh"
+            ],
+            [
+              "Shatrunjaya",
+              "Palitana; hundreds of Jain temples"
+            ],
+            [
+              "Pavagadh",
+              "Kalika Mata temple, next to Champaner"
+            ],
+            [
+              "Saputara",
+              "Main hill station, in the Dangs"
+            ],
+            [
+              "Wilson Hills, Don",
+              "Smaller hill stations of the south"
+            ],
+            [
+              "Kalo Dungar",
+              "Highest point of Kutch, overlooking the White Rann"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "West-flowing rivers",
+          "text": "**Narmada, Tapi, Mahi and Sabarmati** all flow **west** into the Gulf of Khambhat (Arabian Sea). Most other large peninsular rivers flow east."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dam and river",
+          "headers": [
+            "Dam",
+            "River"
+          ],
+          "rows": [
+            [
+              "Sardar Sarovar (Navagam / Kevadia)",
+              "Narmada"
+            ],
+            [
+              "Ukai (Vallabh Sagar)",
+              "Tapi"
+            ],
+            [
+              "Dharoi",
+              "Sabarmati"
+            ],
+            [
+              "Dantiwada",
+              "Banas"
+            ],
+            [
+              "Kadana",
+              "Mahi"
+            ],
+            [
+              "Dholidhaja",
+              "Bhogavo"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Power stations",
+          "headers": [
+            "Type",
+            "Plants"
+          ],
+          "rows": [
+            [
+              "Nuclear",
+              "Kakrapar, near Vyara in Tapi district: 2 x 220 MW and 2 x 700 MW (the first Indian-designed 700 MW reactors)"
+            ],
+            [
+              "Hydro",
+              "Sardar Sarovar, Ukai, Kadana"
+            ],
+            [
+              "Thermal",
+              "Mundra, Wanakbori, Ukai, Gandhinagar"
+            ],
+            [
+              "Solar",
+              "Charanka (Patan), Bitta (Kutch), Khavda renewable energy park (Kutch)"
+            ],
+            [
+              "Solar village",
+              "Modhera, India's first village to run on solar power round the clock (2022)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two Kakrapars and two solar names",
+          "text": "Kakrapar is on the **Tapi**, not the Narmada. **Charanka** (Patan) was an early large solar park; the far bigger **Khavda** park is in **Kutch**."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Statue of Unity",
+          "text": "The **Statue of Unity (182 m)**, the world's tallest statue, stands beside the **Narmada** near Sardar Sarovar Dam. It honours **Sardar Patel** and was opened on **31 October 2018**. The sculptor was **Ram V. Sutar**."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Wildlife and Wetlands",
+      "icon": "🦁",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "National parks (4)",
+          "headers": [
+            "Park",
+            "Where",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Gir",
+              "Gir Somnath and Junagadh",
+              "Only wild home of the Asiatic lion: 891 lions in the state in the 2025 count"
+            ],
+            [
+              "Blackbuck (Velavadar)",
+              "Bhavnagar",
+              "Blackbuck; harrier roost"
+            ],
+            [
+              "Marine",
+              "Gulf of Kachchh, Jamnagar",
+              "India's first marine national park; corals"
+            ],
+            [
+              "Vansda (Bansda)",
+              "Navsari",
+              "Moist forest of the south"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Sanctuaries by animal",
+          "headers": [
+            "Sanctuary",
+            "Protects"
+          ],
+          "rows": [
+            [
+              "Wild Ass, Little Rann of Kutch",
+              "Indian wild ass (khur)"
+            ],
+            [
+              "Kutch Desert",
+              "Flamingo breeding ground (Flamingo City)"
+            ],
+            [
+              "Kutch (Lala-Parjan), Gaga",
+              "Great Indian bustard"
+            ],
+            [
+              "Jessore, Balaram Ambaji, Shoolpaneswar",
+              "Sloth bear"
+            ],
+            [
+              "Narayan Sarovar",
+              "Chinkara"
+            ],
+            [
+              "Barda, near Porbandar",
+              "Second home for lions"
+            ],
+            [
+              "Nal Sarovar, Thol, Khijadia",
+              "Water birds"
+            ],
+            [
+              "Purna, Girnar",
+              "Forest of the Dangs; lions of Junagadh"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Ramsar sites (5, as of 2026)",
+          "headers": [
+            "Site",
+            "Where",
+            "Year"
+          ],
+          "rows": [
+            [
+              "Nalsarovar",
+              "Ahmedabad and Surendranagar",
+              "2012"
+            ],
+            [
+              "Thol Lake",
+              "Mehsana",
+              "2021"
+            ],
+            [
+              "Wadhvana",
+              "Vadodara",
+              "2021"
+            ],
+            [
+              "Khijadia",
+              "Jamnagar",
+              "2022"
+            ],
+            [
+              "Chhari-Dhand",
+              "Kutch",
+              "2026"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Biosphere reserve",
+          "text": "The **Great Rann of Kutch** is one of India's 18 biosphere reserves (2008). It is the only one in Gujarat."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Festivals, GI Tags and Tribes",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dance and folk forms",
+          "headers": [
+            "Form",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Garba",
+              "Circular dance around a lamp at Navratri; on UNESCO's intangible heritage list since 2023"
+            ],
+            [
+              "Dandiya Raas",
+              "Stick dance linked with Krishna"
+            ],
+            [
+              "Tippani",
+              "Women beat the floor with poles; Saurashtra"
+            ],
+            [
+              "Siddi Dhamal",
+              "Dance of the Siddi community of African origin"
+            ],
+            [
+              "Bhavai",
+              "Folk theatre"
+            ],
+            [
+              "Dayro, Sugam Sangeet",
+              "Folk and light music"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals and fairs",
+          "rows": [
+            [
+              "Navratri",
+              "Nine nights of Garba"
+            ],
+            [
+              "Uttarayan",
+              "Kite festival on 14 January"
+            ],
+            [
+              "Rann Utsav",
+              "White Rann, Dhordo (Kutch), in winter"
+            ],
+            [
+              "Modhera Dance Festival",
+              "Classical dance at the Sun Temple"
+            ],
+            [
+              "Tarnetar Fair",
+              "Surendranagar; known for embroidered umbrellas"
+            ],
+            [
+              "Janmashtami",
+              "Dwarka"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "GI products and crafts",
+          "headers": [
+            "Group",
+            "Products"
+          ],
+          "rows": [
+            [
+              "Weaving",
+              "Patan patola (double ikat), Tangaliya shawl (Surendranagar), Gharchola"
+            ],
+            [
+              "Dyeing and printing",
+              "Kutch ajrakh, Jamnagari bandhani, Kutch bandhani, Pethapur printing blocks"
+            ],
+            [
+              "Embroidery",
+              "Kutch embroidery, Suf embroidery, Surat zari"
+            ],
+            [
+              "Painting",
+              "Rogan art (Nirona, Kutch), Pithora (Rathwas of Chhota Udepur), Warli (shared)"
+            ],
+            [
+              "Other crafts",
+              "Sankheda furniture, Agates of Cambay, Ambaji white marble"
+            ],
+            [
+              "Farm",
+              "Gir Kesar mango, Bhalia wheat, Kutchi kharek (dates), Amalsad chikoo"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tribes and dress",
+          "rows": [
+            [
+              "Major tribes",
+              "Bhil, Dhodia, Chaudhri, Rathwa, Gamit"
+            ],
+            [
+              "PVTGs (5)",
+              "Siddi, Padhar, Kathodi (Katkari), Kotwalia, Kolgha (Kolcha)"
+            ],
+            [
+              "Women",
+              "Chaniya choli, bandhani and patola sarees"
+            ],
+            [
+              "Men",
+              "Kediyu and chorno, paghdi (turban)"
+            ],
+            [
+              "Other textile",
+              "Mashru, a silk and cotton weave"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Pithora or Rogan?",
+          "text": "**Pithora** is a ritual wall painting of the **Rathwa** tribe. **Rogan** is cloth painting with castor-oil colours, kept alive in **Nirona** village, Kutch."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "UNESCO Sites and Temples",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "UNESCO World Heritage Sites (4)",
+          "headers": [
+            "Site",
+            "Year",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Champaner-Pavagadh Archaeological Park",
+              "2004",
+              "Panchmahal; capital of Sultan Mahmud Begada"
+            ],
+            [
+              "Rani ki Vav, Patan",
+              "2014",
+              "Stepwell built by Queen Udayamati; on the 100 rupee note"
+            ],
+            [
+              "Historic City of Ahmedabad",
+              "2017",
+              "India's first World Heritage City"
+            ],
+            [
+              "Dholavira",
+              "2021",
+              "Harappan city"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Temples and monuments",
+          "headers": [
+            "Place",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Somnath",
+              "First of the 12 Jyotirlingas; Veraval"
+            ],
+            [
+              "Dwarkadhish, Dwarka",
+              "One of the Char Dham"
+            ],
+            [
+              "Nageshwar, near Dwarka",
+              "Jyotirlinga"
+            ],
+            [
+              "Sun Temple, Modhera",
+              "Built in the time of Bhima I; on the Pushpavati river"
+            ],
+            [
+              "Rudra Mahalaya, Siddhpur",
+              "Ruins of a Solanki temple"
+            ],
+            [
+              "Taranga, Palitana, Girnar",
+              "Jain temples"
+            ],
+            [
+              "Ambaji",
+              "Shakti Peetha"
+            ],
+            [
+              "Hriday Kunj",
+              "Gandhi's home at Sabarmati Ashram"
+            ],
+            [
+              "Vadnagar",
+              "Ancient town with Buddhist remains"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "UNESCO order",
+          "phrase": "Champion Rani Aims at Dholavira: 04, 14, 17, 21",
+          "letters": [
+            [
+              "Champion",
+              "Champaner-Pavagadh, 2004"
+            ],
+            [
+              "Rani",
+              "Rani ki Vav, 2014"
+            ],
+            [
+              "Aims",
+              "Ahmedabad, 2017"
+            ],
+            [
+              "Dholavira",
+              "Dholavira, 2021"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "First heritage city",
+          "text": "**Ahmedabad (2017)** is the first Indian city on the list. **Jaipur** followed in **2019**."
+        }
+      ]
+    },
+    {
+      "id": "economy-institutions",
+      "title": "Economy, Ports and Institutions",
+      "icon": "🏭",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Farm and minerals",
+          "rows": [
+            [
+              "Soils",
+              "Black (regur), alluvial, saline and alkaline, desert"
+            ],
+            [
+              "Crops",
+              "A leading producer of cotton, groundnut, castor and cumin"
+            ],
+            [
+              "Salt",
+              "Largest producer; about three-fourths or more of India's salt"
+            ],
+            [
+              "Oil and gas",
+              "Ankleshwar, Kalol, Khambhat"
+            ],
+            [
+              "Other minerals",
+              "Bauxite, limestone, lignite, china clay, fluorite"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Industry",
+          "rows": [
+            [
+              "Jamnagar",
+              "World's largest oil refinery complex (Reliance)"
+            ],
+            [
+              "Surat",
+              "Cuts and polishes about nine of every ten diamonds in the world"
+            ],
+            [
+              "Anand",
+              "Amul (1946) and the National Dairy Development Board; White Revolution under Verghese Kurien"
+            ],
+            [
+              "Alang, Bhavnagar",
+              "One of the largest ship-breaking yards in the world"
+            ],
+            [
+              "Vadodara",
+              "Tata-Airbus C-295 aircraft plant; Koyali refinery"
+            ],
+            [
+              "Dholera",
+              "Special Investment Region and semiconductor hub"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Ports and airports",
+          "rows": [
+            [
+              "Deendayal Port (Kandla)",
+              "The only major port of the state (under the Centre)"
+            ],
+            [
+              "Mundra",
+              "Largest private port of India"
+            ],
+            [
+              "Others",
+              "Pipavav, Hazira, Dahej, Okha"
+            ],
+            [
+              "Airports",
+              "Ahmedabad (Sardar Vallabhbhai Patel International), Surat, Vadodara, Rajkot (Hirasar), Bhavnagar, Porbandar, Kandla"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Institutes and sport",
+          "rows": [
+            [
+              "Ahmedabad",
+              "IIM, National Institute of Design, Physical Research Laboratory, ISRO's Space Applications Centre"
+            ],
+            [
+              "Gandhinagar",
+              "IIT, National Forensic Sciences University, Rashtriya Raksha University, Institute for Plasma Research"
+            ],
+            [
+              "Anand",
+              "IRMA; Tribhuvan Sahkari University, the first national cooperative university"
+            ],
+            [
+              "Jamnagar",
+              "WHO Global Centre for Traditional Medicine"
+            ],
+            [
+              "Narendra Modi Stadium, Ahmedabad",
+              "World's largest cricket stadium"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Banking angle: GIFT City",
+          "text": "**GIFT City**, between Ahmedabad and Gandhinagar, has India's first **International Financial Services Centre (IFSC)**. Its regulator is the **IFSCA** (2020). The **India International Bullion Exchange** is also here."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Formed on 1 May 1960 from Bombay State; capital Gandhinagar, High Court at Ahmedabad.",
+    "182 Assembly, 26 Lok Sabha and 11 Rajya Sabha seats; no Legislative Council.",
+    "34 districts; the newest is Vav-Tharad (October 2025). Kutch is India's largest district.",
+    "Symbols: Asiatic lion, greater flamingo, banyan, marigold.",
+    "Longest coastline of any Indian state.",
+    "Lothal: dockyard; Dholavira: reservoirs; Surkotada: horse remains.",
+    "Sardar Sarovar is on the Narmada, Ukai on the Tapi, Dharoi on the Sabarmati, Kadana on the Mahi.",
+    "Kakrapar is the nuclear plant; Khavda and Charanka are solar parks.",
+    "Gir is the only wild home of the Asiatic lion (891 in 2025).",
+    "India's first marine national park is in the Gulf of Kachchh.",
+    "Five Ramsar sites: Nalsarovar, Thol, Wadhvana, Khijadia and Chhari-Dhand (2026).",
+    "UNESCO: Champaner-Pavagadh 2004, Rani ki Vav 2014, Ahmedabad 2017, Dholavira 2021.",
+    "Garba joined UNESCO's intangible heritage list in 2023.",
+    "PVTGs: Siddi, Padhar, Kathodi, Kotwalia, Kolgha.",
+    "Deendayal Port at Kandla is the major port; Mundra is the largest private port.",
+    "GIFT City hosts India's first IFSC, regulated by the IFSCA."
+  ],
+  "mindmap": {
+    "center": "Gujarat",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "1 May 1960",
+          "Capital: Gandhinagar",
+          "34 districts",
+          "Lion, flamingo, banyan",
+          "182 MLAs, no Council"
+        ]
+      },
+      {
+        "label": "Harappan sites",
+        "children": [
+          "Dholavira: reservoirs",
+          "Lothal: dockyard",
+          "Surkotada: horse",
+          "Rangpur: rice husk"
+        ]
+      },
+      {
+        "label": "Rivers and dams",
+        "children": [
+          "Sardar Sarovar: Narmada",
+          "Ukai: Tapi",
+          "Dharoi: Sabarmati",
+          "Kadana: Mahi"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Gir: Asiatic lion",
+          "Velavadar: blackbuck",
+          "Little Rann: wild ass",
+          "5 Ramsar sites"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Garba, Dandiya",
+          "Rann Utsav",
+          "Patan patola",
+          "Rogan, Pithora",
+          "5 PVTGs"
+        ]
+      },
+      {
+        "label": "UNESCO",
+        "children": [
+          "Champaner 2004",
+          "Rani ki Vav 2014",
+          "Ahmedabad 2017",
+          "Dholavira 2021"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Jamnagar refinery",
+          "Surat diamonds",
+          "Amul, Anand",
+          "Kandla, Mundra ports",
+          "GIFT City IFSC"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Queen Udayamati's stepwell, shown on the 100 rupee note, is in this state.",
+    "Rogan cloth painting survives in Nirona village of this state.",
+    "The Wild Ass Sanctuary lies in the Little Rann of this state.",
+    "The Harappan port town of Lothal, with its dockyard, is in this state.",
+    "India's first international financial services centre works from this state.",
+    "The Dandi March of 1930 began and ended inside this present-day state.",
+    "It is the only place where Asiatic lions live in the wild, in the Gir forest.",
+    "Its capital is Gandhinagar, and its folk dance Garba fills the nights of Navratri."
+  ]
+}

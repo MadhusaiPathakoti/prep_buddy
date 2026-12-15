@@ -1,0 +1,327 @@
+[
+  {
+    "id": "goa-01",
+    "q": "Goa became a full state of the Indian Union on:",
+    "options": [
+      "1 November 1956",
+      "30 May 1987",
+      "19 December 1961",
+      "20 February 1987"
+    ],
+    "answer": 1,
+    "explain": "Goa became the 25th state on 30 May 1987. 19 December 1961 is its Liberation Day, and 20 February 1987 is the statehood day of Mizoram and Arunachal Pradesh.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "goa-02",
+    "q": "Which is the smallest state of India by area?",
+    "options": [
+      "Sikkim",
+      "Nagaland",
+      "Tripura",
+      "Goa"
+    ],
+    "answer": 3,
+    "explain": "Goa covers 3,702 sq km. Sikkim is larger in area but has the smallest population.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "goa-03",
+    "q": "What is the name of the third district of Goa, notified on 31 December 2025?",
+    "options": [
+      "Kushavati",
+      "Zuari",
+      "Salcete",
+      "Mandovi"
+    ],
+    "answer": 0,
+    "explain": "Kushavati is named after a river and has its headquarters at Quepem. It was carved out of South Goa.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "goa-04",
+    "q": "Which High Court has jurisdiction over Goa?",
+    "options": [
+      "Karnataka High Court",
+      "Keralam High Court",
+      "Bombay High Court",
+      "Gujarat High Court"
+    ],
+    "answer": 2,
+    "explain": "The Bombay High Court covers Maharashtra, Goa and Dadra and Nagar Haveli and Daman and Diu. Its Goa bench sits at Porvorim.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "goa-05",
+    "q": "Which is the state animal of Goa?",
+    "options": [
+      "Sambar",
+      "Gaur",
+      "Nilgai",
+      "Indian giant squirrel"
+    ],
+    "answer": 1,
+    "explain": "The gaur or Indian bison lives in the Western Ghats forests of Goa. The Indian giant squirrel is the state animal of Maharashtra.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "goa-06",
+    "q": "The military action that freed Goa from Portuguese rule in December 1961 was called:",
+    "options": [
+      "Operation Polo",
+      "Operation Cactus",
+      "Operation Vijay",
+      "Operation Meghdoot"
+    ],
+    "answer": 2,
+    "explain": "Operation Vijay ended about 450 years of Portuguese rule. Operation Polo (1948) was the action in Hyderabad.",
+    "section": "history"
+  },
+  {
+    "id": "goa-07",
+    "q": "Who captured Goa for the Portuguese in 1510?",
+    "options": [
+      "Afonso de Albuquerque",
+      "Francisco de Almeida",
+      "Pedro Alvares Cabral",
+      "Vasco da Gama"
+    ],
+    "answer": 0,
+    "explain": "Albuquerque took Goa from the Adil Shahi Sultan of Bijapur. It later became the capital of Portuguese India.",
+    "section": "history"
+  },
+  {
+    "id": "goa-08",
+    "q": "Konkani, the official language of Goa, was added to the Eighth Schedule by which amendment?",
+    "options": [
+      "21st Amendment",
+      "56th Amendment",
+      "92nd Amendment",
+      "71st Amendment"
+    ],
+    "answer": 3,
+    "explain": "The 71st Amendment (1992) added Konkani, Manipuri and Nepali. The 21st added Sindhi, and the 56th made Goa a state.",
+    "section": "history"
+  },
+  {
+    "id": "goa-09",
+    "q": "Panaji, the capital of Goa, stands on the bank of which river?",
+    "options": [
+      "Mandovi",
+      "Chapora",
+      "Terekhol",
+      "Zuari"
+    ],
+    "answer": 0,
+    "explain": "The Mandovi, called Mahadayi in Karnataka, is the lifeline of Goa. The Zuari meets the sea near Mormugao.",
+    "section": "geography"
+  },
+  {
+    "id": "goa-10",
+    "q": "The Dudhsagar Falls on the Goa-Karnataka border is formed by which river?",
+    "options": [
+      "Zuari",
+      "Sharavathi",
+      "Mandovi",
+      "Kali"
+    ],
+    "answer": 2,
+    "explain": "Dudhsagar means 'sea of milk'. The four-tiered fall lies inside the Bhagwan Mahavir Sanctuary.",
+    "section": "geography"
+  },
+  {
+    "id": "goa-11",
+    "q": "Which river forms the northern border between Goa and Maharashtra?",
+    "options": [
+      "Talpona",
+      "Terekhol",
+      "Sal",
+      "Galgibag"
+    ],
+    "answer": 1,
+    "explain": "The Terekhol (Tiracol) river separates Goa from Sindhudurg district. Sal, Talpona and Galgibag flow in the south of the state.",
+    "section": "geography"
+  },
+  {
+    "id": "goa-12",
+    "q": "Which wetland is the Ramsar site of Goa?",
+    "options": [
+      "Carambolim Lake",
+      "Lonar Lake",
+      "Mayem Lake",
+      "Nanda Lake"
+    ],
+    "answer": 3,
+    "explain": "Nanda Lake at Curchorem was designated in 2022. Lonar Lake is a Ramsar site in Maharashtra.",
+    "section": "wildlife"
+  },
+  {
+    "id": "goa-13",
+    "q": "The Dr Salim Ali Bird Sanctuary on Chorao island is located in which state?",
+    "options": [
+      "Goa",
+      "Gujarat",
+      "Odisha",
+      "Tamil Nadu"
+    ],
+    "answer": 0,
+    "explain": "The mangrove sanctuary is on an island in the Mandovi. It is named after the ornithologist Salim Ali.",
+    "section": "wildlife"
+  },
+  {
+    "id": "goa-14",
+    "q": "Mollem National Park lies within which wildlife sanctuary area of Goa?",
+    "options": [
+      "Netravali",
+      "Bhagwan Mahavir",
+      "Cotigao",
+      "Bondla"
+    ],
+    "answer": 1,
+    "explain": "Mollem is the only national park of Goa and forms the core of the Bhagwan Mahavir Sanctuary.",
+    "section": "wildlife"
+  },
+  {
+    "id": "goa-15",
+    "q": "Fugdi and Dhalo are folk dances of which state?",
+    "options": [
+      "Punjab",
+      "Rajasthan",
+      "Goa",
+      "Gujarat"
+    ],
+    "answer": 2,
+    "explain": "Both are performed by women in Goa. Dhalo is danced on moonlit winter nights and Fugdi often at Ganesh Chaturthi.",
+    "section": "culture"
+  },
+  {
+    "id": "goa-16",
+    "q": "Feni, the first GI-tagged product of Goa, is made mainly from which fruit?",
+    "options": [
+      "Mango",
+      "Jackfruit",
+      "Kokum",
+      "Cashew apple"
+    ],
+    "answer": 3,
+    "explain": "Cashew feni, distilled from the juice of the cashew apple, received its GI tag in 2009.",
+    "section": "culture"
+  },
+  {
+    "id": "goa-17",
+    "q": "In the Goa Carnival, which figure leads the parade?",
+    "options": [
+      "King Momo",
+      "St Francis Xavier",
+      "King Neptune",
+      "Santa Claus"
+    ],
+    "answer": 0,
+    "explain": "King Momo opens the Carnival, which is held just before the Christian season of Lent.",
+    "section": "culture"
+  },
+  {
+    "id": "goa-18",
+    "q": "Shigmo is the spring festival of which state?",
+    "options": [
+      "Assam",
+      "Karnataka",
+      "Punjab",
+      "Goa"
+    ],
+    "answer": 3,
+    "explain": "Shigmo, held around Holi, is celebrated with float parades and dances such as Ghode Modni and Goff.",
+    "section": "culture"
+  },
+  {
+    "id": "goa-19",
+    "q": "The relics of St Francis Xavier are kept in which church of Goa?",
+    "options": [
+      "Church of St Cajetan",
+      "Basilica of Bom Jesus",
+      "Se Cathedral",
+      "Church of St Francis of Assisi"
+    ],
+    "answer": 1,
+    "explain": "The Basilica of Bom Jesus at Old Goa holds the saint's relics, which are shown to the public once in about ten years.",
+    "section": "heritage"
+  },
+  {
+    "id": "goa-20",
+    "q": "In which year were the Churches and Convents of Goa inscribed as a UNESCO World Heritage Site?",
+    "options": [
+      "1997",
+      "2004",
+      "1986",
+      "1983"
+    ],
+    "answer": 2,
+    "explain": "The Old Goa monuments were listed in 1986. Ajanta and Ellora were among India's first listings, in 1983.",
+    "section": "heritage"
+  },
+  {
+    "id": "goa-21",
+    "q": "The Mahadev Temple at Tambdi Surla in Goa was built in the style of which dynasty?",
+    "options": [
+      "Kadamba",
+      "Chola",
+      "Solanki",
+      "Hoysala"
+    ],
+    "answer": 0,
+    "explain": "This basalt temple in the forest is the oldest surviving temple in Goa.",
+    "section": "heritage"
+  },
+  {
+    "id": "goa-22",
+    "q": "Which is the major port of Goa?",
+    "options": [
+      "Paradip",
+      "Mormugao",
+      "Panambur",
+      "Kandla"
+    ],
+    "answer": 1,
+    "explain": "Mormugao Port at the mouth of the Zuari is known for iron ore exports. Panambur has the New Mangalore Port in Karnataka.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "goa-23",
+    "q": "The National Centre for Polar and Ocean Research is located in which state?",
+    "options": [
+      "Keralam",
+      "Andhra Pradesh",
+      "Goa",
+      "Tamil Nadu"
+    ],
+    "answer": 2,
+    "explain": "NCPOR at Vasco da Gama manages India's research stations Maitri and Bharati in Antarctica and Himadri in the Arctic.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "goa-24",
+    "q": "The Manohar International Airport is located at which place in Goa?",
+    "options": [
+      "Dabolim",
+      "Ponda",
+      "Margao",
+      "Mopa"
+    ],
+    "answer": 3,
+    "explain": "Mopa airport in North Goa was opened in December 2022 and is named after Manohar Parrikar.",
+    "section": "economy-institutions"
+  },
+  {
+    "id": "goa-25",
+    "q": "Which annual event has been hosted in Goa since 2004?",
+    "options": [
+      "International Film Festival of India",
+      "Jaipur Literature Festival",
+      "India International Trade Fair",
+      "Vibrant Global Summit"
+    ],
+    "answer": 0,
+    "explain": "IFFI has had Goa as its permanent venue since 2004. It is held in November.",
+    "section": "economy-institutions"
+  }
+]

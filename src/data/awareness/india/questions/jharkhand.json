@@ -1,0 +1,379 @@
+[
+  {
+    "id": "jharkhand-01",
+    "q": "Jharkhand became a state on 15 November 2000, a date that marks the birth anniversary of:",
+    "options": [
+      "Sidhu Murmu",
+      "Tilka Manjhi",
+      "Birsa Munda",
+      "Jaipal Singh Munda"
+    ],
+    "answer": 2,
+    "explain": "Birsa Munda was born on 15 November 1875 at Ulihatu. The day is now observed nationally as Janjatiya Gaurav Divas.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "jharkhand-02",
+    "q": "Which city is the sub-capital of Jharkhand?",
+    "options": [
+      "Dumka",
+      "Jamshedpur",
+      "Hazaribagh",
+      "Dhanbad"
+    ],
+    "answer": 0,
+    "explain": "Ranchi is the capital and Dumka, headquarters of the Santhal Pargana division, is the sub-capital.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "jharkhand-03",
+    "q": "How many elected seats does the Jharkhand Legislative Assembly have?",
+    "options": [
+      "90",
+      "70",
+      "119",
+      "81"
+    ],
+    "answer": 3,
+    "explain": "Jharkhand has 81 Assembly seats. Chhattisgarh has 90 and Uttarakhand 70; all three states were formed in 2000.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "jharkhand-04",
+    "q": "Which is the state tree of Jharkhand?",
+    "options": [
+      "Peepal",
+      "Sal",
+      "Neem",
+      "Banyan"
+    ],
+    "answer": 1,
+    "explain": "Sal is the state tree. Its flowers are central to the Sarhul festival.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "jharkhand-05",
+    "q": "Which of these states does NOT share a border with Jharkhand?",
+    "options": [
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Chhattisgarh",
+      "Odisha"
+    ],
+    "answer": 1,
+    "explain": "Jharkhand touches Bihar, Uttar Pradesh, Chhattisgarh, Odisha and West Bengal. Chhattisgarh lies between it and Madhya Pradesh.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "jharkhand-06",
+    "q": "The Santhal Hul of 1855-56, fought in present-day Jharkhand, was led by:",
+    "options": [
+      "Birsa Munda",
+      "Jatra Bhagat",
+      "Tilka Manjhi",
+      "Sidhu and Kanhu Murmu"
+    ],
+    "answer": 3,
+    "explain": "The brothers Sidhu and Kanhu led the rising from Bhognadih. Hul Diwas is marked on 30 June.",
+    "section": "history"
+  },
+  {
+    "id": "jharkhand-07",
+    "q": "Who led the tribal rising of 1899-1900 in Chota Nagpur known as \"Ulgulan\" (the Great Tumult)?",
+    "options": [
+      "Birsa Munda",
+      "Tilka Manjhi",
+      "Rani Gaidinliu",
+      "Alluri Sitarama Raju"
+    ],
+    "answer": 0,
+    "explain": "Birsa Munda led the Ulgulan. The Chotanagpur Tenancy Act of 1908 followed, to protect tribal land.",
+    "section": "history"
+  },
+  {
+    "id": "jharkhand-08",
+    "q": "Hundru Falls near Ranchi is formed by which river?",
+    "options": [
+      "Damodar",
+      "Kanchi",
+      "Subarnarekha",
+      "Sankh"
+    ],
+    "answer": 2,
+    "explain": "Hundru is on the Subarnarekha. Dassam Falls is on the Kanchi, one of its tributaries.",
+    "section": "geography"
+  },
+  {
+    "id": "jharkhand-09",
+    "q": "Which is the highest waterfall in Jharkhand?",
+    "options": [
+      "Hundru Falls",
+      "Dassam Falls",
+      "Lodh Falls",
+      "Jonha Falls"
+    ],
+    "answer": 2,
+    "explain": "Lodh Falls (Budha Ghagh) in Latehar district drops about 143 m on the Burha river.",
+    "section": "geography"
+  },
+  {
+    "id": "jharkhand-10",
+    "q": "Parasnath, the highest peak in Jharkhand, is in which district?",
+    "options": [
+      "Giridih",
+      "Latehar",
+      "Deoghar",
+      "Gumla"
+    ],
+    "answer": 0,
+    "explain": "Parasnath (about 1,365 m) is in Giridih. It is the Jain pilgrimage centre Sammed Shikharji.",
+    "section": "geography"
+  },
+  {
+    "id": "jharkhand-11",
+    "q": "Which hill station of Jharkhand is called the \"Queen of Chotanagpur\"?",
+    "options": [
+      "Trikut",
+      "Dalma",
+      "Rajrappa",
+      "Netarhat"
+    ],
+    "answer": 3,
+    "explain": "Netarhat in Latehar district is known for its sunrise and sunset views.",
+    "section": "geography"
+  },
+  {
+    "id": "jharkhand-12",
+    "q": "Maithon Dam in Jharkhand is built on which river?",
+    "options": [
+      "Damodar",
+      "Barakar",
+      "Subarnarekha",
+      "Mayurakshi"
+    ],
+    "answer": 1,
+    "explain": "Maithon and Tilaiya are on the Barakar, the main tributary of the Damodar. Panchet is on the Damodar.",
+    "section": "dams-power"
+  },
+  {
+    "id": "jharkhand-13",
+    "q": "The Damodar Valley Corporation was set up in 1948 on the model of the:",
+    "options": [
+      "Murray-Darling Basin Authority, Australia",
+      "Tennessee Valley Authority, USA",
+      "Aswan High Dam Authority, Egypt",
+      "Mekong River Commission"
+    ],
+    "answer": 1,
+    "explain": "The DVC was modelled on the TVA. It runs independent India's first multipurpose river valley project.",
+    "section": "dams-power"
+  },
+  {
+    "id": "jharkhand-14",
+    "q": "Chandil Dam in Jharkhand is built on which river?",
+    "options": [
+      "North Koel",
+      "Barakar",
+      "Sankh",
+      "Subarnarekha"
+    ],
+    "answer": 3,
+    "explain": "Chandil Dam in Seraikela-Kharsawan is part of the Subarnarekha multipurpose project.",
+    "section": "dams-power"
+  },
+  {
+    "id": "jharkhand-15",
+    "q": "Which was the first dam built by the Damodar Valley Corporation?",
+    "options": [
+      "Tilaiya",
+      "Panchet",
+      "Maithon",
+      "Konar"
+    ],
+    "answer": 0,
+    "explain": "Tilaiya opened in 1953, followed by Konar (1955), Maithon (1957) and Panchet (1959).",
+    "section": "dams-power"
+  },
+  {
+    "id": "jharkhand-16",
+    "q": "Which of these national parks is in Jharkhand?",
+    "options": [
+      "Valmiki",
+      "Simlipal",
+      "Betla",
+      "Kanger Ghati"
+    ],
+    "answer": 2,
+    "explain": "Betla is in Latehar district and is part of the Palamau Tiger Reserve. Simlipal is in Odisha and Kanger Ghati in Chhattisgarh.",
+    "section": "wildlife"
+  },
+  {
+    "id": "jharkhand-17",
+    "q": "Which tiger reserve of Jharkhand was among the nine original reserves of Project Tiger in 1973?",
+    "options": [
+      "Dalma",
+      "Hazaribagh",
+      "Palamau",
+      "Saranda"
+    ],
+    "answer": 2,
+    "explain": "Palamau was in the first group of nine. It is the only tiger reserve in Jharkhand.",
+    "section": "wildlife"
+  },
+  {
+    "id": "jharkhand-18",
+    "q": "Udhwa Lake, the first Ramsar site of Jharkhand, is in which district?",
+    "options": [
+      "Sahibganj",
+      "Dhanbad",
+      "Koderma",
+      "Palamu"
+    ],
+    "answer": 0,
+    "explain": "Udhwa Lake was listed in February 2025. It is made up of the Pataura and Berhale lakes near the Ganga.",
+    "section": "wildlife"
+  },
+  {
+    "id": "jharkhand-19",
+    "q": "Dalma Wildlife Sanctuary near Jamshedpur is best known for which animal?",
+    "options": [
+      "Lion",
+      "One-horned rhinoceros",
+      "Wild ass",
+      "Elephant"
+    ],
+    "answer": 3,
+    "explain": "Dalma is elephant country. The elephant is also the state animal of Jharkhand.",
+    "section": "wildlife"
+  },
+  {
+    "id": "jharkhand-20",
+    "q": "Which painting was the first product of Jharkhand to get a GI tag?",
+    "options": [
+      "Madhubani",
+      "Sohrai-Khovar",
+      "Saura",
+      "Pattachitra"
+    ],
+    "answer": 1,
+    "explain": "Sohrai-Khovar mural painting of the Hazaribagh area got the GI tag in 2020. Madhubani is from Bihar.",
+    "section": "culture"
+  },
+  {
+    "id": "jharkhand-21",
+    "q": "In which spring festival of Jharkhand do tribal communities offer sal flowers?",
+    "options": [
+      "Sohrai",
+      "Sarhul",
+      "Tusu Parab",
+      "Jani Shikar"
+    ],
+    "answer": 1,
+    "explain": "Sarhul welcomes spring with sal blossoms. Sohrai honours cattle, and Tusu is a Makar Sankranti harvest festival.",
+    "section": "culture"
+  },
+  {
+    "id": "jharkhand-22",
+    "q": "Which form of Chhau dance belongs to Jharkhand and is performed with masks?",
+    "options": [
+      "Mayurbhanj Chhau",
+      "Purulia Chhau",
+      "Ghumura",
+      "Seraikela Chhau"
+    ],
+    "answer": 3,
+    "explain": "Seraikela Chhau is from Jharkhand. Purulia Chhau is from West Bengal, and Mayurbhanj Chhau of Odisha uses no masks.",
+    "section": "culture"
+  },
+  {
+    "id": "jharkhand-23",
+    "q": "Baidyanath Dham in Jharkhand, counted among the 12 Jyotirlingas, is located at:",
+    "options": [
+      "Deoghar",
+      "Ranchi",
+      "Rajrappa",
+      "Hazaribagh"
+    ],
+    "answer": 0,
+    "explain": "During the Shravani Mela, kanwariyas bring Ganga water from Sultanganj in Bihar to Deoghar.",
+    "section": "heritage"
+  },
+  {
+    "id": "jharkhand-24",
+    "q": "The Chhinnamasta Temple at Rajrappa in Jharkhand stands where the Bhairavi meets which river?",
+    "options": [
+      "Barakar",
+      "Subarnarekha",
+      "Damodar",
+      "Ganga"
+    ],
+    "answer": 2,
+    "explain": "Rajrappa, in Ramgarh district, is a Shakti shrine beside a waterfall where the Bhairavi falls into the Damodar.",
+    "section": "heritage"
+  },
+  {
+    "id": "jharkhand-25",
+    "q": "Jharia in Jharkhand is famous for the mining of:",
+    "options": [
+      "Mica",
+      "Bauxite",
+      "Coking coal",
+      "Copper"
+    ],
+    "answer": 2,
+    "explain": "Jharia in Dhanbad district is India's main source of prime coking coal, which is used in making steel.",
+    "section": "economy"
+  },
+  {
+    "id": "jharkhand-26",
+    "q": "Koderma in Jharkhand is traditionally known for which mineral?",
+    "options": [
+      "Mica",
+      "Uranium",
+      "Manganese",
+      "Chromite"
+    ],
+    "answer": 0,
+    "explain": "Koderma was long called the mica capital of India. Uranium comes from Jaduguda.",
+    "section": "economy"
+  },
+  {
+    "id": "jharkhand-27",
+    "q": "The Uranium Corporation of India Limited (UCIL) has its headquarters at:",
+    "options": [
+      "Bokaro",
+      "Dhanbad",
+      "Hazaribagh",
+      "Jaduguda"
+    ],
+    "answer": 3,
+    "explain": "UCIL, under the Department of Atomic Energy, is based at Jaduguda in East Singhbhum, the site of India's first uranium mine.",
+    "section": "economy"
+  },
+  {
+    "id": "jharkhand-28",
+    "q": "The CSIR-National Metallurgical Laboratory is located in which city of Jharkhand?",
+    "options": [
+      "Ranchi",
+      "Jamshedpur",
+      "Dhanbad",
+      "Bokaro"
+    ],
+    "answer": 1,
+    "explain": "NML is in the steel city of Jamshedpur. Another CSIR laboratory, CIMFR, is in Dhanbad.",
+    "section": "institutions"
+  },
+  {
+    "id": "jharkhand-29",
+    "q": "In which city is the Indian Institute of Technology (Indian School of Mines) located?",
+    "options": [
+      "Ranchi",
+      "Dhanbad",
+      "Jamshedpur",
+      "Deoghar"
+    ],
+    "answer": 1,
+    "explain": "The Indian School of Mines, founded in 1926, became an IIT in 2016. Deoghar has the AIIMS of Jharkhand.",
+    "section": "institutions"
+  }
+]

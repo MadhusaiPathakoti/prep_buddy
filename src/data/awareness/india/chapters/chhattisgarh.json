@@ -1,0 +1,1259 @@
+{
+  "id": "chhattisgarh",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Chhattisgarh at a Glance",
+      "icon": "🌾",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Formation",
+              "1 November 2000, from Madhya Pradesh; the 26th state of India. Silver jubilee in 2025"
+            ],
+            [
+              "Capital",
+              "Raipur; the planned city Nava Raipur Atal Nagar is the new administrative centre"
+            ],
+            [
+              "Area",
+              "About 1,35,192 sq km"
+            ],
+            [
+              "Districts",
+              "33 in 5 divisions (2026); 5 new districts were added in 2022"
+            ],
+            [
+              "High Court",
+              "Bodri, Bilaspur (1 November 2000; the 19th High Court of India)"
+            ],
+            [
+              "Legislature",
+              "Unicameral: Legislative Assembly 90"
+            ],
+            [
+              "Parliament seats",
+              "Lok Sabha 11, Rajya Sabha 5"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Ramen Deka"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Vishnu Deo Sai"
+            ],
+            [
+              "Neighbours",
+              "7 states: Madhya Pradesh, Uttar Pradesh, Jharkhand, Odisha, Andhra Pradesh, Telangana, Maharashtra"
+            ],
+            [
+              "Languages",
+              "Hindi and Chhattisgarhi (official language status: 28 November 2007)"
+            ],
+            [
+              "First Chief Minister",
+              "Ajit Jogi"
+            ],
+            [
+              "Nickname",
+              "Rice Bowl of India"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Wild water buffalo"
+            ],
+            [
+              "Bird",
+              "Hill myna"
+            ],
+            [
+              "Tree",
+              "Sal"
+            ],
+            [
+              "Flower",
+              "Marigold (Genda) in most lists"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Census 2011 figures",
+          "rows": [
+            [
+              "Population",
+              "2.55 crore"
+            ],
+            [
+              "Literacy",
+              "70.28%"
+            ],
+            [
+              "Sex ratio",
+              "991 females per 1,000 males"
+            ],
+            [
+              "Scheduled Tribes",
+              "About 31% of the people"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Place nicknames",
+          "rows": [
+            [
+              "Mainpat (Surguja)",
+              "Shimla of Chhattisgarh; also called Mini Tibet for its Tibetan settlement"
+            ],
+            [
+              "Bhoramdeo (Kabirdham)",
+              "Khajuraho of Chhattisgarh"
+            ],
+            [
+              "Rajim (Gariaband)",
+              "Prayag of Chhattisgarh"
+            ],
+            [
+              "Kharod (Janjgir-Champa)",
+              "Kashi of Chhattisgarh"
+            ],
+            [
+              "Chaiturgarh (Korba)",
+              "Kashmir of Chhattisgarh"
+            ],
+            [
+              "Lafagarh (Korba)",
+              "Chittor of Chhattisgarh"
+            ],
+            [
+              "Abujhmad (Narayanpur)",
+              "Cherrapunji of Chhattisgarh"
+            ],
+            [
+              "Tapkara (Jashpur)",
+              "Naglok, land of snakes"
+            ],
+            [
+              "Ratanpur (Bilaspur)",
+              "City of ponds"
+            ],
+            [
+              "Arang (Raipur)",
+              "City of temples"
+            ],
+            [
+              "Bastar",
+              "Island of sal forests"
+            ],
+            [
+              "Jagdalpur (Bastar)",
+              "City of crossroads"
+            ],
+            [
+              "Korba",
+              "Power capital"
+            ],
+            [
+              "Bhilai (Durg)",
+              "Steel city"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "High Court is not in the capital",
+          "text": "The capital is **Raipur**, but the High Court is at **Bilaspur**. In the parent state too, the capital is **Bhopal** and the High Court is at **Jabalpur**."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History, Caves and Rock Art",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The region was known as **Dakshina Kosala**. The name Chhattisgarh is usually explained as **thirty-six forts** (garh) of the **Kalachuri** period, when **Ratanpur** was the capital. Later it came under the **Marathas of Nagpur** and then the British **Central Provinces**."
+        },
+        {
+          "type": "timeline",
+          "title": "Milestones",
+          "items": [
+            [
+              "1857",
+              "Veer Narayan Singh, zamindar of Sonakhan, is hanged at Raipur; remembered as the first martyr of the region"
+            ],
+            [
+              "1910",
+              "Bhumkal rebellion in Bastar, led by Gunda Dhur"
+            ],
+            [
+              "1 November 2000",
+              "Chhattisgarh becomes a state"
+            ],
+            [
+              "2007",
+              "Chhattisgarhi gets official language status"
+            ],
+            [
+              "2022",
+              "Five new districts take the total to 33"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Historical places",
+          "headers": [
+            "Place",
+            "District",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Sirpur",
+              "Mahasamund",
+              "Brick Lakshmana Temple (7th century) and Buddhist viharas"
+            ],
+            [
+              "Malhar",
+              "Bilaspur",
+              "Old fort town and temples"
+            ],
+            [
+              "Ratanpur",
+              "Bilaspur",
+              "Mahamaya Temple; Kalachuri capital"
+            ],
+            [
+              "Tala",
+              "Bilaspur",
+              "Devrani-Jethani temples and the Rudra Shiva image"
+            ],
+            [
+              "Bhoramdeo",
+              "Kabirdham",
+              "Shiva temple with Khajuraho-like carvings"
+            ],
+            [
+              "Barsoor",
+              "Dantewada",
+              "Twin Ganesha images, Battisa temple"
+            ],
+            [
+              "Dongargarh",
+              "Rajnandgaon",
+              "Bamleshwari Temple on a hill"
+            ],
+            [
+              "Rajim",
+              "Gariaband",
+              "Rajiv Lochan Temple"
+            ],
+            [
+              "Arang",
+              "Raipur",
+              "Bhand Deul Jain temple"
+            ],
+            [
+              "Champaran",
+              "Raipur",
+              "Birthplace of Vallabhacharya"
+            ],
+            [
+              "Girodpuri",
+              "Baloda Bazar",
+              "Birthplace of Guru Ghasidas; tall Jaitkham"
+            ],
+            [
+              "Dantewada",
+              "Dantewada",
+              "Danteshwari Temple, a Shakti shrine"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Rock art and caves",
+          "rows": [
+            [
+              "Jogimara cave, Ramgarh hills (Surguja)",
+              "Very old paintings, from before Ajanta"
+            ],
+            [
+              "Sitabenga cave, Ramgarh hills (Surguja)",
+              "Often called the oldest theatre in India"
+            ],
+            [
+              "Udkuda, Kulgaon, Khairkheda",
+              "Kanker district; human figures, animals, palm prints"
+            ],
+            [
+              "Ghodasar and Kohabaur",
+              "Koriya district"
+            ],
+            [
+              "Chitwa Dongri",
+              "Near Dalli Rajhara; a figure riding a donkey and dragon-like forms"
+            ],
+            [
+              "Kutumsar cave",
+              "Limestone cave in Kanger Valley; blind cave fish"
+            ],
+            [
+              "Kabra Pahad and Singhanpur",
+              "Raigarh district; prehistoric paintings"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Ramgarh hills",
+          "text": "Two caves side by side in Surguja: **Jogimara** = paintings, **Sitabenga** = theatre."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Location, Rivers and Waterfalls",
+      "icon": "🌊",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chhattisgarh is the only state where the **Tropic of Cancer (23.5° N)** and the **Indian Standard Time meridian (82.5° E)** cross. The tropic passes through the north of the state around **Surajpur**. The state is landlocked, with the **Mahanadi plain** in the middle, hills in the north and the **Bastar plateau** in the south."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Meridian and tropic",
+          "rows": [
+            [
+              "Tropic of Cancer states",
+              "Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram (8)"
+            ],
+            [
+              "IST meridian states",
+              "Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, Andhra Pradesh (5)"
+            ],
+            [
+              "IST meridian districts in the state",
+              "Surajpur, Korba, Janjgir-Champa, Baloda Bazar, Mahasamund, Gariaband"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "States on the Tropic of Cancer, west to east",
+          "phrase": "Great Rajas Made Cakes, Just Want Tasty Mangoes",
+          "letters": [
+            [
+              "Great",
+              "Gujarat"
+            ],
+            [
+              "Rajas",
+              "Rajasthan"
+            ],
+            [
+              "Made",
+              "Madhya Pradesh"
+            ],
+            [
+              "Cakes",
+              "Chhattisgarh"
+            ],
+            [
+              "Just",
+              "Jharkhand"
+            ],
+            [
+              "Want",
+              "West Bengal"
+            ],
+            [
+              "Tasty",
+              "Tripura"
+            ],
+            [
+              "Mangoes",
+              "Mizoram"
+            ]
+          ],
+          "note": "Only Chhattisgarh also has the IST meridian crossing the tropic inside it."
+        },
+        {
+          "type": "table",
+          "title": "Rivers",
+          "headers": [
+            "River",
+            "Source or course",
+            "Key fact"
+          ],
+          "rows": [
+            [
+              "Mahanadi (858 km)",
+              "Sihawa hills, Dhamtari",
+              "Lifeline of the state; flows to Odisha and the Bay of Bengal"
+            ],
+            [
+              "Shivnath (Seonath)",
+              "Western plateau",
+              "Longest tributary of the Mahanadi; Durg is on it"
+            ],
+            [
+              "Hasdeo",
+              "Northern hills, through Korba",
+              "Coal belt; Bango dam"
+            ],
+            [
+              "Other Mahanadi tributaries",
+              "Mand, Ib, Jonk, Ong, Tel",
+              "Ong and Tel are mostly in Odisha"
+            ],
+            [
+              "Arpa and Kharun",
+              "Local rivers",
+              "Bilaspur and Raipur cities"
+            ],
+            [
+              "Indravati",
+              "Rises in Odisha, crosses Bastar",
+              "Joins the Godavari; Chitrakote Falls"
+            ],
+            [
+              "Sabari (Kolab)",
+              "Southern border",
+              "Joins the Godavari"
+            ],
+            [
+              "Rihand",
+              "Surguja hills",
+              "Flows north to the Son; Rihand Dam is in Uttar Pradesh"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Waterfalls",
+          "headers": [
+            "Waterfall",
+            "River",
+            "District"
+          ],
+          "rows": [
+            [
+              "Chitrakote",
+              "Indravati",
+              "Bastar; Niagara of India and the widest waterfall in India"
+            ],
+            [
+              "Tirathgarh",
+              "Kanger river",
+              "Bastar, in Kanger Valley National Park"
+            ],
+            [
+              "Amritdhara",
+              "Hasdeo",
+              "Manendragarh-Chirmiri-Bharatpur"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other facts",
+          "rows": [
+            [
+              "Highest peak in most books",
+              "Gaurlata (1,225 m), Balrampur district"
+            ],
+            [
+              "Coldest and hottest places",
+              "Mainpat and Champa"
+            ],
+            [
+              "Climate",
+              "Tropical monsoon"
+            ],
+            [
+              "Lake",
+              "Dalpat Sagar, Jagdalpur; the largest artificial lake of the state"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Chitrakote and Chitrakoot",
+          "text": "**Chitrakote Falls** are in **Bastar, Chhattisgarh**. **Chitrakoot**, the holy place linked with Rama, is on the border of **Uttar Pradesh and Madhya Pradesh**."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Power Plants",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dams",
+          "headers": [
+            "Dam",
+            "River",
+            "District"
+          ],
+          "rows": [
+            [
+              "Gangrel (Ravishankar Sagar)",
+              "Mahanadi",
+              "Dhamtari; the longest dam of the state"
+            ],
+            [
+              "Dudhawa",
+              "Mahanadi",
+              "Dhamtari-Kanker area"
+            ],
+            [
+              "Murrumsilli (Madamsilli)",
+              "Sillari",
+              "Dhamtari; old siphon-spillway dam"
+            ],
+            [
+              "Sondur",
+              "Sondur",
+              "Dhamtari"
+            ],
+            [
+              "Hasdeo Bango (Minimata)",
+              "Hasdeo",
+              "Korba; the tallest dam of the state"
+            ],
+            [
+              "Khutaghat",
+              "Kharang",
+              "Bilaspur, near Ratanpur"
+            ],
+            [
+              "Tandula",
+              "Tandula",
+              "Balod"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Four dams of Dhamtari",
+          "phrase": "Great Dams Make Silence",
+          "letters": [
+            [
+              "G",
+              "Gangrel (Mahanadi)"
+            ],
+            [
+              "D",
+              "Dudhawa (Mahanadi)"
+            ],
+            [
+              "M",
+              "Murrumsilli (Sillari)"
+            ],
+            [
+              "S",
+              "Sondur (Sondur)"
+            ]
+          ],
+          "note": "Bango is the odd one out: Hasdeo river, Korba."
+        },
+        {
+          "type": "table",
+          "title": "Thermal power plants",
+          "headers": [
+            "Plant",
+            "Operator",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Korba Super Thermal",
+              "NTPC",
+              "Korba"
+            ],
+            [
+              "Sipat Super Thermal",
+              "NTPC",
+              "Bilaspur; supercritical units"
+            ],
+            [
+              "Lara Super Thermal",
+              "NTPC",
+              "Raigarh"
+            ],
+            [
+              "Hasdeo Thermal",
+              "State company (CSPGCL)",
+              "Korba West"
+            ],
+            [
+              "Dr Shyama Prasad Mukherjee Thermal",
+              "State company",
+              "Korba East"
+            ],
+            [
+              "Atal Bihari Vajpayee (Marwa)",
+              "State company",
+              "Janjgir-Champa"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The state power company is also setting up a **1,320 MW (2 x 660 MW) supercritical** plant at **Korba West**. Cheap coal from nearby mines makes Chhattisgarh a power-surplus state."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Hirakud is across the border",
+          "text": "**Hirakud Dam**, the longest in India, is also on the **Mahanadi**, but it is at **Sambalpur in Odisha**."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Parks, Tiger Reserves and Ramsar Site",
+      "icon": "🐃",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "National parks: 3",
+          "headers": [
+            "Park",
+            "District",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Indravati",
+              "Bijapur",
+              "Wild buffalo; also a tiger reserve"
+            ],
+            [
+              "Kanger Valley",
+              "Bastar",
+              "Hill myna, Tirathgarh Falls, Kutumsar cave; on UNESCO's tentative list since 2025"
+            ],
+            [
+              "Guru Ghasidas (earlier part of Sanjay NP)",
+              "Koriya and nearby",
+              "Now part of a tiger reserve"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Tiger reserves: 4 (2026)",
+          "headers": [
+            "Reserve",
+            "Area",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Indravati",
+              "Bijapur",
+              "Project Tiger since the 1980s"
+            ],
+            [
+              "Udanti-Sitanadi",
+              "Gariaband and Dhamtari",
+              "Wild buffalo"
+            ],
+            [
+              "Achanakmar",
+              "Mungeli",
+              "Part of the Achanakmar-Amarkantak Biosphere Reserve"
+            ],
+            [
+              "Guru Ghasidas-Tamor Pingla",
+              "Koriya, Surajpur, Balrampur and nearby",
+              "Notified in November 2024; one of the largest in India"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Four tiger reserves",
+          "phrase": "I Usually Admire Gaurs",
+          "letters": [
+            [
+              "I",
+              "Indravati"
+            ],
+            [
+              "U",
+              "Udanti-Sitanadi"
+            ],
+            [
+              "A",
+              "Achanakmar"
+            ],
+            [
+              "G",
+              "Guru Ghasidas-Tamor Pingla"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Wildlife sanctuaries",
+          "rows": [
+            [
+              "Barnawapara",
+              "Baloda Bazar and Mahasamund; blackbuck brought back"
+            ],
+            [
+              "Bhoramdeo",
+              "Kabirdham"
+            ],
+            [
+              "Pamed and Bhairamgarh",
+              "Bijapur; wild buffalo"
+            ],
+            [
+              "Semarsot",
+              "Balrampur"
+            ],
+            [
+              "Gomarda",
+              "Sarangarh-Bilaigarh"
+            ],
+            [
+              "Badalkhol",
+              "Jashpur"
+            ],
+            [
+              "Tamor Pingla",
+              "Surajpur"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Wetland and biosphere",
+          "rows": [
+            [
+              "Ramsar site",
+              "Kopra Reservoir, Bilaspur: the first in the state (December 2025)"
+            ],
+            [
+              "Achanakmar-Amarkantak Biosphere Reserve",
+              "Shared with Madhya Pradesh; in the UNESCO network"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Sanjay-Dubri is next door",
+          "text": "**Sanjay-Dubri Tiger Reserve** is in **Madhya Pradesh**. The Chhattisgarh side of the same forest is **Guru Ghasidas**."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Festivals and Tribes",
+      "icon": "🥁",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Dances and the people who perform them",
+          "rows": [
+            [
+              "Panthi",
+              "Satnami community; songs of Guru Ghasidas"
+            ],
+            [
+              "Raut Nacha",
+              "Yadav (Raut) cowherds; after Diwali"
+            ],
+            [
+              "Pandavani",
+              "Solo story-singing of the Mahabharata; Teejan Bai"
+            ],
+            [
+              "Suwa",
+              "Women dance around a clay parrot, near Diwali"
+            ],
+            [
+              "Karma",
+              "Gond, Baiga, Oraon; around a Karam branch"
+            ],
+            [
+              "Saila",
+              "Men with sticks, after harvest"
+            ],
+            [
+              "Gendi",
+              "Danced on bamboo stilts"
+            ],
+            [
+              "Kaksar",
+              "Abujhmaria and Muria; Bastar"
+            ],
+            [
+              "Gaur (Bison-horn) dance",
+              "Maria tribe; horned headgear"
+            ],
+            [
+              "Khada Nacha",
+              "Standing folk theatre"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals",
+          "rows": [
+            [
+              "Bastar Dussehra",
+              "About 75 days long; honours Goddess Danteshwari, not the burning of Ravana"
+            ],
+            [
+              "Goncha",
+              "Jagdalpur; Rath Yatra with bamboo toy guns (tupki)"
+            ],
+            [
+              "Madai",
+              "Tribal fairs of Bastar; Narayanpur is famous"
+            ],
+            [
+              "Hareli",
+              "First festival of the farming year; tools are worshipped"
+            ],
+            [
+              "Pola",
+              "Bullocks and clay toys"
+            ],
+            [
+              "Cherchera",
+              "Paush full moon; children ask for rice"
+            ],
+            [
+              "Nawakhai",
+              "New rice"
+            ],
+            [
+              "Rajim Kumbh",
+              "Meeting of the Mahanadi, Pairi and Sondur"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tribes",
+          "rows": [
+            [
+              "Gond",
+              "Largest tribe"
+            ],
+            [
+              "Particularly Vulnerable groups",
+              "Baiga, Kamar, Birhor, Pahari Korwa, Abujhmaria"
+            ],
+            [
+              "Others",
+              "Halba, Maria, Muria, Oraon, Kanwar"
+            ],
+            [
+              "Ghotul",
+              "Youth dormitory of the Muria"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "GI tags",
+          "headers": [
+            "Product",
+            "Place",
+            "Type"
+          ],
+          "rows": [
+            [
+              "Bastar Dhokra",
+              "Bastar, Kondagaon",
+              "Bell metal, lost-wax casting"
+            ],
+            [
+              "Bastar iron craft",
+              "Bastar, Kondagaon",
+              "Wrought iron"
+            ],
+            [
+              "Bastar wooden craft",
+              "Bastar",
+              "Wood carving"
+            ],
+            [
+              "Champa silk saree and fabrics",
+              "Janjgir-Champa",
+              "Kosa (tussar) silk"
+            ],
+            [
+              "Jeeraphool rice",
+              "Surguja",
+              "Scented rice"
+            ],
+            [
+              "Nagri Dubraj rice",
+              "Dhamtari",
+              "Scented rice"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Pandavani",
+          "text": "**Pandavani** = stories of the **Pandavas**. Its best-known singer **Teejan Bai** received the **Padma Vibhushan** in 2019."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Soil, Crops, Minerals and Industry",
+      "icon": "⛏️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chhattisgarh is among India's richest mineral states. It is one of the **top three coal producers** with Odisha and Jharkhand, and among the leading producers of **iron ore**, with about a fifth of the country's reserves. It is the **only state that produces tin ore**."
+        },
+        {
+          "type": "table",
+          "title": "Minerals",
+          "headers": [
+            "Mineral",
+            "Main areas",
+            "Use or note"
+          ],
+          "rows": [
+            [
+              "Coal",
+              "Korba, Raigarh, Surguja, Koriya",
+              "Gevra is one of the largest coal mines in the world"
+            ],
+            [
+              "Iron ore",
+              "Bailadila (Dantewada), Dalli Rajhara (Balod), Rowghat",
+              "High-grade haematite"
+            ],
+            [
+              "Bauxite",
+              "Mainpat (Surguja), Balrampur, Kabirdham",
+              "Feeds BALCO"
+            ],
+            [
+              "Limestone",
+              "Baloda Bazar, Raipur, Durg",
+              "Cement"
+            ],
+            [
+              "Tin ore (cassiterite)",
+              "Dantewada and Sukma",
+              "Only producer in India"
+            ],
+            [
+              "Diamond",
+              "Payalikhand and Behradih, Gariaband",
+              "Kimberlite; not mined commercially"
+            ],
+            [
+              "Dolomite",
+              "Bilaspur, Janjgir-Champa",
+              "Steel"
+            ],
+            [
+              "Gold",
+              "Baloda Bazar (Sonakhan), Jashpur",
+              "Deposits"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Iron ore of Dantewada and Balod",
+          "phrase": "BaiLa walks, DalLi feeds Bhilai",
+          "letters": [
+            [
+              "Baila",
+              "Bailadila (Dantewada): NMDC mines, hill shaped like a bullock's hump"
+            ],
+            [
+              "Dalli",
+              "Dalli Rajhara (Balod): captive mines of Bhilai Steel Plant"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Industry",
+          "headers": [
+            "Plant",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Bhilai Steel Plant (SAIL)",
+              "Durg",
+              "Soviet help, 1950s; makes long rails"
+            ],
+            [
+              "NMDC Steel Plant",
+              "Nagarnar, Bastar",
+              "Commissioned in 2023"
+            ],
+            [
+              "BALCO aluminium",
+              "Korba",
+              "First public sector aluminium company"
+            ],
+            [
+              "South Eastern Coalfields (SECL)",
+              "Bilaspur",
+              "Headquarters"
+            ],
+            [
+              "Cement plants",
+              "Baloda Bazar and Raipur",
+              "Limestone belt"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Soils and crops",
+          "rows": [
+            [
+              "Red-yellow soil",
+              "Largest soil group (Matasi in local terms)"
+            ],
+            [
+              "Other soils",
+              "Red sandy, red loam, black (Kanhar), laterite (Bhata)"
+            ],
+            [
+              "Main crop",
+              "Rice, grown in most fields"
+            ],
+            [
+              "Others",
+              "Maize, kodo, kutki, gram, linseed"
+            ],
+            [
+              "Forest produce",
+              "Tendu leaf, mahua, sal seed, lac"
+            ],
+            [
+              "Tomato",
+              "Jashpur (Ludeg)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Who is first in coal?",
+          "text": "Chhattisgarh led in some years, but **Odisha** has been the largest coal producer recently. For **reserves**, Odisha and Jharkhand are ahead. For **tin**, the answer is always Chhattisgarh."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutions, Airports and Stadiums",
+      "icon": "🎓",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Institutions",
+          "rows": [
+            [
+              "IIT",
+              "Bhilai"
+            ],
+            [
+              "IIM, NIT, AIIMS",
+              "Raipur"
+            ],
+            [
+              "Hidayatullah National Law University, IIIT",
+              "Nava Raipur"
+            ],
+            [
+              "Indira Gandhi Krishi Vishwavidyalaya",
+              "Raipur"
+            ],
+            [
+              "Indira Kala Sangeet Vishwavidyalaya",
+              "Khairagarh; university for music and fine arts"
+            ],
+            [
+              "Guru Ghasidas Vishwavidyalaya",
+              "Bilaspur; central university"
+            ],
+            [
+              "Headquarters of South East Central Railway",
+              "Bilaspur"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airports (2026)",
+          "rows": [
+            [
+              "Swami Vivekananda Airport",
+              "Raipur"
+            ],
+            [
+              "Bilasa Devi Kevat Airport",
+              "Bilaspur"
+            ],
+            [
+              "Maa Danteshwari Airport",
+              "Jagdalpur"
+            ],
+            [
+              "Maa Mahamaya Airport",
+              "Ambikapur"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Stadiums",
+          "rows": [
+            [
+              "Shaheed Veer Narayan Singh International Cricket Stadium",
+              "Nava Raipur"
+            ],
+            [
+              "International Hockey Stadium",
+              "Rajnandgaon"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Bilaspur's share",
+          "text": "**Bilaspur** has the High Court, the SECL headquarters, a railway zone headquarters and the state's only Ramsar site."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Formed on 1 November 2000 from Madhya Pradesh; 26th state.",
+    "Capital Raipur, High Court at Bilaspur.",
+    "Assembly 90, Lok Sabha 11, Rajya Sabha 5; 33 districts (2026).",
+    "Only state where the Tropic of Cancer and the IST meridian cross.",
+    "Chitrakote Falls on the Indravati: Niagara of India.",
+    "Mahanadi rises near Sihawa in Dhamtari; Gangrel Dam is on it.",
+    "Hasdeo Bango Dam is in Korba, the power capital.",
+    "National parks: Indravati, Kanger Valley and Guru Ghasidas.",
+    "Kopra Reservoir in Bilaspur is its first Ramsar site (December 2025).",
+    "State animal: wild water buffalo; bird: hill myna; tree: sal.",
+    "Bastar Dussehra lasts about 75 days and honours Danteshwari.",
+    "Panthi: Satnami; Raut Nacha: Yadav; Pandavani: Teejan Bai.",
+    "Only state producing tin ore; Bailadila and Dalli Rajhara have iron ore.",
+    "Bhilai Steel Plant was built with Soviet help; BALCO is at Korba."
+  ],
+  "mindmap": {
+    "center": "Chhattisgarh",
+    "branches": [
+      {
+        "label": "At a glance",
+        "children": [
+          "Formed 1 November 2000",
+          "Raipur; High Court Bilaspur",
+          "Assembly 90 seats",
+          "Lok Sabha 11, Rajya Sabha 5",
+          "Wild buffalo, hill myna, sal"
+        ]
+      },
+      {
+        "label": "Geography",
+        "children": [
+          "Tropic meets IST meridian",
+          "Mahanadi from Sihawa",
+          "Chitrakote: Indravati",
+          "Tirathgarh Falls"
+        ]
+      },
+      {
+        "label": "Dams and power",
+        "children": [
+          "Gangrel: Mahanadi",
+          "Hasdeo Bango: Korba",
+          "NTPC Korba, Sipat, Lara"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "3 national parks",
+          "4 tiger reserves (2026)",
+          "Kopra: first Ramsar site",
+          "Kanger Valley: tentative list"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Bastar Dussehra",
+          "Panthi and Raut Nacha",
+          "Pandavani: Teejan Bai",
+          "Bastar Dhokra (GI)"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Sirpur brick temple",
+          "Bhoramdeo Temple",
+          "Jogimara and Sitabenga",
+          "Rajim"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Only tin ore producer",
+          "Bailadila iron ore",
+          "Korba coal and BALCO",
+          "Bhilai Steel Plant"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Its Goncha festival uses bamboo toy guns during a chariot procession.",
+    "The seventh-century brick Lakshmana Temple of Sirpur stands here.",
+    "It is the only state of India that produces tin ore.",
+    "Iron ore is mined at Bailadila and Dalli Rajhara here.",
+    "The Tropic of Cancer and the Indian Standard Time meridian cross only in this state.",
+    "Chitrakote Falls, the Niagara of India, are in this state.",
+    "Its Dussehra in Bastar goes on for about 75 days.",
+    "It was carved out of Madhya Pradesh in 2000, with Raipur as its capital."
+  ]
+}

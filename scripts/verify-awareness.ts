@@ -10,9 +10,10 @@ import { getBook } from '../src/lib/awareness/books'
 const bookId = process.argv[2]
 const book = getBook(bookId)
 if (!book) {
-  console.error('Usage: verify-awareness.ts <book: computer | banking | geography | polity | international | static-gk> [chapter ids…]')
+  console.error('Usage: verify-awareness.ts <book: computer | banking | geography | polity | international | static-gk | india> [chapter ids…]')
   process.exit(2)
 }
+const bookConfig = book
 const DIR = join(import.meta.dirname, '..', 'src', 'data', 'awareness', book.id)
 const BLOCKS = new Set(['text', 'bullets', 'keyvalue', 'table', 'steps', 'timeline', 'callout', 'figure', 'mnemonic'])
 const CALLOUTS = new Set(['remember', 'trap', 'tip', 'fact'])
@@ -129,6 +130,15 @@ for (const meta of chapters) {
     for (const [i, br] of branches.entries()) {
       if (!isObj(br) || !isStr(br.label, 2, 30)) bad(`mindmap branch ${i + 1}: label missing (max 30 chars)`)
       else if (!Array.isArray(br.children) || br.children.length < 2 || br.children.length > 6 || !br.children.every((c) => isStr(c, 2, 34))) bad(`mindmap branch "${br.label}": needs 2-6 children (max 34 chars each)`)
+    }
+  }
+
+  if (bookConfig.guessGame) {
+    const clues = book.clues
+    if (!Array.isArray(clues) || clues.length !== 8 || !clues.every((c) => isStr(c, 15, 140))) bad('clues needs exactly 8 strings of 15-140 chars (hardest first)')
+    else {
+      const name = meta.title.toLowerCase().replace(/\s*\(.*\)/, '')
+      for (const [i, c] of clues.entries()) if (c.toLowerCase().includes(name)) bad(`clue ${i + 1} contains the name of the state`)
     }
   }
 

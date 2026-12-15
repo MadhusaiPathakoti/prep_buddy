@@ -1,0 +1,379 @@
+[
+  {
+    "id": "haryana-01",
+    "q": "Haryana became a separate state on:",
+    "options": [
+      "1 November 1956",
+      "25 January 1971",
+      "1 November 1966",
+      "1 May 1960"
+    ],
+    "answer": 2,
+    "explain": "The Punjab Reorganisation Act, 1966 created Haryana as India's 17th state. Himachal Pradesh became a state on 25 January 1971.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "haryana-02",
+    "q": "Which commission drew the boundary for the creation of Haryana in 1966?",
+    "options": [
+      "Shah Commission",
+      "Fazl Ali Commission",
+      "Dhar Commission",
+      "Sarkaria Commission"
+    ],
+    "answer": 0,
+    "explain": "The Punjab Boundary Commission was headed by Justice J. C. Shah. The Fazl Ali Commission was the States Reorganisation Commission of 1953-55.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "haryana-03",
+    "q": "How many seats does the Haryana Vidhan Sabha have?",
+    "options": [
+      "117",
+      "70",
+      "81",
+      "90"
+    ],
+    "answer": 3,
+    "explain": "Haryana has a single House of 90 members. Punjab has 117 Assembly seats and Delhi 70.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "haryana-04",
+    "q": "Which is the state bird of Haryana?",
+    "options": [
+      "Northern goshawk",
+      "Black francolin",
+      "Sarus crane",
+      "Great Indian bustard"
+    ],
+    "answer": 1,
+    "explain": "The black francolin is locally called Kala teetar. The northern goshawk (Baaz) is the state bird of Punjab.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "haryana-05",
+    "q": "Which place became the 23rd district of Haryana in December 2025?",
+    "options": [
+      "Charkhi Dadri",
+      "Hansi",
+      "Gohana",
+      "Manesar"
+    ],
+    "answer": 1,
+    "explain": "Hansi was separated from Hisar district. Charkhi Dadri had become the 22nd district in 2016.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "haryana-06",
+    "q": "The First Battle of Panipat (1526), fought in present-day Haryana, was between Babur and:",
+    "options": [
+      "Hemu",
+      "Rana Sanga",
+      "Sher Shah Suri",
+      "Ibrahim Lodi"
+    ],
+    "answer": 3,
+    "explain": "Babur's victory over Ibrahim Lodi began Mughal rule in India. He fought Rana Sanga at Khanwa in 1527.",
+    "section": "history"
+  },
+  {
+    "id": "haryana-07",
+    "q": "Who defeated the Marathas in the Third Battle of Panipat in 1761?",
+    "options": [
+      "Ahmad Shah Abdali",
+      "Nadir Shah",
+      "Akbar",
+      "Muhammad Ghori"
+    ],
+    "answer": 0,
+    "explain": "The battle was fought on 14 January 1761. Nadir Shah had won the Battle of Karnal, also in Haryana, in 1739.",
+    "section": "history"
+  },
+  {
+    "id": "haryana-08",
+    "q": "Rakhigarhi, one of the largest sites of the Indus Valley Civilisation, is in which state?",
+    "options": [
+      "Gujarat",
+      "Rajasthan",
+      "Haryana",
+      "Punjab"
+    ],
+    "answer": 2,
+    "explain": "Rakhigarhi is in the Hisar region of Haryana. Dholavira and Lothal are in Gujarat, and Kalibangan is in Rajasthan.",
+    "section": "history"
+  },
+  {
+    "id": "haryana-09",
+    "q": "The Indus Valley site of Banawali is in which district of Haryana?",
+    "options": [
+      "Karnal",
+      "Ambala",
+      "Fatehabad",
+      "Rewari"
+    ],
+    "answer": 2,
+    "explain": "Banawali, Bhirrana and Kunal are all in Fatehabad. A clay model of a plough was found at Banawali.",
+    "section": "history"
+  },
+  {
+    "id": "haryana-10",
+    "q": "Which is the only perennial river flowing along Haryana?",
+    "options": [
+      "Yamuna",
+      "Ghaggar",
+      "Markanda",
+      "Sahibi"
+    ],
+    "answer": 0,
+    "explain": "The Yamuna forms most of the border with Uttar Pradesh. The Ghaggar, Markanda and Sahibi are seasonal.",
+    "section": "geography"
+  },
+  {
+    "id": "haryana-11",
+    "q": "Adi Badri in Haryana is linked with the origin of which ancient river?",
+    "options": [
+      "Drishadvati",
+      "Yamuna",
+      "Vitasta",
+      "Saraswati"
+    ],
+    "answer": 3,
+    "explain": "Adi Badri is in Yamunanagar district. The state is trying to revive the Saraswati from here.",
+    "section": "geography"
+  },
+  {
+    "id": "haryana-12",
+    "q": "Tilyar Lake is located in which city of Haryana?",
+    "options": [
+      "Karnal",
+      "Rohtak",
+      "Faridabad",
+      "Panchkula"
+    ],
+    "answer": 1,
+    "explain": "Karnal has Karna Lake, Faridabad has Badkhal Lake and Panchkula district has Tikkar Taal.",
+    "section": "geography"
+  },
+  {
+    "id": "haryana-13",
+    "q": "Hathnikund Barrage in Haryana is built on which river?",
+    "options": [
+      "Ghaggar",
+      "Yamuna",
+      "Sutlej",
+      "Kaushalya"
+    ],
+    "answer": 1,
+    "explain": "Hathnikund, in Yamunanagar district, replaced the older Tajewala Barrage. It feeds the Western and Eastern Yamuna canals.",
+    "section": "water-power"
+  },
+  {
+    "id": "haryana-14",
+    "q": "A nuclear power plant is being built at Gorakhpur village in which district of Haryana?",
+    "options": [
+      "Hisar",
+      "Jhajjar",
+      "Yamunanagar",
+      "Fatehabad"
+    ],
+    "answer": 3,
+    "explain": "The Gorakhpur Haryana Anu Vidyut Pariyojana will have four 700 MW pressurised heavy water reactors.",
+    "section": "water-power"
+  },
+  {
+    "id": "haryana-15",
+    "q": "Kaushalya Dam in Haryana is located near:",
+    "options": [
+      "Pinjore",
+      "Karnal",
+      "Sirsa",
+      "Sohna"
+    ],
+    "answer": 0,
+    "explain": "The dam is on the Kaushalya, which joins the Ghaggar, in Panchkula district.",
+    "section": "water-power"
+  },
+  {
+    "id": "haryana-16",
+    "q": "Which pair of wetlands in Haryana was given the Ramsar tag in 2021?",
+    "options": [
+      "Kalesar and Khaparwas",
+      "Damdama and Badkhal",
+      "Sultanpur and Bhindawas",
+      "Tilyar and Karna Lake"
+    ],
+    "answer": 2,
+    "explain": "Sultanpur is in Gurugram and Bhindawas in Jhajjar. They were the first Ramsar sites of the state.",
+    "section": "wildlife"
+  },
+  {
+    "id": "haryana-17",
+    "q": "Kalesar National Park is in which district of Haryana?",
+    "options": [
+      "Gurugram",
+      "Panchkula",
+      "Yamunanagar",
+      "Rewari"
+    ],
+    "answer": 2,
+    "explain": "Kalesar protects sal forest in the Shivalik foothills. Sultanpur, the other national park, is in Gurugram.",
+    "section": "wildlife"
+  },
+  {
+    "id": "haryana-18",
+    "q": "The conservation breeding centre at Pinjore in Haryana works to save which birds?",
+    "options": [
+      "Vultures",
+      "Great Indian bustards",
+      "Sarus cranes",
+      "Peafowl"
+    ],
+    "answer": 0,
+    "explain": "Vulture numbers fell sharply because of the cattle medicine diclofenac. The centre works with the Bombay Natural History Society.",
+    "section": "wildlife"
+  },
+  {
+    "id": "haryana-19",
+    "q": "The Surajkund International Crafts Mela is held every February in which city of Haryana?",
+    "options": [
+      "Gurugram",
+      "Kurukshetra",
+      "Panchkula",
+      "Faridabad"
+    ],
+    "answer": 3,
+    "explain": "The fair began in 1987. It is held beside a 10th-century tank built by the Tomar king Surajpal.",
+    "section": "culture"
+  },
+  {
+    "id": "haryana-20",
+    "q": "The folk theatre called \"Saang\" belongs to which state?",
+    "options": [
+      "Gujarat",
+      "Haryana",
+      "Maharashtra",
+      "West Bengal"
+    ],
+    "answer": 1,
+    "explain": "Saang (Swang) of Haryana mixes song, dance and dialogue. Gujarat has Bhavai, Maharashtra Tamasha and Bengal Jatra.",
+    "section": "culture"
+  },
+  {
+    "id": "haryana-21",
+    "q": "Which fruit became the first from Haryana to get a GI tag, in 2026?",
+    "options": [
+      "Hisar Guava",
+      "Sirsa Kinnow",
+      "Karnal Mango",
+      "Morni Litchi"
+    ],
+    "answer": 1,
+    "explain": "Kinnow is a citrus fruit grown widely in Sirsa. Haryana also shares the Basmati rice and Phulkari GI tags with other states.",
+    "section": "culture"
+  },
+  {
+    "id": "haryana-22",
+    "q": "Phag, Loor and Dhamal are folk dances of which state?",
+    "options": [
+      "Assam",
+      "Odisha",
+      "Goa",
+      "Haryana"
+    ],
+    "answer": 3,
+    "explain": "Phag is danced by farmers in the month of Phalgun and Loor by women around Holi.",
+    "section": "culture"
+  },
+  {
+    "id": "haryana-23",
+    "q": "Jyotisar, believed to be the place where the Bhagavad Gita was delivered, is in:",
+    "options": [
+      "Kurukshetra",
+      "Panipat",
+      "Mathura",
+      "Ayodhya"
+    ],
+    "answer": 0,
+    "explain": "Jyotisar is near Thanesar in Kurukshetra, Haryana. The International Gita Mahotsav is held there every year.",
+    "section": "heritage"
+  },
+  {
+    "id": "haryana-24",
+    "q": "The Mata Mansa Devi Temple of Haryana is located in:",
+    "options": [
+      "Rohtak",
+      "Hisar",
+      "Panchkula",
+      "Faridabad"
+    ],
+    "answer": 2,
+    "explain": "Large Navaratri fairs are held at this Shivalik foothill temple. Sheetla Mata Temple is in Gurugram.",
+    "section": "heritage"
+  },
+  {
+    "id": "haryana-25",
+    "q": "Which city of Haryana is known as the \"City of Weavers\"?",
+    "options": [
+      "Ambala",
+      "Yamunanagar",
+      "Panipat",
+      "Rewari"
+    ],
+    "answer": 2,
+    "explain": "Panipat makes durries, carpets and blankets. Ambala is known for scientific instruments and Yamunanagar for plywood.",
+    "section": "economy"
+  },
+  {
+    "id": "haryana-26",
+    "q": "The International Solar Alliance has its headquarters at:",
+    "options": [
+      "Gurugram, Haryana",
+      "New Delhi",
+      "Jodhpur, Rajasthan",
+      "Bengaluru, Karnataka"
+    ],
+    "answer": 0,
+    "explain": "The ISA was launched by India and France at the Paris climate meeting in 2015. It works from Gwal Pahari in Gurugram.",
+    "section": "economy"
+  },
+  {
+    "id": "haryana-27",
+    "q": "The ICAR-National Dairy Research Institute (NDRI) is located at:",
+    "options": [
+      "Anand",
+      "Hisar",
+      "Bareilly",
+      "Karnal"
+    ],
+    "answer": 3,
+    "explain": "NDRI Karnal produced the world's first buffalo calf by the hand-guided cloning method. Anand in Gujarat is known for Amul and the NDDB.",
+    "section": "institutions"
+  },
+  {
+    "id": "haryana-28",
+    "q": "The ICAR-Central Institute for Research on Buffaloes is in which city of Haryana?",
+    "options": [
+      "Karnal",
+      "Hisar",
+      "Rohtak",
+      "Sonipat"
+    ],
+    "answer": 1,
+    "explain": "Hisar also has the Chaudhary Charan Singh Haryana Agricultural University. The Murrah buffalo is native to Haryana.",
+    "section": "institutions"
+  },
+  {
+    "id": "haryana-29",
+    "q": "The airport at Hisar in Haryana is named after:",
+    "options": [
+      "Maharaja Surajmal",
+      "Maharaja Agrasen",
+      "Chaudhary Devi Lal",
+      "Rao Tula Ram"
+    ],
+    "answer": 1,
+    "explain": "Scheduled flights from Hisar began in April 2025. Agroha, linked with Maharaja Agrasen, is in the same district.",
+    "section": "institutions"
+  }
+]

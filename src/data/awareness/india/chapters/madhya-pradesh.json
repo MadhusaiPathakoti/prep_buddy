@@ -1,0 +1,1602 @@
+{
+  "id": "madhya-pradesh",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Madhya Pradesh at a Glance",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Formation",
+              "1 November 1956"
+            ],
+            [
+              "Capital",
+              "Bhopal (City of Lakes)"
+            ],
+            [
+              "Area",
+              "3,08,252 sq km; second largest state after Rajasthan"
+            ],
+            [
+              "Districts",
+              "55 in 10 divisions (2026)"
+            ],
+            [
+              "High Court",
+              "Jabalpur (principal seat), with benches at Indore and Gwalior"
+            ],
+            [
+              "Legislature",
+              "Unicameral: Legislative Assembly 230"
+            ],
+            [
+              "Parliament seats",
+              "Lok Sabha 29, Rajya Sabha 11"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Mangubhai C. Patel"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Mohan Yadav"
+            ],
+            [
+              "Neighbours",
+              "5 states: Uttar Pradesh, Rajasthan, Gujarat, Maharashtra, Chhattisgarh; no sea coast and no foreign border"
+            ],
+            [
+              "Official language",
+              "Hindi"
+            ],
+            [
+              "Nicknames",
+              "Heart of India, Tiger State"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Barasingha (swamp deer)"
+            ],
+            [
+              "Bird",
+              "Indian paradise flycatcher (Dudhraj)"
+            ],
+            [
+              "Tree",
+              "Banyan"
+            ],
+            [
+              "Flower",
+              "White lily"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Census 2011 figures",
+          "rows": [
+            [
+              "Population",
+              "7.26 crore"
+            ],
+            [
+              "Literacy",
+              "69.32%"
+            ],
+            [
+              "Sex ratio",
+              "931 females per 1,000 males"
+            ],
+            [
+              "Scheduled Tribes",
+              "More than 1.5 crore: the most of any state"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Districts at the edges",
+          "rows": [
+            [
+              "Largest and smallest by area",
+              "Chhindwara and Niwari"
+            ],
+            [
+              "Most populous",
+              "Indore"
+            ],
+            [
+              "Northernmost and southernmost",
+              "Morena and Burhanpur"
+            ],
+            [
+              "Easternmost and westernmost",
+              "Singrauli and Alirajpur"
+            ],
+            [
+              "Longest and shortest border",
+              "With Uttar Pradesh and with Gujarat"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "City facts",
+          "rows": [
+            [
+              "Indore",
+              "Commercial capital; ranked cleanest city year after year in Swachh Survekshan"
+            ],
+            [
+              "Ujjain",
+              "City of Mahakal; on the Shipra"
+            ],
+            [
+              "Jabalpur",
+              "Marble Rocks; on the Narmada"
+            ],
+            [
+              "Gwalior",
+              "Fort and music; UNESCO Creative City of Music (2023)"
+            ],
+            [
+              "Bhopal",
+              "Upper Lake; gas tragedy of December 1984"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Swamp deer twice",
+          "text": "The **swamp deer (barasingha)** is the state animal of both **Madhya Pradesh** and **Uttar Pradesh**. Use the bird to tell them apart: **paradise flycatcher** for Madhya Pradesh, **sarus crane** for Uttar Pradesh."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Formation and History",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Madhya Pradesh took its present base shape on **1 November 1956**, when the Hindi-speaking part of the old Madhya Pradesh (earlier **Central Provinces and Berar**) was joined with **Madhya Bharat, Vindhya Pradesh and Bhopal State**. The Marathi-speaking districts, including **Nagpur**, went to Bombay State. On **1 November 2000** the south-east became **Chhattisgarh**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Four parts of Madhya Pradesh in 1956",
+          "phrase": "Come, My Very Best",
+          "letters": [
+            [
+              "Come",
+              "Central Provinces and Berar (Hindi area)"
+            ],
+            [
+              "My",
+              "Madhya Bharat"
+            ],
+            [
+              "Very",
+              "Vindhya Pradesh"
+            ],
+            [
+              "Best",
+              "Bhopal State"
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Through the ages",
+          "items": [
+            [
+              "Prehistory",
+              "Rock shelters of Bhimbetka"
+            ],
+            [
+              "3rd century BCE",
+              "Ashoka starts the Great Stupa at Sanchi"
+            ],
+            [
+              "2nd century BCE",
+              "Heliodorus pillar at Besnagar (Vidisha), set up by a Greek envoy"
+            ],
+            [
+              "10th-11th century CE",
+              "Chandela temples at Khajuraho; Raja Bhoj of the Paramaras at Dhar"
+            ],
+            [
+              "1564",
+              "Rani Durgavati of Gondwana dies fighting the Mughals"
+            ],
+            [
+              "18th century",
+              "Ahilyabai Holkar rules from Maheshwar"
+            ],
+            [
+              "1858",
+              "Rani Lakshmibai dies at Gwalior"
+            ],
+            [
+              "1956",
+              "Madhya Pradesh is formed"
+            ],
+            [
+              "2000",
+              "Chhattisgarh is separated"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Firsts",
+          "rows": [
+            [
+              "First Chief Minister",
+              "Ravi Shankar Shukla"
+            ],
+            [
+              "First Governor",
+              "Pattabhi Sitaramayya"
+            ],
+            [
+              "High Court",
+              "Set up at Nagpur in 1936; moved to Jabalpur in 1956"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Three cities, three jobs",
+          "text": "**Bhopal** governs, **Jabalpur** judges (High Court), **Indore** trades."
+        }
+      ]
+    },
+    {
+      "id": "rivers",
+      "title": "Rivers, Waterfalls and Lakes",
+      "icon": "🌊",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Madhya Pradesh is a source of rivers that flow in **many directions**. **Amarkantak**, in the **Maikal hills**, gives rise to the **Narmada** (west) and the **Son** (north-east). The Narmada runs through a **rift valley** between the **Vindhya** range on its north and the **Satpura** range on its south."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Direction of flow",
+          "rows": [
+            [
+              "North to the Ganga-Yamuna system",
+              "Chambal, Sind, Betwa, Ken, Son, Kali Sindh, Parvati, Shipra"
+            ],
+            [
+              "West to the Arabian Sea",
+              "Narmada, Tapti, Mahi"
+            ],
+            [
+              "South to the Godavari system",
+              "Wainganga, Pench, Wardha"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Rivers",
+          "headers": [
+            "River",
+            "Source",
+            "Meets",
+            "Towns"
+          ],
+          "rows": [
+            [
+              "Narmada (1,312 km)",
+              "Amarkantak",
+              "Arabian Sea (Gulf of Khambhat)",
+              "Mandla, Jabalpur, Narmadapuram, Omkareshwar, Maheshwar"
+            ],
+            [
+              "Son",
+              "Near Amarkantak",
+              "Ganga, near Patna",
+              "Deolond"
+            ],
+            [
+              "Chambal",
+              "Janapav hills near Mhow",
+              "Yamuna, near Etawah",
+              "Nagda"
+            ],
+            [
+              "Betwa",
+              "Raisen district",
+              "Yamuna, near Hamirpur",
+              "Vidisha, Sanchi, Orchha"
+            ],
+            [
+              "Ken",
+              "Kaimur hills, Katni area",
+              "Yamuna, near Banda",
+              "Panna region"
+            ],
+            [
+              "Tapti",
+              "Multai, Betul",
+              "Arabian Sea (Gulf of Khambhat)",
+              "Burhanpur"
+            ],
+            [
+              "Shipra",
+              "Near Indore",
+              "Chambal",
+              "Ujjain, Dewas"
+            ],
+            [
+              "Sind",
+              "Vidisha district",
+              "Yamuna",
+              "Datia"
+            ],
+            [
+              "Tawa",
+              "Betul-Chhindwara hills",
+              "Narmada",
+              "Longest tributary of the Narmada"
+            ],
+            [
+              "Wainganga",
+              "Seoni",
+              "Joins the Wardha to form the Pranhita (Godavari system)",
+              "Balaghat"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Waterfalls",
+          "headers": [
+            "Waterfall",
+            "River",
+            "District"
+          ],
+          "rows": [
+            [
+              "Dhuandhar",
+              "Narmada",
+              "Jabalpur (Bhedaghat)"
+            ],
+            [
+              "Kapil Dhara",
+              "Narmada",
+              "Anuppur (Amarkantak)"
+            ],
+            [
+              "Raneh",
+              "Ken",
+              "Chhatarpur; coloured granite canyon"
+            ],
+            [
+              "Chachai",
+              "Bihad",
+              "Rewa"
+            ],
+            [
+              "Patalpani",
+              "Choral",
+              "Indore (Mhow)"
+            ],
+            [
+              "Bahuti",
+              "Sehar",
+              "Mauganj (earlier Rewa); highest in the state"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes and reservoirs",
+          "rows": [
+            [
+              "Bhojtal (Upper Lake)",
+              "Bhopal; built by Raja Bhoj"
+            ],
+            [
+              "Motia Talab and Munshi Hussain Khan Talab",
+              "Bhopal"
+            ],
+            [
+              "Halali Reservoir",
+              "Bhopal, Raisen and Vidisha"
+            ],
+            [
+              "Sakhya Sagar",
+              "Shivpuri"
+            ],
+            [
+              "Sangram Sagar",
+              "Jabalpur"
+            ],
+            [
+              "Munj Sagar",
+              "Dhar"
+            ],
+            [
+              "Dharam Sagar",
+              "Panna"
+            ],
+            [
+              "Sirpur and Yashwant Sagar",
+              "Indore"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Peninsular rivers that go west",
+          "text": "Most big peninsular rivers flow east. The **Narmada, Tapti and Mahi** flow **west**. Narmada and Tapti form **estuaries, not deltas**."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Power Plants",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dams",
+          "headers": [
+            "Dam",
+            "River",
+            "District"
+          ],
+          "rows": [
+            [
+              "Indira Sagar",
+              "Narmada",
+              "Khandwa (Punasa); largest reservoir in India by storage"
+            ],
+            [
+              "Omkareshwar",
+              "Narmada",
+              "Khandwa; large floating solar plant"
+            ],
+            [
+              "Maheshwar",
+              "Narmada",
+              "Khargone; unfinished project"
+            ],
+            [
+              "Bargi (Rani Avanti Bai)",
+              "Narmada",
+              "Jabalpur"
+            ],
+            [
+              "Tawa",
+              "Tawa",
+              "Narmadapuram (Hoshangabad)"
+            ],
+            [
+              "Gandhi Sagar",
+              "Chambal",
+              "Mandsaur; first of the Chambal dams"
+            ],
+            [
+              "Bansagar",
+              "Son",
+              "Shahdol (Deolond); shared with Uttar Pradesh and Bihar"
+            ],
+            [
+              "Rajghat",
+              "Betwa",
+              "Ashoknagar; shared with Uttar Pradesh"
+            ],
+            [
+              "Madikheda (Atal Sagar)",
+              "Sind",
+              "Shivpuri"
+            ],
+            [
+              "Bhimgarh (Sanjay Sarovar)",
+              "Wainganga",
+              "Seoni"
+            ],
+            [
+              "Tigra",
+              "Sank",
+              "Gwalior"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Chambal dams, going downstream",
+          "phrase": "Gandhi Ran to Jawahar's Kota",
+          "letters": [
+            [
+              "Gandhi",
+              "Gandhi Sagar (Madhya Pradesh)"
+            ],
+            [
+              "Ran",
+              "Rana Pratap Sagar (Rajasthan)"
+            ],
+            [
+              "Jawahar",
+              "Jawahar Sagar (Rajasthan)"
+            ],
+            [
+              "Kota",
+              "Kota Barrage (Rajasthan)"
+            ]
+          ],
+          "note": "Only Gandhi Sagar is in Madhya Pradesh."
+        },
+        {
+          "type": "table",
+          "title": "Power plants",
+          "headers": [
+            "Plant",
+            "Type",
+            "District"
+          ],
+          "rows": [
+            [
+              "Vindhyachal (NTPC)",
+              "Thermal; largest in India",
+              "Singrauli"
+            ],
+            [
+              "Satpura",
+              "Thermal",
+              "Betul (Sarni)"
+            ],
+            [
+              "Amarkantak",
+              "Thermal",
+              "Anuppur (Chachai)"
+            ],
+            [
+              "Sanjay Gandhi",
+              "Thermal",
+              "Umaria (Birsinghpur)"
+            ],
+            [
+              "Shree Singaji",
+              "Thermal",
+              "Khandwa"
+            ],
+            [
+              "Rewa Ultra Mega Solar",
+              "Solar, 750 MW",
+              "Rewa"
+            ],
+            [
+              "Indira Sagar, Bargi, Gandhi Sagar, Bansagar",
+              "Hydel",
+              "On the dams above"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The **Ken-Betwa Link** is the first project under the **National Perspective Plan for interlinking rivers**. Its main dam, **Daudhan**, is on the **Ken** inside the Panna area, and the foundation stone was laid in **December 2024**. It will carry water to dry **Bundelkhand**."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Dams just across the border",
+          "text": "**Matatila** and **Parichha**, both on the Betwa, are in **Uttar Pradesh**. **Sardar Sarovar** on the Narmada is in **Gujarat**."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Tigers, Cheetahs and Wetlands",
+      "icon": "🐆",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Madhya Pradesh has the **most tigers** (785 in the 2022 count) and the **most tiger reserves** of any state. The **cheetah** returned to India at **Kuno National Park** in **Sheopur** on **17 September 2022**, with animals from **Namibia**. **Gandhi Sagar Sanctuary** became the second cheetah home in **April 2025**."
+        },
+        {
+          "type": "table",
+          "title": "Tiger reserves: 9 (2026)",
+          "headers": [
+            "Reserve",
+            "District",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Kanha",
+              "Mandla, Balaghat",
+              "Barasingha saved from extinction; the setting often linked with The Jungle Book"
+            ],
+            [
+              "Bandhavgarh",
+              "Umaria",
+              "High density of tigers; white tiger history of Rewa"
+            ],
+            [
+              "Pench",
+              "Seoni, Chhindwara",
+              "Shared with Maharashtra; Jungle Book country"
+            ],
+            [
+              "Panna",
+              "Panna, Chhatarpur",
+              "Tigers brought back from zero after 2009"
+            ],
+            [
+              "Satpura",
+              "Narmadapuram",
+              "Includes Bori forest and Pachmarhi"
+            ],
+            [
+              "Sanjay-Dubri",
+              "Sidhi",
+              "North-east of the state"
+            ],
+            [
+              "Veerangana Durgavati",
+              "Sagar, Damoh, Narsinghpur",
+              "2023; joins Nauradehi and Durgavati sanctuaries"
+            ],
+            [
+              "Ratapani",
+              "Raisen, Sehore",
+              "2024; close to Bhopal and Bhimbetka"
+            ],
+            [
+              "Madhav",
+              "Shivpuri",
+              "2025; formally announced in March"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Nine tiger reserves",
+          "phrase": "Kind Boys Play Pranks; Smart Sisters Very Rarely Mind",
+          "letters": [
+            [
+              "K",
+              "Kanha"
+            ],
+            [
+              "B",
+              "Bandhavgarh"
+            ],
+            [
+              "P",
+              "Pench"
+            ],
+            [
+              "P",
+              "Panna"
+            ],
+            [
+              "S",
+              "Satpura"
+            ],
+            [
+              "S",
+              "Sanjay-Dubri"
+            ],
+            [
+              "V",
+              "Veerangana Durgavati"
+            ],
+            [
+              "R",
+              "Ratapani"
+            ],
+            [
+              "M",
+              "Madhav"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other parks and sanctuaries",
+          "rows": [
+            [
+              "Kuno National Park",
+              "Sheopur; cheetah"
+            ],
+            [
+              "Van Vihar",
+              "Bhopal; inside the city"
+            ],
+            [
+              "Fossil National Park",
+              "Mandla (Ghughua); plant fossils"
+            ],
+            [
+              "Dinosaur Fossils National Park",
+              "Dhar (Bagh)"
+            ],
+            [
+              "National Chambal Sanctuary",
+              "Morena; gharial"
+            ],
+            [
+              "Ken Gharial Sanctuary",
+              "Chhatarpur-Panna"
+            ],
+            [
+              "Son Gharial Sanctuary",
+              "Sidhi"
+            ],
+            [
+              "Sailana and Sardarpur",
+              "Ratlam and Dhar; lesser florican"
+            ],
+            [
+              "Others",
+              "Bori, Pachmarhi, Phen, Narsinghgarh, Orchha, Gangau, Kheoni, Ralamandal, Singhori, Ghatigaon"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Ramsar sites: 5 (2026)",
+          "headers": [
+            "Site",
+            "District",
+            "Listed"
+          ],
+          "rows": [
+            [
+              "Bhoj Wetland",
+              "Bhopal",
+              "2002"
+            ],
+            [
+              "Sakhya Sagar",
+              "Shivpuri",
+              "2022"
+            ],
+            [
+              "Sirpur Lake",
+              "Indore",
+              "2022"
+            ],
+            [
+              "Yashwant Sagar",
+              "Indore",
+              "2022"
+            ],
+            [
+              "Tawa Reservoir",
+              "Narmadapuram",
+              "2024"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Biosphere reserves: 3",
+          "rows": [
+            [
+              "Pachmarhi",
+              "Satpura hills"
+            ],
+            [
+              "Achanakmar-Amarkantak",
+              "Shared with Chhattisgarh"
+            ],
+            [
+              "Panna",
+              "In the UNESCO network since 2020"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Pench is in two states",
+          "text": "**Pench** Tiger Reserve lies in both **Madhya Pradesh** and **Maharashtra**. **Tadoba** and **Melghat** are only in Maharashtra."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Festivals and Tribes",
+      "icon": "🥁",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Folk dances",
+          "headers": [
+            "Dance",
+            "Community or region",
+            "Occasion"
+          ],
+          "rows": [
+            [
+              "Rai",
+              "Bedia women; Bundelkhand",
+              "Festivals and weddings"
+            ],
+            [
+              "Matki",
+              "Malwa women",
+              "Balancing a pot on the head"
+            ],
+            [
+              "Gangaur",
+              "Nimar",
+              "Worship of Parvati"
+            ],
+            [
+              "Kathi",
+              "Balai community; Nimar",
+              "Worship of Parvati"
+            ],
+            [
+              "Jawara",
+              "Bundelkhand",
+              "Harvest"
+            ],
+            [
+              "Diwari",
+              "Bundelkhand",
+              "Diwali"
+            ],
+            [
+              "Bhagoria",
+              "Bhil",
+              "Before Holi"
+            ],
+            [
+              "Karma",
+              "Gond, Oraon, Baiga",
+              "Karam tree"
+            ],
+            [
+              "Saila and Reena",
+              "Gond, Baiga",
+              "After harvest"
+            ],
+            [
+              "Pardhoni",
+              "Baiga",
+              "Welcoming a wedding party"
+            ],
+            [
+              "Thapti and Chatkora",
+              "Korku",
+              "Spring"
+            ],
+            [
+              "Tertali",
+              "Kamar",
+              "Manjira cymbals"
+            ],
+            [
+              "Baredi",
+              "Yadav cowherds",
+              "After Diwali"
+            ],
+            [
+              "Lehangi",
+              "Banjara and Kanjar",
+              "Rainy season"
+            ],
+            [
+              "Birha (Ahirai)",
+              "Ahir",
+              "Weddings and Diwali"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Festivals and events",
+          "headers": [
+            "Event",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Simhastha Kumbh",
+              "Ujjain",
+              "On the Shipra, every 12 years; next in 2028"
+            ],
+            [
+              "Khajuraho Dance Festival",
+              "Khajuraho",
+              "Classical dance, February"
+            ],
+            [
+              "Tansen Samaroh",
+              "Gwalior",
+              "Classical music at Tansen's tomb"
+            ],
+            [
+              "Bhagoria Haat",
+              "Jhabua, Alirajpur",
+              "Bhil fair before Holi"
+            ],
+            [
+              "Lokrang",
+              "Bhopal",
+              "Folk arts, from 26 January"
+            ],
+            [
+              "Akhil Bharatiya Kalidas Samaroh",
+              "Ujjain",
+              "Drama and Sanskrit"
+            ],
+            [
+              "Allauddin Khan Samaroh",
+              "Maihar",
+              "Music"
+            ],
+            [
+              "Malwa Utsav",
+              "Indore",
+              "Crafts and dance"
+            ],
+            [
+              "Chethiyagiri Vihara Festival",
+              "Sanchi",
+              "Relics of Sariputra and Moggallana"
+            ],
+            [
+              "Nagaji Fair",
+              "Morena",
+              "Cattle fair"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tribes",
+          "rows": [
+            [
+              "Bhil",
+              "Jhabua, Alirajpur, Dhar; the largest tribe of the state"
+            ],
+            [
+              "Gond",
+              "Mandla, Dindori, Chhindwara, Betul"
+            ],
+            [
+              "Baiga",
+              "Dindori, Mandla; a Particularly Vulnerable group"
+            ],
+            [
+              "Sahariya",
+              "Sheopur, Shivpuri; a Particularly Vulnerable group"
+            ],
+            [
+              "Bharia",
+              "Patalkot valley, Chhindwara; a Particularly Vulnerable group"
+            ],
+            [
+              "Korku",
+              "Betul, Harda, Khandwa"
+            ],
+            [
+              "Kol",
+              "Rewa, Satna"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI-tagged crafts",
+          "rows": [
+            [
+              "Chanderi saree",
+              "Ashoknagar; light silk-cotton"
+            ],
+            [
+              "Maheshwari saree",
+              "Khargone; promoted by Ahilyabai Holkar"
+            ],
+            [
+              "Bagh print",
+              "Dhar; block print with natural dyes"
+            ],
+            [
+              "Gond painting",
+              "Dindori; dots and lines"
+            ],
+            [
+              "Leather toys",
+              "Indore"
+            ],
+            [
+              "Bell metal ware",
+              "Datia and Tikamgarh"
+            ],
+            [
+              "Hand-made carpet",
+              "Gwalior"
+            ],
+            [
+              "Panna diamond",
+              "Panna (2025)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI-tagged foods",
+          "rows": [
+            [
+              "Ratlami sev",
+              "Ratlam"
+            ],
+            [
+              "Kadaknath chicken",
+              "Jhabua; black meat"
+            ],
+            [
+              "Sharbati wheat",
+              "Sehore and Vidisha"
+            ],
+            [
+              "Sundarja mango",
+              "Rewa"
+            ],
+            [
+              "Morena gajak",
+              "Morena"
+            ],
+            [
+              "Balaghat Chinnor rice",
+              "Balaghat"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Famous artists",
+          "text": "**Tansen** (Gwalior), one of Akbar's nine jewels; **Ustad Allauddin Khan** (Maihar gharana); **Lata Mangeshkar** (born in Indore); **Jangarh Singh Shyam** (Gond art)."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "UNESCO Sites, Temples and Forts",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "UNESCO World Heritage Sites: 3",
+          "headers": [
+            "Site",
+            "Year",
+            "District",
+            "Why known"
+          ],
+          "rows": [
+            [
+              "Khajuraho Group of Monuments",
+              "1986",
+              "Chhatarpur",
+              "Chandela temples in Nagara style; Hindu and Jain"
+            ],
+            [
+              "Buddhist Monuments at Sanchi",
+              "1989",
+              "Raisen",
+              "Great Stupa begun by Ashoka; four toranas"
+            ],
+            [
+              "Rock Shelters of Bhimbetka",
+              "2003",
+              "Raisen",
+              "Prehistoric paintings; found by V. S. Wakankar"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "UNESCO sites by year",
+          "phrase": "Kings Sat on Boulders: 86, 89, 03",
+          "letters": [
+            [
+              "Kings",
+              "Khajuraho, 1986"
+            ],
+            [
+              "Sat",
+              "Sanchi, 1989"
+            ],
+            [
+              "Boulders",
+              "Bhimbetka, 2003"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Several places are on the UNESCO **tentative list**, among them **Mandu**, **Gwalior Fort**, **Orchha**, **Satpura Tiger Reserve** and **Bhedaghat-Lametaghat**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Temples",
+          "rows": [
+            [
+              "Mahakaleshwar Jyotirlinga, Harsiddhi, Kal Bhairav",
+              "Ujjain"
+            ],
+            [
+              "Omkareshwar Jyotirlinga",
+              "Khandwa; island in the Narmada"
+            ],
+            [
+              "Kandariya Mahadeva, Lakshmana",
+              "Khajuraho"
+            ],
+            [
+              "Bhojeshwar",
+              "Bhojpur, Raisen; huge unfinished Shiva temple of Raja Bhoj"
+            ],
+            [
+              "Ram Raja and Chaturbhuj",
+              "Orchha, Niwari"
+            ],
+            [
+              "Khajrana Ganesh",
+              "Indore"
+            ],
+            [
+              "Sharda Devi",
+              "Maihar"
+            ],
+            [
+              "Chausath Yogini",
+              "Mitaoli (Morena), Bhedaghat and Khajuraho"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Forts and palaces",
+          "rows": [
+            [
+              "Gwalior Fort",
+              "Man Singh Tomar's palace; early inscription with zero"
+            ],
+            [
+              "Jai Vilas Palace",
+              "Gwalior; Scindias"
+            ],
+            [
+              "Jahaz Mahal, Hindola Mahal, Baz Bahadur's Palace",
+              "Mandu, Dhar"
+            ],
+            [
+              "Asirgarh Fort",
+              "Burhanpur; gateway to the Deccan"
+            ],
+            [
+              "Lal Bagh Palace and Rajwada",
+              "Indore; Holkars"
+            ],
+            [
+              "Ahilya Fort",
+              "Maheshwar"
+            ],
+            [
+              "Jahangir Mahal",
+              "Orchha"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two Jyotirlingas",
+          "text": "Madhya Pradesh has **two** Jyotirlingas: **Mahakaleshwar** on the **Shipra** and **Omkareshwar** on the **Narmada**. Maharashtra has Trimbakeshwar, Bhimashankar and Grishneshwar."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Minerals, Soil and Crops",
+      "icon": "💎",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Madhya Pradesh is the **only state that produces diamonds** at present, from **Majhgawan** in **Panna**, run by **NMDC**. It is also a leading producer of **copper ore** and **manganese ore**."
+        },
+        {
+          "type": "table",
+          "title": "Minerals",
+          "headers": [
+            "Mineral",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Diamond",
+              "Majhgawan, Panna",
+              "NMDC mine"
+            ],
+            [
+              "Copper",
+              "Malanjkhand, Balaghat",
+              "Large mine of Hindustan Copper"
+            ],
+            [
+              "Manganese",
+              "Balaghat (Bharveli), Chhindwara",
+              "MOIL"
+            ],
+            [
+              "Coal",
+              "Singrauli, Sohagpur, Umaria, Pench-Kanhan",
+              "Gondwana rocks"
+            ],
+            [
+              "Limestone",
+              "Satna, Katni, Damoh",
+              "Cement belt"
+            ],
+            [
+              "Bauxite",
+              "Katni, Shahdol, Anuppur",
+              "Amarkantak plateau"
+            ],
+            [
+              "Rock phosphate",
+              "Jhabua, Sagar",
+              "Fertiliser"
+            ],
+            [
+              "Dolomite",
+              "Jhabua, Mandla, Balaghat",
+              "Steel"
+            ],
+            [
+              "Marble",
+              "Jabalpur, Katni",
+              "Bhedaghat Marble Rocks"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Soils",
+          "rows": [
+            [
+              "Black (regur)",
+              "Malwa and Narmada valley; most widespread; good for cotton and soybean"
+            ],
+            [
+              "Red and yellow",
+              "Eastern districts"
+            ],
+            [
+              "Alluvial",
+              "Morena, Bhind, Gwalior"
+            ],
+            [
+              "Laterite (bhata)",
+              "Patches in the east"
+            ],
+            [
+              "Mixed red and black",
+              "Bundelkhand"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Crops",
+          "rows": [
+            [
+              "Soybean",
+              "The Soya State; a leading producer"
+            ],
+            [
+              "Pulses",
+              "Leading producer of gram and other pulses"
+            ],
+            [
+              "Cereals",
+              "Wheat (Sharbati), rice, maize, jowar"
+            ],
+            [
+              "Oilseeds",
+              "Soybean, mustard, linseed"
+            ],
+            [
+              "Cash and garden crops",
+              "Cotton (Nimar), garlic, orange (Chhindwara, Agar)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Industry",
+          "rows": [
+            [
+              "Bank Note Press",
+              "Dewas"
+            ],
+            [
+              "Security Paper Mill",
+              "Narmadapuram (Hoshangabad)"
+            ],
+            [
+              "Northern Coalfields Limited",
+              "Singrauli"
+            ],
+            [
+              "BHEL",
+              "Bhopal"
+            ],
+            [
+              "Bina Refinery",
+              "Sagar district (BPCL)"
+            ],
+            [
+              "Pithampur",
+              "Auto cluster, Dhar"
+            ],
+            [
+              "NEPA Mills",
+              "Nepanagar, Burhanpur; newsprint"
+            ],
+            [
+              "Ordnance and vehicle factories",
+              "Jabalpur"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Useful for bank exams",
+          "text": "Currency notes are printed at **Dewas** (Madhya Pradesh), **Nashik** (Maharashtra), **Mysuru** (Karnataka) and **Salboni** (West Bengal). Dewas and Nashik belong to **SPMCIL**; the other two to the RBI's **BRBNMPL**."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutions, Airports and Stadiums",
+      "icon": "🎓",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Institutes",
+          "headers": [
+            "Institute",
+            "Place"
+          ],
+          "rows": [
+            [
+              "IIT and IIM",
+              "Indore (both in one city)"
+            ],
+            [
+              "IISER, MANIT, AIIMS, National Judicial Academy",
+              "Bhopal"
+            ],
+            [
+              "CSIR-AMPRI",
+              "Bhopal"
+            ],
+            [
+              "Indian Institute of Forest Management",
+              "Bhopal"
+            ],
+            [
+              "DRDE (DRDO)",
+              "Gwalior"
+            ],
+            [
+              "Lakshmibai National Institute of Physical Education",
+              "Gwalior"
+            ],
+            [
+              "ABV-IIITM",
+              "Gwalior"
+            ],
+            [
+              "Army War College, Infantry School, MCTE",
+              "Mhow (Dr Ambedkar Nagar)"
+            ],
+            [
+              "National Soybean Research Institute",
+              "Indore"
+            ],
+            [
+              "Raja Ramanna Centre for Advanced Technology",
+              "Indore"
+            ],
+            [
+              "IIITDM; Tropical Forest Research Institute",
+              "Jabalpur"
+            ],
+            [
+              "Indira Gandhi National Tribal University",
+              "Amarkantak"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airports",
+          "rows": [
+            [
+              "Raja Bhoj",
+              "Bhopal"
+            ],
+            [
+              "Devi Ahilyabai Holkar",
+              "Indore"
+            ],
+            [
+              "Dumna (Rani Durgavati)",
+              "Jabalpur"
+            ],
+            [
+              "Rajmata Vijaya Raje Scindia",
+              "Gwalior"
+            ],
+            [
+              "Khajuraho; Rewa",
+              "Tourist airport; opened in 2024"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Stadiums",
+          "rows": [
+            [
+              "Holkar Stadium",
+              "Indore; cricket"
+            ],
+            [
+              "Captain Roop Singh Stadium",
+              "Gwalior; Sachin Tendulkar's ODI 200 in 2010"
+            ],
+            [
+              "Shrimant Madhavrao Scindia Stadium",
+              "Gwalior; newer cricket ground"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Birthplace of Dr Ambedkar",
+          "text": "**Dr B. R. Ambedkar** was born at **Mhow** near Indore in **1891**. The town is now officially named Dr Ambedkar Nagar."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Formed on 1 November 1956; Chhattisgarh was separated on 1 November 2000.",
+    "Capital Bhopal; High Court at Jabalpur with benches at Indore and Gwalior.",
+    "Assembly 230, Lok Sabha 29, Rajya Sabha 11; 55 districts (2026).",
+    "Second largest state by area; borders five states.",
+    "State animal barasingha; state bird paradise flycatcher.",
+    "Narmada and Son both start at Amarkantak; Narmada flows west in a rift valley.",
+    "Indira Sagar on the Narmada is India's largest reservoir by storage.",
+    "Most tigers and most tiger reserves: 9 (2026).",
+    "Cheetahs came to Kuno in September 2022 and to Gandhi Sagar in April 2025.",
+    "Ramsar sites: Bhoj, Sakhya Sagar, Sirpur, Yashwant Sagar and Tawa.",
+    "UNESCO: Khajuraho (1986), Sanchi (1989), Bhimbetka (2003).",
+    "Jyotirlingas: Mahakaleshwar (Ujjain) and Omkareshwar (Khandwa).",
+    "Only diamond-producing state: Majhgawan mine, Panna.",
+    "Bank Note Press is at Dewas; Security Paper Mill is at Narmadapuram.",
+    "Rai belongs to Bundelkhand, Matki to Malwa and Bhagoria to the Bhils."
+  ],
+  "mindmap": {
+    "center": "Madhya Pradesh",
+    "branches": [
+      {
+        "label": "At a glance",
+        "children": [
+          "Formed 1 November 1956",
+          "Bhopal; High Court Jabalpur",
+          "Assembly 230 seats",
+          "Lok Sabha 29, Rajya Sabha 11",
+          "Barasingha, flycatcher"
+        ]
+      },
+      {
+        "label": "Rivers",
+        "children": [
+          "Narmada from Amarkantak",
+          "Chambal, Betwa, Ken: north",
+          "Tapti from Multai",
+          "Dhuandhar Falls"
+        ]
+      },
+      {
+        "label": "Dams and power",
+        "children": [
+          "Indira Sagar: Narmada",
+          "Gandhi Sagar: Chambal",
+          "Bansagar: Son",
+          "Vindhyachal thermal (NTPC)"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "9 tiger reserves (2026)",
+          "Kuno: cheetah",
+          "5 Ramsar sites",
+          "3 biosphere reserves"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Rai, Matki, Bhagoria",
+          "Simhastha at Ujjain",
+          "Tansen Samaroh, Gwalior",
+          "Bhil, Gond, Baiga"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Khajuraho (1986)",
+          "Sanchi (1989)",
+          "Bhimbetka (2003)",
+          "Two Jyotirlingas"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Panna diamonds",
+          "Malanjkhand copper",
+          "Balaghat manganese",
+          "Bank Note Press, Dewas"
+        ]
+      },
+      {
+        "label": "GI tags",
+        "children": [
+          "Chanderi, Maheshwari",
+          "Bagh print",
+          "Kadaknath chicken",
+          "Ratlami sev"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "The Bharia tribe lives in its deep Patalkot valley.",
+    "Currency notes are printed at Dewas in this state.",
+    "Kadaknath chicken and Bagh prints are GI-tagged products of this state.",
+    "Diamonds are mined at Majhgawan in this state.",
+    "It has nine tiger reserves, more than any other state (2026).",
+    "African cheetahs were released at Kuno National Park here in 2022.",
+    "Khajuraho, Sanchi and Bhimbetka are all in this state.",
+    "It is called the Heart of India, and its capital is Bhopal."
+  ]
+}

@@ -1,0 +1,1075 @@
+{
+  "id": "assam",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Assam at a Glance",
+      "icon": "🦏",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Capital",
+              "Dispur, a part of Guwahati (the capital moved here from Shillong in the early 1970s)"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Lakshman Acharya"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Himanta Biswa Sarma"
+            ],
+            [
+              "Area",
+              "78,438 sq km, the second largest state of the Northeast after Arunachal Pradesh"
+            ],
+            [
+              "Districts (2026)",
+              "35"
+            ],
+            [
+              "Legislature",
+              "Unicameral, 126 seats"
+            ],
+            [
+              "Parliament",
+              "Lok Sabha 14, Rajya Sabha 7"
+            ],
+            [
+              "High Court",
+              "Gauhati High Court, Guwahati"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 3.12 crore"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "72.19%"
+            ],
+            [
+              "Languages",
+              "Assamese (official; classical language since 2024), Bodo, and Bengali in the Barak Valley"
+            ],
+            [
+              "Neighbouring states",
+              "West Bengal, Meghalaya, Tripura, Mizoram, Manipur, Nagaland, Arunachal Pradesh"
+            ],
+            [
+              "Neighbouring countries",
+              "Bhutan and Bangladesh"
+            ],
+            [
+              "Nicknames",
+              "Tea Garden of India; Gateway to the Northeast"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Indian (one-horned) rhinoceros"
+            ],
+            [
+              "Bird",
+              "White-winged duck (deo hanh)"
+            ],
+            [
+              "Tree",
+              "Hollong"
+            ],
+            [
+              "Flower",
+              "Foxtail orchid (kopou phool)"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The **Gauhati High Court** began on **5 April 1948** as the High Court of Assam and took its present name in 1971. It serves **four states**: Assam, Nagaland, Mizoram and Arunachal Pradesh. No other High Court covers so many states. Its outlying benches are at **Kohima**, **Aizawl** and **Itanagar**."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Same tree, same flower",
+          "text": "**Assam and Arunachal Pradesh** share both the **hollong** tree and the **foxtail orchid**. Use the animal or the bird to tell them apart: rhino and white-winged duck are Assam; mithun and hornbill are Arunachal."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "The lost daughters",
+          "text": "Nagaland (1963), Meghalaya (1972) and Mizoram (1972) were all carved out of Assam. Manipur, Tripura and Meghalaya now have High Courts of their own (2013)."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Ahoms, British Rule and Modern Assam",
+      "icon": "⚔️",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Key dates",
+          "items": [
+            [
+              "1228",
+              "Sukaphaa founds the Ahom kingdom, which lasts for about 600 years"
+            ],
+            [
+              "15th-16th century",
+              "Srimanta Sankardeva spreads Vaishnavism and starts the satras (monasteries)"
+            ],
+            [
+              "1671",
+              "Battle of Saraighat: Lachit Borphukan defeats the Mughals on the Brahmaputra"
+            ],
+            [
+              "1823",
+              "Robert Bruce learns of wild tea growing in Assam"
+            ],
+            [
+              "1826",
+              "Treaty of Yandabo: Assam passes from Burma to the British"
+            ],
+            [
+              "1874",
+              "Assam becomes a separate Chief Commissioner's Province"
+            ],
+            [
+              "1889",
+              "Oil is struck at Digboi"
+            ],
+            [
+              "1901",
+              "Digboi refinery opens"
+            ],
+            [
+              "1985",
+              "Assam Accord is signed on 15 August, ending the Assam Agitation"
+            ],
+            [
+              "2003",
+              "Bodoland Territorial Council is set up under the Sixth Schedule"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Historic places",
+          "rows": [
+            [
+              "Charaideo Moidams",
+              "Burial mounds of Ahom kings, the \"Pyramids of Assam\""
+            ],
+            [
+              "Sri Surya Pahar, Goalpara",
+              "Hindu, Buddhist and Jain remains on one hill"
+            ],
+            [
+              "Da-Parbatia, Tezpur",
+              "Gupta-period temple doorway, the oldest in Assam"
+            ],
+            [
+              "Madan Kamdev, Kamrup",
+              "Ruins called the \"Khajuraho of Assam\""
+            ],
+            [
+              "Khaspur, Cachar",
+              "Capital of the Dimasa Kachari kingdom"
+            ],
+            [
+              "Agnigarh, Tezpur",
+              "Legend of Usha and Aniruddha"
+            ],
+            [
+              "Rang Ghar and Talatal Ghar, Sivasagar",
+              "Ahom amphitheatre and palace"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Lachit Borphukan",
+          "text": "The best cadet of the **National Defence Academy** receives the **Lachit Borphukan Gold Medal**, named after the hero of Saraighat."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Valleys, Rivers, Beels and Waterfalls",
+      "icon": "🗺️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Physical divisions",
+          "headers": [
+            "Division",
+            "Share of area",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Brahmaputra Valley",
+              "Largest part (about 70%)",
+              "Wide alluvial plain in the north"
+            ],
+            [
+              "Central hills",
+              "About one-sixth",
+              "Karbi Anglong and Dima Hasao"
+            ],
+            [
+              "Barak Valley",
+              "Under one-tenth",
+              "Southern plain around Silchar"
+            ],
+            [
+              "Chars",
+              "Small share",
+              "Shifting river islands and sandbars"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "The **Brahmaputra** starts in Tibet as the **Yarlung Tsangpo**, enters Arunachal Pradesh as the **Siang (Dihang)**, and takes the name Brahmaputra after it meets the **Dibang** and the **Lohit** in Assam. Local names are **Luit** and Borluit. It is also called the **Red River** because of its reddish silt. It leaves Assam near **Dhubri** for Bangladesh, where it is called the **Jamuna**. **Majuli**, the world's largest river island, lies in it; in 2016 it became India's first river-island district."
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "One river, many names",
+          "items": [
+            [
+              "Yarlung Tsangpo",
+              "Tibet"
+            ],
+            [
+              "Siang / Dihang",
+              "Arunachal Pradesh"
+            ],
+            [
+              "Brahmaputra",
+              "Assam, after Dibang and Lohit join"
+            ],
+            [
+              "Jamuna",
+              "Bangladesh"
+            ],
+            [
+              "Padma, then Meghna",
+              "Joins the Ganga system and reaches the sea"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Rivers",
+          "headers": [
+            "River",
+            "Details"
+          ],
+          "rows": [
+            [
+              "North-bank tributaries",
+              "Subansiri, Jia Bharali (Kameng), Manas, Sankosh"
+            ],
+            [
+              "South-bank tributaries",
+              "Burhi Dihing, Dikhow, Dhansiri, Kopili"
+            ],
+            [
+              "Barak",
+              "Rises in the Manipur hills; crosses Cachar, Hailakandi and Sribhumi (Karimganj renamed in 2024); splits into the Surma and the Kushiyara"
+            ],
+            [
+              "Barak tributaries",
+              "Sonai, Jiri, Katakhal, Longai"
+            ],
+            [
+              "National Waterway 2",
+              "Brahmaputra, Dhubri to Sadiya (891 km)"
+            ],
+            [
+              "National Waterway 16",
+              "Barak"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Hills and highest point",
+          "rows": [
+            [
+              "Barail Range",
+              "Has the highest peak of the state, Laike (about 1,959 m)"
+            ],
+            [
+              "Mikir (Karbi) Hills",
+              "Central Assam, near Kaziranga"
+            ],
+            [
+              "Bhuban Hills",
+              "Barak Valley"
+            ],
+            [
+              "Nilachal Hill",
+              "Guwahati; Kamakhya Temple stands here"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes and tanks",
+          "rows": [
+            [
+              "Deepor Beel",
+              "Guwahati; the only Ramsar site of Assam (2002)"
+            ],
+            [
+              "Son Beel",
+              "Large wetland of the Barak Valley"
+            ],
+            [
+              "Chandubi Lake",
+              "Formed by the great earthquake of 1897"
+            ],
+            [
+              "Haflong Lake",
+              "In the hill station of Haflong, Dima Hasao"
+            ],
+            [
+              "Joysagar and Sivasagar tanks",
+              "Large tanks dug by the Ahom kings"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Waterfalls",
+          "rows": [
+            [
+              "Karbi Anglong",
+              "Dikrutpi (Bhelughat), Kangthi Langso"
+            ],
+            [
+              "Dima Hasao",
+              "Panimur, on the Kopili"
+            ],
+            [
+              "Golaghat",
+              "Kakochang, near Kaziranga"
+            ],
+            [
+              "Hojai",
+              "Akashi Ganga"
+            ],
+            [
+              "Morigaon",
+              "Sivakunda"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Soils",
+          "text": "**New alluvium** lies along the rivers and is best for rice and jute. **Old alluvium** and acidic **red and lateritic** soils on higher ground suit **tea**."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "National Parks and Sanctuaries",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "The eight national parks (2026)",
+          "headers": [
+            "Park",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Kaziranga",
+              "Largest population of one-horned rhinos; UNESCO site (1985) and tiger reserve"
+            ],
+            [
+              "Manas",
+              "On the Bhutan border; pygmy hog and golden langur; UNESCO site (1985), tiger and biosphere reserve"
+            ],
+            [
+              "Nameri",
+              "White-winged duck; on the Jia Bharali river; tiger reserve"
+            ],
+            [
+              "Orang",
+              "Called \"Mini Kaziranga\"; tiger reserve"
+            ],
+            [
+              "Dibru-Saikhowa",
+              "Feral horses; also a biosphere reserve"
+            ],
+            [
+              "Dehing Patkai",
+              "Rainforest, the \"Amazon of the East\" (2021)"
+            ],
+            [
+              "Raimona",
+              "Golden langur; Bodoland (2021)"
+            ],
+            [
+              "Sikhna Jwhwlao",
+              "Eighth park, in Kokrajhar and Chirang (2025)"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The four tiger reserves",
+          "phrase": "KMnO4, the purple chemical",
+          "letters": [
+            [
+              "K",
+              "Kaziranga"
+            ],
+            [
+              "M",
+              "Manas"
+            ],
+            [
+              "n",
+              "Nameri"
+            ],
+            [
+              "O",
+              "Orang"
+            ],
+            [
+              "4",
+              "There are four of them"
+            ]
+          ],
+          "note": "Potassium permanganate (KMnO4) gives you all the tiger reserves of Assam."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Important sanctuaries",
+          "rows": [
+            [
+              "Pobitora",
+              "Very high density of rhinos"
+            ],
+            [
+              "Hollongapar Gibbon",
+              "Jorhat; hoolock gibbon, the only ape of India"
+            ],
+            [
+              "Chakrashila",
+              "Golden langur"
+            ],
+            [
+              "Deepor Beel",
+              "Water birds and elephants, next to Guwahati"
+            ],
+            [
+              "Others",
+              "Bornadi, Laokhowa, Burachapori, Sonai Rupai, Amchang, Panidihing, Garampani, Nambor, Borail, East Karbi Anglong"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Ramsar site or not?",
+          "text": "**Majuli** and **Chandubi** are well-known wetlands and heritage places, but neither is a Ramsar site. Assam has just one Ramsar site: **Deepor Beel** (2026)."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Festivals, Tribes and GI Tags",
+      "icon": "💃",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Sattriya** is one of the classical dances of India. **Sankardeva** created it in the satras, especially at **Majuli**, to tell stories of Krishna and Vishnu. The **Sangeet Natak Akademi** recognised it as a classical dance in **2000**."
+        },
+        {
+          "type": "table",
+          "title": "Folk and tribal dances",
+          "headers": [
+            "Dance",
+            "Community or occasion"
+          ],
+          "rows": [
+            [
+              "Bihu",
+              "Bohag Bihu; played with dhol, pepa, gogona and toka"
+            ],
+            [
+              "Bagurumba",
+              "Bodo; called the butterfly dance"
+            ],
+            [
+              "Oinitom and Soman",
+              "Mising"
+            ],
+            [
+              "Chomangkan",
+              "Karbi; linked to death rites"
+            ],
+            [
+              "Deodhani",
+              "Manasa Puja"
+            ],
+            [
+              "Jhumur",
+              "Tea garden communities"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "The three Bihus",
+          "headers": [
+            "Bihu",
+            "Month",
+            "Also called"
+          ],
+          "rows": [
+            [
+              "Bohag Bihu",
+              "April",
+              "Rongali; Assamese New Year and sowing"
+            ],
+            [
+              "Kati Bihu",
+              "October",
+              "Kongali; lamps in the fields"
+            ],
+            [
+              "Magh Bihu",
+              "January",
+              "Bhogali; harvest feast"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Order of the three Bihus",
+          "phrase": "Be Kind, Munch",
+          "letters": [
+            [
+              "B",
+              "Bohag Bihu, April (new year)"
+            ],
+            [
+              "K",
+              "Kati Bihu, October (lamps)"
+            ],
+            [
+              "M",
+              "Magh Bihu, January (feast: munch!)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other festivals and fairs",
+          "rows": [
+            [
+              "Ambubachi Mela",
+              "Kamakhya Temple, Guwahati, in June"
+            ],
+            [
+              "Jonbeel Mela",
+              "Morigaon; Tiwa community; goods are still exchanged by barter"
+            ],
+            [
+              "Ali-Aye-Ligang",
+              "Mising; sowing festival"
+            ],
+            [
+              "Baishagu",
+              "Bodo; spring new year"
+            ],
+            [
+              "Ras Mahotsav",
+              "Majuli"
+            ],
+            [
+              "Me-Dam-Me-Phi",
+              "Ahom; ancestor worship on 31 January"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI tags",
+          "rows": [
+            [
+              "Textiles",
+              "Muga silk, Gamosa, Karbi Anglong handloom, Deuri handloom"
+            ],
+            [
+              "Food and farm",
+              "Assam Orthodox tea, Joha rice, Boka Chaul, Chokuwa rice, Kaji Nemu (lemon), Tezpur litchi, Karbi Anglong ginger"
+            ],
+            [
+              "Crafts",
+              "Jaapi (hat), Asharikandi terracotta, Sarthebari bell metal, Bihu Pepa, Majuli mask, Majuli manuscript painting"
+            ],
+            [
+              "Bodo items",
+              "Dokhona, Eri silk, Aronai, and the instruments Kham and Jotha"
+            ],
+            [
+              "Dimasa item",
+              "Judima, a rice wine"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tribes, attire and art",
+          "rows": [
+            [
+              "Main tribes",
+              "Bodo (largest), Mising, Karbi, Dimasa, Tiwa, Sonowal Kachari"
+            ],
+            [
+              "Attire",
+              "Mekhela chador (women), dhoti and gamosa (men); dokhona (Bodo women)"
+            ],
+            [
+              "Xorai",
+              "Bell metal offering tray, a symbol of respect"
+            ],
+            [
+              "Painting",
+              "Manuscript painting on sanchi bark, the Sattriya school, Ahom court style"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Judima belongs to the Dimasa",
+          "text": "**Judima** rice wine is a product of the **Dimasa** people of Dima Hasao, not of the Bodos. It was the first traditional brew of the Northeast to get a GI tag (2021)."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "UNESCO Sites and Temples",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "UNESCO World Heritage Sites",
+          "headers": [
+            "Site",
+            "Year",
+            "Type"
+          ],
+          "rows": [
+            [
+              "Kaziranga National Park",
+              "1985",
+              "Natural"
+            ],
+            [
+              "Manas Wildlife Sanctuary",
+              "1985",
+              "Natural"
+            ],
+            [
+              "Moidams, the Mound-Burial System of the Ahom Dynasty (Charaideo)",
+              "2024",
+              "Cultural"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "First for the Northeast",
+          "text": "The **Charaideo Moidams** were India's **43rd** World Heritage Site and the **first cultural** one from the Northeast. **Majuli** is on the Tentative List."
+        },
+        {
+          "type": "table",
+          "title": "Religious places",
+          "headers": [
+            "Place",
+            "Where",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Kamakhya Temple",
+              "Nilachal Hill, Guwahati",
+              "Shakti Peeth"
+            ],
+            [
+              "Umananda Temple",
+              "Peacock Island, Guwahati",
+              "On a small river island"
+            ],
+            [
+              "Ugratara and Navagraha temples",
+              "Guwahati",
+              "Navagraha: temple of nine planets"
+            ],
+            [
+              "Hayagriva Madhava Temple",
+              "Hajo",
+              "Sacred to Hindus and Buddhists"
+            ],
+            [
+              "Powa Mecca",
+              "Hajo",
+              "Muslim pilgrimage place"
+            ],
+            [
+              "Sivadol",
+              "Sivasagar",
+              "Built in the Ahom period"
+            ],
+            [
+              "Negheriting Shiva Doul",
+              "Golaghat",
+              "Ahom-period Shiva temple"
+            ],
+            [
+              "Batadrava (Bordowa) Than",
+              "Nagaon",
+              "Birthplace of Sankardeva"
+            ],
+            [
+              "Tilinga Mandir",
+              "Tinsukia",
+              "Temple of bells"
+            ],
+            [
+              "Gurdwara Sri Guru Tegh Bahadur Sahib",
+              "Dhubri",
+              "Visited by the ninth Guru"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-power",
+      "title": "Oil, Tea, Minerals and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Assam grows **more than half of India's tea** and is the home of Indian oil. The refinery at **Digboi (1901)** is the oldest in Asia that still works. Assam is also the main producer of golden **muga silk** in the world."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Refineries",
+          "rows": [
+            [
+              "Digboi",
+              "Tinsukia; 1901; Indian Oil"
+            ],
+            [
+              "Guwahati (Noonmati)",
+              "1962; first public sector refinery of India"
+            ],
+            [
+              "Bongaigaon",
+              "Chirang district; Indian Oil"
+            ],
+            [
+              "Numaligarh",
+              "Golaghat; set up as a result of the Assam Accord"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Minerals and new industry",
+          "rows": [
+            [
+              "Crude oil and gas",
+              "Digboi, Naharkatiya, Moran, Duliajan (Oil India headquarters)"
+            ],
+            [
+              "Coal",
+              "Makum field, Tinsukia; tertiary coal with high sulphur"
+            ],
+            [
+              "Limestone",
+              "Dima Hasao and Karbi Anglong"
+            ],
+            [
+              "Others",
+              "China clay, glass sand, rare earths"
+            ],
+            [
+              "Semiconductors",
+              "Tata chip assembly and test plant at Jagiroad, Morigaon"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Hydropower",
+          "headers": [
+            "Project",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Subansiri Lower",
+              "Subansiri",
+              "2,000 MW by NHPC on the Assam-Arunachal border; units started from December 2025"
+            ],
+            [
+              "Kopili and Khandong",
+              "Kopili",
+              "NEEPCO, Dima Hasao; Khandong is 50 MW"
+            ],
+            [
+              "Lower Kopili",
+              "Kopili",
+              "120 MW, opened in March 2026"
+            ],
+            [
+              "Karbi Langpi",
+              "Borpani",
+              "100 MW"
+            ],
+            [
+              "Pagladiya",
+              "Pagladiya",
+              "Proposed, not built"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Thermal power",
+          "rows": [
+            [
+              "Bongaigaon",
+              "750 MW, NTPC, at Salakati in Kokrajhar; the largest in the state"
+            ],
+            [
+              "Namrup",
+              "Gas based, Dibrugarh district"
+            ],
+            [
+              "Lakwa",
+              "Gas based, Charaideo"
+            ],
+            [
+              "Kathalguri (Assam Gas Based Plant)",
+              "NEEPCO, Dibrugarh district"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutes, Bridges, Airports and Stadiums",
+      "icon": "🏫",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Institutes",
+          "rows": [
+            [
+              "IIT Guwahati",
+              "North bank of the Brahmaputra, 1994"
+            ],
+            [
+              "AIIMS Guwahati",
+              "At Changsari"
+            ],
+            [
+              "Tocklai Tea Research Institute",
+              "Jorhat; 1911, the oldest tea research station in the world"
+            ],
+            [
+              "CSIR-NEIST",
+              "Jorhat"
+            ],
+            [
+              "NFSU campus",
+              "Guwahati; forensic sciences"
+            ],
+            [
+              "Cotton University",
+              "Guwahati; began as Cotton College in 1901"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Bridges",
+          "headers": [
+            "Bridge",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Saraighat",
+              "Brahmaputra",
+              "1962; first bridge over the river in Assam"
+            ],
+            [
+              "Bogibeel",
+              "Brahmaputra",
+              "2018; 4.94 km, India's longest rail-cum-road bridge; Dibrugarh to Dhemaji"
+            ],
+            [
+              "Dr Bhupen Hazarika Setu (Dhola-Sadiya)",
+              "Lohit",
+              "2017; 9.15 km"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airports and stadiums",
+          "rows": [
+            [
+              "Lokpriya Gopinath Bordoloi International Airport",
+              "Guwahati"
+            ],
+            [
+              "Other airports",
+              "Dibrugarh, Jorhat, Silchar, Tezpur, Lilabari (North Lakhimpur), Rupsi (Dhubri)"
+            ],
+            [
+              "ACA (Barsapara) Stadium",
+              "Guwahati; cricket"
+            ],
+            [
+              "Indira Gandhi Athletic (Sarusajai) Stadium",
+              "Guwahati; football and athletics"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Gopinath Bordoloi",
+          "text": "The airport is named after **Gopinath Bordoloi**, the first Chief Minister of Assam after Independence. He received the **Bharat Ratna** in 1999. Singer **Bhupen Hazarika** received it in 2019."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Capital Dispur; assembly 126, Lok Sabha 14, Rajya Sabha 7.",
+    "Gauhati High Court (1948) serves Assam, Nagaland, Mizoram and Arunachal Pradesh.",
+    "Symbols: one-horned rhino, white-winged duck, hollong, foxtail orchid.",
+    "Lachit Borphukan won the Battle of Saraighat against the Mughals in 1671.",
+    "Treaty of Yandabo (1826) gave Assam to the British; Assam Accord was signed in 1985.",
+    "Majuli is the world's largest river island, in the Brahmaputra.",
+    "The Barak splits into the Surma and the Kushiyara near the Bangladesh border.",
+    "Tiger reserves: Kaziranga, Manas, Nameri, Orang (KMnO4).",
+    "Eight national parks; Sikhna Jwhwlao (2025) is the newest.",
+    "UNESCO: Kaziranga and Manas (1985), Charaideo Moidams (2024, 43rd Indian site).",
+    "Only Ramsar site: Deepor Beel, Guwahati (2002).",
+    "Sattriya, created by Sankardeva, became a classical dance in 2000.",
+    "Bagurumba is the butterfly dance of the Bodos; Ali-Aye-Ligang is a Mising festival.",
+    "Jonbeel Mela keeps alive barter trade; Ambubachi Mela is held at Kamakhya.",
+    "Digboi (1901) is the oldest working refinery in Asia.",
+    "Bongaigaon (750 MW, Kokrajhar) is the largest thermal plant of the state."
+  ],
+  "mindmap": {
+    "center": "Assam",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Capital Dispur",
+          "126 assembly seats",
+          "Gauhati High Court: 4 states",
+          "Rhino and hollong"
+        ]
+      },
+      {
+        "label": "Rivers",
+        "children": [
+          "Brahmaputra (Luit)",
+          "Barak: Surma, Kushiyara",
+          "Majuli island",
+          "NW-2 Dhubri to Sadiya"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "4 tiger reserves: KMnO4",
+          "8 national parks",
+          "Deepor Beel: Ramsar",
+          "Pobitora: rhinos"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Sattriya by Sankardeva",
+          "Three Bihus",
+          "Bagurumba: Bodo",
+          "Jonbeel barter fair"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Charaideo Moidams 2024",
+          "Kamakhya Temple",
+          "Batadrava Than",
+          "Sivadol"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Digboi refinery 1901",
+          "More than half of India's tea",
+          "Muga silk",
+          "Bongaigaon 750 MW"
+        ]
+      },
+      {
+        "label": "History",
+        "children": [
+          "Ahoms from 1228",
+          "Saraighat 1671",
+          "Yandabo 1826",
+          "Accord 1985"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Goods are still exchanged without money at my Jonbeel Mela.",
+    "I have the world's oldest tea research station, at Tocklai.",
+    "My people defeated the Mughals in a river battle at Saraighat in 1671.",
+    "Royal burial mounds called Moidams gave me a World Heritage tag in 2024.",
+    "Asia's oldest working oil refinery is mine, and so is golden muga silk.",
+    "Majuli, the largest river island in the world, lies within me.",
+    "My state animal, the one-horned rhinoceros, lives in Kaziranga.",
+    "Kamakhya Temple, Bihu and more than half of India's tea are mine; my capital is Dispur."
+  ]
+}

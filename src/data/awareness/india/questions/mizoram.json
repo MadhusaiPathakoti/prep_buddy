@@ -1,0 +1,327 @@
+[
+  {
+    "id": "mizoram-01",
+    "q": "Mizoram became the 23rd state of India on which date?",
+    "options": [
+      "1 December 1963",
+      "21 January 1972",
+      "20 February 1987",
+      "30 May 1987"
+    ],
+    "answer": 2,
+    "explain": "Mizoram and Arunachal Pradesh became states on the same day. On 21 January 1972 Mizoram had become a Union Territory.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "mizoram-02",
+    "q": "Which is the state bird of Mizoram?",
+    "options": [
+      "Great hornbill",
+      "Mrs Hume's pheasant",
+      "White-winged duck",
+      "Blyth's tragopan"
+    ],
+    "answer": 1,
+    "explain": "Mrs Hume's pheasant is called Vavu in Mizo. Blyth's tragopan is the state bird of Nagaland.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "mizoram-03",
+    "q": "Which state was declared India's first fully literate state in May 2025?",
+    "options": [
+      "Mizoram",
+      "Keralam",
+      "Tripura",
+      "Goa"
+    ],
+    "answer": 0,
+    "explain": "Mizoram was declared fully literate under the ULLAS programme. Goa and Tripura made the same claim later in 2025.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "mizoram-04",
+    "q": "With which two countries does Mizoram share its international border?",
+    "options": [
+      "Bangladesh and Bhutan",
+      "Myanmar and China",
+      "Myanmar and Bhutan",
+      "Myanmar and Bangladesh"
+    ],
+    "answer": 3,
+    "explain": "Myanmar lies to the east and south and Bangladesh to the west. The neighbouring states are Assam, Manipur and Tripura.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "mizoram-05",
+    "q": "Which article of the Constitution makes special provisions for Mizoram?",
+    "options": [
+      "Article 371F",
+      "Article 371H",
+      "Article 371G",
+      "Article 371A"
+    ],
+    "answer": 2,
+    "explain": "Article 371G protects Mizo customs and land. 371A is for Nagaland, 371F for Sikkim and 371H for Arunachal Pradesh.",
+    "section": "history"
+  },
+  {
+    "id": "mizoram-06",
+    "q": "Who led the Mizo National Front when the Mizoram Peace Accord was signed in 1986?",
+    "options": [
+      "Zoramthanga",
+      "Lal Thanhawla",
+      "Brigadier T. Sailo",
+      "Laldenga"
+    ],
+    "answer": 3,
+    "explain": "Laldenga signed the accord on 30 June 1986 and became the first Chief Minister of the new state in 1987.",
+    "section": "history"
+  },
+  {
+    "id": "mizoram-07",
+    "q": "'Mautam', linked to the famine of 1959 in Mizoram, refers to:",
+    "options": [
+      "Flowering of bamboo",
+      "Failure of the monsoon",
+      "Flooding of the Tlawng",
+      "Spread of locusts"
+    ],
+    "answer": 0,
+    "explain": "Bamboo flowers about every 48 years and the seeds make the rat population explode. The rats then eat the crops.",
+    "section": "history"
+  },
+  {
+    "id": "mizoram-08",
+    "q": "The carved stone sites of Vangchhia and Lianpui, both protected by the ASI, are in which district of Mizoram?",
+    "options": [
+      "Lunglei",
+      "Champhai",
+      "Mamit",
+      "Kolasib"
+    ],
+    "answer": 1,
+    "explain": "Vangchhia was the first centrally protected monument of Mizoram. Lianpui became the second in July 2025.",
+    "section": "history"
+  },
+  {
+    "id": "mizoram-09",
+    "q": "Phawngpui, also called the Blue Mountain, is the highest peak of which state?",
+    "options": [
+      "Nagaland",
+      "Tripura",
+      "Mizoram",
+      "Manipur"
+    ],
+    "answer": 2,
+    "explain": "Phawngpui (2,157 m) stands in Lawngtlai district. Saramati is the highest peak of Nagaland.",
+    "section": "geography"
+  },
+  {
+    "id": "mizoram-10",
+    "q": "The river Chhimtuipui of Mizoram is better known as:",
+    "options": [
+      "Kaladan",
+      "Sonai",
+      "Dhaleswari",
+      "Karnaphuli"
+    ],
+    "answer": 0,
+    "explain": "The Kaladan (Kolodyne) flows south into Myanmar. The Karnaphuli is Khawthlangtuipui and the Dhaleswari is Tlawng.",
+    "section": "geography"
+  },
+  {
+    "id": "mizoram-11",
+    "q": "Which is the longest river of Mizoram?",
+    "options": [
+      "Tut",
+      "Tuivawl",
+      "Tuirial",
+      "Tlawng"
+    ],
+    "answer": 3,
+    "explain": "The Tlawng flows north and joins the Barak in Assam. The largest river is the Chhimtuipui.",
+    "section": "geography"
+  },
+  {
+    "id": "mizoram-12",
+    "q": "Rih Dil, a lake sacred to the Mizos, is located in which country?",
+    "options": [
+      "Bangladesh",
+      "Myanmar",
+      "Bhutan",
+      "India"
+    ],
+    "answer": 1,
+    "explain": "Rih Dil lies just across the border from Champhai. Palak Dil and Tam Dil are inside Mizoram.",
+    "section": "geography"
+  },
+  {
+    "id": "mizoram-13",
+    "q": "The Pala Wetland, a Ramsar site listed in 2021, is located in:",
+    "options": [
+      "Tripura",
+      "Assam",
+      "Mizoram",
+      "Manipur"
+    ],
+    "answer": 2,
+    "explain": "Pala or Palak Dil in Siaha district is the only Ramsar site of Mizoram. Tripura has Rudrasagar and Manipur has Loktak.",
+    "section": "wildlife"
+  },
+  {
+    "id": "mizoram-14",
+    "q": "Dampa Tiger Reserve is located in which state?",
+    "options": [
+      "Assam",
+      "Arunachal Pradesh",
+      "Nagaland",
+      "Mizoram"
+    ],
+    "answer": 3,
+    "explain": "Dampa is in Mamit district near the Bangladesh border. Nagaland has no tiger reserve.",
+    "section": "wildlife"
+  },
+  {
+    "id": "mizoram-15",
+    "q": "Which of these is a national park in Mizoram?",
+    "options": [
+      "Murlen",
+      "Nokrek",
+      "Ntangki",
+      "Mouling"
+    ],
+    "answer": 0,
+    "explain": "Murlen is in Champhai district. Mouling is in Arunachal Pradesh, Ntangki in Nagaland and Nokrek in Meghalaya.",
+    "section": "wildlife"
+  },
+  {
+    "id": "mizoram-16",
+    "q": "Cheraw, the well-known bamboo dance, belongs to which state?",
+    "options": [
+      "Meghalaya",
+      "Mizoram",
+      "Tripura",
+      "Nagaland"
+    ],
+    "answer": 1,
+    "explain": "Men clap bamboo poles on the ground while women step in and out. Tripura is known for Hojagiri and Meghalaya for Wangala.",
+    "section": "culture"
+  },
+  {
+    "id": "mizoram-17",
+    "q": "Chapchar Kut of Mizoram is celebrated in which season?",
+    "options": [
+      "Winter",
+      "Autumn",
+      "Monsoon",
+      "Spring"
+    ],
+    "answer": 3,
+    "explain": "It is held in March after the forest has been cut for jhum farming. Pawl Kut is the winter festival.",
+    "section": "culture"
+  },
+  {
+    "id": "mizoram-18",
+    "q": "Which festival of Mizoram is linked to the maize harvest?",
+    "options": [
+      "Chapchar Kut",
+      "Mim Kut",
+      "Thalfavang Kut",
+      "Pawl Kut"
+    ],
+    "answer": 1,
+    "explain": "'Mim' means maize. The festival is held in August-September and offerings are made to the dead.",
+    "section": "culture"
+  },
+  {
+    "id": "mizoram-19",
+    "q": "Tawlhlohpuan and Puanchei, GI-tagged products of Mizoram, are types of:",
+    "options": [
+      "Handwoven cloth",
+      "Rice varieties",
+      "Musical instruments",
+      "Bamboo baskets"
+    ],
+    "answer": 0,
+    "explain": "Puans are woven wraparound cloths. Tawlhlohpuan was the cloth of warriors and Puanchei is worn at weddings and festivals.",
+    "section": "culture"
+  },
+  {
+    "id": "mizoram-20",
+    "q": "Khuallam, a folk dance of Mizoram, is known as the dance of:",
+    "options": [
+      "Fishermen",
+      "Widows",
+      "Guests",
+      "Hunters"
+    ],
+    "answer": 2,
+    "explain": "'Khual' means guest and 'lam' means dance. It was danced by guests entering a feast.",
+    "section": "culture"
+  },
+  {
+    "id": "mizoram-21",
+    "q": "The Tuirial Hydroelectric Project (60 MW) is located in which state?",
+    "options": [
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland"
+    ],
+    "answer": 2,
+    "explain": "Tuirial is in Kolasib district and was dedicated in 2017. It is the largest hydro project of Mizoram.",
+    "section": "economy-power"
+  },
+  {
+    "id": "mizoram-22",
+    "q": "The Bairabi-Sairang railway line, opened in September 2025, connects which state capital to the rail network?",
+    "options": [
+      "Kohima",
+      "Aizawl",
+      "Itanagar",
+      "Imphal"
+    ],
+    "answer": 1,
+    "explain": "Sairang lies close to Aizawl in Mizoram. The line has 48 tunnels and very tall bridges.",
+    "section": "economy-power"
+  },
+  {
+    "id": "mizoram-23",
+    "q": "Lengpui Airport serves which state capital?",
+    "options": [
+      "Shillong",
+      "Agartala",
+      "Kohima",
+      "Aizawl"
+    ],
+    "answer": 3,
+    "explain": "Lengpui is in Mamit district of Mizoram and has a table-top runway. Agartala has the Maharaja Bir Bikram Airport.",
+    "section": "economy-power"
+  },
+  {
+    "id": "mizoram-24",
+    "q": "Which of these is NOT one of the three Autonomous District Councils of Mizoram?",
+    "options": [
+      "Hmar",
+      "Lai",
+      "Chakma",
+      "Mara"
+    ],
+    "answer": 0,
+    "explain": "The Chakma, Lai and Mara councils work under the Sixth Schedule. All three are in southern Mizoram.",
+    "section": "institutions"
+  },
+  {
+    "id": "mizoram-25",
+    "q": "The Counter Insurgency and Jungle Warfare School of the Indian Army is at Vairengte in:",
+    "options": [
+      "Assam",
+      "Manipur",
+      "Nagaland",
+      "Mizoram"
+    ],
+    "answer": 3,
+    "explain": "The school at Vairengte in Kolasib district trains Indian and foreign soldiers in jungle warfare.",
+    "section": "institutions"
+  }
+]

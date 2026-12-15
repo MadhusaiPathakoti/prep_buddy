@@ -1,0 +1,392 @@
+[
+  {
+    "id": "telangana-01",
+    "q": "Telangana came into being as a separate state on:",
+    "options": [
+      "1 November 2000",
+      "1 January 2014",
+      "2 June 2014",
+      "15 August 2014"
+    ],
+    "answer": 2,
+    "explain": "The Andhra Pradesh Reorganisation Act, 2014 came into force on 2 June 2014, creating India's then 29th state.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "telangana-02",
+    "q": "How many Lok Sabha seats does Telangana have?",
+    "options": [
+      "17",
+      "25",
+      "20",
+      "14"
+    ],
+    "answer": 0,
+    "explain": "Telangana has 17 Lok Sabha and 7 Rajya Sabha seats. Andhra Pradesh has 25 and 11.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "telangana-03",
+    "q": "Which is the state bird of Telangana?",
+    "options": [
+      "Rose-ringed parakeet",
+      "Koel",
+      "Hill myna",
+      "Indian roller"
+    ],
+    "answer": 3,
+    "explain": "The Indian roller is called Palapitta locally; seeing one at Dasara is considered lucky. It is also the state bird of Odisha and Karnataka.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "telangana-04",
+    "q": "Which of these states does NOT share a border with Telangana?",
+    "options": [
+      "Maharashtra",
+      "Tamil Nadu",
+      "Chhattisgarh",
+      "Karnataka"
+    ],
+    "answer": 1,
+    "explain": "Telangana touches Maharashtra, Chhattisgarh, Karnataka and Andhra Pradesh. It is landlocked.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "telangana-05",
+    "q": "Which tree is the state tree of Telangana, locally called \"Jammi chettu\"?",
+    "options": [
+      "Azadirachta indica",
+      "Prosopis cineraria",
+      "Ficus religiosa",
+      "Shorea robusta"
+    ],
+    "answer": 1,
+    "explain": "Prosopis cineraria is also the state tree of Rajasthan, where it is called khejri. It is worshipped at Dasara.",
+    "section": "at-a-glance"
+  },
+  {
+    "id": "telangana-06",
+    "q": "Hyderabad State was brought into the Indian Union in September 1948 through:",
+    "options": [
+      "Operation Vijay",
+      "Operation Meghdoot",
+      "Operation Cactus",
+      "Operation Polo"
+    ],
+    "answer": 3,
+    "explain": "Operation Polo ended the rule of the Nizam. Operation Vijay freed Goa in 1961.",
+    "section": "history"
+  },
+  {
+    "id": "telangana-07",
+    "q": "Vinoba Bhave started the Bhoodan movement in 1951 at which village of present-day Telangana?",
+    "options": [
+      "Pochampally",
+      "Cheriyal",
+      "Pembarthi",
+      "Puttapaka"
+    ],
+    "answer": 0,
+    "explain": "A landlord gave 100 acres on 18 April 1951. The village is now called Bhoodan Pochampally and is famous for ikat weaving.",
+    "section": "history"
+  },
+  {
+    "id": "telangana-08",
+    "q": "Who founded the city of Hyderabad and built the Charminar in 1591?",
+    "options": [
+      "Nizam-ul-Mulk Asaf Jah I",
+      "Mir Osman Ali Khan",
+      "Muhammad Quli Qutb Shah",
+      "Aurangzeb"
+    ],
+    "answer": 2,
+    "explain": "Muhammad Quli was the fifth Qutb Shahi ruler of Golconda. The Asaf Jahi Nizams came to power only in 1724.",
+    "section": "history"
+  },
+  {
+    "id": "telangana-09",
+    "q": "The city of Hyderabad stands on the banks of which river?",
+    "options": [
+      "Manjira",
+      "Godavari",
+      "Musi",
+      "Bhima"
+    ],
+    "answer": 2,
+    "explain": "The Musi rises in the Ananthagiri Hills near Vikarabad and joins the Krishna.",
+    "section": "geography"
+  },
+  {
+    "id": "telangana-10",
+    "q": "Kuntala, the highest waterfall in Telangana, is in which district?",
+    "options": [
+      "Adilabad",
+      "Mulugu",
+      "Nalgonda",
+      "Khammam"
+    ],
+    "answer": 0,
+    "explain": "Kuntala is on the Kadam river in the Adilabad forests. Bogatha Falls is in Mulugu district.",
+    "section": "geography"
+  },
+  {
+    "id": "telangana-11",
+    "q": "Laknavaram and Pakhal lakes in Telangana were built under which dynasty?",
+    "options": [
+      "Qutb Shahi",
+      "Asaf Jahi",
+      "Satavahana",
+      "Kakatiya"
+    ],
+    "answer": 3,
+    "explain": "The Kakatiyas of Warangal were known for tank irrigation. \"Mission Kakatiya\", the state's tank-restoration scheme, was named after them.",
+    "section": "geography"
+  },
+  {
+    "id": "telangana-12",
+    "q": "Nizam Sagar Dam in Telangana is built on which river?",
+    "options": [
+      "Musi",
+      "Manjira",
+      "Krishna",
+      "Pranahita"
+    ],
+    "answer": 1,
+    "explain": "Nizam Sagar and Singur dams are both on the Manjira, a tributary of the Godavari.",
+    "section": "dams-power"
+  },
+  {
+    "id": "telangana-13",
+    "q": "The Sriram Sagar Project in Telangana is on which river?",
+    "options": [
+      "Krishna",
+      "Godavari",
+      "Tungabhadra",
+      "Musi"
+    ],
+    "answer": 1,
+    "explain": "Sriram Sagar, also called Pochampad, is a lifeline of irrigation in north Telangana.",
+    "section": "dams-power"
+  },
+  {
+    "id": "telangana-14",
+    "q": "The Kaleshwaram lift irrigation project of Telangana draws water from which river?",
+    "options": [
+      "Krishna",
+      "Musi",
+      "Dindi",
+      "Godavari"
+    ],
+    "answer": 3,
+    "explain": "Water is lifted from the Godavari at Medigadda, just below its meeting point with the Pranahita.",
+    "section": "dams-power"
+  },
+  {
+    "id": "telangana-15",
+    "q": "Ramagundam in Telangana is known for its:",
+    "options": [
+      "NTPC thermal power plant",
+      "Nuclear power plant",
+      "Wind farm",
+      "Tidal power plant"
+    ],
+    "answer": 0,
+    "explain": "NTPC Ramagundam in Peddapalli district runs on coal from the Godavari valley coalfields.",
+    "section": "dams-power"
+  },
+  {
+    "id": "telangana-16",
+    "q": "Which pair of tiger reserves is in Telangana?",
+    "options": [
+      "Bandipur and Nagarahole",
+      "Melghat and Tadoba",
+      "Amrabad and Kawal",
+      "Similipal and Satkosia"
+    ],
+    "answer": 2,
+    "explain": "Amrabad was carved out of the Nagarjunsagar-Srisailam reserve after bifurcation. Kawal is in the Adilabad region.",
+    "section": "wildlife"
+  },
+  {
+    "id": "telangana-17",
+    "q": "Kasu Brahmananda Reddy National Park is located in which city?",
+    "options": [
+      "Vijayawada",
+      "Warangal",
+      "Hyderabad",
+      "Visakhapatnam"
+    ],
+    "answer": 2,
+    "explain": "KBR Park is a patch of forest in the middle of Hyderabad, around the old Chiran Palace.",
+    "section": "wildlife"
+  },
+  {
+    "id": "telangana-18",
+    "q": "Manjeera Wildlife Sanctuary in Telangana is best known for which animal?",
+    "options": [
+      "Mugger crocodile",
+      "Gaur",
+      "Elephant",
+      "Wild ass"
+    ],
+    "answer": 0,
+    "explain": "Manjeera in Sangareddy district protects mugger crocodiles and water birds around the Manjira river.",
+    "section": "wildlife"
+  },
+  {
+    "id": "telangana-19",
+    "q": "Which floral festival of women is a state festival of Telangana?",
+    "options": [
+      "Onam",
+      "Phool Dei",
+      "Teej",
+      "Bathukamma"
+    ],
+    "answer": 3,
+    "explain": "Bathukamma is celebrated for nine days around Navaratri. Bonalu is the other state festival.",
+    "section": "culture"
+  },
+  {
+    "id": "telangana-20",
+    "q": "The Medaram Jatara, a huge tribal fair of Telangana held every two years, honours:",
+    "options": [
+      "Komaram Bheem",
+      "Sammakka and Saralamma",
+      "Nagoba",
+      "Goddess Mahakali"
+    ],
+    "answer": 1,
+    "explain": "Sammakka and her daughter Saralamma are remembered for fighting the Kakatiyas. The fair is in Mulugu district.",
+    "section": "culture"
+  },
+  {
+    "id": "telangana-21",
+    "q": "Perini Sivatandavam, a warrior dance of Telangana, flourished under which dynasty?",
+    "options": [
+      "Chola",
+      "Kakatiya",
+      "Qutb Shahi",
+      "Pallava"
+    ],
+    "answer": 1,
+    "explain": "Soldiers danced Perini before going to battle. Nataraja Ramakrishna revived it in the 20th century using Ramappa Temple sculptures.",
+    "section": "culture"
+  },
+  {
+    "id": "telangana-22",
+    "q": "Cheriyal in Telangana is known for which GI-tagged craft?",
+    "options": [
+      "Silver filigree",
+      "Wooden toys",
+      "Brass sheet work",
+      "Scroll painting"
+    ],
+    "answer": 3,
+    "explain": "Cheriyal scrolls tell stories from epics and folk tales. Silver filigree is from Karimnagar, toys from Nirmal and brass sheet work from Pembarthi.",
+    "section": "culture"
+  },
+  {
+    "id": "telangana-23",
+    "q": "Which Telangana town gives its name to a GI-tagged silver filigree craft?",
+    "options": [
+      "Karimnagar",
+      "Nirmal",
+      "Gadwal",
+      "Siddipet"
+    ],
+    "answer": 0,
+    "explain": "Karimnagar artisans twist fine silver wire into patterns. Cuttack in Odisha is the other famous filigree centre.",
+    "section": "culture"
+  },
+  {
+    "id": "telangana-24",
+    "q": "Ramappa Temple in Telangana was inscribed as a UNESCO World Heritage Site in:",
+    "options": [
+      "2016",
+      "2019",
+      "2021",
+      "2023"
+    ],
+    "answer": 2,
+    "explain": "The Rudreshwara (Ramappa) Temple at Palampet in Mulugu district became the first World Heritage Site of the state.",
+    "section": "heritage"
+  },
+  {
+    "id": "telangana-25",
+    "q": "The Thousand Pillar Temple of the Kakatiyas is located at:",
+    "options": [
+      "Alampur",
+      "Bhadrachalam",
+      "Hanamkonda",
+      "Basar"
+    ],
+    "answer": 2,
+    "explain": "It was built in 1163 by Rudra Deva and is dedicated to Shiva, Vishnu and Surya.",
+    "section": "heritage"
+  },
+  {
+    "id": "telangana-26",
+    "q": "The famous Rama temple of Bhadrachalam in Telangana stands on the bank of the:",
+    "options": [
+      "Godavari",
+      "Krishna",
+      "Musi",
+      "Tungabhadra"
+    ],
+    "answer": 0,
+    "explain": "Kancherla Gopanna, known as Bhakta Ramadasu, built the temple in the 17th century.",
+    "section": "heritage"
+  },
+  {
+    "id": "telangana-27",
+    "q": "Singareni Collieries, which mines coal in Telangana, has its headquarters at:",
+    "options": [
+      "Ramagundam",
+      "Warangal",
+      "Nalgonda",
+      "Kothagudem"
+    ],
+    "answer": 3,
+    "explain": "The company is owned jointly by the state government (51%) and the Centre (49%).",
+    "section": "economy"
+  },
+  {
+    "id": "telangana-28",
+    "q": "Where is the headquarters of the Insurance Regulatory and Development Authority of India (IRDAI)?",
+    "options": [
+      "Mumbai",
+      "Hyderabad",
+      "New Delhi",
+      "Bengaluru"
+    ],
+    "answer": 1,
+    "explain": "IRDAI works from Hyderabad. SEBI and RBI are in Mumbai.",
+    "section": "economy"
+  },
+  {
+    "id": "telangana-29",
+    "q": "The Sardar Vallabhbhai Patel National Police Academy, which trains IPS officers, is in:",
+    "options": [
+      "Mussoorie",
+      "Hyderabad",
+      "Dehradun",
+      "Kevadia"
+    ],
+    "answer": 1,
+    "explain": "IPS officers train at Hyderabad, while IAS officers train at the Lal Bahadur Shastri academy in Mussoorie.",
+    "section": "institutions"
+  },
+  {
+    "id": "telangana-30",
+    "q": "Bharat Dynamics Limited (BDL), based in Hyderabad, is a public sector company known for making:",
+    "options": [
+      "Submarines",
+      "Fighter aircraft",
+      "Battle tanks",
+      "Missiles"
+    ],
+    "answer": 3,
+    "explain": "BDL makes missiles such as Akash. They are designed by DRDO laboratories in Hyderabad, including DRDL and RCI.",
+    "section": "institutions"
+  }
+]

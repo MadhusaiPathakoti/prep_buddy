@@ -1,0 +1,1133 @@
+{
+  "id": "jharkhand",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Jharkhand at a Glance",
+      "icon": "📍",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Jharkhand** means the \"**land of forests**\". It was carved out of the southern part of **Bihar** on **15 November 2000**, the birth anniversary of **Birsa Munda**, and became the **28th state** of India. It covers most of the **Chota Nagpur Plateau** and is landlocked."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Basic facts",
+          "rows": [
+            [
+              "Formation",
+              "15 November 2000, under the Bihar Reorganisation Act, 2000"
+            ],
+            [
+              "Capital",
+              "Ranchi; Dumka is the sub-capital"
+            ],
+            [
+              "Area",
+              "79,714 sq km (15th largest state)"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 3.3 crore; literacy rate 66.41%"
+            ],
+            [
+              "Districts",
+              "24 districts in 5 divisions"
+            ],
+            [
+              "Legislature",
+              "Unicameral; Legislative Assembly of 81 seats"
+            ],
+            [
+              "Parliament",
+              "14 Lok Sabha seats, 6 Rajya Sabha seats"
+            ],
+            [
+              "High Court",
+              "Jharkhand High Court, Ranchi (set up in 2000)"
+            ],
+            [
+              "Official language",
+              "Hindi; Santali, Mundari, Ho, Kurukh, Urdu and others are second languages"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Santosh Kumar Gangwar"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Hemant Soren"
+            ],
+            [
+              "First Governor",
+              "Prabhat Kumar"
+            ],
+            [
+              "First Chief Minister",
+              "Babulal Marandi"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Indian elephant"
+            ],
+            [
+              "Bird",
+              "Koel"
+            ],
+            [
+              "Tree",
+              "Sal"
+            ],
+            [
+              "Flower",
+              "Palash"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Neighbours",
+          "headers": [
+            "Direction",
+            "State"
+          ],
+          "rows": [
+            [
+              "North",
+              "Bihar"
+            ],
+            [
+              "North-west",
+              "Uttar Pradesh"
+            ],
+            [
+              "West",
+              "Chhattisgarh"
+            ],
+            [
+              "South",
+              "Odisha"
+            ],
+            [
+              "East",
+              "West Bengal"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Five divisions",
+          "headers": [
+            "Division",
+            "Headquarters",
+            "Districts"
+          ],
+          "rows": [
+            [
+              "Palamu",
+              "Medininagar (Daltonganj)",
+              "3"
+            ],
+            [
+              "North Chotanagpur",
+              "Hazaribagh",
+              "7"
+            ],
+            [
+              "South Chotanagpur",
+              "Ranchi",
+              "5"
+            ],
+            [
+              "Kolhan",
+              "Chaibasa",
+              "3"
+            ],
+            [
+              "Santhal Pargana",
+              "Dumka",
+              "6"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Neighbours of Jharkhand",
+          "phrase": "Big Uncles Can Order Water",
+          "letters": [
+            [
+              "Big",
+              "Bihar (north)"
+            ],
+            [
+              "Uncles",
+              "Uttar Pradesh (north-west)"
+            ],
+            [
+              "Can",
+              "Chhattisgarh (west)"
+            ],
+            [
+              "Order",
+              "Odisha (south)"
+            ],
+            [
+              "Water",
+              "West Bengal (east)"
+            ]
+          ],
+          "note": "The order runs anticlockwise from the north."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Three states of 2000",
+          "text": "**Chhattisgarh** was formed on **1 November**, **Uttarakhand** on **9 November** and **Jharkhand** on **15 November** 2000. They became the 26th, 27th and 28th states in that order."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History and Tribal Revolts",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The region saw some of the strongest tribal risings against British rule, moneylenders and zamindars. The demand for a separate state grew from the 1930s and 1940s, with **Jaipal Singh Munda**, captain of the 1928 Olympic gold-winning hockey team, as a leading voice."
+        },
+        {
+          "type": "timeline",
+          "title": "Key events",
+          "items": [
+            [
+              "1780s",
+              "**Tilka Manjhi** leads an early tribal revolt against the East India Company in the Rajmahal hills"
+            ],
+            [
+              "1831-32",
+              "**Kol uprising** in Chota Nagpur"
+            ],
+            [
+              "1855-56",
+              "**Santhal Hul**, led by the brothers **Sidhu and Kanhu** Murmu of Bhognadih"
+            ],
+            [
+              "1899-1900",
+              "**Ulgulan** (the Great Tumult), led by **Birsa Munda**"
+            ],
+            [
+              "1907",
+              "Tata steel company founded; its works at Sakchi grew into **Jamshedpur**"
+            ],
+            [
+              "1908",
+              "**Chotanagpur Tenancy Act** restricts the transfer of tribal land"
+            ],
+            [
+              "1914",
+              "**Tana Bhagat** movement among the Oraons, led by Jatra Bhagat"
+            ],
+            [
+              "1940",
+              "**Ramgarh session** of the Congress, presided over by Maulana Abul Kalam Azad"
+            ],
+            [
+              "1949",
+              "**Santhal Parganas Tenancy Act**"
+            ],
+            [
+              "15 Nov 2000",
+              "Jharkhand becomes a state"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Birsa Munda",
+          "text": "Born on **15 November 1875** at **Ulihatu**, he is called **Dharti Aba** (Father of the Earth). He died in Ranchi jail in **1900**. His birthday has been marked across India as **Janjatiya Gaurav Divas** since 2021."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Rivers, Waterfalls, Lakes and Hills",
+      "icon": "🏞️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Chota Nagpur Plateau** gives the state many steep rivers and waterfalls. The **Damodar** flows east into West Bengal, the **Subarnarekha** reaches the Bay of Bengal on its own, and the **North Koel** flows north to join the **Son**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Main rivers",
+          "rows": [
+            [
+              "Damodar",
+              "Once called the \"Sorrow of Bengal\" for its floods; its valley holds some of India's richest coalfields"
+            ],
+            [
+              "Barakar",
+              "Main tributary of the Damodar"
+            ],
+            [
+              "Subarnarekha",
+              "Name means \"streak of gold\"; rises near Nagri, close to Ranchi"
+            ],
+            [
+              "North Koel",
+              "Tributary of the Son; drains Palamu"
+            ],
+            [
+              "South Koel and Sankh",
+              "Join at Vedvyas, near Rourkela in Odisha, to form the Brahmani"
+            ],
+            [
+              "Mayurakshi",
+              "Rises on Trikut hill near Deoghar and flows into West Bengal"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Waterfall and its river",
+          "headers": [
+            "Waterfall",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Lodh (Budha Ghagh)",
+              "Burha",
+              "143 m, the highest in the state; Latehar district"
+            ],
+            [
+              "Hundru",
+              "Subarnarekha",
+              "About 98 m; near Ranchi"
+            ],
+            [
+              "Dassam",
+              "Kanchi",
+              "Near Ranchi"
+            ],
+            [
+              "Jonha (Gautamdhara)",
+              "Raru",
+              "Near Ranchi; linked with Gautama Buddha"
+            ],
+            [
+              "Hirni",
+              "Ramgarha",
+              "West Singhbhum"
+            ],
+            [
+              "Panchghagh",
+              "Banai",
+              "Five streams side by side; Khunti"
+            ],
+            [
+              "Usri",
+              "Usri",
+              "Giridih"
+            ],
+            [
+              "Sadni",
+              "Sankh",
+              "Gumla"
+            ],
+            [
+              "Rajrappa",
+              "Bhairavi (Bhera), falling into the Damodar",
+              "Beside the Chhinnamasta temple"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes by place",
+          "rows": [
+            [
+              "Jamshedpur",
+              "Dimna Lake, Jubilee Lake, Jayanti Sarovar"
+            ],
+            [
+              "Dhanbad",
+              "Topchanchi Lake, Maithon Lake, Bekar Bandh"
+            ],
+            [
+              "Ranchi",
+              "Ranchi Lake (Bada Talab), Kanke Dam lake, Getalsud (Rukka) reservoir"
+            ],
+            [
+              "Giridih",
+              "Khandoli Lake"
+            ],
+            [
+              "Hazaribagh",
+              "Hazaribagh Lake"
+            ],
+            [
+              "Ramgarh",
+              "Patratu Lake"
+            ],
+            [
+              "Sahibganj",
+              "Udhwa Lake (Pataura and Berhale)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Hills",
+          "rows": [
+            [
+              "Parasnath, Giridih",
+              "Highest peak of the state, about 1,365 m; holy to Jains"
+            ],
+            [
+              "Netarhat, Latehar",
+              "\"Queen of Chotanagpur\"; sunrise and sunset views"
+            ],
+            [
+              "Dalma, near Jamshedpur",
+              "Elephant sanctuary"
+            ],
+            [
+              "Trikut, Deoghar",
+              "Three peaks and a ropeway"
+            ],
+            [
+              "Rajmahal Hills, Sahibganj",
+              "Old volcanic hills with plant fossils"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Soils",
+          "text": "**Red soil** covers most of the state. **Laterite** caps the high flat uplands called pats, **alluvium** lies along the Ganga in Sahibganj, **black soil** is found in the Rajmahal area, and mica-rich soil around Koderma."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Power Plants",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Damodar Valley Corporation (DVC)**, set up in **1948** on the model of the **Tennessee Valley Authority (USA)**, runs independent India's **first multipurpose river valley project**. Jharkhand and West Bengal share it. Its four main dams are **Tilaiya, Konar, Maithon and Panchet**."
+        },
+        {
+          "type": "table",
+          "title": "Dam and river",
+          "headers": [
+            "Dam",
+            "River",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Tilaiya",
+              "Barakar",
+              "Koderma; first DVC dam (1953)"
+            ],
+            [
+              "Maithon",
+              "Barakar",
+              "Dhanbad; underground power house"
+            ],
+            [
+              "Konar",
+              "Konar",
+              "Hazaribagh-Bokaro area"
+            ],
+            [
+              "Panchet",
+              "Damodar",
+              "Dhanbad; last of the four DVC dams (1959)"
+            ],
+            [
+              "Tenughat",
+              "Damodar",
+              "Bokaro"
+            ],
+            [
+              "Patratu",
+              "Nalkari",
+              "Ramgarh"
+            ],
+            [
+              "Chandil",
+              "Subarnarekha",
+              "Seraikela-Kharsawan"
+            ],
+            [
+              "Getalsud (Rukka)",
+              "Subarnarekha",
+              "Ranchi"
+            ],
+            [
+              "Galudih Barrage",
+              "Subarnarekha",
+              "East Singhbhum"
+            ],
+            [
+              "Massanjore (Canada Dam)",
+              "Mayurakshi",
+              "Dumka"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "DVC dams by age",
+          "phrase": "Tiny Kids Make Pots",
+          "letters": [
+            [
+              "Tiny",
+              "Tilaiya, 1953 (Barakar)"
+            ],
+            [
+              "Kids",
+              "Konar, 1955 (Konar)"
+            ],
+            [
+              "Make",
+              "Maithon, 1957 (Barakar)"
+            ],
+            [
+              "Pots",
+              "Panchet, 1959 (Damodar)"
+            ]
+          ],
+          "note": "One dam every two years from 1953."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Power plants",
+          "rows": [
+            [
+              "Bokaro and Chandrapura thermal",
+              "DVC plants in Bokaro district"
+            ],
+            [
+              "Koderma thermal",
+              "DVC plant"
+            ],
+            [
+              "Tenughat thermal",
+              "State-owned; Lalpania, Bokaro"
+            ],
+            [
+              "North Karanpura thermal",
+              "NTPC; Tandwa, Chatra"
+            ],
+            [
+              "Patratu thermal",
+              "Joint venture of NTPC and the state; Ramgarh"
+            ],
+            [
+              "Godda thermal",
+              "Private plant built to supply power to Bangladesh"
+            ],
+            [
+              "Subarnarekha hydel",
+              "Uses water of the Getalsud reservoir, near Ranchi"
+            ],
+            [
+              "Maithon and Panchet hydel",
+              "DVC hydro stations"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Barakar or Damodar?",
+          "text": "**Maithon and Tilaiya** stand on the **Barakar**, not on the Damodar. Of the four DVC dams only **Panchet** is on the **Damodar** itself."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Wildlife and Wetlands",
+      "icon": "🐘",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Jharkhand has one national park, **Betla** (Latehar), and one tiger reserve, **Palamau**. Palamau was among the **nine original reserves** of **Project Tiger (1973)**. Tigers were counted from pugmarks in the Palamau forest as early as **1932**. **Saranda** in West Singhbhum is a famous **sal forest**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Protected areas",
+          "rows": [
+            [
+              "Betla National Park",
+              "Latehar; part of Palamau Tiger Reserve"
+            ],
+            [
+              "Dalma Wildlife Sanctuary",
+              "Near Jamshedpur; elephants"
+            ],
+            [
+              "Mahuadanr Wolf Sanctuary",
+              "Latehar; India's first wolf sanctuary"
+            ],
+            [
+              "Udhwa Lake Bird Sanctuary",
+              "Sahibganj; migratory birds"
+            ],
+            [
+              "Hazaribagh Wildlife Sanctuary",
+              "Hazaribagh; sal forest"
+            ],
+            [
+              "Lawalong Wildlife Sanctuary",
+              "Chatra"
+            ],
+            [
+              "Koderma Wildlife Sanctuary",
+              "Koderma"
+            ],
+            [
+              "Palkot Wildlife Sanctuary",
+              "Gumla"
+            ],
+            [
+              "Parasnath Wildlife Sanctuary",
+              "Giridih"
+            ],
+            [
+              "Topchanchi Wildlife Sanctuary",
+              "Dhanbad"
+            ],
+            [
+              "Singhbhum Elephant Reserve",
+              "One of the earliest elephant reserves notified in India"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "First Ramsar site",
+          "text": "**Udhwa Lake** in **Sahibganj** became Jharkhand's **first Ramsar site** in **February 2025**. It lies near the Ganga and has two linked lakes, **Pataura** and **Berhale**."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Fossil park",
+          "text": "The plant-fossil beds of the **Rajmahal Formation** around **Mandro, Sahibganj** are a national geological heritage site."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Tribes, Dances, Festivals and Crafts",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The state has **32 Scheduled Tribes**. The **Santhals** are the largest group, followed by the **Oraons, Mundas and Hos**. Anthropologist **L. P. Vidyarthi** grouped the tribes of the region by how they earned a living."
+        },
+        {
+          "type": "table",
+          "title": "Vidyarthi's classification",
+          "headers": [
+            "Type",
+            "Tribes"
+          ],
+          "rows": [
+            [
+              "Hunter-gatherers",
+              "Birhor, Korwa, Hill Kharia"
+            ],
+            [
+              "Shifting cultivators",
+              "Sauria Paharia"
+            ],
+            [
+              "Simple artisans",
+              "Mahli, Lohra, Karmali, Chik Baraik"
+            ],
+            [
+              "Settled farmers",
+              "Santhal, Munda, Oraon, Ho, Bhumij"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Dances",
+          "rows": [
+            [
+              "Seraikela Chhau",
+              "Masked dance of Seraikela-Kharsawan"
+            ],
+            [
+              "Paika",
+              "Martial dance with sword and shield"
+            ],
+            [
+              "Jhumair (Jhumar)",
+              "Group folk dance of the harvest season"
+            ],
+            [
+              "Karam (Karma)",
+              "Danced around a branch of the karam tree"
+            ],
+            [
+              "Phagua",
+              "Spring and Holi dance"
+            ],
+            [
+              "Domkach",
+              "Wedding dance"
+            ],
+            [
+              "Firkal",
+              "Martial dance of the Bhumij"
+            ],
+            [
+              "Santali, Mundari and Kurukh dances",
+              "Named after the Santhal, Munda and Oraon communities"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals",
+          "rows": [
+            [
+              "Sarhul",
+              "Spring festival in which sal flowers are offered"
+            ],
+            [
+              "Karam (Karma)",
+              "Worship of the karam tree for a good harvest"
+            ],
+            [
+              "Sohrai",
+              "Harvest and cattle festival; house walls are painted"
+            ],
+            [
+              "Tusu Parab",
+              "Harvest festival at Makar Sankranti"
+            ],
+            [
+              "Bandna",
+              "Cattle festival around the Kartik new moon"
+            ],
+            [
+              "Rohini",
+              "Marks the start of sowing"
+            ],
+            [
+              "Jani Shikar",
+              "Women go hunting dressed as men, once in 12 years"
+            ],
+            [
+              "Baha",
+              "Santhal flower festival"
+            ],
+            [
+              "Hijla (Hizla) Mela",
+              "Fair beside the Mayurakshi at Dumka"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Crafts, dress and GI tags",
+          "items": [
+            "**Sohrai-Khovar painting** of the Hazaribagh area was the state's **first GI product (2020)**. Khovar is painted for weddings and Sohrai for the harvest.",
+            "GI tags given in **2026** include **Kuchai silk, Jadopatia painting, Munda jewellery, Dokra craft** and **bamboo craft**.",
+            "The **Mandar**, a two-headed folk drum, got its GI tag in **September 2026**.",
+            "Other crafts: lac bangles, terracotta, wood, cane and jute work.",
+            "Women wear the **Panchi-Parhan**, Santhali and tussar silk sarees. Men wear the dhoti, kurta, gamcha and pagri."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Three kinds of Chhau",
+          "text": "**Seraikela** (Jharkhand) and **Purulia** (West Bengal) Chhau use **masks**. **Mayurbhanj** (Odisha) Chhau does **not**. Chhau has been on UNESCO's intangible heritage list since **2010**."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "Temples and Pilgrim Centres",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Deoghar** and **Parasnath** draw the most pilgrims. **Baidyanath Dham** at Deoghar is counted among the **12 Jyotirlingas**. During the **Shravani Mela**, kanwariyas carry Ganga water to it from **Sultanganj (Bihar)**."
+        },
+        {
+          "type": "table",
+          "title": "Temple and place",
+          "headers": [
+            "Site",
+            "Place",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Baidyanath Dham",
+              "Deoghar",
+              "Jyotirlinga of Shiva"
+            ],
+            [
+              "Basukinath Dham",
+              "Dumka",
+              "Shiva temple visited after Baidyanath"
+            ],
+            [
+              "Sammed Shikharji",
+              "Parasnath, Giridih",
+              "20 of the 24 Jain Tirthankaras are said to have attained moksha here"
+            ],
+            [
+              "Chhinnamasta Temple",
+              "Rajrappa, Ramgarh",
+              "Shakti shrine where the Bhairavi meets the Damodar"
+            ],
+            [
+              "Jagannath Temple",
+              "Ranchi",
+              "17th-century temple with its own Rath Yatra"
+            ],
+            [
+              "Pahari Mandir",
+              "Ranchi",
+              "Shiva temple on a hill"
+            ],
+            [
+              "Deori (Dewri) Temple",
+              "Tamar, near Ranchi",
+              "Sixteen-armed Durga"
+            ],
+            [
+              "Sun Temple",
+              "Bundu, near Ranchi",
+              "Built like a chariot"
+            ],
+            [
+              "Naulakha Temple",
+              "Deoghar",
+              "Radha-Krishna temple"
+            ],
+            [
+              "Harihar Dham",
+              "Giridih",
+              "Temple shaped like a giant Shivalinga"
+            ],
+            [
+              "Maluti",
+              "Dumka",
+              "Village of old terracotta temples"
+            ],
+            [
+              "Anjan Dham",
+              "Gumla",
+              "Believed birthplace of Hanuman"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Link the pair",
+          "text": "Jyotirlinga = **Deoghar**. Jain tirth = **Parasnath**. Shakti shrine beside a waterfall = **Rajrappa**."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Minerals, Industry and Farming",
+      "icon": "⛏️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Jharkhand is called a **mineral storehouse**, and its plateau the **Ruhr of India**. It is among the leading states for **coal, iron ore, copper, uranium and mica**, and **Jharia** is the country's main source of **prime coking coal**."
+        },
+        {
+          "type": "table",
+          "title": "Mineral and mining area",
+          "headers": [
+            "Mineral",
+            "Area"
+          ],
+          "rows": [
+            [
+              "Coking coal",
+              "Jharia (Dhanbad)"
+            ],
+            [
+              "Other coalfields",
+              "Bokaro, Giridih, North Karanpura, Rajmahal"
+            ],
+            [
+              "Iron ore",
+              "Noamundi, Gua, Kiriburu (West Singhbhum)"
+            ],
+            [
+              "Uranium",
+              "Jaduguda, Narwapahar, Turamdih (East Singhbhum)"
+            ],
+            [
+              "Copper",
+              "Ghatshila-Mosabani (East Singhbhum)"
+            ],
+            [
+              "Mica",
+              "Koderma"
+            ],
+            [
+              "Bauxite",
+              "Lohardaga, Gumla"
+            ],
+            [
+              "Graphite",
+              "Palamu"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Companies and plants",
+          "rows": [
+            [
+              "Tata Steel, Jamshedpur",
+              "Company founded in 1907"
+            ],
+            [
+              "Bokaro Steel Plant (SAIL)",
+              "Built with Soviet help"
+            ],
+            [
+              "Bharat Coking Coal Ltd (BCCL)",
+              "Dhanbad"
+            ],
+            [
+              "Central Coalfields Ltd (CCL)",
+              "Ranchi"
+            ],
+            [
+              "Central Mine Planning and Design Institute (CMPDI)",
+              "Ranchi"
+            ],
+            [
+              "Heavy Engineering Corporation (HEC)",
+              "Ranchi"
+            ],
+            [
+              "MECON",
+              "Ranchi"
+            ],
+            [
+              "Uranium Corporation of India (UCIL)",
+              "Jaduguda"
+            ],
+            [
+              "Sindri fertiliser plant",
+              "Opened in the early 1950s; one of free India's first public sector plants"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Farming",
+          "items": [
+            "**Paddy** is the main crop, followed by maize, wheat, pulses (arhar, urad, gram) and oilseeds such as mustard and **niger**.",
+            "Fruits: mango, guava, litchi, jackfruit, papaya and custard apple.",
+            "The state is a leading producer of **lac** and **tasar (tussar) silk**."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Uranium first",
+          "text": "**Jaduguda** was the **first uranium mine** in India. UCIL works under the **Department of Atomic Energy**."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutions, Airports and Stadiums",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Institutes by city",
+          "rows": [
+            [
+              "Dhanbad",
+              "IIT (Indian School of Mines); CSIR-Central Institute of Mining and Fuel Research (CIMFR); BIT Sindri"
+            ],
+            [
+              "Jamshedpur",
+              "CSIR-National Metallurgical Laboratory (NML); NIT Jamshedpur; XLRI"
+            ],
+            [
+              "Ranchi",
+              "IIM; IIIT; Birla Institute of Technology, Mesra; Central Institute of Psychiatry; National Institute of Advanced Manufacturing Technology (formerly NIFFT); Birsa Agricultural University"
+            ],
+            [
+              "Deoghar",
+              "AIIMS"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airports and stadiums",
+          "rows": [
+            [
+              "Birsa Munda Airport",
+              "Ranchi"
+            ],
+            [
+              "Deoghar Airport",
+              "Opened in July 2022"
+            ],
+            [
+              "JSCA International Stadium",
+              "Ranchi; cricket"
+            ],
+            [
+              "Keenan Stadium",
+              "Jamshedpur; cricket"
+            ],
+            [
+              "JRD Tata Sports Complex",
+              "Jamshedpur; football and athletics"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two BITs",
+          "text": "**BIT Mesra** (Ranchi) is the **Birla** Institute of Technology. **BIT Sindri** (Dhanbad) is the **Birsa** Institute of Technology."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Formed from Bihar on 15 November 2000 as the 28th state; the date is Birsa Munda's birth anniversary.",
+    "Capital Ranchi, sub-capital Dumka; 24 districts in 5 divisions.",
+    "81 Assembly seats, 14 Lok Sabha seats, 6 Rajya Sabha seats.",
+    "Symbols: elephant, koel, sal, palash.",
+    "Parasnath (about 1,365 m) is the highest peak and the Jain tirth Sammed Shikharji.",
+    "Lodh Falls (Burha river, 143 m) is the highest waterfall; Hundru is on the Subarnarekha.",
+    "DVC (1948) was modelled on the TVA: Tilaiya, Konar, Maithon, Panchet.",
+    "Maithon and Tilaiya are on the Barakar; Panchet and Tenughat are on the Damodar.",
+    "Betla is the national park; Palamau is one of the nine original Project Tiger reserves of 1973.",
+    "Udhwa Lake, Sahibganj, is the first Ramsar site of the state (2025).",
+    "Sohrai-Khovar painting was the first GI product of the state (2020).",
+    "Seraikela Chhau is a masked dance; Sarhul is the sal-flower spring festival.",
+    "Santhal Hul 1855-56 (Sidhu-Kanhu); Ulgulan 1899-1900 (Birsa Munda).",
+    "Jharia = coking coal, Koderma = mica, Jaduguda = uranium, Lohardaga = bauxite, Noamundi = iron ore.",
+    "HEC, MECON, CCL and CMPDI are in Ranchi; BCCL is in Dhanbad; UCIL is at Jaduguda.",
+    "Baidyanath Dham, Deoghar, is counted among the 12 Jyotirlingas."
+  ],
+  "mindmap": {
+    "center": "Jharkhand",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "15 Nov 2000, 28th state",
+          "Capital Ranchi; Dumka",
+          "24 districts, 5 divisions",
+          "81 MLAs, 14 LS, 6 RS"
+        ]
+      },
+      {
+        "label": "Rivers and falls",
+        "children": [
+          "Damodar, Barakar",
+          "Subarnarekha: Hundru Falls",
+          "Lodh Falls: highest",
+          "Kanchi: Dassam Falls"
+        ]
+      },
+      {
+        "label": "Dams",
+        "children": [
+          "Maithon, Tilaiya: Barakar",
+          "Panchet, Tenughat: Damodar",
+          "Chandil: Subarnarekha",
+          "Patratu: Nalkari"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Betla National Park",
+          "Palamau Tiger Reserve",
+          "Dalma: elephants",
+          "Udhwa Lake: Ramsar 2025"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Seraikela Chhau (masked)",
+          "Sarhul, Karam, Sohrai",
+          "Sohrai-Khovar GI (2020)",
+          "Santhal, Oraon, Munda, Ho"
+        ]
+      },
+      {
+        "label": "Minerals",
+        "children": [
+          "Jharia: coking coal",
+          "Koderma: mica",
+          "Jaduguda: uranium",
+          "Noamundi: iron ore"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "IIT (ISM), CIMFR: Dhanbad",
+          "NML: Jamshedpur",
+          "IIM, BIT Mesra: Ranchi",
+          "AIIMS: Deoghar"
+        ]
+      },
+      {
+        "label": "History",
+        "children": [
+          "Santhal Hul, 1855-56",
+          "Ulgulan, 1899-1900",
+          "Tana Bhagat, 1914",
+          "Tata Steel, 1907"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Women here go hunting in men's clothes once in twelve years, in a festival called Jani Shikar.",
+    "A lake in its Sahibganj district became its first Ramsar site in 2025.",
+    "Sohrai and Khovar wall paintings gave it its first GI tag.",
+    "India's first uranium mine was opened here, at Jaduguda.",
+    "Twenty Jain Tirthankaras are said to have attained moksha on its highest hill, Parasnath.",
+    "Its Jharia field is India's main source of prime coking coal.",
+    "It was born on Birsa Munda's birth anniversary in the year 2000.",
+    "Its name means \"land of forests\", and its capital is Ranchi."
+  ]
+}

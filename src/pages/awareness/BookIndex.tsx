@@ -53,7 +53,7 @@ export default function BookIndex() {
             <div className="text-xs font-bold uppercase tracking-widest text-indigo-200">The complete book</div>
             <h1 className="mt-1 text-3xl font-extrabold leading-tight sm:text-4xl">{book.name}</h1>
             <p className="mt-2 text-indigo-100">
-              {book.chapters.length} chapters · diagrams, tables and exam traps · a mind map at the end of every chapter.
+              {book.chapters.length} {book.unit?.many ?? 'chapters'} · diagrams, tables and exam traps · a mind map at the end of every chapter.
             </p>
             <div className="mt-4 flex flex-wrap items-center gap-3">
               {firstUnread && (

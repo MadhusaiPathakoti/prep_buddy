@@ -1,0 +1,1234 @@
+{
+  "id": "tamil-nadu",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Tamil Nadu at a Glance",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Formation",
+              "Reorganised as Madras State on 1 November 1956; renamed Tamil Nadu on 14 January 1969"
+            ],
+            [
+              "Capital",
+              "Chennai (called Madras until 1996)"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Rajendra Arlekar"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "C. Joseph Vijay"
+            ],
+            [
+              "Area",
+              "130,058 sq km; 10th largest state"
+            ],
+            [
+              "Districts (2026)",
+              "38"
+            ],
+            [
+              "Legislature",
+              "Unicameral, 234 seats (the Legislative Council was abolished in 1986)"
+            ],
+            [
+              "Parliament",
+              "Lok Sabha 39, Rajya Sabha 18"
+            ],
+            [
+              "High Court",
+              "Madras High Court (1862), with a bench at Madurai"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 7.21 crore"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "80.09%"
+            ],
+            [
+              "Languages",
+              "Tamil (official); English (additional)"
+            ],
+            [
+              "Neighbours",
+              "Andhra Pradesh, Karnataka, Keralam (Kerala) and the UT of Puducherry"
+            ],
+            [
+              "Seas",
+              "Bay of Bengal, Palk Strait, Gulf of Mannar and the Indian Ocean; Sri Lanka lies across the strait"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Nilgiri tahr"
+            ],
+            [
+              "Bird",
+              "Emerald dove"
+            ],
+            [
+              "Butterfly",
+              "Tamil Yeoman"
+            ],
+            [
+              "Tree",
+              "Palmyra palm"
+            ],
+            [
+              "Flower",
+              "Gloriosa lily (senkanthal)"
+            ],
+            [
+              "Song",
+              "Tamil Thai Valthu"
+            ],
+            [
+              "Emblem",
+              "Temple tower (gopuram) of the Srivilliputhur Andal temple"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "First classical language",
+          "text": "**Tamil** was the first language of India to be given **classical** status, in **2004**. Sanskrit followed in 2005."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two different dates",
+          "text": "The state took its present **borders** in **1956** but its present **name** in **1969**. The city became **Chennai** only in **1996**. Many institutions, such as the Madras High Court and IIT Madras, still use the old name."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Sangam Age to the Freedom Movement",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Key dates",
+          "items": [
+            [
+              "About 300 BCE - 300 CE",
+              "Sangam age: early Cheras, Cholas and Pandyas; Tamil Sangam poems"
+            ],
+            [
+              "6th-9th century",
+              "Pallavas of Kanchipuram; rock-cut temples at Mamallapuram"
+            ],
+            [
+              "985-1044",
+              "Great Chola age under Rajaraja I and Rajendra I"
+            ],
+            [
+              "1639-40",
+              "English East India Company founds Madras and Fort St George"
+            ],
+            [
+              "1799",
+              "Veerapandiya Kattabomman is hanged by the British"
+            ],
+            [
+              "1806",
+              "Vellore Mutiny of Indian sepoys, long before 1857"
+            ],
+            [
+              "1930",
+              "Vedaranyam Salt March led by C. Rajagopalachari"
+            ],
+            [
+              "1953",
+              "Andhra State is separated from Madras State"
+            ],
+            [
+              "1956",
+              "Reorganisation on the basis of language"
+            ],
+            [
+              "1969",
+              "Madras State is renamed Tamil Nadu"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Dynasties",
+          "headers": [
+            "Dynasty",
+            "Capital",
+            "Remembered for"
+          ],
+          "rows": [
+            [
+              "Pallava",
+              "Kanchipuram",
+              "Shore Temple and the rathas of Mamallapuram"
+            ],
+            [
+              "Chola",
+              "Thanjavur, later Gangaikonda Cholapuram",
+              "Great temples, navy, bronze Nataraja"
+            ],
+            [
+              "Pandya",
+              "Madurai",
+              "Pearl trade, Meenakshi temple"
+            ],
+            [
+              "Nayak",
+              "Madurai, Thanjavur, Gingee",
+              "Tall gopurams and pillared halls"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Dig sites",
+          "rows": [
+            [
+              "Keeladi",
+              "Sivaganga, near Madurai; Sangam-age town"
+            ],
+            [
+              "Adichanallur",
+              "Thoothukudi; Iron Age urn burials"
+            ],
+            [
+              "Arikamedu",
+              "Roman trade port, but in Puducherry and not in Tamil Nadu"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Vellore before Meerut",
+          "text": "The **Vellore Mutiny (1806)** broke out over new rules on turbans and beards. It came more than 50 years before the Revolt of 1857."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Hills, Rivers, Dams and Lakes",
+      "icon": "🗺️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Eastern Ghats and the Western Ghats meet at the Nilgiris**. The highest peak of the state is **Doddabetta (2,637 m)** near Ooty. The east is a coastal plain with the fertile **Kaveri delta**, the rice bowl of the state. Most rain comes from the **north-east (retreating) monsoon** between October and December, unlike most of India."
+        },
+        {
+          "type": "table",
+          "title": "Dams",
+          "headers": [
+            "Dam",
+            "River",
+            "District or note"
+          ],
+          "rows": [
+            [
+              "Mettur (Stanley Reservoir)",
+              "Kaveri",
+              "Salem; 1934"
+            ],
+            [
+              "Kallanai (Grand Anicut)",
+              "Kaveri",
+              "Built by Karikala Chola; among the oldest dams still in use"
+            ],
+            [
+              "Bhavanisagar",
+              "Bhavani",
+              "Erode; very long earthen dam"
+            ],
+            [
+              "Vaigai",
+              "Vaigai",
+              "Theni"
+            ],
+            [
+              "Amaravathi",
+              "Amaravathi",
+              "Tiruppur; crocodile centre"
+            ],
+            [
+              "Papanasam",
+              "Thamirabarani",
+              "Tirunelveli"
+            ],
+            [
+              "Manimuthar",
+              "Manimuthar",
+              "Tirunelveli"
+            ],
+            [
+              "Pechiparai",
+              "Kodayar",
+              "Kanyakumari"
+            ],
+            [
+              "Krishnagiri and Sathanur",
+              "Thenpennai (South Pennar, Ponnaiyar)",
+              "Krishnagiri and Tiruvannamalai"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Where is Mullaperiyar?",
+          "text": "The **Mullaperiyar Dam** stands in **Idukki, Keralam (Kerala)**, on the Periyar. It is **operated by Tamil Nadu**, which takes the water to the Vaigai basin under a lease of **1886**. If asked for its **location**, mark Keralam."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Rivers",
+          "rows": [
+            [
+              "Kaveri",
+              "Rises at Talakaveri, Karnataka; tributaries here are Bhavani, Noyyal and Amaravathi"
+            ],
+            [
+              "Vaigai",
+              "Flows through Madurai"
+            ],
+            [
+              "Thamirabarani",
+              "Rises and reaches the sea within the state; flows all year"
+            ],
+            [
+              "Palar",
+              "Rises in Karnataka; passes Vellore"
+            ],
+            [
+              "Thenpennai (South Pennar)",
+              "Rises in Karnataka; reaches the sea near Cuddalore"
+            ],
+            [
+              "Vellar",
+              "Reaches the sea at Parangipettai (Porto Novo)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Hill stations",
+          "headers": [
+            "Place",
+            "Hills"
+          ],
+          "rows": [
+            [
+              "Ooty and Coonoor",
+              "Nilgiris"
+            ],
+            [
+              "Kodaikanal",
+              "Palani Hills"
+            ],
+            [
+              "Yercaud",
+              "Shevaroy Hills"
+            ],
+            [
+              "Yelagiri",
+              "Tirupathur district"
+            ],
+            [
+              "Valparai",
+              "Anamalai Hills"
+            ],
+            [
+              "Kolli and Sirumalai",
+              "Namakkal and Dindigul"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes, falls and beaches",
+          "rows": [
+            [
+              "Pulicat",
+              "Salt lagoon shared with Andhra Pradesh; second largest in India after Chilika"
+            ],
+            [
+              "Veeranam and Chembarambakkam",
+              "Supply water to Chennai"
+            ],
+            [
+              "Hill lakes",
+              "Ooty, Kodaikanal, Berijam, Pykara, Avalanche, Emerald, Yercaud"
+            ],
+            [
+              "Waterfalls",
+              "Hogenakkal on the Kaveri; Courtallam in Tenkasi; Pykara in the Nilgiris"
+            ],
+            [
+              "Marina Beach",
+              "Chennai; longest natural city beach of India"
+            ],
+            [
+              "Kovalam (Chengalpattu)",
+              "Blue Flag beach"
+            ],
+            [
+              "Dhanushkodi",
+              "Ghost town at the tip of Rameswaram island, ruined by the 1964 cyclone"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Soils",
+          "rows": [
+            [
+              "Red soil",
+              "Covers the largest area"
+            ],
+            [
+              "Black soil (regur)",
+              "Coimbatore, Madurai, Tirunelveli; cotton"
+            ],
+            [
+              "Alluvial soil",
+              "Kaveri delta; rice"
+            ],
+            [
+              "Laterite",
+              "Hills; tea and coffee"
+            ],
+            [
+              "Saline soil (uvar)",
+              "Patches near the coast"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Tiger Reserves, Parks and Ramsar Sites",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Tiger reserves",
+          "headers": [
+            "Reserve",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Kalakkad-Mundanthurai",
+              "First tiger reserve of the state (1988); Tirunelveli side"
+            ],
+            [
+              "Anamalai",
+              "Coimbatore and Tiruppur; also called Indira Gandhi park"
+            ],
+            [
+              "Mudumalai",
+              "Nilgiris; meets Bandipur and Wayanad; Theppakadu elephant camp"
+            ],
+            [
+              "Sathyamangalam",
+              "Erode; joins the Eastern and Western Ghats"
+            ],
+            [
+              "Srivilliputhur-Megamalai",
+              "2021; grizzled giant squirrel"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The five tiger reserves",
+          "phrase": "All Kings Must Save Stripes",
+          "letters": [
+            [
+              "A",
+              "Anamalai"
+            ],
+            [
+              "K",
+              "Kalakkad-Mundanthurai"
+            ],
+            [
+              "M",
+              "Mudumalai"
+            ],
+            [
+              "S",
+              "Sathyamangalam"
+            ],
+            [
+              "S",
+              "Srivilliputhur-Megamalai"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "National parks",
+          "rows": [
+            [
+              "Guindy",
+              "Inside Chennai city; blackbuck"
+            ],
+            [
+              "Gulf of Mannar Marine",
+              "Coral islands between Thoothukudi and Rameswaram"
+            ],
+            [
+              "Mukurthi",
+              "Nilgiris; Nilgiri tahr"
+            ],
+            [
+              "Mudumalai",
+              "Nilgiris"
+            ],
+            [
+              "Indira Gandhi (Anamalai)",
+              "Coimbatore"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Biosphere reserves",
+          "headers": [
+            "Reserve",
+            "Set up",
+            "UNESCO network"
+          ],
+          "rows": [
+            [
+              "Nilgiri (shared with Karnataka and Keralam)",
+              "1986; first in India",
+              "2000"
+            ],
+            [
+              "Gulf of Mannar",
+              "1989; first marine one in India",
+              "2001"
+            ],
+            [
+              "Agasthyamalai (shared with Keralam)",
+              "2001",
+              "2016"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tamil Nadu has **20 Ramsar sites (2026), the highest of any state**; Uttar Pradesh is second. **Point Calimere** was the first, in **2002**. The **Palk Bay** has India's first **dugong conservation reserve** (2022)."
+        },
+        {
+          "type": "keyvalue",
+          "title": "The 20 Ramsar sites",
+          "rows": [
+            [
+              "Coast and mangrove",
+              "Point Calimere, Gulf of Mannar, Pichavaram Mangrove, Kazhuveli"
+            ],
+            [
+              "In and near Chennai",
+              "Pallikaranai Marsh, Vedanthangal, Karikili"
+            ],
+            [
+              "Ramanathapuram",
+              "Chitrangudi, Kanjirankulam, Sakkarakottai, Therthangal"
+            ],
+            [
+              "Far south",
+              "Koonthankulam, Suchindram-Theroor, Vembannur"
+            ],
+            [
+              "Kaveri basin and west",
+              "Vaduvur, Karaivetti, Vellode, Nanjarayan"
+            ],
+            [
+              "Hills and others",
+              "Longwood Shola (Nilgiris), Udhayamarthandapuram (Tiruvarur)"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Oldest water-bird sanctuary",
+          "text": "**Vedanthangal** in Chengalpattu is among the oldest bird sanctuaries of India. Villagers protected the birds because their droppings enriched the fields."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dance, Festivals, Tribes and GI Crafts",
+      "icon": "💃",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Bharatanatyam** is the classical dance of Tamil Nadu. It was earlier called **Sadir** and was danced in temples by devadasis. **Rukmini Devi Arundale**, who founded **Kalakshetra** in Chennai in 1936, helped to bring it to the modern stage."
+        },
+        {
+          "type": "table",
+          "title": "Folk arts",
+          "headers": [
+            "Art",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "Karakattam",
+              "Dance with decorated pots balanced on the head"
+            ],
+            [
+              "Kavadi Attam",
+              "Danced by devotees of Lord Murugan"
+            ],
+            [
+              "Mayil Attam",
+              "Peacock dance"
+            ],
+            [
+              "Puliyattam",
+              "Tiger dance"
+            ],
+            [
+              "Poikkal Kuthirai",
+              "Dummy horse dance"
+            ],
+            [
+              "Therukoothu",
+              "Street theatre"
+            ],
+            [
+              "Bommalattam",
+              "Puppet show"
+            ],
+            [
+              "Kolattam",
+              "Stick dance by women"
+            ],
+            [
+              "Devarattam",
+              "Dance of the Rajakambalam Nayakar community"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Festivals",
+          "headers": [
+            "Festival",
+            "When and where"
+          ],
+          "rows": [
+            [
+              "Pongal",
+              "Four-day harvest festival in January: Bhogi, Thai Pongal, Mattu Pongal, Kaanum Pongal"
+            ],
+            [
+              "Jallikattu",
+              "Bull-taming sport at Pongal; Alanganallur in Madurai is famous"
+            ],
+            [
+              "Puthandu",
+              "Tamil New Year in mid April"
+            ],
+            [
+              "Thaipusam",
+              "Lord Murugan; Palani"
+            ],
+            [
+              "Chithirai",
+              "Madurai; wedding of Meenakshi"
+            ],
+            [
+              "Karthigai Deepam",
+              "Lamp festival; Tiruvannamalai"
+            ],
+            [
+              "Mahamaham",
+              "Kumbakonam; once in 12 years"
+            ],
+            [
+              "Adi Perukku",
+              "Thanks to the rivers in the Tamil month of Adi"
+            ],
+            [
+              "Natyanjali",
+              "Dance festival at Chidambaram"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "GI tags",
+          "rows": [
+            [
+              "Silk and cotton",
+              "Kancheepuram silk, Arani silk, Salem silk, Thirubuvanam silk, Kovai Kora cotton, Madurai Sungudi, Kandangi sarees"
+            ],
+            [
+              "Other textiles",
+              "Bhavani jamakkalam, Toda embroidery, Pattamadai mat"
+            ],
+            [
+              "Art and craft",
+              "Thanjavur painting, Swamimalai bronze icons, Mahabalipuram stone sculpture, Dindigul locks, East India leather"
+            ],
+            [
+              "Flowers and farm",
+              "Madurai Malli (jasmine), Erode turmeric, Kodaikanal malai poondu (garlic), Sirumalai hill banana, Eathamozhy tall coconut, Marthandam honey"
+            ],
+            [
+              "Food",
+              "Kovilpatti kadalai mittai, Salem sago, Palani panchamirtham"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "More crafts and dress",
+          "items": [
+            "**Thanjavur paintings** use gold foil and glass pieces on a wooden board.",
+            "**Swamimalai** casts bronze icons by the lost-wax method.",
+            "**Athangudi tiles** are handmade floor tiles of the Chettinad area.",
+            "Men wear the **veshti** and angavastram; women wear the **Kanchipuram saree**; girls wear the pavadai or half-saree."
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tribes",
+          "rows": [
+            [
+              "Nilgiris",
+              "Toda (embroidery, barrel-shaped huts), Kota, Kurumba, Irula, Paniya, Kattunayakan"
+            ],
+            [
+              "Other hills",
+              "Malayali (largest), Kadar (Anamalai), Paliyan (Palani), Kanikkar (Kanyakumari)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "UNESCO Sites and Temples",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "World Heritage Sites",
+          "headers": [
+            "Site",
+            "Year",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Group of Monuments at Mahabalipuram",
+              "1984",
+              "Pallava; Shore Temple and rathas"
+            ],
+            [
+              "Great Living Chola Temples",
+              "1987, extended 2004",
+              "Three temples"
+            ],
+            [
+              "Nilgiri Mountain Railway",
+              "2005",
+              "Part of the Mountain Railways of India; rack and pinion line"
+            ],
+            [
+              "Western Ghats",
+              "2012",
+              "Shared with other states"
+            ],
+            [
+              "Gingee Fort",
+              "2025",
+              "Part of the Maratha Military Landscapes"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "The three Chola temples",
+          "headers": [
+            "Temple",
+            "Place",
+            "Built by"
+          ],
+          "rows": [
+            [
+              "Brihadeeswarar",
+              "Thanjavur",
+              "Rajaraja I"
+            ],
+            [
+              "Brihadeeswarar",
+              "Gangaikonda Cholapuram",
+              "Rajendra I"
+            ],
+            [
+              "Airavatesvara",
+              "Darasuram",
+              "Rajaraja II"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "What was added in 2004?",
+          "text": "Only the **Thanjavur** temple was listed in **1987**. **Gangaikonda Cholapuram** and **Darasuram** were added in **2004**. The **Shore Temple** is Pallava and is **not** a part of the Chola group."
+        },
+        {
+          "type": "table",
+          "title": "Five-element temples of Shiva",
+          "headers": [
+            "Element",
+            "Temple",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Earth",
+              "Ekambareswarar",
+              "Kanchipuram"
+            ],
+            [
+              "Water",
+              "Jambukeswarar",
+              "Thiruvanaikaval, Tiruchirappalli"
+            ],
+            [
+              "Fire",
+              "Arunachaleswarar",
+              "Tiruvannamalai"
+            ],
+            [
+              "Air",
+              "Srikalahasti",
+              "In Andhra Pradesh"
+            ],
+            [
+              "Space",
+              "Nataraja",
+              "Chidambaram"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other temples",
+          "rows": [
+            [
+              "Meenakshi Amman",
+              "Madurai"
+            ],
+            [
+              "Sri Ranganathaswamy",
+              "Srirangam; very large working temple complex with 21 towers"
+            ],
+            [
+              "Ramanathaswamy",
+              "Rameswaram; Jyotirlinga, longest temple corridor"
+            ],
+            [
+              "Kamakshi Amman",
+              "Kanchipuram"
+            ],
+            [
+              "Kapaleeshwarar",
+              "Chennai"
+            ],
+            [
+              "Kumari Amman",
+              "Kanyakumari"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tentative List and geological sites",
+          "rows": [
+            [
+              "Tentative List",
+              "Srirangam temple, Temples of Kanchipuram, Chettinad village clusters"
+            ],
+            [
+              "Fossil wood",
+              "Thiruvakkarai (Villupuram) and Sattanur (Perambalur)"
+            ],
+            [
+              "Charnockite",
+              "St Thomas Mount, Chennai"
+            ],
+            [
+              "Karai Badlands",
+              "Perambalur; Cretaceous sea fossils"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-power",
+      "title": "Crops, Minerals, Industry and Power",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Crops and minerals",
+          "rows": [
+            [
+              "Main crops",
+              "Rice, sugarcane, groundnut, cotton, millets, pulses"
+            ],
+            [
+              "Garden crops",
+              "Banana, coconut, turmeric, tapioca, jasmine, tea, coffee"
+            ],
+            [
+              "Lignite",
+              "Neyveli; largest lignite mines of India"
+            ],
+            [
+              "Magnesite",
+              "Salem (Chalk Hills)"
+            ],
+            [
+              "Graphite",
+              "Sivaganga"
+            ],
+            [
+              "Others",
+              "Limestone, bauxite, vermiculite, granite, garnet and monazite beach sand"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Power plants",
+          "headers": [
+            "Plant",
+            "Type",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Neyveli",
+              "Lignite thermal",
+              "NLC India, Cuddalore"
+            ],
+            [
+              "Tuticorin and NTPL",
+              "Coal",
+              "Thoothukudi"
+            ],
+            [
+              "Ennore, North Chennai",
+              "Coal",
+              "Near Chennai"
+            ],
+            [
+              "Mettur",
+              "Coal and hydro",
+              "Salem"
+            ],
+            [
+              "Kudankulam",
+              "Nuclear",
+              "Tirunelveli; largest nuclear station of India; built with Russia"
+            ],
+            [
+              "Madras Atomic Power Station",
+              "Nuclear",
+              "Kalpakkam; 2 x 220 MW"
+            ],
+            [
+              "PFBR, Kalpakkam",
+              "Nuclear, fast breeder",
+              "500 MW; first criticality on 6 April 2026"
+            ],
+            [
+              "Muppandal",
+              "Wind",
+              "Kanyakumari; among the largest wind farms of India"
+            ],
+            [
+              "Kamuthi",
+              "Solar",
+              "Ramanathapuram; 648 MW"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Kalpakkam or Kudankulam?",
+          "text": "**Kalpakkam** (near Chennai) has Indian-built heavy water reactors and the fast breeder. **Kudankulam** (Tirunelveli) has Russian-design 1,000 MW light water reactors."
+        },
+        {
+          "type": "table",
+          "title": "City and industry",
+          "headers": [
+            "City",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Chennai",
+              "Cars; \"Detroit of India\""
+            ],
+            [
+              "Coimbatore",
+              "Textiles and pumps; \"Manchester of South India\""
+            ],
+            [
+              "Tiruppur",
+              "Knitwear exports"
+            ],
+            [
+              "Sivakasi",
+              "Fireworks, matches and printing"
+            ],
+            [
+              "Namakkal",
+              "Eggs, poultry and trucks"
+            ],
+            [
+              "Karur",
+              "Home textiles"
+            ],
+            [
+              "Ambur and Ranipet",
+              "Leather"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutes, Ports and Airports",
+      "icon": "🏫",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Research and public sector",
+          "headers": [
+            "Institution",
+            "Place"
+          ],
+          "rows": [
+            [
+              "CSIR-CECRI (electrochemistry)",
+              "Karaikudi"
+            ],
+            [
+              "CSIR-CLRI (leather)",
+              "Chennai"
+            ],
+            [
+              "Indira Gandhi Centre for Atomic Research",
+              "Kalpakkam"
+            ],
+            [
+              "ISRO Propulsion Complex",
+              "Mahendragiri"
+            ],
+            [
+              "ICAR-Sugarcane Breeding Institute",
+              "Coimbatore"
+            ],
+            [
+              "ICAR-National Research Centre for Banana",
+              "Tiruchirappalli"
+            ],
+            [
+              "IIT Madras",
+              "Chennai (1959)"
+            ],
+            [
+              "Integral Coach Factory",
+              "Perambur, Chennai"
+            ],
+            [
+              "Heavy Vehicles Factory (tanks)",
+              "Avadi"
+            ],
+            [
+              "BHEL boiler plant",
+              "Tiruchirappalli"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Major ports",
+          "rows": [
+            [
+              "Chennai Port",
+              "Oldest of the three"
+            ],
+            [
+              "Kamarajar Port",
+              "Ennore; first major port to be run as a company"
+            ],
+            [
+              "V. O. Chidambaranar Port",
+              "Thoothukudi (Tuticorin)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Space, rail and air",
+          "rows": [
+            [
+              "Kulasekarapattinam",
+              "Thoothukudi; second spaceport of ISRO, being built for small rockets"
+            ],
+            [
+              "New Pamban Bridge",
+              "Rameswaram; 2025; first vertical-lift sea bridge of India"
+            ],
+            [
+              "International airports",
+              "Chennai, Coimbatore, Tiruchirappalli, Madurai"
+            ],
+            [
+              "M. A. Chidambaram Stadium",
+              "Chepauk, Chennai; cricket"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Three ports, three names",
+          "text": "**C**hennai, **K**amarajar (Ennore) and **V. O. Chidambaranar** (Thoothukudi). Tamil Nadu has **three major ports**, more than any other state on the east coast."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Madras State was reorganised on 1 November 1956 and renamed Tamil Nadu on 14 January 1969.",
+    "Assembly 234, Lok Sabha 39, Rajya Sabha 18; 38 districts (2026).",
+    "Symbols: Nilgiri tahr, emerald dove, palmyra palm, gloriosa lily.",
+    "Doddabetta (2,637 m) is the highest peak; the two Ghats meet at the Nilgiris.",
+    "Mettur is on the Kaveri, Bhavanisagar on the Bhavani; Karikala Chola built Kallanai.",
+    "Mullaperiyar Dam is in Keralam but is operated by Tamil Nadu.",
+    "Most rain comes from the north-east monsoon, October to December.",
+    "Five tiger reserves: Anamalai, Kalakkad, Mudumalai, Sathyamangalam, Srivilliputhur-Megamalai.",
+    "20 Ramsar sites (2026), the most in India; Point Calimere was the first (2002).",
+    "Nilgiri (1986) was India's first biosphere reserve.",
+    "UNESCO: Mahabalipuram, Chola temples, Nilgiri railway, Western Ghats, Gingee Fort.",
+    "Bharatanatyam is the classical dance; Karakattam is danced with pots on the head.",
+    "Mahamaham is held at Kumbakonam once in 12 years.",
+    "Kudankulam is the largest nuclear station; PFBR at Kalpakkam went critical in April 2026.",
+    "Major ports: Chennai, Kamarajar (Ennore), V. O. Chidambaranar (Thoothukudi).",
+    "CECRI is at Karaikudi and CLRI at Chennai."
+  ],
+  "mindmap": {
+    "center": "Tamil Nadu",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Capital Chennai",
+          "Renamed in 1969",
+          "234 assembly seats",
+          "Nilgiri tahr, emerald dove"
+        ]
+      },
+      {
+        "label": "Rivers and dams",
+        "children": [
+          "Mettur: Kaveri",
+          "Bhavanisagar: Bhavani",
+          "Kallanai: Karikala Chola",
+          "Papanasam: Thamirabarani"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "5 tiger reserves",
+          "20 Ramsar sites (2026)",
+          "Nilgiri Biosphere 1986",
+          "Gulf of Mannar"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Bharatanatyam",
+          "Pongal and Jallikattu",
+          "Karakattam",
+          "Kanchipuram silk",
+          "Toda embroidery"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Mahabalipuram 1984",
+          "Great Living Chola Temples",
+          "Nilgiri Mountain Railway",
+          "Gingee Fort 2025"
+        ]
+      },
+      {
+        "label": "Power",
+        "children": [
+          "Neyveli lignite",
+          "Kudankulam nuclear",
+          "Kalpakkam fast breeder",
+          "Muppandal wind farm"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "CECRI, Karaikudi",
+          "CLRI, Chennai",
+          "Kamarajar Port, Ennore",
+          "Kulasekarapattinam spaceport"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "My state bird is the emerald dove and my state tree is the palmyra palm.",
+    "Sepoys mutinied at my Vellore fort in 1806, half a century before the great revolt.",
+    "India's only fast breeder power reactor is on my coast at Kalpakkam.",
+    "I have 20 Ramsar sites (2026), more than any other state.",
+    "The Eastern and Western Ghats meet here, at the Nilgiris.",
+    "Most of my rain comes from the north-east monsoon, after the rest of India has dried.",
+    "Jallikattu, Pongal and Bharatanatyam belong to me.",
+    "Madurai, Thanjavur and Rameswaram are my temple towns, and my capital is Chennai."
+  ]
+}

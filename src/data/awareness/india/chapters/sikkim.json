@@ -1,0 +1,676 @@
+{
+  "id": "sikkim",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Sikkim at a Glance",
+      "icon": "🏔️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Capital",
+              "Gangtok"
+            ],
+            [
+              "Statehood",
+              "16 May 1975 (Sikkim Day): 22nd state, by the 36th Amendment"
+            ],
+            [
+              "Area",
+              "7,096 sq km: second smallest state after Goa"
+            ],
+            [
+              "Districts",
+              "6 (2026): Gangtok, Mangan, Namchi, Gyalshing, Pakyong, Soreng"
+            ],
+            [
+              "Legislature",
+              "Unicameral: Legislative Assembly of 32 seats"
+            ],
+            [
+              "Parliament seats",
+              "Lok Sabha 1, Rajya Sabha 1"
+            ],
+            [
+              "High Court",
+              "Sikkim High Court, Gangtok"
+            ],
+            [
+              "Neighbours",
+              "Tibet, China (north and north-east), Bhutan (east), Nepal (west), West Bengal (south)"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 6.11 lakh: least populous state"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "About 81.4%"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Dushyant Kumar Gautam"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Prem Singh Tamang"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Red panda"
+            ],
+            [
+              "Bird",
+              "Blood pheasant"
+            ],
+            [
+              "Flower",
+              "Noble dendrobium orchid"
+            ],
+            [
+              "Tree",
+              "Rhododendron"
+            ],
+            [
+              "Fish",
+              "Copper mahseer (locally called katley)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Firsts and special facts",
+          "items": [
+            "**First fully organic state** of India, declared in **January 2016**; it won the FAO-backed **Future Policy Gold Award** in 2018.",
+            "One Assembly seat, the **Sangha** seat, is reserved for Buddhist monks and has no territorial boundary.",
+            "Sikkim joined the **North Eastern Council** in 2002 as its eighth member.",
+            "Article **371F** gives Sikkim special provisions."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Smallest by what?",
+          "text": "**Goa** is the smallest state by **area**; **Sikkim** is second. By **population**, Sikkim is the smallest state (Census 2011)."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "From Himalayan Kingdom to Indian State",
+      "icon": "👑",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Timeline",
+          "items": [
+            [
+              "1642",
+              "Phuntsog Namgyal is consecrated the first Chogyal (king) at Yuksom."
+            ],
+            [
+              "1817",
+              "Treaty of Titalia between Sikkim and the British East India Company."
+            ],
+            [
+              "1835",
+              "Darjeeling is ceded to the British."
+            ],
+            [
+              "1894",
+              "The capital moves from Tumlong to Gangtok."
+            ],
+            [
+              "1950",
+              "Indo-Sikkim Treaty makes Sikkim a protectorate of India."
+            ],
+            [
+              "1974",
+              "35th Amendment makes Sikkim an associate state."
+            ],
+            [
+              "April 1975",
+              "A referendum votes to end the monarchy and join India."
+            ],
+            [
+              "16 May 1975",
+              "36th Amendment: Sikkim becomes the 22nd state."
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Capitals of the Sikkim kingdom",
+          "items": [
+            [
+              "Yuksom",
+              "First capital, 1642"
+            ],
+            [
+              "Rabdentse",
+              "Ruins near Pelling"
+            ],
+            [
+              "Tumlong",
+              "North of Gangtok"
+            ],
+            [
+              "Gangtok",
+              "Capital since 1894"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "People to know",
+          "rows": [
+            [
+              "Palden Thondup Namgyal",
+              "Last reigning Chogyal"
+            ],
+            [
+              "Kazi Lhendup Dorjee",
+              "First Chief Minister"
+            ],
+            [
+              "Pawan Kumar Chamling",
+              "Chief Minister for over 24 years (1994-2019)"
+            ],
+            [
+              "Bhaichung Bhutia",
+              "Former India football captain, from Sikkim"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "35 then 36",
+          "phrase": "First an Associate at 35, then a State at 36",
+          "letters": [
+            [
+              "35",
+              "35th Amendment, 1974: associate state"
+            ],
+            [
+              "36",
+              "36th Amendment, 1975: full state"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Peaks, Passes, Rivers and Lakes",
+      "icon": "🗻",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Kangchenjunga** (Khangchendzonga), **8,586 m**, stands on the Sikkim-Nepal border. It is the **third highest peak in the world**, after Everest and K2. Other peaks are Siniolchu, Pauhunri, Kabru, Pandim and Narsing."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Passes",
+          "rows": [
+            [
+              "Nathu La",
+              "Links Sikkim with Tibet; on the old Silk Route; reopened for trade in 2006"
+            ],
+            [
+              "Jelep La",
+              "Links Sikkim with Lhasa through the Chumbi Valley"
+            ],
+            [
+              "Goecha La",
+              "Trekking pass facing Kangchenjunga"
+            ],
+            [
+              "Donkia La",
+              "High pass in north Sikkim"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Rivers and soil",
+          "items": [
+            "**Teesta** is the lifeline of Sikkim. It rises in the glaciers of north Sikkim, passes into West Bengal and joins the **Brahmaputra (Jamuna)** in Bangladesh.",
+            "**Rangeet (Rangit)** is its largest tributary in the state. Others: Lachen Chu, Lachung Chu, Talung Chu, Rongni Chu and Rangpo Chu (chu means river).",
+            "Soils: mountain (forest), brown forest and alluvial."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Lakes",
+          "headers": [
+            "Lake",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Gurudongmar",
+              "Very high sacred lake in north Sikkim, over 5,000 m"
+            ],
+            [
+              "Tso Lhamo (Cholamu)",
+              "High lake near the source of the Teesta"
+            ],
+            [
+              "Tsomgo (Changu)",
+              "Glacial lake on the Gangtok-Nathu La road"
+            ],
+            [
+              "Khecheopalri",
+              "Sacred wish-fulfilling lake; Ramsar site"
+            ],
+            [
+              "South Lhonak",
+              "Glacial lake whose burst caused the October 2023 flood"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Nathu La is not Shipki La",
+          "text": "Three passes are used for border trade with China: **Nathu La (Sikkim)**, **Shipki La (Himachal Pradesh)** and **Lipulekh (Uttarakhand)**. Bum La is in Arunachal Pradesh."
+        }
+      ]
+    },
+    {
+      "id": "wildlife-unesco",
+      "title": "Khangchendzonga, Sanctuaries and Ramsar Site",
+      "icon": "🐾",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Khangchendzonga National Park** is the only national park of Sikkim. In **2016** it became **India's first mixed World Heritage Site**, recognised for both its nature and its sacred culture. The **Khangchendzonga Biosphere Reserve** joined the UNESCO biosphere network in **2018**."
+        },
+        {
+          "type": "table",
+          "title": "Wildlife sanctuaries",
+          "headers": [
+            "Sanctuary",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Fambong Lho",
+              "Near Gangtok"
+            ],
+            [
+              "Maenam",
+              "Above Ravangla, south Sikkim"
+            ],
+            [
+              "Kyongnosla Alpine",
+              "On the road to Tsomgo and Nathu La; alpine flowers"
+            ],
+            [
+              "Shingba Rhododendron",
+              "Yumthang Valley, north Sikkim"
+            ],
+            [
+              "Barsey Rhododendron",
+              "West Sikkim, close to Nepal"
+            ],
+            [
+              "Pangolakha",
+              "East Sikkim, towards Bhutan"
+            ],
+            [
+              "Kitam",
+              "Bird sanctuary in south Sikkim"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Wetland and tiger facts",
+          "items": [
+            "**Khecheopalri Wetland** is the first and only **Ramsar site** of Sikkim (2026).",
+            "Sikkim has **no tiger reserve**."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "First mixed site",
+          "text": "India's World Heritage Sites are cultural, natural or mixed. **Khangchendzonga** is the only **mixed** one (2026)."
+        }
+      ]
+    },
+    {
+      "id": "economy-power",
+      "title": "Farming, GI Tags, Hydropower and Transport",
+      "icon": "🌱",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "GI tags",
+          "rows": [
+            [
+              "Sikkim large cardamom",
+              "Sikkim is India's leading producer"
+            ],
+            [
+              "Dalle Khursani",
+              "Very hot round red chilli"
+            ],
+            [
+              "Tungbuk and Pumtong Pulit",
+              "Traditional Lepcha musical instruments, 2025"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Crops and minerals",
+          "items": [
+            "Crops: **large cardamom**, ginger, turmeric, maize, rice, buckwheat, mandarin orange, kiwi and tea (the **Temi** Tea Garden).",
+            "Minerals: limestone, dolomite, slate, graphite, quartz and mica, in small deposits."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Hydroelectric projects",
+          "headers": [
+            "Project",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Teesta-V",
+              "Teesta",
+              "510 MW, NHPC"
+            ],
+            [
+              "Teesta-III",
+              "Teesta",
+              "1,200 MW; its Chungthang dam was washed away in the October 2023 glacial lake flood"
+            ],
+            [
+              "Rangit-III",
+              "Rangit",
+              "60 MW, NHPC"
+            ],
+            [
+              "Jorethang Loop",
+              "Rangit",
+              "96 MW"
+            ],
+            [
+              "Chuzachen",
+              "Rangpo and Rongli",
+              "110 MW"
+            ],
+            [
+              "Rongnichu",
+              "Rongni Chu",
+              "About 113 MW"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Transport",
+          "rows": [
+            [
+              "Pakyong Airport",
+              "Only airport of Sikkim, opened in 2018; a greenfield airport on a hillside"
+            ],
+            [
+              "Rail",
+              "Sivok-Rangpo line is planned to give the state its first rail link"
+            ],
+            [
+              "Road",
+              "Gangtok is linked to Siliguri along the Teesta valley"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Income tax exemption",
+          "text": "Eligible **Sikkimese** individuals are exempt from income tax on income from Sikkim and on dividends and interest. The exemption was given by **Section 10(26AAA)** of the Income-tax Act, 1961."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "People, Festivals and Monasteries",
+      "icon": "🪔",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Communities and dress",
+          "rows": [
+            [
+              "Lepcha",
+              "Regarded as the original people. Men: Dumpra; women: Dumdem"
+            ],
+            [
+              "Bhutia",
+              "Came from Tibet. Bakhu (Kho); women wear it with the Honju blouse"
+            ],
+            [
+              "Nepali",
+              "Largest group. Men: Daura Suruwal; women: Pharia with Chaubandi Cholo"
+            ],
+            [
+              "Others",
+              "Limboo, Sherpa, Tamang, Rai"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Festivals",
+          "headers": [
+            "Festival",
+            "Linked with"
+          ],
+          "rows": [
+            [
+              "Saga Dawa",
+              "Birth, enlightenment and death of the Buddha"
+            ],
+            [
+              "Losar",
+              "Tibetan New Year"
+            ],
+            [
+              "Losoong (Namsoong)",
+              "Harvest and New Year of the Bhutias and Lepchas"
+            ],
+            [
+              "Pang Lhabsol",
+              "Thanks to Mount Kangchenjunga, the guardian deity"
+            ],
+            [
+              "Tendong Lho Rum Faat",
+              "Lepcha prayer to Tendong hill"
+            ],
+            [
+              "Bumchu",
+              "Sacred water pot of Tashiding Monastery"
+            ],
+            [
+              "Sakewa",
+              "Earth worship of the Rai community"
+            ],
+            [
+              "Teyongsi Sirijunga",
+              "Limboo scholar-saint"
+            ],
+            [
+              "Dasain and Tihar",
+              "Nepali forms of Dussehra and Diwali"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Monasteries and temples",
+          "rows": [
+            [
+              "Rumtek",
+              "Largest; seat of the Karmapa (Karma Kagyu school)"
+            ],
+            [
+              "Dubdi, Yuksom",
+              "Oldest monastery in Sikkim"
+            ],
+            [
+              "Pemayangtse, near Pelling",
+              "Leading Nyingma monastery"
+            ],
+            [
+              "Tashiding",
+              "Bumchu festival"
+            ],
+            [
+              "Enchey, Gangtok",
+              "Masked Chaam dance"
+            ],
+            [
+              "Tsuklakhang, Gangtok",
+              "Royal chapel"
+            ],
+            [
+              "Samdruptse, Namchi",
+              "Giant statue of Guru Padmasambhava"
+            ],
+            [
+              "Siddheshwar Dham, Solophok",
+              "Char Dham replicas at Namchi"
+            ],
+            [
+              "Kirateshwar Mahadev, Legship",
+              "Shiva temple on the Rangit"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Dances and crafts",
+          "items": [
+            "**Chaam** mask dances are performed by monks; **Singhi Chaam** is the snow lion dance, and Maruni is a Nepali folk dance.",
+            "Crafts: Thangka painting, carpet weaving, wood carving and Choktse (folding) tables."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Match monastery to clue",
+          "text": "**Rumtek** = Karmapa and largest. **Dubdi** = oldest. **Tashiding** = Bumchu."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Sikkim became the 22nd state on 16 May 1975 by the 36th Amendment.",
+    "The 35th Amendment (1974) had made it an associate state.",
+    "Capital Gangtok; 32 Assembly seats; 1 Lok Sabha and 1 Rajya Sabha seat.",
+    "Least populous state; second smallest by area after Goa.",
+    "Borders China, Bhutan, Nepal and only one Indian state, West Bengal.",
+    "State animal: red panda; bird: blood pheasant; flower: noble dendrobium.",
+    "Kangchenjunga (8,586 m) is the world's third highest peak.",
+    "Nathu La reopened for trade with China in 2006.",
+    "Khangchendzonga National Park: India's first mixed World Heritage Site, 2016.",
+    "First fully organic state of India, declared in 2016.",
+    "Teesta is the lifeline; Rangit is its main tributary.",
+    "Khecheopalri is Sikkim's only Ramsar site (2026).",
+    "Large cardamom and Dalle Khursani chilli have GI tags.",
+    "Rumtek is the largest monastery; Dubdi is the oldest."
+  ],
+  "mindmap": {
+    "center": "Sikkim",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Capital: Gangtok",
+          "22nd state: 16 May 1975",
+          "32 MLAs, 1 LS, 1 RS",
+          "Article 371F"
+        ]
+      },
+      {
+        "label": "Symbols",
+        "children": [
+          "Animal: red panda",
+          "Bird: blood pheasant",
+          "Flower: noble dendrobium",
+          "Tree: rhododendron"
+        ]
+      },
+      {
+        "label": "Mountains",
+        "children": [
+          "Kangchenjunga 8,586 m",
+          "Nathu La",
+          "Jelep La",
+          "Siniolchu, Pandim"
+        ]
+      },
+      {
+        "label": "Water",
+        "children": [
+          "Teesta and Rangit",
+          "Gurudongmar Lake",
+          "Tsomgo Lake",
+          "Khecheopalri: Ramsar"
+        ]
+      },
+      {
+        "label": "Nature",
+        "children": [
+          "Khangchendzonga NP (mixed)",
+          "Barsey rhododendrons",
+          "Kitam birds"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Lepcha, Bhutia, Nepali",
+          "Losoong, Saga Dawa",
+          "Pang Lhabsol",
+          "Rumtek, Dubdi"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "First organic state",
+          "Large cardamom GI",
+          "Dalle Khursani chilli",
+          "Teesta-V 510 MW"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "One seat of its Assembly is reserved for Buddhist monks.",
+    "Its former kings were titled Chogyal; the first was crowned at Yuksom.",
+    "It was an associate state of India for a short time before full statehood.",
+    "The round, fiery Dalle Khursani chilli has a GI tag from here.",
+    "Rumtek, the seat of the Karmapa, is in this state.",
+    "It was declared India's first fully organic state.",
+    "Nathu La and the Indian side of Kangchenjunga are here.",
+    "Its capital is Gangtok."
+  ]
+}

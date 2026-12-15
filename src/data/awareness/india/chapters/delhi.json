@@ -1,0 +1,796 @@
+{
+  "id": "delhi",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Delhi at a Glance",
+      "icon": "📌",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Delhi**, officially the **National Capital Territory (NCT) of Delhi**, is a **Union Territory with a Legislative Assembly**. It became a UT on **1 November 1956** and the NCT on **1 February 1992**, under the **69th Constitutional Amendment Act, 1991**. It stands on the **Yamuna**, between **Haryana** (north, west and south) and **Uttar Pradesh** (east)."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Quick facts",
+          "rows": [
+            [
+              "Status",
+              "Union Territory with a legislature (Article 239AA)"
+            ],
+            [
+              "Union Territory since",
+              "1 November 1956"
+            ],
+            [
+              "NCT since",
+              "1 February 1992"
+            ],
+            [
+              "High court",
+              "Delhi High Court, set up in 1966"
+            ],
+            [
+              "Area",
+              "About 1,484 sq km"
+            ],
+            [
+              "Districts",
+              "13 revenue districts (since 1 January 2026; earlier 11)"
+            ],
+            [
+              "Lieutenant Governor",
+              "Taranjit Singh Sandhu (Dec 2026)"
+            ],
+            [
+              "Chief Minister",
+              "Rekha Gupta (Dec 2026)"
+            ],
+            [
+              "Legislature",
+              "Unicameral; 70 assembly seats"
+            ],
+            [
+              "Parliament",
+              "Lok Sabha 7; Rajya Sabha 3"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 1.68 crore"
+            ],
+            [
+              "Density (Census 2011)",
+              "11,320 persons per sq km, the highest among states and UTs"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "86.2%"
+            ],
+            [
+              "State bird / animal",
+              "House sparrow / nilgai"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Districts after the 2026 change",
+          "items": [
+            "**Shahdara** district was dissolved",
+            "**Three new districts**: Old Delhi, Central North and Outer North",
+            "The full list: Central, Central North, East, New Delhi, North, North East, North West, Old Delhi, Outer North, South, South East, South West and West",
+            "District borders were matched with the zones of the city's municipal bodies"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Delhi, New Delhi and NCR are different",
+          "text": "**Delhi (NCT)** is the Union Territory. **New Delhi** is the capital city inside it, run by the **NDMC**. The **National Capital Region (NCR)** is a planning region that also covers parts of Haryana, Uttar Pradesh and Rajasthan."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "From Seven Cities to National Capital",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Old cities of Delhi",
+          "headers": [
+            "City",
+            "Builder"
+          ],
+          "rows": [
+            [
+              "Lal Kot / Qila Rai Pithora",
+              "Tomars, later enlarged by Prithviraj Chauhan"
+            ],
+            [
+              "Siri",
+              "Alauddin Khalji"
+            ],
+            [
+              "Tughlaqabad",
+              "Ghiyasuddin Tughlaq"
+            ],
+            [
+              "Jahanpanah",
+              "Muhammad bin Tughlaq"
+            ],
+            [
+              "Firozabad (Feroz Shah Kotla)",
+              "Firoz Shah Tughlaq"
+            ],
+            [
+              "Dinpanah / Shergarh (Purana Qila)",
+              "Humayun and Sher Shah Suri"
+            ],
+            [
+              "Shahjahanabad (Old Delhi)",
+              "Shah Jahan"
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Making of the modern capital",
+          "items": [
+            [
+              "12 December 1911",
+              "King George V announces at the Delhi Durbar that the capital will move from Calcutta to Delhi"
+            ],
+            [
+              "13 February 1931",
+              "New Delhi is inaugurated by Viceroy Lord Irwin"
+            ],
+            [
+              "1952",
+              "First Delhi Legislative Assembly"
+            ],
+            [
+              "1 November 1956",
+              "Delhi becomes a Union Territory"
+            ],
+            [
+              "1985",
+              "NCR Planning Board Act"
+            ],
+            [
+              "1991",
+              "69th Amendment adds Articles 239AA and 239AB"
+            ],
+            [
+              "1 February 1992",
+              "National Capital Territory comes into effect"
+            ],
+            [
+              "1993",
+              "First election to the new Assembly"
+            ],
+            [
+              "1 January 2026",
+              "Number of districts rises from 11 to 13"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "New Delhi",
+          "rows": [
+            [
+              "Architects",
+              "Edwin Lutyens and Herbert Baker"
+            ],
+            [
+              "Civic body",
+              "New Delhi Municipal Council (NDMC)"
+            ],
+            [
+              "Lutyens is known for",
+              "Rashtrapati Bhavan and India Gate"
+            ],
+            [
+              "Baker is known for",
+              "North and South Blocks and the old Parliament House (with Lutyens)"
+            ],
+            [
+              "Key buildings",
+              "Rashtrapati Bhavan, Parliament House, Supreme Court of India"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "What the Delhi Assembly cannot do",
+          "text": "Under **Article 239AA** the Assembly can make laws on State List subjects **except public order, police and land**. Those three stay with the **Union**."
+        }
+      ]
+    },
+    {
+      "id": "ncr",
+      "title": "National Capital Region and Delhi Metro",
+      "icon": "🚇",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "National Capital Region (NCR)",
+          "rows": [
+            [
+              "Law",
+              "NCR Planning Board Act, 1985"
+            ],
+            [
+              "Body",
+              "NCR Planning Board, under the Ministry of Housing and Urban Affairs"
+            ],
+            [
+              "Purpose",
+              "Planned growth of the region and less pressure on Delhi"
+            ],
+            [
+              "Delhi",
+              "Whole of the NCT"
+            ],
+            [
+              "Haryana part",
+              "Faridabad, Gurugram, Nuh, Rohtak, Sonipat, Rewari, Jhajjar, Panipat, Palwal, Bhiwani, Charkhi Dadri, Mahendragarh, Jind, Karnal"
+            ],
+            [
+              "Uttar Pradesh part",
+              "Meerut, Ghaziabad, Gautam Buddha Nagar, Bulandshahr, Baghpat, Hapur, Shamli, Muzaffarnagar"
+            ],
+            [
+              "Rajasthan part",
+              "Alwar and Bharatpur areas"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Four units of the NCR",
+          "phrase": "Delhi Has Up-Roads",
+          "letters": [
+            [
+              "D",
+              "Delhi"
+            ],
+            [
+              "H",
+              "Haryana"
+            ],
+            [
+              "U",
+              "Uttar Pradesh"
+            ],
+            [
+              "R",
+              "Rajasthan"
+            ]
+          ],
+          "note": "Punjab is a common wrong option: it is not a part of the NCR."
+        },
+        {
+          "type": "timeline",
+          "title": "Delhi Metro",
+          "items": [
+            [
+              "3 May 1995",
+              "Delhi Metro Rail Corporation (DMRC) is set up"
+            ],
+            [
+              "1 October 1998",
+              "Construction begins"
+            ],
+            [
+              "24 December 2002",
+              "First corridor opens: Shahdara to Tis Hazari, Red Line"
+            ],
+            [
+              "2011",
+              "Airport Express Line links New Delhi station with the airport"
+            ],
+            [
+              "December 2020",
+              "India's first driverless metro train runs on the Magenta Line"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "More on transport",
+          "rows": [
+            [
+              "Founding head of DMRC",
+              "E. Sreedharan, the \"Metro Man\""
+            ],
+            [
+              "Foreign loan partner",
+              "Japan International Cooperation Agency (JICA)"
+            ],
+            [
+              "Owners of DMRC",
+              "Government of India and Delhi government, in equal share"
+            ],
+            [
+              "Green record",
+              "First metro in the world to earn UN carbon credits for regenerative braking"
+            ],
+            [
+              "Namo Bharat (RRTS)",
+              "Fast regional rail, Delhi-Ghaziabad-Meerut; run by NCRTC"
+            ],
+            [
+              "Airports",
+              "Indira Gandhi International Airport; Safdarjung (not for regular flights); Hindon (Ghaziabad, UP) also serves the region"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "First metro of India",
+          "text": "The **first metro** of India is the **Kolkata Metro (1984)**. Delhi Metro (2002) came later, but it was the first **modern** mass rapid transit system and is India's largest network."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Land, River, Wildlife and Crops",
+      "icon": "🌿",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Land and water",
+          "rows": [
+            [
+              "Main river",
+              "Yamuna; it enters near Palla and leaves near Jaitpur"
+            ],
+            [
+              "Other streams",
+              "Sahibi (now the Najafgarh drain); the Hindon joins the Yamuna just outside, in Uttar Pradesh"
+            ],
+            [
+              "Delhi Ridge",
+              "Northern end of the Aravalli Range; called the green lungs of the city"
+            ],
+            [
+              "Parts of the Ridge",
+              "Northern, Central, South-Central and Southern Ridge"
+            ],
+            [
+              "Soils",
+              "Alluvial, sandy loam and loam"
+            ],
+            [
+              "Khadar and Bangar",
+              "Khadar is the new flood plain of the Yamuna; Bangar is the older, higher alluvium"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Wildlife",
+          "rows": [
+            [
+              "National park",
+              "None"
+            ],
+            [
+              "Asola Bhatti Wildlife Sanctuary",
+              "Southern Ridge, near the Haryana border"
+            ],
+            [
+              "Yamuna Biodiversity Park",
+              "Restored wetland and forest near Wazirabad"
+            ],
+            [
+              "Okhla Bird Sanctuary",
+              "On the Yamuna at the Delhi-Noida border; it lies in Uttar Pradesh"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Farming",
+          "items": [
+            "Main crops: **wheat, paddy, bajra, mustard, jowar, barley**",
+            "Horticulture: vegetables, flowers, guava, ber, papaya, amla",
+            "Azadpur is one of the largest wholesale **fruit and vegetable markets** in Asia"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "No national park, no dam",
+          "text": "Delhi has **no national park, no tiger reserve and no Ramsar site**. The answer to a wildlife question on Delhi is almost always **Asola Bhatti**."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "Monuments and UNESCO Sites",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "UNESCO World Heritage Sites",
+          "headers": [
+            "Site",
+            "Year listed",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "Humayun's Tomb",
+              "1993",
+              "First garden-tomb of India; built by Haji Begum"
+            ],
+            [
+              "Qutub Minar and its monuments",
+              "1993",
+              "About 72.5 m high; begun by Qutb-ud-din Aibak, completed by Iltutmish"
+            ],
+            [
+              "Red Fort Complex",
+              "2007",
+              "Built by Shah Jahan; palace fort of Shahjahanabad"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Other monuments",
+          "headers": [
+            "Monument",
+            "Remember it for"
+          ],
+          "rows": [
+            [
+              "India Gate",
+              "War memorial designed by Lutyens; National War Memorial (2019) is next to it"
+            ],
+            [
+              "Jama Masjid",
+              "Built by Shah Jahan"
+            ],
+            [
+              "Jantar Mantar",
+              "Observatory of Sawai Jai Singh II"
+            ],
+            [
+              "Purana Qila",
+              "Built by Humayun and Sher Shah"
+            ],
+            [
+              "Safdarjung's Tomb",
+              "Last great Mughal garden tomb (1754)"
+            ],
+            [
+              "Agrasen ki Baoli",
+              "Stepwell near Connaught Place"
+            ],
+            [
+              "Iron Pillar",
+              "Gupta-age pillar in the Qutub complex; does not rust"
+            ],
+            [
+              "Lotus Temple",
+              "Bahai House of Worship (1986)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Memorials on and near the Yamuna",
+          "headers": [
+            "Memorial",
+            "Person"
+          ],
+          "rows": [
+            [
+              "Raj Ghat",
+              "Mahatma Gandhi"
+            ],
+            [
+              "Shanti Van",
+              "Jawaharlal Nehru"
+            ],
+            [
+              "Vijay Ghat",
+              "Lal Bahadur Shastri"
+            ],
+            [
+              "Shakti Sthal",
+              "Indira Gandhi"
+            ],
+            [
+              "Vir Bhumi",
+              "Rajiv Gandhi"
+            ],
+            [
+              "Kisan Ghat",
+              "Chaudhary Charan Singh"
+            ],
+            [
+              "Samta Sthal",
+              "Jagjivan Ram"
+            ],
+            [
+              "Ekta Sthal",
+              "Giani Zail Singh"
+            ],
+            [
+              "Sadaiv Atal",
+              "Atal Bihari Vajpayee"
+            ],
+            [
+              "Uday Bhoomi",
+              "K. R. Narayanan"
+            ],
+            [
+              "Karma Bhoomi",
+              "Shankar Dayal Sharma"
+            ],
+            [
+              "Jannayak Sthal",
+              "Chandra Shekhar"
+            ],
+            [
+              "Sangharsh Sthal",
+              "Devi Lal"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Places of worship",
+          "headers": [
+            "Faith",
+            "Places"
+          ],
+          "rows": [
+            [
+              "Hindu",
+              "Akshardham, Kalkaji, Chhatarpur, Birla Mandir (Laxminarayan), Yogmaya, Jhandewalan"
+            ],
+            [
+              "Sikh",
+              "Bangla Sahib, Sis Ganj Sahib, Rakab Ganj Sahib, Majnu ka Tilla"
+            ],
+            [
+              "Muslim",
+              "Jama Masjid, Nizamuddin Dargah, Fatehpuri Masjid"
+            ],
+            [
+              "Jain",
+              "Digambar Jain Lal Mandir"
+            ],
+            [
+              "Christian",
+              "Sacred Heart Cathedral, St. James' Church"
+            ],
+            [
+              "Bahai",
+              "Lotus Temple"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Who built what",
+          "text": "**Shah Jahan** built the **Red Fort** and the **Jama Masjid**. The **Qutub Minar** was started by **Aibak** and finished by **Iltutmish**. **Humayun's Tomb** was built by his widow **Haji Begum**, not by Humayun."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Festivals, Crafts and Institutions",
+      "icon": "🎭",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Festivals and crafts",
+          "rows": [
+            [
+              "Phool Walon ki Sair",
+              "Flower festival at Mehrauli; offerings at both the Yogmaya temple and the dargah of Bakhtiyar Kaki"
+            ],
+            [
+              "Republic Day Parade",
+              "26 January on Kartavya Path (earlier Rajpath)"
+            ],
+            [
+              "India International Trade Fair",
+              "November, at Bharat Mandapam (Pragati Maidan)"
+            ],
+            [
+              "Crafts",
+              "Zardozi, meenakari, silver jewellery, leather work, block printing, pottery"
+            ],
+            [
+              "Dilli Haat",
+              "Craft and food market run on the village-fair idea"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "National cultural bodies",
+          "headers": [
+            "Body",
+            "Field"
+          ],
+          "rows": [
+            [
+              "Sangeet Natak Akademi (1953)",
+              "Music, dance and drama"
+            ],
+            [
+              "Sahitya Akademi (1954)",
+              "Literature"
+            ],
+            [
+              "Lalit Kala Akademi (1954)",
+              "Painting and sculpture"
+            ],
+            [
+              "National School of Drama",
+              "Theatre training"
+            ],
+            [
+              "IGNCA",
+              "Arts research"
+            ],
+            [
+              "National Gallery of Modern Art",
+              "Modern paintings"
+            ],
+            [
+              "National Museum; National Archives of India",
+              "Antiquities; government records"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Institutes and research",
+          "headers": [
+            "Group",
+            "Institutions"
+          ],
+          "rows": [
+            [
+              "Education",
+              "University of Delhi, JNU, Jamia Millia Islamia, IGNOU, IIT Delhi, AIIMS"
+            ],
+            [
+              "Farm research",
+              "ICAR headquarters; Indian Agricultural Research Institute (Pusa)"
+            ],
+            [
+              "CSIR",
+              "CSIR headquarters; National Physical Laboratory, keeper of Indian Standard Time"
+            ],
+            [
+              "DRDO",
+              "DRDO headquarters, INMAS, DIPAS, DESIDOC, SAG"
+            ],
+            [
+              "Health",
+              "National Institute of Immunology; National Institute of Malaria Research"
+            ],
+            [
+              "Stadiums",
+              "Arun Jaitley Stadium (Feroz Shah Kotla), Jawaharlal Nehru Stadium, Major Dhyan Chand National Stadium"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Pusa came from Bihar",
+          "text": "The **Indian Agricultural Research Institute** began at **Pusa in Bihar (1905)**. It moved to Delhi after the **1934 Bihar earthquake**, and the Delhi campus kept the name Pusa."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "UT since 1 November 1956; National Capital Territory since 1 February 1992.",
+    "69th Amendment (1991) added Article 239AA: Assembly and Council of Ministers.",
+    "Assembly cannot make laws on public order, police and land.",
+    "Seats: Assembly 70, Lok Sabha 7, Rajya Sabha 3.",
+    "13 districts since 1 January 2026: Old Delhi, Central North and Outer North are new; Shahdara was dissolved.",
+    "Capital shift was announced on 12 December 1911; New Delhi was inaugurated on 13 February 1931.",
+    "New Delhi was designed by Edwin Lutyens and Herbert Baker.",
+    "NCR covers Delhi and parts of Haryana, Uttar Pradesh and Rajasthan.",
+    "Highest population density in India (Census 2011): 11,320 per sq km.",
+    "UNESCO sites: Humayun's Tomb (1993), Qutub Minar (1993), Red Fort (2007).",
+    "Delhi Metro opened on 24 December 2002; E. Sreedharan was the first head of DMRC.",
+    "Raj Ghat: Gandhi; Shanti Van: Nehru; Vijay Ghat: Shastri; Shakti Sthal: Indira Gandhi.",
+    "Only wildlife sanctuary to remember: Asola Bhatti; the Ridge is part of the Aravallis.",
+    "National Physical Laboratory maintains Indian Standard Time."
+  ],
+  "mindmap": {
+    "center": "Delhi",
+    "branches": [
+      {
+        "label": "Status",
+        "children": [
+          "UT since 1956",
+          "NCT since 1 Feb 1992",
+          "Article 239AA",
+          "70 / 7 / 3 seats",
+          "13 districts (2026)"
+        ]
+      },
+      {
+        "label": "History",
+        "children": [
+          "Durbar of 1911",
+          "Inaugurated 1931",
+          "Lutyens and Baker",
+          "Shahjahanabad: Shah Jahan"
+        ]
+      },
+      {
+        "label": "NCR and metro",
+        "children": [
+          "NCR Board Act 1985",
+          "Haryana, UP, Rajasthan",
+          "Metro opened 2002",
+          "E. Sreedharan"
+        ]
+      },
+      {
+        "label": "Geography",
+        "children": [
+          "River Yamuna",
+          "Aravalli Ridge",
+          "Asola Bhatti sanctuary"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Humayun's Tomb (1993)",
+          "Qutub Minar (1993)",
+          "Red Fort (2007)",
+          "Lotus Temple"
+        ]
+      },
+      {
+        "label": "Memorials",
+        "children": [
+          "Raj Ghat: Gandhi",
+          "Shanti Van: Nehru",
+          "Vijay Ghat: Shastri",
+          "Kisan Ghat: Charan Singh"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "Three national akademis",
+          "NPL: keeper of IST",
+          "IARI Pusa",
+          "DRDO and CSIR HQ"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Its nature reserve, Asola Bhatti, lies on the northern end of the Aravalli Range.",
+    "Its number of districts rose from 11 to 13 on 1 January 2026.",
+    "It had the highest population density in Census 2011.",
+    "A flower festival here, Phool Walon ki Sair, joins a temple and a dargah.",
+    "A special Article, 239AA, gives it an Assembly without power over police and land.",
+    "A Gupta-age iron pillar that does not rust stands here.",
+    "Humayun's Tomb, the Qutub Minar and the Red Fort are its UNESCO sites.",
+    "The Parliament House and Rashtrapati Bhavan stand here."
+  ]
+}

@@ -1,0 +1,1165 @@
+{
+  "id": "punjab",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Punjab at a Glance",
+      "icon": "🌾",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Formation",
+              "1 November 1966, under the Punjab Reorganisation Act, when Haryana was separated"
+            ],
+            [
+              "Capital",
+              "Chandigarh (a Union Territory, shared with Haryana)"
+            ],
+            [
+              "Area",
+              "50,362 sq km"
+            ],
+            [
+              "Districts",
+              "23 (2026); Malerkotla was added in 2021"
+            ],
+            [
+              "High Court",
+              "Punjab and Haryana High Court at Chandigarh; serves Punjab, Haryana and the UT of Chandigarh (sanctioned strength 85 judges)"
+            ],
+            [
+              "Legislature",
+              "Unicameral: Legislative Assembly 117"
+            ],
+            [
+              "Parliament seats",
+              "Lok Sabha 13, Rajya Sabha 7"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Gulab Chand Kataria"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Bhagwant Mann"
+            ],
+            [
+              "Neighbours",
+              "Jammu and Kashmir (north), Himachal Pradesh (north-east), Haryana (south and south-east), Rajasthan (south-west), UT of Chandigarh; Pakistan (west)"
+            ],
+            [
+              "Official language",
+              "Punjabi, written in the Gurmukhi script"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Blackbuck"
+            ],
+            [
+              "Bird",
+              "Baaz (northern goshawk)"
+            ],
+            [
+              "Tree",
+              "Shisham"
+            ],
+            [
+              "Aquatic animal",
+              "Indus river dolphin, found in the Beas"
+            ],
+            [
+              "Dance",
+              "Bhangra"
+            ],
+            [
+              "Best-known fruit",
+              "Kinnow"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Census 2011 figures",
+          "rows": [
+            [
+              "Population",
+              "2.77 crore"
+            ],
+            [
+              "Literacy",
+              "75.84%"
+            ],
+            [
+              "Sex ratio",
+              "895 females per 1,000 males"
+            ],
+            [
+              "Most populous district",
+              "Ludhiana"
+            ],
+            [
+              "Least populous district",
+              "Barnala"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Nicknames",
+          "rows": [
+            [
+              "Punjab",
+              "Land of Five Rivers (panj = five, aab = water); Granary of India"
+            ],
+            [
+              "Ludhiana",
+              "Manchester of India; hosiery and bicycles"
+            ],
+            [
+              "Jalandhar",
+              "Sports goods"
+            ],
+            [
+              "Mandi Gobindgarh",
+              "Steel town"
+            ],
+            [
+              "Talwandi Sabo",
+              "Guru ki Kashi"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Capital shared, but not a joint state",
+          "text": "**Chandigarh** is the capital of two states (Punjab and Haryana) and is itself a **Union Territory**. Its Administrator is the Governor of **Punjab**, not of Haryana."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History and Indus Valley Sites",
+      "icon": "🏺",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Milestones",
+          "items": [
+            [
+              "1469",
+              "Birth of Guru Nanak, founder of Sikhism"
+            ],
+            [
+              "1699",
+              "Guru Gobind Singh founds the Khalsa at Anandpur Sahib on Baisakhi"
+            ],
+            [
+              "1801",
+              "Ranjit Singh is proclaimed Maharaja of Punjab"
+            ],
+            [
+              "1849",
+              "The British annex Punjab after the Second Anglo-Sikh War"
+            ],
+            [
+              "1919",
+              "Jallianwala Bagh massacre at Amritsar (13 April)"
+            ],
+            [
+              "1947",
+              "Partition divides Punjab between India and Pakistan"
+            ],
+            [
+              "1966",
+              "Present-day Punjab is formed on 1 November"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "On **13 April 1919** (Baisakhi), troops under **General Reginald Dyer** fired on an unarmed crowd at **Jallianwala Bagh**, Amritsar. People had gathered to protest against the **Rowlatt Act** and the arrest of Dr **Satyapal** and Dr **Saifuddin Kitchlew**. Rabindranath Tagore gave up his knighthood in protest, and the government set up the **Hunter Committee**."
+        },
+        {
+          "type": "table",
+          "title": "Harappan and related sites",
+          "headers": [
+            "Site",
+            "District",
+            "Why known"
+          ],
+          "rows": [
+            [
+              "Ropar (Rupnagar)",
+              "Rupnagar",
+              "First Harappan site excavated in India after Independence (Y. D. Sharma); on the Sutlej"
+            ],
+            [
+              "Kotla Nihang Khan",
+              "Rupnagar",
+              "Near Ropar; excavated by M. S. Vats in 1929"
+            ],
+            [
+              "Bara",
+              "Rupnagar",
+              "Gives its name to the Bara culture (late Harappan pottery)"
+            ],
+            [
+              "Dher Majra",
+              "Rupnagar",
+              "Bara culture site"
+            ],
+            [
+              "Rohira",
+              "Sangrur-Malerkotla area",
+              "Fortification wall, terracotta figures"
+            ],
+            [
+              "Sanghol (Ucha Pind)",
+              "Fatehgarh Sahib",
+              "Late Harappan layers; later a Buddhist stupa and monastery"
+            ],
+            [
+              "Sunet",
+              "Ludhiana",
+              "Coins, coin moulds and seals"
+            ],
+            [
+              "Dholbaha",
+              "Hoshiarpur",
+              "Stone Age tools and old temples"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Ropar in one line",
+          "text": "Ropar is on the **Sutlej**. It is famous for a burial where a **dog** was placed with its master."
+        }
+      ]
+    },
+    {
+      "id": "rivers",
+      "title": "The Five Rivers",
+      "icon": "🌊",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The five rivers of old Punjab are the **Jhelum, Chenab, Ravi, Beas and Sutlej**, all part of the **Indus system**. After Partition only three of them, the **Sutlej, Beas and Ravi**, flow in Indian Punjab. These are the **eastern rivers**, whose waters were given to India by the **Indus Waters Treaty, 1960**."
+        },
+        {
+          "type": "table",
+          "title": "Rivers of old Punjab",
+          "headers": [
+            "River",
+            "Source",
+            "Key fact"
+          ],
+          "rows": [
+            [
+              "Jhelum",
+              "Verinag spring, Kashmir",
+              "Passes through Wular Lake; joins the Chenab at Trimmu in Pakistan"
+            ],
+            [
+              "Chenab",
+              "Chandra and Bhaga streams near Bara Lacha, Himachal Pradesh",
+              "Also called Chandrabhaga"
+            ],
+            [
+              "Ravi",
+              "Himachal Pradesh, near Bara Bhangal",
+              "Enters the Punjab plains near Madhopur"
+            ],
+            [
+              "Beas",
+              "Beas Kund near Rohtang Pass, Himachal Pradesh",
+              "Flows entirely within India; meets the Sutlej at Harike"
+            ],
+            [
+              "Sutlej",
+              "Near Rakas Lake, Tibet",
+              "Enters India at Shipki La; enters the Punjab plains at Ropar"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Five rivers from north to south",
+          "phrase": "Just Chill, Rest Between Sets",
+          "letters": [
+            [
+              "J",
+              "Jhelum"
+            ],
+            [
+              "C",
+              "Chenab"
+            ],
+            [
+              "R",
+              "Ravi"
+            ],
+            [
+              "B",
+              "Beas"
+            ],
+            [
+              "S",
+              "Sutlej"
+            ]
+          ],
+          "note": "R, B and S are the three that flow in Indian Punjab."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Doabs (land between two rivers)",
+          "rows": [
+            [
+              "Bist Doab",
+              "Between the Beas and the Sutlej (Jalandhar region)"
+            ],
+            [
+              "Bari Doab",
+              "Between the Beas and the Ravi (Amritsar region)"
+            ],
+            [
+              "Rachna Doab",
+              "Between the Ravi and the Chenab"
+            ],
+            [
+              "Chaj Doab",
+              "Between the Chenab and the Jhelum"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Regions of Indian Punjab",
+          "rows": [
+            [
+              "Majha",
+              "North of the Beas and Sutlej: Amritsar, Gurdaspur, Tarn Taran, Pathankot"
+            ],
+            [
+              "Doaba",
+              "Between the Beas and the Sutlej: Jalandhar, Hoshiarpur, Kapurthala"
+            ],
+            [
+              "Malwa",
+              "South of the Sutlej: Ludhiana, Patiala, Bathinda"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Beas is the Indian one",
+          "text": "Four of the five rivers cross into Pakistan. The **Beas** is the only one that stays **wholly in India**, and it joins the Sutlej at **Harike**."
+        }
+      ]
+    },
+    {
+      "id": "dams-power",
+      "title": "Dams and Power Plants",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Dams and barrages",
+          "headers": [
+            "Dam",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Ranjit Sagar (Thein) Dam",
+              "Ravi",
+              "Near Pathankot, on the Jammu and Kashmir border"
+            ],
+            [
+              "Shahpur Kandi Dam",
+              "Ravi",
+              "Downstream of Ranjit Sagar"
+            ],
+            [
+              "Nangal Dam",
+              "Sutlej",
+              "Rupnagar district, just below Bhakra"
+            ],
+            [
+              "Harike Barrage",
+              "Sutlej",
+              "At the Beas-Sutlej meeting point; feeds the Indira Gandhi Canal"
+            ],
+            [
+              "Siswan and Jainti dams",
+              "Local streams of the Shivaliks",
+              "Small irrigation dams near Mohali"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Thermal power plants",
+          "headers": [
+            "Plant",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Guru Gobind Singh Super Thermal",
+              "Ropar (Rupnagar)",
+              "State-owned"
+            ],
+            [
+              "Guru Hargobind",
+              "Lehra Mohabbat, Bathinda",
+              "State-owned"
+            ],
+            [
+              "Guru Amar Das",
+              "Goindwal Sahib, Tarn Taran",
+              "Bought by the state in 2024"
+            ],
+            [
+              "Rajpura and Talwandi Sabo",
+              "Patiala and Mansa districts",
+              "Private plants"
+            ],
+            [
+              "Guru Nanak Dev",
+              "Bathinda",
+              "Closed"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Bhakra Dam is not in Punjab",
+          "text": "**Bhakra Dam** is on the Sutlej in **Bilaspur, Himachal Pradesh**. Its lake is **Gobind Sagar**. **Nangal Dam**, about 10 km downstream, is in **Punjab**."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two similar names",
+          "text": "**Ranjit Sagar Dam** is on the **Ravi** in Punjab. **Govind Ballabh Pant Sagar** is on the **Rihand** in Uttar Pradesh."
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Wetlands and Wildlife",
+      "icon": "🦌",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Punjab has **no national park** and **no tiger reserve** (2026). Its natural wealth lies in wetlands. The largest, **Harike**, formed when a barrage was built where the **Beas meets the Sutlej**."
+        },
+        {
+          "type": "table",
+          "title": "Ramsar sites: 6 (2026)",
+          "headers": [
+            "Site",
+            "District or river",
+            "Listed"
+          ],
+          "rows": [
+            [
+              "Harike Wetland",
+              "Beas-Sutlej meeting point (Tarn Taran, Ferozepur, Kapurthala)",
+              "1990"
+            ],
+            [
+              "Kanjli Wetland",
+              "Kali Bein stream, Kapurthala",
+              "2002"
+            ],
+            [
+              "Ropar Wetland",
+              "Sutlej, Rupnagar",
+              "2002"
+            ],
+            [
+              "Beas Conservation Reserve",
+              "River Beas",
+              "2019"
+            ],
+            [
+              "Keshopur-Miani Community Reserve",
+              "Gurdaspur",
+              "2019"
+            ],
+            [
+              "Nangal Wildlife Sanctuary",
+              "Sutlej, Rupnagar",
+              "2019"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Six Ramsar sites of Punjab",
+          "phrase": "Happy Kids Ride Big Kites Nicely",
+          "letters": [
+            [
+              "H",
+              "Harike"
+            ],
+            [
+              "K",
+              "Kanjli"
+            ],
+            [
+              "R",
+              "Ropar"
+            ],
+            [
+              "B",
+              "Beas Conservation Reserve"
+            ],
+            [
+              "K",
+              "Keshopur-Miani"
+            ],
+            [
+              "N",
+              "Nangal"
+            ]
+          ],
+          "note": "The first three came by 2002 and the last three in 2019."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Wildlife sanctuaries",
+          "rows": [
+            [
+              "Abohar, Fazilka",
+              "Blackbucks, protected by Bishnoi villages"
+            ],
+            [
+              "Harike",
+              "Water birds"
+            ],
+            [
+              "Takhni-Rehmapur, Hoshiarpur",
+              "Shivalik foothills"
+            ],
+            [
+              "Kathlaur-Kaushlian, Pathankot",
+              "Near the Ravi"
+            ],
+            [
+              "Jhajjar-Bachauli, Rupnagar",
+              "Near Anandpur Sahib"
+            ],
+            [
+              "Bir sanctuaries of the Patiala, Sangrur and Nabha area",
+              "Bir Motibagh, Bir Gurdialpura, Bir Bhunerheri, Bir Mehas, Bir Dosanjh, Bir Bhadson, Bir Aishwan"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "State aquatic animal",
+          "text": "The **Indus river dolphin** survives in India only in the **Beas**, in very small numbers. Punjab made it the state aquatic animal in **2019**."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Dances, Festivals and Crafts",
+      "icon": "💃",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Folk dances",
+          "rows": [
+            [
+              "Bhangra",
+              "Men; harvest and Baisakhi; with the dhol"
+            ],
+            [
+              "Giddha",
+              "Women; with clapping and boliyan (couplets)"
+            ],
+            [
+              "Malwai Giddha",
+              "Performed by men of the Malwa region"
+            ],
+            [
+              "Kikli",
+              "Girls spin in pairs holding hands"
+            ],
+            [
+              "Sammi",
+              "Women"
+            ],
+            [
+              "Jhumar",
+              "Slow, graceful dance of men"
+            ],
+            [
+              "Luddi",
+              "Danced to celebrate a victory"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Festivals and fairs",
+          "rows": [
+            [
+              "Lohri",
+              "13 January; bonfire; story of Dulla Bhatti"
+            ],
+            [
+              "Baisakhi",
+              "13 or 14 April; harvest and birth of the Khalsa"
+            ],
+            [
+              "Hola Mohalla",
+              "Day after Holi, at Anandpur Sahib; martial arts of the Nihangs"
+            ],
+            [
+              "Gurpurab",
+              "Birth anniversaries of the Sikh Gurus"
+            ],
+            [
+              "Shaheedi Jor Mela",
+              "Fatehgarh Sahib, December; martyrdom of the younger sons of Guru Gobind Singh"
+            ],
+            [
+              "Kila Raipur Games",
+              "Ludhiana district; the Rural Olympics"
+            ],
+            [
+              "Harballabh Sangeet Sammelan",
+              "Jalandhar; classical music"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Types of Phulkari",
+          "rows": [
+            [
+              "Bagh",
+              "Cloth fully covered with embroidery"
+            ],
+            [
+              "Chope",
+              "Wedding gift from the maternal grandmother"
+            ],
+            [
+              "Subhar",
+              "Worn by the bride"
+            ],
+            [
+              "Til Patra",
+              "Light work, given as a gift"
+            ],
+            [
+              "Chhamas",
+              "Decorated with small mirrors"
+            ],
+            [
+              "Ghunghat Bagh",
+              "Worn over the head at weddings"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other crafts and attire",
+          "rows": [
+            [
+              "Brass and copper utensils",
+              "Made by the Thatheras of Jandiala Guru"
+            ],
+            [
+              "Punjabi jutti",
+              "Leather footwear; Patiala is a centre"
+            ],
+            [
+              "Paranda",
+              "Coloured hair tassel"
+            ],
+            [
+              "Chowk-poorana",
+              "Mud wall and floor art"
+            ],
+            [
+              "Men's dress",
+              "Kurta, tehmat and pagri"
+            ],
+            [
+              "Women's dress",
+              "Patiala salwar, ghagra, phulkari dupatta"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "GI tags",
+          "items": [
+            "**Phulkari**: shared by Punjab, Haryana and Rajasthan",
+            "**Basmati rice**: shared by Punjab, Haryana, Himachal Pradesh, Delhi, Uttarakhand, and parts of Uttar Pradesh and Jammu and Kashmir"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "UNESCO living heritage",
+          "text": "The **Thatheras of Jandiala Guru** (Amritsar) entered UNESCO's **Intangible Cultural Heritage** list in **2014**. It is a craft, not a World Heritage Site."
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "title": "Sikh Heritage and Monuments",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Landmarks",
+          "rows": [
+            [
+              "Golden Temple (Sri Harmandir Sahib), Amritsar",
+              "Holiest Sikh shrine; built under Guru Arjan Dev; by tradition Mian Mir laid the foundation in 1588; gilded by Maharaja Ranjit Singh"
+            ],
+            [
+              "Akal Takht, Amritsar",
+              "Founded by Guru Hargobind in 1606; highest temporal seat of the Sikhs"
+            ],
+            [
+              "Anandpur Sahib",
+              "Birthplace of the Khalsa (1699)"
+            ],
+            [
+              "Jallianwala Bagh, Amritsar",
+              "Memorial of the 1919 massacre"
+            ],
+            [
+              "Fatehgarh Sahib",
+              "Martyrdom of the younger Sahibzadas"
+            ],
+            [
+              "Qila Mubarak and Sheesh Mahal",
+              "Patiala"
+            ],
+            [
+              "Attari-Wagah",
+              "Border ceremony, near Amritsar"
+            ],
+            [
+              "Durgiana Temple",
+              "Amritsar"
+            ],
+            [
+              "Khatkar Kalan",
+              "Ancestral village and museum of Bhagat Singh"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "The five Takhts of Sikhism",
+          "headers": [
+            "Takht",
+            "Place",
+            "State"
+          ],
+          "rows": [
+            [
+              "Akal Takht Sahib",
+              "Amritsar",
+              "Punjab"
+            ],
+            [
+              "Takht Sri Kesgarh Sahib",
+              "Anandpur Sahib",
+              "Punjab"
+            ],
+            [
+              "Takht Sri Damdama Sahib",
+              "Talwandi Sabo, Bathinda",
+              "Punjab"
+            ],
+            [
+              "Takht Sri Patna Sahib",
+              "Patna",
+              "Bihar"
+            ],
+            [
+              "Takht Sri Hazur Sahib",
+              "Nanded",
+              "Maharashtra"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Five Takhts",
+          "phrase": "A Kind Doctor Pays Home-visits",
+          "letters": [
+            [
+              "A",
+              "Akal Takht, Amritsar"
+            ],
+            [
+              "K",
+              "Kesgarh Sahib, Anandpur"
+            ],
+            [
+              "D",
+              "Damdama Sahib, Talwandi Sabo"
+            ],
+            [
+              "P",
+              "Patna Sahib, Bihar"
+            ],
+            [
+              "H",
+              "Hazur Sahib, Nanded"
+            ]
+          ],
+          "note": "The first three are in Punjab; the last two are outside."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "No UNESCO World Heritage Site",
+          "text": "Punjab has **no World Heritage Site** (2026). Le Corbusier's **Capitol Complex** (listed 2016) is in the **Union Territory of Chandigarh**, not in Punjab."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "title": "Soil, Crops and Minerals",
+      "icon": "🚜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Punjab is mostly a flat alluvial plain with the low **Shivalik hills** along the north-east. Canals, tube wells and high-yield seeds made it the heart of the **Green Revolution**. It is one of the biggest contributors of **wheat and rice** to the central pool. The heavy use of tube wells for paddy has lowered the water table."
+        },
+        {
+          "type": "table",
+          "title": "Soils and crops",
+          "headers": [
+            "Soil",
+            "Crops"
+          ],
+          "rows": [
+            [
+              "Loamy",
+              "Wheat, paddy"
+            ],
+            [
+              "Bet (flood plain)",
+              "Wheat, paddy, sugarcane, vegetables"
+            ],
+            [
+              "Sandy",
+              "Cotton, citrus, oilseeds"
+            ],
+            [
+              "Kandi (foothills)",
+              "Dryland crops, pulses, oilseeds"
+            ],
+            [
+              "Desert",
+              "Cotton, moth bean, bajra, citrus"
+            ],
+            [
+              "Sierozem",
+              "Wheat, paddy, oilseeds, sugarcane"
+            ],
+            [
+              "Grey-brown podzolic and forest",
+              "Forestry"
+            ],
+            [
+              "Sodic",
+              "Wheat and rice after treatment"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Climate zones",
+          "rows": [
+            [
+              "Shivalik foothills",
+              "Cooler, moderate rain"
+            ],
+            [
+              "Central plains",
+              "Hot summers and cold winters"
+            ],
+            [
+              "South-west Malwa",
+              "Dry, low rainfall"
+            ],
+            [
+              "Fazilka and Ferozepur",
+              "Semi-arid"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Minerals and industry",
+          "rows": [
+            [
+              "Minerals",
+              "Poor in minerals; sand, gravel, clay, gypsum, silica sand and some limestone"
+            ],
+            [
+              "Ludhiana",
+              "Bicycles, hosiery, woollens"
+            ],
+            [
+              "Jalandhar",
+              "Sports goods"
+            ],
+            [
+              "Kapurthala",
+              "Rail Coach Factory"
+            ],
+            [
+              "Patiala",
+              "Patiala Locomotive Works"
+            ],
+            [
+              "Bathinda",
+              "Guru Gobind Singh oil refinery"
+            ],
+            [
+              "Nangal",
+              "Fertiliser plant"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Exam link",
+          "text": "Wheat is the **rabi** crop and rice the **kharif** crop of Punjab. Rice replaced maize and cotton mainly because of assured purchase at **MSP**."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutions, Airports and Stadiums",
+      "icon": "🎓",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Institutions",
+          "rows": [
+            [
+              "IIT",
+              "Ropar (Rupnagar)"
+            ],
+            [
+              "IIM",
+              "Amritsar"
+            ],
+            [
+              "IISER",
+              "Mohali"
+            ],
+            [
+              "NIPER",
+              "Mohali; the first NIPER"
+            ],
+            [
+              "NIT (Dr B. R. Ambedkar)",
+              "Jalandhar"
+            ],
+            [
+              "AIIMS",
+              "Bathinda"
+            ],
+            [
+              "Central University of Punjab",
+              "Bathinda"
+            ],
+            [
+              "Netaji Subhas National Institute of Sports",
+              "Patiala"
+            ],
+            [
+              "Punjab Agricultural University",
+              "Ludhiana"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Airports (2026)",
+          "rows": [
+            [
+              "Sri Guru Ram Dass Jee International",
+              "Amritsar"
+            ],
+            [
+              "Adampur",
+              "Jalandhar"
+            ],
+            [
+              "Halwara",
+              "Ludhiana; commercial flights began in May 2026"
+            ],
+            [
+              "Bathinda and Pathankot",
+              "Domestic"
+            ],
+            [
+              "Chandigarh (Shaheed Bhagat Singh International)",
+              "Terminal lies on the Mohali side"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Stadiums",
+          "rows": [
+            [
+              "IS Bindra PCA Stadium",
+              "Mohali; cricket"
+            ],
+            [
+              "Maharaja Yadavindra Singh Stadium",
+              "Mullanpur, New Chandigarh; cricket"
+            ],
+            [
+              "International Hockey Stadium (Balbir Singh Senior)",
+              "Mohali"
+            ],
+            [
+              "Guru Gobind Singh Stadium",
+              "Jalandhar; multi-purpose"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Lakes near Chandigarh",
+          "text": "**Sukhna Lake** belongs to the **UT of Chandigarh**, not to Punjab. Punjab's main wetlands are **Harike, Kanjli and Ropar**."
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Present Punjab was formed on 1 November 1966; its capital Chandigarh is a Union Territory.",
+    "Assembly 117 (unicameral), Lok Sabha 13, Rajya Sabha 7.",
+    "State animal: blackbuck; bird: baaz; aquatic animal: Indus river dolphin.",
+    "Sutlej, Beas and Ravi flow in Indian Punjab; the Beas never leaves India.",
+    "Beas meets the Sutlej at Harike, the largest wetland of Punjab.",
+    "Ranjit Sagar (Thein) Dam is on the Ravi; Bhakra Dam is in Himachal Pradesh.",
+    "Six Ramsar sites (2026), no national park and no tiger reserve.",
+    "Khalsa was founded by Guru Gobind Singh at Anandpur Sahib in 1699.",
+    "Three Takhts are in Punjab: Akal Takht, Kesgarh Sahib and Damdama Sahib.",
+    "Jallianwala Bagh massacre: 13 April 1919, General Dyer, Amritsar.",
+    "Ropar was the first Harappan site excavated in India after Independence.",
+    "Thatheras of Jandiala Guru: UNESCO Intangible Heritage list, 2014.",
+    "Giddha is a women's dance, Bhangra a men's dance.",
+    "Hola Mohalla is held at Anandpur Sahib; Kila Raipur hosts the Rural Olympics."
+  ],
+  "mindmap": {
+    "center": "Punjab",
+    "branches": [
+      {
+        "label": "At a glance",
+        "children": [
+          "Formed 1 November 1966",
+          "Capital: Chandigarh (UT)",
+          "Assembly 117 seats",
+          "Lok Sabha 13, Rajya Sabha 7",
+          "23 districts (2026)"
+        ]
+      },
+      {
+        "label": "Rivers",
+        "children": [
+          "Sutlej, Beas, Ravi",
+          "Beas stays within India",
+          "Beas meets Sutlej: Harike",
+          "Majha, Doaba, Malwa"
+        ]
+      },
+      {
+        "label": "Dams and power",
+        "children": [
+          "Ranjit Sagar Dam: Ravi",
+          "Nangal Dam: Sutlej",
+          "Ropar thermal plant",
+          "Bhakra is in Himachal"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "No national park",
+          "6 Ramsar sites (2026)",
+          "Abohar: blackbuck",
+          "Indus river dolphin: Beas"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Bhangra and Giddha",
+          "Lohri and Baisakhi",
+          "Hola Mohalla",
+          "Phulkari (GI)"
+        ]
+      },
+      {
+        "label": "Heritage",
+        "children": [
+          "Golden Temple, Amritsar",
+          "Three of the five Takhts",
+          "Jallianwala Bagh (1919)",
+          "Ropar: Harappan site"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Green Revolution heartland",
+          "Ludhiana: hosiery, bicycles",
+          "Jalandhar: sports goods",
+          "Kapurthala: rail coaches"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Coin moulds were found at Sunet and a Buddhist stupa at Sanghol in this state.",
+    "Its regions are called Majha, Doaba and Malwa.",
+    "The utensil makers of Jandiala Guru here are on a UNESCO living heritage list.",
+    "It has six Ramsar sites but not a single national park (2026).",
+    "The Beas meets the Sutlej at Harike in this state.",
+    "Hola Mohalla is celebrated here at Anandpur Sahib, where the Khalsa was founded.",
+    "Giddha and Bhangra are its best-known folk dances.",
+    "It shares its capital Chandigarh with Haryana and is home to the Golden Temple."
+  ]
+}

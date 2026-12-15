@@ -1,0 +1,882 @@
+{
+  "id": "nagaland",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Nagaland at a Glance",
+      "icon": "🪶",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Formation",
+              "16th state of India on 1 December 1963, carved out of Assam"
+            ],
+            [
+              "Capital",
+              "Kohima"
+            ],
+            [
+              "Largest city",
+              "Dimapur"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "Nand Kishore Yadav"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Neiphiu Rio"
+            ],
+            [
+              "Area",
+              "16,579 sq km"
+            ],
+            [
+              "Districts (2026)",
+              "17; Meluri is the newest (2024)"
+            ],
+            [
+              "Legislature",
+              "Unicameral, 60 seats"
+            ],
+            [
+              "Parliament",
+              "Lok Sabha 1, Rajya Sabha 1"
+            ],
+            [
+              "High Court",
+              "Gauhati High Court, with a permanent bench at Kohima"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 19.8 lakh"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "79.55%"
+            ],
+            [
+              "Language",
+              "English (official); Nagamese, a creole based on Assamese, is the common spoken language"
+            ],
+            [
+              "Neighbouring states",
+              "Assam (west), Arunachal Pradesh (north), Manipur (south)"
+            ],
+            [
+              "Neighbouring country",
+              "Myanmar (east)"
+            ],
+            [
+              "Nicknames",
+              "Land of Festivals; Falcon Capital of the World; Switzerland of the East"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Mithun (gayal)"
+            ],
+            [
+              "Bird",
+              "Blyth's tragopan"
+            ],
+            [
+              "Tree",
+              "Alder"
+            ],
+            [
+              "Flower",
+              "Rhododendron"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Whose mithun?",
+          "text": "The **mithun** is the state animal of both **Nagaland** and **Arunachal Pradesh**. The bird decides: **Blyth's tragopan** is Nagaland, **great hornbill** is Arunachal Pradesh. The **Hornbill Festival** is in Nagaland, but the hornbill is **not** its state bird."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "First of the hill states",
+          "text": "Nagaland was the first state carved out of Assam. Meghalaya, Mizoram and Arunachal Pradesh followed later."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "Battles, Accords and Statehood",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Key dates",
+          "items": [
+            [
+              "1879-80",
+              "Battle of Khonoma, the last big Angami resistance to the British; officer G. H. Damant is killed"
+            ],
+            [
+              "1929",
+              "Naga Club gives a memorandum to the Simon Commission"
+            ],
+            [
+              "1944",
+              "Battle of Kohima: Allied forces stop the Japanese advance into India"
+            ],
+            [
+              "1957",
+              "Naga Hills Tuensang Area is formed"
+            ],
+            [
+              "1960",
+              "16-Point Agreement with the Centre on a new state"
+            ],
+            [
+              "1962",
+              "13th Constitutional Amendment adds Article 371A"
+            ],
+            [
+              "1 December 1963",
+              "Nagaland becomes the 16th state"
+            ],
+            [
+              "1975",
+              "Shillong Accord with Naga groups"
+            ],
+            [
+              "2015",
+              "Framework Agreement with the NSCN (IM)"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**Article 371A** is the most asked point. No Act of Parliament on **Naga religious or social practices, customary law and procedure, civil and criminal justice based on that law, or the ownership and transfer of land and its resources** applies to Nagaland unless the state assembly accepts it by a resolution."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Historic places",
+          "rows": [
+            [
+              "Kohima War Cemetery",
+              "Graves of Allied soldiers of 1944, on the old tennis court battlefield"
+            ],
+            [
+              "Kachari Rajbari ruins",
+              "Dimapur; mushroom-shaped stone pillars of the Dimasa Kachari kingdom"
+            ],
+            [
+              "Khonoma",
+              "Fort village of the Angamis; also called India's first green village"
+            ],
+            [
+              "Shangnyu village",
+              "Mon; old wooden monument of the Konyaks"
+            ],
+            [
+              "Longwa village",
+              "Mon; the chief's house stands on the India-Myanmar border"
+            ],
+            [
+              "Langpangkong Caves",
+              "Mokokchung"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Words on the Kohima memorial",
+          "text": "The epitaph asks visitors to tell people at home about those who gave their today for others' tomorrow. The battle is often called the **Stalingrad of the East**."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Hills, Rivers, Lakes and Valleys",
+      "icon": "⛰️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Physical zones",
+          "rows": [
+            [
+              "West",
+              "Dimapur plain and Jalukie valley; low and fertile"
+            ],
+            [
+              "Centre",
+              "Hills of Kohima, Wokha and Mokokchung"
+            ],
+            [
+              "East",
+              "High hills along the Myanmar border"
+            ],
+            [
+              "Ranges",
+              "Naga Hills, Patkai and the end of the Barail range"
+            ],
+            [
+              "Seismic zone",
+              "Very high earthquake risk (Zone V on the older map)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Peaks",
+          "headers": [
+            "Peak",
+            "Height",
+            "District"
+          ],
+          "rows": [
+            [
+              "Saramati",
+              "About 3,840 m; highest in the state",
+              "Kiphire, on the Myanmar border"
+            ],
+            [
+              "Japfü",
+              "3,048 m; second highest",
+              "Kohima"
+            ],
+            [
+              "Pauna",
+              "About 2,250 m",
+              "Peren"
+            ],
+            [
+              "Zanibu",
+              "About 2,240 m",
+              "Phek"
+            ],
+            [
+              "Tiyi",
+              "About 1,970 m",
+              "Wokha"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Rivers",
+          "headers": [
+            "River",
+            "Flow"
+          ],
+          "rows": [
+            [
+              "Doyang",
+              "Longest river of the state; joins the Dhansiri"
+            ],
+            [
+              "Dhansiri",
+              "Flows along the west to the Brahmaputra"
+            ],
+            [
+              "Dikhu",
+              "North to the Brahmaputra plain"
+            ],
+            [
+              "Milak",
+              "North-west to Assam"
+            ],
+            [
+              "Tizu and Zungki",
+              "East into Myanmar, to the Chindwin"
+            ],
+            [
+              "Chathe",
+              "Dimapur area"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes, valleys and falls",
+          "rows": [
+            [
+              "Shilloi Lake",
+              "Phek; largest natural lake of the state, shaped like a footprint"
+            ],
+            [
+              "Doyang Reservoir",
+              "Wokha; made by the Doyang Dam; roost of Amur falcons"
+            ],
+            [
+              "Dzükou Valley",
+              "Nagaland-Manipur border; famous for the Dzükou lily"
+            ],
+            [
+              "Triple Falls",
+              "Chümoukedima"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Saramati or Japfü?",
+          "text": "**Saramati** is the highest peak and is in **Kiphire** in the far east. **Japfü** is second and stands near **Kohima**. The slopes of Japfü are known for a record-tall **rhododendron tree**."
+        },
+        {
+          "type": "bullets",
+          "title": "Soils",
+          "items": [
+            "Soils are mostly **acidic**: forest loam, red and laterite soil on the hills.",
+            "**Inceptisols** are the most common soil order.",
+            "**Alluvial** soil in the western valleys suits paddy and sugarcane.",
+            "**Jhum** farming on steep slopes causes soil loss. Alder trees are grown in jhum fields at **Khonoma** to restore nitrogen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Ntangki, Amur Falcons and Community Reserves",
+      "icon": "🦅",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Protected areas",
+          "headers": [
+            "Area",
+            "District",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Ntangki (Intanki) National Park",
+              "Peren",
+              "Only national park; hoolock gibbon, elephant"
+            ],
+            [
+              "Fakim Sanctuary",
+              "Kiphire",
+              "Near Saramati and the Myanmar border"
+            ],
+            [
+              "Puliebadze Sanctuary",
+              "Kohima",
+              "Blyth's tragopan"
+            ],
+            [
+              "Rangapahar Sanctuary",
+              "Dimapur",
+              "Small lowland forest"
+            ],
+            [
+              "Khonoma Tragopan Sanctuary",
+              "Kohima",
+              "Run by the village itself since 1998"
+            ],
+            [
+              "Intanki and Singphan Elephant Reserves",
+              "Peren and Mon",
+              "Two elephant reserves"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Every October-November huge flocks of **Amur falcons** rest at the **Doyang Reservoir** and **Pangti** village in **Wokha**. They fly from Siberia and China to southern Africa. Villagers gave up hunting them around 2013, and so Nagaland came to be called the **Falcon Capital of the World**."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "What Nagaland does not have",
+          "text": "**No tiger reserve, no Ramsar site and no UNESCO World Heritage Site** (2026). Such 'which state has none' facts are used to build wrong options."
+        }
+      ]
+    },
+    {
+      "id": "festivals",
+      "title": "Tribes, Festivals and Dances",
+      "icon": "🎉",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Tribes and their festivals",
+          "headers": [
+            "Tribe",
+            "Main area",
+            "Festival",
+            "Month"
+          ],
+          "rows": [
+            [
+              "Angami",
+              "Kohima",
+              "Sekrenyi",
+              "February"
+            ],
+            [
+              "Konyak",
+              "Mon",
+              "Aoling",
+              "April"
+            ],
+            [
+              "Phom",
+              "Longleng",
+              "Monyu",
+              "April"
+            ],
+            [
+              "Ao",
+              "Mokokchung",
+              "Moatsü",
+              "May"
+            ],
+            [
+              "Sümi",
+              "Zunheboto",
+              "Tuluni",
+              "July"
+            ],
+            [
+              "Chang",
+              "Tuensang",
+              "Naknyulem",
+              "July"
+            ],
+            [
+              "Yimkhiung",
+              "Shamator",
+              "Metemneo",
+              "August"
+            ],
+            [
+              "Sangtam",
+              "Kiphire, Tuensang",
+              "Mongmong",
+              "September"
+            ],
+            [
+              "Lotha",
+              "Wokha",
+              "Tokhü Emong",
+              "November"
+            ],
+            [
+              "Rengma",
+              "Tseminyu",
+              "Ngada",
+              "November"
+            ],
+            [
+              "Dimasa Kachari",
+              "Dimapur",
+              "Bushu",
+              "January"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Five big festivals in calendar order",
+          "phrase": "Some Angels Move To Town",
+          "letters": [
+            [
+              "S",
+              "Sekrenyi, Angami (February)"
+            ],
+            [
+              "A",
+              "Aoling, Konyak (April)"
+            ],
+            [
+              "M",
+              "Moatsü, Ao (May)"
+            ],
+            [
+              "T",
+              "Tuluni, Sümi (July)"
+            ],
+            [
+              "T",
+              "Tokhü Emong, Lotha (November)"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Hornbill Festival",
+          "rows": [
+            [
+              "When",
+              "1 to 10 December every year, starting on Statehood Day"
+            ],
+            [
+              "Where",
+              "Naga Heritage Village, Kisama, near Kohima"
+            ],
+            [
+              "Since",
+              "2000"
+            ],
+            [
+              "Called",
+              "Festival of Festivals, because all Naga tribes take part"
+            ],
+            [
+              "Named after",
+              "The hornbill, a bird respected in Naga stories"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "More tribes",
+          "rows": [
+            [
+              "Chakhesang",
+              "Phek"
+            ],
+            [
+              "Zeliang",
+              "Peren"
+            ],
+            [
+              "Pochury",
+              "Meluri"
+            ],
+            [
+              "Khiamniungan",
+              "Noklak"
+            ],
+            [
+              "Tikhir",
+              "Shamator"
+            ],
+            [
+              "Kuki",
+              "Peren and Chümoukedima"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Dances",
+          "rows": [
+            [
+              "Chang Lo (Sua Lua)",
+              "Chang tribe; once danced after victory"
+            ],
+            [
+              "Monyo Asho",
+              "Phom tribe"
+            ],
+            [
+              "Melo Phita",
+              "Angami tribe"
+            ],
+            [
+              "Zeliang dance",
+              "Zeliang tribe; women dance too"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Angami, Ao and Aoling",
+          "text": "**Aoling** sounds like the Ao tribe but belongs to the **Konyak**. The **Ao** festival is **Moatsü**. The **Angami** festival is **Sekrenyi**."
+        }
+      ]
+    },
+    {
+      "id": "crafts-gi",
+      "title": "Shawls, Crafts and GI Tags",
+      "icon": "🧣",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "GI tags",
+          "headers": [
+            "Product",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "Naga Mircha (Raja Mircha)",
+              "King chilli, one of the hottest chillies in the world"
+            ],
+            [
+              "Naga Tree Tomato",
+              "Tamarillo"
+            ],
+            [
+              "Naga Cucumber",
+              "Sweet, juicy cucumber grown without irrigation"
+            ],
+            [
+              "Chakhesang Shawl",
+              "Handwoven shawl of the Chakhesang tribe"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Shawls and ornaments",
+          "rows": [
+            [
+              "Tsüngkotepsü",
+              "Shawl of Ao warriors, with painted animal figures on a white band"
+            ],
+            [
+              "Chakhesang shawl",
+              "Phek district; GI tagged"
+            ],
+            [
+              "Lotha shawl",
+              "Shows the social position of the wearer"
+            ],
+            [
+              "Ornaments",
+              "Carnelian beads, cowrie shells, brass pieces, warrior headgear with hornbill feathers"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Crafts and art",
+          "items": [
+            "**Wood carving**: village gates, log drums and morung (youth dormitory) posts, best known among the Konyaks.",
+            "**Cane and bamboo** baskets, hats and mats.",
+            "**Loin loom weaving** by women in almost every village.",
+            "**Cloth painting** on shawls such as the Tsüngkotepsü."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Head-hunters to artists",
+          "text": "The **Konyaks** of Mon are known for facial tattoos from their head-hunting past and for their skill in wood and metal work."
+        }
+      ]
+    },
+    {
+      "id": "economy-institutions",
+      "title": "Power, Minerals and Institutions",
+      "icon": "🏫",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Power",
+          "rows": [
+            [
+              "Doyang Hydroelectric Project",
+              "75 MW on the Doyang river, Wokha; NEEPCO"
+            ],
+            [
+              "Likimro",
+              "24 MW, Kiphire; owned by the state"
+            ],
+            [
+              "Thermal",
+              "No large thermal plant is working; power also comes from central stations"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Minerals",
+          "headers": [
+            "Mineral",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Oil and gas",
+              "Wokha (Changpang), Peren, Mokokchung, Mon"
+            ],
+            [
+              "Coal",
+              "Mon, Mokokchung, Longleng"
+            ],
+            [
+              "Limestone and marble",
+              "Kiphire and Phek"
+            ],
+            [
+              "Nickel, cobalt, chromium",
+              "Kiphire and Phek, in the ophiolite belt"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Naga Hill Ophiolite",
+          "text": "The **Naga Hill Ophiolite** in Kiphire is a piece of old ocean floor pushed up on land. It joined India's UNESCO **Tentative List** in **2025**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Institutes",
+          "rows": [
+            [
+              "Nagaland University",
+              "Central university, Lumami (Zunheboto)"
+            ],
+            [
+              "NIT Nagaland",
+              "Chümoukedima"
+            ],
+            [
+              "ICAR-National Research Centre on Mithun",
+              "Medziphema"
+            ],
+            [
+              "Nagaland Institute of Medical Sciences and Research",
+              "Kohima; first medical college of the state (2023)"
+            ],
+            [
+              "Patkai Christian College",
+              "Chümoukedima"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Transport, sport and faith",
+          "rows": [
+            [
+              "Dimapur Airport",
+              "Only working airport"
+            ],
+            [
+              "Kohima Chiethu Airport",
+              "Planned for the capital"
+            ],
+            [
+              "Dimapur railway station",
+              "Main station of the state"
+            ],
+            [
+              "Indira Gandhi Stadium",
+              "Kohima"
+            ],
+            [
+              "Nagaland Cricket Stadium",
+              "Sovima"
+            ],
+            [
+              "Mary Help of Christians Cathedral",
+              "Kohima"
+            ],
+            [
+              "Dimapur Kalibari and Jain Temple",
+              "Dimapur"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Nagaland became the 16th state on 1 December 1963; capital Kohima.",
+    "Assembly 60, Lok Sabha 1, Rajya Sabha 1; 17 districts (2026).",
+    "Article 371A (13th Amendment, 1962) protects Naga custom, law and land.",
+    "Official language is English; Nagamese is the common spoken language.",
+    "Symbols: mithun, Blyth's tragopan, alder, rhododendron.",
+    "Saramati (about 3,840 m) in Kiphire is the highest peak; Japfü is second.",
+    "Doyang is the longest river and has a 75 MW hydro project in Wokha.",
+    "Battle of Kohima was fought in 1944 against the Japanese.",
+    "Hornbill Festival: 1-10 December at Kisama, near Kohima.",
+    "Sekrenyi: Angami. Aoling: Konyak. Moatsü: Ao. Tuluni: Sümi. Tokhü Emong: Lotha.",
+    "Amur falcons rest at Doyang Reservoir and Pangti, Wokha.",
+    "Ntangki in Peren is the only national park; no tiger reserve and no Ramsar site.",
+    "GI: Naga Mircha, Naga Tree Tomato, Naga Cucumber, Chakhesang Shawl.",
+    "National Research Centre on Mithun is at Medziphema.",
+    "Naga Hill Ophiolite is on the UNESCO Tentative List (2025)."
+  ],
+  "mindmap": {
+    "center": "Nagaland",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Capital Kohima",
+          "16th state, 1 Dec 1963",
+          "Mithun, Blyth's tragopan",
+          "English is official"
+        ]
+      },
+      {
+        "label": "History",
+        "children": [
+          "Battle of Kohima 1944",
+          "Article 371A",
+          "Khonoma",
+          "Kachari ruins, Dimapur"
+        ]
+      },
+      {
+        "label": "Geography",
+        "children": [
+          "Saramati, about 3,840 m",
+          "Doyang: longest river",
+          "Dzükou Valley",
+          "Shilloi Lake"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Ntangki National Park",
+          "Amur falcons, Doyang",
+          "Khonoma tragopan reserve"
+        ]
+      },
+      {
+        "label": "Festivals",
+        "children": [
+          "Hornbill, Kisama",
+          "Sekrenyi: Angami",
+          "Aoling: Konyak",
+          "Moatsü: Ao",
+          "Tokhü Emong: Lotha"
+        ]
+      },
+      {
+        "label": "Crafts and GI",
+        "children": [
+          "Naga Mircha",
+          "Chakhesang Shawl",
+          "Tree tomato",
+          "Naga Cucumber"
+        ]
+      },
+      {
+        "label": "Institutions",
+        "children": [
+          "Mithun centre, Medziphema",
+          "NIT, Chümoukedima",
+          "Dimapur Airport"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "The national research centre on the mithun is at Medziphema in my hills.",
+    "An old piece of ocean floor, an ophiolite in Kiphire, put me on UNESCO's Tentative List.",
+    "Saramati is my highest peak and the Doyang is my longest river.",
+    "My state bird is Blyth's tragopan, though my best-known festival is named after another bird.",
+    "Article 371A protects my customary law and land.",
+    "Amur falcons stop every autumn at Pangti village in my Wokha district.",
+    "A 1944 battle here stopped the Japanese army on its way into India.",
+    "The Hornbill Festival at Kisama is mine, and my capital is Kohima."
+  ]
+}

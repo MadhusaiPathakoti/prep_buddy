@@ -1,0 +1,859 @@
+{
+  "id": "mizoram",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Mizoram at a Glance",
+      "icon": "🎋",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            [
+              "Formation",
+              "Union Territory on 21 January 1972; 23rd state of India on 20 February 1987"
+            ],
+            [
+              "Capital",
+              "Aizawl"
+            ],
+            [
+              "Governor (Dec 2026)",
+              "V. K. Singh"
+            ],
+            [
+              "Chief Minister (Dec 2026)",
+              "Lalduhoma"
+            ],
+            [
+              "Area",
+              "21,081 sq km"
+            ],
+            [
+              "Districts (2026)",
+              "11"
+            ],
+            [
+              "Legislature",
+              "Unicameral, 40 seats"
+            ],
+            [
+              "Parliament",
+              "Lok Sabha 1, Rajya Sabha 1"
+            ],
+            [
+              "High Court",
+              "Gauhati High Court, with a permanent bench at Aizawl"
+            ],
+            [
+              "Population (Census 2011)",
+              "About 10.97 lakh"
+            ],
+            [
+              "Literacy (Census 2011)",
+              "91.33%, the second highest among states then, after Keralam"
+            ],
+            [
+              "Official languages",
+              "Mizo and English"
+            ],
+            [
+              "Neighbouring states",
+              "Assam, Manipur, Tripura"
+            ],
+            [
+              "Neighbouring countries",
+              "Myanmar (east and south), Bangladesh (west)"
+            ],
+            [
+              "Nicknames",
+              "Land of the Hill People; Songbird of the East"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "State symbols",
+          "rows": [
+            [
+              "Animal",
+              "Saza (Himalayan serow)"
+            ],
+            [
+              "Bird",
+              "Mrs Hume's pheasant (Vavu)"
+            ],
+            [
+              "Tree",
+              "Herhse (Indian rose chestnut or nahar, Mesua ferrea)"
+            ],
+            [
+              "Flower",
+              "Red Vanda, locally Senhri (Renanthera imschootiana)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Firsts and records",
+          "items": [
+            "In **May 2025** Mizoram was declared India's **first fully literate state** under the ULLAS programme.",
+            "It has the **highest share of forest cover among states**, about 85% of its area (ISFR 2023).",
+            "The **Tropic of Cancer** passes through the state.",
+            "The name means land (**ram**) of the hill people (**Mizo**)."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two states, one birthday",
+          "text": "**Mizoram (23rd)** and **Arunachal Pradesh (24th)** both became states on **20 February 1987**. Mizoram comes first in the count. **Goa (25th)** followed on 30 May 1987."
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "From Lushai Hills to Statehood",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Key dates",
+          "items": [
+            [
+              "1890s",
+              "The British take over the Lushai Hills; the two hill districts are joined in 1898 under Assam"
+            ],
+            [
+              "1954",
+              "The Lushai Hills district is renamed the Mizo Hills"
+            ],
+            [
+              "1959",
+              "Mautam famine: bamboo flowers, rats multiply and crops fail"
+            ],
+            [
+              "1961",
+              "The famine relief front becomes the Mizo National Front (MNF), led by Laldenga"
+            ],
+            [
+              "1966",
+              "Armed MNF uprising"
+            ],
+            [
+              "21 January 1972",
+              "Mizoram becomes a Union Territory"
+            ],
+            [
+              "30 June 1986",
+              "Mizoram Peace Accord between the Centre and the MNF"
+            ],
+            [
+              "20 February 1987",
+              "Statehood; Article 371G protects Mizo customs and land"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Path to statehood",
+          "items": [
+            [
+              "Lushai Hills",
+              "District of Assam"
+            ],
+            [
+              "Mizo Hills",
+              "New name, 1954"
+            ],
+            [
+              "Union Territory",
+              "21 January 1972"
+            ],
+            [
+              "Peace Accord",
+              "30 June 1986"
+            ],
+            [
+              "State",
+              "20 February 1987"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "What is Mautam?",
+          "text": "**Mautam** is the flowering of the bamboo Melocanna baccifera about every **48 years**. The seeds feed rats, and the rats then destroy the crops. It happened in **1959** and again around **2007**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Old sites",
+          "rows": [
+            [
+              "Vangchhia (Kawtchhuah Ropui), Champhai",
+              "Carved standing stones; first centrally protected monument of the state (2012)"
+            ],
+            [
+              "Lianpui (Lungphun Ropui), Champhai",
+              "Carved menhirs; second Monument of National Importance (July 2025)"
+            ],
+            [
+              "Sibuta Lung",
+              "Memorial stone of a chief, near Aizawl"
+            ],
+            [
+              "Mangkhaia Lung, Champhai",
+              "Memorial stone of a Ralte chief"
+            ],
+            [
+              "Lungleng Lal In and Falkawn village",
+              "Traditional chief's house and model Mizo village"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "title": "Hills, Rivers and Lakes",
+      "icon": "⛰️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mizoram is a land of steep hill ranges that run **north to south**, with deep V-shaped valleys between them. The hills are the **Mizo (Lushai) Hills** and they rise towards the east. The rocks are soft sandstone and shale, so **landslides** are common. The main flat areas are the plains of **Champhai** and **Thenzawl**."
+        },
+        {
+          "type": "table",
+          "title": "Hills",
+          "headers": [
+            "Hill",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Phawngpui (Blue Mountain), 2,157 m",
+              "Lawngtlai, in the south; highest peak of the state"
+            ],
+            [
+              "Reiek Tlang",
+              "Mamit, west of Aizawl"
+            ],
+            [
+              "Hmuifang Tlang",
+              "South of Aizawl"
+            ],
+            [
+              "Tan Tlang",
+              "Champhai"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Rivers",
+          "headers": [
+            "River",
+            "Other name",
+            "Flow"
+          ],
+          "rows": [
+            [
+              "Tlawng",
+              "Dhaleswari",
+              "North, to the Barak; longest river of the state"
+            ],
+            [
+              "Tuirial",
+              "Sonai",
+              "North, to the Barak"
+            ],
+            [
+              "Tut and Tuivawl",
+              "None in common use",
+              "North, to the Barak"
+            ],
+            [
+              "Chhimtuipui",
+              "Kolodyne or Kaladan",
+              "South, to Myanmar; largest river of the state"
+            ],
+            [
+              "Khawthlangtuipui",
+              "Karnaphuli",
+              "West and south, to Bangladesh"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Longest or largest?",
+          "text": "The **Tlawng** is the **longest** river within Mizoram. The **Chhimtuipui (Kaladan)** is the **largest**. The Kaladan gives its name to the India-Myanmar **Kaladan Multi-Modal Transit Project** through Sittwe port."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Lakes and falls",
+          "rows": [
+            [
+              "Palak Dil (Pala)",
+              "Siaha; largest natural lake of the state and its only Ramsar site (2021)"
+            ],
+            [
+              "Tam Dil",
+              "Saitual; \"lake of mustard\""
+            ],
+            [
+              "Rih Dil",
+              "Sacred Mizo lake that lies just across the border, in Myanmar"
+            ],
+            [
+              "Vantawng Falls",
+              "Near Thenzawl; highest waterfall of the state"
+            ],
+            [
+              "Tuirihiau Falls",
+              "Near Thenzawl; you can walk behind the water"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Soils and farming",
+          "items": [
+            "Soils are **red, loamy and acidic**, with plenty of organic matter; alluvium is found only in narrow valleys.",
+            "**Jhum (shifting) cultivation** is the old way of farming; rice and maize are the main food crops.",
+            "Cash crops: ginger, bird's eye chilli, turmeric, oil palm, passion fruit and **anthurium** flowers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wildlife",
+      "title": "Parks, Tiger Reserve and Sanctuaries",
+      "icon": "🐅",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Protected areas",
+          "headers": [
+            "Area",
+            "District",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Phawngpui (Blue Mountain) National Park",
+              "Lawngtlai",
+              "Around the highest peak"
+            ],
+            [
+              "Murlen National Park",
+              "Champhai",
+              "Dense forest near the Myanmar border"
+            ],
+            [
+              "Dampa Tiger Reserve",
+              "Mamit",
+              "Only tiger reserve; largest protected area of the state"
+            ],
+            [
+              "Ngengpui Sanctuary",
+              "Lawngtlai",
+              "Low-lying rainforest in the south"
+            ],
+            [
+              "Thorangtlang Sanctuary",
+              "Lunglei",
+              "Near the Bangladesh border"
+            ],
+            [
+              "Tokalo Sanctuary",
+              "Siaha",
+              "Far south"
+            ],
+            [
+              "Pualreng Sanctuary",
+              "Kolasib",
+              "In the north"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "More to know",
+          "items": [
+            "Other sanctuaries: **Lengteng**, **Khawnglung** and **Tawi**.",
+            "**Palak Dil** wetland in Siaha is the only **Ramsar site** (listed in 2021).",
+            "Mrs Hume's pheasant, the state bird, lives in the hill forests of Phawngpui and Murlen.",
+            "Mizoram has **2 national parks**, **1 tiger reserve** and **8 sanctuaries**, if Dampa is counted among the sanctuaries."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Quick link",
+          "text": "**D**ampa is in **M**amit and faces **B**angladesh in the west; **M**urlen is in **C**hamphai and faces **M**yanmar in the east."
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "Kut Festivals, Dances and Puans",
+      "icon": "💃",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Kut festivals",
+          "headers": [
+            "Festival",
+            "When",
+            "What it marks"
+          ],
+          "rows": [
+            [
+              "Chapchar Kut",
+              "March",
+              "Spring; after the jungle is cut for jhum. The biggest festival"
+            ],
+            [
+              "Mim Kut",
+              "August-September",
+              "Maize harvest; offerings to the dead"
+            ],
+            [
+              "Thalfavang Kut",
+              "November",
+              "After weeding, before the harvest"
+            ],
+            [
+              "Pawl Kut",
+              "December",
+              "End of the rice harvest"
+            ],
+            [
+              "Anthurium Festival",
+              "Autumn",
+              "Reiek, Mamit; flowers and tourism"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Four Kuts in calendar order",
+          "phrase": "Come, Meet The People",
+          "letters": [
+            [
+              "C",
+              "Chapchar Kut (March)"
+            ],
+            [
+              "M",
+              "Mim Kut (August-September)"
+            ],
+            [
+              "T",
+              "Thalfavang Kut (November)"
+            ],
+            [
+              "P",
+              "Pawl Kut (December)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Dances",
+          "headers": [
+            "Dance",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Cheraw",
+              "Famous bamboo dance; women step between clapping bamboo poles"
+            ],
+            [
+              "Khuallam",
+              "Dance of the guests"
+            ],
+            [
+              "Chheihlam",
+              "Evening dance with songs made up on the spot"
+            ],
+            [
+              "Chailam",
+              "Danced at Chapchar Kut"
+            ],
+            [
+              "Sarlamkai (Solakia)",
+              "War victory dance of the Pawi and Mara"
+            ],
+            [
+              "Chawnglaizawn",
+              "Pawi community"
+            ],
+            [
+              "Tlanglam",
+              "Group dance seen across the state"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Puans and other GI tags",
+          "headers": [
+            "Product",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "Puanchei",
+              "Bright puan for weddings and festivals"
+            ],
+            [
+              "Tawlhlohpuan",
+              "Cloth of brave warriors"
+            ],
+            [
+              "Pawndum",
+              "Dark cloth with stripes, worn in mourning"
+            ],
+            [
+              "Ngotekherh",
+              "Traditional black and white puan"
+            ],
+            [
+              "Hmaram",
+              "Small indigo skirt-like cloth"
+            ],
+            [
+              "Mizo Chilli",
+              "Bird's eye chilli"
+            ],
+            [
+              "Mizo Ginger",
+              "Spice crop"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tribes and crafts",
+          "rows": [
+            [
+              "Main tribes",
+              "Lusei, Ralte, Hmar, Paite, Lai (Pawi), Mara (Lakher), Chakma, Bru (Reang)"
+            ],
+            [
+              "Religion",
+              "Mostly Christian; Chakmas are mainly Buddhist"
+            ],
+            [
+              "Thangchhuah puan",
+              "Shawl for men who had won high honour"
+            ],
+            [
+              "Khumbeu",
+              "Bamboo hat"
+            ],
+            [
+              "Thlangra, Em, Tuium",
+              "Winnowing tray, carrying basket, water container, all of bamboo"
+            ],
+            [
+              "Tlawmngaihna",
+              "Mizo code of selfless help to others"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Cheraw in the record book",
+          "text": "In **March 2010** more than **10,000 people** danced Cheraw together in Aizawl, a Guinness World Record."
+        }
+      ]
+    },
+    {
+      "id": "economy-power",
+      "title": "Power, Minerals and Transport",
+      "icon": "⚡",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Hydropower",
+          "headers": [
+            "Project",
+            "River",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Tuirial",
+              "Tuirial, Kolasib",
+              "60 MW by NEEPCO (2017); largest in the state"
+            ],
+            [
+              "Serlui B",
+              "Serlui, Kolasib",
+              "12 MW"
+            ],
+            [
+              "Tuivai",
+              "Tuivai",
+              "Proposed"
+            ],
+            [
+              "Bairabi",
+              "Tlawng, Kolasib",
+              "Proposed"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other power and minerals",
+          "rows": [
+            [
+              "Bairabi thermal station",
+              "Small heavy fuel oil plant in Kolasib, kept as standby"
+            ],
+            [
+              "Solar",
+              "20 MW solar park at Vankal, near Champhai"
+            ],
+            [
+              "Minerals",
+              "Hard sandstone, limestone, clay; small lignite and coal finds"
+            ],
+            [
+              "Oil and gas",
+              "Under exploration"
+            ],
+            [
+              "Bamboo",
+              "Covers a large part of the state; used for craft and industry"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Transport",
+          "rows": [
+            [
+              "Lengpui Airport",
+              "Mamit district; serves Aizawl; table-top runway"
+            ],
+            [
+              "Bairabi-Sairang railway",
+              "Opened in September 2025; brought Aizawl onto the rail map"
+            ],
+            [
+              "Zokhawthar",
+              "Land trade point with Myanmar, Champhai"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "A capital joins the rails",
+          "text": "The **Bairabi-Sairang** line (about 51 km) has 48 tunnels. One of its bridges has a pier taller than the **Qutub Minar**."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Councils, Institutes and Places of Worship",
+      "icon": "🏫",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mizoram has **three Autonomous District Councils** under the **Sixth Schedule** of the Constitution. All three are in the south of the state."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Autonomous District Councils",
+          "rows": [
+            [
+              "Chakma ADC",
+              "Headquarters Kamalanagar (Chawngte)"
+            ],
+            [
+              "Lai ADC",
+              "Headquarters Lawngtlai"
+            ],
+            [
+              "Mara ADC",
+              "Headquarters Siaha"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The three councils",
+          "phrase": "CLaM",
+          "letters": [
+            [
+              "C",
+              "Chakma"
+            ],
+            [
+              "La",
+              "Lai"
+            ],
+            [
+              "M",
+              "Mara"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Institutes and stadiums",
+          "rows": [
+            [
+              "Mizoram University",
+              "Aizawl (Tanhril); central university, 2001"
+            ],
+            [
+              "NIT Mizoram",
+              "Aizawl"
+            ],
+            [
+              "Zoram Medical College",
+              "Falkawn"
+            ],
+            [
+              "Counter Insurgency and Jungle Warfare School",
+              "Vairengte, Kolasib"
+            ],
+            [
+              "Rajiv Gandhi Stadium",
+              "Mualpui, Aizawl"
+            ],
+            [
+              "Lammual",
+              "Old ground at the centre of Aizawl"
+            ]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Places of worship",
+          "rows": [
+            [
+              "Solomon's Temple",
+              "Aizawl; large white church"
+            ],
+            [
+              "Aizawl Theological College",
+              "Durtlang"
+            ],
+            [
+              "Kamalanagar Buddhist vihara",
+              "Chakma area, Lawngtlai"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": [
+    "Union Territory 21 January 1972; 23rd state 20 February 1987.",
+    "Capital Aizawl; assembly 40, Lok Sabha 1, Rajya Sabha 1; 11 districts.",
+    "Mizoram Peace Accord was signed with the MNF (Laldenga) on 30 June 1986.",
+    "Article 371G gives special protection to Mizo customs and land.",
+    "Symbols: serow (saza), Mrs Hume's pheasant, herhse (nahar), red vanda.",
+    "Phawngpui or Blue Mountain (2,157 m) in Lawngtlai is the highest peak.",
+    "Tlawng is the longest river; Chhimtuipui (Kaladan) is the largest.",
+    "Palak Dil (Pala wetland), Siaha, is the only Ramsar site (2021).",
+    "Rih Dil, the sacred lake of the Mizos, is in Myanmar.",
+    "Parks: Phawngpui and Murlen. Tiger reserve: Dampa in Mamit.",
+    "Cheraw is the bamboo dance; Khuallam is the dance of guests.",
+    "Chapchar Kut is in March, Mim Kut is for maize, Pawl Kut follows the rice harvest.",
+    "Tuirial (60 MW) in Kolasib is the largest hydro project.",
+    "Sixth Schedule councils: Chakma, Lai, Mara.",
+    "Declared the first fully literate state of India in May 2025."
+  ],
+  "mindmap": {
+    "center": "Mizoram",
+    "branches": [
+      {
+        "label": "Basics",
+        "children": [
+          "Capital Aizawl",
+          "23rd state, 20 Feb 1987",
+          "40 assembly seats",
+          "Serow, Mrs Hume's pheasant"
+        ]
+      },
+      {
+        "label": "History",
+        "children": [
+          "Lushai Hills district",
+          "Mautam famine 1959",
+          "Peace Accord 1986",
+          "Article 371G"
+        ]
+      },
+      {
+        "label": "Geography",
+        "children": [
+          "Phawngpui 2,157 m",
+          "Tlawng: longest river",
+          "Chhimtuipui: largest river",
+          "Palak Dil: Ramsar 2021"
+        ]
+      },
+      {
+        "label": "Wildlife",
+        "children": [
+          "Dampa Tiger Reserve",
+          "Murlen National Park",
+          "Phawngpui National Park",
+          "Ngengpui Sanctuary"
+        ]
+      },
+      {
+        "label": "Culture",
+        "children": [
+          "Cheraw bamboo dance",
+          "Chapchar Kut",
+          "Mim Kut",
+          "Puanchei shawl"
+        ]
+      },
+      {
+        "label": "Economy",
+        "children": [
+          "Tuirial 60 MW",
+          "Lengpui Airport",
+          "Bairabi-Sairang railway",
+          "Chilli and ginger"
+        ]
+      },
+      {
+        "label": "Councils",
+        "children": [
+          "Chakma",
+          "Lai",
+          "Mara"
+        ]
+      }
+    ]
+  },
+  "clues": [
+    "Autonomous councils of the Chakma, Lai and Mara peoples work in my south.",
+    "A cyclic bamboo flowering called Mautam brought me famine in 1959.",
+    "My state animal is the serow and my state bird is Mrs Hume's pheasant.",
+    "Article 371G was written for me, and a peace accord of 1986 gave me statehood.",
+    "Dampa Tiger Reserve and the Blue Mountain, Phawngpui, are mine.",
+    "I was declared India's first fully literate state in May 2025.",
+    "Chapchar Kut is my spring festival and Cheraw is my bamboo dance.",
+    "I became the 23rd state in 1987, and my capital is Aizawl."
+  ]
+}
