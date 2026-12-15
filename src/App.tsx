@@ -167,6 +167,10 @@ const BookIndex = lazy(() => import('./pages/awareness/BookIndex'))
 const ChapterPage = lazy(() => import('./pages/awareness/ChapterPage'))
 const QuestionBankPage = lazy(() => import('./pages/awareness/QuestionBankPage'))
 const CaQuiz = lazy(() => import('./pages/awareness/CaQuiz'))
+const ExamBankHub = lazy(() => import('./pages/awareness/exam/ExamBankHub'))
+const ExamBankBrowse = lazy(() => import('./pages/awareness/exam/ExamBankBrowse'))
+const ExamDaily = lazy(() => import('./pages/awareness/exam/ExamDaily'))
+const ExamPractice = lazy(() => import('./pages/awareness/exam/ExamPractice'))
 const DailyHome = lazy(() => import('./pages/daily/DailyHome'))
 const DailyQuiz = lazy(() => import('./pages/daily/DailyQuiz'))
 const TypingHub = lazy(() => import('./pages/typing/TypingHub'))
@@ -327,6 +331,10 @@ export default function App() {
           <Route path="/english/descriptive/practice/:id" element={<DescriptiveWrite />} />
           <Route path="/english/descriptive/mock" element={<DescriptiveMock />} />
           <Route path="/general-awareness" element={<GeneralAwareness />} />
+          <Route path="/general-awareness/banking/exam-bank" element={<ExamBankHub />} />
+          <Route path="/general-awareness/banking/exam-bank/browse" element={<ExamBankBrowse />} />
+          <Route path="/general-awareness/banking/exam-bank/daily" element={<ExamDaily />} />
+          <Route path="/general-awareness/banking/exam-bank/practice" element={<ExamPractice />} />
           <Route path="/general-awareness/:book" element={<BookGate />}>
             <Route index element={<BookHub />} />
             <Route path="book" element={<BookIndex />} />
