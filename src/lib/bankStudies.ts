@@ -1,8 +1,23 @@
-// The study set-up (Learn today / Revise favourites) of the three shared banks, and how to load each bank.
+// The study set-up (Learn today / Revise favourites) of the four shared banks, and how to load each bank.
 import { createBankStudy } from './bankStudy'
 import { getFullIdiomsBank, getIdiomsCount } from './idiomsStore'
 import { getFullOneWordBank, getOneWordCount } from './oneWordStore'
 import { getFullPhrasalVerbsBank, getPhrasalVerbsCount } from './phrasalVerbsStore'
+import { getFullVocabBank, getVocabCount } from './vocabularyStore'
+
+export const vocabStudy = createBankStudy({
+  bankKey: 'vocabulary',
+  basePath: '/english/vocabulary',
+  title: 'Vocabulary',
+  noun: 'word',
+  nounPlural: 'words',
+  swapped: false,
+  pronounce: 'term',
+  forward: { label: '📝 Word → Meaning', hint: 'See the word, pick what it means.', ask: 'What does this word mean?' },
+  reverse: { label: '🔁 Meaning → Word', hint: 'See the meaning, pick the word.', ask: 'Which word has this meaning?' },
+})
+export const loadVocab = getFullVocabBank
+export const countVocab = getVocabCount
 
 export const idiomsStudy = createBankStudy({
   bankKey: 'idioms',

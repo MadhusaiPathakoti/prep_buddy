@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import BankLibrary from '../../components/BankLibrary'
 import { deleteWord, getFullVocabBank, updateWordDifficulty } from '../../lib/vocabularyStore'
+import { vocabStudy } from '../../lib/bankStudies'
 import type { BankEntry, Difficulty } from '../../lib/types'
 
 export default function VocabLibrary() {
@@ -66,6 +67,7 @@ export default function VocabLibrary() {
       onDelete={handleDelete}
       onChangeDifficulty={handleChangeDifficulty}
       pronounce="term"
+      learn={vocabStudy.learn}
     />
   )
 }

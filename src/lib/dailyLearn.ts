@@ -1,5 +1,5 @@
 // "Learn today" for a word bank: each day the player is given a few RANDOM words picked from the words they have not
-// learned yet (so a few weeks cover the whole A–Z range instead of working through the alphabet in order), and a word only
+// learned or starred yet (so a few weeks cover the whole A–Z range instead of working through the alphabet in order), and a word only
 // counts as learned once the player marks it. One store per bank (`createLearnStore('mnemonic')`, `createLearnStore('hindu')`).
 
 export const DAILY_SIZES = [5, 10, 15, 20]
@@ -15,6 +15,16 @@ export interface LearnProgress {
   learned: Record<string, string>
 }
 
+/** The bank's favourites by learn key -> ISO time starred (null when unknown). Starred words are revised, not given as new ones. */
+export type StarredMap = ReadonlyMap<LearnKey, string | null>
+
+const NONE_STARRED: StarredMap = new Map()
+
+/** True for a word the player has not met yet: neither marked learned nor saved as a favourite. */
+export function isNewWord(n: LearnKey, learned: Record<string, string>, starred: StarredMap = NONE_STARRED): boolean {
+  return !learned[String(n)] && !starred.has(n)
+}
+
 interface TodaySet {
   date: string
   ids: LearnKey[]
@@ -27,9 +37,9 @@ export function localDateKey(d = new Date()): string {
   return `${d.getFullYear()}-${mm}-${dd}`
 }
 
-/** `count` distinct ids chosen uniformly at random from `ids` that are not in `learned` (fewer if not enough are left). */
-export function pickRandomUnlearned<K extends LearnKey>(ids: readonly K[], learned: Record<string, string>, count: number): K[] {
-  const pool = ids.filter((n) => !learned[String(n)])
+/** `count` distinct ids chosen uniformly at random from `ids` that are neither in `learned` nor `starred` (fewer if not enough are left). */
+export function pickRandomUnlearned<K extends LearnKey>(ids: readonly K[], learned: Record<string, string>, count: number, starred: StarredMap = NONE_STARRED): K[] {
+  const pool = ids.filter((n) => isNewWord(n, learned, starred))
   for (let i = pool.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1))
     ;[pool[i], pool[j]] = [pool[j], pool[i]]
@@ -63,10 +73,13 @@ export interface LearnStore {
   unmarkLearned(n: LearnKey): LearnProgress
   /** How many words were marked learned on the given local date. */
   learnedOn(progress: LearnProgress, dateKey?: string): number
-  /** Today's words: the same set all day (so a reload doesn't change it), a fresh random set on a new day. */
-  getTodaySet<K extends LearnKey>(allIds: readonly K[], progress?: LearnProgress): K[]
-  /** Replaces today's set with `size` new random unlearned words and remembers it. */
-  buildTodaySet<K extends LearnKey>(allIds: readonly K[], progress: LearnProgress, size: number): K[]
+  /**
+   * Today's words: the same set all day (so a reload doesn't change it), a fresh random set on a new day. Words of the set
+   * that were learned or starred before today are swapped for new ones; those marked today are the day's own work and stay.
+   */
+  getTodaySet<K extends LearnKey>(allIds: readonly K[], progress?: LearnProgress, starred?: StarredMap): K[]
+  /** Replaces today's set with `size` new random words (not learned, not starred) and remembers it. */
+  buildTodaySet<K extends LearnKey>(allIds: readonly K[], progress: LearnProgress, size: number, starred?: StarredMap): K[]
 }
 
 export function createLearnStore(prefix: string): LearnStore {
@@ -85,10 +98,13 @@ export function createLearnStore(prefix: string): LearnStore {
     return p
   }
 
-  function buildTodaySet<K extends LearnKey>(allIds: readonly K[], progress: LearnProgress, size: number): K[] {
-    const ids = pickRandomUnlearned(allIds, progress.learned, size)
+  function saveToday<K extends LearnKey>(ids: K[]): K[] {
     writeJson(TODAY_KEY, { date: localDateKey(), ids } satisfies TodaySet)
     return ids
+  }
+
+  function buildTodaySet<K extends LearnKey>(allIds: readonly K[], progress: LearnProgress, size: number, starred?: StarredMap): K[] {
+    return saveToday(pickRandomUnlearned(allIds, progress.learned, size, starred))
   }
 
   return {
@@ -107,14 +123,23 @@ export function createLearnStore(prefix: string): LearnStore {
       return save({ ...p, learned })
     },
     learnedOn: (progress, dateKey = localDateKey()) => Object.values(progress.learned).filter((iso) => localDateKey(new Date(iso)) === dateKey).length,
-    getTodaySet<K extends LearnKey>(allIds: readonly K[], progress = getProgress()): K[] {
+    getTodaySet<K extends LearnKey>(allIds: readonly K[], progress = getProgress(), starred: StarredMap = NONE_STARRED): K[] {
       const stored = readJson<TodaySet | null>(TODAY_KEY, null)
       if (stored && stored.date === localDateKey() && Array.isArray(stored.ids) && stored.ids.length > 0) {
         const valid = new Set<LearnKey>(allIds)
         const ids = stored.ids.filter((n): n is K => valid.has(n))
-        if (ids.length > 0) return ids
+        const markedToday = (iso: string | null | undefined) => !!iso && localDateKey(new Date(iso)) === stored.date
+        const known = (n: K) =>
+          (!!progress.learned[String(n)] && !markedToday(progress.learned[String(n)])) || (starred.has(n) && !markedToday(starred.get(n)))
+        const keep = ids.filter((n) => !known(n))
+        if (ids.length > 0 && keep.length === ids.length) return ids
+        if (keep.length > 0) {
+          const kept = new Set<LearnKey>(keep)
+          const rest = allIds.filter((n) => !kept.has(n))
+          return saveToday([...keep, ...pickRandomUnlearned(rest, progress.learned, ids.length - keep.length, starred)])
+        }
       }
-      return buildTodaySet(allIds, progress, progress.size)
+      return buildTodaySet(allIds, progress, progress.size, starred)
     },
     buildTodaySet,
   }

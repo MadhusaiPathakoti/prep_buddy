@@ -102,6 +102,28 @@ console.log('== store')
   mem.set('prepbuddy:verify-a:learn-today', JSON.stringify({ date: localDateKey(), ids: [1, 2, 9999] }))
   check('unknown ids are dropped from a stored set', store.getTodaySet(ids).join() === '1,2')
 
+  // favourites are never given as new words
+  const DAY = 24 * 60 * 60 * 1000
+  const old = new Date(Date.now() - 3 * DAY).toISOString()
+  const now = new Date().toISOString()
+  const starred = new Map<number | string, string | null>(ids.slice(0, 150).map((n) => [n, n % 2 ? old : null]))
+  let leaked = false
+  for (let t = 0; t < 300; t++) if (pickRandomUnlearned(ids, { 151: old }, 10, starred).some((n) => n <= 151)) leaked = true
+  check('never picks a favourite or a learned word', !leaked)
+  mem.set('prepbuddy:verify-f:learn', JSON.stringify({ size: 10, learned: { 151: old, 152: now } }))
+  const fav = createLearnStore('verify-f')
+  check('a new day has no favourites', fav.getTodaySet(ids, undefined, starred).every((n) => n > 152))
+  // a stored set holding favourites / words learned earlier gets them swapped, keeps the rest, and stays put afterwards
+  mem.set('prepbuddy:verify-f:learn-today', JSON.stringify({ date: localDateKey(), ids: [1, 2, 151, 152, 160, 161] }))
+  starred.set(161, now)
+  const swapped = fav.getTodaySet(ids, undefined, starred)
+  check('old favourites / learned words in a stored set are replaced', swapped.length === 6 && new Set(swapped).size === 6 && ![1, 2, 151].some((n) => swapped.includes(n)))
+  check('words marked or starred today, and new ones, stay in the set', swapped.slice(0, 3).join() === '152,160,161' && swapped.slice(3).every((n) => n > 152))
+  check('the repaired set is stable', fav.getTodaySet(ids, undefined, starred).join() === swapped.join())
+  mem.set('prepbuddy:verify-f:learn-today', JSON.stringify({ date: localDateKey(), ids: [1, 2, 3] }))
+  check('a stored set of only old favourites is rebuilt', fav.getTodaySet(ids, undefined, starred).every((n) => n > 152))
+  check('all starred -> nothing to learn', fav.buildTodaySet(ids, fav.getProgress(), 10, new Map(ids.map((n) => [n, null]))).length === 0)
+
   // learning the whole bank leaves nothing to pick
   const all = Object.fromEntries(ids.map((n) => [n, new Date().toISOString()]))
   mem.set('prepbuddy:verify-a:learn', JSON.stringify({ size: 10, learned: all }))

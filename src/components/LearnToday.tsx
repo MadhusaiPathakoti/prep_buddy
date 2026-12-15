@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { getFavorites, toggleFavorite, type FavoriteMap } from '../lib/favorites'
-import { DAILY_SIZES, type LearnKey, type LearnProgress, type LearnStore } from '../lib/dailyLearn'
+import { DAILY_SIZES, isNewWord, type LearnKey, type LearnProgress, type LearnStore } from '../lib/dailyLearn'
 
 export interface LearnItem {
   /** What the word is filed under in the learned list: its number, or (for the shared banks) its entry id. */
@@ -83,31 +83,37 @@ function AlphabetCoverage({ items, learned }: { items: LearnItem[]; learned: Rec
 }
 
 /**
- * "Learn today": a few random not-yet-learned words from across the whole alphabet, one card at a time. The player marks each
- * word learned once they know it; unmarked words stay in the pool and may be picked again on another day.
+ * "Learn today": a few random new words (neither learned nor a favourite) from across the whole alphabet, one card at a time.
+ * The player marks each word learned once they know it, or stars it to revise; the rest stay in the pool for another day.
  */
 export default function LearnToday<T extends LearnItem>({ items, store, favoritesKey, backTo, backLabel, renderCard, nextLinks, noun = 'word', nounPlural = 'words' }: LearnTodayProps<T>) {
   const byNumber = useMemo(() => new Map(items.map((w) => [w.n, w])), [items])
   const allIds = useMemo<LearnKey[]>(() => items.map((w) => w.n), [items])
 
+  // Favourites are saved under the entry id; the learn store files words under `n`.
+  const starredByKey = (favs: FavoriteMap) => new Map(items.filter((w) => favs.has(w.id)).map((w): [LearnKey, string | null] => [w.n, favs.get(w.id) ?? null]))
+
   const [init] = useState(() => {
     const progress = store.getProgress()
-    const ids = store.getTodaySet(allIds, progress)
-    return { progress, ids }
+    const favorites = getFavorites(favoritesKey)
+    const starred = starredByKey(favorites)
+    const set = store.getTodaySet(allIds, progress, starred)
+    // Coming back to a half-done set: only the words still new are dealt again. A set with none left opens on its summary.
+    const left = set.filter((n) => isNewWord(n, progress.learned, starred))
+    return { progress, favorites, ids: left.length > 0 ? left : set, done: set.length > 0 && left.length === 0 }
   })
   const [progress, setProgress] = useState<LearnProgress>(init.progress)
   const [ids, setIds] = useState<LearnKey[]>(init.ids)
   const words = ids.map((n) => byNumber.get(n)).filter((w): w is T => !!w)
-  const setDone = (p: LearnProgress) => words.length > 0 && words.every((w) => p.learned[w.n])
-  // Pick up where the player left off: the first word of the set not learned yet.
-  const [index, setIndex] = useState(() => Math.max(0, words.findIndex((w) => !init.progress.learned[w.n])))
-  const [finished, setFinished] = useState(() => setDone(init.progress))
-  const [favorites, setFavorites] = useState<FavoriteMap>(() => getFavorites(favoritesKey))
+  const [index, setIndex] = useState(0)
+  const [finished, setFinished] = useState(init.done)
+  const [favorites, setFavorites] = useState<FavoriteMap>(init.favorites)
 
   const current = words[index]
   // counted over the bank as it is now: an entry deleted since it was marked learned must not count as a learned word
   const learnedTotal = useMemo(() => items.filter((w) => progress.learned[w.n]).length, [items, progress.learned])
   const allLearned = learnedTotal >= items.length
+  const noneNew = useMemo(() => !items.some((w) => !progress.learned[w.n] && !favorites.has(w.id)), [items, progress.learned, favorites])
   const learnedInSet = words.filter((w) => progress.learned[w.n]).length
 
   function toggleFav(id: string) {
@@ -120,8 +126,10 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
 
   function startNewSet(size: number) {
     const fresh = store.getProgress()
-    setIds(store.buildTodaySet(allIds, fresh, size))
+    const favs = getFavorites(favoritesKey)
+    setIds(store.buildTodaySet(allIds, fresh, size, starredByKey(favs)))
     setProgress(fresh)
+    setFavorites(favs)
     setIndex(0)
     setFinished(false)
   }
@@ -169,7 +177,8 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
         <div className="mt-8 rounded-3xl bg-white dark:bg-slate-800 p-8 text-center shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
           <div className="text-4xl">🎓</div>
           <h2 className="mt-3 text-xl font-bold text-slate-900 dark:text-slate-100">{allLearned ? `You have learned every ${noun}!` : `No new ${nounPlural} right now`}</h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Keep them fresh with a revision game, or browse the library to look any {noun} up again.</p>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{!allLearned && `Every ${noun} left in the bank is already in your favourites. `}
+            Keep them fresh with a revision game, or browse the library to look any {noun} up again.</p>
           <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:justify-center">
             {nextLinks.map((l, i) => (
               <Link
@@ -187,15 +196,15 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
   }
 
   if (finished) {
-    const left = words.length - learnedInSet
+    const left = words.filter((w) => !progress.learned[w.n] && !favorites.has(w.id)).length
     return (
       <Shell backTo={backTo} backLabel={backLabel}>
         {header}
         <div className="mt-8 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
-          <h2 className="text-xl font-bold text-slate-900 dark:text-slate-100">{left === 0 ? 'Set complete 🎉' : 'End of today\'s set'}</h2>
+          <h2 className="text-xl font-bold text-slate-900 dark:text-slate-100">{learnedInSet === words.length ? 'Set complete 🎉' : 'End of today\'s set'}</h2>
           <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
             {learnedInSet} of {words.length} marked learned.{' '}
-            {left > 0 && '{nounPlural.charAt(0).toUpperCase() + nounPlural.slice(1)} you did not mark stay in the pool and may come back on another day. '}
+            {left > 0 && `${nounPlural.charAt(0).toUpperCase() + nounPlural.slice(1)} you neither marked nor starred stay in the pool and may come back on another day. `}
             Tap ✓ to mark (or un-mark) a {noun} and ★ to save it for revision.
           </p>
           <div className="mt-4 divide-y divide-slate-100 dark:divide-slate-700 rounded-2xl bg-slate-50 dark:bg-slate-900/40">
@@ -230,10 +239,10 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
           <div className="mt-6 flex flex-col gap-3">
             <button
               onClick={() => startNewSet(progress.size)}
-              disabled={allLearned}
+              disabled={noneNew}
               className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 disabled:cursor-not-allowed disabled:opacity-40"
             >
-              {allLearned ? `No new ${nounPlural} left` : `Get ${progress.size} more random ${nounPlural}`}
+              {noneNew ? `No new ${nounPlural} left` : `Get ${progress.size} more random ${nounPlural}`}
             </button>
             {nextLinks.map((l) => (
               <Link

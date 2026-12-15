@@ -100,6 +100,8 @@ const VocabularyHub = lazy(() => import('./pages/vocabulary/VocabularyHub'))
 const VocabLibrary = lazy(() => import('./pages/vocabulary/VocabLibrary'))
 const VocabQuiz = lazy(() => import('./pages/vocabulary/VocabQuiz'))
 const AddWord = lazy(() => import('./pages/vocabulary/AddWord'))
+const VocabLearn = lazy(() => import('./pages/vocabulary/VocabLearn'))
+const VocabRevise = lazy(() => import('./pages/vocabulary/VocabRevise'))
 const IdiomsHub = lazy(() => import('./pages/idioms/IdiomsHub'))
 const IdiomLibrary = lazy(() => import('./pages/idioms/IdiomLibrary'))
 const IdiomQuiz = lazy(() => import('./pages/idioms/IdiomQuiz'))
@@ -279,6 +281,8 @@ export default function App() {
           <Route path="/english/vocabulary/library" element={<VocabLibrary />} />
           <Route path="/english/vocabulary/quiz" element={<VocabQuiz />} />
           <Route path="/english/vocabulary/add" element={<AddWord />} />
+          <Route path="/english/vocabulary/learn" element={<VocabLearn />} />
+          <Route path="/english/vocabulary/revise" element={<VocabRevise />} />
           <Route path="/english/idioms" element={<IdiomsHub />} />
           <Route path="/english/idioms/library" element={<IdiomLibrary />} />
           <Route path="/english/idioms/quiz" element={<IdiomQuiz />} />
