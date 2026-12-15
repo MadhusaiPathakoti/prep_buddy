@@ -4,6 +4,7 @@ import { HeroArt } from '../../components/awareness/ChapterHero'
 import { basePath } from '../../lib/awareness/books'
 import { useBook } from '../../lib/awareness/bookContext'
 import { availableChapterIds, getReadChapters, loadAllQuestions } from '../../lib/awareness/data'
+import { EXAM_BANK_PATH } from '../../lib/awareness/examBank'
 import { getLearnt } from '../../lib/awareness/learnt'
 import { getFavorites } from '../../lib/favorites'
 import { getSummary } from '../../lib/storage'
@@ -61,6 +62,17 @@ export default function BookHub() {
       description: 'Play only your starred questions — or only the ones you starred in the last few days.',
       cta: 'Revise →',
     },
+    ...(book.id === 'banking'
+      ? [
+          {
+            to: EXAM_BANK_PATH,
+            icon: '🏦',
+            title: 'Exam question bank',
+            description: '1,700+ questions for IBPS PO and SBI Clerk Mains 2026, with a daily quiz, favourites, learnt questions and a practice game.',
+            cta: 'Open bank →',
+          },
+        ]
+      : []),
     {
       to: `${base}/mindmaps`,
       icon: '🗺️',
