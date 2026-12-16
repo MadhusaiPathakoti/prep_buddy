@@ -2,12 +2,14 @@ import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import MCQQuizRunner, { type RunnerResult } from '../../components/MCQQuizRunner'
 import { listChecklists } from '../../lib/checklist/api'
+import { bankById, withoutRepeats } from '../../lib/checklist/banks'
 import { formatDay, isDayKey } from '../../lib/checklist/dates'
 import { availableTopics, buildGame, TOPICS, type ChecklistQuestion, type Topic } from '../../lib/checklist/questions'
 import { getResults, recordGame } from '../../lib/checklist/results'
 import type { Checklist } from '../../lib/checklist/types'
 import ChecklistShell from './ChecklistShell'
 import { useChecklists } from './useChecklists'
+import { useLearntDays } from './useLearntDays'
 
 const COUNTS = [10, 15, 25, 40]
 const MAX_DAYS = 60
@@ -22,16 +24,22 @@ function missedKeys(): Set<string> {
   return new Set(Object.entries(getResults()).flatMap(([date, r]) => r.missed.map((key) => `${date}|${key}`)))
 }
 
-/** `?day=2026-11-17` plays one day, `?last=7` the newest seven checklists, `?missed=1` only what was missed before. */
+/**
+ * `?day=2026-11-17` plays one day, `?last=7` the newest seven checklists, `?missed=1` only what was missed before, and
+ * `?bank=idiom` (or `all`) the words of every checklist marked as learnt.
+ */
 export default function ChecklistPlay() {
   const [params] = useSearchParams()
   const day = params.get('day') ?? ''
   const one = isDayKey(day)
-  const missed = !one && params.has('missed')
+  const bankId = one ? null : params.get('bank')
+  const bank = bankById(bankId)
+  const inBank = !!bank || bankId === 'all'
+  const missed = !one && !inBank && params.has('missed')
   const last = Math.min(MAX_DAYS, Math.max(1, Math.floor(Number(params.get('last')) || 3)))
 
   const [game, setGame] = useState<{ questions: ChecklistQuestion[]; round: number } | null>(null)
-  const [setup, setSetup] = useState<GameSetup>({ topic: 'all', count: 15 })
+  const [setup, setSetup] = useState<GameSetup>({ topic: bank?.id ?? 'all', count: 15 })
   const [source, setSource] = useState<Checklist[]>([])
 
   function deal(checklists: Checklist[], options: GameSetup) {
@@ -42,7 +50,7 @@ export default function ChecklistPlay() {
 
   function finish({ missedIds }: RunnerResult) {
     const wrong = new Set(missedIds)
-    recordGame((game?.questions ?? []).map((q) => ({ date: q.date, itemKey: q.itemKey, right: !wrong.has(q.id) })))
+    recordGame((game?.questions ?? []).map((q) => ({ date: q.date, itemKey: q.itemKey, right: !wrong.has(q.id) })), one)
   }
 
   if (game)
@@ -62,9 +70,9 @@ export default function ChecklistPlay() {
 
   return (
     <ChecklistShell
-      backTo={one ? `/english/daily-checklist/${day}` : '/english/daily-checklist'}
-      backLabel={one ? "The day's words" : 'Daily Checklist'}
-      title={one ? `Play: ${formatDay(day)}` : missed ? 'Play: ones you missed' : `Play: last ${last} checklists`}
+      backTo={one ? `/english/daily-checklist/${day}` : inBank ? '/english/daily-checklist/banks' : '/english/daily-checklist'}
+      backLabel={one ? "The day's words" : inBank ? 'Word banks' : 'Daily Checklist'}
+      title={one ? `Play: ${formatDay(day)}` : inBank ? `Play: ${bank ? `${bank.label} bank` : 'all banks'}` : missed ? 'Play: ones you missed' : `Play: last ${last} checklists`}
       intro="Every game is a new set of questions, so play as often as you like."
     >
       {(uid) => (
@@ -74,6 +82,8 @@ export default function ChecklistPlay() {
           day={one ? day : null}
           last={last}
           missed={missed}
+          inBank={inBank}
+          fixedTopic={!!bank}
           initial={setup}
           onStart={(checklists, options) => {
             setSource(checklists)
@@ -91,19 +101,25 @@ interface SetupProps {
   day: string | null
   last: number
   missed: boolean
+  /** Play every checklist marked as learnt. */
+  inBank: boolean
+  /** One bank was chosen, so there is no topic to pick. */
+  fixedTopic: boolean
   initial: GameSetup
   onStart: (checklists: Checklist[], options: GameSetup) => void
 }
 
-function Setup({ uid, day, last, missed, initial, onStart }: SetupProps) {
+function Setup({ uid, day, last, missed, inBank, fixedTopic, initial, onStart }: SetupProps) {
+  const learntDays = useLearntDays()
   const [dates, setDates] = useState<string | null>(day)
   const [listError, setListError] = useState('')
-  const { checklists, error, retry } = useChecklists(uid, dates)
+  const { checklists: loaded, error, retry } = useChecklists(uid, inBank ? learntDays : dates)
+  const checklists = useMemo(() => (loaded && inBank ? withoutRepeats(loaded) : loaded), [loaded, inBank])
   const [topic, setTopic] = useState<Topic>(initial.topic)
   const [count, setCount] = useState(initial.count)
 
   useEffect(() => {
-    if (day) return
+    if (day || inBank) return
     let cancelled = false
     listChecklists()
       .then((all) => {
@@ -118,7 +134,7 @@ function Setup({ uid, day, last, missed, initial, onStart }: SetupProps) {
     return () => {
       cancelled = true
     }
-  }, [day, last, missed])
+  }, [day, last, missed, inBank])
 
   // the topics that have questions, counting only the missed items in a "missed" game
   const topics = useMemo(() => {
@@ -144,32 +160,34 @@ function Setup({ uid, day, last, missed, initial, onStart }: SetupProps) {
   if (topics.length === 0)
     return (
       <p className="text-sm text-slate-500 dark:text-slate-400">
-        {missed ? 'Nothing to repeat: you got everything right the last time it came up.' : day ? 'There is no checklist saved for this day.' : 'You have no checklists yet.'}
+        {missed ? 'Nothing to repeat: you got everything right the last time it came up.' : inBank ? 'Your banks are empty. Mark a checklist as learnt and its words are added.' : day ? 'There is no checklist saved for this day.' : 'You have no checklists yet.'}
       </p>
     )
 
   return (
     <div className="rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
+      {!(fixedTopic && chosen === initial.topic) && (
+        <fieldset className="mb-6">
+          <legend className="font-bold text-slate-900 dark:text-slate-100">What to play</legend>
+          <div className="mt-3 grid gap-2 sm:grid-cols-2">
+            {topics.map((t) => (
+              <button
+                key={t.id}
+                onClick={() => setTopic(t.id)}
+                aria-pressed={chosen === t.id}
+                className={[
+                  'rounded-xl border-2 px-4 py-3 text-left transition',
+                  chosen === t.id ? 'border-indigo-500 bg-indigo-50 dark:bg-indigo-500/10' : 'border-slate-200 dark:border-slate-700 hover:border-indigo-300',
+                ].join(' ')}
+              >
+                <span className="block font-semibold text-slate-900 dark:text-slate-100">{t.label}</span>
+                <span className="block text-xs text-slate-500 dark:text-slate-400">{t.text}</span>
+              </button>
+            ))}
+          </div>
+        </fieldset>
+      )}
       <fieldset>
-        <legend className="font-bold text-slate-900 dark:text-slate-100">What to play</legend>
-        <div className="mt-3 grid gap-2 sm:grid-cols-2">
-          {topics.map((t) => (
-            <button
-              key={t.id}
-              onClick={() => setTopic(t.id)}
-              aria-pressed={chosen === t.id}
-              className={[
-                'rounded-xl border-2 px-4 py-3 text-left transition',
-                chosen === t.id ? 'border-indigo-500 bg-indigo-50 dark:bg-indigo-500/10' : 'border-slate-200 dark:border-slate-700 hover:border-indigo-300',
-              ].join(' ')}
-            >
-              <span className="block font-semibold text-slate-900 dark:text-slate-100">{t.label}</span>
-              <span className="block text-xs text-slate-500 dark:text-slate-400">{t.text}</span>
-            </button>
-          ))}
-        </div>
-      </fieldset>
-      <fieldset className="mt-6">
         <legend className="font-bold text-slate-900 dark:text-slate-100">Questions, at most</legend>
         <div className="mt-3 flex flex-wrap gap-2">
           {COUNTS.map((n) => (

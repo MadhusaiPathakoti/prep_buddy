@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
+import LearntButton from '../../components/awareness/LearntButton'
 import { SpeakerButton } from '../../components/Pronounce'
 import { formatDay, isDayKey } from '../../lib/checklist/dates'
+import { getLearntDays, setDayLearnt } from '../../lib/checklist/learnt'
 import { itemKey } from '../../lib/checklist/questions'
 import { KIND_LABEL, KINDS, type ChecklistItem, type WordNote } from '../../lib/checklist/types'
 import ChecklistShell from './ChecklistShell'
@@ -20,6 +22,7 @@ export default function ChecklistDay() {
 
 function Words({ uid, date }: { uid: string; date: string }) {
   const { checklists, error, retry } = useChecklists(uid, date)
+  const [learnt, setLearnt] = useState(() => !!getLearntDays()[date])
   const [covered, setCovered] = useState(false)
   const [open, setOpen] = useState<ReadonlySet<string>>(new Set())
 
@@ -51,6 +54,12 @@ function Words({ uid, date }: { uid: string; date: string }) {
         >
           {covered ? 'Show meanings' : 'Cover meanings'}
         </button>
+        <LearntButton on={learnt} onToggle={() => setLearnt(!!setDayLearnt(date, !learnt)[date])} />
+        {learnt && (
+          <Link to="/english/daily-checklist/banks" className="text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
+            In your word banks →
+          </Link>
+        )}
       </div>
 
       {KINDS.map((kind) => {

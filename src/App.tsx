@@ -104,6 +104,7 @@ const VocabLearn = lazy(() => import('./pages/vocabulary/VocabLearn'))
 const VocabRevise = lazy(() => import('./pages/vocabulary/VocabRevise'))
 const ChecklistHome = lazy(() => import('./pages/checklist/ChecklistHome'))
 const ChecklistDay = lazy(() => import('./pages/checklist/ChecklistDay'))
+const ChecklistBanks = lazy(() => import('./pages/checklist/ChecklistBanks'))
 const ChecklistPlay = lazy(() => import('./pages/checklist/ChecklistPlay'))
 const IdiomsHub = lazy(() => import('./pages/idioms/IdiomsHub'))
 const IdiomLibrary = lazy(() => import('./pages/idioms/IdiomLibrary'))
@@ -288,6 +289,8 @@ export default function App() {
           <Route path="/english/vocabulary/revise" element={<VocabRevise />} />
           <Route path="/english/daily-checklist" element={<ChecklistHome />} />
           <Route path="/english/daily-checklist/play" element={<ChecklistPlay />} />
+          <Route path="/english/daily-checklist/banks" element={<ChecklistBanks />} />
+          <Route path="/english/daily-checklist/banks/:bank" element={<ChecklistBanks />} />
           <Route path="/english/daily-checklist/:date" element={<ChecklistDay />} />
           <Route path="/english/idioms" element={<IdiomsHub />} />
           <Route path="/english/idioms/library" element={<IdiomLibrary />} />

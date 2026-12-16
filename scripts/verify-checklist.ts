@@ -9,6 +9,7 @@ import { basename, join } from 'node:path'
 import handleChecklist, { BadRequest, parseChecklistBody, runChecklist } from '../api/_lib/checklist.js'
 import { dateFromFileName, parseChecklist } from '../src/lib/checklist/parse'
 import { documentLines, type PdfDocument } from '../src/lib/checklist/pdfText'
+import { BANKS, bankWords, withoutRepeats } from '../src/lib/checklist/banks'
 import { availableTopics, buildGame, itemKey, TOPICS } from '../src/lib/checklist/questions'
 import { nextResult } from '../src/lib/checklist/results'
 import { countKinds, type Checklist, type OneWordItem, type PhraseItem, type VocabItem } from '../src/lib/checklist/types'
@@ -148,6 +149,8 @@ section('scores')
   check('first game', a.plays === 1 && a.best === 50 && a.missed.join() === 'y')
   const b = nextResult(a, [{ date: 'd', itemKey: 'y', right: true }, { date: 'd', itemKey: 'z', right: false }, { date: 'd', itemKey: 'z', right: true }, { date: 'd', itemKey: 'w', right: false }], 't')
   check('a word got right leaves the missed list; best is kept', b.plays === 2 && b.best === 50 && b.last === 50 && b.missed.sort().join() === 'w,z')
+  const mixed = nextResult(b, [{ date: 'd', itemKey: 'w', right: true }], 't2', false)
+  check('a mixed game updates the missed list but not the score', mixed.plays === 2 && mixed.best === 50 && mixed.last === 50 && mixed.missed.join() === 'z' && mixed.at === 't2')
   const many = nextResult(undefined, Array.from({ length: 80 }, (_, i) => ({ date: 'd', itemKey: `oneword:${'q'.repeat(33)}${i}`, right: false })), new Date().toISOString())
   check('fits in one synced entry', JSON.stringify(many).length < 1480, String(JSON.stringify(many).length))
 }
@@ -191,6 +194,24 @@ section('games')
   check('only the missed words', buildGame([list], { topic: 'all', count: 50, only }).every((q) => q.itemKey === 'vocab:rapid'))
   const paper = buildGame([list], { topic: 'paper', count: 50 })
   check('the sheet\'s own questions', paper.length === 6 && paper.find((q) => q.itemKey === 'idiom:bite-the-dust')?.correctMeaning === 'None of these')
+}
+
+section('word banks')
+{
+  const newer: Checklist = { date: '2026-11-18', items: [parsed.items[0]] }
+  const lists = [newer, { date: '2026-11-17', items: parsed.items }]
+  const count = (id: (typeof BANKS)[number]['id']) => bankWords(lists, id).length
+  check('each word goes into its bank, once', [count('vocab'), count('synonyms'), count('antonyms'), count('idiom'), count('phrasal'), count('oneword')].join() === '10,2,2,2,1,4', BANKS.map((b) => count(b.id)).join())
+  check('a repeated word keeps its newest day', bankWords(lists, 'vocab').find((w) => w.term === 'Rapid')?.date === '2026-11-18')
+  check('synonyms come with their word', bankWords(lists, 'synonyms').find((w) => w.term === 'Rapid')?.pairs?.map((p) => p.word).join() === 'Quick,Swift,Hasty')
+  check('nothing learnt, empty banks', BANKS.every((b) => bankWords([], b.id).length === 0))
+  const unique = withoutRepeats(lists)
+  check('a bank game asks about a repeated word only once', unique[0].items.length === 1 && unique[1].items.length === parsed.items.length - 1)
+  const year = Array.from({ length: 365 }, (_, i) => ({ date: `d${i}`, items: parsed.items.map((item) => ({ ...item, term: `${item.term} ${i}` })) }))
+  const t = performance.now()
+  const game = buildGame(withoutRepeats(year), { topic: 'all', count: 40 })
+  const ms = performance.now() - t
+  check('a year of checklists still deals a game quickly', game.length === 40 && ms < 1500, `${Math.round(ms)} ms`)
 }
 
 const folder = process.argv[2]

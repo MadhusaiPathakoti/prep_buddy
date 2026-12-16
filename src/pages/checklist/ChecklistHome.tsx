@@ -1,7 +1,9 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
+import LearntButton from '../../components/awareness/LearntButton'
 import { deleteChecklist, listChecklists } from '../../lib/checklist/api'
 import { dayKey, formatDay } from '../../lib/checklist/dates'
+import { getLearntDays, setDayLearnt } from '../../lib/checklist/learnt'
 import { forgetDay, getResults, type DayResult } from '../../lib/checklist/results'
 import type { ChecklistSummary } from '../../lib/checklist/types'
 import { onUserDataApplied } from '../../lib/sync/userDataSync'
@@ -29,6 +31,7 @@ function Checklists({ uid }: { uid: string }) {
   const [error, setError] = useState('')
   const [attempt, setAttempt] = useState(0)
   const [results, setResults] = useState(getResults)
+  const [learnt, setLearnt] = useState(getLearntDays)
   const [shown, setShown] = useState(PAGE)
 
   useEffect(() => {
@@ -45,17 +48,25 @@ function Checklists({ uid }: { uid: string }) {
     }
   }, [attempt])
 
-  // scores arrive from the account sync a moment after the page opens on a new device
-  useEffect(() => onUserDataApplied(() => setResults(getResults())), [])
+  // scores and learnt marks arrive from the account sync a moment after the page opens on a new device
+  useEffect(
+    () =>
+      onUserDataApplied(() => {
+        setResults(getResults())
+        setLearnt(getLearntDays())
+      }),
+    [],
+  )
 
   const addDay = (day: ChecklistSummary) => setDays((list) => [day, ...(list ?? []).filter((d) => d.date !== day.date)].sort((a, b) => b.date.localeCompare(a.date)))
 
   async function remove(date: string) {
-    if (!window.confirm(`Delete the checklist of ${formatDay(date)} and its scores? You can upload the PDF again later.`)) return
+    if (!window.confirm(`Delete the checklist of ${formatDay(date)} and its progress?${learnt[date] ? ' Its words also leave your banks.' : ''} You can upload the PDF again later.`)) return
     try {
       await deleteChecklist(uid, date)
       forgetDay(date)
       setResults(getResults())
+      setLearnt(setDayLearnt(date, false))
       setDays((list) => (list ?? []).filter((d) => d.date !== date))
       setError('')
     } catch (err) {
@@ -68,6 +79,7 @@ function Checklists({ uid }: { uid: string }) {
   const labelOf = (date: string) => (date === today ? 'Today' : date === yesterday ? 'Yesterday' : '')
   // the two newest checklists get a button of their own: usually today's and yesterday's
   const newest = days?.slice(0, 2) ?? []
+  const learntCount = (days ?? []).filter((d) => learnt[d.date]).length
   const missed = (days ?? []).reduce((n, d) => n + (results[d.date]?.missed.length ?? 0), 0)
 
   return (
@@ -113,15 +125,53 @@ function Checklists({ uid }: { uid: string }) {
         </section>
       )}
 
+      {days && days.length > 0 && (
+        <section className="flex flex-wrap items-center gap-4 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
+          <div className="min-w-0 flex-1 basis-64">
+            <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">Word banks</h2>
+            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400" aria-live="polite">
+              {learntCount === 0
+                ? 'Mark a checklist as learnt and its words are added to your vocabulary, synonyms, antonyms, idioms, phrasal verbs and one-word banks.'
+                : `The words of ${learntCount === 1 ? 'the checklist' : `the ${learntCount} checklists`} you marked as learnt, sorted into banks.`}
+            </p>
+          </div>
+          {learntCount > 0 && (
+            <div className="flex gap-2 text-sm font-semibold">
+              <Link to="/english/daily-checklist/banks" className="rounded-xl bg-slate-100 dark:bg-slate-700 px-4 py-2 text-slate-700 dark:text-slate-200 transition hover:bg-slate-200 dark:hover:bg-slate-600">
+                Open banks
+              </Link>
+              <Link to="/english/daily-checklist/play?bank=all" className="rounded-xl bg-indigo-600 px-4 py-2 text-white transition hover:bg-indigo-500">
+                Play all
+              </Link>
+            </div>
+          )}
+        </section>
+      )}
+
       {days && (
         <section>
-          <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">History</h2>
+          <div className="flex items-baseline justify-between gap-3">
+            <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">History</h2>
+            {days.length > 0 && (
+              <p className="text-sm text-slate-500 dark:text-slate-400">
+                {learntCount} of {days.length} learnt
+              </p>
+            )}
+          </div>
           {days.length === 0 ? (
             <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">No checklists yet. Upload today's PDF to start your history.</p>
           ) : (
             <ul className="mt-3 space-y-3">
               {days.slice(0, shown).map((d) => (
-                <DayRow key={d.date} day={d} result={results[d.date]} label={labelOf(d.date)} onDelete={() => void remove(d.date)} />
+                <DayRow
+                  key={d.date}
+                  day={d}
+                  result={results[d.date]}
+                  label={labelOf(d.date)}
+                  learnt={!!learnt[d.date]}
+                  onToggleLearnt={() => setLearnt(setDayLearnt(d.date, !learnt[d.date]))}
+                  onDelete={() => void remove(d.date)}
+                />
               ))}
             </ul>
           )}
@@ -150,7 +200,16 @@ function Chip({ to, strong = false, children }: { to: string; strong?: boolean; 
   )
 }
 
-function DayRow({ day, result, label, onDelete }: { day: ChecklistSummary; result?: DayResult; label: string; onDelete: () => void }) {
+interface DayRowProps {
+  day: ChecklistSummary
+  result?: DayResult
+  label: string
+  learnt: boolean
+  onToggleLearnt: () => void
+  onDelete: () => void
+}
+
+function DayRow({ day, result, label, learnt, onToggleLearnt, onDelete }: DayRowProps) {
   const { vocab, idiom, phrasal, oneword } = day.counts
   return (
     <li className="flex flex-wrap items-center gap-x-4 gap-y-3 rounded-2xl bg-white dark:bg-slate-800 px-5 py-4 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
@@ -163,7 +222,7 @@ function DayRow({ day, result, label, onDelete }: { day: ChecklistSummary; resul
           {vocab} vocabulary, {idiom} idioms, {phrasal} phrasal verbs, {oneword} one-word
         </p>
         <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
-          {result ? (
+          {result && result.plays > 0 ? (
             <>
               Played {result.plays === 1 ? 'once' : `${result.plays} times`}, right first time: best <span className="font-semibold text-emerald-600 dark:text-emerald-400">{result.best}%</span>, last {result.last}%
             </>
@@ -172,7 +231,8 @@ function DayRow({ day, result, label, onDelete }: { day: ChecklistSummary; resul
           )}
         </p>
       </div>
-      <div className="flex items-center gap-2 text-sm font-semibold">
+      <div className="flex flex-wrap items-center gap-2 text-sm font-semibold">
+        <LearntButton on={learnt} onToggle={onToggleLearnt} />
         <Link to={`/english/daily-checklist/${day.date}`} className="rounded-xl bg-slate-100 dark:bg-slate-700 px-4 py-2 text-slate-700 dark:text-slate-200 transition hover:bg-slate-200 dark:hover:bg-slate-600">
           Learn
         </Link>
