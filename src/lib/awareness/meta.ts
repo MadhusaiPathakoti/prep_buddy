@@ -85,4 +85,6 @@ export const BANKING_CHAPTERS: CaChapterMeta[] = [
   { id: 'insurance-principles', number: 48, title: 'Insurance: History, Principles & Terms', tagline: 'Seven principles, policy types and key words', icon: '☂️', theme: 'fuchsia' },
   { id: 'jan-samarth-credit', number: 49, title: 'Jan Samarth & Credit Schemes', tagline: 'KCC, PMEGP, SVANidhi, start-up and export loans', icon: '🤝', theme: 'lime' },
   { id: 'small-savings', number: 50, title: 'Small Savings & Welfare Schemes', tagline: 'PPF, SSY, SCSS, NSC, KVP, NPS Vatsalya and gold', icon: '🐖', theme: 'slate' },
+  { id: 'economy-tax-basics', number: 51, title: 'Economy & Tax Basics', tagline: 'GDP, deficits, GST, income tax, markets and core industries', icon: '🧾', theme: 'amber' },
+  { id: 'ids-portals', number: 52, title: 'ID Numbers & Portals', tagline: 'How many digits, and who runs which portal', icon: '🆔', theme: 'cyan' },
 ]

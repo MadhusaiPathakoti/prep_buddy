@@ -1,0 +1,279 @@
+{
+  "id": "space-science",
+  "sections": [
+    {
+      "id": "isro-basics",
+      "title": "ISRO: People, Places and Companies",
+      "icon": "🛰️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**ISRO** was formed on **15 August 1969**. Its headquarters is in **Bengaluru**. It grew out of **INCOSPAR** (1962), started by **Dr Vikram Sarabhai**, the father of India’s space programme. It works under the **Department of Space**, which reports to the Prime Minister."
+        },
+        {
+          "type": "table",
+          "title": "Who does what",
+          "headers": ["Body", "Job"],
+          "rows": [
+            ["Antrix Corporation (1992)", "First commercial arm of ISRO"],
+            ["NewSpace India Limited, NSIL (2019)", "Present commercial arm: sells launches and satellites"],
+            ["IN-SPACe (2020)", "Permits and promotes private space companies; at Ahmedabad"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Centres and cities",
+          "rows": [
+            ["Satish Dhawan Space Centre", "Sriharikota, Andhra Pradesh: launches"],
+            ["Vikram Sarabhai Space Centre", "Thiruvananthapuram: rockets"],
+            ["U R Rao Satellite Centre", "Bengaluru: satellites"],
+            ["Space Applications Centre", "Ahmedabad: payloads"],
+            ["National Remote Sensing Centre", "Hyderabad: satellite pictures"],
+            ["Master Control Facility", "Hassan, Karnataka"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Three bodies, three jobs",
+          "phrase": "Antrix is old, NSIL sells, IN-SPACe says yes.",
+          "letters": [
+            ["Antrix", "Old commercial arm, 1992"],
+            ["NSIL", "Sells launches now, 2019"],
+            ["IN-SPACe", "Says yes to private firms, 2020"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isro-missions",
+      "title": "ISRO Missions in Order",
+      "icon": "🚀",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Milestones",
+          "items": [
+            ["1975", "Aryabhata, first Indian satellite, launched by the Soviet Union"],
+            ["1980", "Rohini, first satellite put in orbit by an Indian rocket (SLV-3)"],
+            ["1981", "APPLE (Ariane Passenger Payload Experiment), first communication satellite"],
+            ["2008", "Chandrayaan-1 is launched; it finds water on the Moon"],
+            ["2013–14", "Mangalyaan reaches Mars in the first attempt"],
+            ["2017", "PSLV-C37 puts 104 satellites in orbit in one launch"],
+            ["23 Aug 2023", "Chandrayaan-3 lands near the Moon’s south pole; first country there"],
+            ["Sept 2023", "Aditya-L1 is launched to study the Sun"],
+            ["1 Jan 2024", "XPoSat is launched on PSLV-C58 to study X-rays from space"],
+            ["Jan 2025", "SpaDeX: India becomes the fourth country to dock satellites"],
+            ["July 2025", "NISAR, an Earth satellite made with NASA"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Next in line",
+          "rows": [
+            ["Gaganyaan", "First Indian human spaceflight; its first flight without crew had not happened by November 2026"],
+            ["Venus Orbiter Mission", "Planned for 2028"],
+            ["Chandrayaan-4", "To bring back Moon samples"],
+            ["TRISHNA", "Heat-mapping satellite with CNES of France"],
+            ["Bharatiya Antariksh Station", "India’s own space station, planned by 2035"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "National Space Day",
+          "text": "**23 August**, the day Chandrayaan-3 landed. The landing spot is named **Shiv Shakti Point**."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "How far is Aditya-L1?",
+          "text": "It sits at the **L1 point, about 15 lakh km (1.5 million km)** from Earth, towards the Sun. The **James Webb** telescope is also 15 lakh km away, but at **L2**, on the other side."
+        }
+      ]
+    },
+    {
+      "id": "rockets",
+      "title": "Rockets, NavIC and Private Space",
+      "icon": "🧨",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "ISRO rockets",
+          "headers": ["Rocket", "Remember"],
+          "rows": [
+            ["PSLV", "The workhorse; four stages, solid and liquid in turn"],
+            ["GSLV", "Has a cryogenic upper stage"],
+            ["LVM3", "The heaviest; used for Chandrayaan-3 and chosen for Gaganyaan"],
+            ["SSLV", "Small satellites up to 500 kg"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Small to heavy",
+          "phrase": "Some People Go Last",
+          "letters": [
+            ["S", "SSLV: smallest"],
+            ["P", "PSLV"],
+            ["G", "GSLV"],
+            ["L", "LVM3: heaviest"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Private firsts",
+          "items": ["**Vikram-S** by **Skyroot** (November 2022): first private Indian rocket", "**Agnibaan SOrTeD** by **Agnikul Cosmos** (May 2024): first rocket with a single-piece 3D-printed engine", "**NavIC** = Navigation with Indian Constellation, India’s own GPS"]
+        }
+      ]
+    },
+    {
+      "id": "world-missions",
+      "title": "Missions of Other Countries",
+      "icon": "🌌",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Mission and target",
+          "headers": ["Mission", "Agency", "Target"],
+          "rows": [
+            ["James Webb Telescope (2021)", "NASA, ESA, Canada", "Early stars and galaxies"],
+            ["Psyche", "NASA", "Metal-rich asteroid between Mars and Jupiter"],
+            ["Lucy", "NASA", "Trojan asteroids of Jupiter"],
+            ["Dragonfly", "NASA", "Titan, Saturn’s largest moon"],
+            ["PUNCH", "NASA", "The Sun"],
+            ["Europa Clipper", "NASA", "Europa, a moon of Jupiter"],
+            ["Gaia", "ESA", "Map of the stars"],
+            ["EarthCARE", "ESA and JAXA (Japan)", "Clouds and climate"],
+            ["Hope (2020)", "UAE, launched from Japan", "Mars"],
+            ["Artemis", "NASA", "Taking people back to the Moon"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "People in space",
+          "items": ["**Yuri Gagarin** (USSR), first human in space, 1961", "**Valentina Tereshkova** (USSR), first woman, 1963", "**Neil Armstrong** (USA), first on the Moon, 1969", "**Rakesh Sharma**, first Indian, 1984", "**Kalpana Chawla**, first woman born in India, 1997", "**Shubhanshu Shukla**, first Indian on the International Space Station, 2025", "**Valeri Polyakov** (Russia), longest single spaceflight: 437 days"]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Space agencies",
+          "text": "NASA: USA. ESA: Europe. JAXA: Japan. CNES: France. Roscosmos: Russia. CNSA: China."
+        }
+      ]
+    },
+    {
+      "id": "solar-system",
+      "title": "Solar System Facts",
+      "icon": "🪐",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Superlatives",
+          "rows": [
+            ["Largest planet", "Jupiter"],
+            ["Hottest planet", "Venus"],
+            ["Smallest planet", "Mercury"],
+            ["Red planet", "Mars"],
+            ["Largest moon", "Ganymede, a moon of Jupiter"],
+            ["Moon with a thick atmosphere", "Titan, of Saturn"],
+            ["Planet with the most moons", "Saturn"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Planets in order",
+          "phrase": "My Very Easy Method Just Speeds Up Naming",
+          "letters": [
+            ["M", "Mercury"],
+            ["V", "Venus"],
+            ["E", "Earth"],
+            ["M", "Mars"],
+            ["J", "Jupiter"],
+            ["S", "Saturn"],
+            ["U", "Uranus"],
+            ["N", "Neptune"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Pluto",
+          "text": "In **2006** the **International Astronomical Union** made Pluto a **dwarf planet**. So there are now eight planets."
+        }
+      ]
+    },
+    {
+      "id": "science-terms",
+      "title": "Science Words, Deep Sea and Poles",
+      "icon": "🔬",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Short forms",
+          "rows": [
+            ["LIDAR", "Light Detection and Ranging"],
+            ["FLOPS", "Floating-point Operations Per Second (computer speed)"],
+            ["GPT (in ChatGPT)", "Generative Pre-trained Transformer"],
+            ["ICE (in vehicles)", "Internal Combustion Engine"],
+            ["GLOF", "Glacial Lake Outburst Flood"],
+            ["BioE3", "Biotechnology for Economy, Environment and Employment"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Things asked",
+          "items": ["**Large Hadron Collider:** largest particle collider, at CERN near Geneva, **Switzerland**", "**Father of the atomic bomb:** J. Robert Oppenheimer", "**National Quantum Mission:** 8 years, 2023–24 to 2030–31", "**Nano urea:** first sold by **IFFCO**"]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Deep sea and poles",
+          "rows": [
+            ["Samudrayaan", "India’s first crewed deep-sea mission, under the Deep Ocean Mission"],
+            ["Matsya 6000", "The submersible: 3 people, down to 6,000 m; made by NIOT, Chennai"],
+            ["Maitri and Bharati", "Indian stations in Antarctica"],
+            ["Himadri", "Indian station in the Arctic, at Ny-Ålesund, Norway"],
+            ["NCPOR", "Polar research centre, Goa"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "South or north?",
+          "phrase": "Maitri and Bharati are at the bottom; Himadri is high up.",
+          "letters": [
+            ["M, B", "Maitri, Bharati: Antarctica (south)"],
+            ["H", "Himadri: Arctic (north)"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["ISRO: 15 August 1969, Bengaluru", "NSIL is the present commercial arm of ISRO", "IN-SPACe permits private space companies", "First satellite: Aryabhata, 1975", "National Space Day: 23 August", "Aditya-L1 is 15 lakh km away", "SpaDeX: India is the fourth country to dock", "TRISHNA is with CNES, France", "James Webb is at L2", "Psyche: between Mars and Jupiter", "Dragonfly goes to Titan", "Largest moon: Ganymede (Jupiter)", "Pluto became a dwarf planet in 2006", "Matsya 6000: three people, 6,000 m"],
+  "mindmap": {
+    "center": "Space and Science",
+    "branches": [
+      {
+        "label": "ISRO",
+        "children": ["1969, Bengaluru", "NSIL: commercial arm", "IN-SPACe: private firms"]
+      },
+      {
+        "label": "Missions",
+        "children": ["Aryabhata 1975", "Chandrayaan-3: 2023", "Aditya-L1: Sun", "SpaDeX: docking"]
+      },
+      {
+        "label": "Rockets",
+        "children": ["PSLV: workhorse", "LVM3: heaviest", "Vikram-S: private"]
+      },
+      {
+        "label": "World missions",
+        "children": ["Psyche: asteroid", "Dragonfly: Titan", "Hope: UAE to Mars"]
+      },
+      {
+        "label": "Solar system",
+        "children": ["Ganymede: largest moon", "Venus: hottest", "Pluto: dwarf, 2006"]
+      },
+      {
+        "label": "Sea and poles",
+        "children": ["Matsya 6000", "Maitri, Bharati", "Himadri: Arctic"]
+      }
+    ]
+  }
+}

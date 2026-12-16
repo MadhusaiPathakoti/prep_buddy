@@ -1,0 +1,265 @@
+{
+  "id": "companies",
+  "sections": [
+    {
+      "id": "foreign-banks",
+      "title": "Foreign Banks and Their Countries",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Almost every paper has one question such as “**BNP Paribas belongs to which country?**” The bank’s name often hides the clue."
+        },
+        {
+          "type": "table",
+          "title": "Banks by country",
+          "headers": ["Country", "Banks"],
+          "rows": [
+            ["UK", "HSBC, Barclays, Standard Chartered"],
+            ["USA", "Citibank, JPMorgan Chase, Bank of America, Goldman Sachs"],
+            ["Germany", "Deutsche Bank, Commerzbank"],
+            ["France", "BNP Paribas, Crédit Agricole, Société Générale"],
+            ["Switzerland", "UBS"],
+            ["Japan", "Sumitomo Mitsui (SMBC), MUFG, Mizuho"],
+            ["Singapore", "DBS, OCBC, UOB"],
+            ["Netherlands", "Rabobank, ING"],
+            ["Russia", "Sberbank, VTB, Gazprombank"],
+            ["Mauritius", "SBM Bank"],
+            ["South Korea", "Shinhan, Woori, KEB Hana, NongHyup"],
+            ["UAE", "Emirates NBD, First Abu Dhabi Bank, Mashreq"],
+            ["Bangladesh", "Sonali Bank"],
+            ["Canada", "Scotiabank"],
+            ["China", "ICBC, Bank of China"],
+            ["Belgium", "Antwerp Diamond Bank (closed)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Three Singapore banks",
+          "phrase": "DOU",
+          "letters": [
+            ["D", "DBS"],
+            ["O", "OCBC"],
+            ["U", "UOB"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "In the news",
+          "text": "**Sumitomo Mitsui (Japan)** became the largest shareholder of **YES Bank**. **Temasek** is the investment company of the government of **Singapore**."
+        }
+      ]
+    },
+    {
+      "id": "brands",
+      "title": "Brands and Their Owners",
+      "icon": "🏷️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Who owns it?",
+          "headers": ["Brand", "Owner"],
+          "rows": [
+            ["Instagram, WhatsApp, Threads, Llama", "Meta"],
+            ["Android, YouTube, Gemini", "Google (Alphabet)"],
+            ["ChatGPT", "OpenAI"],
+            ["Copilot, LinkedIn", "Microsoft"],
+            ["Arattai", "Zoho"],
+            ["Telegram", "Pavel Durov"],
+            ["Sprite", "Coca-Cola"],
+            ["Campa", "Reliance"],
+            ["Jawa motorcycles", "Classic Legends (Mahindra)"],
+            ["Speed 400 (Triumph)", "Made with Bajaj Auto"],
+            ["Akasa Air", "Started by Rakesh Jhunjhunwala and others"],
+            ["Blinkit (earlier Grofers)", "Eternal (Zomato)"],
+            ["Pincode", "PhonePe"],
+            ["Kuiper (satellite internet)", "Amazon"],
+            ["Starlink", "SpaceX"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Meta’s family",
+          "phrase": "WIT of Meta",
+          "letters": [
+            ["W", "WhatsApp"],
+            ["I", "Instagram"],
+            ["T", "Threads"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leaders",
+      "title": "Founders and CEOs of Indian Origin",
+      "icon": "👔",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "CEO and company",
+          "headers": ["Person", "Company"],
+          "rows": [
+            ["Satya Nadella", "Microsoft"],
+            ["Sundar Pichai", "Alphabet (Google)"],
+            ["Arvind Krishna", "IBM"],
+            ["Anil Chakravarthy", "Adobe (CEO from December 2026; before this, Shantanu Narayen)"],
+            ["Sanjay Mehrotra", "Micron Technology"],
+            ["Ajay Banga", "World Bank (President)"],
+            ["Elon Musk", "Tesla, SpaceX"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Founders",
+          "headers": ["Person", "Company"],
+          "rows": [
+            ["Deep Kalra", "MakeMyTrip"],
+            ["Deepinder Goyal", "Zomato"],
+            ["Falguni Nayar", "Nykaa"],
+            ["Shiv Nadar", "HCL"],
+            ["Narayana Murthy and others", "Infosys"],
+            ["Vijay Shekhar Sharma", "Paytm"],
+            ["Sridhar Vembu", "Zoho"],
+            ["Ritesh Agarwal", "OYO"],
+            ["Osamu Suzuki (late)", "Led Suzuki Motor, Japan"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Four tech chiefs",
+          "phrase": "Nadella is Micro, Pichai is Alpha, Krishna is Big Blue, Mehrotra has Memory.",
+          "letters": [
+            ["Nadella", "Microsoft"],
+            ["Pichai", "Alphabet"],
+            ["Krishna", "IBM"],
+            ["Mehrotra", "Micron, memory chips"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-companies",
+      "title": "Other Companies by Country",
+      "icon": "🌐",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Company and country",
+          "headers": ["Company", "Country"],
+          "rows": [
+            ["Holcim (cement), Nestlé", "Switzerland"],
+            ["Lafarge (cement)", "France"],
+            ["Total Energies, Airbus (head office)", "France"],
+            ["JCB cards", "Japan"],
+            ["Vestas", "Denmark"],
+            ["Kongsberg", "Norway"],
+            ["Samsung, Hyundai, LG", "South Korea"],
+            ["IKEA, Ericsson", "Sweden"],
+            ["Nokia", "Finland"],
+            ["Foxconn", "Taiwan"],
+            ["Siemens, SAP", "Germany"],
+            ["Philips", "Netherlands"],
+            ["Accenture (head office)", "Ireland"],
+            ["Temasek", "Singapore"],
+            ["SoftBank", "Japan"],
+            ["Saudi Aramco", "Saudi Arabia"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Nordic trio",
+          "phrase": "Denmark has wind, Sweden has furniture, Norway has ships.",
+          "letters": [
+            ["Denmark", "Vestas"],
+            ["Sweden", "IKEA"],
+            ["Norway", "Kongsberg"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Stock index and country",
+          "rows": [
+            ["Nikkei 225", "Japan"],
+            ["Hang Seng", "Hong Kong"],
+            ["FTSE 100", "UK"],
+            ["DAX", "Germany"],
+            ["CAC 40", "France"],
+            ["KOSPI", "South Korea"],
+            ["Dow Jones, Nasdaq", "USA"],
+            ["Shanghai Composite", "China"],
+            ["Nifty, Sensex", "India"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "start-up-words",
+      "title": "Start-up Words",
+      "icon": "🦄",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "By value",
+          "rows": [
+            ["Unicorn", "Private start-up worth USD 1 billion or more"],
+            ["Decacorn", "USD 10 billion or more"],
+            ["Hectocorn", "USD 100 billion or more"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Animals by zeros",
+          "phrase": "1, 10, 100",
+          "letters": [
+            ["1", "Unicorn"],
+            ["10", "Decacorn"],
+            ["100", "Hectocorn"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Money words",
+          "rows": [
+            ["Seed capital", "First money to start a business"],
+            ["Angel investor", "Rich person who gives early money"],
+            ["Venture capital", "Fund that invests in young firms"],
+            ["IPO", "First sale of shares to the public"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Trade bodies",
+          "text": "**CREDAI:** real estate. **FICCI, CII, ASSOCHAM:** industry. **NASSCOM:** IT. **AMFI:** mutual funds. **IBA:** banks."
+        }
+      ]
+    }
+  ],
+  "revision": ["BNP Paribas: France", "Sberbank: Russia", "DBS: Singapore", "SBM Bank: Mauritius", "SMBC: Japan", "UBS: Switzerland", "Temasek: Singapore", "Holcim: Switzerland; Lafarge: France", "Arattai: Zoho", "Threads: Meta", "Satya Nadella: Microsoft", "Shiv Nadar: HCL", "Unicorn: USD 1 billion", "CREDAI: real estate"],
+  "mindmap": {
+    "center": "Companies and Banks",
+    "branches": [
+      {
+        "label": "Foreign banks",
+        "children": ["BNP Paribas: France", "Sberbank: Russia", "DBS: Singapore", "SBM: Mauritius"]
+      },
+      {
+        "label": "Brands",
+        "children": ["Threads: Meta", "Arattai: Zoho", "Campa: Reliance"]
+      },
+      {
+        "label": "Leaders",
+        "children": ["Nadella: Microsoft", "Krishna: IBM", "Nadar: HCL"]
+      },
+      {
+        "label": "Countries",
+        "children": ["Holcim: Switzerland", "Temasek: Singapore", "Vestas: Denmark"]
+      },
+      {
+        "label": "Start-ups",
+        "children": ["Unicorn: $1 billion", "Seed capital: first money"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "id": "culture",
+  "sections": [
+    {
+      "id": "classical-languages",
+      "title": "Classical Languages",
+      "icon": "🗣️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The Government of India gives the status of **classical language** to very old languages with rich early writing. There are **11**. Five were added together in **October 2024**."
+        },
+        {
+          "type": "timeline",
+          "title": "When each got the status",
+          "items": [
+            ["2004", "Tamil: the first"],
+            ["2005", "Sanskrit"],
+            ["2008", "Telugu and Kannada"],
+            ["2013", "Malayalam"],
+            ["2014", "Odia"],
+            ["2024", "Marathi, Bengali, Assamese, Pali and Prakrit"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "First six",
+          "phrase": "The South Takes Knowledge, Mostly Old",
+          "letters": [
+            ["T", "Tamil 2004"],
+            ["S", "Sanskrit 2005"],
+            ["T", "Telugu 2008"],
+            ["K", "Kannada 2008"],
+            ["M", "Malayalam 2013"],
+            ["O", "Odia 2014"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Five of 2024",
+          "phrase": "Mother Bought A Pair of Pens",
+          "letters": [
+            ["M", "Marathi"],
+            ["B", "Bengali"],
+            ["A", "Assamese"],
+            ["P, P", "Pali and Prakrit"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Not the Eighth Schedule",
+          "text": "The **Eighth Schedule** has **22** languages. **Pali and Prakrit** are classical but are **not** in the Eighth Schedule. **Hindi** is in the schedule but is not classical."
+        }
+      ]
+    },
+    {
+      "id": "dances",
+      "title": "Dances of India",
+      "icon": "💃",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Classical dances (Sangeet Natak Akademi lists eight)",
+          "headers": ["Dance", "State"],
+          "rows": [
+            ["Bharatanatyam", "Tamil Nadu"],
+            ["Kathak", "North India"],
+            ["Kathakali", "Kerala"],
+            ["Mohiniyattam", "Kerala"],
+            ["Kuchipudi", "Andhra Pradesh"],
+            ["Odissi", "Odisha"],
+            ["Manipuri", "Manipur"],
+            ["Sattriya", "Assam"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Two from Kerala",
+          "phrase": "Kathakali and Mohiniyattam are the Kerala pair.",
+          "letters": [
+            ["Kathakali", "Men in heavy make-up"],
+            ["Mohiniyattam", "Dance of the enchantress, by women"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Folk dances",
+          "rows": [
+            ["Garba, Dandiya", "Gujarat"],
+            ["Ghoomar", "Rajasthan"],
+            ["Bihu", "Assam"],
+            ["Lavani", "Maharashtra"],
+            ["Bhangra, Giddha", "Punjab"],
+            ["Fugdi, Dekhni", "Goa"],
+            ["Chhau", "Jharkhand, Odisha, West Bengal"],
+            ["Yakshagana", "Karnataka"],
+            ["Rouf", "Jammu and Kashmir"],
+            ["Cheraw (bamboo dance)", "Mizoram"],
+            ["Hojagiri", "Tripura"],
+            ["Padayani, Theyyam", "Kerala"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "festivals",
+      "title": "Festivals and Sports of States",
+      "icon": "🎉",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "State festivals asked in exams",
+          "headers": ["Festival", "Place"],
+          "rows": [
+            ["Hemis", "Ladakh"],
+            ["Behdienkhlam", "Meghalaya"],
+            ["Kharchi Puja", "Tripura"],
+            ["Hornbill", "Nagaland"],
+            ["Losar, Saga Dawa", "Sikkim"],
+            ["Wangala", "Meghalaya"],
+            ["Chapchar Kut", "Mizoram"],
+            ["Sammakka Saralamma Jatara (Medaram)", "Telangana"],
+            ["Pooram", "Thrissur, Kerala"],
+            ["Pongal", "Tamil Nadu"],
+            ["Konark Dance Festival and Sand Art Festival", "Odisha"],
+            ["Tansen Samaroh (music)", "Gwalior, Madhya Pradesh"],
+            ["Khajuraho Dance Festival", "Madhya Pradesh"],
+            ["Goa Carnival", "Goa, in February"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Bull and boat sports",
+          "rows": [
+            ["Jallikattu", "Tamil Nadu"],
+            ["Kambala (buffalo race)", "Karnataka"],
+            ["Maramadi / Kalappoottu (bull race)", "Kerala"],
+            ["Vallam Kali (boat race)", "Kerala"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "North-east festivals",
+          "phrase": "Horns in Nagaland, Kharchi in Tripura, Behdienkhlam in Meghalaya.",
+          "letters": [
+            ["Hornbill", "Nagaland, 1–10 December"],
+            ["Kharchi", "Tripura, July"],
+            ["Behdienkhlam", "Meghalaya, July"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gi-tags",
+      "title": "GI Tags and Crafts",
+      "icon": "🏷️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**GI** means **Geographical Indication**. It shows that a product comes from a certain place. The law is the **GI Act, 1999**. The registry is in **Chennai**. The first Indian GI was **Darjeeling tea (2004–05)**. A GI tag is valid for **10 years** and can be renewed."
+        },
+        {
+          "type": "table",
+          "title": "Product and state",
+          "headers": ["Product", "State"],
+          "rows": [
+            ["Pochampally Ikat", "Telangana"],
+            ["Patola saree (Patan)", "Gujarat"],
+            ["Kanjivaram silk", "Tamil Nadu"],
+            ["Paithani saree", "Maharashtra"],
+            ["Chanderi and Maheshwari saree", "Madhya Pradesh"],
+            ["Kasuti embroidery", "Karnataka"],
+            ["Mysore silk", "Karnataka"],
+            ["Longpi pottery", "Manipur"],
+            ["Phulkari", "Punjab"],
+            ["Pashmina", "Jammu and Kashmir"],
+            ["Muga silk", "Assam"],
+            ["Madhubani painting", "Bihar"],
+            ["Pattachitra", "Odisha and West Bengal"],
+            ["Warli painting", "Maharashtra"],
+            ["Alphonso mango", "Ratnagiri and Devgad, Maharashtra"],
+            ["Blue pottery", "Jaipur, Rajasthan"],
+            ["Kalamkari", "Andhra Pradesh"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Three sarees",
+          "phrase": "Patola from Patan, Pochampally from Telangana, Paithani from Paithan.",
+          "letters": [
+            ["Patola", "Gujarat"],
+            ["Pochampally", "Telangana"],
+            ["Paithani", "Maharashtra"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monuments",
+      "title": "Monuments and Famous Places",
+      "icon": "🛕",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Where is it?",
+          "headers": ["Monument", "Place"],
+          "rows": [
+            ["Modhera Sun Temple", "Gujarat (also India’s first village on solar power all day)"],
+            ["Konark Sun Temple", "Odisha"],
+            ["Dhamek Stupa", "Sarnath, Uttar Pradesh"],
+            ["Great Stupa", "Sanchi, Madhya Pradesh"],
+            ["Bibi-ka-Maqbara", "Chhatrapati Sambhajinagar (Aurangabad), Maharashtra; looks like the Taj Mahal"],
+            ["Kumbhalgarh Fort wall, the “Great Wall of India”", "Rajasthan"],
+            ["Living root bridges", "Meghalaya"],
+            ["Khuda Bakhsh Library", "Patna, Bihar"],
+            ["Nehru Memorial (now Prime Ministers’ Museum)", "New Delhi"],
+            ["Dhubri, Kamakhya", "Assam"],
+            ["Brihadeeswarar Temple", "Thanjavur, Tamil Nadu"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Style and maker",
+          "rows": [
+            ["Nagara", "North Indian temple style; Ram Temple, Ayodhya"],
+            ["Dravida", "South Indian temple style"],
+            ["Vesara", "Mix of the two; Deccan"],
+            ["Old Parliament House", "Edwin Lutyens and Herbert Baker"],
+            ["New Parliament House", "Bimal Patel; built by Tata Projects"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Temple styles",
+          "phrase": "N for North, D for Down south, V for Very mixed.",
+          "letters": [
+            ["N", "Nagara"],
+            ["D", "Dravida"],
+            ["V", "Vesara"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Classical languages: 11", "Tamil was the first, in 2004", "Pali and Prakrit are not in the Eighth Schedule", "Eight classical dances in the Akademi list", "Sattriya: Assam", "Hemis: Ladakh", "Behdienkhlam: Meghalaya", "Kharchi Puja: Tripura", "GI = Geographical Indication; registry at Chennai", "First GI: Darjeeling tea", "Pochampally: Telangana; Patola: Gujarat", "Longpi pottery: Manipur", "Ram Temple style: Nagara", "Modhera Sun Temple: Gujarat"],
+  "mindmap": {
+    "center": "Culture and GI Tags",
+    "branches": [
+      {
+        "label": "Classical languages",
+        "children": ["Tamil: 2004", "Odia: 2014", "Five more in 2024"]
+      },
+      {
+        "label": "Dances",
+        "children": ["Sattriya: Assam", "Kathakali: Kerala", "Fugdi: Goa"]
+      },
+      {
+        "label": "Festivals",
+        "children": ["Hemis: Ladakh", "Kharchi: Tripura", "Hornbill: Nagaland"]
+      },
+      {
+        "label": "GI tags",
+        "children": ["Pochampally: Telangana", "Patola: Gujarat", "Longpi: Manipur"]
+      },
+      {
+        "label": "Monuments",
+        "children": ["Modhera: Gujarat", "Dhamek: Sarnath", "Nagara: Ram Temple"]
+      }
+    ]
+  }
+}

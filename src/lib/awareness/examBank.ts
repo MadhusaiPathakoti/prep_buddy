@@ -1,6 +1,7 @@
 // The Banking Awareness "exam question bank": MCQs imported from question-bank PDFs (scripts/bank-import), kept apart from
 // the chapter questions of the Banking book because they have five options, a topic instead of a chapter, and mix
-// current affairs with banking. This file holds the pure logic; the screens are src/pages/awareness/exam/*.
+// current affairs with banking. Questions recalled from past papers (src/data/awareness-bank/past-papers) are part of it too.
+// This file holds the pure logic; the screens are src/pages/awareness/exam/*.
 //
 // Saved in this browser (the first three also follow a signed-in user, see src/lib/sync/collections.ts):
 //   prepbuddy:favorites:banking-exam-bank   favourites (id -> ISO time)
@@ -20,7 +21,7 @@ export const PRACTICE_GAME_ID = 'banking-exam-practice'
 export const examLearn = createLearnStore(EXAM_BANK_KEY)
 export const examStats = createStatsStore(EXAM_BANK_KEY)
 
-export type ExamSource = 'ibps1' | 'ibps2' | 'sbi1' | 'sbi2' | 'digital' | 'terms'
+export type ExamSource = 'ibps1' | 'ibps2' | 'sbi1' | 'sbi2' | 'digital' | 'terms' | 'pyq'
 
 export const SOURCE_LABEL: Record<ExamSource, string> = {
   ibps1: 'IBPS PO Mains · Part 1',
@@ -29,6 +30,7 @@ export const SOURCE_LABEL: Record<ExamSource, string> = {
   sbi2: 'SBI Clerk Mains 2026 · Part 2',
   digital: 'Digital Awareness · IBPS PO Mains',
   terms: 'Banking terminology',
+  pyq: 'Previous-year papers 2016–2026',
 }
 
 export interface ExamQuestion {
@@ -41,10 +43,16 @@ export interface ExamQuestion {
   /** Lines starting with "• " are bullets; empty when the source gives no explanation. */
   explain: string
   src: ExamSource
-  /** Page of the source PDF. */
-  page: number
+  /** Page of the source PDF (every source but 'pyq'). */
+  page?: number
+  /** The paper a 'pyq' question was recalled from, e.g. "SBI PO Mains 2019". */
+  exam?: string
   topic: string
 }
+
+/** Where a question comes from, as shown under it. */
+export const sourceText = (q: Pick<ExamQuestion, 'src' | 'page' | 'exam'>): string =>
+  q.src === 'pyq' ? `Asked in ${q.exam} (memory-based)` : `${SOURCE_LABEL[q.src]}, p. ${q.page}`
 
 /** Recorded as the pick when the per-question clock runs out. */
 export const TIMED_OUT = -1
@@ -54,7 +62,7 @@ export interface ExamTopic {
   label: string
   icon: string
   theme: CaTheme
-  /** Banking & finance topics are the default everywhere; the rest is general current affairs from the same PDFs. */
+  /** Banking & finance topics are the default everywhere; the rest is general awareness. */
   group: 'banking' | 'general'
 }
 

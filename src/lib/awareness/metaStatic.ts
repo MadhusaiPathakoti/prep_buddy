@@ -10,6 +10,8 @@ export const GEOGRAPHY_CHAPTERS: CaChapterMeta[] = [
   { id: 'world-geography', number: 4, title: 'Straits, Gulfs & Sea Routes', tagline: 'Strategic waterways, canals and the countries around them', icon: '🧭', theme: 'sky' },
   { id: 'rivers-dams', number: 5, title: 'Rivers, Dams & Power Projects', tagline: 'River systems, major dams, hydro and floating solar plants', icon: '🏞️', theme: 'cyan' },
   { id: 'ports-airports', number: 6, title: 'Ports & Airports', tagline: 'Major seaports, new airports and connectivity projects', icon: '⚓', theme: 'indigo' },
+  { id: 'physical-geography', number: 7, title: 'Physical Geography', tagline: 'Peaks, passes, continents, weather, islands, lakes and AQI', icon: '⛰️', theme: 'slate' },
+  { id: 'crops-minerals-energy', number: 8, title: 'Crops, Minerals & Energy', tagline: 'Kharif and Rabi, top producers, power plants and refineries', icon: '⛏️', theme: 'orange' },
 ]
 
 /** Indian Polity, Schemes & Governance. */
@@ -19,6 +21,7 @@ export const POLITY_CHAPTERS: CaChapterMeta[] = [
   { id: 'government-schemes', number: 3, title: 'Flagship Government Schemes', tagline: 'Launch years, ministries, outlays and what the letters stand for', icon: '🇮🇳', theme: 'orange' },
   { id: 'psus', number: 4, title: 'Maharatna, Navratna & Miniratna PSEs', tagline: 'Status, criteria and headquarters of public sector companies', icon: '🏭', theme: 'slate' },
   { id: 'regulators', number: 5, title: 'Regulators & Statutory Bodies', tagline: 'SEBI, IRDAI, PFRDA, IFSCA, CCI, TRAI and more', icon: '⚖️', theme: 'violet' },
+  { id: 'commissions-boards', number: 6, title: 'Commissions, Boards & Committees', tagline: 'Article numbers, commodity boards, headquarters and who headed what', icon: '👥', theme: 'teal' },
 ]
 
 /** International Organisations & Summits. */
@@ -37,4 +40,10 @@ export const STATIC_GK_CHAPTERS: CaChapterMeta[] = [
   { id: 'awards', number: 3, title: 'Awards & Honours', tagline: 'Nobel, Bharat Ratna, film, literary, gallantry and sports awards', icon: '🏅', theme: 'orange' },
   { id: 'sports', number: 4, title: 'Sports: Trophies, Terms & Events', tagline: 'Cups, terms, venues and hosts of multi-sport events', icon: '🏆', theme: 'lime' },
   { id: 'revolutions', number: 5, title: 'Agricultural & Economic Revolutions', tagline: 'Green, White, Blue, Golden and the rest, with their fathers', icon: '🌾', theme: 'emerald' },
+  { id: 'defence', number: 6, title: 'Defence: Exercises, Missiles & Ships', tagline: 'Who trains with whom, missile ranges, warships and forces', icon: '🛡️', theme: 'slate' },
+  { id: 'space-science', number: 7, title: 'Space & Science', tagline: 'ISRO missions, rockets, planets and science short forms', icon: '🚀', theme: 'indigo' },
+  { id: 'reports-indices', number: 8, title: 'Reports & Indices', tagline: 'Who publishes which report, and India’s recent ranks', icon: '📊', theme: 'sky' },
+  { id: 'culture', number: 9, title: 'Culture, Festivals & GI Tags', tagline: 'Classical languages, dances, festivals, crafts and monuments', icon: '💃', theme: 'fuchsia' },
+  { id: 'firsts-history', number: 10, title: 'Firsts, Symbols & Modern History', tagline: 'First people, national symbols, viceroys and the freedom struggle', icon: '🥇', theme: 'violet' },
+  { id: 'companies', number: 11, title: 'Companies, Brands & CEOs', tagline: 'Foreign banks and their countries, brand owners and founders', icon: '🏢', theme: 'teal' },
 ]

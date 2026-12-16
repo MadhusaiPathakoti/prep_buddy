@@ -1,0 +1,326 @@
+{
+  "id": "defence",
+  "sections": [
+    {
+      "id": "exercises-army",
+      "title": "Joint Exercises: Who Trains with Whom",
+      "icon": "🤝",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "India trains with friendly countries through **joint exercises**. The exam gives a name and asks the **partner country**, or gives the country and asks the name. Learn the army ones first; they are asked the most."
+        },
+        {
+          "type": "table",
+          "title": "Army and tri-service exercises",
+          "headers": ["Partner", "Exercise"],
+          "rows": [
+            ["Nepal", "Surya Kiran"],
+            ["USA", "Yudh Abhyas (army), Vajra Prahar (special forces), Tiger Triumph (tri-service)"],
+            ["Mongolia", "Nomadic Elephant"],
+            ["UK", "Ajeya Warrior"],
+            ["France", "Shakti"],
+            ["Russia", "Indra (tri-service)"],
+            ["Australia", "AustraHind"],
+            ["Japan", "Dharma Guardian"],
+            ["Sri Lanka", "Mitra Shakti"],
+            ["Bangladesh", "Sampriti"],
+            ["Maldives", "Ekuverin"],
+            ["Thailand", "Maitree"],
+            ["Indonesia", "Garuda Shakti"],
+            ["Malaysia", "Harimau Shakti"],
+            ["Vietnam", "VINBAX"],
+            ["Kazakhstan", "KAZIND"],
+            ["Kyrgyzstan", "Khanjar"],
+            ["Uzbekistan", "Dustlik"],
+            ["Oman", "Al Najah"],
+            ["UAE", "Desert Cyclone"],
+            ["Egypt", "Cyclone"],
+            ["Seychelles", "Lamitiye"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Nepal, Mongolia, Maldives",
+          "phrase": "The Sun shines on Nepal, the Elephant walks in Mongolia, and friends meet in Maldives.",
+          "letters": [
+            ["Surya", "Surya Kiran: Nepal"],
+            ["Elephant", "Nomadic Elephant: Mongolia, land of nomads"],
+            ["Friends", "Ekuverin (\"friends\"): Maldives"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Garuda or Garuda Shakti?",
+          "text": "**Garuda** is the air exercise with **France**. **Garuda Shakti** is the army exercise with **Indonesia**. **Shakti** alone is the army exercise with France."
+        }
+      ]
+    },
+    {
+      "id": "exercises-sea-air",
+      "title": "Naval and Air Exercises",
+      "icon": "✈️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Navy",
+          "headers": ["Exercise", "With"],
+          "rows": [
+            ["Malabar", "USA, Japan, Australia and India (the QUAD four)"],
+            ["Varuna", "France"],
+            ["Konkan", "UK"],
+            ["SIMBEX", "Singapore"],
+            ["SLINEX", "Sri Lanka"],
+            ["JIMEX", "Japan"],
+            ["AUSINDEX", "Australia"],
+            ["Naseem Al Bahr", "Oman"],
+            ["Samudra Shakti", "Indonesia"],
+            ["MILAN", "Many navies, hosted by India"],
+            ["La Perouse", "Many navies, led by France"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Air Force",
+          "headers": ["Exercise", "With"],
+          "rows": [
+            ["Garuda", "France"],
+            ["Indradhanush", "UK"],
+            ["Cope India", "USA"],
+            ["Veer Guardian", "Japan"],
+            ["Eastern Bridge", "Oman"],
+            ["Pitch Black", "Many air forces, hosted by Australia"],
+            ["Tarang Shakti", "Many air forces, hosted by India"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Three exercises with France",
+          "phrase": "Ships on Varuna, planes on Garuda, soldiers with Shakti.",
+          "letters": [
+            ["Varuna", "Navy: Varuna is the god of water"],
+            ["Garuda", "Air force: Garuda is a bird"],
+            ["Shakti", "Army: strength"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Not ours",
+          "text": "**Zapad** is a military exercise of **Russia and Belarus**. **RIMPAC** is the largest naval exercise and is led by the **USA** near Hawaii."
+        }
+      ]
+    },
+    {
+      "id": "missiles",
+      "title": "Missiles and Rocket Systems",
+      "icon": "🚀",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "India began its own missile programme in **1983** under **Dr A.P.J. Abdul Kalam**. It is called the **Integrated Guided Missile Development Programme (IGMDP)**. **DRDO** (set up in 1958, headquarters New Delhi) develops the missiles."
+        },
+        {
+          "type": "mnemonic",
+          "title": "The five missiles of IGMDP",
+          "phrase": "PATNA",
+          "letters": [
+            ["P", "Prithvi: surface to surface"],
+            ["A", "Agni: long-range ballistic"],
+            ["T", "Trishul: short-range surface to air"],
+            ["N", "Nag: anti-tank"],
+            ["A", "Akash: medium-range surface to air"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Names and ranges",
+          "headers": ["Missile", "What it is"],
+          "rows": [
+            ["Agni-V", "Over 5,000 km; the longest range among Indian missiles"],
+            ["Agni-Prime (Agni-P)", "1,000–2,000 km, new generation"],
+            ["Pralay", "150–500 km, surface to surface"],
+            ["BrahMos", "Supersonic cruise missile made with Russia; named after the Brahmaputra and Moskva rivers"],
+            ["Astra", "Air to air, beyond visual range"],
+            ["K-15 Sagarika", "Fired from submarines, about 750 km"],
+            ["K-4", "Fired from submarines, about 3,500 km"],
+            ["Rudram", "Anti-radiation: attacks enemy radars"],
+            ["Pinaka", "Multi-barrel rocket launcher"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Other countries",
+          "text": "**Iron Dome** is the air defence system of **Israel**. **S-400** is from **Russia**. **THAAD** and **Patriot** are from the **USA**."
+        }
+      ]
+    },
+    {
+      "id": "ships-aircraft",
+      "title": "Warships, Submarines and Aircraft",
+      "icon": "🚢",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Ships asked in exams",
+          "headers": ["Ship or class", "Remember"],
+          "rows": [
+            ["INS Vikrant", "First aircraft carrier built in India; Cochin Shipyard; commissioned 2 September 2022"],
+            ["INS Vikramaditya", "Aircraft carrier bought from Russia (was Admiral Gorshkov)"],
+            ["INS Arihant, INS Arighaat", "Nuclear submarines that carry ballistic missiles"],
+            ["Kalvari class (Project 75)", "Scorpene submarines: Kalvari, Khanderi, Karanj, Vela, Vagir, Vagsheer"],
+            ["Visakhapatnam class (Project 15B)", "Destroyers: Visakhapatnam, Mormugao, Imphal, Surat"],
+            ["Nilgiri class (Project 17A)", "Stealth frigates"],
+            ["INS Nistar", "First diving support vessel designed and built in India (Hindustan Shipyard, 2025)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Four destroyers of Project 15B",
+          "phrase": "Very Mighty Indian Ships",
+          "letters": [
+            ["V", "Visakhapatnam"],
+            ["M", "Mormugao"],
+            ["I", "Imphal"],
+            ["S", "Surat"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Aircraft and maker",
+          "rows": [
+            ["Tejas (Light Combat Aircraft)", "Hindustan Aeronautics Limited (HAL), India"],
+            ["Rafale", "Dassault Aviation, France"],
+            ["Apache and Chinook helicopters", "Boeing, USA"],
+            ["C-295 transport aircraft", "Airbus with Tata Advanced Systems, made at Vadodara"],
+            ["Sukhoi Su-30MKI", "Russian design, built under licence by HAL"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Shipyards and defence companies",
+          "rows": [
+            ["Mazagon Dock (MDL)", "Mumbai; destroyers and Scorpene submarines"],
+            ["Garden Reach (GRSE)", "Kolkata"],
+            ["Cochin Shipyard (CSL)", "Kochi"],
+            ["Hindustan Shipyard (HSL)", "Visakhapatnam"],
+            ["Bharat Dynamics (BDL)", "Hyderabad; missiles"],
+            ["BEML", "Bengaluru; under the Ministry of Defence"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forces",
+      "title": "Central Armed Police Forces and Operations",
+      "icon": "🛡️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "These forces work under the **Ministry of Home Affairs**, not the Ministry of Defence. A common question is which force guards which border or place."
+        },
+        {
+          "type": "table",
+          "title": "Who guards what",
+          "headers": ["Force", "Job", "Raised"],
+          "rows": [
+            ["BSF", "Borders with Pakistan and Bangladesh", "1965"],
+            ["ITBP", "Border with China", "1962"],
+            ["SSB", "Borders with Nepal and Bhutan", "1963"],
+            ["Assam Rifles", "Border with Myanmar; oldest of these forces", "1835"],
+            ["CISF", "Airports, sea ports, metro, industries", "1969"],
+            ["CRPF", "Law and order inside the country; largest", "1939"],
+            ["NSG", "Black Cats; anti-terror and anti-hijack", "1984"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Operations",
+          "headers": ["Operation", "What it was"],
+          "rows": [
+            ["Brahma", "Help to Myanmar after the March 2025 earthquake"],
+            ["Dost", "Help to Türkiye and Syria after the 2023 earthquake"],
+            ["Ganga", "Indians brought back from Ukraine, 2022"],
+            ["Kaveri", "Indians brought back from Sudan, 2023"],
+            ["Ajay", "Indians brought back from Israel, 2023"],
+            ["Sindhu", "Indians brought back from Iran, 2025"],
+            ["Sindoor", "Strikes on terror camps, May 2025"],
+            ["Meghdoot", "Siachen, 1984"],
+            ["Vijay", "Kargil, 1999"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Service days",
+          "text": "**Army Day: 15 January. Navy Day: 4 December. Air Force Day: 8 October.**"
+        }
+      ]
+    },
+    {
+      "id": "pacts",
+      "title": "Defence Pacts and Firsts",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Agreements with the USA",
+          "rows": [
+            ["GSOMIA (2002)", "Sharing of military information"],
+            ["LEMOA (2016)", "Use of each other’s bases for fuel and repair"],
+            ["COMCASA (2018)", "Communications Compatibility and Security Agreement"],
+            ["BECA (2020)", "Sharing of maps and satellite data"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "US pacts in order",
+          "phrase": "Get Lunch, Coffee and Bread",
+          "letters": [
+            ["G", "GSOMIA 2002"],
+            ["L", "LEMOA 2016"],
+            ["C", "COMCASA 2018"],
+            ["B", "BECA 2020"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Firsts and groups",
+          "items": ["**First Chief of Defence Staff:** General Bipin Rawat (2020)", "**Field Marshals:** Sam Manekshaw (first) and K.M. Cariappa", "**First Defence Minister of free India:** Sardar Baldev Singh", "**AUKUS (2021):** Australia, UK and USA; Australia gets nuclear-powered submarines", "**NATO** was formed by the Washington Treaty, 1949"]
+        }
+      ]
+    }
+  ],
+  "revision": ["Surya Kiran: Nepal", "Yudh Abhyas and Tiger Triumph: USA", "Nomadic Elephant: Mongolia", "Varuna (navy), Garuda (air), Shakti (army): France", "Garuda Shakti: Indonesia", "Pitch Black is hosted by Australia", "BrahMos: India and Russia", "Pralay range: 150–500 km", "IGMDP five: PATNA", "INS Vikrant: Cochin Shipyard, 2022", "Kalvari class = Scorpene submarines, Project 75", "CISF guards airports and sea ports", "NSG was raised in 1984", "COMCASA: 2018, with the USA"],
+  "mindmap": {
+    "center": "Defence",
+    "branches": [
+      {
+        "label": "Army exercises",
+        "children": ["Surya Kiran: Nepal", "Yudh Abhyas: USA", "Nomadic Elephant: Mongolia", "Garuda Shakti: Indonesia"]
+      },
+      {
+        "label": "Sea and air",
+        "children": ["Malabar: QUAD four", "Varuna, Garuda: France", "Pitch Black: Australia"]
+      },
+      {
+        "label": "Missiles",
+        "children": ["PATNA: five of IGMDP", "BrahMos: with Russia", "Pralay: 150–500 km"]
+      },
+      {
+        "label": "Ships",
+        "children": ["INS Vikrant: Kochi", "Kalvari: Project 75", "Project 15B destroyers"]
+      },
+      {
+        "label": "Police forces",
+        "children": ["BSF: Pakistan border", "ITBP: China border", "CISF: ports, airports", "NSG: 1984"]
+      },
+      {
+        "label": "Pacts",
+        "children": ["COMCASA 2018", "BECA 2020", "AUKUS 2021"]
+      }
+    ]
+  }
+}

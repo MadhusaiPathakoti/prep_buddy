@@ -1,0 +1,247 @@
+{
+  "id": "reports-indices",
+  "sections": [
+    {
+      "id": "un-reports",
+      "title": "Reports by the UN Family",
+      "icon": "🇺🇳",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The easiest mark in this topic is **who publishes the report**. India’s rank changes every year, but the publisher stays the same. Learn publishers first, ranks later."
+        },
+        {
+          "type": "table",
+          "title": "UN bodies",
+          "headers": ["Report or index", "Publisher"],
+          "rows": [
+            ["Human Development Report, HDI", "UNDP"],
+            ["Gender Inequality Index", "UNDP"],
+            ["Global Multidimensional Poverty Index", "UNDP with OPHI (Oxford)"],
+            ["World Investment Report", "UNCTAD"],
+            ["World Economic Situation and Prospects (WESP)", "UN DESA"],
+            ["Global Innovation Index", "WIPO"],
+            ["State of World Population", "UNFPA"],
+            ["State of the World’s Children", "UNICEF"],
+            ["World Cities Report", "UN-Habitat"],
+            ["State of Food Security and Nutrition (SOFI)", "FAO, with other UN bodies"],
+            ["Emissions Gap Report", "UNEP"],
+            ["Global Education Monitoring Report", "UNESCO"],
+            ["World of Work reports", "ILO"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "UNDP has three",
+          "phrase": "UNDP counts Human, Gender and Poor.",
+          "letters": [
+            ["Human", "Human Development Index"],
+            ["Gender", "Gender Inequality Index"],
+            ["Poor", "Multidimensional Poverty Index"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Gender Gap or Gender Inequality?",
+          "text": "**Gender Gap** Index is by the **World Economic Forum**. **Gender Inequality** Index is by the **UNDP**."
+        }
+      ]
+    },
+    {
+      "id": "bank-fund-wef",
+      "title": "World Bank, IMF, WTO and WEF",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Money institutions",
+          "headers": ["Publisher", "Reports"],
+          "rows": [
+            ["World Bank", "Global Economic Prospects, World Development Report, B-READY (took the place of Ease of Doing Business), Logistics Performance Index"],
+            ["IMF", "World Economic Outlook, Global Financial Stability Report, Fiscal Monitor"],
+            ["World Economic Forum (WEF)", "Global Gender Gap, Global Risks, Global Competitiveness (earlier), Energy Transition Index"],
+            ["WTO", "World Trade Report"],
+            ["ADB", "Asian Development Outlook"],
+            ["BIS", "Annual Economic Report"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Outlook or Prospects?",
+          "phrase": "IMF looks OUT; the Bank has PROSPECTS.",
+          "letters": [
+            ["Outlook", "World Economic Outlook: IMF"],
+            ["Prospects", "Global Economic Prospects: World Bank"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Know inside",
+          "rows": [
+            ["Logistics Performance Index", "Six parts: customs, infrastructure, international shipments, logistics quality, tracking, timeliness"],
+            ["National Logistics Policy target", "India among the top 25 in the LPI by 2030"],
+            ["Gender Gap Index", "Four parts: economy, education, health, politics"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "think-tanks",
+      "title": "Reports by Other Groups",
+      "icon": "📚",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Private groups and think tanks",
+          "headers": ["Index", "Publisher"],
+          "rows": [
+            ["Global Hunger Index", "Concern Worldwide and Welthungerhilfe"],
+            ["Global Peace Index, Global Terrorism Index", "Institute for Economics and Peace, Sydney"],
+            ["World Press Freedom Index", "Reporters Without Borders (RSF), Paris"],
+            ["Corruption Perceptions Index", "Transparency International, Berlin"],
+            ["World Happiness Report", "UN SDSN with Gallup and Oxford"],
+            ["SDG Index (Sustainable Development Report)", "UN SDSN"],
+            ["Global Liveability Index", "Economist Intelligence Unit (EIU)"],
+            ["Environmental Performance Index", "Yale and Columbia universities"],
+            ["Climate Change Performance Index", "Germanwatch and partners"],
+            ["Henley Passport Index", "Henley & Partners"],
+            ["Network Readiness Index", "Portulans Institute"],
+            ["World Competitiveness Ranking", "IMD, Switzerland"],
+            ["Global Forest Watch", "World Resources Institute"],
+            ["Living Planet Report", "WWF"],
+            ["Military expenditure, arms trade", "SIPRI, Sweden"],
+            ["Global Crypto Adoption Index", "Chainalysis"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Peace, Press, Perception",
+          "phrase": "IEP, RSF, TI",
+          "letters": [
+            ["Peace", "IEP (Institute for Economics and Peace)"],
+            ["Press", "RSF (Reporters Without Borders)"],
+            ["Perception", "TI (Transparency International)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "india-reports",
+      "title": "Reports Published in India",
+      "icon": "🇮🇳",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Who publishes",
+          "headers": ["Report or index", "Publisher"],
+          "rows": [
+            ["SDG India Index, Export Preparedness Index, State Health Index, Fiscal Health Index", "NITI Aayog"],
+            ["States’ Startup Ranking", "DPIIT"],
+            ["LEADS (logistics of states)", "Ministry of Commerce and Industry"],
+            ["NIRF (college ranking), AISHE", "Ministry of Education"],
+            ["Swachh Survekshan", "Ministry of Housing and Urban Affairs"],
+            ["Swachh Vayu Survekshan", "Ministry of Environment"],
+            ["National Family Health Survey (NFHS)", "Ministry of Health (done by IIPS, Mumbai)"],
+            ["Periodic Labour Force Survey (PLFS)", "National Statistics Office"],
+            ["EASE index for public banks", "Indian Banks’ Association"],
+            ["Economic Survey", "Department of Economic Affairs, Finance Ministry"],
+            ["NAFIS (rural finance survey)", "NABARD"],
+            ["India State of Forest Report", "Forest Survey of India, Dehradun"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "RBI reports",
+          "rows": [
+            ["Financial Stability Report", "Twice a year"],
+            ["Report on Trend and Progress of Banking", "Every year"],
+            ["Report on Currency and Finance", "Every year"],
+            ["Monetary Policy Report", "Twice a year"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Easy clue",
+          "text": "If it ranks **Indian states**, the answer is mostly **NITI Aayog**. If it ranks **cities on cleanliness**, it is **Housing and Urban Affairs**."
+        }
+      ]
+    },
+    {
+      "id": "ranks",
+      "title": "India’s Recent Ranks",
+      "icon": "📊",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Check the newest rank before your exam. These are the ranks reported up to **December 2026**."
+        },
+        {
+          "type": "table",
+          "title": "India’s rank",
+          "headers": ["Index", "India", "Edition"],
+          "rows": [
+            ["Global Peace Index", "127", "2026"],
+            ["World Press Freedom Index", "157", "2026"],
+            ["Global Hunger Index", "100 of 122", "2026"],
+            ["SDG Index", "94", "2026"],
+            ["Corruption Perceptions Index", "91", "2025"],
+            ["Global Innovation Index", "38 of 139", "2026"],
+            ["Gender Gap Index", "131 of 145", "2026"],
+            ["Human Development Index", "130 of 193", "2025 report"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Who is first",
+          "rows": [
+            ["Global Peace Index", "Iceland"],
+            ["Gender Gap Index", "Iceland"],
+            ["Global Innovation Index", "Switzerland"],
+            ["Press Freedom", "Norway"],
+            ["SDG Index", "Finland"],
+            ["Global Liveability Index 2026", "Copenhagen"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Cold countries win",
+          "phrase": "Iceland is calm and equal; Finland is sustainable; Norway writes freely.",
+          "letters": [
+            ["Iceland", "Peace and gender gap"],
+            ["Finland", "SDG Index"],
+            ["Norway", "Press freedom"],
+            ["Switzerland", "Innovation"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["HDI: UNDP", "Gender Gap Index: WEF", "Gender Inequality Index: UNDP", "World Economic Outlook: IMF", "Global Economic Prospects: World Bank", "B-READY took the place of Ease of Doing Business", "Global Innovation Index: WIPO", "Global Peace Index: IEP", "Press Freedom Index: RSF", "Global Hunger Index: Concern Worldwide and Welthungerhilfe", "World Investment Report: UNCTAD", "States’ Startup Ranking: DPIIT", "Swachh Survekshan: Housing and Urban Affairs", "Peace and gender gap: Iceland is first"],
+  "mindmap": {
+    "center": "Reports and Indices",
+    "branches": [
+      {
+        "label": "UN family",
+        "children": ["HDI: UNDP", "GII (innovation): WIPO", "WESP: UN DESA"]
+      },
+      {
+        "label": "Money bodies",
+        "children": ["WEO, GFSR: IMF", "GEP, B-READY: World Bank", "Gender Gap: WEF"]
+      },
+      {
+        "label": "Other groups",
+        "children": ["Hunger: Welthungerhilfe", "Peace: IEP", "Press: RSF", "Corruption: TI"]
+      },
+      {
+        "label": "India",
+        "children": ["SDG India: NITI Aayog", "Startup: DPIIT", "NIRF: Education"]
+      },
+      {
+        "label": "First place",
+        "children": ["Iceland: peace, gender", "Norway: press", "Switzerland: innovation"]
+      }
+    ]
+  }
+}

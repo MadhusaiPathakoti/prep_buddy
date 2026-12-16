@@ -1,7 +1,7 @@
 import type { ExamQuestion } from './examBank'
 
-// One file per topic, fetched only when an exam-bank page opens.
-const files = import.meta.glob<Omit<ExamQuestion, 'topic'>[]>('../../data/awareness-bank/banking/*.json', { import: 'default' })
+// One file per topic in each folder (the PDFs' questions and the past papers'), fetched only when an exam-bank page opens.
+const files = import.meta.glob<Omit<ExamQuestion, 'topic'>[]>(['../../data/awareness-bank/banking/*.json', '../../data/awareness-bank/past-papers/*.json'], { import: 'default' })
 
 let cache: Promise<ExamQuestion[]> | null = null
 

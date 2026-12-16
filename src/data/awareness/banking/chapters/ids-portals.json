@@ -1,0 +1,264 @@
+{
+  "id": "ids-portals",
+  "sections": [
+    {
+      "id": "digits",
+      "title": "How Many Digits?",
+      "icon": "🔢",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "These are quick one-mark questions. Learn the number next to the name."
+        },
+        {
+          "type": "table",
+          "title": "Personal numbers",
+          "headers": ["Number", "Digits or characters"],
+          "rows": [
+            ["Aadhaar", "12 digits"],
+            ["Virtual ID of Aadhaar", "16 digits"],
+            ["PAN", "10 characters (5 letters, 4 digits, 1 letter)"],
+            ["PRAN (pension, NPS)", "12 digits"],
+            ["UAN (EPF)", "12 digits"],
+            ["ABHA (health)", "14 digits"],
+            ["UDID (disability)", "18 characters"],
+            ["e-EPIC (voter card)", "10 characters"],
+            ["CIBIL score", "3 digits: 300 to 900"],
+            ["CKYC number", "14 digits"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "14 or 12?",
+          "phrase": "Health and Land take 14; Aadhaar, Pension and PF take 12.",
+          "letters": [
+            ["14", "ABHA, ULPIN, CKYC"],
+            ["12", "Aadhaar, PRAN, UAN"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Bank and business numbers",
+          "headers": ["Number", "Digits or characters"],
+          "rows": [
+            ["IFSC", "11; the fifth is always zero"],
+            ["MICR", "9 digits: city, bank, branch"],
+            ["UTR of RTGS", "22 characters"],
+            ["UTR of NEFT", "16 characters"],
+            ["SWIFT code", "8 or 11"],
+            ["LEI (Legal Entity Identifier)", "20"],
+            ["GSTIN", "15; has the PAN inside"],
+            ["ISIN", "12"],
+            ["CIN of a company", "21"],
+            ["ULPIN, or Bhu-Aadhaar (land)", "14"],
+            ["HUID (gold hallmark)", "6"],
+            ["Cheque number", "6"],
+            ["PIN code", "6"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Bank codes",
+          "phrase": "MICR 9, IFSC 11, GST 15, LEI 20, RTGS 22",
+          "letters": [
+            ["9", "MICR"],
+            ["11", "IFSC"],
+            ["15", "GSTIN"],
+            ["20", "LEI"],
+            ["22", "UTR of RTGS"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rbi-portals",
+      "title": "RBI Portals and Platforms",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Portal and use",
+          "headers": ["Portal", "Use"],
+          "rows": [
+            ["PRAVAAH (2024)", "Apply to the RBI for licences and approvals"],
+            ["UDGAM (2023)", "Search for unclaimed deposits"],
+            ["Daksh (2022)", "RBI’s own system to check banks"],
+            ["e-Kuber", "Core banking system of the RBI; auctions, money transfer to the DEA Fund"],
+            ["Sachet", "Complain about firms that take illegal deposits"],
+            ["CMS", "Complaint Management System for the Ombudsman"],
+            ["Retail Direct (2021)", "People can buy government bonds"],
+            ["NDS-OM", "Screen for trading government bonds; owned by the RBI, run by CCIL"],
+            ["CIMS", "Data warehouse of the RBI"],
+            ["MuleHunter.AI", "Finds mule accounts; by Reserve Bank Innovation Hub"],
+            ["ULI", "Unified Lending Interface; quick digital loans; owned by the RBI"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Which RBI portal?",
+          "phrase": "Pravaah to apply, Udgam to find, Sachet to warn.",
+          "letters": [
+            ["Pravaah", "Apply for approval"],
+            ["Udgam", "Find old deposits"],
+            ["Sachet", "Warn about illegal deposits"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Full forms",
+          "rows": [
+            ["PRAVAAH", "Platform for Regulatory Application, Validation and Authorisation"],
+            ["UDGAM", "Unclaimed Deposits – Gateway to Access Information"],
+            ["NDS-OM", "Negotiated Dealing System – Order Matching"],
+            ["CIMS", "Centralised Information Management System"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-regulators",
+      "title": "Portals of SEBI, IRDAI and PFRDA",
+      "icon": "📋",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Owner and portal",
+          "headers": ["Owner", "Portal", "Use"],
+          "rows": [
+            ["SEBI", "SCORES", "Complaints of investors"],
+            ["SEBI", "Saarthi", "App to learn about investing"],
+            ["SEBI", "Dharohar", "Digital archive of market history"],
+            ["IRDAI", "Bima Bharosa", "Insurance complaints"],
+            ["IEPFA with India Post Payments Bank", "Niveshak Didi", "Women teach money safety in villages"],
+            ["PFRDA", "Pension Sahayak", "AI help for pension complaints"],
+            ["DICGC", "Daava Soochak", "Depositors track their claim"],
+            ["EPFO", "Unified Member Portal", "Provident fund"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "SEBI’s SDS",
+          "phrase": "SEBI Scores, guides and stores",
+          "letters": [
+            ["Scores", "SCORES: complaints"],
+            ["guides", "Saarthi: app"],
+            ["stores", "Dharohar: archive"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "government-portals",
+      "title": "Government Portals",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Portal and owner",
+          "headers": ["Portal", "Owner and use"],
+          "rows": [
+            ["DigiLocker", "National e-Governance Division; keeps digital documents"],
+            ["BHASHINI", "Digital India; AI language translation"],
+            ["UMANG", "One app for many government services"],
+            ["CPGRAMS", "Public complaints; DARPG"],
+            ["BHAVISHYA", "Pension sanction and tracking; Department of Pension"],
+            ["Jeevan Pramaan", "Digital life certificate for pensioners"],
+            ["e-Shram (2021)", "Data of unorganised workers; Ministry of Labour"],
+            ["GeM (2016)", "Government buys goods and services"],
+            ["ONDC", "Open network for online shops; DPIIT"],
+            ["e-Jagriti", "Consumer complaints and cases; Consumer Affairs"],
+            ["MSME Samadhaan", "Late payment complaints of small firms"],
+            ["MSME Sambandh", "Watches government buying from small firms"],
+            ["NIRYAT", "Export and import data; Commerce Ministry"],
+            ["BIS Care", "App to check the gold hallmark"],
+            ["Mera Ration", "One Nation One Ration Card app"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Pension pair",
+          "phrase": "Bhavishya starts the pension, Jeevan keeps it alive.",
+          "letters": [
+            ["Bhavishya", "Pension sanction"],
+            ["Jeevan", "Life certificate"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "registries",
+      "title": "Registries and Networks",
+      "icon": "🗂️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Who keeps it?",
+          "headers": ["Registry or platform", "Kept by"],
+          "rows": [
+            ["Central KYC Records Registry (CKYCR)", "CERSAI"],
+            ["Security interest on property", "CERSAI, under the SARFAESI Act"],
+            ["CRILC (large loans, ₹5 crore and above)", "RBI"],
+            ["Credit scores", "Four companies: CIBIL, Equifax, Experian, CRIF High Mark"],
+            ["AePS, UPI, IMPS, NACH, RuPay", "NPCI"],
+            ["Bharat Connect (bill payment)", "NPCI Bharat BillPay (NBBL)"],
+            ["BHIM app", "NPCI BHIM Services (NBSL)"],
+            ["National Financial Switch (ATMs)", "NPCI"],
+            ["Account Aggregator", "RBI-licensed NBFC"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "TReDS platforms (bill discounting for MSMEs)",
+          "rows": [
+            ["RXIL", "SIDBI and NSE"],
+            ["M1xchange", "Mynd Solutions"],
+            ["Invoicemart", "A.TReDS: Axis Bank and mjunction"],
+            ["C2treds", "C2FO"],
+            ["DTX", "KredX"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "CERSAI does two jobs",
+          "phrase": "CERSAI keeps KYC and Collateral",
+          "letters": [
+            ["KYC", "CKYCR records"],
+            ["Collateral", "Property given as security"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Three NPCI companies",
+          "text": "**NIPL:** UPI abroad. **NBBL:** bill payments. **NBSL:** BHIM app."
+        }
+      ]
+    }
+  ],
+  "revision": ["ABHA: 14 digits", "ULPIN (Bhu-Aadhaar): 14", "UDID: 18; e-EPIC: 10", "PRAN, UAN and Aadhaar: 12", "IFSC: 11, fifth is zero", "UTR of RTGS: 22", "LEI: 20; GSTIN: 15", "PRAVAAH: RBI approvals", "UDGAM: unclaimed deposits", "SCORES: SEBI complaints", "BHAVISHYA: pension tracking", "NDS-OM and ULI are owned by the RBI", "CKYCR is kept by CERSAI", "DigiLocker: National e-Governance Division"],
+  "mindmap": {
+    "center": "IDs and Portals",
+    "branches": [
+      {
+        "label": "Digits",
+        "children": ["12: Aadhaar, PRAN", "14: ABHA, ULPIN", "18: UDID", "22: RTGS UTR"]
+      },
+      {
+        "label": "RBI portals",
+        "children": ["PRAVAAH: approvals", "UDGAM: old deposits", "Sachet: illegal deposits"]
+      },
+      {
+        "label": "Other regulators",
+        "children": ["SCORES: SEBI", "Bima Bharosa: IRDAI", "Niveshak Didi: IEPFA"]
+      },
+      {
+        "label": "Government",
+        "children": ["DigiLocker: NeGD", "BHAVISHYA: pension", "GeM: buying"]
+      },
+      {
+        "label": "Registries",
+        "children": ["CKYCR: CERSAI", "CRILC: RBI", "UPI, NACH: NPCI"]
+      }
+    ]
+  }
+}

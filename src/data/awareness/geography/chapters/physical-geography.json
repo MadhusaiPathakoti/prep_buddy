@@ -1,0 +1,354 @@
+{
+  "id": "physical-geography",
+  "sections": [
+    {
+      "id": "mountains",
+      "title": "Peaks, Ranges and Passes",
+      "icon": "⛰️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Peaks to know",
+          "headers": ["Peak", "Remember"],
+          "rows": [
+            ["Mount Everest", "8,849 m; highest in the world; Nepal–China border"],
+            ["K2", "8,611 m; second highest; Karakoram"],
+            ["Kangchenjunga", "8,586 m; third highest; Sikkim–Nepal border"],
+            ["Makalu", "8,485 m; fifth highest; Nepal–China border"],
+            ["Anamudi", "2,695 m; highest in the Western Ghats; Kerala"],
+            ["Guru Shikhar", "1,722 m; highest in the Aravallis; Mount Abu, Rajasthan"],
+            ["Doddabetta", "Highest in the Nilgiris; Tamil Nadu"],
+            ["Dhupgarh", "Highest in the Satpuras; near Pachmarhi, Madhya Pradesh"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Passes and roads",
+          "headers": ["Pass", "Place"],
+          "rows": [
+            ["Mig La", "Ladakh; highest motorable road, about 19,400 ft; BRO, 2025"],
+            ["Umling La", "Ladakh; about 19,000 ft; held the record before Mig La"],
+            ["Nathu La", "Sikkim–Tibet"],
+            ["Shipki La", "Himachal Pradesh–Tibet"],
+            ["Lipulekh", "Uttarakhand–Tibet"],
+            ["Zoji La", "Srinagar–Leh road"],
+            ["Rohtang", "Himachal Pradesh; the Atal Tunnel goes below it"],
+            ["Khyber", "Pakistan–Afghanistan"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Highest peak of each continent",
+          "rows": [
+            ["Asia", "Everest"],
+            ["Africa", "Kilimanjaro, Tanzania"],
+            ["South America", "Aconcagua, Argentina"],
+            ["North America", "Denali, USA"],
+            ["Europe", "Elbrus, Russia"],
+            ["Antarctica", "Vinson Massif"],
+            ["Australia (mainland)", "Kosciuszko"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Highest peak of each hill range",
+          "phrase": "Guru of Aravalli, Ana of the Ghats, Dhup of Satpura, Dodda of Nilgiri",
+          "letters": [
+            ["Guru", "Guru Shikhar: Aravalli"],
+            ["Ana", "Anamudi: Western Ghats"],
+            ["Dhup", "Dhupgarh: Satpura"],
+            ["Dodda", "Doddabetta: Nilgiri"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Aravalli range",
+          "text": "The **Aravallis** are the oldest fold mountains of India. They run from **Gujarat** through **Rajasthan** and **Haryana** to **Delhi**. The **Banas, Sabarmati and Luni** rivers begin here."
+        }
+      ]
+    },
+    {
+      "id": "continents",
+      "title": "Continents, Oceans and Lines",
+      "icon": "🌍",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "There are **7 continents** and **5 oceans**. Exams ask the order by size."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Continents, largest to smallest",
+          "phrase": "Asia And North South Ants Eat Apples",
+          "letters": [
+            ["Asia", "Asia"],
+            ["And", "Africa"],
+            ["North", "North America"],
+            ["South", "South America"],
+            ["Ants", "Antarctica"],
+            ["Eat", "Europe"],
+            ["Apples", "Australia"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Oceans, largest to smallest",
+          "phrase": "Pigs Always In Soft Attire",
+          "letters": [
+            ["P", "Pacific"],
+            ["A", "Atlantic"],
+            ["I", "Indian"],
+            ["S", "Southern"],
+            ["A", "Arctic"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Important lines",
+          "rows": [
+            ["Equator", "0°"],
+            ["Tropic of Cancer", "23.5° North"],
+            ["Tropic of Capricorn", "23.5° South"],
+            ["Arctic Circle", "66.5° North"],
+            ["Prime Meridian", "0°, Greenwich, London"],
+            ["Indian Standard Time line", "82.5° East, near Mirzapur, Uttar Pradesh"],
+            ["International Date Line", "About 180°"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Tropic of Cancer in India",
+          "items": ["It passes through **8 states**: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram"]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Places asked",
+          "rows": [
+            ["Cape Horn", "Southern tip of South America, Chile"],
+            ["Cape of Good Hope", "South Africa"],
+            ["Florence", "Italy"],
+            ["Normandy", "France"],
+            ["Chumbi Valley", "Tibet, next to Sikkim"],
+            ["Great Barrier Reef", "Australia"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather, Winds and Volcanoes",
+      "icon": "🌪️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "El Niño and La Niña",
+          "rows": [
+            ["El Niño", "Warming of the Pacific Ocean surface; often a weak monsoon in India"],
+            ["La Niña", "Cooling of the Pacific; often a good monsoon"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Lines on a map",
+          "headers": ["Line", "Joins places with the same…"],
+          "rows": [
+            ["Isobar", "Air pressure"],
+            ["Isotherm", "Temperature"],
+            ["Isohyet", "Rainfall"],
+            ["Contour", "Height"],
+            ["Isohaline", "Saltiness of sea water"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Iso lines",
+          "phrase": "Bar presses, Therm heats, Hyet wets",
+          "letters": [
+            ["Bar", "Pressure"],
+            ["Therm", "Temperature"],
+            ["Hyet", "Rain"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "One storm, many names",
+          "headers": ["Name", "Where"],
+          "rows": [
+            ["Cyclone", "Indian Ocean"],
+            ["Typhoon", "West Pacific: Japan, Philippines, China"],
+            ["Hurricane", "Atlantic and Caribbean: USA"],
+            ["Willy-willy", "Australia (old name)"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Pacific and Atlantic facts",
+          "items": ["**Ring of Fire:** belt of volcanoes and earthquakes around the **Pacific** Ocean", "**Bermuda Triangle:** in the **North Atlantic**, between Bermuda, Florida and Puerto Rico", "**Mariana Trench:** deepest place, in the Pacific", "**Barren Island:** only active volcano of India, in the Andaman Sea"]
+        }
+      ]
+    },
+    {
+      "id": "islands",
+      "title": "Islands and Channels",
+      "icon": "🏝️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Islands of India",
+          "headers": ["Place", "Remember"],
+          "rows": [
+            ["Andaman and Nicobar", "Capital Sri Vijaya Puram (Port Blair until 2024)"],
+            ["Lakshadweep", "36 islands, capital Kavaratti; smallest UT"],
+            ["Gulf of Mannar", "21 islands; first marine biosphere reserve; Tamil Nadu"],
+            ["Indira Point", "Southernmost point of India; Great Nicobar"],
+            ["Majuli", "Large river island in the Brahmaputra, Assam"],
+            ["Kachchatheevu", "Between India and Sri Lanka; given to Sri Lanka in 1974"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Channels",
+          "rows": [
+            ["Ten Degree Channel", "Andaman from Nicobar"],
+            ["Nine Degree Channel", "Minicoy from the rest of Lakshadweep"],
+            ["Eight Degree Channel", "Minicoy from the Maldives"],
+            ["Palk Strait", "Tamil Nadu from Sri Lanka"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Channels 8, 9, 10",
+          "phrase": "8 leaves India, 9 is inside Lakshadweep, 10 cuts Andaman.",
+          "letters": [
+            ["8", "Minicoy – Maldives"],
+            ["9", "Minicoy – Lakshadweep"],
+            ["10", "Andaman – Nicobar"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Beaches",
+          "text": "Minicoy Thundi and Kadmat are **Blue Flag** beaches of **Lakshadweep**. Varkala is a beach in **Kerala**."
+        }
+      ]
+    },
+    {
+      "id": "lakes",
+      "title": "Lakes of India and the World",
+      "icon": "🏞️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Indian lakes",
+          "headers": ["Lake", "Remember"],
+          "rows": [
+            ["Chilika", "Odisha; largest brackish-water lagoon"],
+            ["Wular", "Jammu and Kashmir; among the largest freshwater lakes"],
+            ["Sambhar", "Rajasthan; largest inland salt lake"],
+            ["Vembanad", "Kerala; longest lake"],
+            ["Loktak", "Manipur; floating islands called phumdis"],
+            ["Lonar", "Maharashtra; made by a meteorite"],
+            ["Kolleru", "Andhra Pradesh; freshwater"],
+            ["Damdama", "Haryana"],
+            ["Pangong", "Ladakh; salt water"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "World lakes",
+          "rows": [
+            ["Largest", "Caspian Sea"],
+            ["Largest freshwater by area", "Lake Superior"],
+            ["Deepest", "Lake Baikal, Russia"],
+            ["Highest large lake used by ships", "Titicaca, Peru–Bolivia"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Fresh or salty?",
+          "text": "**Sambhar, Pangong and Chilika** are not freshwater lakes. **Wular, Kolleru, Loktak and Dal** are freshwater."
+        }
+      ]
+    },
+    {
+      "id": "air-quality",
+      "title": "Air Quality Index",
+      "icon": "😷",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Air Quality Index (AQI)** gives one number for how dirty the air is. It was started in India in **2014–15** by the Central Pollution Control Board. It counts **8 pollutants**, such as PM2.5 and PM10."
+        },
+        {
+          "type": "table",
+          "title": "AQI levels",
+          "headers": ["AQI", "Level"],
+          "rows": [
+            ["0–50", "Good"],
+            ["51–100", "Satisfactory"],
+            ["101–200", "Moderate"],
+            ["201–300", "Poor"],
+            ["301–400", "Very poor"],
+            ["401–500", "Severe"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "AQI order",
+          "phrase": "Good Students Make Posters Very Slowly",
+          "letters": [
+            ["G", "Good"],
+            ["S", "Satisfactory"],
+            ["M", "Moderate"],
+            ["P", "Poor"],
+            ["V", "Very poor"],
+            ["S", "Severe"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Clean air words",
+          "rows": [
+            ["NCAP (2019)", "National Clean Air Programme"],
+            ["PRANA", "Portal of NCAP for cities that do not meet the standard"],
+            ["GRAP", "Step-by-step action plan for Delhi-NCR"],
+            ["SAFAR", "Air forecast system of the Ministry of Earth Sciences"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Makalu: fifth highest, Nepal–China border", "Guru Shikhar: highest in the Aravallis", "Mig La: highest motorable road, 2025", "Third largest continent: North America", "Tropic of Cancer: 23.5° N, 8 Indian states", "El Niño: warm Pacific", "Isobar: pressure; isohyet: rainfall", "Ring of Fire: Pacific Ocean", "Bermuda Triangle: North Atlantic", "Gulf of Mannar: 21 islands", "Ten Degree Channel: Andaman and Nicobar", "Sambhar is a salt lake", "AQI 201–300 is “Poor”", "PRANA is the portal of NCAP"],
+  "mindmap": {
+    "center": "Physical Geography",
+    "branches": [
+      {
+        "label": "Mountains",
+        "children": ["Guru Shikhar: Aravalli", "Anamudi: W. Ghats", "Mig La: highest road"]
+      },
+      {
+        "label": "Earth",
+        "children": ["7 continents, 5 oceans", "Tropic of Cancer: 23.5° N", "IST: 82.5° E"]
+      },
+      {
+        "label": "Weather",
+        "children": ["El Niño: warm Pacific", "Isobar: pressure", "Ring of Fire: Pacific"]
+      },
+      {
+        "label": "Islands",
+        "children": ["Mannar: 21 islands", "10° Channel: Andaman", "Barren: volcano"]
+      },
+      {
+        "label": "Lakes",
+        "children": ["Sambhar: salt", "Chilika: lagoon", "Baikal: deepest"]
+      },
+      {
+        "label": "AQI",
+        "children": ["201–300: Poor", "8 pollutants", "PRANA portal"]
+      }
+    ]
+  }
+}

@@ -13,3 +13,6 @@ npm run verify:exam-bank
 `final.py` merges duplicates, tags topics, turns the terminology PDF into questions, and holds every manual correction
 (wrong answer keys, questions lost on pages where two columns overlap). A question's id is a hash of its text and answer, so
 rewording one drops the favourite and learnt marks people have on it.
+
+`src/data/awareness-bank/past-papers/*.json` is separate and not touched by these scripts: questions recalled by candidates from
+SBI and IBPS PO / Clerk Mains papers (2016–2026), reworded and checked by hand. They have `src: "pyq"` and `exam` instead of `page`.

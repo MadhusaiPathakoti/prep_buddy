@@ -21,11 +21,11 @@ const check = (name: string, ok: boolean, detail = '') => {
   if (!ok) failures++
   console[ok ? 'log' : 'error'](`  ${ok ? 'ok  ' : 'FAIL'} ${name}${ok ? '' : ` ${detail}`}`)
 }
-const bad = (list: Q[]) => list.slice(0, 5).map((q) => `${q.src} p.${q.page} ${q.q.slice(0, 60)}`).join(' | ')
+const bad = (list: Q[]) => list.slice(0, 5).map((q) => `${q.src} ${q.exam ?? q.page} ${q.q.slice(0, 60)}`).join(' | ')
 
 console.log('== data')
-const dir = new URL('../src/data/awareness-bank/banking/', import.meta.url)
-const bank: Q[] = readdirSync(dir).flatMap((f) => (JSON.parse(readFileSync(new URL(f, dir), 'utf8')) as Omit<Q, 'topic'>[]).map((q) => ({ ...q, topic: f.replace('.json', '') })))
+const dirs = ['banking', 'past-papers'].map((d) => new URL(`../src/data/awareness-bank/${d}/`, import.meta.url))
+const bank: Q[] = dirs.flatMap((dir) => readdirSync(dir).flatMap((f) => (JSON.parse(readFileSync(new URL(f, dir), 'utf8')) as Omit<Q, 'topic'>[]).map((q) => ({ ...q, topic: f.replace('.json', '') }))))
 const all = (name: string, ok: (q: Q) => boolean) => {
   const wrong = bank.filter((q) => !ok(q))
   check(name, wrong.length === 0, `${wrong.length}: ${bad(wrong)}`)
@@ -34,8 +34,9 @@ check(`${bank.length} questions`, bank.length > 1500)
 check('ids are unique', new Set(bank.map((q) => q.id)).size === bank.length)
 all('ids can be synced', (q) => /^[A-Za-z0-9._:-]{1,128}$/.test(q.id))
 all('every topic is known', (q) => B.EXAM_TOPICS.some((t) => t.id === q.topic))
+check('no question appears twice', new Set(bank.map((q) => `${q.q}|${q.options[q.answer]}`.toLowerCase())).size === bank.length)
 check('every topic has questions', B.EXAM_TOPICS.every((t) => bank.some((q) => q.topic === t.id)))
-all('every source is known', (q) => q.src in B.SOURCE_LABEL && q.page > 0)
+all('every source is known', (q) => q.src in B.SOURCE_LABEL && (q.src === 'pyq' ? /^(SBI|IBPS) (PO|Clerk) Mains .*20\d\d$/.test(q.exam ?? '') : (q.page ?? 0) > 0))
 all('4 or 5 distinct, non-empty options', (q) => (q.options.length === 4 || q.options.length === 5) && new Set(q.options.map((o) => o.trim().toLowerCase())).size === q.options.length && q.options.every((o) => o.trim() !== ''))
 all('answer points at an option', (q) => Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length)
 all('question text is present and sane', (q) => q.q.length >= 20 && q.q.length <= 1300)

@@ -1,0 +1,261 @@
+{
+  "id": "commissions-boards",
+  "sections": [
+    {
+      "id": "constitutional",
+      "title": "Constitutional Bodies",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **constitutional body** is named in the Constitution, so it has an **Article number**. A **statutory body** is made by an Act of Parliament. Other bodies are made by a government order."
+        },
+        {
+          "type": "table",
+          "title": "Body and Article",
+          "headers": ["Body", "Article"],
+          "rows": [
+            ["Finance Commission", "280"],
+            ["Comptroller and Auditor General (CAG)", "148"],
+            ["Election Commission", "324"],
+            ["Union Public Service Commission", "315"],
+            ["Attorney General", "76"],
+            ["GST Council", "279A"],
+            ["National Commission for Scheduled Castes", "338"],
+            ["National Commission for Scheduled Tribes", "338A"],
+            ["National Commission for Backward Classes", "338B"],
+            ["State Election Commission", "243K"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Three commissions in a row",
+          "phrase": "SC, ST, BC = 338, 338A, 338B",
+          "letters": [
+            ["SC", "338"],
+            ["ST", "338A"],
+            ["BC", "338B"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Finance Commission",
+          "rows": [
+            ["Work", "Says how taxes are shared between the Centre and states"],
+            ["When", "Every 5 years; first in 1951 under K.C. Neogy"],
+            ["15th", "N.K. Singh; 41% to states"],
+            ["16th", "Arvind Panagariya; 2026–31; keeps 41%"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-bodies",
+      "title": "Statutory and Other Bodies",
+      "icon": "⚖️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Know the type",
+          "headers": ["Body", "Remember"],
+          "rows": [
+            ["NITI Aayog", "1 January 2015; took the place of the Planning Commission; Chair: Prime Minister; not statutory"],
+            ["EAC-PM", "Economic Advisory Council to the Prime Minister; gives advice; not statutory"],
+            ["NHRC", "National Human Rights Commission; 1993 Act"],
+            ["Lokpal", "2013 Act; checks corruption; first Lokpal: P.C. Ghose (2019)"],
+            ["Central Information Commission", "Right to Information Act, 2005"],
+            ["NCW", "National Commission for Women; 1990 Act, started 1992"],
+            ["NCSK", "National Commission for Safai Karamcharis; started 1994; term extended to March 2028"],
+            ["Competition Commission (CCI)", "Competition Act, 2002; a chair and up to 6 members"],
+            ["National Green Tribunal", "2010 Act; New Delhi"],
+            ["Central Vigilance Commission", "2003 Act; suggested by the Santhanam Committee"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "What NITI means",
+          "phrase": "National Institution for Transforming India",
+          "letters": [
+            ["N", "National"],
+            ["I", "Institution for"],
+            ["T", "Transforming"],
+            ["I", "India"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Consumer courts",
+          "text": "The **Consumer Protection Act, 2019** has **three** levels: District, State and National. From December 2021: District up to ₹50 lakh, State up to ₹2 crore, National above ₹2 crore."
+        }
+      ]
+    },
+    {
+      "id": "commodity-boards",
+      "title": "Commodity Boards and Headquarters",
+      "icon": "🌶️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tea, coffee, rubber, spices, tobacco and turmeric boards are under the **Ministry of Commerce and Industry**. The question is nearly always the **headquarters**."
+        },
+        {
+          "type": "table",
+          "title": "Board and city",
+          "headers": ["Board", "Headquarters"],
+          "rows": [
+            ["Tea Board", "Kolkata"],
+            ["Coffee Board", "Bengaluru"],
+            ["Rubber Board", "Kottayam, Kerala"],
+            ["Spices Board", "Kochi"],
+            ["Tobacco Board", "Guntur, Andhra Pradesh"],
+            ["National Turmeric Board (2025)", "Nizamabad, Telangana"],
+            ["MPEDA (sea food exports)", "Kochi"],
+            ["APEDA (farm exports)", "New Delhi"],
+            ["Coir Board", "Kochi"],
+            ["Coconut Development Board", "Kochi"],
+            ["Central Silk Board", "Bengaluru"],
+            ["National Jute Board", "Kolkata"],
+            ["National Dairy Development Board", "Anand, Gujarat"],
+            ["National Fisheries Development Board", "Hyderabad"],
+            ["National Horticulture Board", "Gurugram"],
+            ["Makhana Board (2025)", "Bihar"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Kochi’s four boards",
+          "phrase": "Kochi has Spicy Sea Coconut Coir.",
+          "letters": [
+            ["Spicy", "Spices Board"],
+            ["Sea", "MPEDA"],
+            ["Coconut", "Coconut Development Board"],
+            ["Coir", "Coir Board"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutes",
+      "title": "Institutes and Headquarters",
+      "icon": "🏫",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "City of each institute",
+          "headers": ["Institute", "City"],
+          "rows": [
+            ["National Institute of Rural Development and Panchayati Raj", "Hyderabad"],
+            ["ICRISAT (dry-land crops)", "Hyderabad"],
+            ["Insurance Information Bureau (IIB)", "Hyderabad"],
+            ["National Police Academy", "Hyderabad"],
+            ["Wildlife Institute of India", "Dehradun"],
+            ["Survey of India, Forest Survey of India", "Dehradun"],
+            ["Animal Welfare Board", "Ballabgarh, Haryana"],
+            ["Botanical, Zoological and Geological Surveys", "Kolkata"],
+            ["National Institute of Oceanography", "Goa"],
+            ["NIOT (ocean technology)", "Chennai"],
+            ["National Institute of Virology", "Pune"],
+            ["National Digital Library", "IIT Kharagpur"],
+            ["Prasar Bharati (1997)", "New Delhi"],
+            ["IAS academy (LBSNAA)", "Mussoorie"],
+            ["National Mental Health Rehabilitation (NIMHR)", "Sehore, near Bhopal"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Money printing",
+          "rows": [
+            ["Bank Note Press", "Dewas, Madhya Pradesh (SPMCIL)"],
+            ["Currency Note Press", "Nashik (SPMCIL)"],
+            ["RBI’s own presses (BRBNMPL)", "Mysuru and Salboni"],
+            ["Mints", "Mumbai, Kolkata, Hyderabad, Noida"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Note presses",
+          "phrase": "Dewas, Nashik, Mysuru, Salboni: “Do Not Misplace Stacks”",
+          "letters": [
+            ["D", "Dewas"],
+            ["N", "Nashik"],
+            ["M", "Mysuru"],
+            ["S", "Salboni"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "committees",
+      "title": "Committees and Their Subjects",
+      "icon": "👥",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Who headed what",
+          "headers": ["Head", "Subject"],
+          "rows": [
+            ["Ram Nath Kovind", "One Nation, One Election (2023)"],
+            ["G. Rohini", "Sub-groups within OBC (2017)"],
+            ["Ranjana Prakash Desai", "Delimitation of Jammu and Kashmir; also 8th Pay Commission"],
+            ["P.J. Nayak", "Boards of banks (2014)"],
+            ["Sarkaria; Punchhi", "Centre–state relations"],
+            ["B.P. Mandal", "Reservation for OBC"],
+            ["Balwant Rai Mehta (1957)", "Three-tier panchayati raj"],
+            ["Narasimham (1991, 1998)", "Banking reforms"],
+            ["Urjit Patel", "Inflation targeting"],
+            ["Bimal Jalan", "RBI’s economic capital"],
+            ["K.V. Kamath", "COVID loan restructuring (2020)"],
+            ["Nachiket Mor", "Payments banks and small finance"],
+            ["U.K. Sinha", "MSME"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Recent heads",
+          "phrase": "Kovind for one vote, Rohini for OBC, Desai for borders and pay.",
+          "letters": [
+            ["Kovind", "One election"],
+            ["Rohini", "OBC groups"],
+            ["Desai", "Delimitation, pay"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "New criminal laws, from 1 July 2024",
+          "rows": [
+            ["Bharatiya Nyaya Sanhita", "Took the place of the IPC"],
+            ["Bharatiya Nagarik Suraksha Sanhita", "Took the place of the CrPC"],
+            ["Bharatiya Sakshya Adhiniyam", "Took the place of the Evidence Act"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Finance Commission: Article 280", "CAG: Article 148; Election Commission: Article 324", "GST Council: Article 279A", "16th Finance Commission: Arvind Panagariya, 2026–31", "NITI Aayog: 1 January 2015", "First Lokpal: P.C. Ghose", "CCI: a chair and up to 6 members", "Rubber Board: Kottayam", "Spices Board and MPEDA: Kochi", "Turmeric Board: Nizamabad", "NDDB: Anand", "Animal Welfare Board: Ballabgarh", "Bank Note Press: Dewas", "One Nation One Election: Kovind"],
+  "mindmap": {
+    "center": "Commissions and Boards",
+    "branches": [
+      {
+        "label": "Constitutional",
+        "children": ["Finance: Article 280", "CAG: Article 148", "GST Council: 279A"]
+      },
+      {
+        "label": "Other bodies",
+        "children": ["NITI Aayog: 2015", "Lokpal: 2013 Act", "CCI: chair + 6"]
+      },
+      {
+        "label": "Boards",
+        "children": ["Rubber: Kottayam", "Spices: Kochi", "Turmeric: Nizamabad"]
+      },
+      {
+        "label": "Institutes",
+        "children": ["NIRD: Hyderabad", "WII: Dehradun", "Note press: Dewas"]
+      },
+      {
+        "label": "Committees",
+        "children": ["Kovind: one election", "Rohini: OBC groups", "Nayak: bank boards"]
+      }
+    ]
+  }
+}

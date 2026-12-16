@@ -5,7 +5,7 @@ import ExamText from '../../../components/awareness/exam/ExamText'
 import { BackToBank, BankStatus, Card, LearntToggle, TopicChip } from '../../../components/awareness/exam/ExamUi'
 import { chipClass } from '../../../components/awareness/exam/examStyles'
 import StarButton from '../../../components/awareness/StarButton'
-import { EXAM_BANK_PATH, EXAM_TOPICS, examStats, isLearntWithin, SOURCE_LABEL, topicOf, type ExamSource } from '../../../lib/awareness/examBank'
+import { EXAM_BANK_PATH, EXAM_TOPICS, examStats, isLearntWithin, SOURCE_LABEL, sourceText, topicOf, type ExamSource } from '../../../lib/awareness/examBank'
 import { useExamBank, useExamMarks } from '../../../lib/awareness/useExamBank'
 import { formatFavoritedDate, isFavoritedWithin } from '../../../lib/favorites'
 
@@ -169,7 +169,7 @@ export default function ExamBankBrowse() {
                 </button>
               )}
               <p className="mt-3 text-xs text-slate-400 dark:text-slate-500">
-                {SOURCE_LABEL[q.src]}, p. {q.page}
+                {sourceText(q)}
                 {favAt && ` · starred ${formatFavoritedDate(favAt)}`}
                 {learned[q.id] && ` · learnt ${formatFavoritedDate(learned[q.id])}`}
               </p>

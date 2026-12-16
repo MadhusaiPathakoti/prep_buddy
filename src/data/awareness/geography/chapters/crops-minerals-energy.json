@@ -1,0 +1,328 @@
+{
+  "id": "crops-minerals-energy",
+  "sections": [
+    {
+      "id": "seasons",
+      "title": "Crop Seasons",
+      "icon": "🌾",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "India has three crop seasons. Link each with its rain or weather and you can answer most questions."
+        },
+        {
+          "type": "table",
+          "title": "Three seasons",
+          "headers": ["Season", "Sown – cut", "Crops"],
+          "rows": [
+            ["Kharif", "June–July to September–October (with the monsoon)", "Rice, maize, cotton, soybean, groundnut, bajra, jowar, tur, moong, urad"],
+            ["Rabi", "October–December to March–April (winter)", "Wheat, barley, gram, mustard, peas, lentil (masur)"],
+            ["Zaid", "March to June (between the two)", "Watermelon, muskmelon, cucumber"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Rabi crops",
+          "phrase": "Winter Brings Gold Mustard, Peas and Lentils",
+          "letters": [
+            ["W", "Wheat"],
+            ["B", "Barley"],
+            ["G", "Gram"],
+            ["M", "Mustard"],
+            ["P", "Peas"],
+            ["L", "Lentil"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Price words",
+          "rows": [
+            ["MSP", "Minimum Support Price; announced for 22 crops; at least 1.5 times the cost"],
+            ["FRP", "Fair and Remunerative Price; for sugarcane"],
+            ["CACP", "Body that suggests MSP and FRP"],
+            ["CCEA", "Cabinet committee that approves them"],
+            ["Small farmer", "Owns 1 to 2 hectares of land; below 1 hectare is marginal"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "farm-leaders",
+      "title": "Who Grows the Most?",
+      "icon": "🏆",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "World leaders",
+          "headers": ["Crop", "First"],
+          "rows": [
+            ["Rice", "India (passed China, 2024–25)"],
+            ["Wheat", "China; India second"],
+            ["Milk, pulses, jute, banana, mango, spices", "India"],
+            ["Tea", "China; India second"],
+            ["Coffee", "Brazil"],
+            ["Sugarcane", "Brazil; India second"],
+            ["Natural rubber", "Thailand"],
+            ["Palm oil", "Indonesia"],
+            ["Cocoa", "Côte d’Ivoire"],
+            ["Lentils", "Canada, with India and Australia close behind"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Leading states of India",
+          "headers": ["Crop", "State"],
+          "rows": [
+            ["Wheat, sugarcane", "Uttar Pradesh"],
+            ["Tea", "Assam"],
+            ["Coffee", "Karnataka (about 70%)"],
+            ["Natural rubber", "Kerala"],
+            ["Jute", "West Bengal"],
+            ["Groundnut", "Gujarat"],
+            ["Saffron", "Jammu and Kashmir"],
+            ["Silk", "Karnataka"],
+            ["Palm oil", "Andhra Pradesh and Telangana"],
+            ["Milk", "Uttar Pradesh"],
+            ["Fish", "Andhra Pradesh"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "State drinks",
+          "phrase": "Assam pours tea, Karnataka brews coffee, Kerala stretches rubber.",
+          "letters": [
+            ["Assam", "Tea"],
+            ["Karnataka", "Coffee"],
+            ["Kerala", "Rubber"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minerals",
+      "title": "Minerals",
+      "icon": "⛏️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "World leaders",
+          "headers": ["Mineral", "First"],
+          "rows": [
+            ["Coal", "China; India second"],
+            ["Crude oil, natural gas", "USA"],
+            ["Gold, zinc", "China"],
+            ["Iron ore, lithium", "Australia"],
+            ["Cobalt", "Democratic Republic of Congo"],
+            ["Uranium", "Kazakhstan"],
+            ["Cement, steel", "China; India second"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "India: where is it?",
+          "headers": ["Mineral", "Place"],
+          "rows": [
+            ["Iron ore", "Odisha"],
+            ["Diamond", "Panna, Madhya Pradesh"],
+            ["Gold", "Hutti and Kolar, Karnataka"],
+            ["Copper", "Khetri (Rajasthan), Malanjkhand (Madhya Pradesh)"],
+            ["Zinc and lead", "Rajasthan (Zawar)"],
+            ["Uranium", "Jaduguda, Jharkhand"],
+            ["Lithium (found 2023)", "Reasi, Jammu and Kashmir"],
+            ["Coal: oldest field", "Raniganj, West Bengal"],
+            ["Monazite (has thorium)", "Kerala coast"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Know also",
+          "rows": [
+            ["Critical minerals", "India named 30 in 2023, such as lithium and cobalt"],
+            ["KABIL", "Government company that looks for minerals abroad; lithium in Argentina"],
+            ["Coal India", "Headquarters Kolkata; world’s largest coal producer"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Battery minerals",
+          "phrase": "Aussie Lithium, Congo Cobalt",
+          "letters": [
+            ["Aussie", "Lithium: Australia"],
+            ["Congo", "Cobalt: DR Congo"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "power-plants",
+      "title": "Nuclear and Thermal Power",
+      "icon": "⚛️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Nuclear plants",
+          "headers": ["Plant", "State"],
+          "rows": [
+            ["Tarapur (1969, first)", "Maharashtra"],
+            ["Rawatbhata", "Rajasthan"],
+            ["Kalpakkam", "Tamil Nadu"],
+            ["Kudankulam (largest, with Russia)", "Tamil Nadu"],
+            ["Kaiga", "Karnataka"],
+            ["Kakrapar", "Gujarat"],
+            ["Narora", "Uttar Pradesh"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Nuclear plants by state",
+          "phrase": "Two Ks in Tamil Nadu: Kudankulam and Kalpakkam. Kaiga is in Karnataka, Kakrapar in Gujarat.",
+          "letters": [
+            ["Kudan, Kal", "Tamil Nadu"],
+            ["Kaiga", "Karnataka"],
+            ["Kakrapar", "Gujarat"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Nuclear facts",
+          "rows": [
+            ["Company", "Nuclear Power Corporation of India (NPCIL), Mumbai"],
+            ["Capacity, 2026", "About 8,780 MW"],
+            ["Target", "100 GW by 2047"],
+            ["Safety body", "Atomic Energy Regulatory Board (AERB)"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Thermal plants",
+          "headers": ["Plant", "State"],
+          "rows": [
+            ["Vindhyachal (largest)", "Madhya Pradesh"],
+            ["Talcher", "Odisha"],
+            ["Patratu", "Jharkhand"],
+            ["Mundra", "Gujarat"],
+            ["Korba, Sipat", "Chhattisgarh"],
+            ["Singrauli, Rihand", "Uttar Pradesh"],
+            ["Ramagundam", "Telangana"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "refineries",
+      "title": "Oil Refineries",
+      "icon": "🛢️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Refinery and state",
+          "headers": ["Refinery", "State"],
+          "rows": [
+            ["Digboi (1901, oldest in Asia still running)", "Assam"],
+            ["Numaligarh", "Assam"],
+            ["Jamnagar (largest in the world, Reliance)", "Gujarat"],
+            ["Paradip", "Odisha"],
+            ["Barauni", "Bihar"],
+            ["Haldia", "West Bengal"],
+            ["Mathura", "Uttar Pradesh"],
+            ["Panipat", "Haryana"],
+            ["Bina", "Madhya Pradesh"],
+            ["Bathinda", "Punjab"],
+            ["Visakhapatnam", "Andhra Pradesh"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Assam has the old ones",
+          "phrase": "Dig in Assam, Numa in Assam",
+          "letters": [
+            ["Dig", "Digboi, 1901"],
+            ["Numa", "Numaligarh, made after the Assam Accord"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Oil rank",
+          "text": "India is the **third** largest user of oil and has the **fourth** largest refining capacity."
+        }
+      ]
+    },
+    {
+      "id": "green-energy",
+      "title": "Solar, Wind and Green Targets",
+      "icon": "☀️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Targets",
+          "rows": [
+            ["Net zero", "2070"],
+            ["Non-fossil power capacity", "500 GW by 2030"],
+            ["Green hydrogen", "5 million tonnes a year by 2030"],
+            ["Ethanol in petrol", "20%, reached in 2025"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Big projects",
+          "headers": ["Project", "State"],
+          "rows": [
+            ["Bhadla solar park", "Rajasthan"],
+            ["Khavda renewable energy park", "Gujarat"],
+            ["Omkareshwar floating solar", "Madhya Pradesh"],
+            ["Muppandal wind farm", "Tamil Nadu"],
+            ["Pavagada solar park", "Karnataka"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Schemes",
+          "rows": [
+            ["PM-KUSUM", "Solar pumps for farmers"],
+            ["PM Surya Ghar (2024)", "Free electricity up to 300 units with rooftop solar, 1 crore homes"],
+            ["PM Surya Sarovar", "Floating solar, 2026"],
+            ["SATAT", "Compressed biogas from waste"],
+            ["Green Hydrogen Mission", "Started January 2023, ₹19,744 crore"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Alliances",
+          "text": "**International Solar Alliance:** Gurugram; started by India and France in 2015. **Global Biofuels Alliance:** started at the G20 in New Delhi, 2023."
+        }
+      ]
+    }
+  ],
+  "revision": ["Kharif: rice, maize, cotton", "Rabi: wheat, barley, gram, mustard", "FRP is for sugarcane; MSP is for 22 crops", "Largest rice producer: India", "Tea: China first, India second", "Rubber: Kerala; coffee: Karnataka", "Largest oil producer: USA", "Diamonds: Panna; uranium: Jaduguda", "First nuclear plant: Tarapur, 1969", "Kudankulam: Tamil Nadu, with Russia", "Largest thermal plant: Vindhyachal", "Oldest refinery: Digboi, 1901", "Numaligarh: Assam", "Net zero: 2070; 500 GW by 2030"],
+  "mindmap": {
+    "center": "Crops and Energy",
+    "branches": [
+      {
+        "label": "Seasons",
+        "children": ["Kharif: rice, maize", "Rabi: wheat, gram", "Zaid: watermelon"]
+      },
+      {
+        "label": "Top producers",
+        "children": ["Rice: India", "Tea: China", "Rubber: Kerala"]
+      },
+      {
+        "label": "Minerals",
+        "children": ["Oil: USA", "Diamond: Panna", "Uranium: Jaduguda"]
+      },
+      {
+        "label": "Power plants",
+        "children": ["Tarapur: first nuclear", "Kudankulam: largest", "Vindhyachal: thermal"]
+      },
+      {
+        "label": "Refineries",
+        "children": ["Digboi: 1901", "Numaligarh: Assam", "Jamnagar: largest"]
+      },
+      {
+        "label": "Green",
+        "children": ["500 GW by 2030", "Net zero 2070", "Bhadla: Rajasthan"]
+      }
+    ]
+  }
+}

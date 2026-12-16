@@ -1,0 +1,330 @@
+{
+  "id": "economy-tax-basics",
+  "sections": [
+    {
+      "id": "income-words",
+      "title": "GDP, GNP and Growth",
+      "icon": "📈",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**GDP** is the value of all final goods and services made **inside a country** in a year. **GNP** counts what a country’s **people** earn, at home or abroad."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Formulas in simple words",
+          "rows": [
+            ["GNP", "GDP + income Indians earn abroad − income foreigners earn here"],
+            ["NDP", "GDP − wear and tear of machines (depreciation)"],
+            ["Nominal GDP", "Uses today’s prices"],
+            ["Real GDP", "Uses base-year prices, so price rise is taken out"],
+            ["GDP deflator", "Nominal GDP ÷ Real GDP × 100"],
+            ["Per capita income", "National income ÷ population"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Domestic or National?",
+          "phrase": "D for inside the Door, N for our Nationals.",
+          "letters": [
+            ["D", "Domestic: inside the country"],
+            ["N", "National: by our people"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Base years now",
+          "rows": [
+            ["GDP", "2022–23"],
+            ["Consumer Price Index (CPI)", "2024"],
+            ["Index of Core Industries", "2022–23"],
+            ["RBI Digital Payments Index", "March 2018"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Who measures?",
+          "items": ["**National Statistics Office (NSO)** gives GDP and CPI", "**Office of the Economic Adviser, DPIIT** gives WPI and the core index", "**National Income Committee:** 1949, headed by **P.C. Mahalanobis**"]
+        }
+      ]
+    },
+    {
+      "id": "deficits",
+      "title": "Budget and Deficits",
+      "icon": "🧾",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The Constitution calls the budget the **Annual Financial Statement (Article 112)**. A **deficit** means the government spends more than it gets."
+        },
+        {
+          "type": "table",
+          "title": "Types of deficit",
+          "headers": ["Deficit", "Meaning"],
+          "rows": [
+            ["Revenue deficit", "Revenue spending − revenue receipts"],
+            ["Fiscal deficit", "Total spending − total receipts, leaving out borrowings"],
+            ["Primary deficit", "Fiscal deficit − interest payments"],
+            ["Trade deficit", "Imports of goods − exports of goods"],
+            ["Current account deficit", "Trade deficit, with services and money sent home also counted"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Big to small",
+          "phrase": "Fiscal minus Interest is Primary",
+          "letters": [
+            ["Fiscal", "How much must be borrowed"],
+            ["Interest", "Cost of old loans"],
+            ["Primary", "Borrowing for this year’s needs alone"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Budget facts",
+          "rows": [
+            ["Presented on", "1 February, since 2017"],
+            ["Railway Budget", "Merged with the Union Budget in 2017"],
+            ["First budget of free India", "26 November 1947, R.K. Shanmukham Chetty"],
+            ["FRBM Act", "2003; to keep the deficit low"],
+            ["Consolidated Fund", "Article 266; taxes, loans and other receipts"],
+            ["Contingency Fund", "Article 267; for sudden needs"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gst",
+      "title": "GST in Simple Words",
+      "icon": "🛒",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**GST** is one tax on goods and services. It began on **1 July 2017** by the **101st Amendment**. The tax is due when there is a **supply** of goods or services."
+        },
+        {
+          "type": "table",
+          "title": "Rates from 22 September 2025",
+          "headers": ["Rate", "On"],
+          "rows": [
+            ["0%", "Basic food; life and health insurance of individuals"],
+            ["5%", "Daily-use goods"],
+            ["18%", "Most other goods and services"],
+            ["40%", "Luxury and sin goods, such as big cars; also betting and online money games"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "GST rates now",
+          "phrase": "Nil, Five, Eighteen, Forty",
+          "letters": [
+            ["Nil", "Basics"],
+            ["Five", "Daily use"],
+            ["Eighteen", "Most items"],
+            ["Forty", "Luxury and sin"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Know the numbers",
+          "rows": [
+            ["GST Council", "Article 279A; chair: Union Finance Minister"],
+            ["Votes", "Centre one-third, states two-thirds; three-fourths needed to pass"],
+            ["CGST, SGST, IGST", "Centre; state; between states"],
+            ["E-way bill", "For goods worth more than ₹50,000"],
+            ["Must register (goods)", "Sales above ₹40 lakh a year in most states"],
+            ["Must register (services)", "Sales above ₹20 lakh in most states"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "income-tax",
+      "title": "Income Tax Basics",
+      "icon": "💰",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Income-tax Act, 2025** came into force on **1 April 2026** in place of the 1961 Act. It uses one term, **“tax year”**, in place of “previous year” and “assessment year”."
+        },
+        {
+          "type": "table",
+          "title": "New tax regime, 2026–27",
+          "headers": ["Income", "Rate"],
+          "rows": [
+            ["Up to ₹4 lakh", "Nil"],
+            ["₹4–8 lakh", "5%"],
+            ["₹8–12 lakh", "10%"],
+            ["₹12–16 lakh", "15%"],
+            ["₹16–20 lakh", "20%"],
+            ["₹20–24 lakh", "25%"],
+            ["Above ₹24 lakh", "30%"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "New regime slabs",
+          "phrase": "Steps of 4 lakh, steps of 5 per cent",
+          "letters": [
+            ["4", "Each step is ₹4 lakh"],
+            ["5", "Each step adds 5%"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other numbers",
+          "rows": [
+            ["Tax-free with rebate", "Income up to ₹12 lakh"],
+            ["Standard deduction, new regime", "₹75,000 for salaried people and pensioners"],
+            ["Standard deduction, old regime", "₹50,000"],
+            ["E-verify the return", "Within 30 days of filing"],
+            ["TDS", "Tax Deducted at Source: cut before you get the money; on salary, interest, rent, dividend"],
+            ["Windfall tax", "Extra tax on sudden high profit of oil companies; taken as Special Additional Excise Duty"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Direct or indirect?",
+          "headers": ["Direct: you pay it yourself", "Indirect: hidden in the price"],
+          "rows": [
+            ["Income tax, corporation tax", "GST"],
+            ["Securities transaction tax", "Customs duty"],
+            ["Tax on capital gains", "Excise on petrol and diesel"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Types of Market and Goods",
+      "icon": "🏪",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "How many sellers?",
+          "headers": ["Market", "Sellers"],
+          "rows": [
+            ["Perfect competition", "Very many, same product"],
+            ["Monopolistic competition", "Many, slightly different products"],
+            ["Oligopoly", "Few big sellers, such as telecom"],
+            ["Duopoly", "Two"],
+            ["Monopoly", "One"],
+            ["Monopsony", "One buyer, many sellers"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Count the sellers",
+          "phrase": "Mono 1, Duo 2, Oligo few",
+          "letters": [
+            ["Mono", "Monopoly: one"],
+            ["Duo", "Duopoly: two"],
+            ["Oligo", "Oligopoly: few"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Curves and goods",
+          "rows": [
+            ["Laffer curve", "Tax rate and tax money collected"],
+            ["Phillips curve", "Inflation and unemployment"],
+            ["Lorenz curve, Gini", "Gap between rich and poor"],
+            ["Giffen goods", "Cheap basic food; people buy more when its price rises"],
+            ["Veblen goods", "Luxury items wanted because they are costly"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-indicators",
+      "title": "Core Industries, PMI and Risk",
+      "icon": "🏭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Index of Core Industries** shows how the basic industries are doing. It had **8** industries. From the new series of **July 2026** it has **9**, as **iron ore** was added."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Nine core industries",
+          "phrase": "Country Cousins Never Refuse Free Snacks, Cake, Eggs, Ice-cream",
+          "letters": [
+            ["C", "Coal"],
+            ["C", "Crude oil"],
+            ["N", "Natural gas"],
+            ["R", "Refinery products"],
+            ["F", "Fertiliser"],
+            ["S", "Steel"],
+            ["C", "Cement"],
+            ["E", "Electricity: most weight"],
+            ["I", "Iron ore: new"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "PMI",
+          "rows": [
+            ["PMI", "Purchasing Managers’ Index; a monthly survey of companies"],
+            ["Above 50", "Business is growing"],
+            ["Below 50", "Business is shrinking"],
+            ["HSBC India PMI", "Made by S&P Global"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Risk and market words",
+          "headers": ["Word", "Meaning"],
+          "rows": [
+            ["Contango", "Future price is higher than today’s price"],
+            ["Backwardation", "Future price is lower than today’s price"],
+            ["Systematic risk", "Hits the whole market; cannot be avoided"],
+            ["Systemic risk", "One failure brings down the whole system"],
+            ["Operational risk", "Loss from staff, systems or fraud"],
+            ["Interest rate risk", "Loss when interest rates change"],
+            ["Margin account", "Broker lends money to buy shares"],
+            ["Insider trading", "Trading on secret company news"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "MSME limits, from 1 April 2025",
+          "rows": [
+            ["Micro", "Investment up to ₹2.5 crore, sales up to ₹10 crore"],
+            ["Small", "₹25 crore and ₹100 crore"],
+            ["Medium", "₹125 crore and ₹500 crore"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["GDP is inside the country; GNP is by its people", "Real GDP uses base-year prices", "GDP base year: 2022–23; CPI base: 2024", "Primary deficit = fiscal deficit − interest", "Budget: Article 112", "GST began on 1 July 2017, 101st Amendment", "GST rates: 5%, 18%, 40% and nil", "E-way bill: above ₹50,000", "Income-tax Act, 2025: from 1 April 2026", "Standard deduction: ₹75,000 (new regime)", "Verify the return in 30 days", "Oligopoly: few sellers", "Core industries: 9; electricity has most weight", "PMI above 50 means growth", "Contango: future price is higher"],
+  "mindmap": {
+    "center": "Economy and Tax",
+    "branches": [
+      {
+        "label": "National income",
+        "children": ["GDP: in the country", "GNP: by our people", "Base year: 2022–23"]
+      },
+      {
+        "label": "Deficits",
+        "children": ["Revenue, fiscal", "Primary: no interest", "Article 112"]
+      },
+      {
+        "label": "GST",
+        "children": ["1 July 2017", "5%, 18%, 40%", "Council: Article 279A"]
+      },
+      {
+        "label": "Income tax",
+        "children": ["Act of 2025", "₹75,000 deduction", "Verify in 30 days"]
+      },
+      {
+        "label": "Markets",
+        "children": ["Monopoly: one", "Oligopoly: few", "Laffer: tax curve"]
+      },
+      {
+        "label": "Indicators",
+        "children": ["Core: 9 industries", "PMI: 50 is the line", "Contango"]
+      }
+    ]
+  }
+}

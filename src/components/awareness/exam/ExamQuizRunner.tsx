@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { examStats, pointsFor, SOURCE_LABEL, TIMED_OUT, type PracticeItem, type PracticeSource } from '../../../lib/awareness/examBank'
+import { examStats, pointsFor, sourceText, TIMED_OUT, type PracticeItem, type PracticeSource } from '../../../lib/awareness/examBank'
 import { useExamMarks } from '../../../lib/awareness/useExamBank'
 import { formatTime } from '../../../lib/format'
 import { addSession } from '../../../lib/storage'
@@ -256,7 +256,7 @@ export default function ExamQuizRunner({ title, items, gameId, initialPicks, sec
             </div>
             {q.explain && <ExamText text={q.explain} className="mt-2" />}
             <p className="mt-3 text-xs text-slate-400 dark:text-slate-500">
-              {SOURCE_LABEL[q.src]}, p. {q.page}
+              {sourceText(q)}
             </p>
           </div>
         )}

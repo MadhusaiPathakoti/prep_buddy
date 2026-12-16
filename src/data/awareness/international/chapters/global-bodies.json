@@ -290,11 +290,7 @@
         {
           "type": "bullets",
           "title": "Other bodies in The Hague",
-          "items": [
-            "**Permanent Court of Arbitration (PCA)** – 1899, the oldest of them; heard the Indus Waters and Enrica Lexie cases.",
-            "**OPCW** – Organisation for the Prohibition of Chemical Weapons, 1997; Nobel Peace Prize 2013.",
-            "**Europol** and **Eurojust** – EU police and judicial agencies."
-          ]
+          "items": ["**Permanent Court of Arbitration (PCA)** – 1899, the oldest of them; heard the Indus Waters and Enrica Lexie cases.", "**OPCW** – Organisation for the Prohibition of Chemical Weapons, 1997; Nobel Peace Prize 2013.", "**Europol** and **Eurojust** – EU police and judicial agencies."]
         },
         {
           "type": "callout",
@@ -342,36 +338,71 @@
           ]
         }
       ]
+    },
+    {
+      "id": "treaties-codes",
+      "title": "Treaties and Codes Asked in Exams",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Treaty or code",
+          "headers": ["Name", "What it is"],
+          "rows": [
+            ["UNCLOS (1982)", "UN law of the sea: territorial sea 12 nautical miles, Exclusive Economic Zone 200"],
+            ["Codex Alimentarius (1963)", "Food standards made by FAO and WHO; office in Rome"],
+            ["FSAP (1999)", "Check-up of a country’s financial system by the IMF and World Bank"],
+            ["Chicago Convention (1944)", "Rules of civil aviation; led to ICAO, Montreal"],
+            ["Washington Treaty (1949)", "Formed NATO"],
+            ["INF Treaty (1987)", "USA–USSR ban on mid-range land missiles; the USA left in 2019"],
+            ["New START (2010)", "USA–Russia limit on nuclear warheads; its term ended in February 2026"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Sea distances",
+          "phrase": "12, 24, 200",
+          "letters": [
+            ["12", "Territorial sea"],
+            ["24", "Contiguous zone"],
+            ["200", "Exclusive Economic Zone"]
+          ]
+        }
+      ]
     }
   ],
-  "revision": [
-    "WTO: 1 Jan 1995, Geneva, 166 members; replaced GATT (1947); India a founding member.",
-    "WTO DG Ngozi Okonjo-Iweala (Nigeria) is in her second term from 1 September 2025.",
-    "MC13 Abu Dhabi (2024); MC14 Yaoundé, Cameroon (March 2026) ended without a declaration.",
-    "OECD: 1961, Paris, 38 members; India is not a member; publishes PISA.",
-    "WEF: 1971, Cologny (Geneva); Davos 2026 theme 'A Spirit of Dialogue'; Alois Zwinggi interim CEO after Brende quit (Feb 2026).",
-    "Global Gender Gap, Global Risks and Future of Jobs reports are WEF publications.",
-    "FATF: 1989 G7 Paris; India member since 2010; President Giles Thomson (UK) from July 2026.",
-    "BIS: 1930, Basel — oldest international financial institution; GM Pablo Hernández de Cos.",
-    "Interpol: 1923 Vienna, HQ Lyon, 196 members; President Lucas Philippe (France), SG Valdecy Urquiza.",
-    "Red Notice = arrest; Blue = information; Yellow = missing person; Black = unidentified body.",
-    "IEA: 1974, Paris; India an association country since 2017.",
-    "ISA: launched at COP21 (2015) by India and France; HQ Gurugram; DG Ashish Khanna.",
-    "OPEC: 1960 Baghdad, HQ Vienna; the UAE quit OPEC and OPEC+ from 1 May 2026.",
-    "Commonwealth: 56 members, Marlborough House London; SG Shirley Botchwey; Gabon and Togo joined in 2022.",
-    "ICJ = disputes between states (UN organ); ICC = crimes by individuals (Rome Statute, 2002); India not in the ICC.",
-    "India: MTCR 2016, Wassenaar 2017, Australia Group 2018; not in the NSG."
-  ],
+  "revision": ["WTO: 1 Jan 1995, Geneva, 166 members; replaced GATT (1947); India a founding member.", "WTO DG Ngozi Okonjo-Iweala (Nigeria) is in her second term from 1 September 2025.", "MC13 Abu Dhabi (2024); MC14 Yaoundé, Cameroon (March 2026) ended without a declaration.", "OECD: 1961, Paris, 38 members; India is not a member; publishes PISA.", "WEF: 1971, Cologny (Geneva); Davos 2026 theme 'A Spirit of Dialogue'; Alois Zwinggi interim CEO after Brende quit (Feb 2026).", "Global Gender Gap, Global Risks and Future of Jobs reports are WEF publications.", "FATF: 1989 G7 Paris; India member since 2010; President Giles Thomson (UK) from July 2026.", "BIS: 1930, Basel — oldest international financial institution; GM Pablo Hernández de Cos.", "Interpol: 1923 Vienna, HQ Lyon, 196 members; President Lucas Philippe (France), SG Valdecy Urquiza.", "Red Notice = arrest; Blue = information; Yellow = missing person; Black = unidentified body.", "IEA: 1974, Paris; India an association country since 2017.", "ISA: launched at COP21 (2015) by India and France; HQ Gurugram; DG Ashish Khanna.", "OPEC: 1960 Baghdad, HQ Vienna; the UAE quit OPEC and OPEC+ from 1 May 2026.", "Commonwealth: 56 members, Marlborough House London; SG Shirley Botchwey; Gabon and Togo joined in 2022.", "ICJ = disputes between states (UN organ); ICC = crimes by individuals (Rome Statute, 2002); India not in the ICC.", "India: MTCR 2016, Wassenaar 2017, Australia Group 2018; not in the NSG."],
   "mindmap": {
     "center": "Global bodies",
     "branches": [
-      { "label": "Trade", "children": ["WTO 1995 Geneva", "166 members", "MC14 Yaoundé 2026", "DG Okonjo-Iweala"] },
-      { "label": "Economy clubs", "children": ["OECD 1961 Paris", "WEF 1971 Cologny", "Davos: Spirit of Dialogue"] },
-      { "label": "Money watchdogs", "children": ["FATF 1989 Paris", "BIS 1930 Basel", "Black and grey lists"] },
-      { "label": "Police", "children": ["Interpol 1923, Lyon", "CBI is India's NCB", "Red Notice = arrest"] },
-      { "label": "Energy", "children": ["IEA 1974 Paris", "ISA Gurugram 2015", "OPEC 1960 Vienna", "UAE exit May 2026"] },
-      { "label": "Courts", "children": ["ICJ: states, UN organ", "ICC: individuals, 2002", "PCA 1899"] },
-      { "label": "Rights and relief", "children": ["ICRC 1863 Geneva", "Amnesty 1961 London", "Commonwealth 56"] }
+      {
+        "label": "Trade",
+        "children": ["WTO 1995 Geneva", "166 members", "MC14 Yaoundé 2026", "DG Okonjo-Iweala"]
+      },
+      {
+        "label": "Economy clubs",
+        "children": ["OECD 1961 Paris", "WEF 1971 Cologny", "Davos: Spirit of Dialogue"]
+      },
+      {
+        "label": "Money watchdogs",
+        "children": ["FATF 1989 Paris", "BIS 1930 Basel", "Black and grey lists"]
+      },
+      {
+        "label": "Police",
+        "children": ["Interpol 1923, Lyon", "CBI is India's NCB", "Red Notice = arrest"]
+      },
+      {
+        "label": "Energy",
+        "children": ["IEA 1974 Paris", "ISA Gurugram 2015", "OPEC 1960 Vienna", "UAE exit May 2026"]
+      },
+      {
+        "label": "Courts",
+        "children": ["ICJ: states, UN organ", "ICC: individuals, 2002", "PCA 1899"]
+      },
+      {
+        "label": "Rights and relief",
+        "children": ["ICRC 1863 Geneva", "Amnesty 1961 London", "Commonwealth 56"]
+      }
     ]
   }
 }

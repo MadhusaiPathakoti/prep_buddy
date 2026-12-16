@@ -39,7 +39,7 @@ export default function ExamBankHub() {
       <div className="mt-2 rounded-3xl bg-gradient-to-br from-emerald-600 via-teal-600 to-sky-700 p-6 text-white shadow-lg sm:p-8">
         <div className="text-xs font-bold uppercase tracking-widest text-white/80">Banking Awareness</div>
         <h1 className="mt-1 text-3xl font-extrabold sm:text-4xl">Exam question bank</h1>
-        <p className="mt-2 max-w-xl text-white/90">Five-option questions for IBPS PO and SBI Clerk Mains 2026: banking and financial awareness, digital banking, terminology and current affairs.</p>
+        <p className="mt-2 max-w-xl text-white/90">Questions for IBPS PO and SBI Clerk Mains 2026, plus questions asked in SBI and IBPS PO and Clerk Mains from 2016 to 2026: banking and financial awareness, digital banking, terminology and general awareness.</p>
       </div>
 
       <div className="mb-8 mt-5 grid grid-cols-2 gap-3 text-center sm:grid-cols-4">

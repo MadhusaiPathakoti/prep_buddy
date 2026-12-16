@@ -1,0 +1,261 @@
+{
+  "id": "firsts-history",
+  "sections": [
+    {
+      "id": "first-people",
+      "title": "First People in India",
+      "icon": "🥇",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "First men and office holders",
+          "headers": ["First…", "Who"],
+          "rows": [
+            ["President", "Dr Rajendra Prasad"],
+            ["Vice-President", "Dr S. Radhakrishnan"],
+            ["Prime Minister", "Jawaharlal Nehru"],
+            ["Home Minister", "Sardar Vallabhbhai Patel"],
+            ["Finance Minister", "R.K. Shanmukham Chetty"],
+            ["Defence Minister", "Sardar Baldev Singh"],
+            ["Law Minister", "Dr B.R. Ambedkar"],
+            ["Education Minister", "Maulana Abul Kalam Azad"],
+            ["Speaker of Lok Sabha", "G.V. Mavalankar"],
+            ["Election Commissioner", "Sukumar Sen"],
+            ["Indian Governor of RBI", "C.D. Deshmukh"],
+            ["Chief of Defence Staff", "General Bipin Rawat"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "First women",
+          "headers": ["First woman…", "Who"],
+          "rows": [
+            ["Prime Minister", "Indira Gandhi (1966)"],
+            ["President", "Pratibha Patil (2007)"],
+            ["Chief Minister", "Sucheta Kripalani, Uttar Pradesh"],
+            ["Governor of a state", "Sarojini Naidu, United Provinces"],
+            ["Full-time Finance Minister", "Nirmala Sitharaman (2019)"],
+            ["To climb Mount Everest", "Bachendri Pal (1984)"],
+            ["Judge of the Supreme Court", "Fathima Beevi (1989)"],
+            ["IPS officer", "Kiran Bedi"],
+            ["Chair of SBI", "Arundhati Bhattacharya"],
+            ["Chair of SEBI", "Madhabi Puri Buch"],
+            ["Chair of SAIL", "Soma Mondal"],
+            ["Combat pilot of Army Aviation", "Abhilasha Barak"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "First cabinet",
+          "phrase": "Patel at Home, Baldev with the sword, Chetty with the purse.",
+          "letters": [
+            ["Patel", "Home"],
+            ["Baldev Singh", "Defence"],
+            ["Chetty", "Finance"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "symbols",
+      "title": "National Symbols",
+      "icon": "🐯",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Symbols",
+          "rows": [
+            ["National animal", "Bengal tiger, since 1973"],
+            ["National bird", "Peacock, since 1963"],
+            ["National flower", "Lotus"],
+            ["National tree", "Banyan"],
+            ["National fruit", "Mango"],
+            ["National aquatic animal", "Ganges river dolphin, since 2009"],
+            ["National river", "Ganga, since 2008"],
+            ["National heritage animal", "Elephant, since 2010"],
+            ["National currency", "Rupee; symbol by D. Udaya Kumar, 2010"],
+            ["National calendar", "Saka calendar, from 22 March 1957"],
+            ["National anthem", "Jana Gana Mana: Rabindranath Tagore; adopted 24 January 1950"],
+            ["National song", "Vande Mataram: Bankim Chandra Chatterjee"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "The flag",
+          "items": ["Adopted by the Constituent Assembly on **22 July 1947**", "Length to height is **3:2**", "The Ashoka Chakra has **24** spokes and is navy blue", "First design is linked to **Pingali Venkayya**", "It may be made of cotton, polyester, wool, silk or khadi, by hand or machine"]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Dates of symbols",
+          "phrase": "Bird 63, Tiger 73",
+          "letters": [
+            ["1963", "Peacock"],
+            ["1973", "Tiger, the year Project Tiger began"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "british-india",
+      "title": "British Rulers and What They Did",
+      "icon": "🎩",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Governors-General and Viceroys",
+          "headers": ["Name", "Remember"],
+          "rows": [
+            ["Warren Hastings", "First Governor-General of Bengal, 1773"],
+            ["Lord William Bentinck", "First Governor-General of India (1833); ended sati (1829)"],
+            ["Lord Cornwallis", "Permanent Settlement, 1793"],
+            ["Lord Wellesley", "Subsidiary Alliance"],
+            ["Lord Dalhousie", "Doctrine of Lapse; first train, 1853"],
+            ["Lord Canning", "First Viceroy, 1858"],
+            ["Lord Ripon", "Father of local self-government"],
+            ["Lord Curzon", "Partition of Bengal, 1905"],
+            ["Lord Mountbatten", "Last Viceroy; first Governor-General of free India"],
+            ["C. Rajagopalachari", "Only Indian Governor-General"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Who did what",
+          "phrase": "Bentinck burned no widows, Dalhousie lapsed, Curzon cut Bengal.",
+          "letters": [
+            ["Bentinck", "Ended sati"],
+            ["Dalhousie", "Doctrine of Lapse"],
+            ["Curzon", "Cut Bengal, 1905"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "A.O. Hume",
+          "text": "**Allan Octavian Hume** was never Governor-General. He was a British officer who started the **Indian National Congress in 1885**. Its first president was **W.C. Bonnerjee**."
+        }
+      ]
+    },
+    {
+      "id": "freedom-struggle",
+      "title": "Freedom Struggle and Famous Books",
+      "icon": "🕊️",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Key dates",
+          "items": [
+            ["1857", "First War of Independence"],
+            ["1885", "Indian National Congress starts"],
+            ["1905", "Partition of Bengal; Swadeshi movement"],
+            ["1917", "Champaran, Gandhi’s first satyagraha in India"],
+            ["1919", "Jallianwala Bagh; Rowlatt Act"],
+            ["1920", "Non-Cooperation Movement"],
+            ["1930", "Dandi March; Civil Disobedience"],
+            ["1942", "Quit India Movement"],
+            ["1947", "Independence on 15 August"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Gandhi’s three movements",
+          "phrase": "Never Cease Quitting: 20, 30, 42",
+          "letters": [
+            ["N", "Non-Cooperation 1920"],
+            ["C", "Civil Disobedience 1930"],
+            ["Q", "Quit India 1942"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Books by leaders",
+          "rows": [
+            ["A Nation in Making", "Surendranath Banerjee"],
+            ["Poverty and Un-British Rule in India", "Dadabhai Naoroji"],
+            ["Gita Rahasya", "Bal Gangadhar Tilak"],
+            ["The Discovery of India", "Jawaharlal Nehru"],
+            ["India Wins Freedom", "Maulana Azad"],
+            ["The Indian Struggle", "Subhas Chandra Bose"],
+            ["Annihilation of Caste", "B.R. Ambedkar"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "After 1947",
+          "items": ["**Chipko movement:** 1973, hugging trees to save them, in today’s Uttarakhand; Sunderlal Bahuguna", "**Alluri Sitarama Raju:** led the Rampa revolt of 1922 in Andhra", "**Tribal Pride Day (Janjatiya Gaurav Divas):** 15 November, birthday of Birsa Munda, from 2021"]
+        }
+      ]
+    },
+    {
+      "id": "rail-records",
+      "title": "Railway and Other Records",
+      "icon": "🚆",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Railways",
+          "rows": [
+            ["First train in India", "Bombay to Thane, 16 April 1853"],
+            ["Longest passenger train route", "Vivek Express, Dibrugarh to Kanniyakumari"],
+            ["Train 18", "First name of Vande Bharat; Integral Coach Factory, Chennai"],
+            ["First fully electrified zone", "West Central Railway"],
+            ["Net-zero carbon target", "2030"],
+            ["Kavach", "Indian system that stops trains from colliding"],
+            ["Underwater metro", "Kolkata, under the Hooghly"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Largest and first in India",
+          "rows": [
+            ["Smallest state by area", "Goa"],
+            ["Largest state by area", "Rajasthan"],
+            ["Smallest religious minority (Census 2011)", "Parsi"],
+            ["First nuclear power plant", "Tarapur, Maharashtra, 1969"],
+            ["First village on solar power all day", "Modhera, Gujarat"],
+            ["First glass bridge over the sea", "Kanniyakumari"],
+            ["First 3D-printed post office", "Bengaluru; L&T with IIT Madras"],
+            ["First dark sky reserve", "Hanle, Ladakh"],
+            ["Highest motorable road", "Mig La, Ladakh (19,400 ft), BRO, 2025"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "City nicknames",
+          "phrase": "Steel Jam, Silicon Beans, Spice Kozhi",
+          "letters": [
+            ["Steel", "Jamshedpur: Steel City"],
+            ["Silicon", "Bengaluru: Silicon Valley of India"],
+            ["Spice", "Kozhikode: Spice City"],
+            ["Pink City", "Jaipur"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["First Defence Minister: Baldev Singh", "First Finance Minister: R.K. Shanmukham Chetty", "First woman on Everest: Bachendri Pal, 1984", "National animal: tiger, 1973", "Flag adopted: 22 July 1947", "First Viceroy: Lord Canning", "Last Viceroy: Lord Mountbatten", "A.O. Hume started the Congress in 1885", "A Nation in Making: Surendranath Banerjee", "Quit India: 1942", "Longest train route: Vivek Express", "Train 18 = Vande Bharat, ICF Chennai", "Smallest state: Goa", "First nuclear plant: Tarapur"],
+  "mindmap": {
+    "center": "Firsts and History",
+    "branches": [
+      {
+        "label": "First people",
+        "children": ["Baldev Singh: Defence", "Chetty: Finance", "Bachendri Pal: Everest"]
+      },
+      {
+        "label": "Symbols",
+        "children": ["Tiger: 1973", "Peacock: 1963", "Flag: 22 July 1947"]
+      },
+      {
+        "label": "British rulers",
+        "children": ["Bentinck: ended sati", "Canning: first Viceroy", "Curzon: Bengal, 1905"]
+      },
+      {
+        "label": "Freedom struggle",
+        "children": ["1885: Congress", "1930: Dandi March", "1942: Quit India"]
+      },
+      {
+        "label": "Records",
+        "children": ["Vivek Express: longest", "Goa: smallest state", "Tarapur: nuclear"]
+      }
+    ]
+  }
+}
