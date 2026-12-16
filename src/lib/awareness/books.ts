@@ -1,6 +1,6 @@
 import { BANKING_CHAPTERS, COMPUTER_CHAPTERS } from './meta'
 import { INDIA_CHAPTERS } from './metaIndia'
-import { GEOGRAPHY_CHAPTERS, INTERNATIONAL_CHAPTERS, POLITY_CHAPTERS, STATIC_GK_CHAPTERS } from './metaStatic'
+import { GEOGRAPHY_CHAPTERS, INSURANCE_CHAPTERS, INTERNATIONAL_CHAPTERS, POLITY_CHAPTERS, STATIC_GK_CHAPTERS } from './metaStatic'
 import type { CaChapterMeta } from './types'
 
 /** A General Awareness book: its chapters plus the names, keys and URLs its pages use. */
@@ -55,6 +55,19 @@ export const BOOKS: BookConfig[] = [
     heroGradient: 'from-emerald-600 via-teal-600 to-sky-700',
     coverGradient: 'from-slate-900 via-emerald-900 to-teal-800',
     coverIcon: '🏦',
+  },
+  {
+    id: 'insurance',
+    name: 'Insurance Awareness',
+    icon: '🛡️',
+    blurb: 'For LIC, NIACL, NICL, OICL, UIIC and GIC Re exams: insurance basics, life, health, motor, fire and marine cover, claims, reinsurance, laws, marketing and financial planning — with memory tricks, past-paper questions and a quiz.',
+    tagline: 'Risk to reinsurance — the insurance and marketing paper of LIC and general insurance exams, in simple words.',
+    bankKey: 'insurance-awareness',
+    gameId: 'insurance-awareness',
+    chapters: INSURANCE_CHAPTERS,
+    heroGradient: 'from-blue-600 via-indigo-600 to-cyan-600',
+    coverGradient: 'from-slate-900 via-blue-900 to-cyan-800',
+    coverIcon: '🛡️',
   },
   {
     id: 'geography',

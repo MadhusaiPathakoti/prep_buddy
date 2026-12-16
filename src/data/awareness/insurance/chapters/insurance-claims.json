@@ -1,0 +1,224 @@
+{
+  "id": "insurance-claims",
+  "sections": [
+    {
+      "id": "claim-types",
+      "title": "Types of Life Claims",
+      "icon": "📬",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **claim** is a request to the insurer to pay what it promised. In life insurance there are three main claims."
+        },
+        {
+          "type": "table",
+          "title": "Three claims",
+          "headers": ["Claim", "When?", "Who gets it?"],
+          "rows": [
+            ["Maturity claim", "The policy ends and you are alive", "Policyholder"],
+            ["Survival benefit", "Fixed dates in a money back plan", "Policyholder"],
+            ["Death claim", "Life assured dies in the term", "Nominee or assignee"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "MSD",
+          "phrase": "Money Should Deliver",
+          "letters": [
+            ["M", "Maturity"],
+            ["S", "Survival"],
+            ["D", "Death"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Early or not?",
+          "rows": [
+            ["Early claim", "Death within **3 years** of the start; the insurer looks into it closely"],
+            ["Non-early claim", "Death after 3 years"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-papers",
+      "title": "Papers Needed",
+      "icon": "🗂️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "For a death claim",
+          "rows": [
+            ["Death certificate", "From the local body"],
+            ["Policy document", "Original"],
+            ["Claim form", "Filled by the nominee"],
+            ["Hospital papers", "If the person was treated"],
+            ["FIR and post-mortem report", "Accident, murder or suicide"],
+            ["Bank details and ID", "To send the money"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "For a maturity claim",
+          "rows": [
+            ["Discharge voucher", "Signed receipt for the money"],
+            ["Policy document", "Original"],
+            ["Bank details", "For direct payment"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Missing person",
+          "phrase": "Missing for 7 years means the court can presume death.",
+          "letters": [
+            ["7 years", "Not heard of"],
+            ["Keep paying", "Premium till the court order"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-time",
+      "title": "Time Limits",
+      "icon": "⏱️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Rules from 2024",
+          "headers": ["Claim", "Pay within"],
+          "rows": [
+            ["Maturity, survival, annuity", "On the **due date**"],
+            ["Death claim, no investigation", "**15 days**"],
+            ["Death claim, with investigation", "**45 days**"],
+            ["Health cashless request", "**1 hour**"],
+            ["Discharge from hospital", "**3 hours**"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Death claim days",
+          "phrase": "15 simple, 45 with a probe: add 30.",
+          "letters": [
+            ["15", "No investigation"],
+            ["45", "Investigation"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "If the insurer is late",
+          "rows": [
+            ["Interest", "Bank rate + **2%**"],
+            ["Older papers", "You may see 30 days and 6 months; those were the old rules"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Suicide",
+          "text": "If death is by suicide within **12 months**, the full sum is not paid. The family gets a part of the premiums, at least 80%."
+        }
+      ]
+    },
+    {
+      "id": "general-claims",
+      "title": "General Insurance Claims",
+      "icon": "🔧",
+      "blocks": [
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Steps in a claim",
+          "items": [
+            ["Tell the insurer", "at once"],
+            ["Surveyor visits", "checks the loss"],
+            ["Report", "amount of loss"],
+            ["Settlement", "insurer pays"],
+            ["Recovery", "subrogation, salvage"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Words",
+          "rows": [
+            ["Surveyor and loss assessor", "Licensed by IRDAI; measures the loss"],
+            ["Salvage", "What is left after the loss and can be sold"],
+            ["Ex-gratia", "Paid out of kindness, though not due"],
+            ["Deductible or excess", "First part of each loss that you pay"],
+            ["Franchise", "Small losses not paid; if the loss crosses the limit, **all** of it is paid"],
+            ["Cause of loss", "Found by the proximate cause rule"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Deductible or franchise?",
+          "phrase": "Deductible is always cut. Franchise forgives once you cross the line.",
+          "letters": [
+            ["₹5,000 cut", "Loss ₹20,000: pays ₹15,000"],
+            ["₹5,000 line", "Loss ₹20,000: pays ₹20,000"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unclaimed",
+      "title": "Unclaimed Money and Fraud",
+      "icon": "🧓",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Unclaimed amounts",
+          "rows": [
+            ["After 10 years", "Goes to the **Senior Citizens’ Welfare Fund (SCWF)**"],
+            ["SCWF", "Interest-bearing account in the Public Account of India"],
+            ["Where to search", "Insurer’s website, through Bima Bharosa"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Fraud in insurance",
+          "rows": [
+            ["IRDAI fraud framework", "In force from **1 April 2026**"],
+            ["Policyholder fraud", "False claim, hidden illness"],
+            ["Intermediary fraud", "Agent keeps the premium"],
+            ["Internal fraud", "By staff of the insurer"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "10 years to the seniors",
+          "phrase": "Ten years unclaimed, seniors named.",
+          "letters": [
+            ["10 years", "Wait"],
+            ["SCWF", "Goes here"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Claim types: maturity, survival and death.", "Death within 3 years is an early claim.", "Maturity claim is paid on the due date.", "Death claim: 15 days, or 45 days with investigation.", "Late payment: interest at bank rate + 2%.", "Cashless decision: 1 hour. Discharge: 3 hours.", "A person missing for 7 years can be presumed dead.", "Surveyor measures the loss in general insurance.", "Salvage is the damaged property that can be sold.", "Ex-gratia is paid though not legally due.", "Unclaimed money goes to SCWF after 10 years.", "IRDAI fraud framework started on 1 April 2026."],
+  "mindmap": {
+    "center": "Claims",
+    "branches": [
+      {
+        "label": "Life",
+        "children": ["Maturity", "Survival", "Death: early if in 3 years"]
+      },
+      {
+        "label": "Time",
+        "children": ["Maturity: due date", "Death: 15 or 45 days", "Cashless: 1 hour", "Discharge: 3 hours"]
+      },
+      {
+        "label": "General",
+        "children": ["Surveyor", "Salvage", "Ex-gratia"]
+      },
+      {
+        "label": "Share of loss",
+        "children": ["Deductible", "Franchise"]
+      },
+      {
+        "label": "Unclaimed",
+        "children": ["10 years", "SCWF"]
+      }
+    ]
+  }
+}

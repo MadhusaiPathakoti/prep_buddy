@@ -1,0 +1,232 @@
+{
+  "id": "financial-planning",
+  "sections": [
+    {
+      "id": "life-stages",
+      "title": "Life Stages and Money Needs",
+      "icon": "👣",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Needs by age",
+          "headers": ["Stage", "Main need"],
+          "rows": [
+            ["Young and single", "Start saving; small term plan"],
+            ["Married", "Life cover, home"],
+            ["With children", "Education, bigger cover"],
+            ["Children grown up", "Save for old age"],
+            ["Retired", "Regular income, health cover"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Three groups of products",
+          "rows": [
+            ["Transactional", "For daily use: bank deposit"],
+            ["**Contingency**", "For sudden trouble: **insurance**"],
+            ["Wealth", "For growth: shares, bonds, land"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "TCW",
+          "phrase": "Today, Crisis, Wealth",
+          "letters": [
+            ["T", "Transactional"],
+            ["C", "Contingency"],
+            ["W", "Wealth"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "When to start?",
+          "text": "As **early** as you can. Time makes money grow by compounding."
+        }
+      ]
+    },
+    {
+      "id": "risk-style",
+      "title": "Risk Profile and Investment Style",
+      "icon": "🎚️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Match them",
+          "headers": ["Style", "Who?", "Risk taken"],
+          "rows": [
+            ["**Accumulation**", "Young, wants growth", "High (aggressive)"],
+            ["Consolidation", "Near retirement, wants safety", "Medium"],
+            ["Spending", "Retired, uses the money", "Low"],
+            ["Gifting", "Passes wealth to family", "Very low"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "ACSG",
+          "phrase": "A Child Slowly Grows",
+          "letters": [
+            ["A", "Accumulation"],
+            ["C", "Consolidation"],
+            ["S", "Spending"],
+            ["G", "Gifting"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Easy rules",
+          "rows": [
+            ["Rule of 72", "72 ÷ rate = years to double. At 8%, 9 years"],
+            ["Emergency fund", "3 to 6 months of expenses"],
+            ["Diversification", "Do not put all eggs in one basket"],
+            ["Inflation", "Rise in general prices; money buys less"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "money-market",
+      "title": "Money Market: Up to 1 Year",
+      "icon": "⏳",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Tools",
+          "headers": ["Tool", "Who issues?", "Time"],
+          "rows": [
+            ["Treasury bill", "Government", "91, 182, 364 days"],
+            ["Commercial paper (CP)", "Companies", "7 days to 1 year"],
+            ["Certificate of deposit (CD)", "Banks", "7 days to 1 year"],
+            ["Call money", "Banks to banks", "1 day"],
+            ["Liquid fund", "Mutual fund", "Papers up to **91 days**"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Money is Minutes, Capital is Calendar",
+          "phrase": "Money market: short. Capital market: long.",
+          "letters": [
+            ["Money", "Up to 1 year"],
+            ["Capital", "Above 1 year"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "T-bill facts",
+          "rows": [
+            ["Interest", "None; sold at a **discount**"],
+            ["Smallest amount", "₹10,000; older papers say ₹25,000"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capital-market",
+      "title": "Shares, IPO and Derivatives",
+      "icon": "📊",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "IPO words",
+          "rows": [
+            ["IPO", "First sale of shares to the public"],
+            ["Price band", "Lowest and highest price"],
+            ["**Cut-off price**", "Retail buyer agrees to any final price"],
+            ["ASBA", "Applications Supported by **Blocked** Amount"],
+            ["Listing", "Shares start trading"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Derivatives",
+          "rows": [
+            ["Meaning", "Value comes from another thing: share, gold, wheat"],
+            ["Futures", "Must buy or sell later at a fixed price"],
+            ["Options", "Right, but not a must"],
+            ["Call, Put", "Right to buy; right to sell"],
+            ["Commodity exchanges", "MCX, NCDEX; regulated by **SEBI**"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Call up, Put down",
+          "phrase": "Call: buy, hope it goes up. Put: sell, fear it goes down.",
+          "letters": [
+            ["Call", "Buy"],
+            ["Put", "Sell"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tax-credit",
+      "title": "Mutual Funds, Tax and Credit",
+      "icon": "🧾",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Mutual funds",
+          "rows": [
+            ["SIP", "Systematic **Investment** Plan: fixed sum each month"],
+            ["ELSS lock-in", "3 years"],
+            ["NAV", "Price of one unit"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Tax on insurance and savings",
+          "rows": [
+            ["Old Section 80C", "Up to **₹1.5 lakh**: life premium, PPF, ELSS, children’s tuition fees"],
+            ["Old Section 80D", "Health insurance premium"],
+            ["Who gets it?", "Only people in the **old** tax regime"],
+            ["From 1 April 2026", "Same benefits continue under new section numbers of the Income-tax Act, 2025"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Credit score",
+          "rows": [
+            ["CIBIL score", "**3 digits**: 300 to 900"],
+            ["Good score", "750 and above"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "3-5-15",
+          "phrase": "ELSS 3, ULIP 5, PPF 15",
+          "letters": [
+            ["3", "ELSS"],
+            ["5", "ULIP"],
+            ["15", "PPF"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Insurance is a contingency product.", "An aggressive investor follows the accumulation style.", "Rule of 72: 72 ÷ rate = years to double.", "Money market is up to 1 year.", "T-bills: 91, 182 and 364 days, sold at a discount.", "Liquid funds hold papers up to 91 days.", "NCDEX and MCX are regulated by SEBI.", "ASBA: the amount is blocked, not paid.", "Call option: right to buy. Put option: right to sell.", "ELSS lock-in: 3 years.", "80C limit: ₹1.5 lakh in the old regime.", "CIBIL score has 3 digits, from 300 to 900."],
+  "mindmap": {
+    "center": "Financial Planning",
+    "branches": [
+      {
+        "label": "Needs",
+        "children": ["Transactional: bank", "Contingency: insurance", "Wealth: shares"]
+      },
+      {
+        "label": "Style",
+        "children": ["Accumulation: high risk", "Consolidation", "Spending", "Gifting"]
+      },
+      {
+        "label": "Money market",
+        "children": ["T-bill", "CP: companies", "CD: banks", "Liquid fund"]
+      },
+      {
+        "label": "Capital market",
+        "children": ["IPO, cut-off, ASBA", "Futures", "Options"]
+      },
+      {
+        "label": "Lock-in",
+        "children": ["ELSS 3 years", "ULIP 5 years", "PPF 15 years"]
+      }
+    ]
+  }
+}

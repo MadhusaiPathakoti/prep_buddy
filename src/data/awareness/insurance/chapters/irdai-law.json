@@ -1,0 +1,236 @@
+{
+  "id": "irdai-law",
+  "sections": [
+    {
+      "id": "irdai",
+      "title": "IRDAI: The Regulator",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**IRDAI** = Insurance Regulatory and Development Authority of India. It protects policyholders and helps the insurance business to grow."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Facts",
+          "rows": [
+            ["Act", "IRDA Act, **1999**"],
+            ["Became a statutory body", "April 2000"],
+            ["Head office", "**Hyderabad**"],
+            ["Members", "Up to 10: 1 chair, 5 full-time, 4 part-time"],
+            ["Chairman", "**Ajay Seth**"],
+            ["Goal", "**Insurance for All by 2047**"],
+            ["Appeal against its order", "Securities Appellate Tribunal (SAT)"],
+            ["World body", "India’s member in **IAIS** (Basel, Switzerland)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "1-5-4",
+          "phrase": "One chair, five full-time, four part-time = ten.",
+          "letters": [
+            ["1", "Chairperson"],
+            ["5", "Whole-time"],
+            ["4", "Part-time"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Duties",
+          "text": "Section **14** of the IRDA Act lists the duties and powers of IRDAI."
+        }
+      ]
+    },
+    {
+      "id": "laws",
+      "title": "Main Insurance Laws",
+      "icon": "📚",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Law and year",
+          "headers": ["Law", "Year"],
+          "rows": [
+            ["Life Insurance Companies Act", "1912"],
+            ["Insurance Act", "1938"],
+            ["LIC Act", "1956"],
+            ["Marine Insurance Act", "1963"],
+            ["General Insurance Business (Nationalisation) Act", "1972"],
+            ["Motor Vehicles Act", "1988"],
+            ["Public Liability Insurance Act", "1991"],
+            ["IRDA Act", "1999"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Sections worth knowing (1938 Act)",
+          "headers": ["Section", "About"],
+          "rows": [
+            ["3", "Registration of insurers"],
+            ["38, 39", "Assignment, nomination"],
+            ["41", "No rebate"],
+            ["45", "3-year rule"],
+            ["64VA", "Solvency margin"],
+            ["64VB", "Premium before risk"],
+            ["101A", "Cession to GIC Re"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "VA and VB",
+          "phrase": "VA: Value of Assets. VB: Before risk, pay.",
+          "letters": [
+            ["64VA", "Solvency"],
+            ["64VB", "Premium first"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-law",
+      "title": "The New Law: Sabka Bima Sabki Raksha",
+      "icon": "🆕",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025** came into force on **5 February 2026**. It changes three Acts: 1938, 1956 and 1999."
+        },
+        {
+          "type": "keyvalue",
+          "title": "What changed?",
+          "rows": [
+            ["FDI", "74% → **100%**"],
+            ["Foreign reinsurer fund", "₹5,000 crore → ₹1,000 crore"],
+            ["Share transfer approval", "Needed above **5%**; earlier 1%"],
+            ["New fund", "Policyholders’ Education and Protection Fund"],
+            ["Intermediary", "Now includes managing general agents and insurance repositories"],
+            ["Insurance co-operative", "₹100 crore capital rule removed"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "FDI steps",
+          "phrase": "26 – 49 – 74 – 100",
+          "letters": [
+            ["2000", "26%"],
+            ["2015", "49%"],
+            ["2021", "74%"],
+            ["2026", "100%"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "money-rules",
+      "title": "Capital and Solvency",
+      "icon": "💪",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Minimum numbers",
+          "rows": [
+            ["Capital: life, general or health insurer", "₹100 crore"],
+            ["Capital: reinsurer", "₹200 crore"],
+            ["Solvency ratio", "**150%** (1.5)"],
+            ["Reinsurance to GIC Re", "4%"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Solvency",
+          "rows": [
+            ["Meaning", "Insurer has more assets than it needs to pay claims"],
+            ["Formula", "Available solvency margin ÷ required solvency margin"],
+            ["Example", "₹300 crore ÷ ₹150 crore = 2, which is safe"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "D-SII",
+          "rows": [
+            ["Full form", "Domestic Systemically Important Insurer"],
+            ["Who?", "LIC, GIC Re, New India Assurance"],
+            ["Why?", "Too big to fail"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "D-SII three",
+          "phrase": "LGN: Let’s Guard the Nation",
+          "letters": [
+            ["L", "LIC"],
+            ["G", "GIC Re"],
+            ["N", "New India"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reforms",
+      "title": "New Ideas of IRDAI",
+      "icon": "🚀",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Bima Trinity",
+          "headers": ["Name", "Work"],
+          "rows": [
+            ["**Bima Sugam**", "Online market for all policies"],
+            ["**Bima Vistaar**", "One simple cover: life, health, accident, property"],
+            ["**Bima Vahak**", "Women-led sellers in villages"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "S-V-V",
+          "phrase": "Sugam sells, Vistaar covers, Vahak visits.",
+          "letters": [
+            ["Sugam", "Online shop"],
+            ["Vistaar", "The product"],
+            ["Vahak", "The person"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other words",
+          "rows": [
+            ["Use and file", "Sell first, tell IRDAI later"],
+            ["File and use", "Tell first, sell later"],
+            ["Bima-ASBA", "Premium is blocked in your bank; taken only when the policy is accepted"],
+            ["Regulatory sandbox", "Test a new idea with few customers"],
+            ["e-Insurance Account (eIA)", "Policies kept in online form"],
+            ["IIB", "Insurance Information Bureau: data centre of insurance"],
+            ["Learning centres", "National Insurance Academy, Pune; Insurance Institute of India, Mumbai"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["IRDAI: IRDA Act, 1999; head office Hyderabad.", "IRDAI has up to 10 members: 1 + 5 + 4.", "Chairman of IRDAI: Ajay Seth.", "Insurance for All by 2047.", "Appeals against IRDAI go to SAT.", "New law in force from 5 February 2026.", "FDI in insurers: 100%.", "Minimum capital: ₹100 crore; reinsurer ₹200 crore.", "Minimum solvency ratio: 150%.", "D-SII: LIC, GIC Re, New India.", "Bima Trinity: Sugam, Vistaar, Vahak.", "Bima-ASBA blocks the premium till the policy is accepted."],
+  "mindmap": {
+    "center": "IRDAI & Laws",
+    "branches": [
+      {
+        "label": "IRDAI",
+        "children": ["Act 1999", "Hyderabad", "1 + 5 + 4 members", "Ajay Seth"]
+      },
+      {
+        "label": "Laws",
+        "children": ["1938 Insurance Act", "1956 LIC Act", "1963 Marine Act", "1999 IRDA Act"]
+      },
+      {
+        "label": "New law",
+        "children": ["In force Feb 2026", "FDI 100%", "Share transfer above 5%"]
+      },
+      {
+        "label": "Numbers",
+        "children": ["Capital ₹100 crore", "Reinsurer ₹200 crore", "Solvency 150%"]
+      },
+      {
+        "label": "Bima Trinity",
+        "children": ["Sugam: market", "Vistaar: product", "Vahak: women sellers"]
+      }
+    ]
+  }
+}

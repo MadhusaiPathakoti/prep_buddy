@@ -1,0 +1,218 @@
+{
+  "id": "motor-insurance",
+  "sections": [
+    {
+      "id": "motor-types",
+      "title": "Types of Motor Policy",
+      "icon": "🚗",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "In India, no vehicle can be used on a public road without **third-party (TP) insurance**. This is the rule of the **Motor Vehicles Act, 1988 (Section 146)**."
+        },
+        {
+          "type": "table",
+          "title": "Three choices",
+          "headers": ["Policy", "Covers others?", "Covers your vehicle?"],
+          "rows": [
+            ["Third-party (Act only)", "Yes", "No"],
+            ["Own damage (OD)", "No", "Yes"],
+            ["Comprehensive (package)", "Yes", "Yes"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Three parties",
+          "phrase": "You are first, insurer is second, the hurt stranger is third.",
+          "letters": [
+            ["First", "Owner"],
+            ["Second", "Insurer"],
+            ["Third", "Other person"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Long-term TP at purchase",
+          "rows": [
+            ["New car", "3 years"],
+            ["New two-wheeler", "5 years"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motor-words",
+      "title": "IDV, NCB and Other Words",
+      "icon": "🔑",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Key words",
+          "rows": [
+            ["IDV", "**Insured Declared Value**: today’s market value; the most you get for theft or total loss"],
+            ["Depreciation", "Fall in value with age"],
+            ["Zero depreciation", "Add-on: no cut for old parts"],
+            ["Deductible", "Part of each claim that you pay"],
+            ["Engine protect", "Add-on for water in the engine"],
+            ["Return to invoice (gap cover)", "Pays the **gap** between IDV and the bill price"],
+            ["Pay as you drive", "Premium depends on km driven"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "No Claim Bonus (NCB)",
+          "headers": ["Claim-free years", "Discount on OD premium"],
+          "rows": [
+            ["1", "20%"],
+            ["2", "25%"],
+            ["3", "35%"],
+            ["4", "45%"],
+            ["5", "50%"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "NCB steps",
+          "phrase": "20, 25, 35, 45, 50",
+          "letters": [
+            ["Start", "20"],
+            ["Stop", "50"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "NCB belongs to whom?",
+          "text": "To the **owner**, not the car. If you sell the car, you keep the NCB. The discount is only on the **own damage** part."
+        }
+      ]
+    },
+    {
+      "id": "tp-law",
+      "title": "Third-Party Claims and Law",
+      "icon": "⚖️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Where and how much?",
+          "rows": [
+            ["MACT", "Motor Accident Claims Tribunal hears TP claims"],
+            ["Time to file", "Within 6 months of the accident"],
+            ["Death or injury", "No upper limit for TP cover"],
+            ["Damage to property", "Up to ₹7.5 lakh"],
+            ["Section 164", "₹5 lakh for death, ₹2.5 lakh for grievous hurt, without proving fault"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "164: 5 and half of 5",
+          "phrase": "Death 5 lakh, grievous hurt 2.5 lakh",
+          "letters": [
+            ["Death", "5"],
+            ["Hurt", "2.5"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Who fixes the TP premium?",
+          "rows": [
+            ["Today", "Ministry of Road Transport and Highways, in consultation with IRDAI"],
+            ["OD premium", "Each insurer decides"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "victims",
+      "title": "Help for Accident Victims",
+      "icon": "🚑",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Two different helps",
+          "headers": ["Scheme", "Help"],
+          "rows": [
+            ["Cashless treatment scheme, 2025", "Up to **₹1.5 lakh** per victim for **7 days**"],
+            ["Hit-and-run compensation", "Death **₹2 lakh**, grievous hurt **₹50,000**"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Details",
+          "rows": [
+            ["Hit and run", "The vehicle that ran away cannot be found; Section 161"],
+            ["Golden hour", "First hour after the injury; Section 162"],
+            ["Fund", "Motor Vehicle Accident Fund"],
+            ["Good Samaritan", "A person who helps; cannot be forced to give personal details"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Run away: 2 and half",
+          "phrase": "Hit and run: 2 lakh for death, half a lakh for grievous hurt.",
+          "letters": [
+            ["Death", "2 lakh"],
+            ["Hurt", "0.5 lakh"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cpa-more",
+      "title": "Personal Accident and Others",
+      "icon": "🪪",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Compulsory Personal Accident (CPA)",
+          "rows": [
+            ["For", "Owner-driver"],
+            ["Cover", "₹15 lakh"],
+            ["If you already have it", "No need to buy again"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Claim is refused when",
+          "items": ["The driver has no valid licence.", "The driver was drunk.", "A private car was used as a taxi.", "It is normal wear and tear."]
+        },
+        {
+          "type": "mnemonic",
+          "title": "CPA",
+          "phrase": "Cover for the Person who is Also owner",
+          "letters": [
+            ["C", "Compulsory"],
+            ["P", "Personal"],
+            ["A", "Accident"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Third-party insurance is compulsory under the Motor Vehicles Act, 1988.", "Comprehensive = third-party + own damage.", "New car: 3-year TP. New two-wheeler: 5-year TP.", "IDV is the current market value of the vehicle.", "NCB: 20, 25, 35, 45, 50 per cent.", "NCB goes with the owner, not the vehicle.", "MACT hears third-party claims.", "Section 164: ₹5 lakh and ₹2.5 lakh without proving fault.", "Hit and run: ₹2 lakh for death, ₹50,000 for grievous hurt.", "Cashless scheme: ₹1.5 lakh for 7 days.", "CPA: ₹15 lakh for the owner-driver.", "Gap cover pays the difference between IDV and invoice price."],
+  "mindmap": {
+    "center": "Motor Insurance",
+    "branches": [
+      {
+        "label": "Policy",
+        "children": ["Third-party: must", "Own damage", "Comprehensive"]
+      },
+      {
+        "label": "Words",
+        "children": ["IDV: market value", "NCB: 20 to 50%", "Zero depreciation"]
+      },
+      {
+        "label": "TP law",
+        "children": ["MV Act, 1988", "MACT", "No limit for death"]
+      },
+      {
+        "label": "Victims",
+        "children": ["Cashless ₹1.5 lakh, 7 days", "Hit and run ₹2 lakh"]
+      },
+      {
+        "label": "CPA",
+        "children": ["Owner-driver", "₹15 lakh"]
+      }
+    ]
+  }
+}

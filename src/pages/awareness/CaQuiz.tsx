@@ -71,6 +71,7 @@ function Setup({ all, back, initial }: { all: CaBankQuestion[]; back: React.Reac
   const [count, setCount] = useState(20)
   const [favoritesOnly, setFavoritesOnly] = useState(initial.get('fav') === '1')
   const [recency, setRecency] = useState<number | null>(FAVORITE_RECENCY_DAYS.includes(startDays) ? startDays : null)
+  const [askedOnly, setAskedOnly] = useState(initial.get('asked') === '1')
   const [learntFilter, setLearntFilter] = useState<LearntFilter>(() => learntFilterOf(initial))
   const [questions, setQuestions] = useState<CaBankQuestion[] | null>(null)
   const [sessionKey, setSessionKey] = useState(0)
@@ -79,7 +80,8 @@ function Setup({ all, back, initial }: { all: CaBankQuestion[]; back: React.Reac
   const hasFavorites = favorites.size > 0
   const learnt = getLearnt(book)
   const learntCount = all.filter((q) => learnt[q.id]).length
-  const pool = all.filter((q) => selected.has(q.chapterId) && (!favoritesOnly || isFavoritedWithin(favorites, q.id, recency)) && matchesLearnt(learnt, q.id, learntFilter))
+  const askedCount = all.filter((q) => q.exam).length
+  const pool = all.filter((q) => selected.has(q.chapterId) && (!askedOnly || !!q.exam) && (!favoritesOnly || isFavoritedWithin(favorites, q.id, recency)) && matchesLearnt(learnt, q.id, learntFilter))
   const asked = count === 0 ? pool.length : Math.min(count, pool.length)
   const canStart = pool.length > 0
   const allSelected = selected.size === chaptersAvailable.length
@@ -153,6 +155,20 @@ function Setup({ all, back, initial }: { all: CaBankQuestion[]; back: React.Reac
             <p className="mt-1 text-xs text-slate-400 dark:text-slate-500">Only questions you starred in this many days. Older stars (or stars from before dates were tracked) are left out.</p>
             <div className="mt-3">
               <FavoriteRecencyChips value={recency} onChange={setRecency} />
+            </div>
+          </>
+        )}
+
+        {(askedCount > 0 || askedOnly) && (
+          <>
+            <h2 className="mt-6 font-semibold text-slate-800 dark:text-slate-200">Past papers</h2>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <button onClick={() => setAskedOnly(false)} aria-pressed={!askedOnly} className={chip(!askedOnly)}>
+                Any question
+              </button>
+              <button onClick={() => setAskedOnly(true)} aria-pressed={askedOnly} className={chip(askedOnly)}>
+                📝 Only asked in exams ({askedCount})
+              </button>
             </div>
           </>
         )}

@@ -1,0 +1,220 @@
+{
+  "id": "distribution-channels",
+  "sections": [
+    {
+      "id": "agents",
+      "title": "Agents and Brokers",
+      "icon": "🧑‍💼",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Who works for whom?",
+          "headers": ["Person", "Works for"],
+          "rows": [
+            ["Agent", "The **insurer**"],
+            ["Corporate agent (a bank or company)", "The insurer"],
+            ["Broker", "The **customer**"],
+            ["Web aggregator", "Shows and compares policies online"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Agent or Broker?",
+          "phrase": "Agent: for the Assurer. Broker: for the Buyer.",
+          "letters": [
+            ["A", "Agent: Assurer"],
+            ["B", "Broker: Buyer"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Types of broker",
+          "rows": [
+            ["Direct", "Brings customers to insurers"],
+            ["Reinsurance", "Brings insurers to reinsurers"],
+            ["Composite", "Does both"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Agent rules",
+          "rows": [
+            ["One agent can work for", "One life, one general and one health insurer"],
+            ["Exam", "IC-38"],
+            ["Cannot", "Share commission with the customer (Section 41)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "banca",
+      "title": "Bancassurance",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Bancassurance** = Bank + Assurance. A bank sells the policies of an insurance company and earns **commission**. The insurer, not the bank, bears the risk."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Facts",
+          "rows": [
+            ["Bank as corporate agent", "Can tie up with up to **9 life, 9 general and 9 health** insurers"],
+            ["Gain for the bank", "Fee income without using its own loan money"],
+            ["Gain for the insurer", "Many branches and trusted customers"],
+            ["Rule", "A bank cannot force a borrower to buy insurance"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "9-9-9",
+          "phrase": "Nine life, nine general, nine health",
+          "letters": [
+            ["9", "Life"],
+            ["9", "General"],
+            ["9", "Health"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-channels",
+      "title": "Newer Ways of Selling",
+      "icon": "📲",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "New channels",
+          "rows": [
+            ["POSP", "Point of Salesperson: Class 10 pass, short training, sells simple products"],
+            ["IMF", "Insurance Marketing Firm: sells insurance and other financial products"],
+            ["CSC", "Common Service Centre in villages"],
+            ["ISNP", "Online selling platform of insurers"],
+            ["MISP", "Motor dealer that sells motor insurance"],
+            ["Micro-insurance agent", "NGO, self-help group or similar"],
+            ["Direct sale", "From the insurer’s own website"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "MISP = Motor",
+          "phrase": "M for Motor dealer, P for Person at the point of sale.",
+          "letters": [
+            ["MISP", "Motor dealer"],
+            ["POSP", "Person"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Micro-insurance commission",
+          "text": "For general insurance micro products, commission can be up to **15%** of the premium."
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "title": "People Behind the Service",
+      "icon": "🛠️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Who does what?",
+          "headers": ["Person or firm", "Work"],
+          "rows": [
+            ["Actuary", "Works out premium and reserves"],
+            ["Underwriter", "Accepts or refuses the risk"],
+            ["Surveyor", "Measures the loss"],
+            ["TPA", "Handles health claims"],
+            ["Loss adjuster", "Settles the claim amount"],
+            ["Insurance repository", "Keeps policies in online form"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Insurance repositories",
+          "rows": [
+            ["What you get", "**e-Insurance Account (eIA)**, free"],
+            ["Examples", "NSDL, CDSL, CAMS, KFin"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Before, at, after",
+          "phrase": "Underwriter before, Surveyor after.",
+          "letters": [
+            ["Before", "Actuary, underwriter"],
+            ["After", "Surveyor, TPA"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "How Sellers Earn",
+      "icon": "💵",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Words",
+          "rows": [
+            ["First-year commission", "Highest; for getting a new customer"],
+            ["Renewal commission", "Smaller; paid each year the policy runs"],
+            ["Commission rule now", "Within the overall limit on expenses of management (EoM)"],
+            ["Persistency", "Policies that go on being paid; good selling gives high persistency"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Two bad habits",
+          "headers": ["Word", "Meaning"],
+          "rows": [
+            ["Rebating", "Giving back a part of commission to win a sale: **not allowed**"],
+            ["Twisting", "Wrong comparison to make you change the insurer"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Change proposed in September 2026",
+          "text": "IRDAI gave out a **consultation paper**: upper limits on commission, lower expense limits, and banks free to tie up with any number of insurers. It is only a proposal till the final rules come."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Rebate is banned",
+          "phrase": "41: “for one” customer no special price.",
+          "letters": [
+            ["41", "Section"],
+            ["Rebate", "Not allowed"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Agent works for the insurer; broker works for the customer.", "A composite broker does direct and reinsurance work.", "Bancassurance: banks sell insurance.", "Corporate agent can tie up with 9 + 9 + 9 insurers.", "The bank earns commission; the insurer bears the risk.", "POSP: Point of Salesperson.", "MISP: Motor Insurance Service Provider.", "Surveyor measures the loss.", "Actuary works out the premium.", "eIA keeps policies in online form.", "Rebating is banned under Section 41.", "Micro-insurance commission in general insurance: up to 15%."],
+  "mindmap": {
+    "center": "Distribution",
+    "branches": [
+      {
+        "label": "People",
+        "children": ["Agent: insurer", "Broker: customer", "POSP"]
+      },
+      {
+        "label": "Bank route",
+        "children": ["Bancassurance", "9 + 9 + 9 tie-ups", "Commission income"]
+      },
+      {
+        "label": "New",
+        "children": ["Web aggregator", "CSC", "MISP: motor dealer", "IMF"]
+      },
+      {
+        "label": "Service",
+        "children": ["Actuary", "Surveyor", "TPA", "Repository"]
+      },
+      {
+        "label": "Not allowed",
+        "children": ["Rebating", "Twisting", "Forced sale"]
+      }
+    ]
+  }
+}

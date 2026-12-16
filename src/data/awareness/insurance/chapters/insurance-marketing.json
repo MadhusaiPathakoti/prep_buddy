@@ -1,0 +1,263 @@
+{
+  "id": "insurance-marketing",
+  "sections": [
+    {
+      "id": "marketing-mix",
+      "title": "4 Ps and 7 Ps",
+      "icon": "🛒",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Marketing** is finding what people need and giving it at a profit. **Selling** is only one part of it. LIC ADO Mains asks this part, as the job is to sell insurance."
+        },
+        {
+          "type": "table",
+          "title": "The 4 Ps",
+          "headers": ["P", "In insurance"],
+          "rows": [
+            ["Product", "Term plan, ULIP"],
+            ["Price", "Premium"],
+            ["Place", "Agent, bank, website"],
+            ["Promotion", "Advertisement, camp"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "4 P",
+          "phrase": "Please Pay Policy Premium",
+          "letters": [
+            ["P", "Product"],
+            ["P", "Price"],
+            ["P", "Place"],
+            ["P", "Promotion"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "3 more Ps for services",
+          "rows": [
+            ["People", "Agents and staff"],
+            ["Process", "How the policy is issued"],
+            ["Physical evidence", "Office, policy bond, app"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Selling or marketing?",
+          "rows": [
+            ["Selling", "Starts with the product; “buy what we have”"],
+            ["Marketing", "Starts with the customer; “we make what you need”"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "service-nature",
+      "title": "How Is a Service Different?",
+      "icon": "🫥",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Four features of a service",
+          "headers": ["Feature", "Meaning"],
+          "rows": [
+            ["Intangible", "You cannot touch it"],
+            ["Inseparable", "Made and used at the same time"],
+            ["Variable", "Quality changes with the person"],
+            ["Perishable", "Cannot be stored"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "IIVP",
+          "phrase": "I Interview Very Politely",
+          "letters": [
+            ["I", "Intangible"],
+            ["I", "Inseparable"],
+            ["V", "Variable"],
+            ["P", "Perishable"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Service quality: RATER",
+          "rows": [
+            ["R – Reliability", "Keep the promise"],
+            ["A – Assurance", "Give confidence"],
+            ["T – Tangibles", "Clean office, good papers"],
+            ["E – Empathy", "Understand feelings"],
+            ["R – Responsiveness", "Help quickly"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Not in RATER",
+          "text": "**Cleverness** is not a sign of service quality. It was a wrong option in LIC ADO 2019."
+        }
+      ]
+    },
+    {
+      "id": "selling",
+      "title": "Steps of Selling",
+      "icon": "🪜",
+      "blocks": [
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "From stranger to customer",
+          "items": [
+            ["Prospecting", "find people"],
+            ["Approach", "first meeting"],
+            ["Need analysis", "ask and listen"],
+            ["Presentation", "show the plan"],
+            ["Objections", "answer doubts"],
+            ["Closing", "sign the form"],
+            ["Service", "after the sale"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Words",
+          "rows": [
+            ["Prospect", "A person who may buy"],
+            ["Lead", "Name and number of a likely buyer"],
+            ["Suspect", "Anyone; not yet checked"],
+            ["Cold call", "Call without knowing the person"],
+            ["Closing", "Customer says yes"],
+            ["Referral", "A happy customer gives you names"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "AIDA",
+          "phrase": "A buyer’s mind: Attention, Interest, Desire, Action",
+          "letters": [
+            ["A", "Attention"],
+            ["I", "Interest"],
+            ["D", "Desire"],
+            ["A", "Action"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "segments",
+      "title": "Choosing the Customer",
+      "icon": "🎯",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "STP",
+          "rows": [
+            ["Segmentation", "Divide people into groups: age, income, place"],
+            ["Targeting", "Choose one group"],
+            ["Positioning", "Make a place in the mind: “safe and trusted”"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "STP",
+          "phrase": "Split, Target, Place in mind",
+          "letters": [
+            ["S", "Split"],
+            ["T", "Target"],
+            ["P", "Place"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Selling more to the same person",
+          "headers": ["Word", "Example"],
+          "rows": [
+            ["Cross-selling", "Has a life plan; sell a health plan"],
+            ["Up-selling", "Has ₹10 lakh cover; sell ₹25 lakh"],
+            ["Bundling", "Two products in one pack"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Maslow’s needs, low to high",
+          "rows": [
+            ["1 Body needs", "Food, home"],
+            ["2 Safety", "**Insurance** comes here"],
+            ["3 Love", "Family"],
+            ["4 Respect", "Status"],
+            ["5 Self-growth", "Dreams"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crm-ethics",
+      "title": "CRM, Product Life and Ethics",
+      "icon": "🤝",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Customer words",
+          "rows": [
+            ["CRM", "Customer Relationship Management: keep customers for long"],
+            ["Customer lifetime value", "All the profit from one customer over the years"],
+            ["Moment of truth", "Each time the customer meets the company; a **claim** is the biggest one"],
+            ["Word of mouth", "Free advertisement by happy people"],
+            ["USP", "Unique Selling Proposition: what only you offer"],
+            ["CSR", "Corporate Social Responsibility"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Product life cycle",
+          "rows": [
+            ["Introduction", "Few buyers, high cost"],
+            ["Growth", "Sales rise fast"],
+            ["Maturity", "Sales are highest, many rivals"],
+            ["Decline", "Sales fall"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "IGMD",
+          "phrase": "I Grow, Mature, Decline",
+          "letters": [
+            ["I", "Introduction"],
+            ["G", "Growth"],
+            ["M", "Maturity"],
+            ["D", "Decline"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Ethics for a seller",
+          "items": ["Put the customer’s need first.", "Tell the facts, good and bad.", "Keep customer data private.", "Help in the claim."]
+        }
+      ]
+    }
+  ],
+  "revision": ["4 Ps: Product, Price, Place, Promotion.", "7 Ps add People, Process and Physical evidence.", "Services are intangible, inseparable, variable and perishable.", "Service quality: RATER.", "AIDA: Attention, Interest, Desire, Action.", "Prospecting is the first step of selling.", "STP: Segmentation, Targeting, Positioning.", "Cross-selling: a different product to the same person.", "Up-selling: a bigger product.", "Insurance meets the safety need of Maslow.", "CRM keeps customers for a long time.", "Claim time is the biggest moment of truth."],
+  "mindmap": {
+    "center": "Insurance Marketing",
+    "branches": [
+      {
+        "label": "Mix",
+        "children": ["Product", "Price: premium", "Place", "Promotion"]
+      },
+      {
+        "label": "Service",
+        "children": ["Intangible", "Inseparable", "Variable", "Perishable"]
+      },
+      {
+        "label": "Quality",
+        "children": ["Reliability", "Assurance", "Tangibles", "Empathy", "Responsiveness"]
+      },
+      {
+        "label": "Selling",
+        "children": ["Prospect", "Need analysis", "Objections", "Closing"]
+      },
+      {
+        "label": "Customer",
+        "children": ["Segment, target, position", "Cross-sell", "Up-sell", "CRM"]
+      }
+    ]
+  }
+}

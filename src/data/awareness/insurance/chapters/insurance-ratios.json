@@ -1,0 +1,239 @@
+{
+  "id": "insurance-ratios",
+  "sections": [
+    {
+      "id": "reach",
+      "title": "Penetration and Density",
+      "icon": "🌍",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "How far has insurance reached?",
+          "headers": ["Measure", "Formula"],
+          "rows": [
+            ["**Penetration**", "Premium ÷ GDP × 100"],
+            ["**Density**", "Premium ÷ population"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "P with GDP, D with People",
+          "phrase": "Penetration: part of GDP. Density: per head.",
+          "letters": [
+            ["P", "Part of GDP"],
+            ["D", "Divided by people"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "India in 2024–25",
+          "headers": ["Type", "Penetration", "Density"],
+          "rows": [
+            ["Life", "2.7%", "$72"],
+            ["Non-life", "1.0%", "$25"],
+            ["Total", "**3.7%**", "**$97**"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "World",
+          "rows": [
+            ["World penetration", "About 7.3%"],
+            ["India", "About half of the world level"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claim-ratios",
+      "title": "Claim Ratios",
+      "icon": "📉",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Formulas",
+          "headers": ["Ratio", "Formula", "Good when"],
+          "rows": [
+            ["Claim settlement ratio", "Claims paid ÷ claims received", "High"],
+            ["Incurred claim ratio (loss ratio)", "Claims ÷ earned premium", "Medium"],
+            ["Expense ratio", "Expenses ÷ premium", "Low"],
+            ["**Combined ratio**", "Loss ratio + expense ratio", "Below 100%"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Easy sum",
+          "rows": [
+            ["Earned premium", "₹100 crore"],
+            ["Claims", "₹70 crore: loss ratio 70%"],
+            ["Expenses", "₹25 crore: expense ratio 25%"],
+            ["Combined ratio", "95%: underwriting **profit**"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Above 100 is loss",
+          "phrase": "Combined ratio: under 100 smile, over 100 cry.",
+          "letters": [
+            ["95%", "Profit of 5%"],
+            ["110%", "Loss of 10%"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-words",
+      "title": "Business Words",
+      "icon": "💼",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Premium words",
+          "rows": [
+            ["GWP", "Gross Written Premium: all premium sold"],
+            ["Net premium", "GWP − reinsurance given"],
+            ["Earned premium", "Part of premium for days already over"],
+            ["New business premium", "First-year and single premium"],
+            ["APE", "Annual premium + 10% of single premium"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Life insurer words",
+          "rows": [
+            ["Persistency", "How many policies are still paid; checked at month 13, 25, 37, 49, 61"],
+            ["VNB", "Value of New Business: profit from new policies"],
+            ["Embedded value", "Net worth + future profit of present policies"],
+            ["Lapse ratio", "Policies stopped"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "APE",
+          "phrase": "All of regular, a Part (10%) of singlE",
+          "letters": [
+            ["Regular", "100%"],
+            ["Single", "10%"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "APE sum",
+          "rows": [
+            ["Regular premium ₹50 lakh", "₹50 lakh"],
+            ["Single premium ₹100 lakh", "10% = ₹10 lakh"],
+            ["APE", "**₹60 lakh**"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Reserves and Limits",
+      "icon": "🏦",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Safety words",
+          "rows": [
+            ["Solvency ratio", "At least 1.5"],
+            ["Reserve", "Money kept for future claims"],
+            ["IBNR", "Incurred But Not Reported: loss has happened, claim not yet told"],
+            ["Unearned premium reserve", "Premium for the days still to come"],
+            ["Underwriting loss", "Claims + expenses are more than premium"],
+            ["Investment income", "Helps to cover an underwriting loss"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Expenses of management (EoM) limit",
+          "rows": [
+            ["General insurer", "30% of gross premium"],
+            ["Stand-alone health insurer", "35% of gross premium"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "30 and 35",
+          "phrase": "General 30, Health 35: health needs more help.",
+          "letters": [
+            ["30", "General"],
+            ["35", "Health"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "short-forms",
+      "title": "Short Forms",
+      "icon": "🔤",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Insurance short forms",
+          "headers": ["Short", "Full form"],
+          "rows": [
+            ["IRDAI", "Insurance Regulatory and Development Authority of India"],
+            ["TPA", "Third Party Administrator"],
+            ["ULIP", "Unit Linked Insurance Plan"],
+            ["FPR", "First Premium Receipt"],
+            ["IDV", "Insured Declared Value"],
+            ["NCB", "No Claim Bonus"],
+            ["IBNR", "Incurred But Not Reported"],
+            ["ICR", "Incurred Claim Ratio"],
+            ["IIB", "Insurance Information Bureau"],
+            ["IAIS", "International Association of Insurance Supervisors"],
+            ["ECGC", "Export Credit Guarantee Corporation"],
+            ["AIC", "Agriculture Insurance Company"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other short forms in these exams",
+          "rows": [
+            ["GATT", "General Agreement on Tariffs and Trade"],
+            ["NDTL", "Net **Demand** and Time Liabilities"],
+            ["FIRC", "Foreign Inward Remittance Certificate"],
+            ["PMGSY", "Pradhan Mantri Gram **Sadak** Yojana"],
+            ["VVPAT", "Voter Verifiable **Paper** Audit Trail"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "NCB and IDV",
+          "phrase": "NCB for No claim, IDV for Its Value",
+          "letters": [
+            ["NCB", "Reward"],
+            ["IDV", "Value of vehicle"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Penetration = premium ÷ GDP.", "Density = premium ÷ population.", "India’s penetration in 2024–25: 3.7%.", "Life 2.7% and non-life 1.0%.", "India’s density in 2024–25: $97.", "Combined ratio below 100% means underwriting profit.", "Claim settlement ratio: higher is better.", "APE = regular premium + 10% of single premium.", "Persistency is checked at month 13, 25, 37, 49 and 61.", "IBNR: Incurred But Not Reported.", "Expense limit: general 30%, health 35%.", "Solvency ratio: at least 1.5."],
+  "mindmap": {
+    "center": "Ratios & Short Forms",
+    "branches": [
+      {
+        "label": "Reach",
+        "children": ["Penetration: GDP", "Density: per person", "India 3.7% and $97"]
+      },
+      {
+        "label": "Claims",
+        "children": ["Settlement ratio", "Loss ratio", "Combined ratio"]
+      },
+      {
+        "label": "Business",
+        "children": ["GWP", "APE", "Persistency", "VNB"]
+      },
+      {
+        "label": "Safety",
+        "children": ["Solvency 1.5", "IBNR", "Reserves"]
+      },
+      {
+        "label": "Short forms",
+        "children": ["TPA", "IDV", "NCB", "FPR"]
+      }
+    ]
+  }
+}

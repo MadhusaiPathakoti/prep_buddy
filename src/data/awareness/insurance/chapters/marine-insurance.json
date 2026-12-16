@@ -1,0 +1,219 @@
+{
+  "id": "marine-insurance",
+  "sections": [
+    {
+      "id": "marine-basics",
+      "title": "Marine Insurance Basics",
+      "icon": "🚢",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Marine is the **oldest** form of insurance. The law is the **Marine Insurance Act, 1963**. Cover is not only for the sea: goods going by rail, road or air are also covered."
+        },
+        {
+          "type": "table",
+          "title": "Main types",
+          "headers": ["Type", "What is insured?"],
+          "rows": [
+            ["Cargo", "Goods"],
+            ["Hull", "The ship"],
+            ["Freight", "Money earned for carrying goods"],
+            ["Liability (P&I)", "Harm to others, oil leak, crew"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "CHF",
+          "phrase": "Cargo, Hull, Freight: Captain Has Friends",
+          "letters": [
+            ["C", "Cargo: goods"],
+            ["H", "Hull: ship"],
+            ["F", "Freight: fare for goods"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Three special points",
+          "text": "Insurable interest is needed at the time of **loss**. The policy can be **assigned** freely. Cargo policies are mostly **agreed value**."
+        }
+      ]
+    },
+    {
+      "id": "marine-policies",
+      "title": "Kinds of Marine Policy",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Which policy?",
+          "headers": ["Policy", "Cover"],
+          "rows": [
+            ["Voyage", "One trip, such as Mumbai to Dubai"],
+            ["Time", "Fixed time, such as 1 year; used for hull"],
+            ["Mixed", "Trip + time"],
+            ["Open cover", "Agreement for many import or export trips, usually 12 months"],
+            ["Open policy", "Many trips inside India"],
+            ["Valued", "Value is fixed before"],
+            ["Unvalued", "Value is found after the loss"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Voyage or Time?",
+          "phrase": "Voyage counts the place. Time counts the days.",
+          "letters": [
+            ["Voyage", "A to B"],
+            ["Time", "Date to date"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Trade terms",
+          "rows": [
+            ["FOB", "Free On Board: buyer insures after loading"],
+            ["CIF", "Cost, Insurance and Freight: **seller** buys the insurance"],
+            ["Warehouse to warehouse", "Cover from seller’s store to buyer’s store"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "icc",
+      "title": "Institute Cargo Clauses A, B, C",
+      "icon": "🔤",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "How wide is the cover?",
+          "headers": ["Clause", "Cover"],
+          "rows": [
+            ["ICC (A)", "**Widest**: all risks except those listed as excluded"],
+            ["ICC (B)", "Medium: fire, sinking, earthquake, washing overboard"],
+            ["ICC (C)", "**Smallest**: only big accidents such as fire and sinking"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "A for All",
+          "phrase": "A = All risks, B = Between, C = Catastrophe only",
+          "letters": [
+            ["A", "All"],
+            ["B", "Between"],
+            ["C", "Catastrophe"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Not covered even in A",
+          "rows": [
+            ["Own wrongdoing", "Wilful misconduct"],
+            ["Delay", "Goods reach late"],
+            ["Bad packing", "Poor packing by the owner"],
+            ["Nature of goods", "Fruit that rots by itself"],
+            ["War and strikes", "Need extra clauses"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marine-loss",
+      "title": "Types of Marine Loss",
+      "icon": "⚓",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Total or partial?",
+          "headers": ["Loss", "Meaning"],
+          "rows": [
+            ["Actual total loss", "Fully gone, such as a sunk ship"],
+            ["Constructive total loss", "Saving it costs more than its value"],
+            ["Particular average", "Partial loss borne by **one** owner"],
+            ["General average", "Loss made on purpose to save **all**; shared by **all**"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "General = all share",
+          "phrase": "General: sacrificed for all, shared by all. Particular: one person’s problem.",
+          "letters": [
+            ["General", "All pay"],
+            ["Particular", "One pays"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Sea words",
+          "rows": [
+            ["Jettison", "Throwing goods out to save the ship"],
+            ["Barratry", "Wrong act by captain or crew against the owner"],
+            ["Salvage charges", "Reward for saving a ship"],
+            ["York-Antwerp Rules", "World rules for general average"],
+            ["Seaworthiness", "The ship must be fit to sail"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aviation-pool",
+      "title": "Aviation and New Pools",
+      "icon": "✈️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Aviation insurance",
+          "rows": [
+            ["Hull", "The aircraft"],
+            ["Passenger liability", "Montreal Convention, 1999"],
+            ["Crew and loss of licence", "Personal cover"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Bharat Maritime Insurance Pool (BMIP)",
+          "rows": [
+            ["What", "Pool backed by the Government for Indian ships and cargo"],
+            ["Manager", "GIC Re"],
+            ["Why", "Less dependence on foreign insurers"],
+            ["P&I", "Protection and Indemnity: liability of ship owners"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "P&I protects the owner",
+          "phrase": "P&I pays when the ship hurts others.",
+          "letters": [
+            ["Hull", "Damage to the ship"],
+            ["P&I", "Damage to others"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Marine is the oldest form of insurance.", "Law: Marine Insurance Act, 1963.", "Cargo is goods; hull is the ship; freight is the carrying fee.", "Insurable interest is needed at the time of loss.", "Voyage policy: one trip. Time policy: a fixed period.", "In CIF, the seller buys the insurance.", "ICC (A) is the widest; ICC (C) is the narrowest.", "General average is shared by all.", "Particular average is borne by one owner.", "Jettison: throwing goods to save the ship.", "Barratry: wrong act by the crew.", "GIC Re manages the Bharat Maritime Insurance Pool."],
+  "mindmap": {
+    "center": "Marine & Aviation",
+    "branches": [
+      {
+        "label": "Types",
+        "children": ["Cargo: goods", "Hull: ship", "Freight: fare", "P&I: liability"]
+      },
+      {
+        "label": "Policies",
+        "children": ["Voyage", "Time", "Open cover", "Valued"]
+      },
+      {
+        "label": "Clauses",
+        "children": ["A: all risks", "B: middle", "C: smallest"]
+      },
+      {
+        "label": "Loss",
+        "children": ["Actual total", "Constructive total", "General average", "Particular average"]
+      },
+      {
+        "label": "Words",
+        "children": ["Jettison", "Barratry", "Salvage"]
+      }
+    ]
+  }
+}

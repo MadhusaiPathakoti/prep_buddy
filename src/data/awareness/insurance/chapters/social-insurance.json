@@ -1,0 +1,225 @@
+{
+  "id": "social-insurance",
+  "sections": [
+    {
+      "id": "jan-suraksha",
+      "title": "Jan Suraksha Schemes",
+      "icon": "🇮🇳",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Three schemes were started on **9 May 2015** in Kolkata. They are joined to a bank account, and the premium is cut on its own."
+        },
+        {
+          "type": "table",
+          "title": "Compare",
+          "headers": ["Point", "PMJJBY", "PMSBY"],
+          "rows": [
+            ["Type", "Life cover", "Accident cover"],
+            ["Age", "18–50", "18–70"],
+            ["Premium a year", "**₹436**", "**₹20**"],
+            ["Cover", "₹2 lakh, any death", "₹2 lakh death or full disability; ₹1 lakh part disability"],
+            ["Year", "1 June to 31 May", "1 June to 31 May"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "J for Jeevan, S for Suraksha",
+          "phrase": "Jeevan is life, Suraksha is accident.",
+          "letters": [
+            ["PMJJBY", "Life, ₹436"],
+            ["PMSBY", "Accident, ₹20"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Atal Pension Yojana (APY)",
+          "rows": [
+            ["Age", "18–40"],
+            ["Pension", "₹1,000 to ₹5,000 a month after 60"],
+            ["Regulator", "PFRDA"],
+            ["Not for", "Income-tax payers, since October 2022"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Old paper",
+          "text": "PMJJBY premium was **₹330** till May 2022 and PMSBY was ₹12. Now they are ₹436 and ₹20."
+        }
+      ]
+    },
+    {
+      "id": "health-schemes",
+      "title": "Health Schemes",
+      "icon": "🏥",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Ayushman Bharat PM-JAY",
+          "rows": [
+            ["Cover", "**₹5 lakh** per family per year"],
+            ["Started", "23 September 2018, Ranchi"],
+            ["For", "Poor families, for hospital stay; no limit on family size"],
+            ["70 and above", "All, rich or poor, since October 2024; Ayushman Vay Vandana card"],
+            ["Run by", "National Health Authority"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Older and other schemes",
+          "headers": ["Scheme", "Fact"],
+          "rows": [
+            ["RSBY", "2008; ₹30,000 for BPL families; joined into PM-JAY"],
+            ["CGHS", "1954; central government staff and pensioners"],
+            ["Universal Health Insurance Scheme", "2003; for poor families; by the four public general insurers"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "RSBY to PM-JAY",
+          "phrase": "From 30 thousand to 5 lakh",
+          "letters": [
+            ["2008", "RSBY ₹30,000"],
+            ["2018", "PM-JAY ₹5 lakh"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esi",
+      "title": "ESI: Health Cover for Workers",
+      "icon": "👷",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Employees’ State Insurance",
+          "rows": [
+            ["Act", "ESI Act, **1948**; now in the Code on Social Security, 2020"],
+            ["First started", "24 February 1952, Kanpur and Delhi"],
+            ["Salary limit", "**₹21,000** a month; ₹25,000 for persons with disability"],
+            ["Employer pays", "**3.25%**"],
+            ["Worker pays", "**0.75%**"],
+            ["Head office of ESIC", "New Delhi; Ministry of Labour and Employment"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Benefits",
+          "rows": [
+            ["Medical", "Full care for worker and family"],
+            ["Sickness", "70% of wages, up to 91 days a year"],
+            ["Maternity", "26 weeks with full wages"],
+            ["Funeral", "₹15,000"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "3.25 + 0.75 = 4",
+          "phrase": "Employer gives big, worker gives small, total four.",
+          "letters": [
+            ["3.25", "Employer"],
+            ["0.75", "Worker"],
+            ["4", "Total"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "farm-schemes",
+      "title": "Schemes for Farmers and Villages",
+      "icon": "🚜",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "PM Fasal Bima Yojana (PMFBY)",
+          "rows": [
+            ["Start", "Kharif 2016"],
+            ["Farmer pays", "Kharif 2%, Rabi 1.5%, commercial and horticulture 5%"],
+            ["Choice", "Voluntary since 2020"],
+            ["Ministry", "Agriculture and Farmers Welfare"],
+            ["Weather version", "RWBCIS: pays on weather data"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Postal insurance",
+          "rows": [
+            ["Postal Life Insurance (PLI)", "**1884**: the oldest life insurer in India that is still running"],
+            ["Rural PLI", "1995, on the advice of the Malhotra Committee"],
+            ["Run by", "Department of Posts"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "PLI before LIC",
+          "phrase": "Post of 1884 came before LIC of 1956.",
+          "letters": [
+            ["1884", "PLI"],
+            ["1995", "Rural PLI"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-social",
+      "title": "Other Social Schemes",
+      "icon": "🤲",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "LIC-linked schemes",
+          "rows": [
+            ["Aam Aadmi Bima Yojana", "2007; rural landless families"],
+            ["Janashree Bima Yojana", "2000; poor people; later joined with Aam Aadmi Bima"],
+            ["PM Vaya Vandana Yojana", "Pension for age 60+; closed to new buyers after March 2023"],
+            ["Bima Sakhi", "2024; women agents"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Deposit insurance",
+          "rows": [
+            ["DICGC", "₹5 lakh for each depositor in each bank"],
+            ["G in DICGC", "**Guarantee**: Deposit Insurance and Credit Guarantee Corporation"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "60 for Vaya",
+          "phrase": "Vaya means age: entry at 60.",
+          "letters": [
+            ["Entry", "60 years"],
+            ["Closed", "31 March 2023"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["PMJJBY: ₹436, life cover ₹2 lakh, age 18–50.", "PMSBY: ₹20, accident cover ₹2 lakh, age 18–70.", "Both run from 1 June to 31 May.", "APY pension: ₹1,000 to ₹5,000 a month.", "PM-JAY: ₹5 lakh per family per year.", "All people of 70 and above can join PM-JAY.", "ESI: employer 3.25%, worker 0.75%.", "ESI salary limit: ₹21,000 a month.", "PMFBY: 2%, 1.5%, 5%.", "Postal Life Insurance began in 1884.", "CGHS is for central government staff.", "DICGC covers ₹5 lakh per depositor per bank."],
+  "mindmap": {
+    "center": "Social Insurance",
+    "branches": [
+      {
+        "label": "Jan Suraksha",
+        "children": ["PMJJBY ₹436", "PMSBY ₹20", "APY ₹1,000 to ₹5,000"]
+      },
+      {
+        "label": "Health",
+        "children": ["PM-JAY ₹5 lakh", "70+ for all", "CGHS"]
+      },
+      {
+        "label": "Workers",
+        "children": ["ESI 3.25% + 0.75%", "Limit ₹21,000"]
+      },
+      {
+        "label": "Farmers",
+        "children": ["PMFBY 2, 1.5, 5%", "RWBCIS"]
+      },
+      {
+        "label": "Post office",
+        "children": ["PLI 1884", "Rural PLI 1995"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "life-products",
+  "sections": [
+    {
+      "id": "protection",
+      "title": "Term and Whole Life Plans",
+      "icon": "☂️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **term plan** is pure protection. If you die in the term, the family gets the money. If you live, you usually get nothing. So it is the **cheapest** plan."
+        },
+        {
+          "type": "table",
+          "title": "Types of term plan",
+          "headers": ["Type", "Cover", "Good for"],
+          "rows": [
+            ["Level term", "Same all years", "Family safety"],
+            ["Decreasing term", "Falls each year", "Home loan (mortgage redemption)"],
+            ["Increasing term", "Grows each year", "Fighting price rise"],
+            ["Return of premium", "Premiums come back if you live", "People who want money back"],
+            ["Convertible term", "Can be changed to another plan later", "Young earners"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Term = Tenant",
+          "phrase": "Like a tenant, you pay for safety but own nothing at the end.",
+          "letters": [
+            ["Term", "No maturity money"],
+            ["Others", "Savings plus cover"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Whole life",
+          "rows": [
+            ["Cover", "For the whole life, often to age 99 or 100"],
+            ["Money goes to", "Mostly the family, after death"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "savings",
+      "title": "Endowment and Money Back Plans",
+      "icon": "💰",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "An **endowment** plan pays in both cases: on death in the term, or at the end if you live. It is “term cover + savings”."
+        },
+        {
+          "type": "table",
+          "title": "Compare",
+          "headers": ["Plan", "If you live", "If you die in the term"],
+          "rows": [
+            ["Endowment", "Full sum + bonus at the end", "Full sum + bonus"],
+            ["Money back", "Parts every few years, rest at the end", "Full sum, even after parts are paid"],
+            ["Pure endowment", "Money at the end", "Nothing"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Money back = endowment in parts",
+          "phrase": "Endowment pays once at the end. Money back pays in steps.",
+          "letters": [
+            ["Endowment", "One time"],
+            ["Money back", "Step by step"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Exam favourite",
+          "text": "A **money back plan** is an example of an **endowment** plan."
+        }
+      ]
+    },
+    {
+      "id": "ulip",
+      "title": "ULIPs",
+      "icon": "📈",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**ULIP** = Unit Linked Insurance Plan. One part of the premium buys life cover. The other part is invested in the market."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Facts",
+          "rows": [
+            ["Who bears the investment risk?", "The **policyholder**, not the insurer"],
+            ["Lock-in", "5 years"],
+            ["NAV", "Net Asset Value: price of one unit"],
+            ["Switching", "Move money between equity and debt funds"],
+            ["Top-up", "Extra money put in"],
+            ["Type I", "Pays the higher of sum assured and fund value"],
+            ["Type II", "Pays both, added together"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "ULIP lock is 5",
+          "phrase": "U-L-I-P-5: five letters and number, five years.",
+          "letters": [
+            ["ULIP", "5 years"],
+            ["ELSS", "3 years"],
+            ["PPF", "15 years"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Traditional plan or ULIP?",
+          "headers": ["Point", "Traditional", "ULIP"],
+          "rows": [
+            ["Risk of market", "Insurer", "You"],
+            ["Charges shown clearly", "No", "Yes"],
+            ["Return", "Bonus or fixed", "Depends on NAV"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "annuity",
+      "title": "Pension and Annuity Plans",
+      "icon": "👵",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "An **annuity** is the opposite of life insurance. Life insurance helps if you die **too early**. An annuity helps if you live **too long**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Words",
+          "rows": [
+            ["Immediate annuity", "You pay once; pension starts at once"],
+            ["Deferred annuity", "Pension starts after some years"],
+            ["Accumulation phase", "Years when you save"],
+            ["Vesting date", "Day the pension starts"],
+            ["Commutation", "Taking part of the pension money in one go"],
+            ["Annuitant", "Person who gets the pension"],
+            ["Joint life annuity", "Goes on to the husband or wife after death"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Immediate or deferred?",
+          "phrase": "Immediate: pay today, pension now. Deferred: pay today, pension later.",
+          "letters": [
+            ["Now", "Immediate"],
+            ["Later", "Deferred"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-plans",
+      "title": "Group, Keyman and Other Plans",
+      "icon": "👥",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Special covers",
+          "rows": [
+            ["Group insurance", "One master policy for many people, such as staff"],
+            ["Keyman insurance", "A firm insures a vital person; cover is linked to **business profit**"],
+            ["Credit life", "Pays the loan if the borrower dies"],
+            ["Joint life", "One policy for two people, often husband and wife"],
+            ["Child plan", "For the future of a child; premium may be waived if the parent dies"],
+            ["MWP Act policy", "Married Women’s Property Act, 1874: money is safe for wife and children; creditors cannot take it"],
+            ["Saral Jeevan Bima", "Standard simple term plan sold by all life insurers"],
+            ["Microinsurance", "Small cover for poor people"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Par or non-par?",
+          "headers": ["Type", "Share in profit?"],
+          "rows": [
+            ["Participating (with-profit)", "Yes, gets bonus"],
+            ["Non-participating", "No bonus"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Riders, like toppings",
+          "phrase": "A rider is a topping on the pizza. You cannot buy only the topping.",
+          "letters": [
+            ["ADB", "Accidental death benefit"],
+            ["WOP", "Waiver of premium"],
+            ["CI", "Critical illness"],
+            ["DAB", "Disability benefit"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Term plan: highest cover for the lowest premium.", "Endowment pays on death and on survival.", "Money back is an endowment paid in parts.", "Decreasing term suits a home loan.", "In a ULIP, the policyholder bears the investment risk.", "ULIP lock-in: 5 years.", "NAV is Net Asset Value.", "Annuity covers the risk of living too long.", "Vesting date: pension starts.", "Keyman cover is linked to business profit.", "MWP Act policy protects wife and children from creditors.", "A rider is an add-on and cannot be bought alone."],
+  "mindmap": {
+    "center": "Life Products",
+    "branches": [
+      {
+        "label": "Protection",
+        "children": ["Term: cheapest", "Decreasing: home loan", "Whole life: to 99 or 100"]
+      },
+      {
+        "label": "Savings",
+        "children": ["Endowment: both ways", "Money back: in parts"]
+      },
+      {
+        "label": "ULIP",
+        "children": ["Cover + investment", "Lock-in 5 years", "Risk on customer"]
+      },
+      {
+        "label": "Pension",
+        "children": ["Immediate annuity", "Deferred annuity", "Vesting date"]
+      },
+      {
+        "label": "Special",
+        "children": ["Keyman", "Group", "MWP Act", "Riders"]
+      }
+    ]
+  }
+}

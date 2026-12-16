@@ -1,0 +1,215 @@
+{
+  "id": "grievance-ombudsman",
+  "sections": [
+    {
+      "id": "steps",
+      "title": "How to Complain",
+      "icon": "📢",
+      "blocks": [
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Go step by step",
+          "items": [
+            ["Insurer", "Grievance officer"],
+            ["Bima Bharosa", "IRDAI portal"],
+            ["Ombudsman", "free, up to ₹50 lakh"],
+            ["Consumer court", "or civil court"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Step 1 and 2",
+          "rows": [
+            ["Insurer should solve it in", "14 days"],
+            ["**Bima Bharosa**", "IRDAI portal; earlier name **IGMS** (Integrated Grievance Management System)"],
+            ["Call", "155255 or 1800 4254 732"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "IBOC",
+          "phrase": "I Better Organise my Complaint",
+          "letters": [
+            ["I", "Insurer"],
+            ["B", "Bima Bharosa"],
+            ["O", "Ombudsman"],
+            ["C", "Court"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ombudsman",
+      "title": "Insurance Ombudsman",
+      "icon": "🧑‍⚖️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Insurance Ombudsman (Bima Lokpal)** settles disputes fast and **free**. You do not need a lawyer."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Facts",
+          "rows": [
+            ["Rules", "Insurance Ombudsman Rules, **2017**; the first rules were in 1998"],
+            ["Maximum award", "**₹50 lakh**, with expenses"],
+            ["Award given within", "3 months of getting all papers"],
+            ["Insurer must obey within", "**30 days**"],
+            ["If late", "₹5,000 a day to the customer"],
+            ["Run by", "Council for Insurance Ombudsmen, Mumbai"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "50 – 30 – 5000",
+          "phrase": "₹50 lakh limit, 30 days to obey, ₹5,000 a day if late.",
+          "letters": [
+            ["50", "Lakh"],
+            ["30", "Days"],
+            ["5000", "Rupees a day"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Old papers say ₹20 lakh",
+          "text": "The limit was ₹20 lakh, then ₹30 lakh. It is **₹50 lakh** now."
+        }
+      ]
+    },
+    {
+      "id": "before-ombudsman",
+      "title": "When Can You Go to the Ombudsman?",
+      "icon": "✅",
+      "blocks": [
+        {
+          "type": "bullets",
+          "title": "You can go if",
+          "items": ["You first wrote to the insurer.", "The insurer said no, or gave no reply for **one month**.", "You come within **one year** of the reply.", "The case is **not** in any court.", "The policy is of a person, a group member, a sole owner or a micro enterprise."]
+        },
+        {
+          "type": "table",
+          "title": "Allowed and not allowed",
+          "headers": ["Can complain about", "Cannot complain about"],
+          "rows": [
+            ["Delay or refusal of claim", "Case already in court"],
+            ["Wrong selling (mis-selling)", "Claim above ₹50 lakh"],
+            ["Policy not given after paying", "Policy of a big company"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "1 and 1",
+          "phrase": "Wait 1 month, go within 1 year.",
+          "letters": [
+            ["1 month", "For the reply"],
+            ["1 year", "To complain"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consumer",
+      "title": "Consumer Courts",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Consumer Protection Act, 2019** replaced the 1986 Act. Insurance is a “service”, so a policyholder is a consumer."
+        },
+        {
+          "type": "table",
+          "title": "Which court? (by price paid)",
+          "headers": ["Court", "Price paid"],
+          "rows": [
+            ["District Commission", "Up to **₹50 lakh**"],
+            ["State Commission", "Above ₹50 lakh, up to **₹2 crore**"],
+            ["National Commission", "Above **₹2 crore**"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "DSN",
+          "phrase": "District, State, Nation: small, bigger, biggest",
+          "letters": [
+            ["D", "50 lakh"],
+            ["S", "2 crore"],
+            ["N", "Above 2 crore"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Good to know",
+          "rows": [
+            ["Time to file", "2 years"],
+            ["Consumer helpline", "1915"],
+            ["Earlier district limit", "₹20 lakh under the 1986 Act; you may see it in old papers"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "Rights of the Policyholder",
+      "icon": "🛡️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "What you can ask for",
+          "rows": [
+            ["Customer Information Sheet (CIS)", "Simple one-page facts of the policy"],
+            ["Free look", "30 days"],
+            ["Copy of proposal form", "Free"],
+            ["Local language", "Policy words explained"],
+            ["Claim reason", "Refusal must be in writing"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Wrong practices",
+          "rows": [
+            ["Mis-selling", "Selling by false promise"],
+            ["Churning", "Making you stop an old policy to buy a new one"],
+            ["Spurious call", "Fake call in IRDAI’s name; IRDAI never sells policies"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "IRDAI never sells",
+          "phrase": "A call from “IRDAI” with a bonus is a fraud.",
+          "letters": [
+            ["Rule", "Cut the call"],
+            ["Report", "Police and insurer"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["First complain to the insurer, then Bima Bharosa, then Ombudsman.", "IGMS is now Bima Bharosa.", "Ombudsman Rules: 2017.", "Ombudsman limit: ₹50 lakh.", "Insurer must obey the award in 30 days.", "Delay costs the insurer ₹5,000 a day.", "Wait one month for the insurer’s reply.", "Go to the Ombudsman within one year.", "No need to go to a consumer court first.", "District Commission: up to ₹50 lakh.", "State Commission: up to ₹2 crore.", "IRDAI never sells policies or offers bonus by phone."],
+  "mindmap": {
+    "center": "Grievance & Ombudsman",
+    "branches": [
+      {
+        "label": "Steps",
+        "children": ["Insurer", "Bima Bharosa", "Ombudsman", "Court"]
+      },
+      {
+        "label": "Ombudsman",
+        "children": ["Free", "Up to ₹50 lakh", "Rules of 2017"]
+      },
+      {
+        "label": "Time",
+        "children": ["Reply: 1 month", "Complain: 1 year", "Obey: 30 days"]
+      },
+      {
+        "label": "Consumer court",
+        "children": ["District: ₹50 lakh", "State: ₹2 crore", "National: above"]
+      },
+      {
+        "label": "Rights",
+        "children": ["Free look", "Information sheet"]
+      }
+    ]
+  }
+}

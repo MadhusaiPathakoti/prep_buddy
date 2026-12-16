@@ -1,0 +1,218 @@
+{
+  "id": "fire-property",
+  "sections": [
+    {
+      "id": "fire-policy",
+      "title": "Fire Insurance",
+      "icon": "🔥",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Fire** in insurance needs real burning **and** it must be by **accident**. The main policy is the **Standard Fire and Special Perils (SFSP)** policy."
+        },
+        {
+          "type": "table",
+          "title": "Covered or not?",
+          "headers": ["Covered", "Not covered"],
+          "rows": [
+            ["Fire, lightning", "War, nuclear risk"],
+            ["Explosion", "Burning on purpose by the owner"],
+            ["Riot, strike", "Items under public authority order"],
+            ["Storm, cyclone, flood", "Loss of profit (needs another policy)"],
+            ["Landslide", "Slow wear and tear"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Fire needs two",
+          "phrase": "Flame + Accident = Fire claim",
+          "letters": [
+            ["Flame", "Heat alone is not enough"],
+            ["Accident", "Not on purpose"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Add-ons",
+          "rows": [
+            ["Earthquake", "Extra premium"],
+            ["Terrorism", "Extra premium; terrorism pool managed by GIC Re"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "average",
+      "title": "Average Clause and Values",
+      "icon": "➗",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "If you insure for **less** than the real value, you bear a part of the loss. This is the **average clause** (underinsurance)."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Easy sum",
+          "rows": [
+            ["Real value", "₹10 lakh"],
+            ["Sum insured", "₹5 lakh"],
+            ["Loss", "₹2 lakh"],
+            ["Claim", "5 ÷ 10 × 2 = **₹1 lakh**"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "How is value fixed?",
+          "headers": ["Basis", "Pays"],
+          "rows": [
+            ["Market value", "Value after depreciation"],
+            ["Reinstatement value", "Cost of a **new** one; no cut for age"],
+            ["Agreed or valued policy", "Fixed before; for paintings, antiques"],
+            ["First loss policy", "Only up to a part; for burglary"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Average = Sum ÷ Value × Loss",
+          "phrase": "Some Values Lose",
+          "letters": [
+            ["S", "Sum insured on top"],
+            ["V", "Value below"],
+            ["L", "Multiply by loss"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fire-kinds",
+      "title": "Kinds of Fire Policy",
+      "icon": "🏭",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "For stock in business",
+          "rows": [
+            ["Floater policy", "One sum for goods in **many places**"],
+            ["Declaration policy", "Stock goes **up and down**; you tell the value each month"],
+            ["Floater declaration", "Both together"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Loss of profit",
+          "rows": [
+            ["Business interruption", "Also called **consequential loss** policy"],
+            ["Works only if", "There is a valid fire policy claim first"],
+            ["Indemnity period", "Time taken to be normal again"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Floater floats",
+          "phrase": "Floater: many places. Declaration: many values.",
+          "letters": [
+            ["Places", "Floater"],
+            ["Values", "Declaration"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bharat-policies",
+      "title": "Bharat Policies from April 2021",
+      "icon": "🏠",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Three standard policies",
+          "headers": ["Policy", "For"],
+          "rows": [
+            ["**Bharat Griha Raksha**", "Homes and home contents"],
+            ["**Bharat Sookshma Udyam Suraksha**", "Business with value up to ₹5 crore"],
+            ["**Bharat Laghu Udyam Suraksha**", "Business above ₹5 crore, up to ₹50 crore"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Griha, Sookshma, Laghu",
+          "phrase": "Home, Micro, Small",
+          "letters": [
+            ["Griha", "House"],
+            ["Sookshma", "Micro: up to 5 crore"],
+            ["Laghu", "Small: up to 50 crore"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Home policy is kind",
+          "text": "In Griha Raksha there is **no cut for underinsurance**. Home contents get automatic cover of 20% of the building sum, up to ₹10 lakh."
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "title": "Engineering and Burglary",
+      "icon": "🏗️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Engineering policies",
+          "headers": ["Short form", "Full form", "When?"],
+          "rows": [
+            ["CAR", "Contractors’ All Risks", "Building work, roads"],
+            ["EAR", "Erection All Risks", "Fitting machines and plants"],
+            ["MBD", "Machinery Breakdown", "Running machines"],
+            ["EEI", "Electronic Equipment Insurance", "Computers"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "CAR builds, EAR fits",
+          "phrase": "C for Construction, E for Erection",
+          "letters": [
+            ["CAR", "Construction"],
+            ["EAR", "Erection"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other property covers",
+          "rows": [
+            ["Burglary", "Entry or exit by **force**"],
+            ["Money insurance", "Cash in a safe, counter or on the way"],
+            ["Fidelity guarantee", "Cheating by one’s own **staff**"],
+            ["Plate glass", "Shop windows"],
+            ["Shopkeeper’s policy", "One packet with many covers"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Fire in insurance needs real burning by accident.", "SFSP: Standard Fire and Special Perils policy.", "Average clause: sum insured ÷ value × loss.", "Reinstatement value gives new for old.", "Valued policy suits art and antiques.", "Floater policy covers many places.", "Declaration policy suits changing stock.", "Loss of profit cover is called consequential loss.", "Bharat Griha Raksha is for homes.", "Sookshma: up to ₹5 crore. Laghu: up to ₹50 crore.", "CAR is for construction; EAR is for erection.", "Burglary needs force."],
+  "mindmap": {
+    "center": "Fire & Property",
+    "branches": [
+      {
+        "label": "Fire",
+        "children": ["Flame + accident", "SFSP policy", "War not covered"]
+      },
+      {
+        "label": "Value",
+        "children": ["Market value", "Reinstatement: new", "Valued: art"]
+      },
+      {
+        "label": "Average",
+        "children": ["Underinsurance", "Sum ÷ value × loss"]
+      },
+      {
+        "label": "Bharat",
+        "children": ["Griha: home", "Sookshma: to ₹5 crore", "Laghu: to ₹50 crore"]
+      },
+      {
+        "label": "Engineering",
+        "children": ["CAR: construction", "EAR: erection", "Machinery breakdown"]
+      }
+    ]
+  }
+}

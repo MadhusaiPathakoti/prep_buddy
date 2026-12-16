@@ -1,0 +1,232 @@
+{
+  "id": "life-underwriting",
+  "sections": [
+    {
+      "id": "need-hlv",
+      "title": "How Much Cover Do You Need?",
+      "icon": "🧮",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Human Life Value (HLV)** says: a person’s life is worth the income the family will lose. The idea was given by **Prof. S. S. Huebner**, called the father of insurance education."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Easy HLV sum",
+          "rows": [
+            ["Yearly income", "₹6 lakh"],
+            ["Own expenses", "₹2 lakh"],
+            ["Family gets", "₹4 lakh a year"],
+            ["If interest is 8%", "4,00,000 ÷ 0.08 = **₹50 lakh** cover"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "HLV",
+          "phrase": "Huebner’s Life Value",
+          "letters": [
+            ["H", "Human"],
+            ["L", "Life"],
+            ["V", "Value"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "selection",
+      "title": "Underwriting: Choosing the Risk",
+      "icon": "🔍",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Underwriting** means checking a proposal and deciding: accept, accept with extra premium, or refuse."
+        },
+        {
+          "type": "table",
+          "title": "Four groups of people",
+          "headers": ["Group", "Who?", "Premium"],
+          "rows": [
+            ["Standard lives", "Normal health, as in the mortality table", "Normal"],
+            ["Preferred risks", "Better than normal, such as fit non-smokers", "Lower"],
+            ["Substandard lives", "More risk than normal", "Extra"],
+            ["Declined lives", "Risk too high", "Refused"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Better, Same, Worse, No",
+          "phrase": "Preferred, Standard, Substandard, Declined",
+          "letters": [
+            ["Better", "Preferred: pays less"],
+            ["Same", "Standard: pays normal"],
+            ["Worse", "Substandard: pays more"],
+            ["No", "Declined"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "What is checked?",
+          "rows": [
+            ["Age proof", "Standard proof: school certificate, passport. Weak proof: horoscope, self-declaration"],
+            ["Non-medical underwriting", "No doctor check; for young people and small cover"],
+            ["Medical examiner", "Doctor who checks the applicant"],
+            ["Agent", "Called the **primary underwriter**"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "premium",
+      "title": "How Is Premium Made?",
+      "icon": "🧾",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Parts of the premium",
+          "headers": ["Part", "What it does"],
+          "rows": [
+            ["Mortality", "Chance of death; higher with **age**"],
+            ["Interest", "Money earned by the insurer; **lowers** the premium"],
+            ["Expenses", "Cost and commission"],
+            ["Loading", "Extra for bonus and for safety"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "MIEL",
+          "phrase": "My Insurer Earns Less",
+          "letters": [
+            ["M", "Mortality"],
+            ["I", "Interest"],
+            ["E", "Expenses"],
+            ["L", "Loading"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Words",
+          "rows": [
+            ["Net premium", "Mortality and interest only"],
+            ["Gross premium", "Net premium + loading; what you pay"],
+            ["Level premium", "Same amount each year"],
+            ["Single premium", "Pay only once"],
+            ["Actuary", "Person who works out the premium"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Why do young people pay less?",
+          "text": "Because **mortality is related to age**. Young people have a lower chance of death."
+        }
+      ]
+    },
+    {
+      "id": "bonus",
+      "title": "Surplus and Bonus",
+      "icon": "🎁",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Surplus** = assets more than liabilities. It is found by **valuation**. A part is given to with-profit policies as **bonus**."
+        },
+        {
+          "type": "table",
+          "title": "Types of bonus",
+          "headers": ["Bonus", "Meaning"],
+          "rows": [
+            ["Simple reversionary", "A fixed share of the sum assured each year; paid at the end"],
+            ["Compound", "Bonus on sum assured and on old bonus"],
+            ["Terminal or final", "One extra bonus when the policy ends"],
+            ["Interim", "For the time between two valuations"],
+            ["Cash", "Paid in hand every year"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Reversionary = reserved",
+          "phrase": "It is added each year but reserved for the end.",
+          "letters": [
+            ["Added", "Every year"],
+            ["Paid", "On maturity or death"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "policy-conditions",
+      "title": "Policy Conditions and Sections",
+      "icon": "📚",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "If you stop paying",
+          "rows": [
+            ["Grace period", "30 days; 15 days if you pay monthly"],
+            ["Lapse", "Cover stops after the grace period"],
+            ["Revival", "Start again by paying dues, usually within 5 years"],
+            ["Paid-up value", "Premiums paid ÷ premiums payable × sum assured"],
+            ["Surrender value", "Cash if you stop early; from October 2024 a special surrender value is due after **one** full year’s premium"],
+            ["Policy loan", "Borrow against surrender value"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Sections of the Insurance Act, 1938",
+          "headers": ["Section", "About"],
+          "rows": [
+            ["38", "**Assignment**: transfer of rights"],
+            ["39", "**Nomination**: who gets the money"],
+            ["41", "Agent cannot give you a **rebate**"],
+            ["45", "Policy cannot be questioned after **3 years**"],
+            ["64VB", "No cover before premium"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "A before N",
+          "phrase": "Assignment 38, Nomination 39: A comes before N.",
+          "letters": [
+            ["38", "Assignment"],
+            ["39", "Nomination"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Nomination or assignment?",
+          "rows": [
+            ["Nomination", "Can be changed any time; the nominee gets the money only after death"],
+            ["Assignment", "Rights pass at once, such as to a bank for a loan"],
+            ["Free-look period", "30 days to return a new policy"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["HLV concept: Prof. S. S. Huebner.", "Standard lives match the mortality table.", "Preferred risks pay a lower premium.", "Mortality rises with age.", "Interest earned lowers the premium.", "Surplus is assets more than liabilities.", "Reversionary bonus is paid at the end.", "Grace period: 30 days, or 15 days for monthly payment.", "Section 38: assignment. Section 39: nomination.", "Section 41 bans rebates.", "Section 45: no questioning after 3 years.", "Free-look period: 30 days."],
+  "mindmap": {
+    "center": "Underwriting & Policy",
+    "branches": [
+      {
+        "label": "Need",
+        "children": ["HLV by Huebner", "Income minus own expense"]
+      },
+      {
+        "label": "Groups",
+        "children": ["Standard", "Preferred", "Substandard", "Declined"]
+      },
+      {
+        "label": "Premium",
+        "children": ["Mortality", "Interest", "Expenses", "Loading"]
+      },
+      {
+        "label": "Bonus",
+        "children": ["Simple reversionary", "Compound", "Terminal"]
+      },
+      {
+        "label": "Sections",
+        "children": ["38 assignment", "39 nomination", "41 rebate ban", "45 three years"]
+      }
+    ]
+  }
+}

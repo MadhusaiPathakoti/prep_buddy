@@ -10,7 +10,7 @@ import { getBook } from '../src/lib/awareness/books'
 const bookId = process.argv[2]
 const book = getBook(bookId)
 if (!book) {
-  console.error('Usage: verify-awareness.ts <book: computer | banking | geography | polity | international | static-gk | india> [chapter ids…]')
+  console.error('Usage: verify-awareness.ts <book: computer | banking | insurance | geography | polity | international | static-gk | india> [chapter ids…]')
   process.exit(2)
 }
 const bookConfig = book

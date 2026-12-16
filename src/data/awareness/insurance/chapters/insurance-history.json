@@ -1,0 +1,224 @@
+{
+  "id": "insurance-history",
+  "sections": [
+    {
+      "id": "timeline",
+      "title": "History in Dates",
+      "icon": "🕰️",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "Life and general insurance",
+          "items": [
+            ["1818", "**Oriental Life**, Calcutta: first life insurer"],
+            ["1850", "**Triton**, Calcutta: first general insurer"],
+            ["1870", "British Insurance Act"],
+            ["1871", "Bombay Mutual: first Indian life insurer"],
+            ["1906", "National Insurance starts"],
+            ["1907", "Indian Mercantile: first to sell all classes of general insurance"],
+            ["1912", "Life Insurance Companies Act and Provident Fund Act"],
+            ["1938", "Insurance Act"],
+            ["1956", "Life insurance nationalised; LIC"],
+            ["1957", "General Insurance Council made; code of conduct"],
+            ["1973", "General insurance nationalised from 1 January"],
+            ["1999", "IRDA Act"],
+            ["2000", "Private companies allowed again"],
+            ["2015", "Insurance Laws (Amendment) Act: FDI 49%"],
+            ["2021", "FDI 74%"],
+            ["2026", "FDI 100% comes into force"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Life 18, General 50",
+          "phrase": "1818 for Life, 1850 for General.",
+          "letters": [
+            ["1818", "Oriental Life"],
+            ["1850", "Triton"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "1972 or 1973?",
+          "text": "The nationalisation **Act** was passed in **1972**. It took effect on **1 January 1973**. GIC was formed on 22 November 1972."
+        }
+      ]
+    },
+    {
+      "id": "committees",
+      "title": "Committees and Reforms",
+      "icon": "📑",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Who said what?",
+          "rows": [
+            ["R. N. Malhotra Committee, 1993", "Ex-RBI Governor; said: allow private companies; report in 1994"],
+            ["Law of 1956", "LIC Act: 245 insurers joined to form LIC"],
+            ["Law of 1972", "GIBNA: 107 insurers grouped into four companies"],
+            ["2002", "The four companies were separated from GIC"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "245 and 107",
+          "phrase": "LIC ate 245, GIC ate 107.",
+          "letters": [
+            ["245", "154 Indian, 16 foreign insurers and 75 provident societies"],
+            ["107", "General insurers grouped into 4"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "public-insurers",
+      "title": "Public Sector Insurers",
+      "icon": "🏢",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Where are they?",
+          "headers": ["Company", "Started", "Head office"],
+          "rows": [
+            ["National Insurance (NICL)", "1906", "Kolkata"],
+            ["New India Assurance (NIACL)", "1919, by Dorabji Tata", "Mumbai"],
+            ["United India (UIIC)", "1938", "Chennai"],
+            ["Oriental Insurance (OICL)", "1947", "New Delhi"],
+            ["GIC Re", "1972", "Mumbai"],
+            ["LIC", "1956", "Mumbai"],
+            ["Agriculture Insurance Co. (AIC)", "2002", "New Delhi"],
+            ["ECGC (export credit)", "1957", "Mumbai"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Four general insurers, four metros",
+          "phrase": "NK, NM, UC, OD",
+          "letters": [
+            ["NK", "National: Kolkata"],
+            ["NM", "New India: Mumbai"],
+            ["UC", "United: Chennai"],
+            ["OD", "Oriental: Delhi"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Extra facts",
+          "rows": [
+            ["Listed on the stock exchange", "GIC Re (October 2017), New India (November 2017), LIC (May 2022)"],
+            ["Not listed", "National, Oriental and United India"],
+            ["New India CMD", "Lavanya R. Mundayur, from 30 September 2026"],
+            ["GIC Re CMD", "Hitesh Joshi, from June 2026"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lic-facts",
+      "title": "LIC at a Glance",
+      "icon": "🪔",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "LIC facts",
+          "rows": [
+            ["Formed", "1 September 1956; **70 years in 2026**"],
+            ["Starting capital", "₹5 crore from the Government"],
+            ["Motto", "Yogakshemam Vahamyaham (Bhagavad Gita): “Your welfare is our responsibility”"],
+            ["Offices", "8 zones, 113 divisions, 2,048 branches"],
+            ["CEO and MD", "R. Doraiswamy, from 14 July 2025"],
+            ["Listed", "17 May 2022, issue price ₹949"],
+            ["IDBI Bank", "LIC took 51% of it in January 2019"],
+            ["Share in new premium, 2025–26", "About 57%"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "LIC plans in exams",
+          "headers": ["Plan", "Type"],
+          "rows": [
+            ["Jeevan Umang, Jeevan Utsav", "Whole life"],
+            ["Tech Term", "Online term plan"],
+            ["Nivesh Plus, SIIP", "Unit-linked (ULIP)"],
+            ["Jeevan Tarun", "For children"],
+            ["Aadhaar Shila", "For women"],
+            ["Aadhaar Stambh", "For men"],
+            ["Bima Platinum, Jeevan Raksha", "New in September 2026"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Shila and Stambh",
+          "phrase": "Shila for She, Stambh for Sir",
+          "letters": [
+            ["Shila", "Women"],
+            ["Stambh", "Men"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Bima Sakhi Yojana",
+          "text": "LIC scheme started on 9 December 2024 at Panipat. Women aged 18–70 who passed Class 10 work as LIC agents and get a monthly stipend for 3 years."
+        }
+      ]
+    },
+    {
+      "id": "private-insurers",
+      "title": "Private and Health Insurers",
+      "icon": "🏬",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Firsts",
+          "rows": [
+            ["First private life insurer registered", "HDFC Life (then HDFC Standard Life), October 2000"],
+            ["First stand-alone health insurer", "Star Health, 2006"],
+            ["Registered insurers and reinsurers, March 2025", "74"],
+            ["Largest private general insurer", "ICICI Lombard"],
+            ["Exide Life", "Was based in Bengaluru; merged with HDFC Life in 2022"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Health-only insurers",
+          "phrase": "Star Care Niva Aditya Manipal",
+          "letters": [
+            ["Star", "Star Health"],
+            ["Care", "Care Health"],
+            ["Niva", "Niva Bupa"],
+            ["Aditya", "Aditya Birla Health"],
+            ["Manipal", "ManipalCigna"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Oriental Life 1818: first life insurer.", "Triton 1850: first general insurer.", "Insurance Act: 1938.", "LIC: 1 September 1956, 245 insurers, ₹5 crore.", "107 general insurers became four companies.", "General insurance nationalised from 1 January 1973.", "Malhotra Committee opened the way for private insurers.", "National: Kolkata. New India: Mumbai. United: Chennai. Oriental: New Delhi.", "GIC Re and New India were listed in 2017.", "LIC was listed on 17 May 2022.", "LIC completed 70 years in 2026.", "Jeevan Umang is a whole life plan."],
+  "mindmap": {
+    "center": "History & Insurers",
+    "branches": [
+      {
+        "label": "Firsts",
+        "children": ["1818 Oriental Life", "1850 Triton", "1907 Indian Mercantile"]
+      },
+      {
+        "label": "Laws",
+        "children": ["1912 Life Act", "1938 Insurance Act", "1956 LIC Act", "1972 GIBNA", "1999 IRDA Act"]
+      },
+      {
+        "label": "Public four",
+        "children": ["National: Kolkata", "New India: Mumbai", "United: Chennai", "Oriental: New Delhi"]
+      },
+      {
+        "label": "LIC",
+        "children": ["1 September 1956", "245 insurers joined", "Listed May 2022"]
+      },
+      {
+        "label": "Private",
+        "children": ["HDFC Life first in 2000", "Star Health 2006"]
+      }
+    ]
+  }
+}

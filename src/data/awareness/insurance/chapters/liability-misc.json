@@ -1,0 +1,225 @@
+{
+  "id": "liability-misc",
+  "sections": [
+    {
+      "id": "liability",
+      "title": "Liability Insurance",
+      "icon": "🧑‍⚖️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Liability insurance** pays when **you** harm someone else and the law asks you to pay. It does not pay for your own loss."
+        },
+        {
+          "type": "table",
+          "title": "Which liability?",
+          "headers": ["Policy", "Who buys?", "For what?"],
+          "rows": [
+            ["Public liability", "Factories, malls", "Harm to the public"],
+            ["Product liability", "Makers of goods", "Harm by a bad product"],
+            ["Professional indemnity", "Doctors, lawyers, CAs", "Mistake at work"],
+            ["Directors and Officers (D&O)", "Companies", "Wrong decision of directors"],
+            ["Employees’ compensation", "Employers", "Worker hurt at work"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "4 P to remember",
+          "phrase": "Public, Product, Professional, Protection of directors",
+          "letters": [
+            ["Public", "People near you"],
+            ["Product", "Goods you sell"],
+            ["Professional", "Advice you give"],
+            ["Protection", "Directors"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Law",
+          "rows": [
+            ["Public Liability Insurance Act", "**1991**, after the Bhopal gas tragedy of 1984"],
+            ["Strict liability", "Rylands v Fletcher, 1868, England"],
+            ["Absolute liability", "M.C. Mehta (oleum gas leak) case, India"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accident-travel",
+      "title": "Personal Accident and Travel",
+      "icon": "🧳",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Personal accident (PA)",
+          "rows": [
+            ["Covers", "Death, loss of limb or eye, disability due to **accident**"],
+            ["Permanent total disability", "Cannot work ever"],
+            ["Temporary total disability", "Weekly money while resting"],
+            ["Not covered", "Illness, suicide, war"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Travel insurance",
+          "rows": [
+            ["Abroad", "Medical bills, lost passport, lost bags"],
+            ["Schengen visa", "Needs medical cover of at least €30,000"],
+            ["Train tickets", "Optional cover while booking online"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "PA: only accident",
+          "phrase": "Illness has health cover. Accident has PA cover.",
+          "letters": [
+            ["Illness", "Health policy"],
+            ["Accident", "PA policy"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credit-surety",
+      "title": "Credit, Surety and Cyber Covers",
+      "icon": "💼",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Business covers",
+          "headers": ["Cover", "Meaning"],
+          "rows": [
+            ["Export credit", "Foreign buyer does not pay; **ECGC**"],
+            ["Trade credit", "Buyer in trade does not pay"],
+            ["Surety bond", "Insurer promises that a contractor will finish the work; works like a bank guarantee"],
+            ["Cyber insurance", "Hacking, data theft, online fraud"],
+            ["Title insurance", "Problem in the ownership papers of land"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Surety = Sure it will be done",
+          "phrase": "A surety bond has three sides.",
+          "letters": [
+            ["Principal", "Contractor"],
+            ["Obligee", "Project owner"],
+            ["Surety", "Insurer"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Facts",
+          "rows": [
+            ["ECGC", "1957, Mumbai; Ministry of Commerce and Industry"],
+            ["First surety bond product in India", "December 2022"],
+            ["E@Secure", "Cyber policy of HDFC ERGO"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rural",
+      "title": "Crop, Cattle and Weather Covers",
+      "icon": "🌾",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Crop insurance",
+          "rows": [
+            ["PMFBY premium", "Kharif 2%, Rabi 1.5%, commercial and horticulture 5%"],
+            ["Tell the loss within", "72 hours"],
+            ["New from Kharif 2026", "Wild animal attack and paddy flooding"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Two ways of paying",
+          "headers": ["Type", "Pays on"],
+          "rows": [
+            ["Indemnity or yield based", "Real loss of crop"],
+            ["**Parametric** or index based", "A number such as rainfall; no survey, quick payment"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Crop premium",
+          "phrase": "2 – 1.5 – 5: Kharif, Rabi, Commercial",
+          "letters": [
+            ["K", "2%"],
+            ["R", "1.5%"],
+            ["C", "5%"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Cattle insurance",
+          "rows": [
+            ["Proof", "Ear tag on the animal"],
+            ["Covers", "Death by accident or disease"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-covers",
+      "title": "New and Unusual Covers",
+      "icon": "🆕",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Small and new",
+          "rows": [
+            ["Bite-size or sachet insurance", "Tiny cover for a short time, such as one trip"],
+            ["Event insurance", "Match or concert is cancelled"],
+            ["Wedding insurance", "Wedding is stopped or put off"],
+            ["Pet insurance", "Dog or cat"],
+            ["Drone insurance", "Damage and third-party harm"],
+            ["Embedded insurance", "Comes with another product, such as a ticket"],
+            ["Double insurance", "Same thing insured with two insurers"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Sachet",
+          "phrase": "Like a shampoo sachet: small price, one use.",
+          "letters": [
+            ["Small", "Premium"],
+            ["Short", "Time"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Coinsurance or double insurance?",
+          "text": "**Coinsurance:** insurers share one risk by plan. **Double insurance:** the owner buys two policies for one thing."
+        }
+      ]
+    }
+  ],
+  "revision": ["Liability cover pays for harm done to others.", "Professional indemnity is for doctors, lawyers and CAs.", "Public Liability Insurance Act: 1991.", "Strict liability: Rylands v Fletcher.", "Personal accident cover pays only for accidents.", "ECGC covers export credit risk.", "A surety bond works like a bank guarantee.", "PMFBY farmer share: 2%, 1.5% and 5%.", "Crop loss must be reported within 72 hours.", "Parametric insurance pays on an index, such as rainfall.", "Sachet insurance is small and short.", "Double insurance: one thing, two policies."],
+  "mindmap": {
+    "center": "Liability & Special Covers",
+    "branches": [
+      {
+        "label": "Liability",
+        "children": ["Public", "Product", "Professional indemnity", "Directors (D&O)"]
+      },
+      {
+        "label": "Personal",
+        "children": ["Personal accident", "Travel"]
+      },
+      {
+        "label": "Business",
+        "children": ["ECGC: export credit", "Surety bond", "Cyber"]
+      },
+      {
+        "label": "Rural",
+        "children": ["PMFBY: 2, 1.5, 5%", "Parametric", "Cattle: ear tag"]
+      },
+      {
+        "label": "New",
+        "children": ["Sachet", "Pet", "Event"]
+      }
+    ]
+  }
+}

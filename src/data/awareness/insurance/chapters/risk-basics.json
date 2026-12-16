@@ -1,0 +1,210 @@
+{
+  "id": "risk-basics",
+  "sections": [
+    {
+      "id": "what-is-risk",
+      "title": "Risk, Peril and Hazard",
+      "icon": "⚠️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Risk** is the chance of a loss. Insurance does not stop the loss. It only pays money when the loss happens."
+        },
+        {
+          "type": "table",
+          "title": "Three words that confuse",
+          "headers": ["Word", "Meaning", "Example"],
+          "rows": [
+            ["Risk", "Chance of a loss", "Your shop may burn"],
+            ["Peril", "The event that causes the loss", "Fire"],
+            ["Hazard", "Something that makes the loss more likely", "Petrol kept in the shop"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Peril punches, Hazard helps",
+          "phrase": "The peril does the damage. The hazard only helps it.",
+          "letters": [
+            ["Peril", "Fire, flood, theft, death"],
+            ["Hazard", "Smoking, bad wiring, rash driving"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Kinds of hazard",
+          "rows": [
+            ["Physical hazard", "A thing you can see: old wiring, a mine job"],
+            ["Moral hazard", "Dishonest habit: plans a false claim"],
+            ["Morale hazard", "Careless because “I am insured”"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kinds-of-risk",
+      "title": "Types of Risk",
+      "icon": "🎲",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Can it be insured?",
+          "headers": ["Type", "Meaning", "Insurable?"],
+          "rows": [
+            ["Pure risk", "Only loss or no loss: fire, illness", "Yes"],
+            ["Speculative risk", "Loss, no loss or gain: shares, betting", "No"],
+            ["Particular risk", "Hits one person: car theft", "Yes"],
+            ["Fundamental risk", "Hits a whole area: earthquake, war", "Often needs a pool or the government"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Pure means no profit",
+          "phrase": "If you can gain from it, you cannot insure it.",
+          "letters": [
+            ["Pure", "Loss only: insure it"],
+            ["Speculative", "Gain possible: cannot insure"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "When is a risk insurable?",
+          "items": ["Many people face the same risk.", "The loss is by chance, not on purpose.", "The loss can be measured in money.", "The premium is small compared with the cover."]
+        }
+      ]
+    },
+    {
+      "id": "handle-risk",
+      "title": "Ways to Handle Risk",
+      "icon": "🧰",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Five ways",
+          "headers": ["Way", "Simple meaning", "Example"],
+          "rows": [
+            ["Avoid", "Do not do it", "Do not buy a bike"],
+            ["Retain", "Bear it yourself", "Pay for small scratches"],
+            ["Prevent", "Lower the chance", "Fit a lock"],
+            ["Reduce", "Lower the damage", "Keep a fire extinguisher"],
+            ["Transfer", "Pass it to another", "**Buy insurance**"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "ARPRT",
+          "phrase": "A Real Person Reduces Trouble",
+          "letters": [
+            ["A", "Avoid"],
+            ["R", "Retain"],
+            ["P", "Prevent"],
+            ["R", "Reduce"],
+            ["T", "Transfer"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Exam line",
+          "text": "Insurance is a method of risk **transfer**, not risk avoidance."
+        }
+      ]
+    },
+    {
+      "id": "pooling",
+      "title": "How Insurance Works",
+      "icon": "🫙",
+      "blocks": [
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "The common pool",
+          "items": [
+            ["Many people", "same risk"],
+            ["Small premiums", "one pool"],
+            ["Few have a loss", "by chance"],
+            ["Pool pays them", "the claim"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Ideas behind it",
+          "rows": [
+            ["Pooling or mutuality", "Many share the loss of a few"],
+            ["Law of large numbers", "More people in the pool, better the guess of losses"],
+            ["Diversification", "Money is spread over many assets; mutuality is the opposite, many pay into one pool"],
+            ["Adverse selection", "Mostly high-risk people come to buy; underwriting stops this"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Mutuality or diversification?",
+          "phrase": "Mutuality: many to one. Diversification: one to many.",
+          "letters": [
+            ["Mutuality", "Money of many goes into one pool"],
+            ["Diversify", "One person’s money goes to many places"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "insurance-words",
+      "title": "Insurance or Assurance?",
+      "icon": "🗣️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "One small difference",
+          "headers": ["Word", "Used for", "Why"],
+          "rows": [
+            ["Assurance", "Life cover", "Death **will** happen; only the time is not known"],
+            ["Insurance", "Fire, motor, health", "The event **may** happen"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Good to know",
+          "rows": [
+            ["Modern insurance began at", "Lloyd’s coffee house, London"],
+            ["Insurer", "The company"],
+            ["Insured or policyholder", "The buyer who owns the policy"],
+            ["Life assured", "The person whose life is covered"],
+            ["Beneficiary or nominee", "The one who gets the money"],
+            ["Social security", "State help for the poor, old and sick; Directive Principles, Article 41"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Policyholder and life assured",
+          "text": "A father can buy a policy on his child. The father is the **policyholder**; the child is the **life assured**."
+        }
+      ]
+    }
+  ],
+  "revision": ["Risk is the chance of loss; peril is the cause; hazard raises the chance.", "Only pure risk is insurable; speculative risk is not.", "Insurance is risk transfer.", "Law of large numbers makes losses easier to guess.", "Mutuality means many pay for the loss of a few.", "Assurance is for life; insurance is for events that may happen.", "Modern insurance is traced to Lloyd’s of London.", "Moral hazard is dishonesty; morale hazard is carelessness.", "Adverse selection: high-risk people are keener to buy.", "The owner of the policy is the policyholder."],
+  "mindmap": {
+    "center": "Risk & Insurance",
+    "branches": [
+      {
+        "label": "Words",
+        "children": ["Risk: chance", "Peril: cause", "Hazard: helps the loss"]
+      },
+      {
+        "label": "Types",
+        "children": ["Pure: insurable", "Speculative: not insurable", "Fundamental: big area"]
+      },
+      {
+        "label": "Handling",
+        "children": ["Avoid", "Retain", "Prevent or reduce", "Transfer: insurance"]
+      },
+      {
+        "label": "Working",
+        "children": ["Pooling", "Large numbers", "Mutuality"]
+      },
+      {
+        "label": "People",
+        "children": ["Insurer", "Policyholder", "Life assured", "Nominee"]
+      }
+    ]
+  }
+}

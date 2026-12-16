@@ -1,0 +1,211 @@
+{
+  "id": "health-insurance",
+  "sections": [
+    {
+      "id": "health-types",
+      "title": "Types of Health Cover",
+      "icon": "🏥",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Choose the right one",
+          "headers": ["Cover", "What it does"],
+          "rows": [
+            ["Individual", "One person, one sum"],
+            ["Family floater", "One sum shared by the whole family"],
+            ["Group", "Staff of a company"],
+            ["Critical illness", "One fixed amount when a listed illness is found"],
+            ["Hospital cash", "Fixed money for each day in hospital"],
+            ["Top-up", "Pays when **one** bill crosses the limit"],
+            ["Super top-up", "Pays when the **total** bills of the year cross the limit"],
+            ["Personal accident", "Death or disability due to accident"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Indemnity or benefit?",
+          "phrase": "Indemnity pays the bill. Benefit pays the fixed sum.",
+          "letters": [
+            ["Indemnity", "Hospital bill policy"],
+            ["Benefit", "Critical illness, hospital cash"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "One family, one pot",
+          "text": "In a **floater**, if one person uses ₹3 lakh out of ₹5 lakh, only ₹2 lakh is left for the others."
+        }
+      ]
+    },
+    {
+      "id": "waiting",
+      "title": "Waiting Periods",
+      "icon": "⏳",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "How long to wait?",
+          "headers": ["For", "Time"],
+          "rows": [
+            ["Any illness after buying", "First **30 days**"],
+            ["Accident", "No waiting"],
+            ["Pre-existing disease (PED)", "Up to **36 months**"],
+            ["Listed diseases such as cataract", "Up to 36 months"],
+            ["Moratorium", "After **60 months** a claim cannot be questioned, except for fraud"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "30 – 36 – 60",
+          "phrase": "30 days, 36 months, 60 months",
+          "letters": [
+            ["30 days", "New illness"],
+            ["36 months", "Old disease"],
+            ["60 months", "No more questions"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Pre-existing disease",
+          "rows": [
+            ["Meaning", "Illness found or treated within 36 months **before** buying"],
+            ["Tell it", "Always; hiding it can kill the claim"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cashless",
+      "title": "Cashless and Reimbursement",
+      "icon": "💳",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Two ways to claim",
+          "headers": ["Cashless", "Reimbursement"],
+          "rows": [
+            ["Insurer pays the hospital", "You pay first, get it back later"],
+            ["Network hospital", "Any hospital"],
+            ["Ask for approval before or at entry", "Send bills after discharge"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Know these",
+          "rows": [
+            ["TPA", "**Third Party Administrator**: handles cards, approvals and claims for the insurer"],
+            ["Cashless decision", "Within 1 hour"],
+            ["Final approval at discharge", "Within 3 hours; insurer pays the extra cost of delay"],
+            ["Co-payment", "You pay a fixed **share** of the bill"],
+            ["Sub-limit", "Upper limit on one item, such as room rent"],
+            ["Day care", "Treatment that needs less than 24 hours"],
+            ["Domiciliary", "Hospital-type care at home"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "TPA",
+          "phrase": "Third Party Arranges",
+          "letters": [
+            ["T", "Third"],
+            ["P", "Party"],
+            ["A", "Administrator"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health-rules",
+      "title": "Rules That Help You",
+      "icon": "📏",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Present rules",
+          "rows": [
+            ["Entry age", "No upper age limit for buying"],
+            ["Renewal", "Cannot be refused because you claimed"],
+            ["Grace period", "15 days if monthly; 30 days otherwise"],
+            ["Free look", "30 days"],
+            ["Cancel", "7 days’ notice; balance premium back"],
+            ["Portability", "Move to another insurer **without losing** the waiting period done"],
+            ["Migration", "Move to another plan of the same insurer"],
+            ["AYUSH", "Ayurveda, Yoga, Unani, Siddha and Homoeopathy are covered"],
+            ["GST on individual policies", "**Nil** from 22 September 2025; group policies 18%"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Port or migrate?",
+          "phrase": "Port: change the company. Migrate: change the plan.",
+          "letters": [
+            ["Port", "Like mobile number portability"],
+            ["Migrate", "Same company"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "standard-health",
+      "title": "Standard Health Products",
+      "icon": "📦",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Same terms in every company",
+          "rows": [
+            ["Arogya Sanjeevani", "Standard health plan; 5% co-payment"],
+            ["Saral Suraksha Bima", "Standard personal accident plan"],
+            ["Corona Kavach", "Family or individual cover during COVID-19"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other words",
+          "rows": [
+            ["Cumulative bonus", "Cover grows for each claim-free year"],
+            ["Restoration", "Cover is filled again after it is used up"],
+            ["Mediclaim", "Old name; first sold in India in 1986"],
+            ["Standalone health insurers", "Sell only health, accident and travel cover"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Saral and Sanjeevani",
+          "phrase": "Sanjeevani heals, Suraksha guards.",
+          "letters": [
+            ["Sanjeevani", "Hospital"],
+            ["Suraksha", "Accident"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Family floater: one sum shared by the family.", "Top-up looks at one bill; super top-up looks at the year’s total.", "First 30 days: only accidents are covered.", "PED waiting period: up to 36 months.", "Moratorium: 60 months.", "TPA: Third Party Administrator.", "Cashless decision in 1 hour, discharge in 3 hours.", "Co-payment is a share paid by you.", "Portability keeps the waiting period credit.", "No GST on individual health policies from 22 September 2025.", "Arogya Sanjeevani is the standard health plan.", "Critical illness pays a fixed sum."],
+  "mindmap": {
+    "center": "Health Insurance",
+    "branches": [
+      {
+        "label": "Types",
+        "children": ["Individual", "Family floater", "Critical illness", "Top-up, super top-up"]
+      },
+      {
+        "label": "Waiting",
+        "children": ["30 days: new illness", "36 months: old disease", "60 months: moratorium"]
+      },
+      {
+        "label": "Claim",
+        "children": ["Cashless: network", "Reimbursement: any hospital", "TPA helps"]
+      },
+      {
+        "label": "You pay",
+        "children": ["Deductible", "Co-payment", "Sub-limit"]
+      },
+      {
+        "label": "Rights",
+        "children": ["Portability", "Free look 30 days", "Nil GST"]
+      }
+    ]
+  }
+}

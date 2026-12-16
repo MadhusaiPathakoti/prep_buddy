@@ -35,6 +35,7 @@ export default function QuestionBankPage() {
 
   const chapterId = params.get('chapter') ?? ''
   const favOnly = params.get('fav') === '1'
+  const askedOnly = params.get('asked') === '1'
   const learntFilter = learntFilterOf(params)
 
   useEffect(() => {
@@ -66,10 +67,13 @@ export default function QuestionBankPage() {
       (q) =>
         (!chapterId || q.chapterId === chapterId) &&
         (!favOnly || isFavoritedWithin(favorites, q.id, recency)) &&
+        (!askedOnly || !!q.exam) &&
         matchesLearnt(learnt, q.id, learntFilter) &&
         (!needle || q.q.toLowerCase().includes(needle) || q.options.some((o) => o.toLowerCase().includes(needle)) || q.explain.toLowerCase().includes(needle)),
     )
-  }, [all, chapterId, favOnly, favorites, learnt, learntFilter, recency, search])
+  }, [all, askedOnly, chapterId, favOnly, favorites, learnt, learntFilter, recency, search])
+
+  const askedCount = useMemo(() => (all ?? []).filter((q) => q.exam).length, [all])
 
   const back = (
     <Link to={`${base}`} className="text-sm text-slate-400 dark:text-slate-500 hover:text-slate-600">
@@ -125,6 +129,11 @@ export default function QuestionBankPage() {
           <button onClick={() => setParam('fav', favOnly ? null : '1')} aria-pressed={favOnly} className={`flex items-center gap-1.5 ${chip(favOnly)}`}>
             <span>★</span> Favourites only ({favorites.size})
           </button>
+          {(askedCount > 0 || askedOnly) && (
+            <button onClick={() => setParam('asked', askedOnly ? null : '1')} aria-pressed={askedOnly} className={chip(askedOnly)}>
+              📝 Asked in exams ({askedCount})
+            </button>
+          )}
           <button onClick={() => setShowAnswers((v) => !v)} aria-pressed={showAnswers} className={chip(showAnswers)}>
             {showAnswers ? 'Hide answers' : 'Show all answers'}
           </button>
@@ -150,7 +159,7 @@ export default function QuestionBankPage() {
         {filtered.length > 0 && (
           <>
             {' · '}
-            <Link to={`${base}/quiz?${new URLSearchParams({ ...(chapterId ? { chapter: chapterId } : {}), ...(favOnly ? { fav: '1' } : {}), ...(favOnly && recency ? { days: String(recency) } : {}), ...(learntFilter !== 'all' ? { learnt: learntParam(learntFilter)! } : {}) })}`} className="font-semibold text-indigo-600 underline-offset-2 hover:underline dark:text-indigo-400">
+            <Link to={`${base}/quiz?${new URLSearchParams({ ...(chapterId ? { chapter: chapterId } : {}), ...(favOnly ? { fav: '1' } : {}), ...(askedOnly ? { asked: '1' } : {}), ...(favOnly && recency ? { days: String(recency) } : {}), ...(learntFilter !== 'all' ? { learnt: learntParam(learntFilter)! } : {}) })}`} className="font-semibold text-indigo-600 underline-offset-2 hover:underline dark:text-indigo-400">
               Play these →
             </Link>
           </>

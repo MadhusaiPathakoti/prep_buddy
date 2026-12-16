@@ -1,0 +1,228 @@
+{
+  "id": "contract-principles",
+  "sections": [
+    {
+      "id": "valid-contract",
+      "title": "Parts of a Valid Contract",
+      "icon": "🤝",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "An insurance policy is a **contract**. So it must follow the **Indian Contract Act, 1872**. Section 10 lists what makes a contract valid."
+        },
+        {
+          "type": "keyvalue",
+          "title": "What is needed",
+          "rows": [
+            ["Offer and acceptance", "You send the proposal; the insurer accepts"],
+            ["Consideration", "You give **premium**; the insurer gives a **promise to pay**"],
+            ["Agreement on the same thing", "Consensus ad idem: both understand it in the same way"],
+            ["Free consent", "No force, no cheating"],
+            ["Capacity", "Adult (18+), sound mind"],
+            ["Legal purpose", "You cannot insure stolen goods"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "OCC FCL",
+          "phrase": "Our Company Can Fairly Check Law",
+          "letters": [
+            ["O", "Offer and acceptance"],
+            ["C", "Consideration"],
+            ["C", "Consensus ad idem"],
+            ["F", "Free consent"],
+            ["C", "Capacity"],
+            ["L", "Legal purpose"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "free-consent",
+      "title": "When Consent Is Not Free",
+      "icon": "🚫",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Five problems",
+          "headers": ["Word", "Meaning"],
+          "rows": [
+            ["Coercion", "Pressure by **criminal** means, such as a threat to hurt"],
+            ["Undue influence", "A powerful person pushes a weak one, such as a boss"],
+            ["Fraud", "Lying on purpose"],
+            ["Misrepresentation", "Wrong fact told by honest mistake"],
+            ["Mistake", "Both understand it wrongly"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Fraud or misrepresentation?",
+          "phrase": "Fraud knows, Misrepresentation does not.",
+          "letters": [
+            ["Fraud", "Knows it is false"],
+            ["Misrep", "Believes it is true"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Contract Act words",
+          "rows": [
+            ["Void", "No value in law, such as an agreement with a minor"],
+            ["Voidable", "The cheated person may cancel it"],
+            ["Agreement to stop someone’s trade", "Void (Section 27)"],
+            ["Wagering (betting) agreement", "Void (Section 30)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-features",
+      "title": "What Is Special in an Insurance Contract?",
+      "icon": "📄",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Features",
+          "rows": [
+            ["Aleatory", "One side may get much more than the other; depends on chance"],
+            ["Unilateral", "Only the insurer makes a promise it must keep"],
+            ["Contract of adhesion", "The insurer writes the terms; you accept them as they are"],
+            ["Conditional", "Claim is paid only if you follow the conditions"],
+            ["Personal", "Motor or fire cover does not pass to a buyer on its own"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Doubt helps the customer",
+          "phrase": "If the words are not clear, read them in favour of the insured.",
+          "letters": [
+            ["Latin", "Contra proferentem"],
+            ["Why", "The insurer wrote the words"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "No premium, no cover",
+          "text": "**Section 64VB** of the Insurance Act: the insurer takes no risk until the premium is received."
+        }
+      ]
+    },
+    {
+      "id": "principles",
+      "title": "The Principles, With Easy Examples",
+      "icon": "⚖️",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Seven principles",
+          "headers": ["Principle", "Easy example"],
+          "rows": [
+            ["Utmost good faith (Uberrima fides)", "Tell the insurer about your diabetes"],
+            ["Insurable interest", "You can insure your own house, not your neighbour’s"],
+            ["Indemnity", "Loss ₹40,000: you get at most ₹40,000"],
+            ["Subrogation", "Insurer pays you, then recovers from the driver at fault"],
+            ["Contribution", "Two policies share one loss"],
+            ["Proximate cause", "The nearest strong cause decides the claim"],
+            ["Loss minimisation", "Save what you can from the fire"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "What life insurance leaves out",
+          "phrase": "No ISC in life: no Indemnity, Subrogation, Contribution",
+          "letters": [
+            ["I", "Indemnity"],
+            ["S", "Subrogation"],
+            ["C", "Contribution"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "When must insurable interest exist?",
+          "headers": ["Policy", "When"],
+          "rows": [
+            ["Life", "At the **start**"],
+            ["Fire, motor, property", "At the start **and** at the loss"],
+            ["Marine", "At the time of **loss**"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Who has insurable interest in whom?",
+          "text": "Self: no limit. Husband and wife: yes. Employer in employee: yes. Creditor in debtor: up to the **loan amount**. Friends: no."
+        }
+      ]
+    },
+    {
+      "id": "disclosure",
+      "title": "Duty to Tell the Truth",
+      "icon": "🗒️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Words for disclosure",
+          "rows": [
+            ["Material fact", "A fact that can change the insurer’s decision or the premium"],
+            ["Non-disclosure", "Forgot to tell"],
+            ["Concealment", "Hid it on purpose"],
+            ["Warranty", "A promise that must be kept exactly, such as “a guard every night”"],
+            ["Representation", "A statement that should be true in the main"],
+            ["Endorsement", "A written change to an existing policy"],
+            ["Proviso or exclusion", "What the policy does not pay for"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Documents in order",
+          "rows": [
+            ["Prospectus", "Gives details of the product"],
+            ["Proposal form", "You give your details; it is the base of the contract"],
+            ["Cover note", "Short-time proof of cover"],
+            ["First Premium Receipt (FPR)", "Life cover starts"],
+            ["Policy document", "Full proof of the contract"],
+            ["Renewal notice", "Reminder to pay again"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Order of papers",
+          "phrase": "Please Pay For Policy",
+          "letters": [
+            ["P", "Prospectus"],
+            ["P", "Proposal"],
+            ["F", "First Premium Receipt"],
+            ["P", "Policy document"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Premium is the consideration paid by the insured.", "Coercion is pressure by criminal means.", "Contract with a minor is void.", "Utmost good faith is Uberrima fides.", "Indemnity means no profit from a claim.", "Indemnity, subrogation and contribution do not apply to life insurance.", "In life insurance, insurable interest is needed at the start.", "In marine insurance, it is needed at the time of loss.", "A creditor can insure a debtor up to the loan amount.", "Section 64VB: no risk without premium.", "Unclear words are read in favour of the insured.", "An endorsement changes an existing policy."],
+  "mindmap": {
+    "center": "Contract & Principles",
+    "branches": [
+      {
+        "label": "Valid contract",
+        "children": ["Offer and acceptance", "Consideration: premium", "Free consent", "Capacity and legal purpose"]
+      },
+      {
+        "label": "Not free",
+        "children": ["Coercion: criminal force", "Undue influence", "Fraud: knows", "Misrepresentation: honest error"]
+      },
+      {
+        "label": "Principles",
+        "children": ["Good faith", "Insurable interest", "Indemnity", "Subrogation, contribution", "Proximate cause"]
+      },
+      {
+        "label": "Interest when?",
+        "children": ["Life: start", "Fire: start and loss", "Marine: loss"]
+      },
+      {
+        "label": "Papers",
+        "children": ["Proposal form", "First Premium Receipt", "Policy", "Endorsement"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "id": "reinsurance",
+  "sections": [
+    {
+      "id": "re-basics",
+      "title": "What Is Reinsurance?",
+      "icon": "🔁",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Reinsurance** is insurance for insurance companies. An insurer passes a part of its risk to another company, so one big loss does not break it."
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "The chain of risk",
+          "items": [
+            ["You", "buy a policy"],
+            ["Insurer", "cedes part of risk"],
+            ["Reinsurer", "takes that part"],
+            ["Retrocessionaire", "takes risk from reinsurer"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Words",
+          "rows": [
+            ["Ceding company (cedant)", "Insurer that gives the risk away"],
+            ["Cession", "The part given"],
+            ["Retention", "The part kept"],
+            ["Retrocession", "Reinsurer’s own reinsurance"],
+            ["Ceding commission", "Money the reinsurer pays back to the insurer for its costs"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Cede and Receive",
+          "phrase": "Cedant cedes, Reinsurer receives, Retro repeats.",
+          "letters": [
+            ["Cedant", "Gives"],
+            ["Reinsurer", "Takes"],
+            ["Retro", "Gives again"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Customer and reinsurer",
+          "text": "The customer has **no contract** with the reinsurer. Your own insurer must still pay your full claim."
+        }
+      ]
+    },
+    {
+      "id": "re-types",
+      "title": "Treaty or Facultative?",
+      "icon": "📑",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Two ways",
+          "headers": ["Type", "Meaning"],
+          "rows": [
+            ["Facultative", "Each risk is offered one by one; reinsurer is **free to say no**"],
+            ["Treaty", "Agreement for a whole class; reinsurer **must take** all that fit"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Faculty = choice",
+          "phrase": "Facultative: free choice. Treaty: tied.",
+          "letters": [
+            ["F", "Free"],
+            ["T", "Tied"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Proportional or not?",
+          "headers": ["Proportional", "Non-proportional"],
+          "rows": [
+            ["Shares premium and loss in a fixed ratio", "Pays only when the loss crosses a limit"],
+            ["**Quota share**, **Surplus**", "**Excess of loss**, **Stop loss**"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "re-sums",
+      "title": "Easy Sums",
+      "icon": "➗",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Quota share 40%",
+          "rows": [
+            ["Sum insured", "₹10 crore"],
+            ["Reinsurer takes", "40% = ₹4 crore"],
+            ["Loss of ₹50 lakh", "Reinsurer pays 40% = **₹20 lakh**"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Surplus: retention ₹1 crore",
+          "rows": [
+            ["1 line", "₹1 crore"],
+            ["5-line treaty", "Takes up to ₹5 crore"],
+            ["Insurer can accept", "1 + 5 = **₹6 crore**"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Excess of loss",
+          "rows": [
+            ["Cover", "₹3 crore above ₹1 crore"],
+            ["Loss ₹2.5 crore", "Insurer ₹1 crore, reinsurer **₹1.5 crore**"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Line = what you keep",
+          "phrase": "One line is equal to the retention.",
+          "letters": [
+            ["Line", "Retention"],
+            ["Capacity", "Retention + lines"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gic-re",
+      "title": "GIC Re and Others",
+      "icon": "🏛️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "GIC Re",
+          "rows": [
+            ["Full name", "General Insurance Corporation of India"],
+            ["Formed", "22 November 1972; only reinsurer since November 2000"],
+            ["Head office", "Mumbai"],
+            ["Listed", "October 2017"],
+            ["CMD", "Hitesh Joshi, from June 2026"],
+            ["Business", "Reinsurance for **life and non-life** insurers; does not sell to you"],
+            ["D-SII", "Yes, with LIC and New India"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Obligatory cession",
+          "rows": [
+            ["Rate in 2026–27", "**4%** of each general insurance policy goes to GIC Re"],
+            ["Section", "101A of the Insurance Act, 1938"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Four to GIC",
+          "phrase": "General insurers give Four per cent to GIC.",
+          "letters": [
+            ["4%", "Compulsory"],
+            ["101A", "Section"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "World names",
+          "rows": [
+            ["Munich Re", "Germany"],
+            ["Swiss Re", "Switzerland"],
+            ["Hannover Re", "Germany"],
+            ["SCOR", "France"],
+            ["Lloyd’s", "London; a **market**, not a company"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pools",
+      "title": "Pools and Catastrophe Bonds",
+      "icon": "🌪️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "Insurance pools in India",
+          "rows": [
+            ["Terrorism pool", "2002"],
+            ["Nuclear pool", "2015, capacity ₹1,500 crore"],
+            ["Maritime pool (BMIP)", "2026, with government support"],
+            ["Manager of all three", "GIC Re"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Other ways to share big risk",
+          "rows": [
+            ["Cat bond", "Investors lose money if a disaster hits; else they earn high interest"],
+            ["Coinsurance", "Many insurers on one policy; each is known to the customer"],
+            ["Foreign reinsurance branch", "Net owned fund cut from ₹5,000 crore to **₹1,000 crore** by the new law"],
+            ["Reinsurance hub", "GIFT City, Gujarat"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Pools of GIC",
+          "phrase": "TNM: Terror, Nuclear, Maritime",
+          "letters": [
+            ["T", "Terrorism"],
+            ["N", "Nuclear"],
+            ["M", "Maritime"]
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": ["Reinsurance is insurance for insurers.", "The insurer that gives the risk is the cedant.", "Retrocession is reinsurance of a reinsurer.", "Facultative: case by case. Treaty: automatic.", "Quota share and surplus are proportional.", "Excess of loss and stop loss are non-proportional.", "One line equals the retention.", "GIC Re is the national reinsurer; head office Mumbai.", "Obligatory cession to GIC Re: 4% in 2026–27.", "GIC Re manages terrorism, nuclear and maritime pools.", "Foreign reinsurers now need a ₹1,000 crore net owned fund.", "Lloyd’s is a market, not a company."],
+  "mindmap": {
+    "center": "Reinsurance",
+    "branches": [
+      {
+        "label": "Words",
+        "children": ["Cedant gives", "Reinsurer takes", "Retrocession", "Retention"]
+      },
+      {
+        "label": "Types",
+        "children": ["Facultative: free", "Treaty: tied"]
+      },
+      {
+        "label": "Share",
+        "children": ["Quota share", "Surplus", "Excess of loss", "Stop loss"]
+      },
+      {
+        "label": "GIC Re",
+        "children": ["1972, Mumbai", "4% cession", "Listed 2017"]
+      },
+      {
+        "label": "Pools",
+        "children": ["Terrorism", "Nuclear", "Maritime"]
+      }
+    ]
+  }
+}
