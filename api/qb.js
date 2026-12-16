@@ -6,6 +6,7 @@
 //   POST /api/qb?action=sync       favourites + recently played, synced for a signed-in user      (_lib/qbSync.js)
 //   POST /api/qb?action=usersync  everything else a signed-in user saves (favourites in every bank,   (_lib/userSync.js)
 //                                 learned words, game history and bests, grammar mastery)
+//   POST /api/qb?action=checklist  a signed-in user's daily English checklists: list, get, save, delete  (_lib/checklist.js)
 //   POST /api/qb?action=add        add a question: duplicate checks, AI solve + verify, publish   (_lib/qbAdd.js)
 //   POST /api/qb?action=addquad    add a quadratic-equations question from its two equations: exact solver, no AI  (_lib/qbAddQuadratic.js)
 //   POST /api/qb?action=addpractice  add arithmetic practice questions to the bank: the server re-creates them, no browser text stored  (_lib/qbAddPractice.js)
@@ -16,6 +17,7 @@
 //   GET  /api/qb?action=question   one added question in full                                    (_lib/qbRead.js)
 //   POST /api/qb?action=dwevaluate score a Descriptive Writing answer out of 10 with feedback      (_lib/dwEvaluate.js)
 
+import handleChecklist from './_lib/checklist.js'
 import handleDwEvaluate from './_lib/dwEvaluate.js'
 import handleAdd from './_lib/qbAdd.js'
 import handleAddPractice from './_lib/qbAddPractice.js'
@@ -27,7 +29,7 @@ import { handleIndex, handleQuestion } from './_lib/qbRead.js'
 import handleSync from './_lib/qbSync.js'
 import handleUserSync from './_lib/userSync.js'
 
-const ACTIONS = { sync: handleSync, usersync: handleUserSync, add: handleAdd, addquad: handleAddQuadratic, addpractice: handleAddPractice, ocr: handleOcr, options: handleSuggestOptions, index: handleIndex, question: handleQuestion, 'delete-start': handleDelete, delete: handleDelete, dwevaluate: handleDwEvaluate }
+const ACTIONS = { sync: handleSync, usersync: handleUserSync, add: handleAdd, addquad: handleAddQuadratic, addpractice: handleAddPractice, ocr: handleOcr, options: handleSuggestOptions, index: handleIndex, question: handleQuestion, 'delete-start': handleDelete, delete: handleDelete, dwevaluate: handleDwEvaluate, checklist: handleChecklist }
 
 export default async function handler(req, res) {
   const action = typeof req.query?.action === 'string' ? req.query.action : ''

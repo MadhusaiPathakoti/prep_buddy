@@ -22,6 +22,12 @@ export interface RunnerSnapshot {
   elapsedMs: number
 }
 
+/** How a finished quiz went. */
+export interface RunnerResult {
+  /** Ids of the questions that were answered wrong at first, or skipped. */
+  missedIds: string[]
+}
+
 interface MCQQuizRunnerProps {
   gameId: string
   questions: MCQQuestion[]
@@ -36,9 +42,11 @@ interface MCQQuizRunnerProps {
   /** Adds a button at the top right of each question that hands the question (and a snapshot of the quiz) to the caller. */
   onCheckWithSolver?: (question: MCQQuestion, snapshot: RunnerSnapshot) => void
   solverLabel?: string
+  /** Told once when the quiz is finished (not for a replay of the wrong answers). */
+  onFinish?: (result: RunnerResult) => void
 }
 
-function MCQQuizRunnerBase({ gameId, questions, onExit, onRestart, showCorrectInReview = false, pronounce, initial, onCheckWithSolver, solverLabel = 'Check with solver', isReplay = false, onReplayWrong }: MCQQuizRunnerProps & ReplayProps) {
+function MCQQuizRunnerBase({ gameId, questions, onExit, onRestart, showCorrectInReview = false, pronounce, initial, onCheckWithSolver, solverLabel = 'Check with solver', onFinish, isReplay = false, onReplayWrong }: MCQQuizRunnerProps & ReplayProps) {
   const [index, setIndex] = useState(() => Math.max(0, Math.min(initial?.index ?? 0, questions.length - 1)))
   const [eliminated, setEliminated] = useState<Set<string>>(() => new Set(initial?.eliminated ?? []))
   const [justCorrect, setJustCorrect] = useState<string | null>(null)
@@ -76,8 +84,9 @@ function MCQQuizRunnerBase({ gameId, questions, onExit, onRestart, showCorrectIn
         total: questions.length,
         timeMs: elapsedMs,
       })
+      onFinish?.({ missedIds: reviewItems.map((i) => i.id) })
     }
-  }, [finished, gameId, isReplay, correct, wrongAttempts, skipped, questions.length, elapsedMs])
+  }, [finished, gameId, isReplay, correct, wrongAttempts, skipped, questions.length, elapsedMs, reviewItems, onFinish])
 
   const total = questions.length
   const current = questions[index]

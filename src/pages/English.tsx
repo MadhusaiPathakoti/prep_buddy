@@ -3,6 +3,13 @@ import { getSummary } from '../lib/storage'
 
 export const ENGLISH_GAMES = [
   {
+    id: 'daily-checklist',
+    title: 'Daily Checklist',
+    description: "Upload each day's checklist PDF and learn its synonyms, antonyms, vocabulary, idioms, phrasal verbs and one-word substitutes. Play any day again, with your full history.",
+    to: '/english/daily-checklist',
+    icon: '🗓️',
+  },
+  {
     id: 'descriptive-writing',
     title: 'Descriptive Writing',
     description: 'SBI PO Mains level email, report, précis, situation analysis, essay and letter writing: past-paper analysis, a prep guide, timed practice with model answers and AI feedback, and a 30-minute mock.',

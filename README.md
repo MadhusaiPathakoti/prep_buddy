@@ -81,6 +81,16 @@ Each of these three banks (still the shared Firestore banks described above) now
 
 `npm run verify:hindu` checks the data and every question type; `npm run verify:learn` checks the shared Learn today logic.
 
+### Daily Checklist (upload a PDF, per user)
+
+`/english/daily-checklist` turns the "Daily Checklist (Prelims + Mains)" PDF into words to learn and play: vocabulary with its synonyms and antonyms, idioms, phrasal verbs and one-word substitutes. The other sections of the sheet (error detection, RC, cloze, ...) are skipped. Screens are in `src/pages/checklist/`, logic in `src/lib/checklist/`.
+
+- **Upload** - the PDF (over 20 MB, more than a serverless function accepts) is read in the browser with PDF.js (`pdfText.ts`) and parsed by plain rules, no AI (`parse.ts`). Only the extracted words are saved. The day comes from the file name; without a date in it, the user is asked. **One checklist per day: uploading a day again replaces it**, and its scores are kept.
+- **Per user** - needs a sign-in. `POST /api/qb?action=checklist` (`api/_lib/checklist.js`) keeps each user's days in their own Redis hashes, `chkidx:<uid>` (the history) and `chk:<uid>` (the words, about 8 KB a day), with the uid taken from the verified token. It uses the same Upstash settings as the sync.
+- **Play** - any day, the newest 3/7/15/30 days mixed, or only what was missed last time. Topics: everything, the sheet's own questions, synonyms, antonyms, vocabulary, idioms, phrasal verbs, one-word substitutes. Scores per day (plays, right first time, missed items) are `prepbuddy:checklist:stats`, carried by the account sync below.
+
+`npm run verify:checklist` checks the parser, the server and the games; add a folder of real checklist PDFs (`npx tsx scripts/verify-checklist.ts "<folder>"`) to check them too. If the sheet's layout ever changes, that is the place to start.
+
 ### Saved progress follows you across devices (sign-in)
 
 Favourites, learned words and game progress live in the browser's localStorage, so everything works signed out and offline. When someone **signs in** (Google or email), `src/lib/sync/` mirrors that data to the server so it follows them from device to device — in every section and game, with no changes needed in the screens that save it.
