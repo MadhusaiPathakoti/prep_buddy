@@ -136,6 +136,7 @@ const HinduHub = lazy(() => import('./pages/hindu/HinduHub'))
 const HinduLearn = lazy(() => import('./pages/hindu/HinduLearn'))
 const HinduLibrary = lazy(() => import('./pages/hindu/HinduLibrary'))
 const HinduPractice = lazy(() => import('./pages/hindu/HinduPractice'))
+const ColumnMatch = lazy(() => import('./pages/games/ColumnMatch'))
 const WordSequence = lazy(() => import('./pages/games/WordSequence'))
 const WordUsageHub = lazy(() => import('./pages/wordusage/WordUsageHub'))
 const WordUsagePlay = lazy(() => import('./pages/wordusage/WordUsagePlay'))
@@ -326,6 +327,7 @@ export default function App() {
           <Route path="/english/hindu-vocab/learn" element={<HinduLearn />} />
           <Route path="/english/hindu-vocab/library" element={<HinduLibrary />} />
           <Route path="/english/hindu-vocab/practice" element={<HinduPractice />} />
+          <Route path="/english/column-match" element={<ColumnMatch />} />
           <Route path="/english/word-sequence" element={<WordSequence />} />
           <Route path="/english/word-usage" element={<WordUsageHub />} />
           <Route path="/english/word-usage/play" element={<WordUsagePlay />} />

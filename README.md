@@ -102,7 +102,11 @@ Each of these three banks (still the shared Firestore banks described above) now
 
 ### Word Sequence (static bank, no backend)
 
-`/english/word-sequence` shows a sentence whose four bold words, marked (A) to (D), are in the wrong places, and asks for the sequence that repairs it (`DCBA`, `BADC`, ... or `No rearrangement required`). The solution gives the corrected sentence and why each word belongs in its place. `src/data/wordSequence.ts` holds the correct sentences with the four words in brackets; `src/lib/wordSequence.ts` jumbles them afresh each time, so a repeated sentence has a different answer. Sentences not played yet come first, then missed ones; the missed ones can also be played alone. `npm run verify:sequence` checks it. The quiz screen (`src/components/SolutionQuizRunner.tsx`) is shared with Word Usage.
+`/english/word-sequence` shows a sentence whose four bold words, marked (A) to (D), are in the wrong places, and asks for the sequence that repairs it (`DCBA`, `BADC`, ... or `No rearrangement required`). The solution gives the corrected sentence and why each word belongs in its place. `src/data/wordSequence.ts` holds the correct sentences with the four words in brackets; `src/lib/wordSequence.ts` jumbles them afresh each time, so a repeated sentence has a different answer. There are three levels, set by the length of the sentence (up to 15 words, up to 27, longer); at Hard every option begins with the same letter, so placing only the first word is not enough. Sentences not played yet come first, then missed ones; the missed ones can also be played alone. `npm run verify:sequence` checks it. The quiz screen (`src/components/SolutionQuizRunner.tsx`) is shared with Word Usage.
+
+### Match the Columns (static bank, no backend)
+
+`/english/column-match` gives three first parts (A, B, C) and three second parts (D, E, F) and asks for the combination that makes correct sentences: `A-F, B-D and C-E`, `Both A-E and C-F`, `Only C-F` or `None of the above`. The solution shows each full sentence with the grammar that joins it, and why any left-over parts match nothing. Sets are in `src/data/columnMatch.ts`; both columns are shuffled and the options built in `src/lib/columnMatch.ts`. `npm run verify:columns` checks it; after adding a set, run it with `-- --cross` and read the wrong combinations, none of which may be a correct sentence. The setup screen (`src/components/SolutionQuizGame.tsx`) is shared with Word Sequence.
 
 ### Saved progress follows you across devices (sign-in)
 

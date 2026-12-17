@@ -122,6 +122,13 @@ export const ENGLISH_GAMES = [
     icon: '🔡',
   },
   {
+    id: 'column-match',
+    title: 'Match the Columns',
+    description: 'Join the sentence parts in Column I to those in Column II and pick the best combination. The solution gives each full sentence and the grammar that joins it.',
+    to: '/english/column-match',
+    icon: '🔗',
+  },
+  {
     id: 'para-jumble',
     title: 'Para Jumbles',
     description: 'Put 5-6 shuffled sentences back into a coherent paragraph, against the clock — with the clues explained afterward.',

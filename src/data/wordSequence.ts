@@ -3,12 +3,15 @@
 // words different parts of speech (or otherwise impossible to interchange), and never bracket the first word.
 // All sentences are original. Run `npm run verify:sequence` after editing.
 
+export type SequenceLevel = 'easy' | 'medium' | 'hard'
+
 export interface SequenceSentence {
   /** Results are filed under this number: add new sentences at the end and do not renumber. */
   id: string
   text: string
   /** Why each word belongs in its place, in the order of the brackets. */
   why: [string, string, string, string]
+  level: SequenceLevel
 }
 
 const DATA: [string, string, string, string, string][] = [
@@ -132,6 +135,95 @@ const DATA: [string, string, string, string, string][] = [
     'singular verb; "listen" is followed by "to".', 'adjective after "a" that describes "decision".', 'noun; "take a decision" is the right pair.', 'uncountable noun; "in anger" is a set phrase.'],
   ['Rising [temperatures] are melting the glaciers [faster] than anyone [expected], and [coastal] cities are at risk.',
     'plural noun after "rising"; it agrees with "are melting".', 'comparative adverb; it is followed by "than".', 'past tense verb; its subject is "anyone".', 'adjective that describes "cities".'],
+  // ---- long sentences (Hard) ----
+  ['The airline has issued [guidelines] for cabin crew on how to calm [nervous] passengers during a storm, including speaking in a low voice, [switching] on the lights and explaining that sudden shaking is rarely [dangerous].',
+    'plural noun; the object of "has issued".', 'adjective that describes "passengers".', '-ing form, parallel with "speaking" and "explaining".', 'adjective after "is"; it describes "shaking".'],
+  ['Although the city has spent millions on new flyovers, traffic still moves [slowly] during the morning rush because the number of private cars has [doubled] in a decade while the number of buses, which could carry far more [commuters], has remained almost [constant].',
+    'adverb that tells how the traffic "moves".', 'past participle after "has"; it needs no object here.', 'plural noun after "far more"; the object of "carry".', 'adjective after "remained"; it contrasts with "doubled".'],
+  ['Archaeologists working near the river have [unearthed] a row of clay ovens that appear to be four thousand years old, a [discovery] which suggests that the people who lived there were [skilled] bakers long before wheat was [widely] grown in the region.',
+    'past participle after "have", with the object "a row of clay ovens".', 'singular noun after "a"; it renames the whole idea before the comma.', 'adjective that describes "bakers".', 'adverb that modifies "grown".'],
+  ['The central bank left interest rates [unchanged] for the third time this year, arguing that although food prices had risen [briefly] after the floods, there was little [evidence] that households were being forced to [borrow] more than they could repay.',
+    'adjective in the pattern "leave something + adjective".', 'adverb that tells how long prices "had risen".', 'uncountable noun after "little"; it is followed by a that-clause.', 'base verb after "forced to".'],
+  ['Parents often complain that their children spend too much time on phones, but a recent survey of two thousand families found that adults were just as [addicted], and that most of them [checked] their messages even while having [dinner] or [putting] a baby to sleep.',
+    'adjective after "were just as".', 'past tense verb, with the object "their messages".', 'noun; the object of "having".', '-ing form, parallel with "having".'],
+  ['The company, which began in a rented garage with only three [employees], now runs factories in eleven countries and has become so [profitable] that rivals who once refused to take it [seriously] are trying to [copy] its methods.',
+    'plural noun after "three".', 'adjective in the pattern "so + adjective + that".', 'adverb; "take something seriously" is a fixed phrase.', 'base verb after "trying to", with the object "its methods".'],
+  ['When the volcano began to [rumble] last week, officials moved nearly nine thousand villagers to a safer town, where schools have been turned into temporary [shelters] and volunteers are [cooking] meals for families who left home with almost [nothing].',
+    'base verb after "began to"; it needs no object.', 'plural noun described by "temporary".', '-ing form after "are", with the object "meals".', 'pronoun after "almost".'],
+  ['The report warns that unless the state [trains] more nurses and builds hospitals outside the big cities, millions of [rural] patients will continue to travel long distances for treatment that ought to be [available] within an hour of their [homes].',
+    'singular verb, parallel with "builds".', 'adjective that describes "patients".', 'adjective after "be"; it describes "treatment".', 'plural noun after "their".'],
+  ['Critics of the new highway argue that it will cut the forest into two [separate] halves, making it harder for elephants to [migrate], while supporters insist that underpasses and [fences] can be built to stop animals and vehicles from [colliding].',
+    'adjective that describes "halves".', 'base verb after "for elephants to".', 'plural noun, joined to "underpasses" by "and".', '-ing form after "from".'],
+  ['The novelist, who had not [published] anything for twelve years, surprised her readers by releasing two books on the same day, one of them a [lengthy] study of grief and the other a collection of stories that she had [secretly] written for her [grandchildren].',
+    'past participle after "had not", with the object "anything".', 'adjective after "a" that describes "study".', 'adverb that modifies "written".', 'plural noun after "her"; the stories were for them.'],
+  ['If you are offered a loan over the phone by someone who [refuses] to give an office address, you should end the call [immediately], report the number to the police and never [share] the code that your bank has sent you, however [convincing] the caller may sound.',
+    'singular verb that agrees with "someone"; it is followed by "to give".', 'adverb that tells when to "end the call".', 'base verb after "should ... never", with the object "the code".', 'adjective in the pattern "however + adjective".'],
+  ['Economists who had [predicted] a sharp fall in exports were proved wrong last month, when strong [demand] from Europe and a [weaker] currency helped factories to sell more goods [abroad] than at any time since the crisis.',
+    'past participle after "had", with the object "a sharp fall".', 'noun described by "strong"; it is followed by "from Europe".', 'comparative adjective that describes "currency".', 'adverb that tells where the goods were sold.'],
+  ['The coach, whose methods were once [mocked] as old-fashioned, believes that young players need [patience] rather than praise, and that a team which trains [quietly] for months will usually [defeat] one that depends on a single star.',
+    'past participle after "were"; it is followed by "as".', 'uncountable noun, parallel with "praise".', 'adverb that tells how the team "trains".', 'base verb after "will", with the object "one".'],
+  ['Because the old [pipes] beneath the city leak almost a third of the water that passes through them, engineers have proposed a [costly] plan to replace the whole network, which the council is [reluctant] to approve before the election but cannot [postpone] for ever.',
+    'plural noun; the subject of "leak".', 'adjective after "a" that describes "plan".', 'adjective; "reluctant to do something" means unwilling.', 'base verb after "cannot".'],
+  ['Scientists studying the birds were [puzzled] to find that the males sing far more [loudly] in cities than in villages, until they realised that the [constant] noise of traffic forces them to raise their voices in order to [attract] a mate.',
+    'adjective for a feeling, followed by "to find".', 'adverb that tells how the males "sing".', 'adjective that describes "noise".', 'base verb after "in order to", with the object "a mate".'],
+  ['The tribunal has ordered the airline to [compensate] every passenger who was stranded for more than six hours, rejecting its [claim] that [dense] fog had caused the delay and noting that other carriers had operated [normally] on the same day.',
+    'base verb after "ordered the airline to".', 'noun after "its"; it is followed by a that-clause.', 'adjective that describes "fog".', 'adverb that tells how the carriers "had operated".'],
+  ['Many people assume that deserts are [lifeless], yet after a single night of rain the sand can be covered with flowers whose seeds have [survived] underground for years, waiting [patiently] for enough water to [bloom].',
+    'adjective after "are"; "yet" then contradicts it.', 'past participle after "have".', 'adverb that modifies "waiting".', 'base verb in the pattern "enough ... to + verb".'],
+  ['The festival, which used to attract a few hundred pilgrims, has grown so [rapidly] that the temple trust must now hire guards, build extra [toilets] and ask visitors to book a place [online] before they [arrive] at the gates.',
+    'adverb in the pattern "so + adverb + that"; it tells how it "has grown".', 'plural noun; the object of "build".', 'adverb that tells how visitors should "book".', 'verb with the subject "they"; it is followed by "at".'],
+  ['While it is true that machines can now [translate] a page in seconds, they still [struggle] with jokes, proverbs and poetry, which is why publishers continue to pay [human] experts who understand the [culture] behind the words.',
+    'base verb after "can", with the object "a page".', 'plural verb with the subject "they"; it is followed by "with".', 'adjective that describes "experts", in contrast to machines.', 'noun after "the"; the object of "understand".'],
+  ['The farmer, who had lost two harvests in a row to [drought], decided to plant millet instead of rice, since it needs far less water, fetches a [reasonable] price and can be [stored] for years without [attracting] insects.',
+    'noun; it is what the harvests were lost to.', 'adjective after "a" that describes "price".', 'past participle after "can be".', '-ing form after "without", with the object "insects".'],
+  ['Investigators believe that the fire started when a worker [carelessly] threw a burning match near some [empty] drums, and they have asked the owner to [explain] why the exits were locked and why no [alarm] was heard.',
+    'adverb that tells how the worker "threw" the match.', 'adjective that describes "drums".', 'base verb after "asked the owner to".', 'singular noun after "no"; the subject of "was heard".'],
+  ['The university has decided to [scrap] its written entrance test from next year, having found that it [favoured] students who could afford private coaching and revealed very [little] about whether an applicant was truly [curious].',
+    'base verb after "decided to", with the object "test".', 'past tense verb, parallel with "revealed".', 'pronoun after "very"; "reveal little about" is the pattern.', 'adjective after "was truly".'],
+  ['Unlike her predecessor, who rarely left the head office, the new chairperson spends two days a week [visiting] branches in small towns, where she listens to [complaints], answers questions [frankly] and makes a note of every [promise] that she gives.',
+    '-ing form in the pattern "spend time + -ing".', 'plural noun after "listens to".', 'adverb that tells how she "answers".', 'singular noun after "every".'],
+  ['Even though the vaccine is free and its side effects are [mild], health workers in the hills say that they must first win the [trust] of village elders, because a single false [rumour] can [persuade] hundreds of families to stay away.',
+    'adjective after "are"; it describes the side effects.', 'noun; "win the trust of" is the right pair.', 'singular noun after "a single false".', 'base verb after "can"; the pattern is "persuade somebody to".'],
+  ['The treaty obliges both countries to [share] data about the river every month, so that towns downstream can be warned [early] of a flood and farmers can decide when it is [safe] to [sow] their seeds.',
+    'base verb after "obliges both countries to", with the object "data".', 'adverb that tells when the towns can "be warned".', 'adjective in the pattern "it is + adjective + to".', 'base verb after "to", with the object "seeds".'],
+  ['Having worked as a [nurse] for thirty years, she knew that patients who are told the truth [gently] recover their courage sooner than those who are left to [guess], and she taught every young doctor in her ward to be [honest].',
+    'singular noun after "as a"; it names the job.', 'adverb that tells how they "are told".', 'base verb after "left to"; it needs no object.', 'adjective after "to be".'],
+  ['The survey of coastal villages shows that fishing families are [abandoning] their trade not because the sea has become more [dangerous] but because fuel is so expensive that the whole night\'s [catch] barely [covers] the cost of a trip.',
+    '-ing form after "are", with the object "their trade".', 'adjective after "become more".', 'singular noun; it means the fish caught that night.', 'singular verb that agrees with "catch".'],
+  ['Supporters of the four-day week point out that tired workers make [costly] mistakes, and that in the firms which tried the [scheme], output did not [fall] at all, even though staff went home every Thursday evening feeling [cheerful].',
+    'adjective that describes "mistakes".', 'noun after "the"; it refers to the four-day week.', 'base verb after "did not".', 'adjective after "feeling"; it describes the staff.'],
+  ['The judge reminded the jury that they were not being asked whether they [liked] the accused, whose behaviour had been rude and [selfish], but whether the police had produced enough [proof] to [convict] him of theft.',
+    'past tense verb, with the object "the accused".', 'adjective, joined to "rude" by "and".', 'uncountable noun after "enough".', 'base verb; the pattern is "convict somebody of".'],
+  ['Since the lake was declared a [sanctuary], the number of migrating birds has risen every winter, and boatmen who once earned a living by [hunting] them now make twice as much by taking tourists to [photograph] them from a [respectful] distance.',
+    'singular noun after "declared a".', '-ing form after "by", with the object "them".', 'base verb that shows purpose, with the object "them".', 'adjective after "a" that describes "distance".'],
+  ['The engineer warned that the dam, although it looked [solid] from the road, had [developed] fine cracks near its base, and that a sudden rise in the water level might [widen] them faster than anybody could carry out [repairs].',
+    'adjective after "looked".', 'past participle after "had", with the object "cracks".', 'base verb after "might", with the object "them".', 'plural noun; the object of "carry out".'],
+  ['What makes the painting so [valuable] is not the skill of the artist, who [died] poor and forgotten, but the fact that it is the only [surviving] picture of a palace that an earthquake [destroyed] three centuries ago.',
+    'adjective in the pattern "make something so + adjective".', 'past tense verb with the subject "who"; "poor" describes how the artist was then.', 'adjective after "the only" that describes "picture".', 'past tense verb with the subject "an earthquake".'],
+  ['Many small shops survived the lockdown only because their owners [quickly] learned to take orders by phone, offered credit to [regular] customers and [delivered] groceries themselves, often [working] until midnight without any extra help.',
+    'adverb that tells how the owners "learned".', 'adjective that describes "customers".', 'past tense verb, parallel with "learned" and "offered".', '-ing form that shows what they did at the same time.'],
+  ['The minister admitted that the new tax form was so [confusing] that even accountants had filled it in [wrongly], and promised that a [simpler] version, tested by ordinary citizens, would be ready before the [deadline] in July.',
+    'adjective in the pattern "so + adjective + that".', 'adverb that tells how they "had filled it in".', 'comparative adjective that describes "version".', 'singular noun after "before the".'],
+  ['Anyone who has tried to [memorise] a long list of dates the night before an exam knows how quickly they [vanish], whereas facts that are learned in small amounts and [revised] every few days tend to remain [firmly] in the mind.',
+    'base verb after "tried to", with the object "a long list".', 'plural verb with the subject "they"; it needs no object.', 'past participle, parallel with "learned".', 'adverb that tells how the facts "remain in the mind".'],
+  ['The orchestra, made up [entirely] of retired railway workers, had never performed [outside] its own town until a short video of one rehearsal became [popular] online and brought an [invitation] to play at a music festival in Vienna.',
+    'adverb that modifies "made up".', 'preposition before "its own town".', 'adjective after "became".', 'singular noun after "an"; it is followed by "to play".'],
+  ['Residents who had complained for years about the [smell] from the canal were [astonished] when a group of schoolchildren cleaned a long stretch of it in one weekend, using only rakes and [borrowed] boats, and then [proudly] invited the mayor to see the result.',
+    'noun after "about the".', 'adjective for a feeling, after "were".', 'adjective that describes "boats"; they belonged to others.', 'adverb that tells how the children "invited" the mayor.'],
+  ['Although the two leaders shook hands and smiled for the cameras, officials who were [present] at the talks said that neither side was willing to [withdraw] its troops, and that the meeting, far from ending the [quarrel], had made it more [bitter].',
+    'adjective; "be present at" is the pattern.', 'base verb after "willing to", with the object "its troops".', 'noun after "the"; the object of "ending".', 'adjective in the pattern "make something more + adjective".'],
+  ['The hospital now sends patients a message the day before every appointment, a [simple] step that has [halved] the number of people who fail to [attend] and allowed doctors to see those on the waiting list much [sooner].',
+    'adjective after "a" that describes "step".', 'past participle after "has", parallel with "allowed".', 'base verb after "fail to".', 'comparative adverb after "much".'],
+  ['Before you [blame] the weather for a poor harvest, the old gardener used to say, look at the [soil], because a plant that is fed [properly] will forgive a week without rain, but one that has been [neglected] will not.',
+    'verb with the subject "you"; the pattern is "blame something for".', 'noun after "look at the".', 'adverb that tells how the plant "is fed".', 'past participle after "has been"; it contrasts with "fed properly".'],
 ]
 
-export const SEQUENCE_SENTENCES: SequenceSentence[] = DATA.map(([text, ...why], i) => ({ id: String(i + 1), text, why }))
+/** The level follows from the length, so a new sentence needs no label. */
+export const levelFor = (words: number): SequenceLevel => (words <= 15 ? 'easy' : words <= 27 ? 'medium' : 'hard')
+
+export const SEQUENCE_SENTENCES: SequenceSentence[] = DATA.map(([text, ...why], i) => ({
+  id: String(i + 1),
+  text,
+  why,
+  level: levelFor(text.split(' ').length),
+}))
