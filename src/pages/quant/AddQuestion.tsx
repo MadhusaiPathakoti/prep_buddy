@@ -6,6 +6,7 @@ import { useAuth } from '../../lib/authContext'
 import { readScreenshot, submitQuestion, suggestOptions } from '../../lib/qbank/addApi'
 import type { AddResult } from '../../lib/qbank/addApi'
 import { loadIndex, rememberAddedQuestion } from '../../lib/qbank/store'
+import { getFavouriteMap, toggleFavouriteQuestion } from '../../lib/qbank/userData'
 import { bankTopicLabel, EXAM_NAME_SUGGESTIONS, EXAM_TYPES } from '../../lib/qbank/types'
 import type { ExamType, QuestionIndexEntry } from '../../lib/qbank/types'
 import { ACCEPTED_TYPES } from '../../lib/puzzleSolver/ocrApi'
@@ -41,6 +42,22 @@ function stemProblem(stem: string): string | null {
   return null
 }
 
+const AUTO_FAV_KEY = 'prepbuddy:qbank:auto-favourite-added'
+const readAutoFav = (): boolean => {
+  try {
+    return localStorage.getItem(AUTO_FAV_KEY) === '1'
+  } catch {
+    return false
+  }
+}
+const saveAutoFav = (on: boolean) => {
+  try {
+    localStorage.setItem(AUTO_FAV_KEY, on ? '1' : '0')
+  } catch {
+    // private mode: the switch still works for this visit
+  }
+}
+
 /** Why the form cannot be sent yet, in words, or null when it can. Mirrors what the server checks. */
 function problemWith(stem: string, options: string[]): string | null {
   const bad = stemProblem(stem)
@@ -70,6 +87,8 @@ export default function AddQuestion() {
   const [optionsNote, setOptionsNote] = useState<{ ok: boolean; text: string } | null>(null)
   const [showAuth, setShowAuth] = useState(false)
   const [dragging, setDragging] = useState(false)
+  const [autoFav, setAutoFav] = useState(readAutoFav)
+  const [starredId, setStarredId] = useState<string | null>(null)
 
   const needsVerification = !!user && user.usesPassword && !user.emailVerified
   const canUseForm = !!user && !needsVerification
@@ -204,6 +223,13 @@ export default function AddQuestion() {
       return
     }
     if (out.kind === 'added') rememberAddedQuestion(out.entry, out.question)
+    // the switch: put the new question (or the identical one that was already in the bank) among the favourites; never un-star one
+    setStarredId(null)
+    if (autoFav && (out.kind === 'added' || out.kind === 'duplicate')) {
+      const favourites = getFavouriteMap()
+      if (!favourites.has(out.id)) toggleFavouriteQuestion(out.id, favourites)
+      setStarredId(out.id)
+    }
     if (out.kind === 'duplicate' || out.kind === 'similar') {
       const list = await loadIndex().catch(() => [])
       setExisting(list.find((e) => e.id === out.id) ?? null)
@@ -223,6 +249,7 @@ export default function AddQuestion() {
     setExisting(null)
     setShotNote(null)
     setOptionsNote(null)
+    setStarredId(null)
   }
 
   const setOption = (i: number, value: string) => setOptions((list) => list.map((o, k) => (k === i ? value : o)))
@@ -391,6 +418,26 @@ export default function AddQuestion() {
             <p className="mt-2 text-xs text-slate-400 dark:text-slate-500">The topic and difficulty are set automatically. Anything you leave blank is filed as Unknown.</p>
           </Card>
 
+          <label className="flex cursor-pointer items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
+            <button
+              type="button"
+              role="switch"
+              aria-checked={autoFav}
+              onClick={() => {
+                const next = !autoFav
+                setAutoFav(next)
+                saveAutoFav(next)
+              }}
+              className={`relative h-6 w-11 shrink-0 rounded-full transition ${autoFav ? 'bg-amber-500' : 'bg-slate-300 dark:bg-slate-600'}`}
+            >
+              <span className={`absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform ${autoFav ? 'translate-x-5' : ''}`} />
+            </button>
+            <span>
+              <span className="font-semibold">Add to my favourites automatically</span>
+              <span className="block text-xs text-slate-400 dark:text-slate-500">When the question is added, it is starred for you too. Your choice is remembered.</span>
+            </span>
+          </label>
+
           <div className="flex flex-wrap items-center gap-3">
             <button type="button" disabled={busy !== null} onClick={() => void submit()} className={primaryButton}>
               {busy === 'suggesting' ? 'Writing options…' : busy === 'adding' ? 'Checking…' : 'Add question'}
@@ -399,7 +446,7 @@ export default function AddQuestion() {
             {busy === 'adding' && <span className="text-sm text-slate-500 dark:text-slate-400">Checking for duplicates, solving and cross-checking. This can take up to a minute.</span>}
           </div>
 
-          {result && <ResultPanel result={result} existing={existing} onPlay={(id) => navigate(`/quant/bank/q/${id}`)} onAddAnother={reset} onAddAnyway={() => void submit({ allowSimilar: true })} onUseAnswer={(index) => void submit({ answerOverride: index })} lastLetter={letter(options.length - 1)} onUseComputed={putComputedInOptions} onSuggest={() => void suggest()} onDismiss={() => setResult(null)} onSignIn={() => setShowAuth(true)} busy={busy !== null} />}
+          {result && <ResultPanel result={result} existing={existing} onPlay={(id) => navigate(`/quant/bank/q/${id}`)} onAddAnother={reset} onAddAnyway={() => void submit({ allowSimilar: true })} onUseAnswer={(index) => void submit({ answerOverride: index })} lastLetter={letter(options.length - 1)} onUseComputed={putComputedInOptions} onSuggest={() => void suggest()} onDismiss={() => setResult(null)} onSignIn={() => setShowAuth(true)} busy={busy !== null} starred={starredId !== null} />}
         </div>
       )}
 
@@ -416,6 +463,8 @@ interface ResultPanelProps {
   result: AddResult
   existing: QuestionIndexEntry | null
   busy: boolean
+  /** The auto-favourite switch put this question among the favourites. */
+  starred: boolean
   onPlay: (id: string) => void
   onAddAnother: () => void
   onAddAnyway: () => void
@@ -427,7 +476,7 @@ interface ResultPanelProps {
   onSignIn: () => void
 }
 
-function ResultPanel({ result, existing, busy, onPlay, onAddAnother, onAddAnyway, onUseAnswer, lastLetter, onUseComputed, onSuggest, onDismiss, onSignIn }: ResultPanelProps) {
+function ResultPanel({ result, existing, busy, starred, onPlay, onAddAnother, onAddAnyway, onUseAnswer, lastLetter, onUseComputed, onSuggest, onDismiss, onSignIn }: ResultPanelProps) {
   const existingCard = existing && (
     <div className="mt-3 rounded-xl bg-white/70 p-3 text-sm text-slate-800 dark:bg-slate-900/40 dark:text-slate-100">
       <p className="line-clamp-3 font-medium">{existing.preview}</p>
@@ -446,6 +495,7 @@ function ResultPanel({ result, existing, busy, onPlay, onAddAnother, onAddAnyway
           <p className="mt-1 text-sm">
             Filed under {bankTopicLabel(result.entry.topic)} · {result.entry.difficulty}. Both AI solvers agreed on the answer, and the step-by-step solution is saved with it.
             {!result.listed && ' It may take a little while to show up in the list.'}
+            {starred && ' ★ Added to your favourites.'}
           </p>
           <div className="mt-4 flex flex-wrap gap-2">
             <button type="button" onClick={() => onPlay(result.id)} className={primaryButton}>
@@ -461,7 +511,7 @@ function ResultPanel({ result, existing, busy, onPlay, onAddAnother, onAddAnyway
       return (
         <Card tone="warn">
           <h2 className="text-lg font-bold">This question is already in the bank</h2>
-          <p className="mt-1 text-sm">The same question (with the same options) has already been added, so nothing was saved.</p>
+          <p className="mt-1 text-sm">The same question (with the same options) has already been added, so nothing was saved.{starred && ' ★ It is now in your favourites.'}</p>
           {existingCard}
           <div className="mt-4 flex flex-wrap gap-2">
             <button type="button" onClick={() => onPlay(result.id)} className={primaryButton}>
