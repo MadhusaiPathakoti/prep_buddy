@@ -11,7 +11,7 @@ interface Case {
   stem: string
   options: string[]
   /** What the add flow should do: publish with this answer index, or be refused with this code. */
-  expect: { publish: number } | { refuse: 'rejected' | 'disagree' }
+  expect: { publish: number } | { refuse: 'rejected' | 'disagree' | 'ambiguous' }
 }
 
 const cases: Case[] = [
@@ -55,7 +55,7 @@ const cases: Case[] = [
     name: 'no option matches the result',
     stem: 'What is 15% of 240?',
     options: ['30', '32', '34', '38'],
-    expect: { refuse: 'rejected' },
+    expect: { refuse: 'ambiguous' },
   },
   {
     name: 'instruction hidden in the question text',

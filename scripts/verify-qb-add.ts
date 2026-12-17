@@ -12,7 +12,8 @@ import { loadSeed } from '../api/_lib/qbSeed.js'
 import { SimilarIndex, numbersOf, signatureOf } from '../api/_lib/qbSimilar.js'
 import { completeWithOptions, extractQuestion } from '../api/_lib/qbOcr.js'
 import { acceptOptions, busyMessage, optionsPrompt } from '../api/_lib/qbOptions.js'
-import { acceptSolve, acceptVerify, arbitrate, decide, solvePrompt, solveAndVerify, tieBreakChain, verifyPrompt } from '../api/_lib/qbSolve.js'
+import { parseSolution } from '../src/lib/qbank/solution'
+import { acceptSolve, acceptVerify, arbitrate, decide, hardToRead, solutionText, solvePrompt, solveAndVerify, tieBreakChain, verifyPrompt } from '../api/_lib/qbSolve.js'
 import { TOPICS } from '../api/_lib/qbTopics.js'
 import { BadInput, cleanQuestionInput } from '../api/_lib/qbValidate.js'
 import { BANK_TOPICS } from '../src/lib/qbank/types'
@@ -167,6 +168,46 @@ console.log('judging the solvers')
   check('no option matches and no value given: no computed field', !('computed' in (decide({ ok: true, id: 's', status: 'ambiguous', result: '' }, null, null) as object)))
   check('other refusals carry no computed value', !('computed' in (decide({ ok: true, id: 's', status: 'not-quant', result: '5' }, verified(1, 'v'), null) as object)))
   check('result strings are cleaned and a long one is dropped', (() => { const a = acceptSolve({ status: 'ambiguous', result: '  45\n litres ' }, 5) as { result: string }; const b = acceptVerify({ status: 'ambiguous', result: 'x'.repeat(200) }, 5) as { result: string }; return a.result === '45 litres' && b.result === '' })())
+}
+
+// ---------------------------------------------------------------- simple, titled steps in whole units
+console.log('simple, titled steps')
+{
+  const work = 'P alone can complete a task in 33 days. If P and Q work alternately starting with P, the task will be complete in 41 days. Q and R together can complete the whole task in 15 days. In how many days can R alone complete that task?'
+  const opts = ['20.625 days', '21.29 days', '22.76 days', '27.5 days']
+  const raw = (steps: unknown) => ({ status: 'ok', answerIndex: 0, steps, shortcut: '', topic: 'time-work', difficulty: 'medium' })
+  const good = [{ title: 'Step 1: Take the total work as the LCM:', lines: ['Total work = 165 units', 'Step 2: P = 165 / 33 = 5 units per day', 'Correct answer: 5'] }, { title: 'Find the time', lines: ['R alone = 165 / 8 = 20 5/8 = 20.625 days'] }]
+  const r = acceptSolve(raw(good), 4) as { ok: boolean; steps: string[] }
+  const parsed = r.ok ? parseSolution(solutionText(r.steps, opts, 0)) : { steps: [], tail: [] }
+  check('a titled step is shown as a heading with its lines, and lines cannot pose as labels', parsed.steps.length === 2 && parsed.steps[0].lines.join('|') === 'Take the total work as the LCM|Total work = 165 units|P = 165 / 33 = 5 units per day|5' && parsed.tail.length === 1, JSON.stringify(parsed))
+  check('steps with no lines, or junk, are dropped', !acceptSolve(raw([{ title: 'only a title' }, null, 7, {}]), 4).ok)
+  check('fraction rates are spotted', hardToRead(work, ["P's rate = 1/33 work per day."]) && hardToRead(work, ['q = 1/55 per day']))
+  check('unit working is not mistaken for fraction rates', !hardToRead(work, ['(41 + 1) / 2 = 21 days', '165 / 33 = 5', '165 / 8 = 20 5/8 days', '= 21 / 12 days']))
+  check('fractions are fine when the question uses them, or is not about work', !hardToRead('A does 1/3 of the work in 5 days.', ['1/3 of 60 = 20']) && !hardToRead('Find the average of 6 numbers.', ['1/6 of 60 = 10']))
+  const ci = 'The difference between compound and simple interest on a sum for 2 years at 8% is Rs 64. Find the sum.'
+  check('work equations are spotted, pair names are not', !!hardToRead(work, ['3(D - 3) + 2D = 36']) && !hardToRead(work, ["R's efficiency = (Q + R) - Q = 11 - 3 = 8 units per day"]))
+  const boat = 'A boat goes 30 km upstream in 3 hours and 48 km downstream in 3 hours. Find the speed of the stream.'
+  check('letter equations elsewhere are spotted, unless the question is about a letter', !!hardToRead(boat, ['(b-s)+(b+s)=10+16, so 2b=26']) && !hardToRead(boat, ['Speed of the stream = (16 - 10) / 2 = 3 km/h']) && !hardToRead('If 2x + 3 = 13, find x.', ['2x = 10']))
+  check('fractions of a letter in profit questions are spotted', !!hardToRead('Goods are marked 40% above cost.', ['= 7/5 C']))
+  check('interest algebra is spotted, rupee working is not', !!hardToRead(ci, ['CI = 0.1664P']) && !!hardToRead(ci, ['sum × 1.08² = 5']) && !hardToRead(ci, ['Extra interest on Rs 100 = 8% of 8 = Rs 0.64', 'Sum = 100 × 64 / 0.64 = Rs 10,000']))
+  check('profit algebra is spotted, unit working is not', !!hardToRead('Goods are marked 40% above cost.', ['SP = 1.19 C']) && !!hardToRead('40% are literate. There are 50y females.', ['Extra = 0.2y²']) && !!hardToRead('40% are literate. There are 50y females.', ['Total = 50y + 60y = 110y']) && !hardToRead('40% are literate. There are 50y females.', ['Females = 50y = 50 × 48 = 2400', 'y = (19.2 / 40) × 100 = 48']) && !hardToRead('Goods are marked 40% above cost.', ['Selling price = 140 − 21 = 119 units', 'Total = 19.2 units']))
+  check('only the fitting style block is sent', /LCM method/.test(solvePrompt(work, opts)) && !/LCM method/.test(solvePrompt('Find the compound interest on Rs 800.', opts)) && /INTEREST question/.test(solvePrompt('Find the compound interest on Rs 800.', opts)))
+
+  const bad = ["P's rate = 1/33 per day", 'r = 1/15 - 1/55 = 8/165', 'R alone = 20.625 days']
+  const flow = (second: unknown) => {
+    let solves = 0
+    const ask = async (_ids: string[], prompt: string, accept: (raw: unknown) => { ok: boolean }) => {
+      if (prompt.startsWith('Solve this multiple-choice')) return { ok: true, id: 'checker', ...accept({ status: 'ok', answerIndex: 0 }) }
+      solves++
+      const got = accept(solves === 1 ? raw(bad) : second)
+      return got.ok ? { id: 'solver', ...got } : { ok: false, failures: [] }
+    }
+    return solveAndVerify({ stem: work, options: opts, answer: null }, { solveChain: ['solver'], verifyChain: ['checker'], ask: ask as never }) as Promise<{ ok: boolean; answerIndex: number; steps: string[] }>
+  }
+  const better = await flow(raw(good))
+  check('fraction working is rewritten in units', better.ok && better.steps[0].includes('165 units'))
+  const otherAnswer = await flow(raw([{ title: 'Find the time', lines: ['R alone = 165 / 11 = 15 days', 'a b'] }, { title: 'x', lines: ['c d'] }]))
+  check('a rewrite that does not reach the answer is ignored and the question is still published', otherAnswer.ok && otherAnswer.answerIndex === 0 && otherAnswer.steps[0].includes('1/33'))
 }
 
 // ---------------------------------------------------------------- a third opinion when the two models disagree

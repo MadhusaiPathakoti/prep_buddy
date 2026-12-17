@@ -133,7 +133,7 @@ function QuestionCard({ question, number, isFavourite, onToggleFavourite, onAnsw
                   {step.label && <span className="mt-0.5 h-fit shrink-0 rounded-md bg-indigo-50 px-2 py-0.5 text-xs font-bold text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300">{step.label}</span>}
                   <div className="min-w-0 flex-1 space-y-1 text-sm text-slate-800 dark:text-slate-200 sm:text-base">
                     {step.lines.map((line, j) => (
-                      <p key={j} className="whitespace-pre-wrap">
+                      <p key={j} className={`whitespace-pre-wrap ${j === 0 && step.lines.length > 1 ? 'font-semibold' : ''}`}>
                         {line}
                       </p>
                     ))}

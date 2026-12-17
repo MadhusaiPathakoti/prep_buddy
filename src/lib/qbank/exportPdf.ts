@@ -165,8 +165,10 @@ export function buildFavouritesPdf({ questions, filters, date }: FavouritesPdfIn
     // The working ends with its own "Correct answer" line, which the heading above already says.
     const solution = parseSolution(q.solution)
     for (const step of solution.steps) {
-      const text = step.lines.join(' ')
-      para(step.label ? `${step.label}: ${text}` : text, 9, 'normal', SLATE, OPTION_INDENT, 0.7)
+      // a step of several lines is a heading with its calculations below it
+      const [first = '', ...rest] = step.lines
+      para(step.label ? `${step.label}: ${first}` : first, 9, rest.length > 0 ? 'bold' : 'normal', SLATE, OPTION_INDENT, 0.7)
+      for (const line of rest) para(line, 9, 'normal', SLATE, OPTION_INDENT + 4, 0.5)
     }
     for (const tip of shortcutsFor(q)) para(`Shortcut: ${tip}`, 8.5, 'italic', AMBER, OPTION_INDENT, 0.5)
     if (q.trust === 'unverified') para('Note: this answer key could not be independently confirmed.', 8, 'italic', MUTED, OPTION_INDENT, 0.5)
