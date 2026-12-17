@@ -1,7 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { addSession } from '../lib/storage'
 import { formatTime } from '../lib/format'
-import { localBlankContext, tokenizePassage, type ClozeQuestion } from '../lib/clozeTest'
+import { blankLetter, localBlankContext, tokenizePassage, type ClozeQuestion } from '../lib/clozeTest'
+import { ROMAN } from '../lib/clozeStatement'
+import type { ClozeStatementBlank } from '../data/clozeStatements'
+import ClozeStatementExplanation from './ClozeStatementExplanation'
 import Stat from './Stat'
 
 interface ClozeResult {
@@ -11,6 +14,7 @@ interface ClozeResult {
   options: string[]
   correctIndex: number
   explanation: string
+  statement?: ClozeStatementBlank
   selectedIndex: number | null
   correct: boolean
   timedOut: boolean
@@ -38,6 +42,9 @@ export default function ClozeTestRunner({ questions, onExit, onRestart }: ClozeT
 
   const lockedRef = useRef(false)
   const savedRef = useRef(false)
+  // Statement questions wait on the solution after each answer; that reading time is kept out of the session time.
+  const readingMsRef = useRef(0)
+  const readingSinceRef = useRef<number | null>(null)
 
   const total = questions.length
   const current = questions[index]
@@ -45,7 +52,9 @@ export default function ClozeTestRunner({ questions, onExit, onRestart }: ClozeT
 
   useEffect(() => {
     if (finished) return
-    const id = setInterval(() => setElapsedMs(Date.now() - startTime), 250)
+    const id = setInterval(() => {
+      if (readingSinceRef.current === null) setElapsedMs(Date.now() - startTime - readingMsRef.current)
+    }, 250)
     return () => clearInterval(id)
   }, [finished, startTime])
 
@@ -109,6 +118,7 @@ export default function ClozeTestRunner({ questions, onExit, onRestart }: ClozeT
         options: currentBlank.options,
         correctIndex: currentBlank.correctIndex,
         explanation: currentBlank.explanation,
+        statement: currentBlank.statement,
         selectedIndex: optionIndex,
         correct,
         timedOut,
@@ -116,16 +126,23 @@ export default function ClozeTestRunner({ questions, onExit, onRestart }: ClozeT
       },
     ])
 
-    setTimeout(
-      () => {
-        if (index + 1 >= total) {
-          setFinished(true)
-        } else {
-          setIndex((i) => i + 1)
-        }
-      },
-      timedOut ? 1100 : 700,
-    )
+    if (currentBlank.statement) {
+      readingSinceRef.current = Date.now()
+      return
+    }
+    setTimeout(advance, timedOut ? 1100 : 700)
+  }
+
+  function advance() {
+    if (readingSinceRef.current !== null) {
+      readingMsRef.current += Date.now() - readingSinceRef.current
+      readingSinceRef.current = null
+    }
+    if (index + 1 >= total) {
+      setFinished(true)
+    } else {
+      setIndex((i) => i + 1)
+    }
   }
 
   if (finished) {
@@ -176,7 +193,13 @@ export default function ClozeTestRunner({ questions, onExit, onRestart }: ClozeT
                       Correct answer: <span className="font-semibold text-emerald-600 dark:text-emerald-400">{r.options[r.correctIndex]}</span> · Your answer:{' '}
                       {r.selectedIndex === null ? 'No answer — time ran out' : r.options[r.selectedIndex]}
                     </p>
-                    <p className="mt-2 rounded-lg bg-indigo-50 dark:bg-indigo-500/10 px-3 py-2 text-xs leading-relaxed text-indigo-800 dark:text-indigo-200">{r.explanation}</p>
+                    {r.statement ? (
+                      <div className="mt-2">
+                        <ClozeStatementExplanation blank={r.statement} answerLetter={OPTION_LABELS[r.correctIndex]} answerText={r.options[r.correctIndex]} />
+                      </div>
+                    ) : (
+                      <p className="mt-2 rounded-lg bg-indigo-50 dark:bg-indigo-500/10 px-3 py-2 text-xs leading-relaxed text-indigo-800 dark:text-indigo-200">{r.explanation}</p>
+                    )}
                   </div>
                 ))}
               </div>
@@ -255,9 +278,25 @@ export default function ClozeTestRunner({ questions, onExit, onRestart }: ClozeT
             )
           })}
         </p>
-        <p className="mt-3 text-xs text-slate-400 dark:text-slate-500">
-          Which of the following fits blank <span className="font-semibold text-indigo-500">({current.activeBlankIndex + 1})</span>?
-        </p>
+        {currentBlank.statement ? (
+          <div className="mt-5 text-sm text-slate-700 dark:text-slate-300">
+            <p>
+              Which of the following appropriately fits in{' '}
+              <span className="font-semibold text-indigo-600 dark:text-indigo-400">blank ({blankLetter(current.activeBlankIndex)})</span>?
+            </p>
+            <ul className="mt-2 space-y-1 font-medium">
+              {currentBlank.statement.words.map((w, i) => (
+                <li key={w.text}>
+                  {ROMAN[i]}. {w.text}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : (
+          <p className="mt-3 text-xs text-slate-400 dark:text-slate-500">
+            Which of the following fits blank <span className="font-semibold text-indigo-500">({current.activeBlankIndex + 1})</span>?
+          </p>
+        )}
 
         <div className="mt-4 flex flex-col gap-2.5">
           {currentBlank.options.map((option, i) => {
@@ -283,6 +322,23 @@ export default function ClozeTestRunner({ questions, onExit, onRestart }: ClozeT
             )
           })}
         </div>
+
+        {locked && currentBlank.statement && (
+          <div className="mt-4">
+            {selected === null && <p className="mb-2 text-sm font-semibold text-amber-700 dark:text-amber-400">Time ran out on this one.</p>}
+            <ClozeStatementExplanation
+              blank={currentBlank.statement}
+              answerLetter={OPTION_LABELS[currentBlank.correctIndex]}
+              answerText={currentBlank.options[currentBlank.correctIndex]}
+            />
+            <button
+              onClick={advance}
+              className="mt-4 w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]"
+            >
+              {index + 1 >= total ? 'See results' : 'Next question'}
+            </button>
+          </div>
+        )}
       </div>
 
       <div className="mt-6 text-center">

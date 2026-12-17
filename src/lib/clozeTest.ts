@@ -36,6 +36,15 @@ export function buildClozeTestQuestions(passages: ClozeRawPassage[], timeLimitSe
   return all.slice(0, totalCount)
 }
 
+/** A, B, C ... as printed in statement-style passages. */
+export function blankLetter(index: number): string {
+  return String.fromCharCode(65 + index)
+}
+
+function maskedBlank(blank: ClozeRawBlank, index: number): string {
+  return blank.statement ? `(${blankLetter(index)})_____` : '_____'
+}
+
 /**
  * Breaks a question's passage into displayable tokens: plain text, and each blank. Only blanks
  * already passed (earlier than the active one) reveal their correct word — the active blank is
@@ -46,11 +55,11 @@ export function tokenizePassage(question: ClozeQuestion): ClozeToken[] {
   question.blanks.forEach((blank, i) => {
     if (question.textSegments[i]) tokens.push({ kind: 'text', text: question.textSegments[i] })
     if (i < question.activeBlankIndex) {
-      tokens.push({ kind: 'blank', text: blank.options[blank.correctIndex], state: 'answered' })
+      tokens.push({ kind: 'blank', text: blank.statement?.fill ?? blank.options[blank.correctIndex], state: 'answered' })
     } else if (i === question.activeBlankIndex) {
-      tokens.push({ kind: 'blank', text: '_____', state: 'active' })
+      tokens.push({ kind: 'blank', text: maskedBlank(blank, i), state: 'active' })
     } else {
-      tokens.push({ kind: 'blank', text: '_____', state: 'upcoming' })
+      tokens.push({ kind: 'blank', text: maskedBlank(blank, i), state: 'upcoming' })
     }
   })
   const last = question.textSegments[question.textSegments.length - 1]

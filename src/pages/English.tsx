@@ -103,7 +103,7 @@ export const ENGLISH_GAMES = [
   {
     id: 'cloze-test',
     title: 'Cloze Test',
-    description: 'Fill each blank in a passage with the word that keeps it coherent, against the clock — with an explanation for every blank.',
+    description: 'Fill each blank in a passage with the word that keeps it coherent, against the clock, or judge words I, II and III in the mains style, with the grammar explained for each.',
     to: '/english/cloze-test',
     icon: '📝',
   },

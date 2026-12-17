@@ -92,6 +92,10 @@ Each of these three banks (still the shared Firestore banks described above) now
 
 `npm run verify:checklist` checks the parser, the server and the games; add a folder of real checklist PDFs (`npx tsx scripts/verify-checklist.ts "<folder>"`) to check them too. If the sheet's layout ever changes, that is the place to start.
 
+### Cloze Test: "I, II, III" questions (mains style)
+
+`/english/cloze-test` has two question styles. *Pick the word* is the AI-written passage with five words per blank. *I, II, III (mains)* gives three words per blank and asks which of them fit (`Only I`, `Both I and III`, `None of the above`, ...). After each answer it waits and shows the full solution: the answer, what the blank requires, the grammar rule, what each word means and why it fits or not, and the conclusion. The passages are original and bundled in `src/data/clozeStatements.ts` (no network needed); the options are built from each word's `fits` flag in `src/lib/clozeStatement.ts`. Passages not played yet come first. `npm run verify:cloze` checks them (add `-- --print` to read the filled passages).
+
 ### Saved progress follows you across devices (sign-in)
 
 Favourites, learned words and game progress live in the browser's localStorage, so everything works signed out and offline. When someone **signs in** (Google or email), `src/lib/sync/` mirrors that data to the server so it follows them from device to device — in every section and game, with no changes needed in the screens that save it.

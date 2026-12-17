@@ -1,3 +1,5 @@
+import type { ClozeStatementBlank } from '../data/clozeStatements'
+
 export type ClozeGenre = 'editorial' | 'news' | 'generalKnowledge' | 'scienceNature' | 'biography' | 'fiction' | 'poetry' | 'mixed'
 export type ClozeDifficulty = 'medium' | 'hard'
 
@@ -5,6 +7,8 @@ export interface ClozeRawBlank {
   options: string[]
   correctIndex: number
   explanation: string
+  /** Set on "which of I, II, III fit" questions, whose options are combinations ("Both I and II") rather than words. */
+  statement?: ClozeStatementBlank
 }
 
 export interface ClozeRawPassage {
