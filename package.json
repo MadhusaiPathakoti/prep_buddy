@@ -15,6 +15,7 @@
     "verify:qbank-add": "tsx scripts/verify-qb-add.ts",
     "probe:qbank-solver": "tsx --env-file=.env.local scripts/probe-qb-solver.ts",
     "verify:qbank-sync": "tsx --env-file=.env.local scripts/verify-qb-sync.ts && tsx scripts/verify-qb-client-sync.ts",
+    "verify:sequence": "tsx scripts/verify-word-sequence.ts",
     "verify:usage": "tsx scripts/verify-word-usage.ts",
     "verify:cloze": "tsx scripts/verify-cloze-statement.ts",
     "verify:awareness": "tsx scripts/verify-awareness.ts",

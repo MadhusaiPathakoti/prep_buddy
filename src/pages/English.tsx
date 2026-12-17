@@ -115,6 +115,13 @@ export const ENGLISH_GAMES = [
     icon: '✅',
   },
   {
+    id: 'word-sequence',
+    title: 'Word Sequence',
+    description: 'Four bold words in a sentence are in the wrong places. Pick the sequence, such as DCBA, that puts them right, and see why each word belongs where it does.',
+    to: '/english/word-sequence',
+    icon: '🔡',
+  },
+  {
     id: 'para-jumble',
     title: 'Para Jumbles',
     description: 'Put 5-6 shuffled sentences back into a coherent paragraph, against the clock — with the clues explained afterward.',

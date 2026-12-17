@@ -57,13 +57,14 @@ export function pickUsageWords(source: UsageSource, marks: UsageMarks, count: nu
 }
 
 export interface UsageQuestion {
+  id: string
   word: UsageWord
   options: string[]
   correctIndex: number
 }
 
 export function buildUsageQuestion(word: UsageWord, random: () => number = Math.random): UsageQuestion {
-  return { word, ...comboOptions(word.sentences.map((s) => s.ok), SENTENCE_LABELS, random) }
+  return { id: word.id, word, ...comboOptions(word.sentences.map((s) => s.ok), SENTENCE_LABELS, random) }
 }
 
 /** The closing line of a solution: "Thus, both (a) and (c) are correct." */
