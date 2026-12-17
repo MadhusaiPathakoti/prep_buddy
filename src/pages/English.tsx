@@ -108,6 +108,13 @@ export const ENGLISH_GAMES = [
     icon: '📝',
   },
   {
+    id: 'word-usage',
+    title: 'Word Usage',
+    description: 'A word and three sentences: find the ones that use it properly, and see why each is right or wrong. Star words, revise the learned ones and play from your favourites.',
+    to: '/english/word-usage',
+    icon: '✅',
+  },
+  {
     id: 'para-jumble',
     title: 'Para Jumbles',
     description: 'Put 5-6 shuffled sentences back into a coherent paragraph, against the clock — with the clues explained afterward.',

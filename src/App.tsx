@@ -136,6 +136,9 @@ const HinduHub = lazy(() => import('./pages/hindu/HinduHub'))
 const HinduLearn = lazy(() => import('./pages/hindu/HinduLearn'))
 const HinduLibrary = lazy(() => import('./pages/hindu/HinduLibrary'))
 const HinduPractice = lazy(() => import('./pages/hindu/HinduPractice'))
+const WordUsageHub = lazy(() => import('./pages/wordusage/WordUsageHub'))
+const WordUsagePlay = lazy(() => import('./pages/wordusage/WordUsagePlay'))
+const WordUsageLibrary = lazy(() => import('./pages/wordusage/WordUsageLibrary'))
 const WordBankLibrary = lazy(() => import('./pages/wordbank/WordBankLibrary'))
 const AddWordBankEntry = lazy(() => import('./pages/wordbank/AddWordBankEntry'))
 const PhraseRearrangement = lazy(() => import('./pages/games/PhraseRearrangement'))
@@ -322,6 +325,9 @@ export default function App() {
           <Route path="/english/hindu-vocab/learn" element={<HinduLearn />} />
           <Route path="/english/hindu-vocab/library" element={<HinduLibrary />} />
           <Route path="/english/hindu-vocab/practice" element={<HinduPractice />} />
+          <Route path="/english/word-usage" element={<WordUsageHub />} />
+          <Route path="/english/word-usage/play" element={<WordUsagePlay />} />
+          <Route path="/english/word-usage/library" element={<WordUsageLibrary />} />
           <Route path="/english/word-bank/library" element={<WordBankLibrary />} />
           <Route path="/english/word-bank/add" element={<AddWordBankEntry />} />
           <Route path="/english/phrase-rearrangement" element={<PhraseRearrangement />} />

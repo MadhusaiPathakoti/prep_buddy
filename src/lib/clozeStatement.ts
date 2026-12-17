@@ -1,44 +1,14 @@
 // "Which of I, II and III fit the blank?" cloze questions (mains style), built from the bundled passages.
 import { CLOZE_STATEMENT_PASSAGES, type ClozeStatementBlank, type ClozeStatementPassage } from '../data/clozeStatements'
 import type { ClozeRawBlank, ClozeRawPassage } from './clozeTestApi'
+import { comboOptions, shuffle } from './comboOptions'
 
 const SEEN_KEY = 'prepbuddy:cloze-statement:seen'
 export const CLOZE_STATEMENT_PASSAGE_COUNT = CLOZE_STATEMENT_PASSAGES.length
 export const ROMAN = ['I', 'II', 'III']
 
-/** Every possible answer in the order exams print them; `fits` lists the positions of the words that fit. */
-const COMBOS: { label: string; fits: number[] }[] = [
-  { label: 'Only I', fits: [0] },
-  { label: 'Only II', fits: [1] },
-  { label: 'Only III', fits: [2] },
-  { label: 'Both I and II', fits: [0, 1] },
-  { label: 'Both I and III', fits: [0, 2] },
-  { label: 'Both II and III', fits: [1, 2] },
-  { label: 'All I, II and III', fits: [0, 1, 2] },
-  { label: 'None of the above', fits: [] },
-]
-const ALWAYS_SHOWN = ['All I, II and III', 'None of the above']
-
-function shuffle<T>(items: readonly T[], random: () => number): T[] {
-  const out = [...items]
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1))
-    ;[out[i], out[j]] = [out[j], out[i]]
-  }
-  return out
-}
-
-/** Five options in exam order: the key, "All", "None", and others picked at random. */
 export function toRawBlank(blank: ClozeStatementBlank, random: () => number = Math.random): ClozeRawBlank {
-  const key = blank.words.flatMap((w, i) => (w.fits ? [i] : [])).join()
-  const correct = COMBOS.find((c) => c.fits.join() === key)!
-  const chosen = new Set([correct.label, ...ALWAYS_SHOWN])
-  for (const c of shuffle(COMBOS, random)) {
-    if (chosen.size >= 5) break
-    chosen.add(c.label)
-  }
-  const options = COMBOS.filter((c) => chosen.has(c.label)).map((c) => c.label)
-  return { options, correctIndex: options.indexOf(correct.label), explanation: blank.grammar, statement: blank }
+  return { ...comboOptions(blank.words.map((w) => w.fits), ROMAN, random), explanation: blank.grammar, statement: blank }
 }
 
 /** The closing line of a solution, up to "making (b) correct". */
