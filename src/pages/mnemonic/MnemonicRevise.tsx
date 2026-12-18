@@ -40,7 +40,7 @@ const chip = (on: boolean) =>
 
 export default function MnemonicRevise() {
   const { bank, error } = useMnemonicBank()
-  const [session, setSession] = useState<{ questions: ReviseQuestion[]; key: number } | null>(null)
+  const [session, setSession] = useState<{ questions: ReviseQuestion[]; key: number; isReplay: boolean } | null>(null)
   const [mode, setMode] = useState<ReviseMode>('mixed')
   const [order, setOrder] = useState<ReviseOrder>('fresh')
   const [count, setCount] = useState(10)
@@ -75,7 +75,13 @@ export default function MnemonicRevise() {
     if (!bank) return
     const words = pickRevisionWords(bank, getFavorites(MNEMONIC_BANK_KEY), recency, order, count)
     if (words.length === 0) return
-    setSession((s) => ({ questions: buildQuestions(bank, words, mode), key: (s?.key ?? 0) + 1 }))
+    setSession((s) => ({ questions: buildQuestions(bank, words, mode), key: (s?.key ?? 0) + 1, isReplay: false }))
+  }
+
+  // Ask only the words missed or skipped, with the same game type and freshly shuffled options.
+  function replay(words: MnemonicWord[]) {
+    if (!bank || words.length === 0) return
+    setSession((s) => ({ questions: buildQuestions(bank, words, mode), key: (s?.key ?? 0) + 1, isReplay: true }))
   }
 
   if (session) {
@@ -83,6 +89,8 @@ export default function MnemonicRevise() {
       <Runner
         key={session.key}
         questions={session.questions}
+        isReplay={session.isReplay}
+        onReplay={replay}
         onRestart={start}
         onExit={() => {
           setFavorites(getFavorites(MNEMONIC_BANK_KEY))
@@ -176,7 +184,16 @@ interface MissedWord {
   skipped: boolean
 }
 
-function Runner({ questions, onExit, onRestart }: { questions: ReviseQuestion[]; onExit: () => void; onRestart: () => void }) {
+interface RunnerProps {
+  questions: ReviseQuestion[]
+  /** This session asks only the words missed last time. */
+  isReplay: boolean
+  onReplay: (words: MnemonicWord[]) => void
+  onExit: () => void
+  onRestart: () => void
+}
+
+function Runner({ questions, isReplay, onReplay, onExit, onRestart }: RunnerProps) {
   const [index, setIndex] = useState(0)
   const [eliminated, setEliminated] = useState<Set<string>>(new Set())
   const [flashWrong, setFlashWrong] = useState<string | null>(null)
@@ -277,8 +294,10 @@ function Runner({ questions, onExit, onRestart }: { questions: ReviseQuestion[];
     return (
       <div className="mx-auto max-w-2xl px-4 py-10">
         <div className="rounded-3xl bg-white dark:bg-slate-800 p-8 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
-          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">Session complete</h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Here's how your favourites held up.</p>
+          <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">{isReplay ? 'Replay complete' : 'Session complete'}</h2>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+            {isReplay ? (missed.length === 0 ? 'You got every one right this time.' : 'Some still need work.') : "Here's how your favourites held up."}
+          </p>
           <div className="mt-6 grid grid-cols-2 gap-4">
             <Stat label="Accuracy" value={`${accuracy}%`} accent="text-indigo-600 dark:text-indigo-400" />
             <Stat label="Time taken" value={formatTime(elapsedMs)} accent="text-slate-900 dark:text-slate-100" />
@@ -311,7 +330,22 @@ function Runner({ questions, onExit, onRestart }: { questions: ReviseQuestion[];
           )}
 
           <div className="mt-8 flex flex-col gap-3">
-            <button onClick={onRestart} className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]">
+            {missed.length > 0 && (
+              <button
+                onClick={() => onReplay(missed.map((m) => m.word))}
+                className="w-full rounded-xl bg-rose-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-rose-500 active:scale-[0.99]"
+              >
+                ↻ Replay the {missed.length === 1 ? 'word' : `${missed.length} words`} you got wrong
+              </button>
+            )}
+            <button
+              onClick={onRestart}
+              className={
+                missed.length > 0
+                  ? 'w-full rounded-xl bg-indigo-50 dark:bg-indigo-500/10 px-4 py-3 font-semibold text-indigo-700 dark:text-indigo-300 transition hover:bg-indigo-100 active:scale-[0.99]'
+                  : 'w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]'
+              }
+            >
               Practice again
             </button>
             <button onClick={onExit} className="w-full rounded-xl bg-slate-100 dark:bg-slate-700 px-4 py-3 font-semibold text-slate-700 dark:text-slate-300 transition hover:bg-slate-200 active:scale-[0.99]">
