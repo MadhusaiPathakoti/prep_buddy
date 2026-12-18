@@ -13,7 +13,7 @@ import { SimilarIndex, numbersOf, signatureOf } from '../api/_lib/qbSimilar.js'
 import { completeWithOptions, extractQuestion } from '../api/_lib/qbOcr.js'
 import { acceptOptions, busyMessage, optionsPrompt } from '../api/_lib/qbOptions.js'
 import { parseSolution } from '../src/lib/qbank/solution'
-import { acceptSolve, acceptVerify, arbitrate, decide, hardToRead, solutionText, solvePrompt, solveAndVerify, tieBreakChain, verifyPrompt } from '../api/_lib/qbSolve.js'
+import { acceptSolve, acceptVerify, arbitrate, decide, hardToRead, solutionText, usesAnswerEarly, solvePrompt, solveAndVerify, tieBreakChain, verifyPrompt } from '../api/_lib/qbSolve.js'
 import { TOPICS } from '../api/_lib/qbTopics.js'
 import { BadInput, cleanQuestionInput } from '../api/_lib/qbValidate.js'
 import { BANK_TOPICS } from '../src/lib/qbank/types'
@@ -191,6 +191,15 @@ console.log('simple, titled steps')
   check('fractions of a letter in profit questions are spotted', !!hardToRead('Goods are marked 40% above cost.', ['= 7/5 C']))
   check('interest algebra is spotted, rupee working is not', !!hardToRead(ci, ['CI = 0.1664P']) && !!hardToRead(ci, ['sum × 1.08² = 5']) && !hardToRead(ci, ['Extra interest on Rs 100 = 8% of 8 = Rs 0.64', 'Sum = 100 × 64 / 0.64 = Rs 10,000']))
   check('profit algebra is spotted, unit working is not', !!hardToRead('Goods are marked 40% above cost.', ['SP = 1.19 C']) && !!hardToRead('40% are literate. There are 50y females.', ['Extra = 0.2y²']) && !!hardToRead('40% are literate. There are 50y females.', ['Total = 50y + 60y = 110y']) && !hardToRead('40% are literate. There are 50y females.', ['Females = 50y = 50 × 48 = 2400', 'y = (19.2 / 40) × 100 = 48']) && !hardToRead('Goods are marked 40% above cost.', ['Selling price = 140 − 21 = 119 units', 'Total = 19.2 units']))
+  const mix = 'M and N are two buckets with alcohol and water mixtures. When 30% mixture from M is emptied in N and then 66.67% of the new quantity of mixture in N is emptied in M, the ratio of the mixture in M and N becomes 5 : 1, respectively. Initially, if there was 210 liters of mixture in M, what was the quantity of mixture in N?'
+  const mixOptions = ['72 liters', '84 liters', '96 liters', '63 liters', '105 liters']
+  const circular = ['Find the mixture left in M\nAmount poured from M to N = 30% of 210 = 63 liters\nMixture left in M = 210 − 63 = 147 liters', 'Find the total\nTotal mixture in both buckets = 210 + 84 = 294 liters', 'Find the answer\nInitial quantity in N = 147 − 63 = 84 liters']
+  const forward = ['Find the mixture left in M\nAmount poured from M to N = 30% of 210 = 63 liters\nMixture left in M = 210 − 63 = 147 liters', 'Use the final ratio\nN keeps 1 part, so M = 5 parts\n147 liters = 3 parts, so 1 part = 147 / 3 = 49 liters', 'Find the answer\nN after the first transfer = 3 × 49 = 147 liters\nInitial quantity in N = 147 − 63 = 84 liters']
+  check('a working that uses the answer before finding it is spotted', !!usesAnswerEarly(mix, mixOptions, 1, circular))
+  check('a forward working that finds the answer is not flagged', !usesAnswerEarly(mix, mixOptions, 1, forward))
+  check('numbers the question already gives, and small round numbers, are not treated as the answer', !usesAnswerEarly('A sum of Rs 210 is shared.', ['210', '40'], 0, ['Total = 210 + 5 = 215']) && !usesAnswerEarly('Find 20% of 400.', ['80', '60'], 0, ['Share = 400 × 100 = 40000', 'Result = 80']))
+  check('mixture working with a unit letter is not mistaken for algebra', !hardToRead(mix, forward.map((t) => t.replace(/liters/g, 'L'))))
+  check('mixture transfers get their own solving style', solvePrompt(mix, mixOptions).includes('moves liquid between containers') && !solvePrompt('A sum earns 8% interest.', ['1', '2']).includes('moves liquid between containers'))
   check('only the fitting style block is sent', /LCM method/.test(solvePrompt(work, opts)) && !/LCM method/.test(solvePrompt('Find the compound interest on Rs 800.', opts)) && /INTEREST question/.test(solvePrompt('Find the compound interest on Rs 800.', opts)))
 
   const bad = ["P's rate = 1/33 per day", 'r = 1/15 - 1/55 = 8/165', 'R alone = 20.625 days']

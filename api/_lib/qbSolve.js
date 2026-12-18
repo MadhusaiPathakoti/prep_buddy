@@ -115,7 +115,25 @@ Model answer to copy the style of, for the unrelated question "The average of 6 
   {"title": "Find the correct average", "lines": ["Correct average = 162 / 6 = 27"]}
 ]`
 
-const styleFor = (stem) => (isWorkQuestion(stem) ? WORK_STYLE : INTEREST_QUESTION.test(stem) ? INTEREST_STYLE : PERCENT_QUESTION.test(stem) ? PERCENT_STYLE : GENERAL_STYLE)
+/** Liquid poured between containers: a chain of transfers is followed forward, with ratio parts, never by trying an option. */
+const MIXTURE_QUESTION = /\b(?:mixture|milk|alcohol|vessel|bucket|container|jar|barrel|tank)s?\b/i
+const TRANSFER_QUESTION = /\b(?:emptied|poured|pour|transferred|transfer|replaced|replace|taken out|drawn out|removed)\b/i
+export const isMixtureTransfer = (stem) => MIXTURE_QUESTION.test(stem) && TRANSFER_QUESTION.test(stem)
+
+const MIXTURE_STYLE = `This question moves liquid between containers. Follow the transfers one stage at a time, FORWARD from the quantities given in the question:
+- Work out what is left in the first container after it is poured out. Then show each later transfer as ratio parts: if a fraction of a container is poured back, call what it held before that "n parts" (n = the fraction's denominator), so the part poured back and the part kept are whole numbers of parts.
+- Put the final ratio on those parts, and equate the known litres to the parts they stand for to get the value of 1 part.
+- Only then use 1 part to find the quantity asked for.
+- NEVER put a value taken from an option, or the answer you expect, into an earlier line (no "total = 210 + 84"): every number in a line is given in the question or found in a line above it. Do not test options.
+Model answer to copy the style of, for the unrelated question "Vessel P holds 160 litres of mixture. 25% of it is poured into vessel Q, which already holds some mixture. Then 3/5 of what Q now holds is poured back into P, and P : Q becomes 7 : 2. Find Q's initial quantity.":
+[
+  {"title": "Find what is left in P after the first transfer", "lines": ["Poured into Q = 25% of 160 = 40 litres", "Left in P = 160 − 40 = 120 litres"]},
+  {"title": "Show the second transfer in parts", "lines": ["Q after the first transfer = 5 parts", "Poured back into P = 3 parts, so Q keeps 2 parts", "P after the second transfer = 120 litres + 3 parts"]},
+  {"title": "Use the final ratio 7 : 2", "lines": ["Q has 2 parts, so P = 7 parts", "120 litres + 3 parts = 7 parts, so 120 litres = 4 parts", "1 part = 120 / 4 = 30 litres"]},
+  {"title": "Find Q's initial quantity", "lines": ["Q after the first transfer = 5 × 30 = 150 litres", "Q's initial quantity = 150 − 40 = 110 litres"]}
+]`
+
+const styleFor = (stem) => (isWorkQuestion(stem) ? WORK_STYLE : INTEREST_QUESTION.test(stem) ? INTEREST_STYLE : isMixtureTransfer(stem) ? MIXTURE_STYLE : PERCENT_QUESTION.test(stem) ? PERCENT_STYLE : GENERAL_STYLE)
 
 const STEP_STYLE = `Style of "steps" (students who are weak in maths read this, so keep it very simple):
 - 2 to 5 steps. Each step finds one thing. Do not write "Step 1" labels.
@@ -123,6 +141,7 @@ const STEP_STYLE = `Style of "steps" (students who are weak in maths read this, 
 - Use whole numbers wherever possible: LCM units, totals, ratio parts, or 100 as a base. Avoid fractions and decimals in the middle of the working.
 - Use plain arithmetic, not algebra. Never introduce a letter for a value that arithmetic can give; use one only for the unknown being asked, and only when no direct route exists.
 - Plain text only: no LaTeX, no markdown, no arrows. Write mixed fractions as 20 5/8.
+- Work forward only. Every number in a line is given in the question or found in a line above it. Never use the value of an option, or the answer you expect, in an earlier line (no "total = 210 + 84" when 84 is the answer still to be found), and never test the options one by one.
 - No "check" line, no restating the question, no long sentences.`
 
 export function solvePrompt(stem, options) {
@@ -173,12 +192,37 @@ export function hardToRead(stem, steps) {
   if (INTEREST_QUESTION.test(stem)) {
     return /(?<![A-Za-z])P(?![A-Za-z])|\^|²|³|\(1 ?\+|(?:×|\*) ?1\.\d/.test(text) ? 'it used algebra or the power formula (like P × 1.08²). Take the sum as Rs 100 when it is not given, and find the interest in rupees one period at a time' : null
   }
-  if (PERCENT_QUESTION.test(stem)) {
+  if (PERCENT_QUESTION.test(stem) && !isMixtureTransfer(stem)) {
     return /[\d%]\s*×\s*[A-Zxy]\b|\d\.\d+\s*(?:[A-Z]|[xy])\b|\b[xy]\s*\/\s*\d|\d\s+[A-Z]\b|(?<![A-Za-z])[a-z]²|\b\d+[xy]\s*[-+−/÷×]/.test(text) ? 'it used algebra with a letter (like 1.19 C or 0.2y²). Take the starting amount as 100 units and work in units' : null
   }
   // anything else: equations in letters are fine only when the question itself is about a letter (x, y, n ...)
   const ownLetter = /(?<![A-Za-z'’])[b-z](?![A-Za-z])/.test(stem)
   return !ownLetter && /(?<![A-Za-z])[xyz](?![A-Za-z])|\d[b-z]\s*=|\(\s*[a-z]\s*[-+−]\s*[a-z]\s*\)/.test(text) ? 'it set up equations with letters (like (b - s) + (b + s) = 26). Use plain arithmetic with words' : null
+}
+
+const plainNumbers = (text) => text.replace(/(\d),(?=\d)/g, '$1').match(/\d+(?:\.\d+)?/g) ?? []
+
+/**
+ * Says so when a line uses the answer before any line has found it ("Total = 210 + 84 = 294" when 84 is the answer): a working
+ * that back-solves from an option is not a derivation. Only the answer's own numbers count, and only those that the question does
+ * not already give. A number is "found" once it is the result (after the last "=") of a line; a line with no "=" states its numbers.
+ * Small round numbers (percent and unit factors) are left alone.
+ */
+export function usesAnswerEarly(stem, options, answerIndex, steps) {
+  const given = new Set(plainNumbers(stem))
+  const watch = new Set(plainNumbers(options[answerIndex] ?? '').filter((n) => !given.has(n) && !['1', '10', '100', '1000'].includes(n) && Number(n) >= 10))
+  if (watch.size === 0) return null
+  const found = new Set()
+  for (const line of steps.join('\n').split('\n')) {
+    const cut = line.lastIndexOf('=')
+    const operands = cut === -1 ? '' : line.slice(0, cut)
+    const results = cut === -1 ? line : line.slice(cut + 1)
+    for (const n of plainNumbers(operands)) {
+      if (watch.has(n) && !found.has(n)) return 'a line used the answer before it was found (like "total = 210 + 84" when 84 is the answer). Work forward only: every number in a line must be given in the question or found in a line above it'
+    }
+    for (const n of plainNumbers(results)) found.add(n)
+  }
+  return null
 }
 
 /** Asks for the same solution in simpler working. Much shorter than solving again, so it fits in the free per-minute allowance. */
@@ -207,7 +251,7 @@ export function acceptRewrite(raw, stem, options, solved) {
   const reply = Array.isArray(raw) ? { steps: raw } : raw && typeof raw === 'object' ? raw : {}
   const r = acceptSolve({ ...reply, status: 'ok', answerIndex: solved.answerIndex }, options.length)
   if (!r.ok) return r
-  const problem = hardToRead(stem, r.steps)
+  const problem = hardToRead(stem, r.steps) || usesAnswerEarly(stem, options, solved.answerIndex, r.steps)
   if (problem) return { ok: false, error: 'Still hard to read.' }
   const numbers = (text) => text.replace(/(\d),(?=\d)/g, '$1').match(/\d+(?:\.\d+)?/g) ?? []
   const target = numbers(options[solved.answerIndex])
@@ -371,7 +415,7 @@ export async function solveAndVerify({ stem, options, answer = null }, { solveCh
   const n = options.length
   const solve = async () => {
     const first = await ask(solveChain, solvePrompt(stem, options), (raw) => acceptSolve(raw, n), { deadline, maxTokens: 3500, effort: 'medium' })
-    const problem = first.ok && first.status === 'ok' ? hardToRead(stem, first.steps) : null
+    const problem = first.ok && first.status === 'ok' ? hardToRead(stem, first.steps) || usesAnswerEarly(stem, options, first.answerIndex, first.steps) : null
     if (!problem) return first
     // right answer, hard-to-read working: have it rewritten, and keep the first working if nothing better comes back
     const simpler = await ask(rewriteChain, rewritePrompt(stem, options, first, problem), (raw) => acceptRewrite(raw, stem, options, first), {
