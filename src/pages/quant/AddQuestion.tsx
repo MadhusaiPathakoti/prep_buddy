@@ -43,19 +43,43 @@ function stemProblem(stem: string): string | null {
 }
 
 const AUTO_FAV_KEY = 'prepbuddy:qbank:auto-favourite-added'
-const readAutoFav = (): boolean => {
+const AUTO_ADD_KEY = 'prepbuddy:qbank:auto-add-question'
+const readFlag = (key: string): boolean => {
   try {
-    return localStorage.getItem(AUTO_FAV_KEY) === '1'
+    return localStorage.getItem(key) === '1'
   } catch {
     return false
   }
 }
-const saveAutoFav = (on: boolean) => {
+const readAutoFav = (): boolean => readFlag(AUTO_FAV_KEY)
+const readAutoAdd = (): boolean => readFlag(AUTO_ADD_KEY)
+const saveFlag = (key: string, on: boolean) => {
   try {
-    localStorage.setItem(AUTO_FAV_KEY, on ? '1' : '0')
+    localStorage.setItem(key, on ? '1' : '0')
   } catch {
     // private mode: the switch still works for this visit
   }
+}
+
+function SwitchRow({ on, onChange, title, hint, tone = 'indigo' }: { on: boolean; onChange: (next: boolean) => void; title: string; hint: string; tone?: 'indigo' | 'amber' }) {
+  return (
+    <div className="flex items-start gap-3 text-sm text-slate-600 dark:text-slate-300">
+      <button
+        type="button"
+        role="switch"
+        aria-checked={on}
+        aria-label={title}
+        onClick={() => onChange(!on)}
+        className={`relative mt-0.5 h-6 w-11 shrink-0 rounded-full transition ${on ? (tone === 'amber' ? 'bg-amber-500' : 'bg-indigo-600') : 'bg-slate-300 dark:bg-slate-600'}`}
+      >
+        <span className={`absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform ${on ? 'translate-x-5' : ''}`} />
+      </button>
+      <span>
+        <span className="font-semibold">{title}</span>
+        <span className="block text-xs text-slate-400 dark:text-slate-500">{hint}</span>
+      </span>
+    </div>
+  )
 }
 
 /** Why the form cannot be sent yet, in words, or null when it can. Mirrors what the server checks. */
@@ -88,6 +112,11 @@ export default function AddQuestion() {
   const [showAuth, setShowAuth] = useState(false)
   const [dragging, setDragging] = useState(false)
   const [autoFav, setAutoFav] = useState(readAutoFav)
+  const [autoAdd, setAutoAdd] = useState(readAutoAdd)
+  // bumped when a question has just been entered (screenshot read, text pasted, Ctrl+Enter) and the auto-add switch is on
+  const [autoTick, setAutoTick] = useState(0)
+  const autoAddRef = useRef(autoAdd)
+  autoAddRef.current = autoAdd
   const [starredId, setStarredId] = useState<string | null>(null)
 
   const needsVerification = !!user && user.usesPassword && !user.emailVerified
@@ -117,6 +146,30 @@ export default function AddQuestion() {
     } else if (out.options.length > 0 && out.options.length < 4) {
       setOptionsNote({ ok: false, text: `Only ${out.options.length} option${out.options.length === 1 ? ' was' : 's were'} found in the picture. Fill in the rest, or clear them and use "Suggest options".` })
     }
+    // auto-add: a picture that gave a whole question (and either all its options or none) goes straight to the checks
+    if (autoAddRef.current && (out.options.length === 0 || out.options.length >= 4 || out.generated)) setAutoTick((t) => t + 1)
+  }
+
+  // the auto-add switch: submit() runs on the state of the render that follows the entry (options written for you when none were typed,
+  // the server checks for an existing copy, and an exact duplicate is reported instead of added)
+  useEffect(() => {
+    if (autoTick > 0 && autoAddRef.current && canUseForm && !busy) void submit()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoTick])
+
+  /** A whole question pasted into the empty (or fully selected) question box starts again from clean options, and is added when the switch is on. */
+  function onStemPaste(e: React.ClipboardEvent<HTMLTextAreaElement>) {
+    const text = e.clipboardData.getData('text')
+    const box = e.currentTarget
+    const replacesAll = box.value.trim() === '' || (box.selectionStart === 0 && box.selectionEnd === box.value.length)
+    if (!autoAddRef.current || !replacesAll || text.trim().length < 15) return
+    setOptions(['', '', '', ''])
+    setAnswer(null)
+    setOptionsNote(null)
+    setResult(null)
+    setExisting(null)
+    setStarredId(null)
+    setAutoTick((t) => t + 1)
   }
 
   /** Asks for five suggested options for the question typed so far. */
@@ -330,6 +383,13 @@ export default function AddQuestion() {
               <textarea
                 value={stem}
                 onChange={(e) => setStem(e.target.value)}
+                onPaste={onStemPaste}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && (e.ctrlKey || e.metaKey) && autoAddRef.current) {
+                    e.preventDefault()
+                    setAutoTick((t) => t + 1)
+                  }
+                }}
                 rows={5}
                 maxLength={STEM_MAX + 200}
                 placeholder="Type or paste the whole question. Write fractions as 3/4, powers like 5² or 5^2, roots as √81."
@@ -418,25 +478,27 @@ export default function AddQuestion() {
             <p className="mt-2 text-xs text-slate-400 dark:text-slate-500">The topic and difficulty are set automatically. Anything you leave blank is filed as Unknown.</p>
           </Card>
 
-          <label className="flex cursor-pointer items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
-            <button
-              type="button"
-              role="switch"
-              aria-checked={autoFav}
-              onClick={() => {
-                const next = !autoFav
-                setAutoFav(next)
-                saveAutoFav(next)
+          <div className="space-y-3 rounded-2xl border border-slate-200 p-4 dark:border-slate-700">
+            <SwitchRow
+              on={autoAdd}
+              onChange={(next) => {
+                setAutoAdd(next)
+                saveFlag(AUTO_ADD_KEY, next)
               }}
-              className={`relative h-6 w-11 shrink-0 rounded-full transition ${autoFav ? 'bg-amber-500' : 'bg-slate-300 dark:bg-slate-600'}`}
-            >
-              <span className={`absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform ${autoFav ? 'translate-x-5' : ''}`} />
-            </button>
-            <span>
-              <span className="font-semibold">Add to my favourites automatically</span>
-              <span className="block text-xs text-slate-400 dark:text-slate-500">When the question is added, it is starred for you too. Your choice is remembered.</span>
-            </span>
-          </label>
+              title="Add to the bank automatically"
+              hint="When on, a question you paste, or read from a screenshot, goes straight through: options are written if there are none, the bank is checked for an existing copy, and it is added if it is new. (Typed questions: press Ctrl+Enter.)"
+            />
+            <SwitchRow
+              on={autoFav}
+              onChange={(next) => {
+                setAutoFav(next)
+                saveFlag(AUTO_FAV_KEY, next)
+              }}
+              title="Add to my favourites automatically"
+              hint="When the question is added, it is starred for you too."
+              tone="amber"
+            />
+          </div>
 
           <div className="flex flex-wrap items-center gap-3">
             <button type="button" disabled={busy !== null} onClick={() => void submit()} className={primaryButton}>
