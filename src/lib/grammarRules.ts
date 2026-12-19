@@ -417,12 +417,23 @@ export interface SortRound {
   items: SortItem[]
 }
 
-/** One round per rule: a mixed handful of right and wrong sentences to sort into two buckets. */
-export function buildSortRounds(scope: SpotScope, rounds: number, perRound = 6): SortRound[] {
+/** Rule numbers from `from` to `to`, both included. */
+export interface RuleRange {
+  from: number
+  to: number
+}
+
+export const inRange = (rule: GrammarRule, range?: RuleRange | null) => !range || (rule.id >= range.from && rule.id <= range.to)
+
+/** A rule can be a Rule Sorting round only if the book shows it broken (an Incorrect → Correct pair). */
+export const canSort = (rule: GrammarRule) => rule.pairs.length > 0
+
+/** One round per rule: a mixed handful of right and wrong sentences to sort into two buckets. `range` keeps only those rule numbers. */
+export function buildSortRounds(scope: SpotScope, rounds: number, perRound = 6, range?: RuleRange | null): SortRound[] {
   const out: SortRound[] = []
   for (const rule of rankRules(scope)) {
     if (out.length >= rounds) break
-    if (rule.pairs.length === 0) continue
+    if (!canSort(rule) || !inRange(rule, range)) continue
     const half = Math.floor(perRound / 2)
     const bad = shuffle(rule.pairs).slice(0, half)
     const goodPool = shuffle([...rule.pairs.map((p) => p.right), ...rule.correct])
