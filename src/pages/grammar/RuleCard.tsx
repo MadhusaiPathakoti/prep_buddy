@@ -1,19 +1,21 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
+import RuleMemoryAid from '../../components/RuleMemoryAid'
+import { generateRuleCheck, RULE_CHECK_SIZE } from '../../lib/freshSentencesApi'
 import {
   RULES,
   STATUS_LABEL,
   STATUS_STYLE,
-  buildRuleCheck,
   getRule,
   getStatus,
   loadProgress,
   markLearned,
   recordAnswer,
+  type CheckQuestion,
   type GrammarRule,
 } from '../../lib/grammarRules'
 
-type Phase = 'read' | 'check' | 'done'
+type Phase = 'read' | 'loading' | 'check' | 'done'
 
 export default function RuleCard() {
   const { id } = useParams()
@@ -34,7 +36,10 @@ export default function RuleCard() {
 
 function RuleView({ rule }: { rule: GrammarRule }) {
   const [phase, setPhase] = useState<Phase>('read')
-  const [questions, setQuestions] = useState(() => buildRuleCheck(rule))
+  const [questions, setQuestions] = useState<CheckQuestion[]>([])
+  const [fromLesson, setFromLesson] = useState(0)
+  // the latest check request: an older one that finishes late (re-read, then started again) is ignored
+  const request = useRef(0)
   const [index, setIndex] = useState(0)
   const [answered, setAnswered] = useState<boolean | null>(null)
   const [score, setScore] = useState(0)
@@ -48,12 +53,22 @@ function RuleView({ rule }: { rule: GrammarRule }) {
 
   const examples = rule.correct
 
-  function startCheck() {
-    setQuestions(buildRuleCheck(rule))
+  async function startCheck() {
+    const token = ++request.current
     setIndex(0)
     setScore(0)
     setAnswered(null)
+    setPhase('loading')
+    const check = await generateRuleCheck(rule)
+    if (token !== request.current) return
+    setQuestions(check.questions)
+    setFromLesson(check.fromLesson)
     setPhase('check')
+  }
+
+  function reread() {
+    request.current++
+    setPhase('read')
   }
 
   function answer(saidCorrect: boolean) {
@@ -96,6 +111,7 @@ function RuleView({ rule }: { rule: GrammarRule }) {
             <p className="mt-4 rounded-2xl bg-indigo-50 dark:bg-indigo-500/10 px-4 py-3 text-sm font-semibold leading-relaxed text-indigo-900 dark:text-indigo-200">
               Remember: {rule.summary}
             </p>
+            <RuleMemoryAid ruleId={rule.id} />
             <p className="mt-4 text-sm leading-relaxed text-slate-700 dark:text-slate-300">{rule.explanation}</p>
 
             {rule.pairs.length > 0 && (
@@ -140,18 +156,35 @@ function RuleView({ rule }: { rule: GrammarRule }) {
               onClick={startCheck}
               className="mt-6 w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]"
             >
-              Check yourself · {questions.length} quick questions
+              Check yourself · {RULE_CHECK_SIZE} new questions
             </button>
           </>
         )}
 
+        {phase === 'loading' && (
+          <div className="mt-6 text-center" role="status">
+            <div className="mx-auto h-8 w-8 animate-spin rounded-full border-4 border-indigo-200 border-t-indigo-600" aria-hidden="true" />
+            <p className="mt-3 text-sm text-slate-600 dark:text-slate-300">Writing {RULE_CHECK_SIZE} new sentences for this rule…</p>
+            <button onClick={reread} className="mt-4 text-sm text-slate-500 dark:text-slate-400 underline-offset-2 hover:underline">
+              Re-read the rule
+            </button>
+          </div>
+        )}
+
         {phase === 'check' && (
           <div className="mt-4">
+            {fromLesson > 0 && index === 0 && answered === null && (
+              <p className="mb-3 rounded-lg bg-amber-50 dark:bg-amber-500/10 px-3 py-2 text-xs text-amber-800 dark:text-amber-300">
+                {fromLesson === questions.length
+                  ? "New sentences couldn't be written right now, so this check uses the lesson's examples."
+                  : `Only ${questions.length - fromLesson} new sentences could be written right now; ${fromLesson === 1 ? 'one comes' : `${fromLesson} come`} from the lesson.`}
+              </p>
+            )}
             <div className="mb-3 flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">
               <span>
                 Question <span className="font-semibold text-slate-700 dark:text-slate-300">{index + 1}</span> / {questions.length}
               </span>
-              <button onClick={() => setPhase('read')} className="underline-offset-2 hover:underline">
+              <button onClick={reread} className="underline-offset-2 hover:underline">
                 Re-read the rule
               </button>
             </div>
@@ -193,7 +226,13 @@ function RuleView({ rule }: { rule: GrammarRule }) {
                     ? 'This sentence follows the rule.'
                     : `This sentence breaks the rule. Correct form: ${questions[index].fix ?? ''}`}
                 </p>
+                {questions[index].note && (
+                  <p className="mt-1">
+                    <span className="font-semibold">Why:</span> {questions[index].note}
+                  </p>
+                )}
                 <p className="mt-1 text-xs opacity-80">{rule.summary}</p>
+                <RuleMemoryAid ruleId={rule.id} compact />
                 <button
                   onClick={advance}
                   className="mt-3 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-indigo-500"
@@ -219,7 +258,7 @@ function RuleView({ rule }: { rule: GrammarRule }) {
             <div className="mt-6 flex flex-col gap-3">
               {!passed && (
                 <button
-                  onClick={() => setPhase('read')}
+                  onClick={reread}
                   className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white transition hover:bg-indigo-500"
                 >
                   Re-read the rule
@@ -237,7 +276,7 @@ function RuleView({ rule }: { rule: GrammarRule }) {
                 onClick={startCheck}
                 className="w-full rounded-xl bg-slate-100 dark:bg-slate-700 px-4 py-3 font-semibold text-slate-700 dark:text-slate-300 transition hover:bg-slate-200"
               >
-                Try the check again
+                Try again with new questions
               </button>
             </div>
           </div>

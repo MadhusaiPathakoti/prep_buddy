@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { addSession } from '../lib/storage'
 import { formatTime } from '../lib/format'
 import { GRAMMAR_GAME_ID, getRule, recordAnswer, type SortItem, type SortRound } from '../lib/grammarRules'
+import RuleMemoryAid from './RuleMemoryAid'
 import Stat from './Stat'
 
 type Bucket = 'correct' | 'incorrect'
@@ -198,7 +199,10 @@ export default function RuleSortRunner({ rounds, onExit, onRestart }: RuleSortRu
             Rule {rule.id}: {rule.title}
           </p>
           {showRule || checked ? (
-            <p className="mt-1 text-sm text-indigo-900 dark:text-indigo-200">{rule.summary}</p>
+            <>
+              <p className="mt-1 text-sm text-indigo-900 dark:text-indigo-200">{rule.summary}</p>
+              <RuleMemoryAid ruleId={rule.id} compact />
+            </>
           ) : (
             <button onClick={() => setShowRule(true)} className="mt-1 text-xs font-semibold text-indigo-600 dark:text-indigo-400 underline-offset-2 hover:underline">
               Show the rule

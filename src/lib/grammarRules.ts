@@ -1,3 +1,4 @@
+import { GRAMMAR_MEMORY } from '../data/grammarMemory'
 import { GRAMMAR_RULES } from '../data/grammarRules'
 
 export const GRAMMAR_GAME_ID = 'grammar-rules'
@@ -33,7 +34,18 @@ export interface GrammarRule {
   uncertain?: boolean
 }
 
+/** A rule's memory aid: a one-line trick and, for rules with words to learn, a mind map of them. */
+export interface RuleMemory {
+  hook: string
+  /** Branches of the mind map: a group name and its words. */
+  map?: { label: string; words: string[] }[]
+}
+
 export const RULES: GrammarRule[] = GRAMMAR_RULES
+
+export function getMemory(id: number): RuleMemory | undefined {
+  return GRAMMAR_MEMORY[id]
+}
 
 export function getRule(id: number): GrammarRule | undefined {
   return RULES.find((r) => r.id === id)
@@ -315,6 +327,8 @@ export interface CheckQuestion {
   isCorrect: boolean
   /** Shown after answering — the corrected sentence when this one was wrong. */
   fix?: string
+  /** Why it is right or wrong (AI-written questions). */
+  note?: string
 }
 
 /** The quick "is this sentence correct?" check that gates a rule as learned in Rule Lab. */

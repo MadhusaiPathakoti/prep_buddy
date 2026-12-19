@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import RuleMemoryAid from '../../components/RuleMemoryAid'
 import {
   GRAMMAR_CATEGORIES,
   RULES,
@@ -79,6 +80,7 @@ export default function MasteryMap() {
             <span className={`shrink-0 rounded-full px-2 py-0.5 text-xs font-semibold ring-1 ${STATUS_STYLE[selectedStatus]}`}>{STATUS_LABEL[selectedStatus]}</span>
           </div>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{selected.summary}</p>
+          <RuleMemoryAid ruleId={selected.id} compact />
           <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
             {selectedProgress && selectedProgress.seen > 0
               ? `${selectedProgress.right} right · ${selectedProgress.wrong} wrong${

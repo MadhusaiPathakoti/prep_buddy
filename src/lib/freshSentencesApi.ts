@@ -1,4 +1,4 @@
-import { normalizeSentence, pickOptionsPreferStarted, rankStartedRules, shuffle, type GrammarRule, type SpotQuestion, type SpotScope } from './grammarRules'
+import { buildRuleCheck, normalizeSentence, pickOptionsPreferStarted, rankStartedRules, shuffle, type CheckQuestion, type GrammarRule, type SpotQuestion, type SpotScope } from './grammarRules'
 import { pickMany, randomSeed } from './freshSentenceSeeds'
 
 /**
@@ -192,4 +192,27 @@ export async function generateFreshQuestions(slots: FreshSlot[], onProgress?: (d
   if (out.size > 0) saveHistory(history)
 
   return shuffle([...out.values()])
+}
+
+// ─── Rule Lab check ──────────────────────────────────────────────────────────
+
+export const RULE_CHECK_SIZE = 5
+
+/**
+ * The Rule Lab check after reading a rule: `count` sentences the AI writes now, about this rule only, never the lesson's
+ * own examples. Two or three break the rule, the rest follow it, so "always say correct" cannot pass. If the AI is
+ * unreachable or comes back short, the lesson's sentences fill the gap and `fromLesson` says how many.
+ */
+export async function generateRuleCheck(rule: GrammarRule, count = RULE_CHECK_SIZE): Promise<{ questions: CheckQuestion[]; fromLesson: number }> {
+  const broken = Math.random() < 0.5 ? Math.ceil(count / 2) : Math.floor(count / 2)
+  const slots: FreshSlot[] = shuffle(Array.from({ length: count }, (_, i) => ({ rule, kind: i < broken ? ('broken' as const) : ('illustrates' as const) })))
+  const fresh: CheckQuestion[] = (await generateFreshQuestions(slots)).map((q) => ({
+    id: q.id,
+    sentence: q.sentence,
+    isCorrect: q.kind !== 'broken',
+    fix: q.fix,
+    note: q.note,
+  }))
+  const fill = buildRuleCheck(rule, count).slice(0, Math.max(0, count - fresh.length))
+  return { questions: shuffle([...fresh, ...fill]), fromLesson: fill.length }
 }

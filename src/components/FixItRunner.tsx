@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { addSession } from '../lib/storage'
 import { formatTime } from '../lib/format'
 import { GRAMMAR_GAME_ID, getRule, normalizeSentence, recordAnswer, type FixCard } from '../lib/grammarRules'
+import RuleMemoryAid from './RuleMemoryAid'
 import Stat from './Stat'
 
 interface Result {
@@ -186,6 +187,7 @@ export default function FixItRunner({ cards, onExit, onRestart }: FixItRunnerPro
               Rule {rule.id}: {rule.title}
             </p>
             <p className="mt-0.5">{rule.summary}</p>
+            <RuleMemoryAid ruleId={rule.id} compact />
 
             {autoMatched ? (
               <p className="mt-3 font-semibold">✓ Your fix matches!</p>
