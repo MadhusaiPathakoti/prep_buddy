@@ -63,6 +63,13 @@ const normalize = (s) =>
     .replace(/\s+/g, ' ')
     .trim()
 
+// Optional per item (the "Mistake or Not?" game): how hard the sentence should be to judge.
+const DIFFICULTY = {
+  easy: 'EASY: a short, simple sentence with one clause. In a "broken" sentence the mistake sits in a plain, obvious spot that a beginner can find.',
+  medium: 'MEDIUM: an ordinary exam-style sentence. In a "broken" sentence the mistake is clear once the rule is known, but not glaring.',
+  hard: 'HARD: a longer sentence with an extra clause or phrase that acts as a distractor (for example words between the subject and its verb). In a "broken" sentence the mistake is subtle, the kind toppers miss; a "correct" sentence should look as if it might be wrong but is fully correct.',
+}
+
 function parseItems(body) {
   const raw = body && Array.isArray(body.items) ? body.items.slice(0, MAX_ITEMS) : []
   const items = []
@@ -83,6 +90,7 @@ function parseItems(body) {
       words: cleanList(it.words, 3, 30),
       name: clean(it.name, 30),
       avoid: cleanList(it.avoid, 6, 250),
+      difficulty: Object.hasOwn(DIFFICULTY, it.difficulty) ? it.difficulty : '',
     })
   }
   return items
@@ -105,6 +113,7 @@ function buildPrompt(items) {
         `Setting/theme: ${it.theme || 'anything everyday'}`,
         `Register: ${it.register || 'everyday conversation'}`,
         `Length: ${it.length || '12-18 words'}`,
+        it.difficulty ? `Difficulty: ${DIFFICULTY[it.difficulty]}` : '',
         it.words.length ? `Work these words in naturally if you can (change their form if needed): ${it.words.join(', ')}` : '',
         it.name ? `If the sentence needs a person, you may use the name ${it.name}.` : '',
         it.avoid.length ? `Already used recently, so do NOT repeat or paraphrase:\n${it.avoid.map((e) => `  - ${e}`).join('\n')}` : '',

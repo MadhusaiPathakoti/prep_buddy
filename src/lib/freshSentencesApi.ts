@@ -8,10 +8,16 @@ import { pickMany, randomSeed } from './freshSentenceSeeds'
  * (kept in this browser) that is sent back as "do not repeat" and also used to reject repeats.
  */
 
+export type Difficulty = 'easy' | 'medium' | 'hard'
+
 export interface FreshSlot {
   rule: GrammarRule
   kind: 'broken' | 'illustrates'
+  /** Asks the AI for an easier or harder sentence (Mistake or Not?). */
+  difficulty?: Difficulty
 }
+
+const LENGTH_FOR: Record<Difficulty, string> = { easy: '7 to 11 words', medium: '12 to 18 words', hard: '20 to 30 words' }
 
 interface ApiResult {
   n: number
@@ -90,6 +96,7 @@ function toItem(slot: FreshSlot, history: History) {
     explanation: r.explanation.slice(0, 1200),
     examples,
     ...randomSeed(),
+    ...(slot.difficulty ? { difficulty: slot.difficulty, length: LENGTH_FOR[slot.difficulty] } : {}),
     avoid: (history[r.id] ?? []).slice(-5),
   }
 }
@@ -141,7 +148,11 @@ function accept(slot: FreshSlot, r: ApiResult, history: History, used: Set<strin
  * Generates one question per slot: small parallel batches, then (if time allows) one top-up pass with fresh random ingredients
  * for any slot that failed. The server already falls back from model to model, so a failed batch is not retried as is. May return fewer questions than slots; returns [] when the AI is unreachable.
  */
-export async function generateFreshQuestions(slots: FreshSlot[], onProgress?: (done: number, total: number) => void): Promise<SpotQuestion[]> {
+export async function generateFreshQuestions(
+  slots: FreshSlot[],
+  onProgress?: (done: number, total: number) => void,
+  concurrency = MAX_CONCURRENT,
+): Promise<SpotQuestion[]> {
   const history = loadHistory()
   const used = new Set<string>()
   const out = new Map<number, SpotQuestion>() // slot index -> question
@@ -177,7 +188,7 @@ export async function generateFreshQuestions(slots: FreshSlot[], onProgress?: (d
     const worker = async () => {
       while (next < batches.length) await runBatch(batches[next++])
     }
-    await Promise.all(Array.from({ length: Math.min(MAX_CONCURRENT, batches.length) }, worker))
+    await Promise.all(Array.from({ length: Math.min(concurrency, batches.length) }, worker))
   }
 
   await runAll(slots.map((_, i) => i))
@@ -223,4 +234,90 @@ export async function generateRuleCheck(rule: GrammarRule, count = RULE_CHECK_SI
   }))
   const fill = buildRuleCheck(rule, count).slice(0, Math.max(0, count - fresh.length))
   return { questions: shuffle([...fresh, ...fill]), fromLesson: fill.length }
+}
+
+// ─── Mistake or Not? ─────────────────────────────────────────────────────────
+
+export interface MistakeQuestion {
+  id: string
+  ruleId: number
+  sentence: string
+  hasMistake: boolean
+  /** The corrected sentence, when it has a mistake. */
+  fix?: string
+  /** Why it is right or wrong (AI sentences only; book sentences fall back to the rule's summary). */
+  note?: string
+  fromBook: boolean
+}
+
+/** Enough parallel batches for 20 questions plus spares in one wave. */
+const MISTAKE_CONCURRENCY = 7
+
+/** Rules in the order to ask about them: every rule in the pool once (shuffled) before any repeats. */
+function cycleRules(pool: GrammarRule[], count: number): GrammarRule[] {
+  const out: GrammarRule[] = []
+  while (out.length < count) out.push(...shuffle(pool).slice(0, count - out.length))
+  return out
+}
+
+/** The book's own sentences for these rules, used only to fill a gap the AI left. */
+function bookQuestions(pool: GrammarRule[]): { broken: MistakeQuestion[]; correct: MistakeQuestion[] } {
+  const broken: MistakeQuestion[] = []
+  const correct: MistakeQuestion[] = []
+  for (const r of pool) {
+    r.pairs.forEach((p, i) => {
+      broken.push({ id: `book-${r.id}-w${i}`, ruleId: r.id, sentence: p.wrong, hasMistake: true, fix: p.right, fromBook: true })
+      correct.push({ id: `book-${r.id}-r${i}`, ruleId: r.id, sentence: p.right, hasMistake: false, fromBook: true })
+    })
+    r.correct.forEach((c, i) => correct.push({ id: `book-${r.id}-c${i}`, ruleId: r.id, sentence: c, hasMistake: false, fromBook: true }))
+  }
+  return { broken: shuffle(broken), correct: shuffle(correct) }
+}
+
+/**
+ * "Mistake or Not?": `count` sentences written now by the AI for rules in `pool`, at the chosen difficulty, about half with
+ * one mistake. Each answer key is confirmed by the server's separate check. A few spare sentences are asked for because the
+ * check drops some; if the AI still comes back short, the book's sentences for the same rules fill the gap.
+ */
+export async function generateMistakeQuestions(
+  pool: GrammarRule[],
+  count: number,
+  difficulty: Difficulty,
+  onProgress?: (done: number, total: number) => void,
+): Promise<{ questions: MistakeQuestion[]; fromBook: number }> {
+  if (pool.length === 0) return { questions: [], fromBook: 0 }
+  const breakable = pool.some((r) => r.pairs.length > 0)
+  const wantBroken = breakable ? (Math.random() < 0.5 ? Math.ceil(count / 2) : Math.floor(count / 2)) : 0
+  const spare = Math.max(2, Math.ceil(count / 4))
+  const rules = cycleRules(pool, count + spare)
+  // rules without a book mistake are only ever shown correctly used, as in Fresh Sentences
+  let brokenLeft = wantBroken + Math.ceil(spare / 2)
+  const slots: FreshSlot[] = rules.map((rule) => {
+    const kind: FreshSlot['kind'] = brokenLeft > 0 && rule.pairs.length > 0 ? 'broken' : 'illustrates'
+    if (kind === 'broken') brokenLeft--
+    return { rule, kind, difficulty }
+  })
+  const written = await generateFreshQuestions(shuffle(slots), (done) => onProgress?.(Math.min(done, count), count), MISTAKE_CONCURRENCY)
+
+  const toQ = (q: SpotQuestion): MistakeQuestion => ({ id: q.id, ruleId: q.ruleId, sentence: q.sentence, hasMistake: q.kind === 'broken', fix: q.fix, note: q.note, fromBook: false })
+  const wrong = written.filter((q) => q.kind === 'broken').map(toQ)
+  const right = written.filter((q) => q.kind !== 'broken').map(toQ)
+  const keepWrong = Math.min(wrong.length, Math.max(wantBroken, count - right.length))
+  const picked = [...wrong.slice(0, keepWrong), ...right.slice(0, count - keepWrong)]
+
+  // fill from the book, keeping the mix near half and half
+  const book = bookQuestions(pool)
+  const used = new Set(picked.map((q) => normalizeSentence(q.sentence)))
+  let fromBook = 0
+  while (picked.length < count) {
+    const needWrong = picked.filter((q) => q.hasMistake).length < wantBroken
+    const from = needWrong && book.broken.length > 0 ? book.broken : book.correct.length > 0 ? book.correct : book.broken
+    const next = from.shift()
+    if (!next) break
+    if (used.has(normalizeSentence(next.sentence))) continue
+    used.add(normalizeSentence(next.sentence))
+    picked.push(next)
+    fromBook++
+  }
+  return { questions: shuffle(picked), fromBook }
 }

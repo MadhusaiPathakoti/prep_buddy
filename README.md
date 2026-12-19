@@ -146,6 +146,10 @@ Without this env var configured, `api/lookup.js` returns a clear 500 error and e
 - **Client checks:** `src/lib/freshSentencesApi.ts` also rejects anything matching a rulebook sentence, anything already used this session or recently, and an "error" sentence whose fix is a wholesale rewrite. Failed slots get one top-up pass.
 - There is deliberately **no fallback to book sentences**: if the AI is unavailable the game says so and lets the learner retry. Like the other AI features it only works where the serverless function runs (Vercel, or `vercel dev`).
 
+### Grammar Rules → Mistake or Not?
+
+`/english/grammar-rules/mistake` lets the learner pick an optional rule range (for example 21 to 33), 5–20 questions and a difficulty (Easy, Medium, Hard). The AI writes new sentences for those rules through the same `api/freshSentences.js` (each item can carry `difficulty`, which sets the sentence length and how subtle the mistake is), about half with one mistake, and every answer key goes through the server's separate check. The learner answers "Has a mistake" or "No mistake" (← / → keys); each answer shows right or wrong, the mistake and fix highlighted, why, and the rule broken or followed with its memory trick. Spare sentences are requested because the check drops some; if the AI still comes back short, the rulebook's sentences for the same rules fill the gap and the game says how many. Code: `generateMistakeQuestions` in `src/lib/freshSentencesApi.ts`, `src/pages/grammar/MistakeOrNot.tsx`, `src/components/MistakeRunner.tsx`; the range picker (`src/components/RuleRangePicker.tsx`) is shared with Rule Sorting.
+
 ## Reasoning → Puzzle Solver (any floor / seating puzzle, step by step)
 
 `/reasoning/puzzle-solver` takes the **text** of a "people on floors / in a row, each with a city, colour, …" puzzle (paste it, or drop / paste / choose a **screenshot**) and solves it while teaching it:

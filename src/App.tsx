@@ -165,6 +165,7 @@ const FixIt = lazy(() => import('./pages/grammar/FixIt'))
 const RuleDuel = lazy(() => import('./pages/grammar/RuleDuel'))
 const RuleSort = lazy(() => import('./pages/grammar/RuleSort'))
 const FreshSentences = lazy(() => import('./pages/grammar/FreshSentences'))
+const MistakeOrNot = lazy(() => import('./pages/grammar/MistakeOrNot'))
 const MocksHome = lazy(() => import('./pages/mocks/MocksHome'))
 const MockExam = lazy(() => import('./pages/mocks/MockExam'))
 const MockLaunch = lazy(() => import('./pages/mocks/MockLaunch'))
@@ -348,6 +349,7 @@ export default function App() {
           <Route path="/english/grammar-rules/duel" element={<RuleDuel />} />
           <Route path="/english/grammar-rules/sort" element={<RuleSort />} />
           <Route path="/english/grammar-rules/fresh" element={<FreshSentences />} />
+          <Route path="/english/grammar-rules/mistake" element={<MistakeOrNot />} />
           <Route path="/english/grammar-rules/map" element={<MasteryMap />} />
           <Route path="/english/descriptive" element={<DescriptiveHub />} />
           <Route path="/english/descriptive/pyq" element={<DescriptivePyq />} />

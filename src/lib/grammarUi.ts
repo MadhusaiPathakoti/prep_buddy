@@ -1,4 +1,4 @@
-import type { SpotScope } from './grammarRules'
+import { RULES, type RuleRange, type SpotScope } from './grammarRules'
 
 export const pillClass = (active: boolean) =>
   [
@@ -12,3 +12,17 @@ export function emptyScopeMessage(scope: SpotScope): string {
   if (scope === 'weak') return 'No rules are marked "Needs work" right now. Nice!'
   return 'No questions available for that selection.'
 }
+
+export const FIRST_RULE = RULES[0].id
+export const LAST_RULE = RULES[RULES.length - 1].id
+
+/** The range typed in, or null while a box is empty or out of 1–120. Reversed numbers (33 to 21) are put the right way round. */
+export function readRange(from: string, to: string): RuleRange | null {
+  const a = Number(from)
+  const b = Number(to)
+  const ok = (n: number) => from !== '' && to !== '' && Number.isInteger(n) && n >= FIRST_RULE && n <= LAST_RULE
+  if (!ok(a) || !ok(b)) return null
+  return { from: Math.min(a, b), to: Math.max(a, b) }
+}
+
+export const rangeErrorText = `Enter two rule numbers from ${FIRST_RULE} to ${LAST_RULE}.`

@@ -56,6 +56,13 @@ export default function GrammarHub() {
       cta: 'Play →',
     },
     {
+      to: '/english/grammar-rules/mistake',
+      icon: '🔍',
+      title: 'Mistake or Not?',
+      description: 'Pick a rule range, how many and how hard. Judge new AI sentences and see why, with the rule behind each one.',
+      cta: 'Play →',
+    },
+    {
       to: '/english/grammar-rules/map',
       icon: '🗺️',
       title: 'Mastery Map',
