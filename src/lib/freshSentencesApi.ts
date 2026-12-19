@@ -23,8 +23,8 @@ interface ApiResult {
 const BATCH_SIZE = 4
 /** Enough for the longest session (20 questions) to be written in one go. */
 const MAX_CONCURRENT = 5
-/** Slightly more than the server allows itself (TOTAL_MS in api/freshSentences.js). */
-const BATCH_TIMEOUT_MS = 16000
+/** Slightly more than the server allows itself to write and then check the sentences (DEADLINE_MS in api/freshSentences.js). */
+const BATCH_TIMEOUT_MS = 24000
 /** Missing questions are asked for again only if the first pass was this quick; otherwise the session starts with what there is. */
 const TOP_UP_WITHIN_MS = 8000
 const SHARE_BROKEN = 0.65
@@ -197,6 +197,7 @@ export async function generateFreshQuestions(slots: FreshSlot[], onProgress?: (d
 // ─── Rule Lab check ──────────────────────────────────────────────────────────
 
 export const RULE_CHECK_SIZE = 5
+const EXTRA_PER_KIND = 2
 
 /**
  * The Rule Lab check after reading a rule: `count` sentences the AI writes now, about this rule only, never the lesson's
@@ -205,8 +206,15 @@ export const RULE_CHECK_SIZE = 5
  */
 export async function generateRuleCheck(rule: GrammarRule, count = RULE_CHECK_SIZE): Promise<{ questions: CheckQuestion[]; fromLesson: number }> {
   const broken = Math.random() < 0.5 ? Math.ceil(count / 2) : Math.floor(count / 2)
-  const slots: FreshSlot[] = shuffle(Array.from({ length: count }, (_, i) => ({ rule, kind: i < broken ? ('broken' as const) : ('illustrates' as const) })))
-  const fresh: CheckQuestion[] = (await generateFreshQuestions(slots)).map((q) => ({
+  // two spare sentences of each kind, because the server drops any whose answer its check does not confirm
+  const ask = (kind: FreshSlot['kind'], n: number) => Array.from({ length: n + EXTRA_PER_KIND }, () => ({ rule, kind }))
+  const written = await generateFreshQuestions(shuffle([...ask('broken', broken), ...ask('illustrates', count - broken)]))
+  const wrong = written.filter((q) => q.kind === 'broken')
+  const right = written.filter((q) => q.kind !== 'broken')
+  // the planned mix where possible, otherwise whatever came back
+  const keepWrong = Math.min(wrong.length, Math.max(broken, count - right.length))
+  const picked = [...wrong.slice(0, keepWrong), ...right.slice(0, count - keepWrong)]
+  const fresh: CheckQuestion[] = picked.map((q) => ({
     id: q.id,
     sentence: q.sentence,
     isCorrect: q.kind !== 'broken',
