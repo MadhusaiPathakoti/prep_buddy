@@ -11,6 +11,7 @@ import {
   MNEMONIC_BANK_KEY,
   MNEMONIC_GAME_ID,
   pickRevisionWords,
+  preloadMnemonicImages,
   recordAnswer,
   type MnemonicWord,
   type ReviseMode,
@@ -213,6 +214,11 @@ function Runner({ questions, isReplay, onReplay, onExit, onRestart }: RunnerProp
   const total = questions.length
   const q = questions[index]
 
+  // every picture this round can show (picture questions, picture hints, the answer card) is fetched up front
+  useEffect(() => {
+    preloadMnemonicImages(questions.map((x) => x.word.n))
+  }, [questions])
+
   // Each new question (and the end screen) starts at the top, not wherever the last answer's card left the page.
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -383,7 +389,7 @@ function Runner({ questions, isReplay, onReplay, onExit, onRestart }: RunnerProp
             {isPicture ? 'Which word does this picture show?' : 'What does this word mean?'}
           </div>
           {isPicture ? (
-            <MnemonicImage n={q.word.n} className="mx-auto h-56 sm:h-64" />
+            <MnemonicImage n={q.word.n} eager className="mx-auto h-56 sm:h-64" />
           ) : (
             <>
               <div className="flex items-center justify-center gap-3">
@@ -408,7 +414,7 @@ function Runner({ questions, isReplay, onReplay, onExit, onRestart }: RunnerProp
               {isPicture ? (
                 <p className="text-sm font-semibold text-amber-700 dark:text-amber-300">Hint: {q.word.hindi}</p>
               ) : (
-                <MnemonicImage n={q.word.n} className="mx-auto h-44" />
+                <MnemonicImage n={q.word.n} eager className="mx-auto h-44" />
               )}
             </div>
           )}

@@ -47,6 +47,20 @@ export function mnemonicImageUrl(n: number): string {
   return `${import.meta.env?.BASE_URL ?? '/'}mnemonic/img/${n}.webp`
 }
 
+const preloaded = new Map<number, HTMLImageElement>()
+
+/** Starts downloading these cartoons now (once each), so a game's pictures are ready before their questions come up. */
+export function preloadMnemonicImages(ns: number[]): void {
+  if (typeof Image === 'undefined') return
+  for (const n of ns) {
+    if (preloaded.has(n)) continue
+    const img = new Image()
+    img.decoding = 'async'
+    img.src = mnemonicImageUrl(n)
+    preloaded.set(n, img) // kept so the browser does not drop the request
+  }
+}
+
 /** First segment of the part of speech ("Noun/Adjective" -> "noun"), used to pick look-alike distractors. */
 function primaryPos(w: MnemonicWord): string {
   return w.pos.split('/')[0].trim().toLowerCase()

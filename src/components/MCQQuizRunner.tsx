@@ -132,7 +132,8 @@ function MCQQuizRunnerBase({ gameId, questions, onExit, onRestart, showCorrectIn
     if (option === current.correctMeaning) {
       setLocked(true)
       setJustCorrect(option)
-      setCorrect((c) => c + 1)
+      // only a first-try answer counts as correct: one found after eliminating wrong options is already a miss
+      if (!reviewItems.some((i) => i.id === current.id)) setCorrect((c) => c + 1)
       recordCorrect()
       setTimeout(advance, 500)
     } else {
@@ -170,7 +171,7 @@ function MCQQuizRunnerBase({ gameId, questions, onExit, onRestart, showCorrectIn
           <div className="mt-6 grid grid-cols-2 gap-4">
             <Stat label="Accuracy" value={`${accuracy}%`} accent="text-indigo-600 dark:text-indigo-400" />
             <Stat label="Time taken" value={formatTime(elapsedMs)} accent="text-slate-900 dark:text-slate-100" />
-            <Stat label="Correct" value={String(correct)} accent="text-emerald-600 dark:text-emerald-400" />
+            <Stat label="Correct first try" value={`${correct} / ${total}`} accent="text-emerald-600 dark:text-emerald-400" />
             <Stat label="Skipped" value={String(skipped)} accent="text-amber-600 dark:text-amber-400" />
             <Stat label="Mistakes" value={String(wrongAttempts)} accent="text-rose-600 dark:text-rose-400" />
             <Stat label="Avg / question" value={`${(avgMs / 1000).toFixed(1)}s`} accent="text-slate-900 dark:text-slate-100" />

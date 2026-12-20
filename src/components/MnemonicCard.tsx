@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { highlight } from './highlightWord'
 import LearnedButton from './LearnedButton'
 import { SpeakerButton } from './Pronounce'
@@ -5,10 +6,26 @@ import { formatFavoritedDate } from '../lib/favorites'
 import { mnemonicImageUrl, type MnemonicWord } from '../lib/mnemonicVocab'
 
 /** The cartoon for a word. Fixed-height frame so portrait and landscape pictures lay out alike and the page doesn't jump as they load. */
-export function MnemonicImage({ n, alt = 'Picture clue', className = '' }: { n: number; alt?: string; className?: string }) {
+export function MnemonicImage({ n, alt = 'Picture clue', className = '', eager = false }: { n: number; alt?: string; className?: string; eager?: boolean }) {
+  // keyed by the word, so the last word's picture never stays on screen while the next one loads
+  return <ImageFrame key={n} n={n} alt={alt} className={className} eager={eager} />
+}
+
+function ImageFrame({ n, alt, className, eager }: { n: number; alt: string; className: string; eager: boolean }) {
+  const [loaded, setLoaded] = useState(false)
   return (
-    <div className={`flex items-center justify-center overflow-hidden rounded-xl bg-slate-50 dark:bg-slate-900/40 ${className}`}>
-      <img src={mnemonicImageUrl(n)} alt={alt} loading="lazy" decoding="async" className="max-h-full max-w-full object-contain" />
+    <div className={`relative flex items-center justify-center overflow-hidden rounded-xl bg-slate-50 dark:bg-slate-900/40 ${className}`}>
+      {!loaded && <div aria-hidden className="absolute inset-0 animate-pulse bg-slate-100 dark:bg-slate-800" />}
+      <img
+        src={mnemonicImageUrl(n)}
+        alt={alt}
+        loading={eager ? 'eager' : 'lazy'}
+        fetchPriority={eager ? 'high' : 'auto'}
+        decoding="async"
+        onLoad={() => setLoaded(true)}
+        onError={() => setLoaded(true)}
+        className="relative max-h-full max-w-full object-contain"
+      />
     </div>
   )
 }

@@ -10,7 +10,7 @@ export interface DayResult {
   at: string
   /** Games of this day alone. Mixed and bank games only ask a question or two about a day, so they just update `missed`. */
   plays: number
-  /** Questions answered right at the first try, in percent (the results screen's accuracy also counts later tries). */
+  /** Questions answered right at the first try, in percent (the same as the results screen's accuracy). */
   best: number
   last: number
   /** Item keys (see itemKey in questions.ts) missed the last time they were asked. */
