@@ -11,7 +11,8 @@
 //   prepbuddy:<bank>:learn                 learn:<bank>          word number -> ISO time marked learned
 //   prepbuddy:<game>:history               hist:<game>           session date -> the session record (newest 30 kept)
 //   prepbuddy:<game>:best:<seconds>        best:<game>-<seconds> 'v' -> best score (the highest wins)
-//   prepbuddy:<bank>:stats                 stats:<bank>          word number / entry id -> revise stats (Mnemonic, Idioms, One Word, Phrasal Verbs)
+//   prepbuddy:<bank>:stats                 stats:<bank>          word number / entry id -> revise stats (Mnemonic, Idioms, One Word, Phrasal Verbs;
+//                                                                My Words: '<bank>.<id>' -> review box and due date)
 //   prepbuddy:grammar-rules:progress       grammar:rules         rule number -> mastery box / due date
 
 export interface Entry {

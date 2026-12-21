@@ -10,6 +10,13 @@ export const ENGLISH_GAMES = [
     icon: '🗓️',
   },
   {
+    id: 'my-words-daily',
+    title: 'My Words',
+    description: 'Revise everything you learnt or starred in every English game: Daily Mixed Review, Fill the Blank, Match Pairs and Use It Right.',
+    to: '/english/my-words',
+    icon: '⭐',
+  },
+  {
     id: 'descriptive-writing',
     title: 'Descriptive Writing',
     description: 'SBI PO Mains level email, report, précis, situation analysis, essay and letter writing: past-paper analysis, a prep guide, timed practice with model answers and AI feedback, and a 30-minute mock.',

@@ -166,6 +166,11 @@ const RuleDuel = lazy(() => import('./pages/grammar/RuleDuel'))
 const RuleSort = lazy(() => import('./pages/grammar/RuleSort'))
 const FreshSentences = lazy(() => import('./pages/grammar/FreshSentences'))
 const MistakeOrNot = lazy(() => import('./pages/grammar/MistakeOrNot'))
+const MyWordsHub = lazy(() => import('./pages/myWords/MyWordsHub'))
+const MyWordsDaily = lazy(() => import('./pages/myWords/DailyReview'))
+const MyWordsFill = lazy(() => import('./pages/myWords/FillBlank'))
+const MyWordsMatch = lazy(() => import('./pages/myWords/MatchPairs'))
+const MyWordsUsage = lazy(() => import('./pages/myWords/UseItRight'))
 const MocksHome = lazy(() => import('./pages/mocks/MocksHome'))
 const MockExam = lazy(() => import('./pages/mocks/MockExam'))
 const MockLaunch = lazy(() => import('./pages/mocks/MockLaunch'))
@@ -350,6 +355,11 @@ export default function App() {
           <Route path="/english/grammar-rules/sort" element={<RuleSort />} />
           <Route path="/english/grammar-rules/fresh" element={<FreshSentences />} />
           <Route path="/english/grammar-rules/mistake" element={<MistakeOrNot />} />
+          <Route path="/english/my-words" element={<MyWordsHub />} />
+          <Route path="/english/my-words/daily" element={<MyWordsDaily />} />
+          <Route path="/english/my-words/fill" element={<MyWordsFill />} />
+          <Route path="/english/my-words/match" element={<MyWordsMatch />} />
+          <Route path="/english/my-words/usage" element={<MyWordsUsage />} />
           <Route path="/english/grammar-rules/map" element={<MasteryMap />} />
           <Route path="/english/descriptive" element={<DescriptiveHub />} />
           <Route path="/english/descriptive/pyq" element={<DescriptivePyq />} />
