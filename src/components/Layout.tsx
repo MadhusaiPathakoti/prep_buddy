@@ -1,4 +1,4 @@
-import { Suspense } from 'react'
+import { Suspense, useEffect, useRef, useState } from 'react'
 import { Link, Outlet, useLocation } from 'react-router-dom'
 import ErrorBoundary from './ErrorBoundary'
 import AuthButton from './AuthButton'
@@ -8,10 +8,37 @@ function PageLoading() {
   return <div className="mx-auto max-w-3xl px-4 py-16 text-center text-slate-400 dark:text-slate-500">Loading…</div>
 }
 
+/**
+ * A thin bar along the top while the next page downloads. Page changes are React transitions, so the current page stays on
+ * screen until the next one is ready; the bar shows that the click registered. It appears only after a short delay, so
+ * pages that are already loaded open without a flicker.
+ */
+function NavProgress({ locationKey }: { locationKey: string }) {
+  // the page a navigation started from; the bar shows until a different page is on screen
+  const [from, setFrom] = useState<string | null>(null)
+  const current = useRef(locationKey)
+  useEffect(() => {
+    current.current = locationKey
+  }, [locationKey])
+  useEffect(() => {
+    const start = () => setFrom(current.current)
+    window.addEventListener('hashchange', start)
+    return () => window.removeEventListener('hashchange', start)
+  }, [])
+  const pending = from !== null && from === locationKey
+  if (!pending) return null
+  return (
+    <div role="progressbar" aria-label="Loading page" className="fixed inset-x-0 top-0 z-50 h-0.5 overflow-hidden print:hidden">
+      <div className="h-full w-1/3 animate-[navprogress_1s_ease-in-out_infinite] bg-indigo-500 opacity-0 [animation-delay:120ms]" />
+    </div>
+  )
+}
+
 export default function Layout() {
   const location = useLocation()
   return (
     <div className="flex min-h-screen flex-col bg-[#f4f5fb] dark:bg-[#0f1117]">
+      <NavProgress locationKey={location.key} />
       <header className="border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900 print:hidden">
         <div className="mx-auto flex max-w-3xl items-center justify-between gap-2 px-4 py-4">
           <Link to="/" className="flex items-center gap-2 text-lg font-extrabold text-slate-900 dark:text-slate-100">
@@ -26,12 +53,14 @@ export default function Layout() {
       </header>
 
       <main className="flex-1">
-        {/* keyed by route so a crash on one page clears when you navigate elsewhere */}
-        <ErrorBoundary key={location.pathname}>
-          <Suspense fallback={<PageLoading />}>
+        {/* The Suspense boundary stays mounted across pages: page changes are transitions, so the old page stays until the new
+            one has loaded, instead of a "Loading…" flash plus React's ~300 ms hold before revealing a suspended page. Only the
+            first page of a visit shows the fallback. The error boundary is keyed by route so a crash clears on navigation. */}
+        <Suspense fallback={<PageLoading />}>
+          <ErrorBoundary key={location.pathname}>
             <Outlet />
-          </Suspense>
-        </ErrorBoundary>
+          </ErrorBoundary>
+        </Suspense>
       </main>
 
       <footer className="border-t border-slate-200 bg-white py-4 print:hidden text-center text-xs text-slate-400 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-500">
