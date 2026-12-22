@@ -139,6 +139,10 @@ const MnemonicHub = lazyPage(() => import('./pages/mnemonic/MnemonicHub'))
 const MnemonicLearn = lazyPage(() => import('./pages/mnemonic/MnemonicLearn'))
 const MnemonicLibrary = lazyPage(() => import('./pages/mnemonic/MnemonicLibrary'))
 const MnemonicRevise = lazyPage(() => import('./pages/mnemonic/MnemonicRevise'))
+const RootHub = lazyPage(() => import('./pages/rootWords/RootHub'))
+const RootLearn = lazyPage(() => import('./pages/rootWords/RootLearn'))
+const RootLibrary = lazyPage(() => import('./pages/rootWords/RootLibrary'))
+const RootRevise = lazyPage(() => import('./pages/rootWords/RootRevise'))
 const HinduHub = lazyPage(() => import('./pages/hindu/HinduHub'))
 const HinduLearn = lazyPage(() => import('./pages/hindu/HinduLearn'))
 const HinduLibrary = lazyPage(() => import('./pages/hindu/HinduLibrary'))
@@ -341,6 +345,10 @@ const routeTree = (
           <Route path="/english/mnemonic-vocab/learn" element={<MnemonicLearn />} />
           <Route path="/english/mnemonic-vocab/library" element={<MnemonicLibrary />} />
           <Route path="/english/mnemonic-vocab/revise" element={<MnemonicRevise />} />
+          <Route path="/english/root-words" element={<RootHub />} />
+          <Route path="/english/root-words/learn" element={<RootLearn />} />
+          <Route path="/english/root-words/library" element={<RootLibrary />} />
+          <Route path="/english/root-words/revise" element={<RootRevise />} />
           <Route path="/english/hindu-vocab" element={<HinduHub />} />
           <Route path="/english/hindu-vocab/learn" element={<HinduLearn />} />
           <Route path="/english/hindu-vocab/library" element={<HinduLibrary />} />

@@ -148,12 +148,24 @@ Without this env var configured, `api/lookup.js` returns a clear 500 error and e
 
 ### English → My Words (revise everything learnt or starred)
 
-`/english/my-words` gathers every word, idiom, phrasal verb and one-word substitute the player has marked as learnt or starred in Vocabulary, Synonyms & Antonyms, Mnemonic, The Hindu, Idioms, Phrasal Verbs, One Word, Word Usage and (when signed in) the Daily Checklist days marked as learnt. The pool is worked out from each bank's own marks every time (`src/lib/myWords/pool.ts`), so un-starring a word in its bank removes it here; banks with nothing marked are not downloaded.
+`/english/my-words` gathers every word, idiom, phrasal verb and one-word substitute the player has marked as learnt or starred in Vocabulary, Synonyms & Antonyms, Mnemonic, The Hindu, Idioms, Phrasal Verbs, One Word, Word Usage, Root Words (every word of a completed or starred root) and (when signed in) the Daily Checklist days marked as learnt. The pool is worked out from each bank's own marks every time (`src/lib/myWords/pool.ts`), so un-starring a word in its bank removes it here; banks with nothing marked are not downloaded.
 
 - **Daily Mixed Review** asks the words that are due, then new ones taking turns across banks, in mixed ways (meaning, reverse, fill the blank, synonym, antonym, Hindi). A Leitner box per word (`src/lib/myWords/review.ts`): right moves it up a box (back in 1, 2, 4, 7, 15, 30 days), a miss brings it back tomorrow. Kept in `prepbuddy:my-words:stats`, synced as `stats:my-words`. Every My Words game records into it.
 - **Fill the Blank** blanks the word out of its own example sentence (inflected and irregular forms are found: "abated", "broke the ice"); pick from four or type it.
 - **Match Pairs** joins six words to their meaning, synonym or Hindi per round; a wrong match counts against that word.
 - **Use It Right**: the AI writes a sentence per word, about half misusing it, through `api/freshSentences.js` (`{"usage": [...]}` requests) with the same blind answer check as the grammar sentences. If the AI comes back short, the word's own examples fill in, or the word swapped into another word's example as the misused one.
+
+### English → Root Words (learn words in families)
+
+`/english/root-words` groups the single words of Mnemonic Vocab, The Hindu, Vocabulary, Synonyms & Antonyms and Word Usage by the Latin or Greek root they come from. Each word shows its pronunciation, part of speech, meaning (and Hindi where a bank has it), how it is built from the root, a usage note, up to three examples, synonyms and antonyms.
+
+- **Learn today**: 3, 4 or 5 roots a day picked at random from the roots not yet completed or starred; the set stays the same all day. Each root can be starred and marked completed.
+- **All roots**: search by root, meaning or word; filter by Not started / Completed / Favourites and by Latin or Greek.
+- **Revise roots**: a quiz on completed and/or starred roots, filtered by when they were marked (today, last 2, 5, 7, 15, 30 days, any time), with root → meaning, word → root, word → meaning, fill the blank (options from the same family), odd one out and synonym questions.
+
+Completed roots are saved in `prepbuddy:root-words:learn` and favourites in `prepbuddy:favorites:root-words`, so both sync to the account like the other banks.
+
+The data (`src/data/rootWords.json`) is generated, not hand-written: `node --env-file=.env.local --import tsx scripts/root-words/build.mts`. One AI model names the roots of `scripts/root-words/roots.mjs` each word comes from. A model of another family writes each word's real etymology and accepts or rejects every claim, and a second model checks the accepted ones again; a word is kept only when both agree. Then a model writes the pronunciation, usage note, root breakdown and any missing examples, synonyms and antonyms; examples are kept only if they really use the word. Answers are cached in `scripts/root-words/.cache/` (not committed), so a run that hits the free AI limits can be repeated and only fetches what is missing.
 
 ### Grammar Rules → Mistake or Not?
 

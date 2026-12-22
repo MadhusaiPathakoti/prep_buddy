@@ -1,4 +1,4 @@
-import { Suspense, useEffect, useRef, useState } from 'react'
+import { Suspense, useEffect, useState } from 'react'
 import { Link, Outlet, useLocation } from 'react-router-dom'
 import ErrorBoundary from './ErrorBoundary'
 import AuthButton from './AuthButton'
@@ -13,19 +13,26 @@ function PageLoading() {
  * screen until the next one is ready; the bar shows that the click registered. It appears only after a short delay, so
  * pages that are already loaded open without a flicker.
  */
-function NavProgress({ locationKey }: { locationKey: string }) {
-  // the page a navigation started from; the bar shows until a different page is on screen
-  const [from, setFrom] = useState<string | null>(null)
-  const current = useRef(locationKey)
+const safeDecode = (s: string) => {
+  try {
+    return decodeURI(s)
+  } catch {
+    return s
+  }
+}
+/** "#/english/idioms?x=1" -> "/english/idioms?x=1" */
+const hashPath = () => safeDecode(window.location.hash.replace(/^#/, '') || '/')
+
+function NavProgress({ shown }: { shown: string }) {
+  // The page the address bar asks for. The bar shows only while that differs from the page on screen, so it cannot be left
+  // behind whatever order the address change and the new page arrive in.
+  const [wanted, setWanted] = useState<string | null>(null)
   useEffect(() => {
-    current.current = locationKey
-  }, [locationKey])
-  useEffect(() => {
-    const start = () => setFrom(current.current)
+    const start = () => setWanted(hashPath())
     window.addEventListener('hashchange', start)
     return () => window.removeEventListener('hashchange', start)
   }, [])
-  const pending = from !== null && from === locationKey
+  const pending = wanted !== null && wanted !== shown
   if (!pending) return null
   return (
     <div role="progressbar" aria-label="Loading page" className="fixed inset-x-0 top-0 z-50 h-0.5 overflow-hidden print:hidden">
@@ -38,7 +45,7 @@ export default function Layout() {
   const location = useLocation()
   return (
     <div className="flex min-h-screen flex-col bg-[#f4f5fb] dark:bg-[#0f1117]">
-      <NavProgress locationKey={location.key} />
+      <NavProgress shown={safeDecode(location.pathname + location.search)} />
       <header className="border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900 print:hidden">
         <div className="mx-auto flex max-w-3xl items-center justify-between gap-2 px-4 py-4">
           <Link to="/" className="flex items-center gap-2 text-lg font-extrabold text-slate-900 dark:text-slate-100">

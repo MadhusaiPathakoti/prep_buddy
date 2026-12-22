@@ -28,3 +28,4 @@ content/english/_blind/
 
 # DI bank: imported from third-party PDFs, kept out of git
 public/di-bank/
+scripts/root-words/.cache/

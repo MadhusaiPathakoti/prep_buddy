@@ -17,6 +17,13 @@ export const ENGLISH_GAMES = [
     icon: '⭐',
   },
   {
+    id: 'root-words-revise',
+    title: 'Root Words',
+    description: 'Learn 3 to 5 Latin and Greek roots a day, each with every word built from it: pronunciation, usage, examples, synonyms and antonyms. Then revise them in a quiz.',
+    to: '/english/root-words',
+    icon: '🌳',
+  },
+  {
     id: 'descriptive-writing',
     title: 'Descriptive Writing',
     description: 'SBI PO Mains level email, report, précis, situation analysis, essay and letter writing: past-paper analysis, a prep guide, timed practice with model answers and AI feedback, and a 30-minute mock.',

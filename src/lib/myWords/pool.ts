@@ -7,6 +7,7 @@ import { idiomsStudy, loadIdioms, loadOneWord, loadPhrasal, loadVocab, oneWordSt
 import { bankWords } from '../checklist/banks'
 import type { Checklist } from '../checklist/types'
 import { createLearnStore } from '../dailyLearn'
+import { getRootProgress, loadRoots, ROOT_FAV_KEY } from '../rootWords'
 import { getFavorites } from '../favorites'
 import { HINDU_BANK_KEY, hinduLearn, loadHinduBank } from '../hinduVocab'
 import { loadMnemonicBank, MNEMONIC_BANK_KEY, mnemonicLearn } from '../mnemonicVocab'
@@ -15,7 +16,7 @@ import { getFullWordBank } from '../wordBankStore'
 import { USAGE_KEY, usageLearn } from '../wordUsage'
 import { USAGE_WORDS } from '../../data/wordUsage'
 
-export type SourceId = 'vocabulary' | 'synonyms' | 'mnemonic' | 'hindu' | 'idioms' | 'phrasal' | 'oneword' | 'usage' | 'checklist'
+export type SourceId = 'vocabulary' | 'synonyms' | 'mnemonic' | 'hindu' | 'idioms' | 'phrasal' | 'oneword' | 'usage' | 'roots' | 'checklist'
 
 /** What kind of thing a word is: Match Pairs and the options of a question only mix words of the same kind. */
 export type WordKind = 'word' | 'idiom' | 'phrasal' | 'oneword'
@@ -29,6 +30,7 @@ export const SOURCES: { id: SourceId; label: string; icon: string }[] = [
   { id: 'phrasal', label: 'Phrasal Verbs', icon: '🔀' },
   { id: 'oneword', label: 'One Word', icon: '🔤' },
   { id: 'usage', label: 'Word Usage', icon: '✅' },
+  { id: 'roots', label: 'Root Words', icon: '🌳' },
   { id: 'checklist', label: 'Daily Checklist', icon: '🗓️' },
 ]
 
@@ -198,6 +200,38 @@ function fromUsage(): MyWord[] {
   )
 }
 
+/** Root Words: every word of the roots completed or starred (the marks are per root, so a word takes its root's). */
+async function fromRoots(): Promise<MyWord[]> {
+  const marks: Marks = { learned: getRootProgress().learned, starred: getFavorites(ROOT_FAV_KEY) }
+  if (!hasAny(marks)) return []
+  const out = new Map<string, MyWord>()
+  for (const root of await loadRoots()) {
+    const learnt = !!marks.learned[root.id]
+    const starred = marks.starred.has(root.id)
+    if (!learnt && !starred) continue
+    const times = [marks.learned[root.id], marks.starred.get(root.id)].filter((t): t is string => !!t).sort()
+    for (const w of root.words) {
+      const key = keyOf('roots', w.key)
+      if (out.has(key)) continue
+      out.set(key, {
+        key,
+        source: 'roots',
+        kind: 'word',
+        word: w.word,
+        meaning: w.meaning,
+        hindi: w.hindi,
+        examples: cleanList(w.examples),
+        synonyms: cleanList(w.synonyms),
+        antonyms: cleanList(w.antonyms),
+        learnt,
+        starred,
+        savedAt: times.at(-1) ?? null,
+      })
+    }
+  }
+  return [...out.values()]
+}
+
 const CHECKLIST_KIND = { vocab: 'word', idiom: 'idiom', phrasal: 'phrasal', oneword: 'oneword' } as const
 
 /** The Daily Checklist's words: everything from the days marked as learnt (those checklists are loaded by the caller). */
@@ -237,7 +271,8 @@ export function hasLocalMarks(): boolean {
     getFavorites('word-bank').size > 0 ||
     any(mnemonicLearn.getProgress().learned, getFavorites(MNEMONIC_BANK_KEY)) ||
     any(hinduLearn.getProgress().learned, getFavorites(HINDU_BANK_KEY)) ||
-    any(usageLearn.getProgress().learned, getFavorites(USAGE_KEY))
+    any(usageLearn.getProgress().learned, getFavorites(USAGE_KEY)) ||
+    any(getRootProgress().learned, getFavorites(ROOT_FAV_KEY))
   )
 }
 
@@ -258,6 +293,7 @@ export async function loadLocalPool(): Promise<LoadedPool> {
     ['phrasal', () => fromStudy('phrasal', 'phrasal', phrasalStudy, loadPhrasal)],
     ['oneword', () => fromStudy('oneword', 'oneword', oneWordStudy, loadOneWord)],
     ['usage', async () => fromUsage()],
+    ['roots', fromRoots],
   ]
   const results = await Promise.allSettled(jobs.map(([, run]) => run()))
   const words: MyWord[] = []
