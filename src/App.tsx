@@ -95,6 +95,9 @@ const SyllogismSolver = lazyPage(() => import('./pages/games/SyllogismSolver'))
 const QuestionBank = lazyPage(() => import('./pages/quant/QuestionBank'))
 const QuestionPlay = lazyPage(() => import('./pages/quant/QuestionPlay'))
 const AddQuestion = lazyPage(() => import('./pages/quant/AddQuestion'))
+const QuantPyqHub = lazyPage(() => import('./pages/quant/pyq/PyqHub'))
+const QuantPyqList = lazyPage(() => import('./pages/quant/pyq/PyqList'))
+const QuantPyqPractice = lazyPage(() => import('./pages/quant/pyq/PyqPractice'))
 const Divisibility = lazyPage(() => import('./pages/games/Divisibility'))
 const PercentDegree = lazyPage(() => import('./pages/games/PercentDegree'))
 const English = lazyPage(() => import('./pages/English'))
@@ -223,6 +226,9 @@ const routeTree = (
           <Route path="/maths/square-cube-roots" element={<SquareCubeRoots />} />
           <Route path="/maths/quadratic-equations" element={<QuadraticEquations />} />
           <Route path="/maths/quadratic-bank" element={<QuadraticBank />} />
+          <Route path="/maths/pyq" element={<QuantPyqHub />} />
+          <Route path="/maths/pyq/:exam" element={<QuantPyqList />} />
+          <Route path="/maths/pyq/:exam/practice" element={<QuantPyqPractice />} />
           <Route path="/maths/arithmetic" element={<Navigate to="/maths" replace />} />
           <Route path="/maths/arithmetic/:chapter" element={<ChapterPractice />} />
           <Route path="/maths/quantity-comparison" element={<QuantityComparison />} />

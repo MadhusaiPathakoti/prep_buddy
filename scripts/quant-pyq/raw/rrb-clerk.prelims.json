@@ -1,0 +1,1687 @@
+[
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "simplification",
+    "q": "25% of 840 + 3/5 of 450 − ? = 228",
+    "options": [
+      "252",
+      "248",
+      "256",
+      "262",
+      "242"
+    ],
+    "answer": 0,
+    "solution": "25% of 840 = 210\n3/5 of 450 = 270\n210 + 270 − ? = 228\n? = 480 − 228 = 252",
+    "check": "0.25*840 + 0.6*450 - 228"
+  },
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "approximation",
+    "q": "What approximate value should come in place of the question mark?\n39.97% of 649.98 + 14.99² ≈ ?",
+    "options": [
+      "465",
+      "485",
+      "505",
+      "525",
+      "445"
+    ],
+    "answer": 1,
+    "solution": "Round off: 40% of 650 + 15²\n= 260 + 225\n= 485",
+    "check": "(() => { const v = 0.3997*649.98 + 14.99**2; const o=[485,465,505,525,445]; return o.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a) })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "missing-series",
+    "q": "What should come in place of the question mark in the series?\n6, 7, 16, 51, 208, ?",
+    "options": [
+      "1025",
+      "1065",
+      "1045",
+      "1005",
+      "1085"
+    ],
+    "answer": 2,
+    "solution": "Pattern: ×1 + 1, ×2 + 2, ×3 + 3, ×4 + 4, ×5 + 5\n• 6×1+1 = 7, 7×2+2 = 16, 16×3+3 = 51, 51×4+4 = 208\n• 208×5 + 5 = 1045",
+    "check": "208*5+5"
+  },
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "quadratic",
+    "q": "In the following question two equations numbered I and II are given. Solve both equations and mark the correct relation between x and y.\nI. x² − 11x + 30 = 0\nII. y² − 15y + 56 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 1,
+    "solution": "I. (x − 5)(x − 6) = 0 → x = 5, 6\nII. (y − 7)(y − 8) = 0 → y = 7, 8\nEvery value of x is smaller than every value of y, so x < y",
+    "check": "rel(roots(1,-11,30), roots(1,-15,56))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "profit-loss",
+    "q": "A shopkeeper marks an article 40% above its cost price and allows a discount of 15% on the marked price. If he earns a profit of ₹ 57, what is the cost price of the article?",
+    "options": [
+      "₹ 280",
+      "₹ 320",
+      "₹ 350",
+      "₹ 300",
+      "₹ 250"
+    ],
+    "answer": 3,
+    "solution": "Let CP = 100. MP = 140\nSP = 140 × 0.85 = 119 → profit = 19%\n19% of CP = 57 → CP = 57 × 100/19 = ₹ 300\nShortcut: net effect of +40% and −15% = 40 − 15 − 6 = 19%",
+    "check": "57/(1.4*0.85-1)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "time-work",
+    "q": "A can finish a piece of work in 12 days and B can finish it in 18 days. They work together for 4 days and then A leaves. In how many days will B finish the remaining work?",
+    "options": [
+      "6 days",
+      "9 days",
+      "10 days",
+      "7 days",
+      "8 days"
+    ],
+    "answer": 4,
+    "solution": "Total work = LCM(12, 18) = 36 units; A = 3 units/day, B = 2 units/day\nIn 4 days together: 4 × 5 = 20 units\nRemaining = 16 units; B alone takes 16/2 = 8 days",
+    "check": "(1-4*(1/12+1/18))*18"
+  },
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "average-age",
+    "q": "Four years ago the average age of a family of 6 members was 25 years. A baby has been born since then, and the average age of the family today is still 25 years. What is the present age of the baby (in years)?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "1.5",
+      "2.5"
+    ],
+    "answer": 0,
+    "solution": "Total age 4 years ago = 6 × 25 = 150\nToday the 6 members total 150 + 6 × 4 = 174\nToday the 7 members total 7 × 25 = 175\nBaby = 175 − 174 = 1 year",
+    "check": "7*25 - 6*(25+4)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "simplification",
+    "q": "(17)² − (13)² + √1764 = ?",
+    "options": [
+      "158",
+      "162",
+      "172",
+      "152",
+      "166"
+    ],
+    "answer": 1,
+    "solution": "17² − 13² = (17 + 13)(17 − 13) = 30 × 4 = 120\n√1764 = 42\n120 + 42 = 162",
+    "check": "17**2 - 13**2 + Math.sqrt(1764)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "approximation",
+    "q": "What approximate value should come in place of the question mark?\n1299.98 ÷ 25.01 × 7.99 ≈ ?",
+    "options": [
+      "380",
+      "450",
+      "416",
+      "490",
+      "360"
+    ],
+    "answer": 2,
+    "solution": "Round off: 1300 ÷ 25 × 8\n= 52 × 8\n= 416",
+    "check": "(() => { const v = 1299.98/25.01*7.99; const o=[416,380,450,490,360]; return o.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a) })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "wrong-series",
+    "q": "Find the wrong number in the series.\n3, 5, 9, 17, 33, 66, 129",
+    "options": [
+      "5",
+      "17",
+      "33",
+      "66",
+      "129"
+    ],
+    "answer": 3,
+    "solution": "Pattern: each term = previous × 2 − 1\n• 3 → 5 → 9 → 17 → 33 → 65 → 129\nSo 66 should be 65",
+    "check": "(() => { const g=[3,5,9,17,33,66,129]; const f=(t,i)=>2*t-1; let t=g[0]; for (let i=1;i<g.length;i++){ t=f(t,i); if (Math.abs(g[i]-t)>1e-9) return g[i] } return null })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "ratio",
+    "q": "A and B start a business with ₹ 15000 and ₹ 20000 respectively. After 4 months A invests ₹ 5000 more. At the end of the year the total profit is ₹ 11500. What is B's share?",
+    "options": [
+      "₹ 5500",
+      "₹ 6500",
+      "₹ 5800",
+      "₹ 6200",
+      "₹ 6000"
+    ],
+    "answer": 4,
+    "solution": "A's capital-months = 15000 × 4 + 20000 × 8 = 2,20,000\nB's capital-months = 20000 × 12 = 2,40,000\nRatio A : B = 11 : 12\nB's share = 11500 × 12/23 = ₹ 6000",
+    "check": "11500*240000/(15000*4+20000*8+240000)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "speed-distance",
+    "q": "A train 240 m long crosses a pole in 16 seconds. How many seconds will it take to cross a platform 360 m long?",
+    "options": [
+      "40",
+      "36",
+      "42",
+      "45",
+      "32"
+    ],
+    "answer": 0,
+    "solution": "Speed = 240/16 = 15 m/s\nDistance to cross the platform = 240 + 360 = 600 m\nTime = 600/15 = 40 seconds",
+    "check": "(240+360)/(240/16)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "si-ci",
+    "q": "What is the difference between the compound interest and the simple interest on ₹ 12000 for 2 years at 10% per annum?",
+    "options": [
+      "₹ 100",
+      "₹ 120",
+      "₹ 144",
+      "₹ 110",
+      "₹ 132"
+    ],
+    "answer": 1,
+    "solution": "For 2 years, CI − SI = P × (R/100)²\n= 12000 × (10/100)² = 12000 × 0.01 = ₹ 120",
+    "check": "12000*(1.1**2-1) - 12000*0.1*2"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "mixture",
+    "q": "A 60-litre mixture contains milk and water in the ratio 7 : 3. How much water must be added to make the ratio 3 : 2?",
+    "options": [
+      "8 litres",
+      "12 litres",
+      "10 litres",
+      "15 litres",
+      "6 litres"
+    ],
+    "answer": 2,
+    "solution": "Milk = 42 L, water = 18 L\nMilk stays 42 L; for 3 : 2, water must be 42 × 2/3 = 28 L\nWater to add = 28 − 18 = 10 litres",
+    "check": "42*2/3 - 18"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of laptops sold by five stores in January and February",
+      "head": [
+        "Store",
+        "January",
+        "February"
+      ],
+      "rows": [
+        [
+          "A",
+          240,
+          300
+        ],
+        [
+          "B",
+          180,
+          245
+        ],
+        [
+          "C",
+          320,
+          280
+        ],
+        [
+          "D",
+          150,
+          175
+        ],
+        [
+          "E",
+          260,
+          345
+        ]
+      ]
+    },
+    "q": "The total number of laptops sold by stores B and D together in February is what percent of the total sold by stores A and C together in January?",
+    "options": [
+      "70%",
+      "80%",
+      "72.5%",
+      "75%",
+      "77.5%"
+    ],
+    "answer": 3,
+    "solution": "B + D in February = 245 + 175 = 420\nA + C in January = 240 + 320 = 560\n420/560 × 100 = 75%",
+    "check": "(245+175)/(240+320)*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of laptops sold by five stores in January and February",
+      "head": [
+        "Store",
+        "January",
+        "February"
+      ],
+      "rows": [
+        [
+          "A",
+          240,
+          300
+        ],
+        [
+          "B",
+          180,
+          245
+        ],
+        [
+          "C",
+          320,
+          280
+        ],
+        [
+          "D",
+          150,
+          175
+        ],
+        [
+          "E",
+          260,
+          345
+        ]
+      ]
+    },
+    "q": "What is the average number of laptops sold by all five stores in February?",
+    "options": [
+      "259",
+      "273",
+      "265",
+      "279",
+      "269"
+    ],
+    "answer": 4,
+    "solution": "February total = 300 + 245 + 280 + 175 + 345 = 1345\nAverage = 1345/5 = 269",
+    "check": "(300+245+280+175+345)/5"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of laptops sold by five stores in January and February",
+      "head": [
+        "Store",
+        "January",
+        "February"
+      ],
+      "rows": [
+        [
+          "A",
+          240,
+          300
+        ],
+        [
+          "B",
+          180,
+          245
+        ],
+        [
+          "C",
+          320,
+          280
+        ],
+        [
+          "D",
+          150,
+          175
+        ],
+        [
+          "E",
+          260,
+          345
+        ]
+      ]
+    },
+    "q": "What is the ratio of the total laptops sold by store A in both months together to the total sold by store E in both months together?",
+    "options": [
+      "108 : 121",
+      "121 : 108",
+      "27 : 31",
+      "12 : 13",
+      "9 : 11"
+    ],
+    "answer": 0,
+    "solution": "A = 240 + 300 = 540\nE = 260 + 345 = 605\n540 : 605 = 108 : 121 (dividing by 5)",
+    "check": "(() => { const a=240+300, b=260+345; const g=(x,y)=>y?g(y,x%y):x; const h=g(a,b); return a/h+' : '+b/h })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of laptops sold by five stores in January and February",
+      "head": [
+        "Store",
+        "January",
+        "February"
+      ],
+      "rows": [
+        [
+          "A",
+          240,
+          300
+        ],
+        [
+          "B",
+          180,
+          245
+        ],
+        [
+          "C",
+          320,
+          280
+        ],
+        [
+          "D",
+          150,
+          175
+        ],
+        [
+          "E",
+          260,
+          345
+        ]
+      ]
+    },
+    "q": "By what percent did the sales of store D increase from January to February?",
+    "options": [
+      "20%",
+      "16.67%",
+      "14.28%",
+      "25%",
+      "12.5%"
+    ],
+    "answer": 1,
+    "solution": "Increase = 175 − 150 = 25\n25/150 × 100 = 16.67%",
+    "check": "(175-150)/150*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of laptops sold by five stores in January and February",
+      "head": [
+        "Store",
+        "January",
+        "February"
+      ],
+      "rows": [
+        [
+          "A",
+          240,
+          300
+        ],
+        [
+          "B",
+          180,
+          245
+        ],
+        [
+          "C",
+          320,
+          280
+        ],
+        [
+          "D",
+          150,
+          175
+        ],
+        [
+          "E",
+          260,
+          345
+        ]
+      ]
+    },
+    "q": "The sales of store C in February are what percent less than its sales in January?",
+    "options": [
+      "10%",
+      "14%",
+      "12.5%",
+      "15%",
+      "11.25%"
+    ],
+    "answer": 2,
+    "solution": "Decrease = 320 − 280 = 40\n40/320 × 100 = 12.5%",
+    "check": "(320-280)/320*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "simplification",
+    "q": "48% of 750 − ?% of 480 = 240",
+    "options": [
+      "20",
+      "30",
+      "35",
+      "25",
+      "15"
+    ],
+    "answer": 3,
+    "solution": "48% of 750 = 360\n360 − 240 = 120 = ?% of 480\n? = 120/480 × 100 = 25",
+    "check": "(0.48*750-240)/480*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "probability",
+    "q": "A bag contains 5 red, 4 blue and 3 green balls. Two balls are drawn at random. What is the probability that both balls are of the same colour?",
+    "options": [
+      "17/66",
+      "7/22",
+      "5/33",
+      "13/66",
+      "19/66"
+    ],
+    "answer": 4,
+    "solution": "Total ways = 12C2 = 66\nSame colour = 5C2 + 4C2 + 3C2 = 10 + 6 + 3 = 19\nProbability = 19/66",
+    "check": "(nCr(5,2)+nCr(4,2)+nCr(3,2))/nCr(12,2)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "approximation",
+    "q": "What approximate value should come in place of the question mark?\n√1023.9 × 5.98 + 17.02² ≈ ?",
+    "options": [
+      "481",
+      "461",
+      "501",
+      "441",
+      "521"
+    ],
+    "answer": 0,
+    "solution": "Round off: √1024 × 6 + 17²\n= 32 × 6 + 289\n= 192 + 289 = 481",
+    "check": "(() => { const v = Math.sqrt(1023.9)*5.98 + 17.02**2; const o=[481,461,501,441,521]; return o.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a) })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "missing-series",
+    "q": "What should come in place of the question mark in the series?\n1250, 1000, 800, 640, 512, ?",
+    "options": [
+      "412.8",
+      "409.6",
+      "400",
+      "420",
+      "396.8"
+    ],
+    "answer": 1,
+    "solution": "Each term = previous × 0.8 (a 20% decrease)\n512 × 0.8 = 409.6",
+    "check": "512*0.8"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "quadratic",
+    "q": "In the following question two equations numbered I and II are given. Solve both equations and mark the correct relation between x and y.\nI. 2x² + 11x + 15 = 0\nII. y² + 7y + 12 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 2,
+    "solution": "I. 2x² + 6x + 5x + 15 = 0 → (2x + 5)(x + 3) = 0 → x = −2.5, −3\nII. (y + 3)(y + 4) = 0 → y = −3, −4\nCompare: −2.5 > −3, −2.5 > −4, −3 = −3, −3 > −4\nSo x ≥ y",
+    "check": "rel(roots(2,11,15), roots(1,7,12))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "percentage",
+    "q": "In an election between two candidates, 10% of the votes cast were invalid. The winner got 60% of the valid votes and won by 3600 votes. How many votes were cast in total?",
+    "options": [
+      "18000",
+      "24000",
+      "20000",
+      "22500",
+      "16000"
+    ],
+    "answer": 2,
+    "solution": "Winner 60%, loser 40% of valid votes → margin = 20% of valid votes = 3600\nValid votes = 18000\nValid = 90% of total → total = 18000/0.9 = 20000",
+    "check": "3600/0.2/0.9"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "speed-distance",
+    "q": "The speed of a boat in still water is 15 km/hr and the speed of the stream is 3 km/hr. The boat goes 54 km downstream and comes back. What is the total time taken (in hours)?",
+    "options": [
+      "8",
+      "7",
+      "6.5",
+      "7.5",
+      "9"
+    ],
+    "answer": 3,
+    "solution": "Downstream speed = 18 km/hr → 54/18 = 3 hours\nUpstream speed = 12 km/hr → 54/12 = 4.5 hours\nTotal = 7.5 hours",
+    "check": "54/18 + 54/12"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "mensuration",
+    "q": "The perimeter of a rectangle is 64 cm and its length and breadth are in the ratio 5 : 3. What is its area?",
+    "options": [
+      "225 cm²",
+      "256 cm²",
+      "200 cm²",
+      "270 cm²",
+      "240 cm²"
+    ],
+    "answer": 4,
+    "solution": "l + b = 64/2 = 32\nl = 32 × 5/8 = 20 cm, b = 12 cm\nArea = 20 × 12 = 240 cm²",
+    "check": "(32*5/8)*(32*3/8)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "average-age",
+    "q": "The average of seven consecutive even numbers is 48. What is the product of the smallest and the largest of these numbers?",
+    "options": [
+      "2268",
+      "2240",
+      "2304",
+      "2208",
+      "2296"
+    ],
+    "answer": 0,
+    "solution": "The middle (4th) number = average = 48\nSmallest = 48 − 6 = 42, largest = 48 + 6 = 54\nProduct = 42 × 54 = 2268",
+    "check": "(48-6)*(48+6)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "simplification",
+    "q": "3³ × 4 ÷ 6 + 15% of 340 = ?",
+    "options": [
+      "72",
+      "69",
+      "66",
+      "75",
+      "63"
+    ],
+    "answer": 1,
+    "solution": "3³ × 4 ÷ 6 = 27 × 4 ÷ 6 = 18\n15% of 340 = 51\n18 + 51 = 69",
+    "check": "27*4/6 + 0.15*340"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "approximation",
+    "q": "What approximate value should come in place of the question mark?\n59.99% of 449.97 − 21.01 × 4.98 ≈ ?",
+    "options": [
+      "145",
+      "185",
+      "165",
+      "205",
+      "125"
+    ],
+    "answer": 2,
+    "solution": "Round off: 60% of 450 − 21 × 5\n= 270 − 105\n= 165",
+    "check": "(() => { const v = 0.5999*449.97 - 21.01*4.98; const o=[165,145,185,205,125]; return o.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a) })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "wrong-series",
+    "q": "Find the wrong number in the series.\n8, 12, 21, 37, 62, 99, 147",
+    "options": [
+      "12",
+      "37",
+      "62",
+      "99",
+      "147"
+    ],
+    "answer": 3,
+    "solution": "Differences are squares: +2², +3², +4², +5², +6², +7²\n• 8, 12, 21, 37, 62, 98, 147\nSo 99 should be 98",
+    "check": "(() => { const g=[8,12,21,37,62,99,147]; const f=(t,i)=>t+(i+1)**2; let t=g[0]; for (let i=1;i<g.length;i++){ t=f(t,i); if (Math.abs(g[i]-t)>1e-9) return g[i] } return null })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "quadratic",
+    "q": "In the following question two equations numbered I and II are given. Solve both equations and mark the correct relation between x and y.\nI. x² = 81\nII. y² − 18y + 81 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 3,
+    "solution": "I. x = +9, −9\nII. (y − 9)² = 0 → y = 9\nCompare: 9 = 9 and −9 < 9\nSo x ≤ y",
+    "check": "rel(roots(1,0,-81), roots(1,-18,81))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "profit-loss",
+    "q": "A man sold two articles for ₹ 1200 each. On one he gained 20% and on the other he lost 20%. What is his overall gain or loss?",
+    "options": [
+      "₹ 120 loss",
+      "₹ 80 loss",
+      "₹ 100 gain",
+      "No profit no loss",
+      "₹ 100 loss"
+    ],
+    "answer": 4,
+    "solution": "CP of first = 1200/1.2 = ₹ 1000\nCP of second = 1200/0.8 = ₹ 1500\nTotal CP = 2500, total SP = 2400 → loss of ₹ 100",
+    "check": "(() => { const cp = 1200/1.2 + 1200/0.8; const d = 2400 - cp; return d < 0 ? \"₹ \" + Math.round(-d) + \" loss\" : \"₹ \" + Math.round(d) + \" gain\" })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "time-work",
+    "q": "Pipe A can fill a tank in 20 hours and pipe B in 30 hours, while pipe C can empty the full tank in 60 hours. If all three are opened together, in how many hours will the empty tank be filled?",
+    "options": [
+      "15",
+      "12",
+      "18",
+      "16",
+      "20"
+    ],
+    "answer": 0,
+    "solution": "Tank = LCM(20, 30, 60) = 60 units\nA = 3, B = 2, C = −1 unit/hour → net 4 units/hour\nTime = 60/4 = 15 hours",
+    "check": "1/(1/20+1/30-1/60)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "average-age",
+    "q": "The present ages of A and B are in the ratio 4 : 5. After 6 years the ratio will be 5 : 6. What is A's present age (in years)?",
+    "options": [
+      "20",
+      "24",
+      "28",
+      "30",
+      "32"
+    ],
+    "answer": 1,
+    "solution": "Let ages be 4k and 5k\n(4k + 6)/(5k + 6) = 5/6 → 24k + 36 = 25k + 30 → k = 6\nA = 4 × 6 = 24 years",
+    "check": "4*((36-30)/(25-24))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: number of boys and girls enrolled in five coaching institutes",
+      "head": [
+        "Institute",
+        "Boys",
+        "Girls"
+      ],
+      "rows": [
+        [
+          "P",
+          450,
+          350
+        ],
+        [
+          "Q",
+          520,
+          480
+        ],
+        [
+          "R",
+          380,
+          420
+        ],
+        [
+          "S",
+          600,
+          400
+        ],
+        [
+          "T",
+          480,
+          320
+        ]
+      ]
+    },
+    "q": "The total number of students in institute R is what percent of the total number of students in institute S?",
+    "options": [
+      "75%",
+      "85%",
+      "80%",
+      "70%",
+      "90%"
+    ],
+    "answer": 2,
+    "solution": "R = 380 + 420 = 800\nS = 600 + 400 = 1000\n800/1000 × 100 = 80%",
+    "check": "(380+420)/(600+400)*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: number of boys and girls enrolled in five coaching institutes",
+      "head": [
+        "Institute",
+        "Boys",
+        "Girls"
+      ],
+      "rows": [
+        [
+          "P",
+          450,
+          350
+        ],
+        [
+          "Q",
+          520,
+          480
+        ],
+        [
+          "R",
+          380,
+          420
+        ],
+        [
+          "S",
+          600,
+          400
+        ],
+        [
+          "T",
+          480,
+          320
+        ]
+      ]
+    },
+    "q": "What is the ratio of the boys in institutes P and T together to the girls in institutes Q and S together?",
+    "options": [
+      "88 : 93",
+      "31 : 29",
+      "9 : 8",
+      "93 : 88",
+      "91 : 86"
+    ],
+    "answer": 3,
+    "solution": "Boys in P + T = 450 + 480 = 930\nGirls in Q + S = 480 + 400 = 880\n930 : 880 = 93 : 88",
+    "check": "(() => { const a=450+480, b=480+400; const g=(x,y)=>y?g(y,x%y):x; const h=g(a,b); return a/h+' : '+b/h })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: number of boys and girls enrolled in five coaching institutes",
+      "head": [
+        "Institute",
+        "Boys",
+        "Girls"
+      ],
+      "rows": [
+        [
+          "P",
+          450,
+          350
+        ],
+        [
+          "Q",
+          520,
+          480
+        ],
+        [
+          "R",
+          380,
+          420
+        ],
+        [
+          "S",
+          600,
+          400
+        ],
+        [
+          "T",
+          480,
+          320
+        ]
+      ]
+    },
+    "q": "What is the average number of girls per institute?",
+    "options": [
+      "384",
+      "404",
+      "398",
+      "390",
+      "394"
+    ],
+    "answer": 4,
+    "solution": "Girls = 350 + 480 + 420 + 400 + 320 = 1970\nAverage = 1970/5 = 394",
+    "check": "(350+480+420+400+320)/5"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: number of boys and girls enrolled in five coaching institutes",
+      "head": [
+        "Institute",
+        "Boys",
+        "Girls"
+      ],
+      "rows": [
+        [
+          "P",
+          450,
+          350
+        ],
+        [
+          "Q",
+          520,
+          480
+        ],
+        [
+          "R",
+          380,
+          420
+        ],
+        [
+          "S",
+          600,
+          400
+        ],
+        [
+          "T",
+          480,
+          320
+        ]
+      ]
+    },
+    "q": "In institute S, 35% of the boys and 40% of the girls cleared the exam. How many students of institute S cleared the exam?",
+    "options": [
+      "370",
+      "350",
+      "380",
+      "360",
+      "390"
+    ],
+    "answer": 0,
+    "solution": "Boys cleared = 35% of 600 = 210\nGirls cleared = 40% of 400 = 160\nTotal = 370",
+    "check": "0.35*600 + 0.4*400"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: number of boys and girls enrolled in five coaching institutes",
+      "head": [
+        "Institute",
+        "Boys",
+        "Girls"
+      ],
+      "rows": [
+        [
+          "P",
+          450,
+          350
+        ],
+        [
+          "Q",
+          520,
+          480
+        ],
+        [
+          "R",
+          380,
+          420
+        ],
+        [
+          "S",
+          600,
+          400
+        ],
+        [
+          "T",
+          480,
+          320
+        ]
+      ]
+    },
+    "q": "What is the difference between the total number of boys and the total number of girls in all five institutes?",
+    "options": [
+      "440",
+      "460",
+      "480",
+      "420",
+      "500"
+    ],
+    "answer": 1,
+    "solution": "Boys = 450 + 520 + 380 + 600 + 480 = 2430\nGirls = 1970\nDifference = 2430 − 1970 = 460",
+    "check": "(450+520+380+600+480)-(350+480+420+400+320)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "simplification",
+    "q": "(√289 + √361) × 6 − 20% of 330 = ?",
+    "options": [
+      "144",
+      "156",
+      "150",
+      "160",
+      "140"
+    ],
+    "answer": 2,
+    "solution": "√289 = 17, √361 = 19 → 36 × 6 = 216\n20% of 330 = 66\n216 − 66 = 150",
+    "check": "(Math.sqrt(289)+Math.sqrt(361))*6 - 0.2*330"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "missing-series",
+    "q": "What should come in place of the question mark in the series?\n7, 8, 12, 21, 37, ?",
+    "options": [
+      "58",
+      "64",
+      "60",
+      "62",
+      "66"
+    ],
+    "answer": 3,
+    "solution": "Differences: +1², +2², +3², +4², +5²\n37 + 25 = 62",
+    "check": "37 + 5**2"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "approximation",
+    "q": "What approximate value should come in place of the question mark?\n7.99² + 11.02 × 14.97 − 99.99 ≈ ?",
+    "options": [
+      "119",
+      "139",
+      "149",
+      "109",
+      "129"
+    ],
+    "answer": 4,
+    "solution": "Round off: 8² + 11 × 15 − 100\n= 64 + 165 − 100\n= 129",
+    "check": "(() => { const v = 7.99**2 + 11.02*14.97 - 99.99; const o=[129,119,139,149,109]; return o.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a) })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "quadratic",
+    "q": "In the following question two equations numbered I and II are given. Solve both equations and mark the correct relation between x and y.\nI. x² − 3x − 40 = 0\nII. y² + 9y + 20 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 4,
+    "solution": "I. (x − 8)(x + 5) = 0 → x = 8, −5\nII. (y + 4)(y + 5) = 0 → y = −4, −5\nx = 8 is greater than both y, but x = −5 is less than y = −4\nSo no fixed relation can be established",
+    "check": "rel(roots(1,-3,-40), roots(1,9,20))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "si-ci",
+    "q": "A sum of money amounts to ₹ 8820 in 2 years at 5% per annum compound interest. What is the sum?",
+    "options": [
+      "₹ 8000",
+      "₹ 7800",
+      "₹ 8200",
+      "₹ 7500",
+      "₹ 8400"
+    ],
+    "answer": 0,
+    "solution": "Amount = P × (1.05)² = 1.1025P\nP = 8820/1.1025 = ₹ 8000",
+    "check": "8820/1.05**2"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "speed-distance",
+    "q": "Two trains 180 m and 220 m long run in opposite directions at 54 km/hr and 90 km/hr. In how many seconds will they cross each other?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "15",
+      "9"
+    ],
+    "answer": 1,
+    "solution": "Relative speed = 54 + 90 = 144 km/hr = 144 × 5/18 = 40 m/s\nDistance = 180 + 220 = 400 m\nTime = 400/40 = 10 seconds",
+    "check": "(180+220)/((54+90)*5/18)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "mixture",
+    "q": "In what ratio should rice costing ₹ 42 per kg be mixed with rice costing ₹ 54 per kg so that the mixture is worth ₹ 50 per kg?",
+    "options": [
+      "2 : 1",
+      "2 : 3",
+      "1 : 2",
+      "3 : 4",
+      "1 : 3"
+    ],
+    "answer": 2,
+    "solution": "By alligation:\n• cheaper : dearer = (54 − 50) : (50 − 42) = 4 : 8\n= 1 : 2",
+    "check": "(() => { const a=54-50, b=50-42; const g=(x,y)=>y?g(y,x%y):x; const h=g(a,b); return a/h+' : '+b/h })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "probability",
+    "q": "Two dice are thrown together. What is the probability that the sum of the numbers on them is 8?",
+    "options": [
+      "1/6",
+      "7/36",
+      "1/9",
+      "5/36",
+      "1/12"
+    ],
+    "answer": 3,
+    "solution": "Favourable: (2,6), (3,5), (4,4), (5,3), (6,2) = 5\nTotal outcomes = 36\nProbability = 5/36",
+    "check": "(() => { let n=0; for (let a=1;a<=6;a++) for (let b=1;b<=6;b++) if (a+b===8) n++; return n/36 })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "percentage",
+    "q": "A's salary is 25% more than B's salary. By what percent is B's salary less than A's salary?",
+    "options": [
+      "25%",
+      "18%",
+      "22.5%",
+      "15%",
+      "20%"
+    ],
+    "answer": 4,
+    "solution": "Let B = 100, then A = 125\nB is less by 25/125 × 100 = 20%",
+    "check": "25/125*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "simplification",
+    "q": "1.5 × 64 + 2/7 of 343 − ? = 150",
+    "options": [
+      "44",
+      "46",
+      "42",
+      "48",
+      "40"
+    ],
+    "answer": 0,
+    "solution": "1.5 × 64 = 96\n2/7 of 343 = 98\n96 + 98 − ? = 150 → ? = 194 − 150 = 44",
+    "check": "1.5*64 + 2/7*343 - 150"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "approximation",
+    "q": "What approximate value should come in place of the question mark?\n(24.97% of 1199.9) ÷ 6.01 + 34.98 ≈ ?",
+    "options": [
+      "75",
+      "85",
+      "95",
+      "65",
+      "105"
+    ],
+    "answer": 1,
+    "solution": "Round off: 25% of 1200 = 300\n300 ÷ 6 = 50\n50 + 35 = 85",
+    "check": "(() => { const v = 0.2497*1199.9/6.01 + 34.98; const o=[85,75,95,65,105]; return o.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a) })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "missing-series",
+    "q": "What should come in place of the question mark in the series?\n120, 60, 60, 90, 180, ?",
+    "options": [
+      "360",
+      "400",
+      "450",
+      "540",
+      "420"
+    ],
+    "answer": 2,
+    "solution": "Pattern: ×0.5, ×1, ×1.5, ×2, ×2.5\n180 × 2.5 = 450",
+    "check": "180*2.5"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "wrong-series",
+    "q": "Find the wrong number in the series.\n5, 11, 24, 51, 108, 217, 440",
+    "options": [
+      "11",
+      "24",
+      "217",
+      "108",
+      "440"
+    ],
+    "answer": 3,
+    "solution": "Pattern: ×2 + 1, ×2 + 2, ×2 + 3, ×2 + 4, ×2 + 5, ×2 + 6\n• 5, 11, 24, 51, 106, 217, 440\nSo 108 should be 106",
+    "check": "(() => { const g=[5,11,24,51,108,217,440]; const f=(t,i)=>2*t+i; let t=g[0]; for (let i=1;i<g.length;i++){ t=f(t,i); if (Math.abs(g[i]-t)>1e-9) return g[i] } return null })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "quadratic",
+    "q": "In the following question two equations numbered I and II are given. Solve both equations and mark the correct relation between x and y.\nI. 3x² − 17x + 20 = 0\nII. 4y² − 4y − 3 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 0,
+    "solution": "I. 3x² − 12x − 5x + 20 = 0 → (3x − 5)(x − 4) = 0 → x = 5/3, 4\nII. 4y² − 6y + 2y − 3 = 0 → (2y − 3)(2y + 1) = 0 → y = 1.5, −0.5\nSmallest x (1.67) is greater than largest y (1.5), so x > y",
+    "check": "rel(roots(3,-17,20), roots(4,-4,-3))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "ratio",
+    "q": "₹ 5600 is divided among A, B and C such that A : B = 2 : 3 and B : C = 4 : 5. What is C's share?",
+    "options": [
+      "₹ 1920",
+      "₹ 2000",
+      "₹ 2250",
+      "₹ 2800",
+      "₹ 2400"
+    ],
+    "answer": 4,
+    "solution": "A : B : C = 8 : 12 : 15 (make B common)\nTotal parts = 35\nC = 5600 × 15/35 = ₹ 2400",
+    "check": "5600*15/(8+12+15)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "average-age",
+    "q": "The average marks of 40 students in a class is 62. When the marks of the top 5 students, whose average is 83, are removed, what is the average of the remaining students?",
+    "options": [
+      "59",
+      "58",
+      "60",
+      "57.5",
+      "59.5"
+    ],
+    "answer": 0,
+    "solution": "Total = 40 × 62 = 2480\nTop 5 total = 5 × 83 = 415\nRemaining average = (2480 − 415)/35 = 2065/35 = 59",
+    "check": "(40*62-5*83)/35"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: distribution of 3600 employees of a company across six departments, with the male : female ratio in each",
+      "head": [
+        "Department",
+        "Employees (%)",
+        "Male : Female"
+      ],
+      "rows": [
+        [
+          "HR",
+          12,
+          "5 : 4"
+        ],
+        [
+          "Sales",
+          25,
+          "7 : 5"
+        ],
+        [
+          "Marketing",
+          18,
+          "5 : 3"
+        ],
+        [
+          "Finance",
+          15,
+          "2 : 1"
+        ],
+        [
+          "IT",
+          20,
+          "5 : 4"
+        ],
+        [
+          "Operations",
+          10,
+          "7 : 5"
+        ]
+      ]
+    },
+    "q": "What is the total number of female employees in the Sales and IT departments together?",
+    "options": [
+      "675",
+      "695",
+      "715",
+      "705",
+      "685"
+    ],
+    "answer": 1,
+    "solution": "Sales = 25% of 3600 = 900 → females = 900 × 5/12 = 375\nIT = 20% of 3600 = 720 → females = 720 × 4/9 = 320\nTotal = 375 + 320 = 695",
+    "check": "0.25*3600*5/12 + 0.2*3600*4/9"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: distribution of 3600 employees of a company across six departments, with the male : female ratio in each",
+      "head": [
+        "Department",
+        "Employees (%)",
+        "Male : Female"
+      ],
+      "rows": [
+        [
+          "HR",
+          12,
+          "5 : 4"
+        ],
+        [
+          "Sales",
+          25,
+          "7 : 5"
+        ],
+        [
+          "Marketing",
+          18,
+          "5 : 3"
+        ],
+        [
+          "Finance",
+          15,
+          "2 : 1"
+        ],
+        [
+          "IT",
+          20,
+          "5 : 4"
+        ],
+        [
+          "Operations",
+          10,
+          "7 : 5"
+        ]
+      ]
+    },
+    "q": "The number of male employees in Finance is what percent of the total number of employees in Marketing?",
+    "options": [
+      "50%",
+      "60%",
+      "55.56%",
+      "52.5%",
+      "58.33%"
+    ],
+    "answer": 2,
+    "solution": "Finance = 540 → males = 540 × 2/3 = 360\nMarketing = 18% of 3600 = 648\n360/648 × 100 = 55.56%",
+    "check": "0.15*3600*2/3/(0.18*3600)*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: distribution of 3600 employees of a company across six departments, with the male : female ratio in each",
+      "head": [
+        "Department",
+        "Employees (%)",
+        "Male : Female"
+      ],
+      "rows": [
+        [
+          "HR",
+          12,
+          "5 : 4"
+        ],
+        [
+          "Sales",
+          25,
+          "7 : 5"
+        ],
+        [
+          "Marketing",
+          18,
+          "5 : 3"
+        ],
+        [
+          "Finance",
+          15,
+          "2 : 1"
+        ],
+        [
+          "IT",
+          20,
+          "5 : 4"
+        ],
+        [
+          "Operations",
+          10,
+          "7 : 5"
+        ]
+      ]
+    },
+    "q": "What is the difference between the number of male employees in Sales and the number of female employees in Marketing?",
+    "options": [
+      "272",
+      "292",
+      "262",
+      "282",
+      "302"
+    ],
+    "answer": 3,
+    "solution": "Males in Sales = 900 × 7/12 = 525\nFemales in Marketing = 648 × 3/8 = 243\nDifference = 525 − 243 = 282",
+    "check": "0.25*3600*7/12 - 0.18*3600*3/8"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: distribution of 3600 employees of a company across six departments, with the male : female ratio in each",
+      "head": [
+        "Department",
+        "Employees (%)",
+        "Male : Female"
+      ],
+      "rows": [
+        [
+          "HR",
+          12,
+          "5 : 4"
+        ],
+        [
+          "Sales",
+          25,
+          "7 : 5"
+        ],
+        [
+          "Marketing",
+          18,
+          "5 : 3"
+        ],
+        [
+          "Finance",
+          15,
+          "2 : 1"
+        ],
+        [
+          "IT",
+          20,
+          "5 : 4"
+        ],
+        [
+          "Operations",
+          10,
+          "7 : 5"
+        ]
+      ]
+    },
+    "q": "What is the average number of employees in the HR, Finance and Operations departments?",
+    "options": [
+      "432",
+      "456",
+      "440",
+      "468",
+      "444"
+    ],
+    "answer": 4,
+    "solution": "HR = 432, Finance = 540, Operations = 360\nAverage = (432 + 540 + 360)/3 = 1332/3 = 444",
+    "check": "(0.12+0.15+0.10)*3600/3"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: distribution of 3600 employees of a company across six departments, with the male : female ratio in each",
+      "head": [
+        "Department",
+        "Employees (%)",
+        "Male : Female"
+      ],
+      "rows": [
+        [
+          "HR",
+          12,
+          "5 : 4"
+        ],
+        [
+          "Sales",
+          25,
+          "7 : 5"
+        ],
+        [
+          "Marketing",
+          18,
+          "5 : 3"
+        ],
+        [
+          "Finance",
+          15,
+          "2 : 1"
+        ],
+        [
+          "IT",
+          20,
+          "5 : 4"
+        ],
+        [
+          "Operations",
+          10,
+          "7 : 5"
+        ]
+      ]
+    },
+    "q": "What is the central angle (in degrees) of the sector for the IT department in the pie chart?",
+    "options": [
+      "72",
+      "64.8",
+      "54",
+      "90",
+      "43.2"
+    ],
+    "answer": 0,
+    "solution": "Central angle = 20% of 360°\n= 72°",
+    "check": "0.2*360"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "simplification",
+    "q": "?% of 1250 + 35% of 840 = 619",
+    "options": [
+      "24",
+      "26",
+      "28",
+      "22",
+      "30"
+    ],
+    "answer": 1,
+    "solution": "35% of 840 = 294\n?% of 1250 = 619 − 294 = 325\n? = 325/1250 × 100 = 26",
+    "check": "(619-0.35*840)/1250*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "si-ci",
+    "q": "The simple interest on a sum at 8% per annum for 3 years is ₹ 2880. What will be the compound interest on the same sum at the same rate for 2 years?",
+    "options": [
+      "₹ 1920",
+      "₹ 2016",
+      "₹ 1996.8",
+      "₹ 1984",
+      "₹ 2073.6"
+    ],
+    "answer": 2,
+    "solution": "P = 2880 × 100/(8 × 3) = ₹ 12000\nCI = 12000 × (1.08² − 1) = 12000 × 0.1664 = ₹ 1996.8",
+    "check": "(2880*100/24)*(1.08**2-1)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "approximation",
+    "q": "What approximate value should come in place of the question mark?\n44.98 × 12.02 ÷ 8.99 + 129.97 ≈ ?",
+    "options": [
+      "170",
+      "210",
+      "230",
+      "190",
+      "150"
+    ],
+    "answer": 3,
+    "solution": "Round off: 45 × 12 ÷ 9 + 130\n= 60 + 130\n= 190",
+    "check": "(() => { const v = 44.98*12.02/8.99 + 129.97; const o=[190,170,210,230,150]; return o.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a) })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "missing-series",
+    "q": "What should come in place of the question mark in the series?\n17, 19, 23, 29, 31, 37, ?",
+    "options": [
+      "39",
+      "43",
+      "47",
+      "40",
+      "41"
+    ],
+    "answer": 4,
+    "solution": "The terms are consecutive prime numbers\nThe prime after 37 is 41",
+    "check": "(() => { const p=n=>{for(let d=2;d*d<=n;d++) if(n%d===0) return false; return n>1}; let n=38; while(!p(n)) n++; return n })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "quadratic",
+    "q": "In the following question two equations numbered I and II are given. Solve both equations and mark the correct relation between x and y.\nI. x² + 13x + 42 = 0\nII. y² + 11y + 30 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 3,
+    "solution": "I. (x + 6)(x + 7) = 0 → x = −6, −7\nII. (y + 5)(y + 6) = 0 → y = −5, −6\nLargest x (−6) equals smallest y (−6), every other pair has x < y\nSo x ≤ y",
+    "check": "rel(roots(1,13,42), roots(1,11,30))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "profit-loss",
+    "q": "A trader allows a discount of 20% on the marked price and still gains 12%. If the cost price of the article is ₹ 750, what is its marked price?",
+    "options": [
+      "₹ 1050",
+      "₹ 1000",
+      "₹ 1080",
+      "₹ 1120",
+      "₹ 980"
+    ],
+    "answer": 0,
+    "solution": "SP = 750 × 1.12 = ₹ 840\nSP = 80% of MP → MP = 840/0.8 = ₹ 1050",
+    "check": "750*1.12/0.8"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "time-work",
+    "q": "12 men can complete a work in 18 days. They start working together, and after 8 days 4 men leave. In how many days will the remaining men finish the rest of the work?",
+    "options": [
+      "12 days",
+      "15 days",
+      "14 days",
+      "16 days",
+      "18 days"
+    ],
+    "answer": 1,
+    "solution": "Total work = 12 × 18 = 216 man-days\nDone in 8 days = 12 × 8 = 96 → remaining 120 man-days\n8 men take 120/8 = 15 days",
+    "check": "(12*18-12*8)/(12-4)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "speed-distance",
+    "q": "A car goes from P to Q at 60 km/hr and returns from Q to P at 40 km/hr. What is its average speed for the whole journey?",
+    "options": [
+      "50 km/hr",
+      "45 km/hr",
+      "48 km/hr",
+      "52 km/hr",
+      "46 km/hr"
+    ],
+    "answer": 2,
+    "solution": "For equal distances, average speed = 2xy/(x + y)\n= 2 × 60 × 40/100 = 48 km/hr",
+    "check": "2*60*40/(60+40)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "mensuration",
+    "q": "What is the area of a semicircle of radius 14 cm? (Take π = 22/7)",
+    "options": [
+      "616 cm²",
+      "154 cm²",
+      "352 cm²",
+      "308 cm²",
+      "286 cm²"
+    ],
+    "answer": 3,
+    "solution": "Area of semicircle = πr²/2\n= 22/7 × 14 × 14/2 = 308 cm²",
+    "check": "Math.PI*14*14/2"
+  }
+]

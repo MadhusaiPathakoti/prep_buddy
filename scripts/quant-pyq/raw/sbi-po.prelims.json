@@ -1,0 +1,2343 @@
+[
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "missing-series",
+    "q": "What will come in place of the question mark (?) in the following number series?\n12, 13, 28, 87, 352, ?",
+    "options": [
+      "1645",
+      "1720",
+      "1765",
+      "1810",
+      "1585"
+    ],
+    "answer": 2,
+    "solution": "Pattern: ×1 + 1, ×2 + 2, ×3 + 3, ×4 + 4, ...\n• 12 × 1 + 1 = 13\n• 13 × 2 + 2 = 28\n• 28 × 3 + 3 = 87\n• 87 × 4 + 4 = 352\n• 352 × 5 + 5 = 1765",
+    "check": "352*5+5"
+  },
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "quadratic",
+    "q": "In the following question two equations are given. Solve them and find the relation between x and y.\nI. x² − 11x + 30 = 0\nII. y² − 15y + 56 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 1,
+    "solution": "I. x² − 11x + 30 = (x − 5)(x − 6) = 0 → x = 5, 6\nII. y² − 15y + 56 = (y − 7)(y − 8) = 0 → y = 7, 8\nEvery value of x is smaller than every value of y, so x < y.",
+    "check": "rel(roots(1,-11,30), roots(1,-15,56))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "approximation",
+    "q": "What approximate value should come in place of the question mark (?)\n44.99% of 601.01 + 29.98% of 399.9 = ?",
+    "options": [
+      "390",
+      "410",
+      "430",
+      "350",
+      "370"
+    ],
+    "answer": 0,
+    "solution": "Round the numbers: 45% of 600 + 30% of 400\n• 45% of 600 = 270\n• 30% of 400 = 120\n270 + 120 = 390",
+    "check": "(() => { const v = 44.99*601.01/100 + 29.98*399.9/100; const o = [370,390,410,430,350]; return o.reduce((a, b) => (Math.abs(b - v) < Math.abs(a - v) ? b : a)) })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "simplification",
+    "q": "What will come in place of the question mark (?)\n(√1225 + √729) × 4 − 12² = ?",
+    "options": [
+      "108",
+      "104",
+      "112",
+      "96",
+      "100"
+    ],
+    "answer": 1,
+    "solution": "√1225 = 35 and √729 = 27\n(35 + 27) × 4 = 62 × 4 = 248\n248 − 144 = 104",
+    "check": "(Math.sqrt(1225)+Math.sqrt(729))*4 - 12**2"
+  },
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "si-ci",
+    "q": "The difference between the compound interest and the simple interest on a certain sum at 10% per annum for 2 years is ₹ 63. Find the sum.",
+    "options": [
+      "₹ 5800",
+      "₹ 7200",
+      "₹ 6300",
+      "₹ 6000",
+      "₹ 6600"
+    ],
+    "answer": 2,
+    "solution": "For 2 years, CI − SI = P × (R/100)²\n63 = P × (10/100)² = P/100\nP = ₹ 6300\nShortcut: at 10% the 2-year difference is 1% of the sum.",
+    "check": "63/(0.1**2)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "time-work",
+    "q": "A can finish a piece of work in 12 days and B can finish it in 18 days. They work together for 3 days and then A leaves. In how many days will B finish the remaining work?",
+    "options": [
+      "12 days",
+      "9.5 days",
+      "10 days",
+      "10.5 days",
+      "11 days"
+    ],
+    "answer": 3,
+    "solution": "Take total work = LCM(12, 18) = 36 units. A = 3 units/day, B = 2 units/day.\nIn 3 days together they do 3 × 5 = 15 units.\nRemaining = 36 − 15 = 21 units.\nB alone takes 21 ÷ 2 = 10.5 days.",
+    "check": "(1 - 3*(1/12+1/18))*18"
+  },
+  {
+    "stage": "prelims",
+    "year": 2016,
+    "topic": "profit-loss",
+    "q": "A shopkeeper marks an article 40% above its cost price and allows a discount of 20%. If his profit is ₹ 72, find the cost price of the article.",
+    "options": [
+      "₹ 540",
+      "₹ 640",
+      "₹ 580",
+      "₹ 720",
+      "₹ 600"
+    ],
+    "answer": 4,
+    "solution": "Let CP = 100. MP = 140, SP = 140 × 0.8 = 112, so profit = 12% of CP.\n12% of CP = ₹ 72\nCP = 72 × 100/12 = ₹ 600",
+    "check": "72/(1.4*0.8-1)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "wrong-series",
+    "q": "Find the wrong number in the following number series.\n4, 6, 12, 32, 90, 315, 1260",
+    "options": [
+      "32",
+      "90",
+      "315",
+      "6",
+      "12"
+    ],
+    "answer": 0,
+    "solution": "Pattern: ×1.5, ×2, ×2.5, ×3, ×3.5, ×4\n• 4 × 1.5 = 6\n• 6 × 2 = 12\n• 12 × 2.5 = 30 (not 32)\n• 30 × 3 = 90, 90 × 3.5 = 315, 315 × 4 = 1260\nThe wrong number is 32.",
+    "check": "(() => { const s = [4,6,12,32,90,315,1260]; const f = (t, i) => t * (1 + 0.5 * i); let t = s[0]; for (let i = 1; i < s.length; i++) { t = f(t, i); if (Math.abs(t - s[i]) > 1e-9) return s[i] } })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "quadratic",
+    "q": "In the following question two equations are given. Solve them and find the relation between x and y.\nI. 2x² − 17x + 36 = 0\nII. 3y² − 19y + 30 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 0,
+    "solution": "I. 2x² − 8x − 9x + 36 = 0 → (2x − 9)(x − 4) = 0 → x = 4.5, 4\nII. 3y² − 9y − 10y + 30 = 0 → (3y − 10)(y − 3) = 0 → y = 3.33, 3\nSmallest x (4) is bigger than largest y (3.33), so x > y.",
+    "check": "rel(roots(2,-17,36), roots(3,-19,30))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "ratio",
+    "q": "A and B started a business with ₹ 24000 and ₹ 30000 respectively. After 4 months, C joined them with ₹ 36000. If the total profit at the end of the year is ₹ 46800, what is C's share?",
+    "options": [
+      "₹ 16200",
+      "₹ 14400",
+      "₹ 12800",
+      "₹ 15600",
+      "₹ 13600"
+    ],
+    "answer": 1,
+    "solution": "Profit ratio = capital × months\n• A = 24000 × 12 = 288000\n• B = 30000 × 12 = 360000\n• C = 36000 × 8 = 288000\nRatio A : B : C = 288 : 360 : 288 = 4 : 5 : 4\nC's share = 46800 × 4/13 = ₹ 14400",
+    "check": "46800*(36*8)/(24*12+30*12+36*8)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "speed-distance",
+    "q": "A train 360 m long crosses a pole in 18 seconds and crosses a platform completely in 30 seconds. What is the length of the platform?",
+    "options": [
+      "300 m",
+      "220 m",
+      "240 m",
+      "260 m",
+      "280 m"
+    ],
+    "answer": 2,
+    "solution": "Speed = 360 ÷ 18 = 20 m/s\nDistance in 30 s = 20 × 30 = 600 m = train + platform\nPlatform = 600 − 360 = 240 m",
+    "check": "(360/18)*30 - 360"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "mixture",
+    "q": "60 litres of a mixture contain milk and water in the ratio 7 : 5. How much water must be added to make the ratio of milk to water 7 : 8?",
+    "options": [
+      "10 litres",
+      "20 litres",
+      "12 litres",
+      "15 litres",
+      "18 litres"
+    ],
+    "answer": 3,
+    "solution": "Milk = 60 × 7/12 = 35 L, water = 25 L\nFor 7 : 8 with 35 L milk, water must be 40 L.\nWater to add = 40 − 25 = 15 litres",
+    "check": "(60*7/12)*8/7 - 60*5/12"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "probability",
+    "q": "A bag contains 4 red, 5 blue and 6 green balls. Two balls are drawn at random. What is the probability that both balls are of the same colour?",
+    "options": [
+      "34/105",
+      "29/105",
+      "2/7",
+      "1/3",
+      "31/105"
+    ],
+    "answer": 4,
+    "solution": "Total ways = ¹⁵C₂ = 105\nSame colour = ⁴C₂ + ⁵C₂ + ⁶C₂ = 6 + 10 + 15 = 31\nProbability = 31/105",
+    "check": "(nCr(4,2)+nCr(5,2)+nCr(6,2))/nCr(15,2)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2017,
+    "topic": "average-age",
+    "q": "Six years ago, the average age of a family of 5 members was 24 years. A baby was born after that and the present average age of the family of 6 members is 25.5 years. What is the present age of the baby?",
+    "options": [
+      "3 years",
+      "4 years",
+      "5 years",
+      "1 year",
+      "2 years"
+    ],
+    "answer": 0,
+    "solution": "Total age of 5 members six years ago = 5 × 24 = 120\nPresent total of those 5 = 120 + 5 × 6 = 150\nPresent total of 6 members = 6 × 25.5 = 153\nBaby's age = 153 − 150 = 3 years",
+    "check": "6*25.5 - 5*(24+6)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of products manufactured (in thousands) by five companies and the percentage of them found defective",
+      "head": [
+        "Company",
+        "Manufactured (thousand)",
+        "Defective (%)"
+      ],
+      "rows": [
+        [
+          "P",
+          45,
+          12
+        ],
+        [
+          "Q",
+          60,
+          15
+        ],
+        [
+          "R",
+          52,
+          25
+        ],
+        [
+          "S",
+          80,
+          10
+        ],
+        [
+          "T",
+          75,
+          20
+        ]
+      ]
+    },
+    "q": "What is the total number of non-defective products (in thousands) manufactured by companies P and Q together?",
+    "options": [
+      "88.4",
+      "90.6",
+      "92.2",
+      "86.8",
+      "94.5"
+    ],
+    "answer": 1,
+    "solution": "P: 45 × 88% = 39.6 thousand\nQ: 60 × 85% = 51 thousand\nTotal = 39.6 + 51 = 90.6 thousand",
+    "check": "45*0.88 + 60*0.85"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of products manufactured (in thousands) by five companies and the percentage of them found defective",
+      "head": [
+        "Company",
+        "Manufactured (thousand)",
+        "Defective (%)"
+      ],
+      "rows": [
+        [
+          "P",
+          45,
+          12
+        ],
+        [
+          "Q",
+          60,
+          15
+        ],
+        [
+          "R",
+          52,
+          25
+        ],
+        [
+          "S",
+          80,
+          10
+        ],
+        [
+          "T",
+          75,
+          20
+        ]
+      ]
+    },
+    "q": "The number of defective products of company R is approximately what percent of the number of defective products of company T?",
+    "options": [
+      "84.25%",
+      "90%",
+      "86.67%",
+      "76.5%",
+      "80%"
+    ],
+    "answer": 2,
+    "solution": "Defective R = 52 × 25% = 13 thousand\nDefective T = 75 × 20% = 15 thousand\n13/15 × 100 = 86.67%",
+    "check": "(52*0.25)/(75*0.2)*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of products manufactured (in thousands) by five companies and the percentage of them found defective",
+      "head": [
+        "Company",
+        "Manufactured (thousand)",
+        "Defective (%)"
+      ],
+      "rows": [
+        [
+          "P",
+          45,
+          12
+        ],
+        [
+          "Q",
+          60,
+          15
+        ],
+        [
+          "R",
+          52,
+          25
+        ],
+        [
+          "S",
+          80,
+          10
+        ],
+        [
+          "T",
+          75,
+          20
+        ]
+      ]
+    },
+    "q": "What is the average number of defective products (in thousands) of all five companies?",
+    "options": [
+      "9.6",
+      "9.86",
+      "10.44",
+      "10.08",
+      "11.2"
+    ],
+    "answer": 3,
+    "solution": "Defective (thousand): P 5.4, Q 9, R 13, S 8, T 15\nSum = 50.4\nAverage = 50.4 ÷ 5 = 10.08 thousand",
+    "check": "(45*0.12+60*0.15+52*0.25+80*0.1+75*0.2)/5"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of products manufactured (in thousands) by five companies and the percentage of them found defective",
+      "head": [
+        "Company",
+        "Manufactured (thousand)",
+        "Defective (%)"
+      ],
+      "rows": [
+        [
+          "P",
+          45,
+          12
+        ],
+        [
+          "Q",
+          60,
+          15
+        ],
+        [
+          "R",
+          52,
+          25
+        ],
+        [
+          "S",
+          80,
+          10
+        ],
+        [
+          "T",
+          75,
+          20
+        ]
+      ]
+    },
+    "q": "What is the ratio of the non-defective products of company S to the non-defective products of company T?",
+    "options": [
+      "9 : 8",
+      "4 : 3",
+      "8 : 7",
+      "5 : 6",
+      "6 : 5"
+    ],
+    "answer": 4,
+    "solution": "Non-defective S = 80 × 90% = 72 thousand\nNon-defective T = 75 × 80% = 60 thousand\n72 : 60 = 6 : 5",
+    "check": "((a, b) => { const g = (x, y) => (y ? g(y, x % y) : x); const k = g(a, b); return a / k + ' : ' + b / k })(80*90/100, 75*80/100)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of products manufactured (in thousands) by five companies and the percentage of them found defective",
+      "head": [
+        "Company",
+        "Manufactured (thousand)",
+        "Defective (%)"
+      ],
+      "rows": [
+        [
+          "P",
+          45,
+          12
+        ],
+        [
+          "Q",
+          60,
+          15
+        ],
+        [
+          "R",
+          52,
+          25
+        ],
+        [
+          "S",
+          80,
+          10
+        ],
+        [
+          "T",
+          75,
+          20
+        ]
+      ]
+    },
+    "q": "If next year company Q manufactures the same number of products but its defective products increase by 20%, what will be the percentage of defective products of Q?",
+    "options": [
+      "18%",
+      "16%",
+      "17.5%",
+      "20%",
+      "19%"
+    ],
+    "answer": 0,
+    "solution": "Defective Q now = 60 × 15% = 9 thousand\nNext year = 9 × 1.2 = 10.8 thousand\nPercentage = 10.8/60 × 100 = 18%",
+    "check": "60*0.15*1.2/60*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "missing-series",
+    "q": "What will come in place of the question mark (?) in the following number series?\n2, 9, 30, 93, 282, ?",
+    "options": [
+      "813",
+      "849",
+      "873",
+      "827",
+      "891"
+    ],
+    "answer": 1,
+    "solution": "Pattern: × 3 + 3\n• 2 × 3 + 3 = 9\n• 9 × 3 + 3 = 30\n• 30 × 3 + 3 = 93\n• 93 × 3 + 3 = 282\n• 282 × 3 + 3 = 849",
+    "check": "282*3+3"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "quadratic",
+    "q": "In the following question two equations are given. Solve them and find the relation between x and y.\nI. x² + 9x + 20 = 0\nII. y² + 7y + 12 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 3,
+    "solution": "I. (x + 4)(x + 5) = 0 → x = −4, −5\nII. (y + 3)(y + 4) = 0 → y = −3, −4\nx = −4 equals y = −4 and every other x is smaller, so x ≤ y.",
+    "check": "rel(roots(1,9,20), roots(1,7,12))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "si-ci",
+    "q": "A sum of money doubles itself in 5 years at simple interest. In how many years will it become 8 times itself at the same rate?",
+    "options": [
+      "32 years",
+      "30 years",
+      "35 years",
+      "40 years",
+      "28 years"
+    ],
+    "answer": 2,
+    "solution": "Doubling means interest = 100% of P in 5 years → rate = 20% p.a.\nTo become 8 times, interest = 700% of P.\nTime = 700 ÷ 20 = 35 years",
+    "check": "700/(100/5)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2018,
+    "topic": "speed-distance",
+    "q": "A boat goes downstream at 24 km/hr and upstream at 16 km/hr. How much time will it take to cover 60 km in still water?",
+    "options": [
+      "3.5 hours",
+      "4 hours",
+      "2 hours",
+      "3 hours",
+      "2.5 hours"
+    ],
+    "answer": 3,
+    "solution": "Speed in still water = (24 + 16)/2 = 20 km/hr\nTime = 60 ÷ 20 = 3 hours",
+    "check": "60/((24+16)/2)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "missing-series",
+    "q": "What will come in place of the question mark (?) in the following number series?\n7, 4.5, 5.5, 12, 49, ?",
+    "options": [
+      "369",
+      "417",
+      "385",
+      "441",
+      "393"
+    ],
+    "answer": 4,
+    "solution": "Pattern: × 0.5 + 1, × 1 + 1, × 2 + 1, × 4 + 1, × 8 + 1\n• 7 × 0.5 + 1 = 4.5\n• 4.5 × 1 + 1 = 5.5\n• 5.5 × 2 + 1 = 12\n• 12 × 4 + 1 = 49\n• 49 × 8 + 1 = 393",
+    "check": "49*8+1"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "wrong-series",
+    "q": "Find the wrong number in the following number series.\n5, 6, 10, 19, 36, 60, 96",
+    "options": [
+      "36",
+      "60",
+      "6",
+      "10",
+      "19"
+    ],
+    "answer": 0,
+    "solution": "Differences should be squares: +1, +4, +9, +16, +25, +36\n• 5 + 1 = 6, 6 + 4 = 10, 10 + 9 = 19\n• 19 + 16 = 35 (not 36)\n• 35 + 25 = 60, 60 + 36 = 96\nThe wrong number is 36.",
+    "check": "(() => { const s = [5,6,10,19,36,60,96]; const f = (t, i) => t + i * i; let t = s[0]; for (let i = 1; i < s.length; i++) { t = f(t, i); if (Math.abs(t - s[i]) > 1e-9) return s[i] } })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "quadratic",
+    "q": "In the following question two equations are given. Solve them and find the relation between x and y.\nI. x² − 13x + 42 = 0\nII. y² − 11y + 30 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 2,
+    "solution": "I. (x − 6)(x − 7) = 0 → x = 6, 7\nII. (y − 5)(y − 6) = 0 → y = 5, 6\nx = 6 equals y = 6, otherwise x is bigger, so x ≥ y.",
+    "check": "rel(roots(1,-13,42), roots(1,-11,30))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "quadratic",
+    "q": "In the following question two equations are given. Solve them and find the relation between x and y.\nI. x² − 16 = 0\nII. y² − 9y + 20 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 3,
+    "solution": "I. x² = 16 → x = 4, −4\nII. (y − 4)(y − 5) = 0 → y = 4, 5\nThe largest x (4) equals the smallest y (4), so x ≤ y.",
+    "check": "rel(roots(1,0,-16), roots(1,-9,20))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "pnc",
+    "q": "In how many different ways can the letters of the word \"SECOND\" be arranged so that the vowels always come together?",
+    "options": [
+      "120",
+      "240",
+      "360",
+      "480",
+      "720"
+    ],
+    "answer": 1,
+    "solution": "Vowels E and O form one block: S, C, N, D, (EO) = 5 units\nArrangements of the units = 5! = 120\nVowels within the block = 2! = 2\nTotal = 120 × 2 = 240",
+    "check": "fact(5)*fact(2)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "profit-loss",
+    "q": "A man sells two articles for ₹ 990 each. On one he gains 10% and on the other he loses 10%. What is his overall loss in rupees?",
+    "options": [
+      "₹ 25",
+      "₹ 0",
+      "₹ 20",
+      "₹ 15",
+      "₹ 10"
+    ],
+    "answer": 2,
+    "solution": "CP of first = 990 ÷ 1.1 = ₹ 900\nCP of second = 990 ÷ 0.9 = ₹ 1100\nTotal CP = 2000, total SP = 1980\nLoss = ₹ 20\nShortcut: equal SP with ±x% always gives a loss of x²/100 % = 1% of the total CP.",
+    "check": "990/1.1 + 990/0.9 - 2*990"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "time-work",
+    "q": "Pipes A and B can fill a tank in 20 minutes and 30 minutes respectively, while pipe C can empty the full tank in 15 minutes. If all three pipes are opened together on an empty tank, in how much time will the tank be filled?",
+    "options": [
+      "45 min",
+      "50 min",
+      "72 min",
+      "60 min",
+      "40 min"
+    ],
+    "answer": 3,
+    "solution": "Take tank = 60 units. A = +3, B = +2, C = −4 units per minute.\nNet = 3 + 2 − 4 = 1 unit per minute\nTime = 60 minutes",
+    "check": "1/(1/20+1/30-1/15)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "shift": "Jan 2021",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: Number of laptops sold (in hundreds) by five stores in 2019 and 2020",
+      "head": [
+        "Store",
+        "2019",
+        "2020"
+      ],
+      "rows": [
+        [
+          "A",
+          45,
+          60
+        ],
+        [
+          "B",
+          52,
+          48
+        ],
+        [
+          "C",
+          38,
+          54
+        ],
+        [
+          "D",
+          64,
+          72
+        ],
+        [
+          "E",
+          41,
+          36
+        ]
+      ]
+    },
+    "q": "The total number of laptops sold by all five stores in 2020 is what percent more than the total sold in 2019?",
+    "options": [
+      "15%",
+      "11.25%",
+      "13.5%",
+      "10%",
+      "12.5%"
+    ],
+    "answer": 4,
+    "solution": "Total 2019 = 45 + 52 + 38 + 64 + 41 = 240 hundred\nTotal 2020 = 60 + 48 + 54 + 72 + 36 = 270 hundred\nIncrease = 30/240 × 100 = 12.5%",
+    "check": "((60+48+54+72+36)-(45+52+38+64+41))/(45+52+38+64+41)*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "shift": "Jan 2021",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: Number of laptops sold (in hundreds) by five stores in 2019 and 2020",
+      "head": [
+        "Store",
+        "2019",
+        "2020"
+      ],
+      "rows": [
+        [
+          "A",
+          45,
+          60
+        ],
+        [
+          "B",
+          52,
+          48
+        ],
+        [
+          "C",
+          38,
+          54
+        ],
+        [
+          "D",
+          64,
+          72
+        ],
+        [
+          "E",
+          41,
+          36
+        ]
+      ]
+    },
+    "q": "What is the ratio of the total laptops sold by store C in both years together to the total sold by store E in both years together?",
+    "options": [
+      "92 : 77",
+      "46 : 41",
+      "23 : 19",
+      "92 : 79",
+      "84 : 77"
+    ],
+    "answer": 0,
+    "solution": "C = 38 + 54 = 92 hundred\nE = 41 + 36 = 77 hundred\nRatio = 92 : 77",
+    "check": "((a, b) => { const g = (x, y) => (y ? g(y, x % y) : x); const k = g(a, b); return a / k + ' : ' + b / k })(38+54, 41+36)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "shift": "Jan 2021",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: Number of laptops sold (in hundreds) by five stores in 2019 and 2020",
+      "head": [
+        "Store",
+        "2019",
+        "2020"
+      ],
+      "rows": [
+        [
+          "A",
+          45,
+          60
+        ],
+        [
+          "B",
+          52,
+          48
+        ],
+        [
+          "C",
+          38,
+          54
+        ],
+        [
+          "D",
+          64,
+          72
+        ],
+        [
+          "E",
+          41,
+          36
+        ]
+      ]
+    },
+    "q": "What is the average number of laptops sold by stores A, B and D in 2020?",
+    "options": [
+      "5400",
+      "5800",
+      "6200",
+      "6000",
+      "6400"
+    ],
+    "answer": 3,
+    "solution": "A + B + D in 2020 = 60 + 48 + 72 = 180 hundred = 18000\nAverage = 18000 ÷ 3 = 6000",
+    "check": "(60+48+72)*100/3"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "shift": "Jan 2021",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: Number of laptops sold (in hundreds) by five stores in 2019 and 2020",
+      "head": [
+        "Store",
+        "2019",
+        "2020"
+      ],
+      "rows": [
+        [
+          "A",
+          45,
+          60
+        ],
+        [
+          "B",
+          52,
+          48
+        ],
+        [
+          "C",
+          38,
+          54
+        ],
+        [
+          "D",
+          64,
+          72
+        ],
+        [
+          "E",
+          41,
+          36
+        ]
+      ]
+    },
+    "q": "What is the approximate percentage increase in the sales of store C from 2019 to 2020?",
+    "options": [
+      "36.2%",
+      "42.1%",
+      "38.5%",
+      "40%",
+      "44.5%"
+    ],
+    "answer": 1,
+    "solution": "Increase = 54 − 38 = 16 hundred\nPercentage = 16/38 × 100 ≈ 42.1%",
+    "check": "(54-38)/38*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "shift": "Jan 2021",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: Number of laptops sold (in hundreds) by five stores in 2019 and 2020",
+      "head": [
+        "Store",
+        "2019",
+        "2020"
+      ],
+      "rows": [
+        [
+          "A",
+          45,
+          60
+        ],
+        [
+          "B",
+          52,
+          48
+        ],
+        [
+          "C",
+          38,
+          54
+        ],
+        [
+          "D",
+          64,
+          72
+        ],
+        [
+          "E",
+          41,
+          36
+        ]
+      ]
+    },
+    "q": "Laptops sold by store D in 2019 are what percent of the total laptops sold by all five stores in 2019?",
+    "options": [
+      "30%",
+      "24%",
+      "26.67%",
+      "28.5%",
+      "25.5%"
+    ],
+    "answer": 2,
+    "solution": "D in 2019 = 64 hundred, total 2019 = 240 hundred\n64/240 × 100 = 26.67%",
+    "check": "64/(45+52+38+64+41)*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "shift": "Jan 2021",
+    "topic": "quantity-comparison",
+    "q": "Compare the two quantities and choose the right relation.\nQuantity I: Value of x from x² − 8x + 15 = 0\nQuantity II: 4",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 4,
+    "solution": "x² − 8x + 15 = (x − 3)(x − 5) = 0 → x = 3 or 5\nOne value is less than 4 and the other is more than 4, so no relation can be established.",
+    "check": "qc(roots(1,-8,15), 4)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "shift": "Jan 2021",
+    "topic": "missing-series",
+    "q": "What will come in place of the question mark (?) in the following number series?\n1440, 240, 48, 12, 4, ?",
+    "options": [
+      "1.5",
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "answer": 3,
+    "solution": "Pattern: ÷ 6, ÷ 5, ÷ 4, ÷ 3, ÷ 2\n• 1440 ÷ 6 = 240\n• 240 ÷ 5 = 48\n• 48 ÷ 4 = 12\n• 12 ÷ 3 = 4\n• 4 ÷ 2 = 2",
+    "check": "4/2"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "shift": "Jan 2021",
+    "topic": "speed-distance",
+    "q": "A car goes from city X to city Y at 60 km/hr and returns from Y to X at 40 km/hr. What is the average speed of the car for the whole journey?",
+    "options": [
+      "46 km/hr",
+      "50 km/hr",
+      "45 km/hr",
+      "52 km/hr",
+      "48 km/hr"
+    ],
+    "answer": 4,
+    "solution": "For equal distances, average speed = 2ab/(a + b)\n= 2 × 60 × 40/(60 + 40) = 4800/100 = 48 km/hr",
+    "check": "2*60*40/(60+40)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "shift": "Jan 2021",
+    "topic": "mensuration",
+    "q": "The perimeter of a square is 64 cm. The length of a rectangle is 25% more than the side of the square and its breadth is 4 cm less than the side of the square. What is the area of the rectangle?",
+    "options": [
+      "240 cm²",
+      "256 cm²",
+      "220 cm²",
+      "228 cm²",
+      "264 cm²"
+    ],
+    "answer": 0,
+    "solution": "Side of square = 64 ÷ 4 = 16 cm\nLength = 16 × 1.25 = 20 cm, breadth = 16 − 4 = 12 cm\nArea = 20 × 12 = 240 cm²",
+    "check": "(64/4*1.25)*(64/4-4)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "A school has 1200 students in classes VI to X. 18% of the students are in class VI. Class VII has 24 more students than class VI. Class X has 150 students. The remaining students are in classes VIII and IX in the ratio 5 : 4. In class VI, 37.5% of the students are girls, and in class VIII the ratio of boys to girls is 6 : 5.",
+    "q": "How many students are there in class IX?",
+    "options": [
+      "256",
+      "264",
+      "270",
+      "240",
+      "248"
+    ],
+    "answer": 1,
+    "solution": "VI = 18% of 1200 = 216, VII = 216 + 24 = 240, X = 150\nVIII + IX = 1200 − 216 − 240 − 150 = 594\nIX = 594 × 4/9 = 264",
+    "check": "(1200 - 1200*0.18 - (1200*0.18+24) - 150)*4/9"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "A school has 1200 students in classes VI to X. 18% of the students are in class VI. Class VII has 24 more students than class VI. Class X has 150 students. The remaining students are in classes VIII and IX in the ratio 5 : 4. In class VI, 37.5% of the students are girls, and in class VIII the ratio of boys to girls is 6 : 5.",
+    "q": "What is the difference between the number of boys in class VIII and the number of girls in class VI?",
+    "options": [
+      "111",
+      "91",
+      "99",
+      "105",
+      "84"
+    ],
+    "answer": 2,
+    "solution": "VIII = 594 × 5/9 = 330, boys = 330 × 6/11 = 180\nGirls in VI = 216 × 37.5% = 81\nDifference = 180 − 81 = 99",
+    "check": "594*5/9*6/11 - 216*0.375"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "A school has 1200 students in classes VI to X. 18% of the students are in class VI. Class VII has 24 more students than class VI. Class X has 150 students. The remaining students are in classes VIII and IX in the ratio 5 : 4. In class VI, 37.5% of the students are girls, and in class VIII the ratio of boys to girls is 6 : 5.",
+    "q": "The number of students in class VII is approximately what percent of the number of students in class VIII?",
+    "options": [
+      "68.5%",
+      "75%",
+      "70.25%",
+      "72.73%",
+      "78.4%"
+    ],
+    "answer": 3,
+    "solution": "VII = 240, VIII = 330\n240/330 × 100 = 72.73%",
+    "check": "240/(594*5/9)*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "A school has 1200 students in classes VI to X. 18% of the students are in class VI. Class VII has 24 more students than class VI. Class X has 150 students. The remaining students are in classes VIII and IX in the ratio 5 : 4. In class VI, 37.5% of the students are girls, and in class VIII the ratio of boys to girls is 6 : 5.",
+    "q": "What is the average number of students in classes VI, VII and X?",
+    "options": [
+      "198",
+      "206",
+      "210",
+      "194",
+      "202"
+    ],
+    "answer": 4,
+    "solution": "(216 + 240 + 150) ÷ 3 = 606 ÷ 3 = 202",
+    "check": "(216+240+150)/3"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "A school has 1200 students in classes VI to X. 18% of the students are in class VI. Class VII has 24 more students than class VI. Class X has 150 students. The remaining students are in classes VIII and IX in the ratio 5 : 4. In class VI, 37.5% of the students are girls, and in class VIII the ratio of boys to girls is 6 : 5.",
+    "q": "What is the ratio of the number of students in class VI to the number of students in class IX?",
+    "options": [
+      "9 : 11",
+      "8 : 11",
+      "9 : 10",
+      "7 : 9",
+      "11 : 13"
+    ],
+    "answer": 0,
+    "solution": "VI = 216, IX = 264\n216 : 264 = 9 : 11 (dividing by 24)",
+    "check": "((a, b) => { const g = (x, y) => (y ? g(y, x % y) : x); const k = g(a, b); return a / k + ' : ' + b / k })(1200*18/100, 594*4/9)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "quadratic",
+    "q": "In the following question two equations are given. Solve them and find the relation between x and y.\nI. x² − 5x − 14 = 0\nII. y² + 6y − 27 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 4,
+    "solution": "I. (x − 7)(x + 2) = 0 → x = 7, −2\nII. (y + 9)(y − 3) = 0 → y = −9, 3\nx = −2 is less than y = 3 but x = 7 is more than y = 3, so no relation can be established.",
+    "check": "rel(roots(1,-5,-14), roots(1,6,-27))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "wrong-series",
+    "q": "Find the wrong number in the following number series.\n15, 16, 14, 17, 13, 19, 12",
+    "options": [
+      "17",
+      "19",
+      "12",
+      "16",
+      "14"
+    ],
+    "answer": 1,
+    "solution": "Pattern: +1, −2, +3, −4, +5, −6\n• 15 + 1 = 16, 16 − 2 = 14, 14 + 3 = 17, 17 − 4 = 13\n• 13 + 5 = 18 (not 19)\n• 18 − 6 = 12\nThe wrong number is 19.",
+    "check": "(() => { const s = [15,16,14,17,13,19,12]; const f = (t, i) => t + (i % 2 ? i : -i); let t = s[0]; for (let i = 1; i < s.length; i++) { t = f(t, i); if (Math.abs(t - s[i]) > 1e-9) return s[i] } })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "percentage",
+    "q": "A's salary is 25% more than B's salary and B's salary is 20% less than C's salary. If C's salary is ₹ 40000, what is A's salary?",
+    "options": [
+      "₹ 36000",
+      "₹ 44000",
+      "₹ 40000",
+      "₹ 38000",
+      "₹ 42000"
+    ],
+    "answer": 2,
+    "solution": "B = 40000 × 0.8 = ₹ 32000\nA = 32000 × 1.25 = ₹ 40000",
+    "check": "40000*0.8*1.25"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: Percentage distribution of 4000 employees of a company among six departments, with the percentage of female employees in each department",
+      "head": [
+        "Department",
+        "Share of employees (%)",
+        "Female employees (%)"
+      ],
+      "rows": [
+        [
+          "HR",
+          12,
+          50
+        ],
+        [
+          "Finance",
+          18,
+          30
+        ],
+        [
+          "IT",
+          25,
+          40
+        ],
+        [
+          "Marketing",
+          15,
+          35
+        ],
+        [
+          "Sales",
+          20,
+          25
+        ],
+        [
+          "Admin",
+          10,
+          45
+        ]
+      ]
+    },
+    "q": "What is the total number of male employees in the IT and Sales departments together?",
+    "options": [
+      "1100",
+      "1250",
+      "1200",
+      "1150",
+      "1300"
+    ],
+    "answer": 2,
+    "solution": "IT = 25% of 4000 = 1000, males = 60% = 600\nSales = 20% of 4000 = 800, males = 75% = 600\nTotal = 1200",
+    "check": "4000*0.25*0.6 + 4000*0.2*0.75"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: Percentage distribution of 4000 employees of a company among six departments, with the percentage of female employees in each department",
+      "head": [
+        "Department",
+        "Share of employees (%)",
+        "Female employees (%)"
+      ],
+      "rows": [
+        [
+          "HR",
+          12,
+          50
+        ],
+        [
+          "Finance",
+          18,
+          30
+        ],
+        [
+          "IT",
+          25,
+          40
+        ],
+        [
+          "Marketing",
+          15,
+          35
+        ],
+        [
+          "Sales",
+          20,
+          25
+        ],
+        [
+          "Admin",
+          10,
+          45
+        ]
+      ]
+    },
+    "q": "The number of female employees in Finance is what percent of the number of female employees in HR?",
+    "options": [
+      "80%",
+      "110%",
+      "85%",
+      "90%",
+      "95%"
+    ],
+    "answer": 3,
+    "solution": "Finance = 720, females = 30% = 216\nHR = 480, females = 50% = 240\n216/240 × 100 = 90%",
+    "check": "(4000*0.18*0.3)/(4000*0.12*0.5)*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: Percentage distribution of 4000 employees of a company among six departments, with the percentage of female employees in each department",
+      "head": [
+        "Department",
+        "Share of employees (%)",
+        "Female employees (%)"
+      ],
+      "rows": [
+        [
+          "HR",
+          12,
+          50
+        ],
+        [
+          "Finance",
+          18,
+          30
+        ],
+        [
+          "IT",
+          25,
+          40
+        ],
+        [
+          "Marketing",
+          15,
+          35
+        ],
+        [
+          "Sales",
+          20,
+          25
+        ],
+        [
+          "Admin",
+          10,
+          45
+        ]
+      ]
+    },
+    "q": "What is the ratio of male employees in Marketing to male employees in Admin?",
+    "options": [
+      "35 : 22",
+      "13 : 7",
+      "13 : 8",
+      "39 : 20",
+      "39 : 22"
+    ],
+    "answer": 4,
+    "solution": "Marketing = 600, males = 65% = 390\nAdmin = 400, males = 55% = 220\n390 : 220 = 39 : 22",
+    "check": "((a, b) => { const g = (x, y) => (y ? g(y, x % y) : x); const k = g(a, b); return a / k + ' : ' + b / k })(4000*15*65/10000, 4000*10*55/10000)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: Percentage distribution of 4000 employees of a company among six departments, with the percentage of female employees in each department",
+      "head": [
+        "Department",
+        "Share of employees (%)",
+        "Female employees (%)"
+      ],
+      "rows": [
+        [
+          "HR",
+          12,
+          50
+        ],
+        [
+          "Finance",
+          18,
+          30
+        ],
+        [
+          "IT",
+          25,
+          40
+        ],
+        [
+          "Marketing",
+          15,
+          35
+        ],
+        [
+          "Sales",
+          20,
+          25
+        ],
+        [
+          "Admin",
+          10,
+          45
+        ]
+      ]
+    },
+    "q": "What is the total number of female employees in the company?",
+    "options": [
+      "1424",
+      "1468",
+      "1502",
+      "1446",
+      "1390"
+    ],
+    "answer": 3,
+    "solution": "Females: HR 240, Finance 216, IT 400, Marketing 210, Sales 200, Admin 180\nTotal = 1446",
+    "check": "4000*(0.12*0.5+0.18*0.3+0.25*0.4+0.15*0.35+0.2*0.25+0.1*0.45)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: Percentage distribution of 4000 employees of a company among six departments, with the percentage of female employees in each department",
+      "head": [
+        "Department",
+        "Share of employees (%)",
+        "Female employees (%)"
+      ],
+      "rows": [
+        [
+          "HR",
+          12,
+          50
+        ],
+        [
+          "Finance",
+          18,
+          30
+        ],
+        [
+          "IT",
+          25,
+          40
+        ],
+        [
+          "Marketing",
+          15,
+          35
+        ],
+        [
+          "Sales",
+          20,
+          25
+        ],
+        [
+          "Admin",
+          10,
+          45
+        ]
+      ]
+    },
+    "q": "What is the average number of male employees in HR, Finance and Marketing?",
+    "options": [
+      "378",
+      "366",
+      "384",
+      "372",
+      "390"
+    ],
+    "answer": 0,
+    "solution": "Males: HR 240, Finance 504, Marketing 390\nAverage = (240 + 504 + 390) ÷ 3 = 1134 ÷ 3 = 378",
+    "check": "(480*0.5 + 720*0.7 + 600*0.65)/3"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "quantity-comparison",
+    "q": "Compare the two quantities and choose the right relation.\nQuantity I: Speed (km/hr) of a boat in still water if it covers 36 km downstream in 2 hours and 24 km upstream in 2 hours\nQuantity II: 16",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 1,
+    "solution": "Downstream = 36 ÷ 2 = 18 km/hr, upstream = 24 ÷ 2 = 12 km/hr\nStill water = (18 + 12)/2 = 15 km/hr\n15 < 16, so Quantity I < Quantity II.",
+    "check": "qc((36/2+24/2)/2, 16)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "missing-series",
+    "q": "What will come in place of the question mark (?) in the following number series?\n5, 11, 35, 143, 719, ?",
+    "options": [
+      "4199",
+      "4319",
+      "4415",
+      "4295",
+      "4096"
+    ],
+    "answer": 1,
+    "solution": "Pattern: × 2 + 1, × 3 + 2, × 4 + 3, × 5 + 4, × 6 + 5\n• 5 × 2 + 1 = 11\n• 11 × 3 + 2 = 35\n• 35 × 4 + 3 = 143\n• 143 × 5 + 4 = 719\n• 719 × 6 + 5 = 4319",
+    "check": "719*6+5"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "quadratic",
+    "q": "In the following question two equations are given. Solve them and find the relation between x and y.\nI. x² − 12x + 32 = 0\nII. y² − 20y + 96 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 3,
+    "solution": "I. (x − 4)(x − 8) = 0 → x = 4, 8\nII. (y − 8)(y − 12) = 0 → y = 8, 12\nThe largest x equals the smallest y (8), so x ≤ y.",
+    "check": "rel(roots(1,-12,32), roots(1,-20,96))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "average-age",
+    "q": "The average of five consecutive odd numbers is 37. What is the product of the smallest and the largest of these numbers?",
+    "options": [
+      "1353",
+      "1369",
+      "1365",
+      "1343",
+      "1323"
+    ],
+    "answer": 0,
+    "solution": "The middle number equals the average: 37\nNumbers: 33, 35, 37, 39, 41\nProduct = 33 × 41 = 1353",
+    "check": "(37-4)*(37+4)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "shift": "Nov 2023",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Line graph: Number of cars produced (in thousands) by companies X and Y from 2018 to 2022",
+      "head": [
+        "Year",
+        "X",
+        "Y"
+      ],
+      "rows": [
+        [
+          "2018",
+          30,
+          25
+        ],
+        [
+          "2019",
+          35,
+          40
+        ],
+        [
+          "2020",
+          28,
+          32
+        ],
+        [
+          "2021",
+          45,
+          36
+        ],
+        [
+          "2022",
+          52,
+          48
+        ]
+      ]
+    },
+    "q": "What is the average number of cars (in thousands) produced by company X over the five years?",
+    "options": [
+      "36",
+      "38",
+      "40",
+      "37.5",
+      "39"
+    ],
+    "answer": 1,
+    "solution": "X total = 30 + 35 + 28 + 45 + 52 = 190 thousand\nAverage = 190 ÷ 5 = 38 thousand",
+    "check": "(30+35+28+45+52)/5"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "shift": "Nov 2023",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Line graph: Number of cars produced (in thousands) by companies X and Y from 2018 to 2022",
+      "head": [
+        "Year",
+        "X",
+        "Y"
+      ],
+      "rows": [
+        [
+          "2018",
+          30,
+          25
+        ],
+        [
+          "2019",
+          35,
+          40
+        ],
+        [
+          "2020",
+          28,
+          32
+        ],
+        [
+          "2021",
+          45,
+          36
+        ],
+        [
+          "2022",
+          52,
+          48
+        ]
+      ]
+    },
+    "q": "The production of company Y in 2021 is what percent less than its production in 2019?",
+    "options": [
+      "12.5%",
+      "11.1%",
+      "10%",
+      "9%",
+      "8%"
+    ],
+    "answer": 2,
+    "solution": "Y: 2019 = 40, 2021 = 36 thousand\nDecrease = 4/40 × 100 = 10%",
+    "check": "(40-36)/40*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "shift": "Nov 2023",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Line graph: Number of cars produced (in thousands) by companies X and Y from 2018 to 2022",
+      "head": [
+        "Year",
+        "X",
+        "Y"
+      ],
+      "rows": [
+        [
+          "2018",
+          30,
+          25
+        ],
+        [
+          "2019",
+          35,
+          40
+        ],
+        [
+          "2020",
+          28,
+          32
+        ],
+        [
+          "2021",
+          45,
+          36
+        ],
+        [
+          "2022",
+          52,
+          48
+        ]
+      ]
+    },
+    "q": "What is the total production (in thousands) of both companies together in 2020 and 2022?",
+    "options": [
+      "156",
+      "164",
+      "148",
+      "160",
+      "172"
+    ],
+    "answer": 3,
+    "solution": "2020: 28 + 32 = 60\n2022: 52 + 48 = 100\nTotal = 160 thousand",
+    "check": "28+32+52+48"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "shift": "Nov 2023",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Line graph: Number of cars produced (in thousands) by companies X and Y from 2018 to 2022",
+      "head": [
+        "Year",
+        "X",
+        "Y"
+      ],
+      "rows": [
+        [
+          "2018",
+          30,
+          25
+        ],
+        [
+          "2019",
+          35,
+          40
+        ],
+        [
+          "2020",
+          28,
+          32
+        ],
+        [
+          "2021",
+          45,
+          36
+        ],
+        [
+          "2022",
+          52,
+          48
+        ]
+      ]
+    },
+    "q": "What is the approximate percentage increase in the production of company X from 2020 to 2022?",
+    "options": [
+      "88.2%",
+      "75.4%",
+      "92.6%",
+      "80.5%",
+      "85.71%"
+    ],
+    "answer": 4,
+    "solution": "Increase = 52 − 28 = 24 thousand\n24/28 × 100 = 85.71%",
+    "check": "(52-28)/28*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "shift": "Nov 2023",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Line graph: Number of cars produced (in thousands) by companies X and Y from 2018 to 2022",
+      "head": [
+        "Year",
+        "X",
+        "Y"
+      ],
+      "rows": [
+        [
+          "2018",
+          30,
+          25
+        ],
+        [
+          "2019",
+          35,
+          40
+        ],
+        [
+          "2020",
+          28,
+          32
+        ],
+        [
+          "2021",
+          45,
+          36
+        ],
+        [
+          "2022",
+          52,
+          48
+        ]
+      ]
+    },
+    "q": "In which year was the difference between the productions of companies X and Y the maximum?",
+    "options": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "answer": 3,
+    "solution": "Differences: 2018 → 5, 2019 → 5, 2020 → 4, 2021 → 9, 2022 → 4\nMaximum in 2021.",
+    "check": "(() => { const r = [['2018',30,25],['2019',35,40],['2020',28,32],['2021',45,36],['2022',52,48]]; return r.reduce((a, b) => (Math.abs(b[1]-b[2]) > Math.abs(a[1]-a[2]) ? b : a))[0] })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "shift": "Nov 2023",
+    "topic": "quadratic",
+    "q": "In the following question two equations are given. Solve them and find the relation between x and y.\nI. 3x² + 11x + 10 = 0\nII. 2y² + 11y + 15 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 0,
+    "solution": "I. 3x² + 6x + 5x + 10 = 0 → (3x + 5)(x + 2) = 0 → x = −5/3, −2\nII. 2y² + 6y + 5y + 15 = 0 → (2y + 5)(y + 3) = 0 → y = −2.5, −3\nSmallest x (−2) is greater than largest y (−2.5), so x > y.",
+    "check": "rel(roots(3,11,10), roots(2,11,15))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "shift": "Nov 2023",
+    "topic": "missing-series",
+    "q": "What will come in place of the question mark (?) in the following number series?\n64, 32, 48, 120, 420, ?",
+    "options": [
+      "1680",
+      "1800",
+      "1890",
+      "1920",
+      "2100"
+    ],
+    "answer": 2,
+    "solution": "Pattern: × 0.5, × 1.5, × 2.5, × 3.5, × 4.5\n• 64 × 0.5 = 32\n• 32 × 1.5 = 48\n• 48 × 2.5 = 120\n• 120 × 3.5 = 420\n• 420 × 4.5 = 1890",
+    "check": "420*4.5"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "shift": "Nov 2023",
+    "topic": "wrong-series",
+    "q": "Find the wrong number in the following number series.\n4, 5, 13, 41, 104, 229, 445",
+    "options": [
+      "41",
+      "104",
+      "229",
+      "5",
+      "13"
+    ],
+    "answer": 0,
+    "solution": "Differences should be cubes: +1, +8, +27, +64, +125, +216\n• 4 + 1 = 5, 5 + 8 = 13\n• 13 + 27 = 40 (not 41)\n• 40 + 64 = 104, 104 + 125 = 229, 229 + 216 = 445\nThe wrong number is 41.",
+    "check": "(() => { const s = [4,5,13,41,104,229,445]; const f = (t, i) => t + i ** 3; let t = s[0]; for (let i = 1; i < s.length; i++) { t = f(t, i); if (Math.abs(t - s[i]) > 1e-9) return s[i] } })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "shift": "Nov 2023",
+    "topic": "quantity-comparison",
+    "q": "Two dice are thrown together. Compare the two quantities.\nQuantity I: Probability of getting a sum of 8\nQuantity II: Probability of getting a sum of 10 or more",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 1,
+    "solution": "Sum 8: (2,6), (3,5), (4,4), (5,3), (6,2) → 5/36\nSum 10 or more: (4,6), (5,5), (6,4), (5,6), (6,5), (6,6) → 6/36\n5/36 < 6/36, so Quantity I < Quantity II.",
+    "check": "(() => { let a = 0, b = 0; for (let i = 1; i <= 6; i++) for (let j = 1; j <= 6; j++) { if (i + j === 8) a++; if (i + j >= 10) b++ } return qc(a / 36, b / 36) })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "shift": "Nov 2023",
+    "topic": "si-ci",
+    "q": "What is the compound interest on ₹ 12000 for 1 year at 20% per annum, compounded half-yearly?",
+    "options": [
+      "₹ 2480",
+      "₹ 2520",
+      "₹ 2560",
+      "₹ 2640",
+      "₹ 2400"
+    ],
+    "answer": 1,
+    "solution": "Half-yearly: rate = 10% per half-year, time = 2 half-years\nAmount = 12000 × 1.1 × 1.1 = 14520\nCI = 14520 − 12000 = ₹ 2520",
+    "check": "12000*(1.1**2-1)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "shift": "Nov 2023",
+    "topic": "time-work",
+    "q": "A and B together can finish a work in 12 days, B and C together in 15 days, and C and A together in 20 days. In how many days can A alone finish the work?",
+    "options": [
+      "24 days",
+      "25 days",
+      "30 days",
+      "36 days",
+      "40 days"
+    ],
+    "answer": 2,
+    "solution": "Work = LCM(12, 15, 20) = 60 units\nA + B = 5, B + C = 4, C + A = 3 units/day\n2(A + B + C) = 12 → A + B + C = 6\nA = 6 − (B + C) = 6 − 4 = 2 units/day\nA alone = 60 ÷ 2 = 30 days",
+    "check": "1/((1/12+1/15+1/20)/2 - 1/15)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "shift": "Mar 2025",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of loan applications received by five branches of a bank and the percentage of applications approved",
+      "head": [
+        "Branch",
+        "Applications received",
+        "Approved (%)"
+      ],
+      "rows": [
+        [
+          "P",
+          800,
+          65
+        ],
+        [
+          "Q",
+          1200,
+          55
+        ],
+        [
+          "R",
+          950,
+          60
+        ],
+        [
+          "S",
+          1500,
+          48
+        ],
+        [
+          "T",
+          1100,
+          70
+        ]
+      ]
+    },
+    "q": "What is the total number of applications approved by branches P, R and T together?",
+    "options": [
+      "1820",
+      "1860",
+      "1900",
+      "1780",
+      "1940"
+    ],
+    "answer": 1,
+    "solution": "P = 800 × 65% = 520\nR = 950 × 60% = 570\nT = 1100 × 70% = 770\nTotal = 1860",
+    "check": "800*0.65 + 950*0.6 + 1100*0.7"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "shift": "Mar 2025",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of loan applications received by five branches of a bank and the percentage of applications approved",
+      "head": [
+        "Branch",
+        "Applications received",
+        "Approved (%)"
+      ],
+      "rows": [
+        [
+          "P",
+          800,
+          65
+        ],
+        [
+          "Q",
+          1200,
+          55
+        ],
+        [
+          "R",
+          950,
+          60
+        ],
+        [
+          "S",
+          1500,
+          48
+        ],
+        [
+          "T",
+          1100,
+          70
+        ]
+      ]
+    },
+    "q": "The number of applications rejected by branch S is approximately what percent more than those rejected by branch Q?",
+    "options": [
+      "52%",
+      "40%",
+      "38.5%",
+      "44.44%",
+      "48.2%"
+    ],
+    "answer": 3,
+    "solution": "Rejected S = 1500 × 52% = 780\nRejected Q = 1200 × 45% = 540\n(780 − 540)/540 × 100 = 44.44%",
+    "check": "(1500*0.52 - 1200*0.45)/(1200*0.45)*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "shift": "Mar 2025",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of loan applications received by five branches of a bank and the percentage of applications approved",
+      "head": [
+        "Branch",
+        "Applications received",
+        "Approved (%)"
+      ],
+      "rows": [
+        [
+          "P",
+          800,
+          65
+        ],
+        [
+          "Q",
+          1200,
+          55
+        ],
+        [
+          "R",
+          950,
+          60
+        ],
+        [
+          "S",
+          1500,
+          48
+        ],
+        [
+          "T",
+          1100,
+          70
+        ]
+      ]
+    },
+    "q": "What is the average number of applications rejected per branch?",
+    "options": [
+      "470",
+      "455",
+      "480",
+      "448",
+      "462"
+    ],
+    "answer": 4,
+    "solution": "Rejected: P 280, Q 540, R 380, S 780, T 330\nSum = 2310\nAverage = 2310 ÷ 5 = 462",
+    "check": "(800*0.35+1200*0.45+950*0.4+1500*0.52+1100*0.3)/5"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "shift": "Mar 2025",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of loan applications received by five branches of a bank and the percentage of applications approved",
+      "head": [
+        "Branch",
+        "Applications received",
+        "Approved (%)"
+      ],
+      "rows": [
+        [
+          "P",
+          800,
+          65
+        ],
+        [
+          "Q",
+          1200,
+          55
+        ],
+        [
+          "R",
+          950,
+          60
+        ],
+        [
+          "S",
+          1500,
+          48
+        ],
+        [
+          "T",
+          1100,
+          70
+        ]
+      ]
+    },
+    "q": "What is the ratio of applications approved by branch Q to those approved by branch T?",
+    "options": [
+      "6 : 7",
+      "11 : 14",
+      "3 : 4",
+      "5 : 7",
+      "7 : 6"
+    ],
+    "answer": 0,
+    "solution": "Approved Q = 660, approved T = 770\n660 : 770 = 6 : 7",
+    "check": "((a, b) => { const g = (x, y) => (y ? g(y, x % y) : x); const k = g(a, b); return a / k + ' : ' + b / k })(1200*55/100, 1100*70/100)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "shift": "Mar 2025",
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Number of loan applications received by five branches of a bank and the percentage of applications approved",
+      "head": [
+        "Branch",
+        "Applications received",
+        "Approved (%)"
+      ],
+      "rows": [
+        [
+          "P",
+          800,
+          65
+        ],
+        [
+          "Q",
+          1200,
+          55
+        ],
+        [
+          "R",
+          950,
+          60
+        ],
+        [
+          "S",
+          1500,
+          48
+        ],
+        [
+          "T",
+          1100,
+          70
+        ]
+      ]
+    },
+    "q": "Next year the applications received by branch R increase by 20% and its approval rate stays the same. How many applications will R approve next year?",
+    "options": [
+      "672",
+      "684",
+      "702",
+      "660",
+      "696"
+    ],
+    "answer": 1,
+    "solution": "Applications next year = 950 × 1.2 = 1140\nApproved = 1140 × 60% = 684",
+    "check": "950*1.2*0.6"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "shift": "Mar 2025",
+    "topic": "quadratic",
+    "q": "In the following question two equations are given. Solve them and find the relation between x and y.\nI. x² − 14x + 49 = 0\nII. y² − 10y + 21 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 2,
+    "solution": "I. (x − 7)² = 0 → x = 7\nII. (y − 3)(y − 7) = 0 → y = 3, 7\nx equals one value of y and is greater than the other, so x ≥ y.",
+    "check": "rel(roots(1,-14,49), roots(1,-10,21))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "shift": "Mar 2025",
+    "topic": "missing-series",
+    "q": "What will come in place of the question mark (?) in the following number series?\n6, 7, 18, 63, 268, ?",
+    "options": [
+      "1340",
+      "1365",
+      "1355",
+      "1380",
+      "1372"
+    ],
+    "answer": 1,
+    "solution": "Pattern: × n + n² for n = 1, 2, 3, ...\n• 6 × 1 + 1 = 7\n• 7 × 2 + 4 = 18\n• 18 × 3 + 9 = 63\n• 63 × 4 + 16 = 268\n• 268 × 5 + 25 = 1365",
+    "check": "268*5+25"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "shift": "Mar 2025",
+    "topic": "quantity-comparison",
+    "q": "Compare the two quantities and choose the right relation.\nQuantity I: Number of ways of selecting 3 people out of 5 men and 4 women so that at least 2 women are selected\nQuantity II: 35",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 1,
+    "solution": "2 women + 1 man = ⁴C₂ × ⁵C₁ = 6 × 5 = 30\n3 women = ⁴C₃ = 4\nQuantity I = 34 < 35",
+    "check": "qc(nCr(4,2)*nCr(5,1) + nCr(4,3), 35)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "shift": "Mar 2025",
+    "topic": "speed-distance",
+    "q": "Two trains of lengths 140 m and 210 m are running in opposite directions at 54 km/hr and 72 km/hr. In how many seconds will they cross each other completely?",
+    "options": [
+      "14",
+      "9",
+      "10",
+      "12",
+      "11"
+    ],
+    "answer": 2,
+    "solution": "Relative speed = 54 + 72 = 126 km/hr = 126 × 5/18 = 35 m/s\nDistance = 140 + 210 = 350 m\nTime = 350 ÷ 35 = 10 seconds",
+    "check": "(140+210)/((54+72)*5/18)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "shift": "Aug 2025",
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "An electronics store sold 840 units of three products — mobiles, laptops and tablets — in January. Mobiles made up 45% of the units sold, and the number of laptops sold was 2/3 of the number of mobiles sold; the rest were tablets. Of the mobiles, 5/9 were sold online; of the laptops, 50% were sold online; and of the tablets, 40% were sold online. All other units were sold offline in the store.",
+    "q": "What is the total number of units sold online?",
+    "options": [
+      "396",
+      "400",
+      "410",
+      "420",
+      "432"
+    ],
+    "answer": 3,
+    "solution": "Mobiles = 45% of 840 = 378, laptops = 378 × 2/3 = 252, tablets = 840 − 630 = 210\nOnline: mobiles 378 × 5/9 = 210, laptops 126, tablets 84\nTotal online = 210 + 126 + 84 = 420",
+    "check": "378*5/9 + 252*0.5 + 210*0.4"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "shift": "Aug 2025",
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "An electronics store sold 840 units of three products — mobiles, laptops and tablets — in January. Mobiles made up 45% of the units sold, and the number of laptops sold was 2/3 of the number of mobiles sold; the rest were tablets. Of the mobiles, 5/9 were sold online; of the laptops, 50% were sold online; and of the tablets, 40% were sold online. All other units were sold offline in the store.",
+    "q": "What is the ratio of mobiles sold offline to tablets sold offline?",
+    "options": [
+      "3 : 2",
+      "6 : 5",
+      "7 : 6",
+      "5 : 4",
+      "4 : 3"
+    ],
+    "answer": 4,
+    "solution": "Offline mobiles = 378 − 210 = 168\nOffline tablets = 210 − 84 = 126\n168 : 126 = 4 : 3",
+    "check": "((a, b) => { const g = (x, y) => (y ? g(y, x % y) : x); const k = g(a, b); return a / k + ' : ' + b / k })(378 - 378*5/9, 210 - 210*4/10)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "shift": "Aug 2025",
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "An electronics store sold 840 units of three products — mobiles, laptops and tablets — in January. Mobiles made up 45% of the units sold, and the number of laptops sold was 2/3 of the number of mobiles sold; the rest were tablets. Of the mobiles, 5/9 were sold online; of the laptops, 50% were sold online; and of the tablets, 40% were sold online. All other units were sold offline in the store.",
+    "q": "Laptops sold offline make up what percent of all units sold offline?",
+    "options": [
+      "30%",
+      "25%",
+      "28%",
+      "32%",
+      "35%"
+    ],
+    "answer": 0,
+    "solution": "Offline total = 840 − 420 = 420\nOffline laptops = 126\n126/420 × 100 = 30%",
+    "check": "(252*0.5)/(840 - (378*5/9 + 252*0.5 + 210*0.4))*100"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "shift": "Aug 2025",
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "An electronics store sold 840 units of three products — mobiles, laptops and tablets — in January. Mobiles made up 45% of the units sold, and the number of laptops sold was 2/3 of the number of mobiles sold; the rest were tablets. Of the mobiles, 5/9 were sold online; of the laptops, 50% were sold online; and of the tablets, 40% were sold online. All other units were sold offline in the store.",
+    "q": "A tablet is priced at ₹ 15000 and online buyers got a 10% discount. What was the total revenue from tablets in January?",
+    "options": [
+      "₹ 28,98,000",
+      "₹ 30,24,000",
+      "₹ 31,50,000",
+      "₹ 29,40,000",
+      "₹ 30,60,000"
+    ],
+    "answer": 1,
+    "solution": "Online tablets = 84 at 15000 × 0.9 = ₹ 13500 → 84 × 13500 = ₹ 11,34,000\nOffline tablets = 126 at ₹ 15000 → ₹ 18,90,000\nTotal = ₹ 30,24,000",
+    "check": "84*15000*0.9 + 126*15000"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "shift": "Aug 2025",
+    "topic": "quadratic",
+    "q": "In the following question two equations are given. Solve them and find the relation between x and y.\nI. x² + 3x − 40 = 0\nII. y² − 13y + 40 = 0",
+    "options": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x ≤ y",
+      "x = y or relationship cannot be established"
+    ],
+    "answer": 3,
+    "solution": "I. (x + 8)(x − 5) = 0 → x = −8, 5\nII. (y − 5)(y − 8) = 0 → y = 5, 8\nThe largest x (5) equals the smallest y (5), so x ≤ y.",
+    "check": "rel(roots(1,3,-40), roots(1,-13,40))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "shift": "Aug 2025",
+    "topic": "wrong-series",
+    "q": "Find the wrong number in the following number series.\n3, 5, 9, 17, 33, 66, 129",
+    "options": [
+      "17",
+      "33",
+      "66",
+      "5",
+      "9"
+    ],
+    "answer": 2,
+    "solution": "Pattern: × 2 − 1\n• 3 → 5 → 9 → 17 → 33\n• 33 × 2 − 1 = 65 (not 66)\n• 65 × 2 − 1 = 129\nThe wrong number is 66.",
+    "check": "(() => { const s = [3,5,9,17,33,66,129]; const f = (t) => 2 * t - 1; let t = s[0]; for (let i = 1; i < s.length; i++) { t = f(t, i); if (Math.abs(t - s[i]) > 1e-9) return s[i] } })()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "shift": "Aug 2025",
+    "topic": "quantity-comparison",
+    "q": "Compare the two quantities and choose the right relation.\nQuantity I: Simple interest on ₹ 8000 at 12.5% per annum for 3 years\nQuantity II: Compound interest on ₹ 8000 at 12% per annum for 2 years",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 0,
+    "solution": "Quantity I = 8000 × 12.5 × 3/100 = ₹ 3000\nQuantity II = 8000 × (1.12² − 1) = 8000 × 0.2544 = ₹ 2035.20\nQuantity I > Quantity II",
+    "check": "qc(8000*0.125*3, 8000*(1.12**2-1))"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "shift": "Aug 2025",
+    "topic": "profit-loss",
+    "q": "A trader sells an article at a profit of 15%. Had he bought it for 10% less and sold it for ₹ 42 less, he would have gained 20%. Find the cost price of the article.",
+    "options": [
+      "₹ 500",
+      "₹ 560",
+      "₹ 640",
+      "₹ 600",
+      "₹ 700"
+    ],
+    "answer": 3,
+    "solution": "Let CP = x. SP = 1.15x\nNew CP = 0.9x, new SP = 1.2 × 0.9x = 1.08x\n1.15x − 1.08x = 42 → 0.07x = 42\nx = ₹ 600",
+    "check": "42/(1.15 - 1.2*0.9)"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "shift": "Aug 2025",
+    "topic": "mixture",
+    "q": "Two vessels contain milk and water in the ratios 3 : 1 and 5 : 3 respectively. In what ratio should the mixtures of the two vessels be mixed to get a new mixture with milk and water in the ratio 2 : 1?",
+    "options": [
+      "3 : 2",
+      "2 : 3",
+      "2 : 1",
+      "1 : 1",
+      "1 : 2"
+    ],
+    "answer": 4,
+    "solution": "Milk fractions: 3/4, 5/8, target 2/3\nAlligation: (2/3 − 5/8) : (3/4 − 2/3) = 1/24 : 1/12 = 1 : 2",
+    "check": "((a, b) => { const g = (x, y) => (y ? g(y, x % y) : x); const k = g(a, b); return a / k + ' : ' + b / k })(16-15, 18-16)"
+  }
+]

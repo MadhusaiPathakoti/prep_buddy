@@ -1,0 +1,1611 @@
+[
+  {
+    "stage": "mains",
+    "year": 2016,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: Total employees and percentage of male employees in five companies",
+      "head": [
+        "Company",
+        "Total employees",
+        "Male (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          800,
+          60
+        ],
+        [
+          "B",
+          1200,
+          45
+        ],
+        [
+          "C",
+          1500,
+          52
+        ],
+        [
+          "D",
+          900,
+          70
+        ],
+        [
+          "E",
+          1000,
+          55
+        ]
+      ]
+    },
+    "q": "What is the total number of female employees in companies A and B together?",
+    "options": [
+      "960",
+      "980",
+      "1020",
+      "940",
+      "1000"
+    ],
+    "answer": 1,
+    "solution": "A females = 40% of 800 = 320\nB females = 55% of 1200 = 660\nTotal = 980",
+    "check": "800 * 0.4 + 1200 * 0.55"
+  },
+  {
+    "stage": "mains",
+    "year": 2016,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: Total employees and percentage of male employees in five companies",
+      "head": [
+        "Company",
+        "Total employees",
+        "Male (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          800,
+          60
+        ],
+        [
+          "B",
+          1200,
+          45
+        ],
+        [
+          "C",
+          1500,
+          52
+        ],
+        [
+          "D",
+          900,
+          70
+        ],
+        [
+          "E",
+          1000,
+          55
+        ]
+      ]
+    },
+    "q": "What is the ratio of male employees of company C to male employees of company E?",
+    "options": [
+      "78 : 55",
+      "26 : 19",
+      "13 : 10",
+      "39 : 25",
+      "76 : 55"
+    ],
+    "answer": 0,
+    "solution": "C males = 52% of 1500 = 780\nE males = 55% of 1000 = 550\n780 : 550 = 78 : 55",
+    "check": "(() => { const a = 1500 * 52 / 100, b = 1000 * 55 / 100; const g = (x, y) => y ? g(y, x % y) : x; const k = g(a, b); return a / k + ' : ' + b / k })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2016,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: Total employees and percentage of male employees in five companies",
+      "head": [
+        "Company",
+        "Total employees",
+        "Male (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          800,
+          60
+        ],
+        [
+          "B",
+          1200,
+          45
+        ],
+        [
+          "C",
+          1500,
+          52
+        ],
+        [
+          "D",
+          900,
+          70
+        ],
+        [
+          "E",
+          1000,
+          55
+        ]
+      ]
+    },
+    "q": "What is the average number of male employees per company?",
+    "options": [
+      "584",
+      "602",
+      "590",
+      "610",
+      "596"
+    ],
+    "answer": 4,
+    "solution": "Males: A 480, B 540, C 780, D 630, E 550\nTotal = 2980\nAverage = 2980 ÷ 5 = 596",
+    "check": "(800 * 0.6 + 1200 * 0.45 + 1500 * 0.52 + 900 * 0.7 + 1000 * 0.55) / 5"
+  },
+  {
+    "stage": "mains",
+    "year": 2016,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: Total employees and percentage of male employees in five companies",
+      "head": [
+        "Company",
+        "Total employees",
+        "Male (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          800,
+          60
+        ],
+        [
+          "B",
+          1200,
+          45
+        ],
+        [
+          "C",
+          1500,
+          52
+        ],
+        [
+          "D",
+          900,
+          70
+        ],
+        [
+          "E",
+          1000,
+          55
+        ]
+      ]
+    },
+    "q": "The number of female employees in company D is what percent of the female employees in company E?",
+    "options": [
+      "54%",
+      "65%",
+      "60%",
+      "66.67%",
+      "58%"
+    ],
+    "answer": 2,
+    "solution": "D females = 30% of 900 = 270\nE females = 45% of 1000 = 450\n270/450 × 100 = 60%",
+    "check": "900 * 0.3 / (1000 * 0.45) * 100"
+  },
+  {
+    "stage": "mains",
+    "year": 2016,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: Total employees and percentage of male employees in five companies",
+      "head": [
+        "Company",
+        "Total employees",
+        "Male (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          800,
+          60
+        ],
+        [
+          "B",
+          1200,
+          45
+        ],
+        [
+          "C",
+          1500,
+          52
+        ],
+        [
+          "D",
+          900,
+          70
+        ],
+        [
+          "E",
+          1000,
+          55
+        ]
+      ]
+    },
+    "q": "In company B, 25% of the male employees and 40% of the female employees are graduates. How many employees of B are graduates?",
+    "options": [
+      "385",
+      "410",
+      "372",
+      "399",
+      "420"
+    ],
+    "answer": 3,
+    "solution": "B males = 540, females = 660\nGraduates = 25% of 540 + 40% of 660 = 135 + 264 = 399",
+    "check": "0.25 * 540 + 0.4 * 660"
+  },
+  {
+    "stage": "mains",
+    "year": 2016,
+    "topic": "speed-distance",
+    "q": "A boat whose speed in still water is 10 km/hr goes 36 km upstream and 48 km downstream. If the stream flows at 2 km/hr, what is the total time taken (in hours)?",
+    "options": [
+      "8",
+      "9",
+      "8.5",
+      "7.5",
+      "9.5"
+    ],
+    "answer": 2,
+    "solution": "Upstream speed = 8 km/hr → 36/8 = 4.5 hours\nDownstream speed = 12 km/hr → 48/12 = 4 hours\nTotal = 8.5 hours",
+    "check": "36 / (10 - 2) + 48 / (10 + 2)"
+  },
+  {
+    "stage": "mains",
+    "year": 2017,
+    "topic": "quantity-comparison",
+    "q": "Quantity I: x, where x² − 17x + 72 = 0\nQuantity II: 9",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 3,
+    "solution": "x² − 17x + 72 = (x − 8)(x − 9) = 0 → x = 8 or 9\nBoth values are ≤ 9 → Quantity I ≤ Quantity II",
+    "check": "qc(roots(1, -17, 72), 9)"
+  },
+  {
+    "stage": "mains",
+    "year": 2017,
+    "topic": "time-work",
+    "q": "A and B together can do a work in 12 days, B and C in 15 days, and A and C in 20 days. In how many days can A, B and C together do it?",
+    "options": [
+      "8 days",
+      "12 days",
+      "9 days",
+      "10 days",
+      "11 days"
+    ],
+    "answer": 3,
+    "solution": "2(A + B + C) = 1/12 + 1/15 + 1/20 = 12/60 = 1/5\nA + B + C = 1/10 → 10 days",
+    "check": "2 / (1 / 12 + 1 / 15 + 1 / 20)"
+  },
+  {
+    "stage": "mains",
+    "year": 2017,
+    "topic": "si-ci",
+    "q": "Find the compound interest on ₹ 15000 for 2 years if the rate is 10% for the first year and 20% for the second year.",
+    "options": [
+      "₹ 4500",
+      "₹ 4650",
+      "₹ 4800",
+      "₹ 4950",
+      "₹ 5100"
+    ],
+    "answer": 2,
+    "solution": "Amount = 15000 × 1.1 × 1.2 = 19800\nCI = 19800 − 15000 = ₹ 4800",
+    "check": "15000 * 1.1 * 1.2 - 15000"
+  },
+  {
+    "stage": "mains",
+    "year": 2017,
+    "topic": "approximation",
+    "q": "(31.98% of 749.9 + 14.02% of 1199.8) ÷ 8.01 ≈ ?",
+    "options": [
+      "45",
+      "51",
+      "56",
+      "60",
+      "48"
+    ],
+    "answer": 1,
+    "solution": "≈ (32% of 750 + 14% of 1200) ÷ 8\n= (240 + 168) ÷ 8 = 51",
+    "check": "(() => { const v = (0.3198 * 749.9 + 0.1402 * 1199.8) / 8.01; const o = [45, 51, 56, 60, 48]; return o.reduce((a, b) => Math.abs(b - v) < Math.abs(a - v) ? b : a) })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: Percentage distribution of 4800 books sold by six shops, with the ratio of fiction to non-fiction books sold by each",
+      "head": [
+        "Shop",
+        "Share of books (%)",
+        "Fiction : Non-fiction"
+      ],
+      "rows": [
+        [
+          "P",
+          15,
+          "3 : 2"
+        ],
+        [
+          "Q",
+          20,
+          "5 : 3"
+        ],
+        [
+          "R",
+          12,
+          "7 : 5"
+        ],
+        [
+          "S",
+          18,
+          "1 : 1"
+        ],
+        [
+          "T",
+          25,
+          "5 : 7"
+        ],
+        [
+          "U",
+          10,
+          "2 : 1"
+        ]
+      ]
+    },
+    "q": "What is the total number of fiction books sold by shops P and T together?",
+    "options": [
+      "912",
+      "948",
+      "932",
+      "900",
+      "964"
+    ],
+    "answer": 2,
+    "solution": "P sold 15% of 4800 = 720 → fiction = 3/5 × 720 = 432\nT sold 25% of 4800 = 1200 → fiction = 5/12 × 1200 = 500\nTotal = 932",
+    "check": "(() => { const [s, f, n] = [[15, 3, 2], [20, 5, 3], [12, 7, 5], [18, 1, 1], [25, 5, 7], [10, 2, 1]][0]; return 4800 * s / 100 * f / (f + n) })() + (() => { const [s, f, n] = [[15, 3, 2], [20, 5, 3], [12, 7, 5], [18, 1, 1], [25, 5, 7], [10, 2, 1]][4]; return 4800 * s / 100 * f / (f + n) })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: Percentage distribution of 4800 books sold by six shops, with the ratio of fiction to non-fiction books sold by each",
+      "head": [
+        "Shop",
+        "Share of books (%)",
+        "Fiction : Non-fiction"
+      ],
+      "rows": [
+        [
+          "P",
+          15,
+          "3 : 2"
+        ],
+        [
+          "Q",
+          20,
+          "5 : 3"
+        ],
+        [
+          "R",
+          12,
+          "7 : 5"
+        ],
+        [
+          "S",
+          18,
+          "1 : 1"
+        ],
+        [
+          "T",
+          25,
+          "5 : 7"
+        ],
+        [
+          "U",
+          10,
+          "2 : 1"
+        ]
+      ]
+    },
+    "q": "The number of non-fiction books sold by shop Q is what percent of the number of fiction books sold by shop S?",
+    "options": [
+      "75%",
+      "80%",
+      "90%",
+      "83.33%",
+      "87.5%"
+    ],
+    "answer": 3,
+    "solution": "Q sold 960 → non-fiction = 3/8 × 960 = 360\nS sold 864 → fiction = 432\n360/432 × 100 = 83.33%",
+    "check": "(() => { const [s, f, n] = [[15, 3, 2], [20, 5, 3], [12, 7, 5], [18, 1, 1], [25, 5, 7], [10, 2, 1]][1]; return 4800 * s / 100 * n / (f + n) })() / (() => { const [s, f, n] = [[15, 3, 2], [20, 5, 3], [12, 7, 5], [18, 1, 1], [25, 5, 7], [10, 2, 1]][3]; return 4800 * s / 100 * f / (f + n) })() * 100"
+  },
+  {
+    "stage": "mains",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: Percentage distribution of 4800 books sold by six shops, with the ratio of fiction to non-fiction books sold by each",
+      "head": [
+        "Shop",
+        "Share of books (%)",
+        "Fiction : Non-fiction"
+      ],
+      "rows": [
+        [
+          "P",
+          15,
+          "3 : 2"
+        ],
+        [
+          "Q",
+          20,
+          "5 : 3"
+        ],
+        [
+          "R",
+          12,
+          "7 : 5"
+        ],
+        [
+          "S",
+          18,
+          "1 : 1"
+        ],
+        [
+          "T",
+          25,
+          "5 : 7"
+        ],
+        [
+          "U",
+          10,
+          "2 : 1"
+        ]
+      ]
+    },
+    "q": "What is the difference between the total fiction books and the total non-fiction books sold by all six shops?",
+    "options": [
+      "440",
+      "400",
+      "460",
+      "420",
+      "480"
+    ],
+    "answer": 0,
+    "solution": "Fiction: 432 + 600 + 336 + 432 + 500 + 320 = 2620\nNon-fiction: 4800 − 2620 = 2180\nDifference = 440",
+    "check": "(() => { let f = 0, n = 0; for (const [s, a, b] of [[15, 3, 2], [20, 5, 3], [12, 7, 5], [18, 1, 1], [25, 5, 7], [10, 2, 1]]) { f += 4800 * s / 100 * a / (a + b); n += 4800 * s / 100 * b / (a + b) } return f - n })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: Percentage distribution of 4800 books sold by six shops, with the ratio of fiction to non-fiction books sold by each",
+      "head": [
+        "Shop",
+        "Share of books (%)",
+        "Fiction : Non-fiction"
+      ],
+      "rows": [
+        [
+          "P",
+          15,
+          "3 : 2"
+        ],
+        [
+          "Q",
+          20,
+          "5 : 3"
+        ],
+        [
+          "R",
+          12,
+          "7 : 5"
+        ],
+        [
+          "S",
+          18,
+          "1 : 1"
+        ],
+        [
+          "T",
+          25,
+          "5 : 7"
+        ],
+        [
+          "U",
+          10,
+          "2 : 1"
+        ]
+      ]
+    },
+    "q": "What is the ratio of fiction books sold by shop R to non-fiction books sold by shop T?",
+    "options": [
+      "12 : 25",
+      "7 : 12",
+      "3 : 5",
+      "11 : 25",
+      "14 : 25"
+    ],
+    "answer": 0,
+    "solution": "R sold 576 → fiction = 7/12 × 576 = 336\nT non-fiction = 7/12 × 1200 = 700\n336 : 700 = 12 : 25",
+    "check": "(() => { const a = (() => { const [s, f, n] = [[15, 3, 2], [20, 5, 3], [12, 7, 5], [18, 1, 1], [25, 5, 7], [10, 2, 1]][2]; return 4800 * s / 100 * f / (f + n) })(), b = (() => { const [s, f, n] = [[15, 3, 2], [20, 5, 3], [12, 7, 5], [18, 1, 1], [25, 5, 7], [10, 2, 1]][4]; return 4800 * s / 100 * n / (f + n) })(); const g = (x, y) => y ? g(y, x % y) : x; const k = g(a, b); return a / k + ' : ' + b / k })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2018,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Pie chart: Percentage distribution of 4800 books sold by six shops, with the ratio of fiction to non-fiction books sold by each",
+      "head": [
+        "Shop",
+        "Share of books (%)",
+        "Fiction : Non-fiction"
+      ],
+      "rows": [
+        [
+          "P",
+          15,
+          "3 : 2"
+        ],
+        [
+          "Q",
+          20,
+          "5 : 3"
+        ],
+        [
+          "R",
+          12,
+          "7 : 5"
+        ],
+        [
+          "S",
+          18,
+          "1 : 1"
+        ],
+        [
+          "T",
+          25,
+          "5 : 7"
+        ],
+        [
+          "U",
+          10,
+          "2 : 1"
+        ]
+      ]
+    },
+    "q": "The total books sold by shop T are what percent more than the total books sold by shop R?",
+    "options": [
+      "100%",
+      "112.5%",
+      "108.33%",
+      "96.5%",
+      "120%"
+    ],
+    "answer": 2,
+    "solution": "T = 1200, R = 576\n(1200 − 576)/576 × 100 = 108.33%",
+    "check": "(25 - 12) / 12 * 100"
+  },
+  {
+    "stage": "mains",
+    "year": 2018,
+    "topic": "mixture",
+    "q": "A vessel contains 80 litres of pure milk. 16 litres of milk is taken out and replaced with water. The process is repeated once more. How much milk is now in the vessel?",
+    "options": [
+      "48 litres",
+      "51.2 litres",
+      "54.4 litres",
+      "56 litres",
+      "50 litres"
+    ],
+    "answer": 1,
+    "solution": "Milk left = 80 × (1 − 16/80)²\n= 80 × 0.64 = 51.2 litres",
+    "check": "80 * (1 - 16 / 80) ** 2"
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "caselet",
+    "set": "c1",
+    "passage": "A stationery shop sold 1200 items — pens, pencils and erasers — in a week. Pens made up 40% of the items sold, and pencils and erasers were sold in the ratio 5 : 3. Each pen was sold for ₹ 12, each pencil for ₹ 5 and each eraser for ₹ 4.",
+    "q": "What is the total revenue from pencils and erasers?",
+    "options": [
+      "₹ 3150",
+      "₹ 3240",
+      "₹ 3330",
+      "₹ 3420",
+      "₹ 3510"
+    ],
+    "answer": 2,
+    "solution": "Pens = 480, pencils + erasers = 720\nPencils = 450, erasers = 270\nRevenue = 450 × 5 + 270 × 4 = 2250 + 1080 = ₹ 3330",
+    "check": "(() => { const r = 1200 * 0.6; return r * 5 / 8 * 5 + r * 3 / 8 * 4 })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "caselet",
+    "set": "c1",
+    "passage": "A stationery shop sold 1200 items — pens, pencils and erasers — in a week. Pens made up 40% of the items sold, and pencils and erasers were sold in the ratio 5 : 3. Each pen was sold for ₹ 12, each pencil for ₹ 5 and each eraser for ₹ 4.",
+    "q": "The number of pens sold is what percent more than the number of erasers sold?",
+    "options": [
+      "72.5%",
+      "77.78%",
+      "80%",
+      "75%",
+      "66.67%"
+    ],
+    "answer": 1,
+    "solution": "Pens = 480, erasers = 270\n(480 − 270)/270 × 100 = 77.78%",
+    "check": "(480 - 1200 * 0.6 * 3 / 8) / (1200 * 0.6 * 3 / 8) * 100"
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "caselet",
+    "set": "c1",
+    "passage": "A stationery shop sold 1200 items — pens, pencils and erasers — in a week. Pens made up 40% of the items sold, and pencils and erasers were sold in the ratio 5 : 3. Each pen was sold for ₹ 12, each pencil for ₹ 5 and each eraser for ₹ 4.",
+    "q": "What is the total revenue of the shop from all the items sold in the week?",
+    "options": [
+      "₹ 8820",
+      "₹ 9360",
+      "₹ 9180",
+      "₹ 8960",
+      "₹ 9090"
+    ],
+    "answer": 4,
+    "solution": "Pens: 480 × 12 = 5760\nPencils and erasers: 3330\nTotal = ₹ 9090",
+    "check": "1200 * 0.4 * 12 + 1200 * 0.6 * 5 / 8 * 5 + 1200 * 0.6 * 3 / 8 * 4"
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "profit-loss",
+    "q": "A shopkeeper sells two articles at ₹ 990 each. On one he gains 10% and on the other he loses 10%. What is his overall loss?",
+    "options": [
+      "₹ 10",
+      "₹ 20",
+      "₹ 25",
+      "₹ 30",
+      "₹ 40"
+    ],
+    "answer": 1,
+    "solution": "CP of first = 990/1.1 = 900\nCP of second = 990/0.9 = 1100\nTotal CP = 2000, total SP = 1980\nLoss = ₹ 20",
+    "check": "990 / 1.1 + 990 / 0.9 - 2 * 990"
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "probability",
+    "q": "Two dice are thrown together. What is the probability that the sum of the numbers is 8?",
+    "options": [
+      "1/6",
+      "1/9",
+      "5/36",
+      "7/36",
+      "1/12"
+    ],
+    "answer": 2,
+    "solution": "Favourable: (2,6), (3,5), (4,4), (5,3), (6,2) = 5\nProbability = 5/36",
+    "check": "(() => { let c = 0; for (let a = 1; a <= 6; a++) for (let b = 1; b <= 6; b++) if (a + b === 8) c++; return c / 36 })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "quantity-comparison",
+    "q": "Quantity I: Simple interest on ₹ 5000 at 8% per annum for 3 years\nQuantity II: Compound interest on ₹ 6000 at 10% per annum for 2 years, compounded annually",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 1,
+    "solution": "I: 5000 × 8 × 3/100 = ₹ 1200\nII: 6000 × (1.21 − 1) = ₹ 1260\nQuantity I < Quantity II",
+    "check": "qc(5000 * 0.08 * 3, 6000 * (1.1 ** 2 - 1))"
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "quantity-comparison",
+    "q": "Quantity I: Speed (in km/hr) of a 180 m long train that crosses a pole in 9 seconds\nQuantity II: 70 km/hr",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 0,
+    "solution": "I: 180/9 = 20 m/s = 72 km/hr\nII: 70 km/hr\nQuantity I > Quantity II",
+    "check": "qc(180 / 9 * 18 / 5, 70)"
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "average-age",
+    "q": "The sum of the present ages of a father and his son is 56 years. Four years ago, the father was three times as old as the son. What will be the father's age (in years) after 5 years?",
+    "options": [
+      "40",
+      "43",
+      "45",
+      "48",
+      "50"
+    ],
+    "answer": 2,
+    "solution": "f − 4 = 3(s − 4) → f = 3s − 8\nf + s = 56 → 4s = 64 → s = 16, f = 40\nAfter 5 years: 45 years",
+    "check": "(() => { const s = (56 + 8) / 4; return 56 - s + 5 })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "pnc",
+    "q": "In how many different ways can the letters of the word \"BANKING\" be arranged?",
+    "options": [
+      "5040",
+      "2520",
+      "1260",
+      "720",
+      "2400"
+    ],
+    "answer": 1,
+    "solution": "7 letters with N repeated twice\nArrangements = 7!/2! = 2520",
+    "check": "fact(7) / fact(2)"
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: Number of applicants and percentage of applicants selected in a recruitment exam from five states",
+      "head": [
+        "State",
+        "Applicants",
+        "Selected (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          2400,
+          15
+        ],
+        [
+          "B",
+          3200,
+          12.5
+        ],
+        [
+          "C",
+          1800,
+          20
+        ],
+        [
+          "D",
+          2500,
+          16
+        ],
+        [
+          "E",
+          3000,
+          10
+        ]
+      ]
+    },
+    "q": "What is the total number of selected candidates from all five states?",
+    "options": [
+      "1780",
+      "1860",
+      "1820",
+      "1900",
+      "1740"
+    ],
+    "answer": 2,
+    "solution": "Selected: A 360, B 400, C 360, D 400, E 300\nTotal = 1820",
+    "check": "2400 * 0.15 + 3200 * 0.125 + 1800 * 0.2 + 2500 * 0.16 + 3000 * 0.1"
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: Number of applicants and percentage of applicants selected in a recruitment exam from five states",
+      "head": [
+        "State",
+        "Applicants",
+        "Selected (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          2400,
+          15
+        ],
+        [
+          "B",
+          3200,
+          12.5
+        ],
+        [
+          "C",
+          1800,
+          20
+        ],
+        [
+          "D",
+          2500,
+          16
+        ],
+        [
+          "E",
+          3000,
+          10
+        ]
+      ]
+    },
+    "q": "The number of selected candidates from state B is what percent more than that from state E?",
+    "options": [
+      "25%",
+      "30%",
+      "40%",
+      "33.33%",
+      "20%"
+    ],
+    "answer": 3,
+    "solution": "B = 12.5% of 3200 = 400\nE = 10% of 3000 = 300\n(400 − 300)/300 × 100 = 33.33%",
+    "check": "(3200 * 0.125 - 3000 * 0.1) / (3000 * 0.1) * 100"
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: Number of applicants and percentage of applicants selected in a recruitment exam from five states",
+      "head": [
+        "State",
+        "Applicants",
+        "Selected (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          2400,
+          15
+        ],
+        [
+          "B",
+          3200,
+          12.5
+        ],
+        [
+          "C",
+          1800,
+          20
+        ],
+        [
+          "D",
+          2500,
+          16
+        ],
+        [
+          "E",
+          3000,
+          10
+        ]
+      ]
+    },
+    "q": "What is the ratio of candidates not selected from state C to those not selected from state D?",
+    "options": [
+      "24 : 35",
+      "18 : 25",
+      "4 : 5",
+      "12 : 17",
+      "3 : 4"
+    ],
+    "answer": 0,
+    "solution": "C not selected = 80% of 1800 = 1440\nD not selected = 84% of 2500 = 2100\n1440 : 2100 = 24 : 35",
+    "check": "(() => { const a = 1800 * 80 / 100, b = 2500 * 84 / 100; const g = (x, y) => y ? g(y, x % y) : x; const k = g(a, b); return a / k + ' : ' + b / k })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: Number of applicants and percentage of applicants selected in a recruitment exam from five states",
+      "head": [
+        "State",
+        "Applicants",
+        "Selected (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          2400,
+          15
+        ],
+        [
+          "B",
+          3200,
+          12.5
+        ],
+        [
+          "C",
+          1800,
+          20
+        ],
+        [
+          "D",
+          2500,
+          16
+        ],
+        [
+          "E",
+          3000,
+          10
+        ]
+      ]
+    },
+    "q": "What is the average number of applicants from states A, C and E?",
+    "options": [
+      "2200",
+      "2300",
+      "2500",
+      "2600",
+      "2400"
+    ],
+    "answer": 4,
+    "solution": "(2400 + 1800 + 3000) ÷ 3 = 7200 ÷ 3 = 2400",
+    "check": "(2400 + 1800 + 3000) / 3"
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: Number of applicants and percentage of applicants selected in a recruitment exam from five states",
+      "head": [
+        "State",
+        "Applicants",
+        "Selected (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          2400,
+          15
+        ],
+        [
+          "B",
+          3200,
+          12.5
+        ],
+        [
+          "C",
+          1800,
+          20
+        ],
+        [
+          "D",
+          2500,
+          16
+        ],
+        [
+          "E",
+          3000,
+          10
+        ]
+      ]
+    },
+    "q": "If 40% of the selected candidates from state D are female, how many male candidates were selected from D?",
+    "options": [
+      "220",
+      "240",
+      "260",
+      "200",
+      "280"
+    ],
+    "answer": 1,
+    "solution": "Selected from D = 16% of 2500 = 400\nMales = 60% of 400 = 240",
+    "check": "2500 * 0.16 * 0.6"
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: Number of applicants and percentage of applicants selected in a recruitment exam from five states",
+      "head": [
+        "State",
+        "Applicants",
+        "Selected (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          2400,
+          15
+        ],
+        [
+          "B",
+          3200,
+          12.5
+        ],
+        [
+          "C",
+          1800,
+          20
+        ],
+        [
+          "D",
+          2500,
+          16
+        ],
+        [
+          "E",
+          3000,
+          10
+        ]
+      ]
+    },
+    "q": "How many applicants from all five states together were not selected?",
+    "options": [
+      "11080",
+      "10780",
+      "11380",
+      "11640",
+      "10460"
+    ],
+    "answer": 0,
+    "solution": "Total applicants = 2400 + 3200 + 1800 + 2500 + 3000 = 12900\nNot selected = 12900 − 1820 = 11080",
+    "check": "(2400 + 3200 + 1800 + 2500 + 3000) - (2400 * 0.15 + 3200 * 0.125 + 1800 * 0.2 + 2500 * 0.16 + 3000 * 0.1)"
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "approximation",
+    "q": "(1/3 of 899.7 + 0.25 × 1600.4) ÷ 7.02 ≈ ?",
+    "options": [
+      "90",
+      "110",
+      "100",
+      "120",
+      "85"
+    ],
+    "answer": 2,
+    "solution": "≈ (300 + 400) ÷ 7\n= 700 ÷ 7 = 100",
+    "check": "(() => { const v = (899.7 / 3 + 0.25 * 1600.4) / 7.02; const o = [90, 110, 100, 120, 85]; return o.reduce((a, b) => Math.abs(b - v) < Math.abs(a - v) ? b : a) })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "missing-series",
+    "q": "1.5, 3, 9, 36, 180, ?",
+    "options": [
+      "900",
+      "1080",
+      "1260",
+      "960",
+      "1200"
+    ],
+    "answer": 1,
+    "solution": "Multipliers: ×2, ×3, ×4, ×5\n180 × 6 = 1080",
+    "check": "180 * 6"
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "speed-distance",
+    "q": "Two cars start at the same time from two points 330 km apart and move towards each other at 50 km/hr and 60 km/hr. After how many hours will they meet?",
+    "options": [
+      "2.5",
+      "3.5",
+      "4",
+      "2",
+      "3"
+    ],
+    "answer": 4,
+    "solution": "Relative speed = 50 + 60 = 110 km/hr\nTime = 330 ÷ 110 = 3 hours",
+    "check": "330 / (50 + 60)"
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "percentage",
+    "q": "In an election between two candidates, 10% of the votes cast were invalid. The winner got 55% of the valid votes and won by 1800 votes. Find the total number of votes cast.",
+    "options": [
+      "18000",
+      "22000",
+      "20000",
+      "24000",
+      "25000"
+    ],
+    "answer": 2,
+    "solution": "Margin = (55% − 45%) of valid votes = 10% of 90% of total\n0.09 × T = 1800 → T = 20000",
+    "check": "1800 / (0.1 * 0.9)"
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: Number of units manufactured and sold by a company in five months",
+      "head": [
+        "Month",
+        "Manufactured",
+        "Sold"
+      ],
+      "rows": [
+        [
+          "January",
+          450,
+          400
+        ],
+        [
+          "February",
+          500,
+          420
+        ],
+        [
+          "March",
+          600,
+          540
+        ],
+        [
+          "April",
+          550,
+          480
+        ],
+        [
+          "May",
+          650,
+          560
+        ]
+      ]
+    },
+    "q": "How many units in total remained unsold over the five months?",
+    "options": [
+      "320",
+      "340",
+      "350",
+      "370",
+      "380"
+    ],
+    "answer": 2,
+    "solution": "Manufactured = 450 + 500 + 600 + 550 + 650 = 2750\nSold = 400 + 420 + 540 + 480 + 560 = 2400\nUnsold = 350",
+    "check": "(450 + 500 + 600 + 550 + 650) - (400 + 420 + 540 + 480 + 560)"
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: Number of units manufactured and sold by a company in five months",
+      "head": [
+        "Month",
+        "Manufactured",
+        "Sold"
+      ],
+      "rows": [
+        [
+          "January",
+          450,
+          400
+        ],
+        [
+          "February",
+          500,
+          420
+        ],
+        [
+          "March",
+          600,
+          540
+        ],
+        [
+          "April",
+          550,
+          480
+        ],
+        [
+          "May",
+          650,
+          560
+        ]
+      ]
+    },
+    "q": "The units sold in March are what percent of the units manufactured in March?",
+    "options": [
+      "85%",
+      "88%",
+      "92%",
+      "90%",
+      "95%"
+    ],
+    "answer": 3,
+    "solution": "540/600 × 100 = 90%",
+    "check": "540 / 600 * 100"
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: Number of units manufactured and sold by a company in five months",
+      "head": [
+        "Month",
+        "Manufactured",
+        "Sold"
+      ],
+      "rows": [
+        [
+          "January",
+          450,
+          400
+        ],
+        [
+          "February",
+          500,
+          420
+        ],
+        [
+          "March",
+          600,
+          540
+        ],
+        [
+          "April",
+          550,
+          480
+        ],
+        [
+          "May",
+          650,
+          560
+        ]
+      ]
+    },
+    "q": "What is the average number of units sold per month?",
+    "options": [
+      "480",
+      "470",
+      "490",
+      "460",
+      "500"
+    ],
+    "answer": 0,
+    "solution": "Total sold = 2400\nAverage = 2400 ÷ 5 = 480",
+    "check": "(400 + 420 + 540 + 480 + 560) / 5"
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: Number of units manufactured and sold by a company in five months",
+      "head": [
+        "Month",
+        "Manufactured",
+        "Sold"
+      ],
+      "rows": [
+        [
+          "January",
+          450,
+          400
+        ],
+        [
+          "February",
+          500,
+          420
+        ],
+        [
+          "March",
+          600,
+          540
+        ],
+        [
+          "April",
+          550,
+          480
+        ],
+        [
+          "May",
+          650,
+          560
+        ]
+      ]
+    },
+    "q": "What is the percentage increase in the units manufactured from January to May?",
+    "options": [
+      "40%",
+      "42.5%",
+      "48.25%",
+      "50%",
+      "44.44%"
+    ],
+    "answer": 4,
+    "solution": "Increase = 650 − 450 = 200\n200/450 × 100 = 44.44%",
+    "check": "(650 - 450) / 450 * 100"
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: Number of units manufactured and sold by a company in five months",
+      "head": [
+        "Month",
+        "Manufactured",
+        "Sold"
+      ],
+      "rows": [
+        [
+          "January",
+          450,
+          400
+        ],
+        [
+          "February",
+          500,
+          420
+        ],
+        [
+          "March",
+          600,
+          540
+        ],
+        [
+          "April",
+          550,
+          480
+        ],
+        [
+          "May",
+          650,
+          560
+        ]
+      ]
+    },
+    "q": "What is the ratio of the unsold units in February to the unsold units in April?",
+    "options": [
+      "7 : 6",
+      "8 : 7",
+      "9 : 7",
+      "4 : 3",
+      "6 : 5"
+    ],
+    "answer": 1,
+    "solution": "February unsold = 80, April unsold = 70\n80 : 70 = 8 : 7",
+    "check": "(() => { const a = 500 - 420, b = 550 - 480; const g = (x, y) => y ? g(y, x % y) : x; const k = g(a, b); return a / k + ' : ' + b / k })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "quantity-comparison",
+    "q": "Quantity I: Probability of drawing a king from a well-shuffled deck of 52 cards\nQuantity II: Probability of getting a sum of 7 when two dice are thrown",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 1,
+    "solution": "I: 4/52 = 1/13 ≈ 0.077\nII: 6/36 = 1/6 ≈ 0.167\nQuantity I < Quantity II",
+    "check": "qc(4 / 52, 6 / 36)"
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "quantity-comparison",
+    "q": "Quantity I: x, where 2x² − 5x − 3 = 0\nQuantity II: y, where y² − 6y + 9 = 0",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 3,
+    "solution": "I: (2x + 1)(x − 3) = 0 → x = 3, −1/2\nII: (y − 3)² = 0 → y = 3\nx is 3 or less → Quantity I ≤ Quantity II",
+    "check": "qc(roots(2, -5, -3), roots(1, -6, 9))"
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "ratio",
+    "q": "A starts a business with ₹ 20000. After 4 months B joins with ₹ 30000. At the end of the year the profit is ₹ 22000. What is A's share?",
+    "options": [
+      "₹ 10000",
+      "₹ 12000",
+      "₹ 11000",
+      "₹ 9000",
+      "₹ 13200"
+    ],
+    "answer": 2,
+    "solution": "A : B = 20000 × 12 : 30000 × 8 = 240000 : 240000 = 1 : 1\nA's share = ₹ 11000",
+    "check": "22000 * (20000 * 12) / (20000 * 12 + 30000 * 8)"
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "time-work",
+    "q": "12 men can complete a work in 20 days. In how many days can 15 men complete the same work?",
+    "options": [
+      "14 days",
+      "15 days",
+      "18 days",
+      "16 days",
+      "25 days"
+    ],
+    "answer": 3,
+    "solution": "Man-days = 12 × 20 = 240\nDays = 240 ÷ 15 = 16 days",
+    "check": "12 * 20 / 15"
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "mensuration",
+    "q": "Find the volume of a cylinder of radius 7 cm and height 10 cm. (Take π = 22/7)",
+    "options": [
+      "1540 cm³",
+      "1450 cm³",
+      "1620 cm³",
+      "1386 cm³",
+      "1760 cm³"
+    ],
+    "answer": 0,
+    "solution": "V = πr²h = 22/7 × 49 × 10\n= 1540 cm³",
+    "check": "22 / 7 * 7 * 7 * 10"
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "caselet",
+    "set": "c1",
+    "passage": "A company has 600 employees. 45% of them work in Sales and the rest work in Tech and HR in the ratio 7 : 4. 40% of the Sales employees are women, one-third of the Tech employees are women, and half of the HR employees are women.",
+    "q": "What is the total number of women employees in the company?",
+    "options": [
+      "226",
+      "232",
+      "244",
+      "238",
+      "250"
+    ],
+    "answer": 3,
+    "solution": "Sales = 270, Tech = 210, HR = 120\nWomen = 108 + 70 + 60 = 238",
+    "check": "(() => { const s = 600 * 0.45, t = (600 - s) * 7 / 11, h = (600 - s) * 4 / 11; return s * 0.4 + t / 3 + h / 2 })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "caselet",
+    "set": "c1",
+    "passage": "A company has 600 employees. 45% of them work in Sales and the rest work in Tech and HR in the ratio 7 : 4. 40% of the Sales employees are women, one-third of the Tech employees are women, and half of the HR employees are women.",
+    "q": "The number of men in Tech is what percent of the number of men in Sales?",
+    "options": [
+      "82.5%",
+      "86.42%",
+      "88.24%",
+      "90%",
+      "84.6%"
+    ],
+    "answer": 1,
+    "solution": "Men in Tech = 210 − 70 = 140\nMen in Sales = 270 − 108 = 162\n140/162 × 100 = 86.42%",
+    "check": "(() => { const s = 600 * 0.45, t = (600 - s) * 7 / 11; return (t * 2 / 3) / (s * 0.6) * 100 })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "caselet",
+    "set": "c1",
+    "passage": "A company has 600 employees. 45% of them work in Sales and the rest work in Tech and HR in the ratio 7 : 4. 40% of the Sales employees are women, one-third of the Tech employees are women, and half of the HR employees are women.",
+    "q": "What is the difference between the number of men in Sales and the number of men in HR?",
+    "options": [
+      "96",
+      "108",
+      "102",
+      "112",
+      "90"
+    ],
+    "answer": 2,
+    "solution": "Men in Sales = 162\nMen in HR = 120 − 60 = 60\nDifference = 102",
+    "check": "(() => { const s = 600 * 0.45, h = (600 - s) * 4 / 11; return s * 0.6 - h / 2 })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "si-ci",
+    "q": "A sum of money at simple interest amounts to ₹ 7200 in 2 years and to ₹ 8400 in 4 years. Find the rate of interest per annum.",
+    "options": [
+      "8%",
+      "12%",
+      "9%",
+      "10%",
+      "12.5%"
+    ],
+    "answer": 3,
+    "solution": "SI for 2 years = 8400 − 7200 = 1200 → ₹ 600 per year\nPrincipal = 7200 − 1200 = 6000\nRate = 600/6000 × 100 = 10%",
+    "check": "(() => { const y = (8400 - 7200) / 2; return y / (7200 - 2 * y) * 100 })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "wrong-series",
+    "q": "Find the wrong number in the series: 1000, 500, 250, 126, 62.5, 31.25",
+    "options": [
+      "500",
+      "250",
+      "126",
+      "62.5",
+      "31.25"
+    ],
+    "answer": 2,
+    "solution": "Each term is half of the previous one\n250 ÷ 2 = 125, not 126",
+    "check": "(() => { const g = [1000, 500, 250, 126, 62.5, 31.25]; let t = g[0]; for (let i = 1; i < g.length; i++) { t = t / 2; if (t !== g[i]) return g[i] } })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "approximation",
+    "q": "7.99³ − 21.98 × 14.97 ≈ ?",
+    "options": [
+      "170",
+      "195",
+      "160",
+      "182",
+      "205"
+    ],
+    "answer": 3,
+    "solution": "≈ 8³ − 22 × 15\n= 512 − 330 = 182",
+    "check": "(() => { const v = 7.99 ** 3 - 21.98 * 14.97; const o = [170, 195, 160, 182, 205]; return o.reduce((a, b) => Math.abs(b - v) < Math.abs(a - v) ? b : a) })()"
+  }
+]

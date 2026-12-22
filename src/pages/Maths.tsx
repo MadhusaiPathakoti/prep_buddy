@@ -28,6 +28,20 @@ export default function Maths() {
       </Link>
 
       <Link
+        to="/maths/pyq"
+        className="group mb-4 flex items-center gap-4 rounded-3xl bg-emerald-600 p-6 text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-emerald-700 hover:shadow-md"
+      >
+        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/15 text-2xl">🗂️</div>
+        <div className="min-w-0 flex-1">
+          <h2 className="text-xl font-bold">Previous Year Questions</h2>
+          <p className="mt-1 text-sm text-emerald-50">
+            SBI, IBPS and RRB PO &amp; Clerk quant papers, Prelims and Mains, by exam and year. Solve, mark learnt, star and revise.
+          </p>
+        </div>
+        <span className="shrink-0 text-sm font-semibold transition group-hover:translate-x-0.5">Open →</span>
+      </Link>
+
+      <Link
         to="/quant/bank"
         className="group mb-8 flex items-center gap-4 rounded-3xl bg-indigo-600 p-6 text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-indigo-700 hover:shadow-md"
       >

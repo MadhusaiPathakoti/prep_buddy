@@ -1,0 +1,1384 @@
+[
+  {
+    "stage": "mains",
+    "year": 2016,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: cars produced by five companies, the percentage of produced cars sold, and the petrol : diesel ratio of the cars produced",
+      "head": [
+        "Company",
+        "Cars produced",
+        "Sold (%)",
+        "Petrol : Diesel"
+      ],
+      "rows": [
+        [
+          "A",
+          2400,
+          "75%",
+          "5 : 3"
+        ],
+        [
+          "B",
+          1800,
+          "80%",
+          "7 : 5"
+        ],
+        [
+          "C",
+          3000,
+          "64%",
+          "3 : 2"
+        ],
+        [
+          "D",
+          2100,
+          "90%",
+          "4 : 3"
+        ],
+        [
+          "E",
+          2700,
+          "60%",
+          "5 : 4"
+        ]
+      ]
+    },
+    "q": "What is the total number of unsold cars of companies A and C together?",
+    "options": [
+      "1620",
+      "1740",
+      "1560",
+      "1680",
+      "1800"
+    ],
+    "answer": 3,
+    "solution": "A unsold = 25% of 2400 = 600\nC unsold = 36% of 3000 = 1080\nTotal = 1680",
+    "check": "2400*0.25+3000*0.36"
+  },
+  {
+    "stage": "mains",
+    "year": 2016,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: cars produced by five companies, the percentage of produced cars sold, and the petrol : diesel ratio of the cars produced",
+      "head": [
+        "Company",
+        "Cars produced",
+        "Sold (%)",
+        "Petrol : Diesel"
+      ],
+      "rows": [
+        [
+          "A",
+          2400,
+          "75%",
+          "5 : 3"
+        ],
+        [
+          "B",
+          1800,
+          "80%",
+          "7 : 5"
+        ],
+        [
+          "C",
+          3000,
+          "64%",
+          "3 : 2"
+        ],
+        [
+          "D",
+          2100,
+          "90%",
+          "4 : 3"
+        ],
+        [
+          "E",
+          2700,
+          "60%",
+          "5 : 4"
+        ]
+      ]
+    },
+    "q": "The diesel cars produced by company B are what percent of the petrol cars produced by company D?",
+    "options": [
+      "62.5%",
+      "60%",
+      "65%",
+      "58.5%",
+      "67.5%"
+    ],
+    "answer": 0,
+    "solution": "B diesel = 1800 × 5/12 = 750\nD petrol = 2100 × 4/7 = 1200\n750 / 1200 × 100 = 62.5%",
+    "check": "(1800*5/12)/(2100*4/7)*100"
+  },
+  {
+    "stage": "mains",
+    "year": 2016,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: cars produced by five companies, the percentage of produced cars sold, and the petrol : diesel ratio of the cars produced",
+      "head": [
+        "Company",
+        "Cars produced",
+        "Sold (%)",
+        "Petrol : Diesel"
+      ],
+      "rows": [
+        [
+          "A",
+          2400,
+          "75%",
+          "5 : 3"
+        ],
+        [
+          "B",
+          1800,
+          "80%",
+          "7 : 5"
+        ],
+        [
+          "C",
+          3000,
+          "64%",
+          "3 : 2"
+        ],
+        [
+          "D",
+          2100,
+          "90%",
+          "4 : 3"
+        ],
+        [
+          "E",
+          2700,
+          "60%",
+          "5 : 4"
+        ]
+      ]
+    },
+    "q": "What is the average number of cars sold per company?",
+    "options": [
+      "1714",
+      "1754",
+      "1694",
+      "1774",
+      "1734"
+    ],
+    "answer": 4,
+    "solution": "Sold: A 1800, B 1440, C 1920, D 1890, E 1620\nTotal = 8670\nAverage = 8670 / 5 = 1734",
+    "check": "(2400*0.75+1800*0.8+3000*0.64+2100*0.9+2700*0.6)/5"
+  },
+  {
+    "stage": "mains",
+    "year": 2016,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: cars produced by five companies, the percentage of produced cars sold, and the petrol : diesel ratio of the cars produced",
+      "head": [
+        "Company",
+        "Cars produced",
+        "Sold (%)",
+        "Petrol : Diesel"
+      ],
+      "rows": [
+        [
+          "A",
+          2400,
+          "75%",
+          "5 : 3"
+        ],
+        [
+          "B",
+          1800,
+          "80%",
+          "7 : 5"
+        ],
+        [
+          "C",
+          3000,
+          "64%",
+          "3 : 2"
+        ],
+        [
+          "D",
+          2100,
+          "90%",
+          "4 : 3"
+        ],
+        [
+          "E",
+          2700,
+          "60%",
+          "5 : 4"
+        ]
+      ]
+    },
+    "q": "If 80% of the petrol cars produced by company D were sold, how many diesel cars of company D were sold?",
+    "options": [
+      "900",
+      "960",
+      "930",
+      "870",
+      "990"
+    ],
+    "answer": 2,
+    "solution": "D sold = 90% of 2100 = 1890\nD petrol = 1200, of which 80% sold = 960\nDiesel sold = 1890 − 960 = 930",
+    "check": "2100*0.9-0.8*2100*4/7"
+  },
+  {
+    "stage": "mains",
+    "year": 2016,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Table: cars produced by five companies, the percentage of produced cars sold, and the petrol : diesel ratio of the cars produced",
+      "head": [
+        "Company",
+        "Cars produced",
+        "Sold (%)",
+        "Petrol : Diesel"
+      ],
+      "rows": [
+        [
+          "A",
+          2400,
+          "75%",
+          "5 : 3"
+        ],
+        [
+          "B",
+          1800,
+          "80%",
+          "7 : 5"
+        ],
+        [
+          "C",
+          3000,
+          "64%",
+          "3 : 2"
+        ],
+        [
+          "D",
+          2100,
+          "90%",
+          "4 : 3"
+        ],
+        [
+          "E",
+          2700,
+          "60%",
+          "5 : 4"
+        ]
+      ]
+    },
+    "q": "What is the ratio of petrol cars produced by company E to diesel cars produced by company C?",
+    "options": [
+      "4 : 5",
+      "5 : 3",
+      "5 : 4",
+      "3 : 2",
+      "6 : 5"
+    ],
+    "answer": 2,
+    "solution": "E petrol = 2700 × 5/9 = 1500\nC diesel = 3000 × 2/5 = 1200\n1500 : 1200 = 5 : 4",
+    "check": "(() => { const g=(p,q)=>q?g(q,p%q):p; const a=2700*5/9, b=3000*2/5; const d=g(a,b); return a/d+' : '+b/d })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2017,
+    "topic": "quantity-comparison",
+    "q": "Quantity I: x, where 2x² − 7x + 6 = 0\nQuantity II: y, where y² − 5y + 6 = 0",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 3,
+    "solution": "I. (x − 2)(2x − 3) = 0 → x = 2, 1.5\nII. (y − 2)(y − 3) = 0 → y = 2, 3\nLargest x = 2 equals smallest y = 2, so Quantity I ≤ Quantity II",
+    "check": "qc(roots(2,-7,6), roots(1,-5,6))"
+  },
+  {
+    "stage": "mains",
+    "year": 2017,
+    "topic": "approximation",
+    "q": "(4.98)³ + 12.02% of 649.98 − 23.99 × 3.01 ≈ ?",
+    "options": [
+      "131",
+      "115",
+      "147",
+      "99",
+      "163"
+    ],
+    "answer": 0,
+    "solution": "5³ = 125\n12% of 650 = 78\n24 × 3 = 72\n125 + 78 − 72 = 131",
+    "check": "(() => { const v = 4.98**3+0.1202*649.98-23.99*3.01; const o=[131,115,147,99,163]; return o.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a) })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2017,
+    "topic": "missing-series",
+    "q": "8, 9, 13, 40, 56, 181, ?",
+    "options": [
+      "205",
+      "229",
+      "197",
+      "241",
+      "217"
+    ],
+    "answer": 4,
+    "solution": "Differences: +1³, +2², +3³, +4², +5³, so next +6²\n181 + 36 = 217",
+    "check": "181+6**2"
+  },
+  {
+    "stage": "mains",
+    "year": 2017,
+    "topic": "si-ci",
+    "q": "A sum invested at compound interest amounts to ₹ 8820 in 2 years and ₹ 9261 in 3 years. What is the sum?",
+    "options": [
+      "₹ 7500",
+      "₹ 8000",
+      "₹ 8400",
+      "₹ 7800",
+      "₹ 8200"
+    ],
+    "answer": 1,
+    "solution": "Interest in year 3 = 9261 − 8820 = 441\nRate = 441 / 8820 × 100 = 5%\nSum = 8820 / (1.05)² = ₹ 8000",
+    "check": "(() => { const r=(9261-8820)/8820; return 8820/(1+r)**2 })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2018,
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "A stationery shop sold 1200 items on Monday: pens, pencils and erasers. Pens were 40% of the items sold. The number of pencils sold was 50% more than the number of erasers sold. A pen sells for ₹ 12, a pencil for ₹ 5 and an eraser for ₹ 4.",
+    "q": "What was the total revenue from pencils and erasers on Monday?",
+    "options": [
+      "₹ 3240",
+      "₹ 3384",
+      "₹ 3168",
+      "₹ 3312",
+      "₹ 3456"
+    ],
+    "answer": 3,
+    "solution": "Pens = 40% of 1200 = 480; pencils + erasers = 720\nPencils : erasers = 3 : 2 → pencils 432, erasers 288\nRevenue = 432 × 5 + 288 × 4 = 2160 + 1152 = ₹ 3312",
+    "check": "720*3/5*5+720*2/5*4"
+  },
+  {
+    "stage": "mains",
+    "year": 2018,
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "A stationery shop sold 1200 items on Monday: pens, pencils and erasers. Pens were 40% of the items sold. The number of pencils sold was 50% more than the number of erasers sold. A pen sells for ₹ 12, a pencil for ₹ 5 and an eraser for ₹ 4.",
+    "q": "The number of pens sold on Monday was what percent more than the number of erasers sold?",
+    "options": [
+      "60%",
+      "66.67%",
+      "62.5%",
+      "70%",
+      "75%"
+    ],
+    "answer": 1,
+    "solution": "Pens = 480, erasers = 288\n(480 − 288) / 288 × 100 = 66.67%",
+    "check": "(480-720*2/5)/(720*2/5)*100"
+  },
+  {
+    "stage": "mains",
+    "year": 2018,
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "A stationery shop sold 1200 items on Monday: pens, pencils and erasers. Pens were 40% of the items sold. The number of pencils sold was 50% more than the number of erasers sold. A pen sells for ₹ 12, a pencil for ₹ 5 and an eraser for ₹ 4.",
+    "q": "On Tuesday, pen sales rose by 25%, pencil sales fell by one-sixth and eraser sales stayed the same as on Monday. How many items were sold on Tuesday?",
+    "options": [
+      "1236",
+      "1260",
+      "1224",
+      "1248",
+      "1272"
+    ],
+    "answer": 3,
+    "solution": "Pens = 480 × 1.25 = 600\nPencils = 432 × 5/6 = 360\nErasers = 288\nTotal = 1248",
+    "check": "480*1.25+432*5/6+288"
+  },
+  {
+    "stage": "mains",
+    "year": 2018,
+    "topic": "quantity-comparison",
+    "q": "Quantity I: Speed (in km/hr) of a 300 m long train that crosses a 200 m long platform in 25 seconds\nQuantity II: Speed (in km/hr) of a car that covers 210 km in 3 hours",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 0,
+    "solution": "I. (300 + 200) / 25 = 20 m/s = 72 km/hr\nII. 210 / 3 = 70 km/hr\n72 > 70, so Quantity I > Quantity II",
+    "check": "qc((300+200)/25*18/5, 210/3)"
+  },
+  {
+    "stage": "mains",
+    "year": 2018,
+    "topic": "mixture",
+    "q": "A vessel contains 80 litres of pure milk. 8 litres of milk are taken out and replaced with water. This is done two more times. How much milk is left in the vessel?",
+    "options": [
+      "58.32 litres",
+      "56.7 litres",
+      "60.48 litres",
+      "64.8 litres",
+      "54.5 litres"
+    ],
+    "answer": 0,
+    "solution": "Each time the milk becomes (1 − 8/80) = 0.9 of what it was\nMilk left = 80 × 0.9³ = 80 × 0.729 = 58.32 litres",
+    "check": "80*(1-8/80)**3"
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: number of tickets (in hundreds) sold by a cinema hall online and offline in five months. An online ticket costs ₹ 200 and an offline ticket ₹ 180.",
+      "head": [
+        "Month",
+        "Online (hundreds)",
+        "Offline (hundreds)"
+      ],
+      "rows": [
+        [
+          "January",
+          45,
+          30
+        ],
+        [
+          "February",
+          50,
+          35
+        ],
+        [
+          "March",
+          40,
+          48
+        ],
+        [
+          "April",
+          60,
+          36
+        ],
+        [
+          "May",
+          55,
+          44
+        ]
+      ]
+    },
+    "q": "What was the total revenue (in ₹ lakh) from offline tickets in March and April together?",
+    "options": [
+      "14.58",
+      "15.66",
+      "16.2",
+      "14.04",
+      "15.12"
+    ],
+    "answer": 4,
+    "solution": "Offline tickets = (48 + 36) hundreds = 8400\nRevenue = 8400 × 180 = ₹ 15,12,000 = ₹ 15.12 lakh",
+    "check": "(48+36)*100*180/100000"
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: number of tickets (in hundreds) sold by a cinema hall online and offline in five months. An online ticket costs ₹ 200 and an offline ticket ₹ 180.",
+      "head": [
+        "Month",
+        "Online (hundreds)",
+        "Offline (hundreds)"
+      ],
+      "rows": [
+        [
+          "January",
+          45,
+          30
+        ],
+        [
+          "February",
+          50,
+          35
+        ],
+        [
+          "March",
+          40,
+          48
+        ],
+        [
+          "April",
+          60,
+          36
+        ],
+        [
+          "May",
+          55,
+          44
+        ]
+      ]
+    },
+    "q": "What is the ratio of online tickets sold in January and February together to offline tickets sold in April and May together?",
+    "options": [
+      "16 : 19",
+      "19 : 18",
+      "19 : 16",
+      "9 : 8",
+      "17 : 16"
+    ],
+    "answer": 2,
+    "solution": "Online Jan + Feb = 45 + 50 = 95\nOffline Apr + May = 36 + 44 = 80\n95 : 80 = 19 : 16",
+    "check": "(() => { const g=(p,q)=>q?g(q,p%q):p; const a=45+50, b=36+44; const d=g(a,b); return a/d+' : '+b/d })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: number of tickets (in hundreds) sold by a cinema hall online and offline in five months. An online ticket costs ₹ 200 and an offline ticket ₹ 180.",
+      "head": [
+        "Month",
+        "Online (hundreds)",
+        "Offline (hundreds)"
+      ],
+      "rows": [
+        [
+          "January",
+          45,
+          30
+        ],
+        [
+          "February",
+          50,
+          35
+        ],
+        [
+          "March",
+          40,
+          48
+        ],
+        [
+          "April",
+          60,
+          36
+        ],
+        [
+          "May",
+          55,
+          44
+        ]
+      ]
+    },
+    "q": "By what percent did online ticket sales increase from March to April?",
+    "options": [
+      "45%",
+      "40%",
+      "50%",
+      "55%",
+      "60%"
+    ],
+    "answer": 2,
+    "solution": "Increase = 60 − 40 = 20 hundred\n20 / 40 × 100 = 50%",
+    "check": "(60-40)/40*100"
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: number of tickets (in hundreds) sold by a cinema hall online and offline in five months. An online ticket costs ₹ 200 and an offline ticket ₹ 180.",
+      "head": [
+        "Month",
+        "Online (hundreds)",
+        "Offline (hundreds)"
+      ],
+      "rows": [
+        [
+          "January",
+          45,
+          30
+        ],
+        [
+          "February",
+          50,
+          35
+        ],
+        [
+          "March",
+          40,
+          48
+        ],
+        [
+          "April",
+          60,
+          36
+        ],
+        [
+          "May",
+          55,
+          44
+        ]
+      ]
+    },
+    "q": "What was the average number of offline tickets sold per month over the five months?",
+    "options": [
+      "3860",
+      "3680",
+      "3940",
+      "3720",
+      "4020"
+    ],
+    "answer": 0,
+    "solution": "Total offline = 30 + 35 + 48 + 36 + 44 = 193 hundred\nAverage = 193 / 5 = 38.6 hundred = 3860",
+    "check": "(30+35+48+36+44)*100/5"
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Bar graph: number of tickets (in hundreds) sold by a cinema hall online and offline in five months. An online ticket costs ₹ 200 and an offline ticket ₹ 180.",
+      "head": [
+        "Month",
+        "Online (hundreds)",
+        "Offline (hundreds)"
+      ],
+      "rows": [
+        [
+          "January",
+          45,
+          30
+        ],
+        [
+          "February",
+          50,
+          35
+        ],
+        [
+          "March",
+          40,
+          48
+        ],
+        [
+          "April",
+          60,
+          36
+        ],
+        [
+          "May",
+          55,
+          44
+        ]
+      ]
+    },
+    "q": "Online tickets sold in May were what percent more than offline tickets sold in May?",
+    "options": [
+      "20%",
+      "22.5%",
+      "27.5%",
+      "30%",
+      "25%"
+    ],
+    "answer": 4,
+    "solution": "(55 − 44) / 44 × 100 = 25%",
+    "check": "(55-44)/44*100"
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "approximation",
+    "q": "√1023.9 × 14.98 + 35.02% of 1199.98 ≈ ?",
+    "options": [
+      "860",
+      "900",
+      "940",
+      "820",
+      "980"
+    ],
+    "answer": 1,
+    "solution": "√1024 = 32, 32 × 15 = 480\n35% of 1200 = 420\n480 + 420 = 900",
+    "check": "(() => { const v = Math.sqrt(1023.9)*14.98+0.3502*1199.98; const o=[900,860,940,820,980]; return o.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a) })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "wrong-series",
+    "q": "Find the wrong number in the series:\n3, 5, 9, 17, 33, 66, 129",
+    "options": [
+      "5",
+      "9",
+      "17",
+      "66",
+      "129"
+    ],
+    "answer": 3,
+    "solution": "Pattern: ×2 − 1\n3 → 5 → 9 → 17 → 33 → 65 → 129\nSo 66 should be 65",
+    "check": "(() => { const g=[3,5,9,17,33,66,129]; const t=[g[0]]; const f=(p)=>p*2-1; for (let i=1;i<g.length;i++) t.push(f(t[i-1],i)); return g.find((v,i)=>v!==t[i]) })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "quantity-comparison",
+    "q": "Quantity I: Probability of drawing two aces when two cards are drawn at random from a pack of 52 cards\nQuantity II: Probability of getting a sum of 12 when two dice are thrown",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 1,
+    "solution": "I. ⁴C₂ / ⁵²C₂ = 6 / 1326 = 1/221\nII. Only (6, 6) gives 12 → 1/36\n1/221 < 1/36, so Quantity I < Quantity II",
+    "check": "qc(nCr(4,2)/nCr(52,2), 1/36)"
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "profit-loss",
+    "q": "A shopkeeper marks his goods 30% above cost price and gives two successive discounts of 10% and 10%. What is his profit percent?",
+    "options": [
+      "6.2%",
+      "5.3%",
+      "4.8%",
+      "7%",
+      "3.5%"
+    ],
+    "answer": 1,
+    "solution": "Let CP = 100, MP = 130\nSP = 130 × 0.9 × 0.9 = 105.3\nProfit = 5.3%",
+    "check": "(1.3*0.9*0.9-1)*100"
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Line graph: income and expenditure (₹ lakh) of company X from 2016 to 2020. Profit = Income − Expenditure.",
+      "head": [
+        "Year",
+        "Income",
+        "Expenditure"
+      ],
+      "rows": [
+        [
+          "2016",
+          120,
+          90
+        ],
+        [
+          "2017",
+          150,
+          110
+        ],
+        [
+          "2018",
+          135,
+          105
+        ],
+        [
+          "2019",
+          180,
+          130
+        ],
+        [
+          "2020",
+          200,
+          150
+        ]
+      ]
+    },
+    "q": "What was the profit percent of company X in 2019 (profit as a percentage of expenditure)?",
+    "options": [
+      "36.92%",
+      "40.25%",
+      "35.5%",
+      "38.46%",
+      "42.3%"
+    ],
+    "answer": 3,
+    "solution": "Profit in 2019 = 180 − 130 = 50 lakh\n50 / 130 × 100 = 38.46%",
+    "check": "(180-130)/130*100"
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Line graph: income and expenditure (₹ lakh) of company X from 2016 to 2020. Profit = Income − Expenditure.",
+      "head": [
+        "Year",
+        "Income",
+        "Expenditure"
+      ],
+      "rows": [
+        [
+          "2016",
+          120,
+          90
+        ],
+        [
+          "2017",
+          150,
+          110
+        ],
+        [
+          "2018",
+          135,
+          105
+        ],
+        [
+          "2019",
+          180,
+          130
+        ],
+        [
+          "2020",
+          200,
+          150
+        ]
+      ]
+    },
+    "q": "What was the total profit (in ₹ lakh) of company X over the five years?",
+    "options": [
+      "200",
+      "190",
+      "210",
+      "180",
+      "220"
+    ],
+    "answer": 0,
+    "solution": "Profits: 30, 40, 30, 50, 50\nTotal = 200 lakh\nShortcut: total income 785 − total expenditure 585 = 200",
+    "check": "(120+150+135+180+200)-(90+110+105+130+150)"
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Line graph: income and expenditure (₹ lakh) of company X from 2016 to 2020. Profit = Income − Expenditure.",
+      "head": [
+        "Year",
+        "Income",
+        "Expenditure"
+      ],
+      "rows": [
+        [
+          "2016",
+          120,
+          90
+        ],
+        [
+          "2017",
+          150,
+          110
+        ],
+        [
+          "2018",
+          135,
+          105
+        ],
+        [
+          "2019",
+          180,
+          130
+        ],
+        [
+          "2020",
+          200,
+          150
+        ]
+      ]
+    },
+    "q": "By what percent did the income of company X increase from 2016 to 2020?",
+    "options": [
+      "60%",
+      "70%",
+      "62.5%",
+      "75%",
+      "66.67%"
+    ],
+    "answer": 4,
+    "solution": "Increase = 200 − 120 = 80\n80 / 120 × 100 = 66.67%",
+    "check": "(200-120)/120*100"
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Line graph: income and expenditure (₹ lakh) of company X from 2016 to 2020. Profit = Income − Expenditure.",
+      "head": [
+        "Year",
+        "Income",
+        "Expenditure"
+      ],
+      "rows": [
+        [
+          "2016",
+          120,
+          90
+        ],
+        [
+          "2017",
+          150,
+          110
+        ],
+        [
+          "2018",
+          135,
+          105
+        ],
+        [
+          "2019",
+          180,
+          130
+        ],
+        [
+          "2020",
+          200,
+          150
+        ]
+      ]
+    },
+    "q": "What was the average annual expenditure (in ₹ lakh) of company X over the five years?",
+    "options": [
+      "113",
+      "121",
+      "117",
+      "109",
+      "125"
+    ],
+    "answer": 2,
+    "solution": "Total = 90 + 110 + 105 + 130 + 150 = 585\nAverage = 585 / 5 = 117",
+    "check": "(90+110+105+130+150)/5"
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "di",
+    "set": "di1",
+    "table": {
+      "caption": "Line graph: income and expenditure (₹ lakh) of company X from 2016 to 2020. Profit = Income − Expenditure.",
+      "head": [
+        "Year",
+        "Income",
+        "Expenditure"
+      ],
+      "rows": [
+        [
+          "2016",
+          120,
+          90
+        ],
+        [
+          "2017",
+          150,
+          110
+        ],
+        [
+          "2018",
+          135,
+          105
+        ],
+        [
+          "2019",
+          180,
+          130
+        ],
+        [
+          "2020",
+          200,
+          150
+        ]
+      ]
+    },
+    "q": "In how many of the five years was the profit more than 30% of the expenditure?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5",
+      "1"
+    ],
+    "answer": 2,
+    "solution": "2016: 30/90 = 33.3% ✓\n2017: 40/110 = 36.4% ✓\n2018: 30/105 = 28.6% ✗\n2019: 50/130 = 38.5% ✓\n2020: 50/150 = 33.3% ✓\nAnswer: 4 years",
+    "check": "[[120,90],[150,110],[135,105],[180,130],[200,150]].filter(([i,e])=>(i-e)>0.3*e).length"
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "approximation",
+    "q": "64.04% of 249.97 + 13.98 × 16.03 − 7.99² ≈ ?",
+    "options": [
+      "320",
+      "300",
+      "340",
+      "280",
+      "360"
+    ],
+    "answer": 0,
+    "solution": "64% of 250 = 160\n14 × 16 = 224\n8² = 64\n160 + 224 − 64 = 320",
+    "check": "(() => { const v = 0.6404*249.97+13.98*16.03-7.99**2; const o=[320,300,340,280,360]; return o.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a) })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "missing-series",
+    "q": "1200, 240, 60, 20, 10, ?",
+    "options": [
+      "5",
+      "8",
+      "12",
+      "15",
+      "10"
+    ],
+    "answer": 4,
+    "solution": "Pattern: ÷5, ÷4, ÷3, ÷2, so next ÷1\n10 ÷ 1 = 10",
+    "check": "10/1"
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "quantity-comparison",
+    "q": "Quantity I: Number of ways in which the letters of the word BANK can be arranged\nQuantity II: Number of ways of selecting 2 persons out of 7",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 0,
+    "solution": "I. 4 distinct letters → 4! = 24\nII. ⁷C₂ = 21\n24 > 21, so Quantity I > Quantity II",
+    "check": "qc(fact(4), nCr(7,2))"
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "time-work",
+    "q": "6 men or 12 women can complete a piece of work in 20 days. In how many days will 5 men and 6 women together complete it?",
+    "options": [
+      "12 days",
+      "15 days",
+      "16 days",
+      "18 days",
+      "20 days"
+    ],
+    "answer": 1,
+    "solution": "6 men = 12 women → 1 man = 2 women\nWork = 12 × 20 = 240 woman-days\n5 men + 6 women = 16 women\nDays = 240 / 16 = 15 days",
+    "check": "12*20/(5*2+6)"
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "probability",
+    "q": "A committee of 3 is to be formed from 5 men and 4 women. What is the probability that it has exactly 2 women?",
+    "options": [
+      "3/14",
+      "9/14",
+      "5/21",
+      "5/14",
+      "10/21"
+    ],
+    "answer": 3,
+    "solution": "Total = ⁹C₃ = 84\nFavourable = ⁴C₂ × ⁵C₁ = 6 × 5 = 30\nProbability = 30/84 = 5/14",
+    "check": "nCr(4,2)*nCr(5,1)/nCr(9,3)"
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "A school has 1500 students in classes 6, 7 and 8. Class 6 has 40% of the students, and the students of classes 7 and 8 are in the ratio 5 : 4. In class 6, 45% of the students are girls; in class 7, 60% of the students are boys; class 8 has 200 girls.",
+    "q": "What is the total number of girls in the school?",
+    "options": [
+      "650",
+      "670",
+      "690",
+      "630",
+      "710"
+    ],
+    "answer": 1,
+    "solution": "Class 6 = 600, girls = 45% = 270\nClass 7 = 900 × 5/9 = 500, girls = 40% = 200\nClass 8 = 400, girls = 200\nTotal girls = 670",
+    "check": "0.45*600+0.4*900*5/9+200"
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "A school has 1500 students in classes 6, 7 and 8. Class 6 has 40% of the students, and the students of classes 7 and 8 are in the ratio 5 : 4. In class 6, 45% of the students are girls; in class 7, 60% of the students are boys; class 8 has 200 girls.",
+    "q": "The number of boys in class 6 is what percent more than the number of boys in class 8?",
+    "options": [
+      "60%",
+      "70%",
+      "55%",
+      "65%",
+      "62.5%"
+    ],
+    "answer": 3,
+    "solution": "Boys in class 6 = 600 − 270 = 330\nBoys in class 8 = 400 − 200 = 200\n(330 − 200) / 200 × 100 = 65%",
+    "check": "(0.55*600-(900*4/9-200))/(900*4/9-200)*100"
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "caselet",
+    "set": "cs1",
+    "passage": "A school has 1500 students in classes 6, 7 and 8. Class 6 has 40% of the students, and the students of classes 7 and 8 are in the ratio 5 : 4. In class 6, 45% of the students are girls; in class 7, 60% of the students are boys; class 8 has 200 girls.",
+    "q": "What is the ratio of boys in class 7 to girls in class 6?",
+    "options": [
+      "10 : 9",
+      "9 : 10",
+      "10 : 11",
+      "11 : 9",
+      "5 : 4"
+    ],
+    "answer": 0,
+    "solution": "Boys in class 7 = 60% of 500 = 300\nGirls in class 6 = 270\n300 : 270 = 10 : 9",
+    "check": "(() => { const g=(p,q)=>q?g(q,p%q):p; const a=0.6*900*5/9, b=0.45*600; const d=g(a,b); return a/d+' : '+b/d })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "quantity-comparison",
+    "q": "Quantity I: Compound interest on ₹ 10000 at 10% per annum for 2 years, compounded annually\nQuantity II: Simple interest on ₹ 10500 at 10% per annum for 2 years",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 4,
+    "solution": "I. 10000 × (1.21 − 1) = ₹ 2100\nII. 10500 × 10 × 2 / 100 = ₹ 2100\nBoth are equal",
+    "check": "qc(10000*(1.1**2-1), 10500*10*2/100)"
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "speed-distance",
+    "q": "A car covers a distance in 6 hours at 60 km/hr. At what speed must it travel to cover the same distance in 4 hours 30 minutes?",
+    "options": [
+      "75 km/hr",
+      "84 km/hr",
+      "72 km/hr",
+      "90 km/hr",
+      "80 km/hr"
+    ],
+    "answer": 4,
+    "solution": "Distance = 60 × 6 = 360 km\nSpeed = 360 / 4.5 = 80 km/hr",
+    "check": "60*6/4.5"
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "average-age",
+    "q": "The average of 11 results is 50. The average of the first six results is 49 and that of the last six is 52. What is the sixth result?",
+    "options": [
+      "52",
+      "54",
+      "56",
+      "58",
+      "60"
+    ],
+    "answer": 2,
+    "solution": "First six = 6 × 49 = 294\nLast six = 6 × 52 = 312\nAll eleven = 11 × 50 = 550\nSixth result = 294 + 312 − 550 = 56",
+    "check": "6*49+6*52-11*50"
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "approximation",
+    "q": "3/7 × 2099.97 + 59.98% of 1499.99 − 289.97 ≈ ?",
+    "options": [
+      "1460",
+      "1560",
+      "1510",
+      "1410",
+      "1610"
+    ],
+    "answer": 2,
+    "solution": "3/7 × 2100 = 900\n60% of 1500 = 900\n900 + 900 − 290 = 1510",
+    "check": "(() => { const v = 3/7*2099.97+0.5998*1499.99-289.97; const o=[1510,1460,1560,1410,1610]; return o.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a) })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "wrong-series",
+    "q": "Find the wrong number in the series:\n2, 9, 30, 94, 282, 849",
+    "options": [
+      "94",
+      "9",
+      "30",
+      "282",
+      "849"
+    ],
+    "answer": 0,
+    "solution": "Pattern: ×3 + 3\n2 → 9 → 30 → 93 → 282 → 849\nSo 94 should be 93",
+    "check": "(() => { const g=[2,9,30,94,282,849]; const t=[g[0]]; const f=(p)=>p*3+3; for (let i=1;i<g.length;i++) t.push(f(t[i-1],i)); return g.find((v,i)=>v!==t[i]) })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "quantity-comparison",
+    "q": "Quantity I: x, where x² − 20x + 96 = 0\nQuantity II: y, where 2y = 20",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 4,
+    "solution": "I. (x − 8)(x − 12) = 0 → x = 8, 12\nII. y = 10\n8 < 10 but 12 > 10, so no relation can be established",
+    "check": "qc(roots(1,-20,96), 20/2)"
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "quantity-comparison",
+    "q": "Quantity I: A's present age, if 5 years ago A was twice as old as B and the sum of their present ages is 55 years\nQuantity II: 36 years",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 1,
+    "solution": "A − 5 = 2(B − 5) → A = 2B − 5\nA + B = 55 → 3B − 5 = 55 → B = 20, A = 35\n35 < 36, so Quantity I < Quantity II",
+    "check": "(() => { const B=(55+5)/3; return qc(2*B-5, 36) })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "ratio",
+    "q": "A invested ₹ 15000 for 8 months, B ₹ 20000 for 6 months and C ₹ 12000 for 10 months in a business. Out of a total profit of ₹ 18000, what is A's share?",
+    "options": [
+      "₹ 5400",
+      "₹ 6600",
+      "₹ 4800",
+      "₹ 7200",
+      "₹ 6000"
+    ],
+    "answer": 4,
+    "solution": "A : B : C = 15000×8 : 20000×6 : 12000×10 = 120000 : 120000 : 120000 = 1 : 1 : 1\nA's share = 18000 / 3 = ₹ 6000",
+    "check": "18000*15000*8/(15000*8+20000*6+12000*10)"
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "si-ci",
+    "q": "A sum of money doubles itself in 5 years at compound interest. In how many years will it become 8 times itself?",
+    "options": [
+      "20",
+      "15",
+      "12",
+      "18",
+      "25"
+    ],
+    "answer": 1,
+    "solution": "2 times in 5 years\n8 = 2³, so 3 × 5 = 15 years",
+    "check": "5*Math.log(8)/Math.log(2)"
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "approximation",
+    "q": "(19.97)² + 47.99 × 12.03 − √2499.5 ≈ ?",
+    "options": [
+      "886",
+      "966",
+      "846",
+      "926",
+      "1006"
+    ],
+    "answer": 3,
+    "solution": "20² = 400\n48 × 12 = 576\n√2500 = 50\n400 + 576 − 50 = 926",
+    "check": "(() => { const v = 19.97**2+47.99*12.03-Math.sqrt(2499.5); const o=[926,886,966,846,1006]; return o.reduce((a,b)=>Math.abs(b-v)<Math.abs(a-v)?b:a) })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "wrong-series",
+    "q": "Find the wrong number in the series:\n10, 18, 34, 66, 132, 258",
+    "options": [
+      "18",
+      "132",
+      "34",
+      "66",
+      "258"
+    ],
+    "answer": 1,
+    "solution": "Pattern: ×2 − 2\n10 → 18 → 34 → 66 → 130 → 258\nSo 132 should be 130",
+    "check": "(() => { const g=[10,18,34,66,132,258]; const t=[g[0]]; const f=(p)=>p*2-2; for (let i=1;i<g.length;i++) t.push(f(t[i-1],i)); return g.find((v,i)=>v!==t[i]) })()"
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "quantity-comparison",
+    "q": "Quantity I: Area (in cm²) of a square whose diagonal is 14√2 cm\nQuantity II: Area (in cm²) of a circle of radius 8 cm (take π = 22/7)",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I = Quantity II or relation cannot be established"
+    ],
+    "answer": 1,
+    "solution": "I. Side = 14 cm, area = 196 cm²\nII. 22/7 × 64 = 201.14 cm²\n196 < 201.14, so Quantity I < Quantity II",
+    "check": "qc((14*Math.SQRT2)**2/2, 22/7*64)"
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "mensuration",
+    "q": "What is the volume of a cylinder of radius 7 cm and height 20 cm? (Take π = 22/7)",
+    "options": [
+      "2980 cm³",
+      "3180 cm³",
+      "3280 cm³",
+      "3080 cm³",
+      "2880 cm³"
+    ],
+    "answer": 3,
+    "solution": "Volume = πr²h = 22/7 × 49 × 20 = 3080 cm³",
+    "check": "22/7*7*7*20"
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "percentage",
+    "q": "A man spends 65% of his income. His income rises by 20% and his expenditure by 10%. By what percent do his savings increase?",
+    "options": [
+      "38.57%",
+      "35%",
+      "40%",
+      "36.25%",
+      "42.5%"
+    ],
+    "answer": 0,
+    "solution": "Let income = 100: expenditure 65, savings 35\nNew income = 120, new expenditure = 71.5, new savings = 48.5\nIncrease = 13.5 / 35 × 100 = 38.57%",
+    "check": "((120-65*1.1)-35)/35*100"
+  }
+]

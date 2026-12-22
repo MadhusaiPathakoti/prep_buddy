@@ -1,0 +1,1388 @@
+[
+ {
+  "stage": "mains",
+  "year": 2016,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Table: Employees of five companies, the percentage who are graduates, and the male : female ratio among the graduates",
+   "head": [
+    "Company",
+    "Total employees",
+    "Graduates (%)",
+    "Graduates M : F"
+   ],
+   "rows": [
+    [
+     "P",
+     800,
+     45,
+     "5 : 4"
+    ],
+    [
+     "Q",
+     1200,
+     60,
+     "7 : 5"
+    ],
+    [
+     "R",
+     1000,
+     54,
+     "5 : 4"
+    ],
+    [
+     "S",
+     1600,
+     40,
+     "3 : 5"
+    ],
+    [
+     "T",
+     900,
+     70,
+     "4 : 3"
+    ]
+   ]
+  },
+  "q": "What is the total number of female graduates in companies P, R and T together?",
+  "options": [
+   "640",
+   "670",
+   "690",
+   "710",
+   "650"
+  ],
+  "answer": 1,
+  "solution": "P: graduates 360 → female = 360 × 4/9 = 160\nR: graduates 540 → female = 540 × 4/9 = 240\nT: graduates 630 → female = 630 × 3/7 = 270\nTotal = 670",
+  "check": "800*0.45*4/9 + 1000*0.54*4/9 + 900*0.7*3/7"
+ },
+ {
+  "stage": "mains",
+  "year": 2016,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Table: Employees of five companies, the percentage who are graduates, and the male : female ratio among the graduates",
+   "head": [
+    "Company",
+    "Total employees",
+    "Graduates (%)",
+    "Graduates M : F"
+   ],
+   "rows": [
+    [
+     "P",
+     800,
+     45,
+     "5 : 4"
+    ],
+    [
+     "Q",
+     1200,
+     60,
+     "7 : 5"
+    ],
+    [
+     "R",
+     1000,
+     54,
+     "5 : 4"
+    ],
+    [
+     "S",
+     1600,
+     40,
+     "3 : 5"
+    ],
+    [
+     "T",
+     900,
+     70,
+     "4 : 3"
+    ]
+   ]
+  },
+  "q": "The number of non-graduate employees in company Q is what percent of the number of non-graduate employees in company S?",
+  "options": [
+   "40%",
+   "45%",
+   "60%",
+   "50%",
+   "62.5%"
+  ],
+  "answer": 3,
+  "solution": "Non-graduates in Q = 40% of 1200 = 480\nNon-graduates in S = 60% of 1600 = 960\nRequired % = 480/960 × 100 = 50%",
+  "check": "(1200*0.4) / (1600*0.6) * 100"
+ },
+ {
+  "stage": "mains",
+  "year": 2016,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Table: Employees of five companies, the percentage who are graduates, and the male : female ratio among the graduates",
+   "head": [
+    "Company",
+    "Total employees",
+    "Graduates (%)",
+    "Graduates M : F"
+   ],
+   "rows": [
+    [
+     "P",
+     800,
+     45,
+     "5 : 4"
+    ],
+    [
+     "Q",
+     1200,
+     60,
+     "7 : 5"
+    ],
+    [
+     "R",
+     1000,
+     54,
+     "5 : 4"
+    ],
+    [
+     "S",
+     1600,
+     40,
+     "3 : 5"
+    ],
+    [
+     "T",
+     900,
+     70,
+     "4 : 3"
+    ]
+   ]
+  },
+  "q": "What is the difference between the number of male graduates in company Q and the number of female graduates in company S?",
+  "options": [
+   "20",
+   "30",
+   "40",
+   "60",
+   "80"
+  ],
+  "answer": 0,
+  "solution": "Male graduates in Q = 720 × 7/12 = 420\nFemale graduates in S = 640 × 5/8 = 400\nDifference = 20",
+  "check": "1200*0.6*7/12 - 1600*0.4*5/8"
+ },
+ {
+  "stage": "mains",
+  "year": 2016,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Table: Employees of five companies, the percentage who are graduates, and the male : female ratio among the graduates",
+   "head": [
+    "Company",
+    "Total employees",
+    "Graduates (%)",
+    "Graduates M : F"
+   ],
+   "rows": [
+    [
+     "P",
+     800,
+     45,
+     "5 : 4"
+    ],
+    [
+     "Q",
+     1200,
+     60,
+     "7 : 5"
+    ],
+    [
+     "R",
+     1000,
+     54,
+     "5 : 4"
+    ],
+    [
+     "S",
+     1600,
+     40,
+     "3 : 5"
+    ],
+    [
+     "T",
+     900,
+     70,
+     "4 : 3"
+    ]
+   ]
+  },
+  "q": "What is the average number of male graduates per company?",
+  "options": [
+   "296",
+   "300",
+   "312",
+   "320",
+   "304"
+  ],
+  "answer": 4,
+  "solution": "Male graduates: P 200, Q 420, R 300, S 240, T 360\nSum = 1520\nAverage = 1520 ÷ 5 = 304",
+  "check": "(800*0.45*5/9 + 1200*0.6*7/12 + 1000*0.54*5/9 + 1600*0.4*3/8 + 900*0.7*4/7) / 5"
+ },
+ {
+  "stage": "mains",
+  "year": 2016,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Table: Employees of five companies, the percentage who are graduates, and the male : female ratio among the graduates",
+   "head": [
+    "Company",
+    "Total employees",
+    "Graduates (%)",
+    "Graduates M : F"
+   ],
+   "rows": [
+    [
+     "P",
+     800,
+     45,
+     "5 : 4"
+    ],
+    [
+     "Q",
+     1200,
+     60,
+     "7 : 5"
+    ],
+    [
+     "R",
+     1000,
+     54,
+     "5 : 4"
+    ],
+    [
+     "S",
+     1600,
+     40,
+     "3 : 5"
+    ],
+    [
+     "T",
+     900,
+     70,
+     "4 : 3"
+    ]
+   ]
+  },
+  "q": "If 20% of the non-graduate employees of company T are female, how many male non-graduate employees are there in company T?",
+  "options": [
+   "189",
+   "204",
+   "216",
+   "224",
+   "243"
+  ],
+  "answer": 2,
+  "solution": "Non-graduates in T = 30% of 900 = 270\nMale = 80% of 270 = 216",
+  "check": "900*0.3*0.8"
+ },
+ {
+  "stage": "mains",
+  "year": 2016,
+  "topic": "data-sufficiency",
+  "q": "The question below is followed by two statements I and II. Decide whether the data in the statements are sufficient to answer the question.\nWhat is the speed of the train?\nI. The train crosses a 250 m long platform in 25 seconds.\nII. The train crosses a pole in 15 seconds.",
+  "options": [
+   "The data in statement I alone are sufficient to answer the question",
+   "The data in statement II alone are sufficient to answer the question",
+   "The data in either statement I alone or statement II alone are sufficient to answer the question",
+   "The data in both statements I and II together are necessary to answer the question",
+   "The data in both statements I and II together are not sufficient to answer the question"
+  ],
+  "answer": 3,
+  "solution": "I alone: (L + 250)/25 = speed — two unknowns, not sufficient.\nII alone: L/15 = speed — two unknowns, not sufficient.\nTogether: L = 15v and L + 250 = 25v → 10v = 250 → v = 25 m/s (90 km/hr).\nBoth statements together are needed.",
+  "check": "(() => { const I = (false), II = (false), both = ((() => { const v = 250 / (25 - 15); return v > 0 })()); return I && II ? \"The data in either statement I alone or statement II alone are sufficient to answer the question\" : I ? \"The data in statement I alone are sufficient to answer the question\" : II ? \"The data in statement II alone are sufficient to answer the question\" : both ? \"The data in both statements I and II together are necessary to answer the question\" : \"The data in both statements I and II together are not sufficient to answer the question\" })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2016,
+  "topic": "quantity-comparison",
+  "q": "Compare the two quantities and choose the correct option.\nQuantity I: Simple interest on ₹ 8,000 at 12% per annum for 3 years\nQuantity II: Compound interest on ₹ 8,000 at 10% per annum for 3 years, compounded annually",
+  "options": [
+   "Quantity I > Quantity II",
+   "Quantity I < Quantity II",
+   "Quantity I ≥ Quantity II",
+   "Quantity I ≤ Quantity II",
+   "Quantity I = Quantity II or relation cannot be established"
+  ],
+  "answer": 0,
+  "solution": "Quantity I = 8000 × 12 × 3/100 = ₹ 2,880\nQuantity II = 8000 × (1.1³ − 1) = 8000 × 0.331 = ₹ 2,648\nQuantity I > Quantity II",
+  "check": "qc(8000*0.12*3, 8000*(1.1**3 - 1))"
+ },
+ {
+  "stage": "mains",
+  "year": 2017,
+  "topic": "caselet",
+  "set": "cs1",
+  "passage": "A, B and C started a business. A invested ₹ 40,000 for 8 months. B invested ₹ 20,000 more than A, for some months. C invested ₹ 30,000 for the whole year. At the end of the year the total profit was ₹ 1,28,000, out of which C received ₹ 36,000.",
+  "q": "For how many months did B invest his money?",
+  "options": [
+   "8 months",
+   "9 months",
+   "10 months",
+   "11 months",
+   "6 months"
+  ],
+  "answer": 2,
+  "solution": "C’s capital-months = 30000 × 12 = 3,60,000, which earns 36000 of 128000 → share 9/32\nTotal capital-months = 360000 × 32/9 = 12,80,000\nA = 40000 × 8 = 3,20,000\nB = 1280000 − 320000 − 360000 = 6,00,000\nB invested 60000 → 600000 ÷ 60000 = 10 months",
+  "check": "(() => { const total = 30000*12 * 128000 / 36000; return (total - 40000*8 - 30000*12) / 60000 + \" months\" })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2017,
+  "topic": "caselet",
+  "set": "cs1",
+  "passage": "A, B and C started a business. A invested ₹ 40,000 for 8 months. B invested ₹ 20,000 more than A, for some months. C invested ₹ 30,000 for the whole year. At the end of the year the total profit was ₹ 1,28,000, out of which C received ₹ 36,000.",
+  "q": "What is A’s share of the profit?",
+  "options": [
+   "₹ 32,000",
+   "₹ 30,000",
+   "₹ 36,000",
+   "₹ 28,000",
+   "₹ 40,000"
+  ],
+  "answer": 0,
+  "solution": "Ratio A : B : C = 320000 : 600000 : 360000 = 8 : 15 : 9\nA’s share = 128000 × 8/32 = ₹ 32,000",
+  "check": "128000 * 40000*8 / (30000*12 * 128000 / 36000)"
+ },
+ {
+  "stage": "mains",
+  "year": 2017,
+  "topic": "caselet",
+  "set": "cs1",
+  "passage": "A, B and C started a business. A invested ₹ 40,000 for 8 months. B invested ₹ 20,000 more than A, for some months. C invested ₹ 30,000 for the whole year. At the end of the year the total profit was ₹ 1,28,000, out of which C received ₹ 36,000.",
+  "q": "B’s share of the profit is what percent more than A’s share?",
+  "options": [
+   "75%",
+   "80%",
+   "90%",
+   "92.5%",
+   "87.5%"
+  ],
+  "answer": 4,
+  "solution": "A : B = 8 : 15\nB is (15 − 8)/8 × 100 = 87.5% more than A",
+  "check": "(() => { const total = 30000*12*128000/36000; const a = 40000*8, b = total - a - 30000*12; return (b - a) / a * 100 })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2017,
+  "topic": "caselet",
+  "set": "cs1",
+  "passage": "A, B and C started a business. A invested ₹ 40,000 for 8 months. B invested ₹ 20,000 more than A, for some months. C invested ₹ 30,000 for the whole year. At the end of the year the total profit was ₹ 1,28,000, out of which C received ₹ 36,000.",
+  "q": "If A had kept his money for the whole year (all other investments the same) and the total profit remained ₹ 1,28,000, what would C’s share have been?",
+  "options": [
+   "₹ 30,000",
+   "₹ 32,000",
+   "₹ 34,000",
+   "₹ 36,000",
+   "₹ 28,800"
+  ],
+  "answer": 1,
+  "solution": "A = 40000 × 12 = 4,80,000; B = 6,00,000; C = 3,60,000\nTotal = 14,40,000\nC’s share = 128000 × 360000/1440000 = ₹ 32,000",
+  "check": "128000 * 360000 / (40000*12 + 600000 + 360000)"
+ },
+ {
+  "stage": "mains",
+  "year": 2017,
+  "topic": "wrong-series",
+  "q": "Find the wrong number in the following number series.\n4, 6, 12, 32, 90, 315, 1260",
+  "options": [
+   "6",
+   "12",
+   "32",
+   "90",
+   "315"
+  ],
+  "answer": 2,
+  "solution": "Pattern: ×1.5, ×2, ×2.5, ×3, ×3.5, ×4\n4 → 6 → 12 → 30 → 90 → 315 → 1260\nSo 32 is wrong; it should be 30.",
+  "check": "(() => { const g = [4,6,12,32,90,315,1260]; const f = (c, i) => c * (1 + i/2); let c = g[0]; for (let i = 1; i < g.length; i++) { c = f(c, i); if (Math.abs(c - g[i]) > 1e-9) return g[i] } return null })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2017,
+  "topic": "probability",
+  "q": "Two cards are drawn at random from a well-shuffled pack of 52 cards. What is the probability that both are kings or both are queens?",
+  "options": [
+   "1/221",
+   "4/221",
+   "3/221",
+   "2/221",
+   "1/663"
+  ],
+  "answer": 3,
+  "solution": "Total ways = ⁵²C₂ = 1326\nBoth kings = ⁴C₂ = 6, both queens = 6\nProbability = 12/1326 = 2/221",
+  "check": "2*nCr(4,2) / nCr(52,2)"
+ },
+ {
+  "stage": "mains",
+  "year": 2018,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Line graph: Production and sales of a company (in thousand units), 2012–2016",
+   "head": [
+    "Year",
+    "Production",
+    "Sales"
+   ],
+   "rows": [
+    [
+     "2012",
+     40,
+     32
+    ],
+    [
+     "2013",
+     45,
+     36
+    ],
+    [
+     "2014",
+     50,
+     45
+    ],
+    [
+     "2015",
+     60,
+     48
+    ],
+    [
+     "2016",
+     64,
+     56
+    ]
+   ]
+  },
+  "q": "In which year were the sales the highest percentage of the production?",
+  "options": [
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016"
+  ],
+  "answer": 2,
+  "solution": "Sales as % of production:\n• 2012: 32/40 = 80%\n• 2013: 36/45 = 80%\n• 2014: 45/50 = 90%\n• 2015: 48/60 = 80%\n• 2016: 56/64 = 87.5%\nHighest in 2014.",
+  "check": "(() => { const d = { 2012: [40, 32], 2013: [45, 36], 2014: [50, 45], 2015: [60, 48], 2016: [64, 56] }; let best = \"\", bv = -1; for (const y in d) { const v = d[y][1] / d[y][0]; if (v > bv) { bv = v; best = y } } return best })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2018,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Line graph: Production and sales of a company (in thousand units), 2012–2016",
+   "head": [
+    "Year",
+    "Production",
+    "Sales"
+   ],
+   "rows": [
+    [
+     "2012",
+     40,
+     32
+    ],
+    [
+     "2013",
+     45,
+     36
+    ],
+    [
+     "2014",
+     50,
+     45
+    ],
+    [
+     "2015",
+     60,
+     48
+    ],
+    [
+     "2016",
+     64,
+     56
+    ]
+   ]
+  },
+  "q": "What is the total number of units (in thousands) produced but not sold over the five years?",
+  "options": [
+   "38",
+   "42",
+   "40",
+   "44",
+   "46"
+  ],
+  "answer": 1,
+  "solution": "Unsold = (40−32) + (45−36) + (50−45) + (60−48) + (64−56)\n= 8 + 9 + 5 + 12 + 8 = 42 thousand",
+  "check": "(40+45+50+60+64) - (32+36+45+48+56)"
+ },
+ {
+  "stage": "mains",
+  "year": 2018,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Line graph: Production and sales of a company (in thousand units), 2012–2016",
+   "head": [
+    "Year",
+    "Production",
+    "Sales"
+   ],
+   "rows": [
+    [
+     "2012",
+     40,
+     32
+    ],
+    [
+     "2013",
+     45,
+     36
+    ],
+    [
+     "2014",
+     50,
+     45
+    ],
+    [
+     "2015",
+     60,
+     48
+    ],
+    [
+     "2016",
+     64,
+     56
+    ]
+   ]
+  },
+  "q": "By what percent did the production increase from 2012 to 2016?",
+  "options": [
+   "48%",
+   "50%",
+   "55%",
+   "64%",
+   "60%"
+  ],
+  "answer": 4,
+  "solution": "Increase = 64 − 40 = 24\n% increase = 24/40 × 100 = 60%",
+  "check": "(64 - 40) / 40 * 100"
+ },
+ {
+  "stage": "mains",
+  "year": 2018,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Line graph: Production and sales of a company (in thousand units), 2012–2016",
+   "head": [
+    "Year",
+    "Production",
+    "Sales"
+   ],
+   "rows": [
+    [
+     "2012",
+     40,
+     32
+    ],
+    [
+     "2013",
+     45,
+     36
+    ],
+    [
+     "2014",
+     50,
+     45
+    ],
+    [
+     "2015",
+     60,
+     48
+    ],
+    [
+     "2016",
+     64,
+     56
+    ]
+   ]
+  },
+  "q": "What is the average annual sales (in thousand units) over the five years?",
+  "options": [
+   "43.4",
+   "42.6",
+   "44.2",
+   "45",
+   "41.8"
+  ],
+  "answer": 0,
+  "solution": "Total sales = 32 + 36 + 45 + 48 + 56 = 217\nAverage = 217 ÷ 5 = 43.4 thousand",
+  "check": "(32+36+45+48+56) / 5"
+ },
+ {
+  "stage": "mains",
+  "year": 2018,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Line graph: Production and sales of a company (in thousand units), 2012–2016",
+   "head": [
+    "Year",
+    "Production",
+    "Sales"
+   ],
+   "rows": [
+    [
+     "2012",
+     40,
+     32
+    ],
+    [
+     "2013",
+     45,
+     36
+    ],
+    [
+     "2014",
+     50,
+     45
+    ],
+    [
+     "2015",
+     60,
+     48
+    ],
+    [
+     "2016",
+     64,
+     56
+    ]
+   ]
+  },
+  "q": "What is the ratio of the total production in 2013 and 2014 together to the total sales in 2015 and 2016 together?",
+  "options": [
+   "19 : 21",
+   "95 : 102",
+   "91 : 104",
+   "95 : 104",
+   "5 : 6"
+  ],
+  "answer": 3,
+  "solution": "Production 2013 + 2014 = 45 + 50 = 95\nSales 2015 + 2016 = 48 + 56 = 104\nRatio = 95 : 104",
+  "check": "(() => { const a = Math.round(45 + 50), b = Math.round(48 + 56); const g = (x, y) => y === 0 ? x : g(y, x % y); const d = g(a, b); return (a / d) + ' : ' + (b / d) })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2018,
+  "topic": "mensuration",
+  "q": "A solid metallic cylinder of radius 7 cm and height 20 cm is melted and recast into solid cones, each of radius 3.5 cm and height 10 cm. How many cones are formed?",
+  "options": [
+   "16",
+   "20",
+   "24",
+   "28",
+   "32"
+  ],
+  "answer": 2,
+  "solution": "Volume of cylinder = π × 7² × 20 = 980π\nVolume of one cone = (1/3) × π × 3.5² × 10 = (122.5/3)π\nNumber = 980 × 3 / 122.5 = 24",
+  "check": "(Math.PI*7**2*20) / (Math.PI*3.5**2*10/3)"
+ },
+ {
+  "stage": "mains",
+  "year": 2018,
+  "topic": "si-ci",
+  "q": "The compound interest on a sum for 2 years at 10% per annum (compounded annually) is ₹ 2,100. What is the simple interest on the same sum for 3 years at 12% per annum?",
+  "options": [
+   "₹ 3,300",
+   "₹ 3,600",
+   "₹ 3,200",
+   "₹ 4,000",
+   "₹ 3,840"
+  ],
+  "answer": 1,
+  "solution": "CI for 2 years at 10% = 21% of P = 2100 → P = ₹ 10,000\nSI = 10000 × 12 × 3/100 = ₹ 3,600",
+  "check": "(2100 / (1.1**2 - 1)) * 0.12 * 3"
+ },
+ {
+  "stage": "mains",
+  "year": 2019,
+  "topic": "quantity-comparison",
+  "q": "Compare the two quantities and choose the correct option.\nQuantity I: Number of ways of selecting 3 boys and 2 girls from 6 boys and 4 girls\nQuantity II: Number of ways of arranging the letters of the word PRIZE",
+  "options": [
+   "Quantity I > Quantity II",
+   "Quantity I < Quantity II",
+   "Quantity I ≥ Quantity II",
+   "Quantity I ≤ Quantity II",
+   "Quantity I = Quantity II or relation cannot be established"
+  ],
+  "answer": 4,
+  "solution": "Quantity I = ⁶C₃ × ⁴C₂ = 20 × 6 = 120\nQuantity II = 5! = 120\nQuantity I = Quantity II",
+  "check": "qc(nCr(6,3)*nCr(4,2), fact(5))"
+ },
+ {
+  "stage": "mains",
+  "year": 2019,
+  "topic": "quantity-comparison",
+  "q": "Compare the two quantities and choose the correct option.\nQuantity I: Present age of A, if A is 4 years older than B and the ratio of their ages 4 years from now will be 6 : 5 (in years)\nQuantity II: 22 years",
+  "options": [
+   "Quantity I > Quantity II",
+   "Quantity I < Quantity II",
+   "Quantity I ≥ Quantity II",
+   "Quantity I ≤ Quantity II",
+   "Quantity I = Quantity II or relation cannot be established"
+  ],
+  "answer": 1,
+  "solution": "Let B = b, A = b + 4\n(b + 8)/(b + 4) = 6/5 → 5b + 40 = 6b + 24 → b = 16\nA = 20 years\n20 < 22, so Quantity I < Quantity II",
+  "check": "(() => { const b = 40 - 24; return qc(b + 4, 22) })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2019,
+  "topic": "data-sufficiency",
+  "q": "The question below is followed by two statements I and II. Decide whether the data in the statements are sufficient to answer the question.\nWhat is the two-digit number?\nI. The sum of its digits is 9.\nII. The difference between the number and the number formed by reversing its digits is 27.",
+  "options": [
+   "The data in statement I alone are sufficient to answer the question",
+   "The data in statement II alone are sufficient to answer the question",
+   "The data in either statement I alone or statement II alone are sufficient to answer the question",
+   "The data in both statements I and II together are necessary to answer the question",
+   "The data in both statements I and II together are not sufficient to answer the question"
+  ],
+  "answer": 4,
+  "solution": "I alone: 18, 27, 36, … — many numbers.\nII alone: 9 × |a − b| = 27 → digits differ by 3 — many numbers.\nTogether: a + b = 9 and |a − b| = 3 → 63 or 36. Still two numbers, so the data are not sufficient.",
+  "check": "(() => { const I = ((() => { let n = 0; for (let x = 10; x < 100; x++) if (Math.floor(x/10) + x%10 === 9) n++; return n === 1 })()), II = ((() => { let n = 0; for (let x = 10; x < 100; x++) if (Math.abs(x - (10*(x%10) + Math.floor(x/10))) === 27) n++; return n === 1 })()), both = ((() => { let n = 0; for (let x = 10; x < 100; x++) if (Math.floor(x/10) + x%10 === 9 && Math.abs(x - (10*(x%10) + Math.floor(x/10))) === 27) n++; return n === 1 })()); return I && II ? \"The data in either statement I alone or statement II alone are sufficient to answer the question\" : I ? \"The data in statement I alone are sufficient to answer the question\" : II ? \"The data in statement II alone are sufficient to answer the question\" : both ? \"The data in both statements I and II together are necessary to answer the question\" : \"The data in both statements I and II together are not sufficient to answer the question\" })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2019,
+  "topic": "ratio",
+  "q": "A : B = 2 : 3 and B : C = 4 : 5. If A + B + C = 210, what is the value of C?",
+  "options": [
+   "72",
+   "80",
+   "96",
+   "90",
+   "84"
+  ],
+  "answer": 3,
+  "solution": "Make B common: A : B = 8 : 12, B : C = 12 : 15\nA : B : C = 8 : 12 : 15 (35 parts)\n1 part = 210 ÷ 35 = 6\nC = 15 × 6 = 90",
+  "check": "210 * 15 / (8 + 12 + 15)"
+ },
+ {
+  "stage": "mains",
+  "year": 2020,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Pie chart: Percentage distribution of 2,400 students among five colleges, with the ratio of boys to girls in each college",
+   "head": [
+    "College",
+    "Students (%)",
+    "Boys : Girls"
+   ],
+   "rows": [
+    [
+     "A",
+     20,
+     "5 : 3"
+    ],
+    [
+     "B",
+     15,
+     "1 : 1"
+    ],
+    [
+     "C",
+     25,
+     "7 : 5"
+    ],
+    [
+     "D",
+     18,
+     "5 : 4"
+    ],
+    [
+     "E",
+     22,
+     "6 : 5"
+    ]
+   ]
+  },
+  "q": "What is the total number of girls in all five colleges together?",
+  "options": [
+   "1042",
+   "1012",
+   "1036",
+   "1060",
+   "1084"
+  ],
+  "answer": 0,
+  "solution": "Girls: A = 480 × 3/8 = 180, B = 180, C = 600 × 5/12 = 250, D = 432 × 4/9 = 192, E = 528 × 5/11 = 240\nTotal = 1042",
+  "check": "2400*(0.2*3/8 + 0.15/2 + 0.25*5/12 + 0.18*4/9 + 0.22*5/11)"
+ },
+ {
+  "stage": "mains",
+  "year": 2020,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Pie chart: Percentage distribution of 2,400 students among five colleges, with the ratio of boys to girls in each college",
+   "head": [
+    "College",
+    "Students (%)",
+    "Boys : Girls"
+   ],
+   "rows": [
+    [
+     "A",
+     20,
+     "5 : 3"
+    ],
+    [
+     "B",
+     15,
+     "1 : 1"
+    ],
+    [
+     "C",
+     25,
+     "7 : 5"
+    ],
+    [
+     "D",
+     18,
+     "5 : 4"
+    ],
+    [
+     "E",
+     22,
+     "6 : 5"
+    ]
+   ]
+  },
+  "q": "The number of boys in college C is approximately what percent more than the number of boys in college D?",
+  "options": [
+   "40.25%",
+   "42.5%",
+   "45.83%",
+   "48.33%",
+   "52.5%"
+  ],
+  "answer": 2,
+  "solution": "Boys in C = 600 × 7/12 = 350\nBoys in D = 432 × 5/9 = 240\n% more = 110/240 × 100 ≈ 45.83%",
+  "check": "(2400*0.25*7/12 - 2400*0.18*5/9) / (2400*0.18*5/9) * 100"
+ },
+ {
+  "stage": "mains",
+  "year": 2020,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Pie chart: Percentage distribution of 2,400 students among five colleges, with the ratio of boys to girls in each college",
+   "head": [
+    "College",
+    "Students (%)",
+    "Boys : Girls"
+   ],
+   "rows": [
+    [
+     "A",
+     20,
+     "5 : 3"
+    ],
+    [
+     "B",
+     15,
+     "1 : 1"
+    ],
+    [
+     "C",
+     25,
+     "7 : 5"
+    ],
+    [
+     "D",
+     18,
+     "5 : 4"
+    ],
+    [
+     "E",
+     22,
+     "6 : 5"
+    ]
+   ]
+  },
+  "q": "What is the ratio of the total number of girls in colleges A and B together to the number of boys in college E?",
+  "options": [
+   "4 : 3",
+   "6 : 5",
+   "9 : 8",
+   "3 : 2",
+   "5 : 4"
+  ],
+  "answer": 4,
+  "solution": "Girls in A + B = 180 + 180 = 360\nBoys in E = 528 × 6/11 = 288\nRatio = 360 : 288 = 5 : 4",
+  "check": "(() => { const a = Math.round(2400*0.2*3/8 + 2400*0.15/2), b = Math.round(2400*0.22*6/11); const g = (x, y) => y === 0 ? x : g(y, x % y); const d = g(a, b); return (a / d) + ' : ' + (b / d) })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2020,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Pie chart: Percentage distribution of 2,400 students among five colleges, with the ratio of boys to girls in each college",
+   "head": [
+    "College",
+    "Students (%)",
+    "Boys : Girls"
+   ],
+   "rows": [
+    [
+     "A",
+     20,
+     "5 : 3"
+    ],
+    [
+     "B",
+     15,
+     "1 : 1"
+    ],
+    [
+     "C",
+     25,
+     "7 : 5"
+    ],
+    [
+     "D",
+     18,
+     "5 : 4"
+    ],
+    [
+     "E",
+     22,
+     "6 : 5"
+    ]
+   ]
+  },
+  "q": "What is the average number of boys per college?",
+  "options": [
+   "264.8",
+   "271.6",
+   "268.4",
+   "275.2",
+   "280"
+  ],
+  "answer": 1,
+  "solution": "Boys: A 300, B 180, C 350, D 240, E 288\nSum = 1358\nAverage = 1358 ÷ 5 = 271.6",
+  "check": "2400*(0.2*5/8 + 0.15/2 + 0.25*7/12 + 0.18*5/9 + 0.22*6/11) / 5"
+ },
+ {
+  "stage": "mains",
+  "year": 2020,
+  "topic": "di",
+  "set": "di1",
+  "table": {
+   "caption": "Pie chart: Percentage distribution of 2,400 students among five colleges, with the ratio of boys to girls in each college",
+   "head": [
+    "College",
+    "Students (%)",
+    "Boys : Girls"
+   ],
+   "rows": [
+    [
+     "A",
+     20,
+     "5 : 3"
+    ],
+    [
+     "B",
+     15,
+     "1 : 1"
+    ],
+    [
+     "C",
+     25,
+     "7 : 5"
+    ],
+    [
+     "D",
+     18,
+     "5 : 4"
+    ],
+    [
+     "E",
+     22,
+     "6 : 5"
+    ]
+   ]
+  },
+  "q": "If 25% of the girls of college E leave and 30 new boys join college E, what will be the new ratio of boys to girls in college E?",
+  "options": [
+   "8 : 5",
+   "16 : 9",
+   "53 : 32",
+   "53 : 30",
+   "7 : 4"
+  ],
+  "answer": 3,
+  "solution": "Boys in E = 288 + 30 = 318\nGirls in E = 240 × 0.75 = 180\nRatio = 318 : 180 = 53 : 30",
+  "check": "(() => { const a = Math.round(2400*0.22*6/11 + 30), b = Math.round(2400*0.22*5/11*0.75); const g = (x, y) => y === 0 ? x : g(y, x % y); const d = g(a, b); return (a / d) + ' : ' + (b / d) })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2020,
+  "topic": "profit-loss",
+  "q": "A trader marks his goods 50% above the cost price and allows two successive discounts of 20% and 10%. He also uses a 900 g weight in place of 1 kg. What is his overall profit percentage?",
+  "options": [
+   "8%",
+   "15%",
+   "20%",
+   "18%",
+   "25%"
+  ],
+  "answer": 2,
+  "solution": "Price received for \"1 kg\" = 1.5 × 0.8 × 0.9 = 1.08 times the CP of 1 kg\nHe actually gives only 900 g, costing 0.9 times the CP of 1 kg\nProfit % = (1.08/0.9 − 1) × 100 = 20%",
+  "check": "(1.5*0.8*0.9 / 0.9 - 1) * 100"
+ },
+ {
+  "stage": "mains",
+  "year": 2021,
+  "topic": "quantity-comparison",
+  "q": "Compare the two quantities and choose the correct option.\nQuantity I: x, where 3x² − 19x + 28 = 0\nQuantity II: y, where y² − 9y + 20 = 0",
+  "options": [
+   "Quantity I > Quantity II",
+   "Quantity I < Quantity II",
+   "Quantity I ≥ Quantity II",
+   "Quantity I ≤ Quantity II",
+   "Quantity I = Quantity II or relation cannot be established"
+  ],
+  "answer": 3,
+  "solution": "3x² − 19x + 28 = 0 → (x − 4)(3x − 7) = 0 → x = 4, 7/3\ny² − 9y + 20 = 0 → (y − 4)(y − 5) = 0 → y = 4, 5\nx = 4 equals y = 4; every other pair gives x < y. So Quantity I ≤ Quantity II.",
+  "check": "qc(roots(3, -19, 28), roots(1, -9, 20))"
+ },
+ {
+  "stage": "mains",
+  "year": 2021,
+  "topic": "data-sufficiency",
+  "q": "The question below is followed by two statements I and II. Decide whether the data in the statements are sufficient to answer the question.\nWhat is the rate of interest per annum?\nI. The simple interest on a sum for 5 years is half of the sum.\nII. The compound interest on ₹ 10,000 for 2 years at the same rate, compounded annually, is ₹ 2,100.",
+  "options": [
+   "The data in statement I alone are sufficient to answer the question",
+   "The data in statement II alone are sufficient to answer the question",
+   "The data in either statement I alone or statement II alone are sufficient to answer the question",
+   "The data in both statements I and II together are necessary to answer the question",
+   "The data in both statements I and II together are not sufficient to answer the question"
+  ],
+  "answer": 2,
+  "solution": "I alone: P × r × 5/100 = P/2 → r = 10%. Sufficient.\nII alone: 10000[(1 + r/100)² − 1] = 2100 → (1 + r/100)² = 1.21 → r = 10%. Sufficient.\nEither statement alone is sufficient.",
+  "check": "(() => { const I = (Number.isFinite(0.5 / 5 * 100)), II = (roots(1, 2, 1 - 1.21).filter((v) => v > 0).length === 1), both = (true); return I && II ? \"The data in either statement I alone or statement II alone are sufficient to answer the question\" : I ? \"The data in statement I alone are sufficient to answer the question\" : II ? \"The data in statement II alone are sufficient to answer the question\" : both ? \"The data in both statements I and II together are necessary to answer the question\" : \"The data in both statements I and II together are not sufficient to answer the question\" })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2021,
+  "topic": "time-work",
+  "q": "A is 50% more efficient than B. Working together, A and B can finish a work in 18 days. If C, who alone can finish the work in 90 days, joins them, in how many days will A, B and C together finish the work?",
+  "options": [
+   "12 days",
+   "14 days",
+   "16 days",
+   "13.5 days",
+   "15 days"
+  ],
+  "answer": 4,
+  "solution": "Let B do 2 units/day, A 3 units/day → work = 5 × 18 = 90 units\nC = 90 ÷ 90 = 1 unit/day\nA + B + C = 6 units/day\nDays = 90 ÷ 6 = 15 days",
+  "check": "(() => { const W = (3 + 2) * 18; return W / (3 + 2 + W/90) })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2021,
+  "topic": "mixture",
+  "q": "A container holds 80 litres of pure milk. 8 litres of milk are taken out and replaced with water. This process is repeated two more times. How much milk is left in the container?",
+  "options": [
+   "58.32 litres",
+   "56.7 litres",
+   "60.48 litres",
+   "57.6 litres",
+   "62.5 litres"
+  ],
+  "answer": 0,
+  "solution": "Each time 8/80 = 1/10 of the mixture is replaced\nMilk left = 80 × (1 − 1/10)³ = 80 × 0.729 = 58.32 litres",
+  "check": "80 * (1 - 8/80)**3"
+ },
+ {
+  "stage": "mains",
+  "year": 2022,
+  "topic": "caselet",
+  "set": "cs1",
+  "passage": "A school has 1,800 students and each student studies exactly one of three languages: Hindi, Sanskrit and French. 40% of the students study Hindi. The ratio of students studying Sanskrit to those studying French is 5 : 4. Among the Hindi students the ratio of boys to girls is 7 : 5. 60% of the Sanskrit students are girls. The number of boys studying French is 80 more than the number of girls studying French.",
+  "q": "What is the total number of girls in the school?",
+  "options": [
+   "820",
+   "860",
+   "840",
+   "880",
+   "900"
+  ],
+  "answer": 1,
+  "solution": "Hindi = 720 → girls = 720 × 5/12 = 300\nSanskrit = 1080 × 5/9 = 600 → girls = 360\nFrench = 480 → girls = (480 − 80)/2 = 200\nTotal girls = 300 + 360 + 200 = 860",
+  "check": "720*5/12 + 600*0.6 + (480 - 80)/2"
+ },
+ {
+  "stage": "mains",
+  "year": 2022,
+  "topic": "caselet",
+  "set": "cs1",
+  "passage": "A school has 1,800 students and each student studies exactly one of three languages: Hindi, Sanskrit and French. 40% of the students study Hindi. The ratio of students studying Sanskrit to those studying French is 5 : 4. Among the Hindi students the ratio of boys to girls is 7 : 5. 60% of the Sanskrit students are girls. The number of boys studying French is 80 more than the number of girls studying French.",
+  "q": "What is the ratio of boys studying Sanskrit to girls studying French?",
+  "options": [
+   "5 : 4",
+   "4 : 3",
+   "7 : 5",
+   "6 : 5",
+   "3 : 2"
+  ],
+  "answer": 3,
+  "solution": "Boys in Sanskrit = 40% of 600 = 240\nGirls in French = 200\nRatio = 240 : 200 = 6 : 5",
+  "check": "(() => { const a = Math.round(600*0.4), b = Math.round((480 - 80)/2); const g = (x, y) => y === 0 ? x : g(y, x % y); const d = g(a, b); return (a / d) + ' : ' + (b / d) })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2022,
+  "topic": "caselet",
+  "set": "cs1",
+  "passage": "A school has 1,800 students and each student studies exactly one of three languages: Hindi, Sanskrit and French. 40% of the students study Hindi. The ratio of students studying Sanskrit to those studying French is 5 : 4. Among the Hindi students the ratio of boys to girls is 7 : 5. 60% of the Sanskrit students are girls. The number of boys studying French is 80 more than the number of girls studying French.",
+  "q": "What is the difference between the total number of boys and the total number of girls in the school?",
+  "options": [
+   "80",
+   "60",
+   "100",
+   "120",
+   "40"
+  ],
+  "answer": 0,
+  "solution": "Boys = 420 + 240 + 280 = 940\nGirls = 860\nDifference = 80",
+  "check": "(720*7/12 + 600*0.4 + (480 + 80)/2) - (720*5/12 + 600*0.6 + (480 - 80)/2)"
+ },
+ {
+  "stage": "mains",
+  "year": 2022,
+  "topic": "caselet",
+  "set": "cs1",
+  "passage": "A school has 1,800 students and each student studies exactly one of three languages: Hindi, Sanskrit and French. 40% of the students study Hindi. The ratio of students studying Sanskrit to those studying French is 5 : 4. Among the Hindi students the ratio of boys to girls is 7 : 5. 60% of the Sanskrit students are girls. The number of boys studying French is 80 more than the number of girls studying French.",
+  "q": "The number of girls studying Sanskrit is what percent more than the number of girls studying Hindi?",
+  "options": [
+   "15%",
+   "16.67%",
+   "25%",
+   "30%",
+   "20%"
+  ],
+  "answer": 4,
+  "solution": "Girls in Sanskrit = 360, girls in Hindi = 300\n% more = 60/300 × 100 = 20%",
+  "check": "(600*0.6 - 720*5/12) / (720*5/12) * 100"
+ },
+ {
+  "stage": "mains",
+  "year": 2022,
+  "topic": "speed-distance",
+  "q": "Towns P and Q are 490 km apart. A starts from P towards Q at 40 km/hr, and one hour later B starts from Q towards P at 50 km/hr. How many hours after A starts will they meet?",
+  "options": [
+   "5 hours",
+   "5.5 hours",
+   "6 hours",
+   "6.5 hours",
+   "7 hours"
+  ],
+  "answer": 2,
+  "solution": "In the first hour A covers 40 km; remaining gap = 450 km\nRelative speed = 40 + 50 = 90 km/hr → 450 ÷ 90 = 5 hours\nThey meet 1 + 5 = 6 hours after A starts",
+  "check": "(1 + (490 - 40) / (40 + 50)) + \" hours\""
+ },
+ {
+  "stage": "mains",
+  "year": 2023,
+  "topic": "quantity-comparison",
+  "q": "Compare the two quantities and choose the correct option.\nQuantity I: Area of a circle whose circumference is 88 cm (in cm²)\nQuantity II: Area of a square whose diagonal is 36 cm (in cm²)",
+  "options": [
+   "Quantity I > Quantity II",
+   "Quantity I < Quantity II",
+   "Quantity I ≥ Quantity II",
+   "Quantity I ≤ Quantity II",
+   "Quantity I = Quantity II or relation cannot be established"
+  ],
+  "answer": 1,
+  "solution": "Circle: 2πr = 88 → r = 14 cm → area = 22/7 × 196 = 616 cm²\nSquare: area = d²/2 = 1296/2 = 648 cm²\nQuantity I < Quantity II",
+  "check": "qc(22/7 * (88 / (2*22/7))**2, 36**2 / 2)"
+ },
+ {
+  "stage": "mains",
+  "year": 2023,
+  "topic": "missing-series",
+  "q": "What will come in place of the question mark (?) in the following number series?\n8, 4, 6, 15, 52.5, ?",
+  "options": [
+   "210",
+   "225.5",
+   "262.5",
+   "236.25",
+   "241.75"
+  ],
+  "answer": 3,
+  "solution": "Pattern: ×0.5, ×1.5, ×2.5, ×3.5, ×4.5\n52.5 × 4.5 = 236.25",
+  "check": "(() => { let a = 8; for (let k = 0.5; k <= 4.5; k++) a *= k; return a })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2023,
+  "topic": "pnc",
+  "q": "A committee of 5 members is to be formed from 6 men and 5 women. In how many ways can it be formed so that it has at least 3 women?",
+  "options": [
+   "181",
+   "150",
+   "176",
+   "186",
+   "211"
+  ],
+  "answer": 0,
+  "solution": "3 women + 2 men = ⁵C₃ × ⁶C₂ = 10 × 15 = 150\n4 women + 1 man = ⁵C₄ × ⁶C₁ = 5 × 6 = 30\n5 women = ⁵C₅ = 1\nTotal = 181",
+  "check": "nCr(5,3)*nCr(6,2) + nCr(5,4)*nCr(6,1) + nCr(5,5)"
+ },
+ {
+  "stage": "mains",
+  "year": 2023,
+  "topic": "si-ci",
+  "q": "A sum of money invested at compound interest (compounded annually) amounts to ₹ 8,820 in 2 years and ₹ 9,261 in 3 years. What is the sum?",
+  "options": [
+   "₹ 7,500",
+   "₹ 7,800",
+   "₹ 8,200",
+   "₹ 8,400",
+   "₹ 8,000"
+  ],
+  "answer": 4,
+  "solution": "Interest in the 3rd year = 9261 − 8820 = 441\nRate = 441/8820 × 100 = 5%\nSum = 8820 ÷ (1.05)² = 8820 ÷ 1.1025 = ₹ 8,000",
+  "check": "(() => { const r = (9261 - 8820) / 8820; return 8820 / (1 + r)**2 })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2024,
+  "topic": "data-sufficiency",
+  "q": "The question below is followed by two statements I and II. Decide whether the data in the statements are sufficient to answer the question.\nWhat is the cost price of the article?\nI. Selling the article for ₹ 1,380 gives a profit of 15%.\nII. The marked price is 40% above the cost price and the discount allowed is ₹ 200.",
+  "options": [
+   "The data in statement I alone are sufficient to answer the question",
+   "The data in statement II alone are sufficient to answer the question",
+   "The data in either statement I alone or statement II alone are sufficient to answer the question",
+   "The data in both statements I and II together are necessary to answer the question",
+   "The data in both statements I and II together are not sufficient to answer the question"
+  ],
+  "answer": 0,
+  "solution": "I alone: CP = 1380 ÷ 1.15 = ₹ 1,200. Sufficient.\nII alone: MP = 1.4 × CP, discount = 200, but the selling price or profit is not known, so CP cannot be found.\nStatement I alone is sufficient.",
+  "check": "(() => { const I = (Number.isFinite(1380 / 1.15)), II = (false), both = (true); return I && II ? \"The data in either statement I alone or statement II alone are sufficient to answer the question\" : I ? \"The data in statement I alone are sufficient to answer the question\" : II ? \"The data in statement II alone are sufficient to answer the question\" : both ? \"The data in both statements I and II together are necessary to answer the question\" : \"The data in both statements I and II together are not sufficient to answer the question\" })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2024,
+  "topic": "quantity-comparison",
+  "q": "Compare the two quantities and choose the correct option.\nQuantity I: Profit percentage when an article bought for ₹ 1,600 is sold for ₹ 2,040\nQuantity II: Profit percentage when the cost price of 20 articles equals the selling price of 16 articles",
+  "options": [
+   "Quantity I > Quantity II",
+   "Quantity I < Quantity II",
+   "Quantity I ≥ Quantity II",
+   "Quantity I ≤ Quantity II",
+   "Quantity I = Quantity II or relation cannot be established"
+  ],
+  "answer": 0,
+  "solution": "Quantity I = (2040 − 1600)/1600 × 100 = 27.5%\nQuantity II = (20 − 16)/16 × 100 = 25%\nQuantity I > Quantity II",
+  "check": "qc((2040 - 1600) / 1600 * 100, (20 - 16) / 16 * 100)"
+ },
+ {
+  "stage": "mains",
+  "year": 2024,
+  "topic": "average-age",
+  "q": "The average weight of 40 students in a class is 52 kg. When the teacher’s weight is included, the average increases by 0.5 kg. What is the weight of the teacher?",
+  "options": [
+   "70 kg",
+   "72.5 kg",
+   "72 kg",
+   "74.5 kg",
+   "76 kg"
+  ],
+  "answer": 1,
+  "solution": "New average = 52.5 kg for 41 people\nTeacher = 41 × 52.5 − 40 × 52 = 2152.5 − 2080 = 72.5 kg\nShortcut: 52 + 41 × 0.5 = 72.5",
+  "check": "41*52.5 - 40*52"
+ },
+ {
+  "stage": "mains",
+  "year": 2024,
+  "topic": "percentage",
+  "q": "The population of a town increased by 10% in the first year, decreased by 10% in the second year and increased by 20% in the third year. If the population at the end of the third year was 26,136, what was the population at the beginning?",
+  "options": [
+   "20000",
+   "21500",
+   "24000",
+   "22000",
+   "22500"
+  ],
+  "answer": 3,
+  "solution": "Overall factor = 1.1 × 0.9 × 1.2 = 1.188\nInitial = 26136 ÷ 1.188 = 22000",
+  "check": "26136 / (1.1*0.9*1.2)"
+ },
+ {
+  "stage": "mains",
+  "year": 2025,
+  "topic": "wrong-series",
+  "q": "Find the wrong number in the following number series.\n1, 3, 10, 42, 206, 1237",
+  "options": [
+   "3",
+   "10",
+   "42",
+   "206",
+   "1237"
+  ],
+  "answer": 2,
+  "solution": "Pattern: ×2 + 1, ×3 + 1, ×4 + 1, ×5 + 1, ×6 + 1\n1 → 3 → 10 → 41 → 206 → 1237\nSo 42 is wrong; it should be 41.",
+  "check": "(() => { const g = [1,3,10,42,206,1237]; const f = (c, i) => c * (i + 1) + 1; let c = g[0]; for (let i = 1; i < g.length; i++) { c = f(c, i); if (Math.abs(c - g[i]) > 1e-9) return g[i] } return null })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2025,
+  "topic": "quantity-comparison",
+  "q": "Compare the two quantities and choose the correct option.\nQuantity I: Probability of getting a sum of 7 when two dice are thrown\nQuantity II: Probability of getting a sum of 9 when two dice are thrown",
+  "options": [
+   "Quantity I > Quantity II",
+   "Quantity I < Quantity II",
+   "Quantity I ≥ Quantity II",
+   "Quantity I ≤ Quantity II",
+   "Quantity I = Quantity II or relation cannot be established"
+  ],
+  "answer": 0,
+  "solution": "Sum 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) → 6/36 = 1/6\nSum 9: (3,6), (4,5), (5,4), (6,3) → 4/36 = 1/9\nQuantity I > Quantity II",
+  "check": "(() => { const p = (s) => { let n = 0; for (let a = 1; a <= 6; a++) for (let b = 1; b <= 6; b++) if (a + b === s) n++; return n / 36 }; return qc(p(7), p(9)) })()"
+ },
+ {
+  "stage": "mains",
+  "year": 2025,
+  "topic": "profit-loss",
+  "q": "Ravi sold an article at a profit of 20%. Had he bought it for 10% less and sold it for ₹ 54 less, he would have gained 25%. What is the cost price of the article?",
+  "options": [
+   "₹ 640",
+   "₹ 680",
+   "₹ 720",
+   "₹ 760",
+   "₹ 800"
+  ],
+  "answer": 2,
+  "solution": "Let CP = C; SP = 1.2C\nNew CP = 0.9C, new SP = 1.25 × 0.9C = 1.125C\n1.2C − 1.125C = 54 → 0.075C = 54 → C = ₹ 720",
+  "check": "54 / (1.2 - 0.9*1.25)"
+ }
+]
