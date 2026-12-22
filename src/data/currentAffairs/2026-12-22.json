@@ -1,0 +1,742 @@
+{
+  "date": "2026-12-22",
+  "title": "Daily Current Affairs – 22 December 2026",
+  "videoId": "QCHo0HU_xVU",
+  "url": "https://www.youtube.com/watch?v=QCHo0HU_xVU",
+  "sourceUrl": "https://www.youtube.com/live/QCHo0HU_xVU?si=G-hwuy8U158za8E-",
+  "addedAt": "2026-12-22T13:26:53.029Z",
+  "items": [
+    {
+      "id": "rbi-mandates-approval-for-non-banks-to-s",
+      "category": "Economy & Banking",
+      "headline": "RBI mandates approval for non-banks to short-sell G-Secs",
+      "summary": "The Reserve Bank of India has issued new directions regarding the secondary market transactions in government securities. Under these new rules, non-banking entities must obtain prior approval from the RBI to short-sell government securities. This measure is intended to regulate the secondary market for government securities more effectively.",
+      "facts": [
+        "New directions issued: Secondary Market Transactions in Government Securities Directions, 2026",
+        "Approval required from: RBI and respective financial sector regulators",
+        "Scheduled Commercial Banks (SCBs) are permitted to short-sell",
+        "Standalone Primary Dealers (SPDs) are permitted to short-sell",
+        "Urban Cooperative Banks (UCBs) are permitted subject to RBI guidelines",
+        "Scheduled banks are defined under Section 2(e) of the RBI Act, 1934",
+        "Eligible entities include Scheduled Commercial Banks (SCBs), Primary Dealers (PDs), and Urban Cooperative Banks (UCBs).",
+        "Short-selling is permitted for Central Government-dated securities.",
+        "Treasury Bills (T-Bills) are not eligible for short-selling.",
+        "The maximum period to cover a short position is 3 months.",
+        "Short-selling of government securities requires approval from RBI and the respective financial sector regulator.",
+        "For liquid G-Secs, the short-selling limit is 2% of outstanding stock or Rs 500 crore, whichever is higher."
+      ],
+      "keywords": [
+        "RBI",
+        "Government Securities",
+        "Short-selling",
+        "Secondary Market"
+      ],
+      "startSec": 600,
+      "questions": [
+        {
+          "q": "Which entities require prior approval from the RBI to short-sell government securities under the 2026 directions?",
+          "options": [
+            "Scheduled Commercial Banks",
+            "Standalone Primary Dealers",
+            "Non-banking entities",
+            "Urban Cooperative Banks"
+          ],
+          "answer": 2,
+          "explain": "The new directions mandate that non-banking entities must obtain approval from the RBI to short-sell government securities."
+        },
+        {
+          "q": "Under which section of the RBI Act, 1934 are scheduled banks defined?",
+          "options": [
+            "Section 2(a)",
+            "Section 2(c)",
+            "Section 2(e)",
+            "Section 2(g)"
+          ],
+          "answer": 2,
+          "explain": "Scheduled banks are defined under Section 2(e) of the RBI Act, 1934."
+        },
+        {
+          "q": "What is the maximum period allowed to cover a short position in government securities?",
+          "options": [
+            "1 month",
+            "3 months",
+            "6 months",
+            "1 year"
+          ],
+          "answer": 1,
+          "explain": "The RBI guidelines state that the maximum period to cover a short position is 3 months."
+        }
+      ]
+    },
+    {
+      "id": "bharatpe-receives-rbi-approval-for-payme",
+      "category": "Business & Corporate",
+      "headline": "BharatPe Receives RBI Approval for Payment Aggregator License",
+      "summary": "BharatPe has received final approval from the Reserve Bank of India (RBI) to operate as a payment aggregator for both physical and online transactions. This license allows the company to manage payments for merchants using various methods like QR codes and point-of-sale terminals.",
+      "facts": [
+        "BharatPe is a third-party application provider (TPAP).",
+        "Parent company of BharatPe is Resilient Innovations Private Limited (RIPL).",
+        "The license covers both physical and online payment aggregation.",
+        "Physical payment aggregation includes point-of-sale (POS) terminals.",
+        "Online payment aggregation includes QR code-based payments.",
+        "The approval was granted in December 2026.",
+        "RIPL is authorized as an offline payment aggregator by the RBI.",
+        "The authorization covers QR code and POS payments.",
+        "Payment aggregators collect and process funds from customers for merchants.",
+        "Funds are held in an escrow account, which is a third-party account."
+      ],
+      "keywords": [
+        "BharatPe",
+        "RBI",
+        "Payment Aggregator",
+        "Resilient Innovations Private Limited"
+      ],
+      "startSec": 1800,
+      "questions": [
+        {
+          "q": "What is the parent company of BharatPe?",
+          "options": [
+            "Bharat Fintech Private Limited",
+            "Resilient Innovations Private Limited",
+            "Digital Payments India Limited",
+            "Merchant Services Private Limited"
+          ],
+          "answer": 1,
+          "explain": "The parent company of BharatPe is Resilient Innovations Private Limited (RIPL)."
+        },
+        {
+          "q": "For which types of transactions has BharatPe received the payment aggregator license?",
+          "options": [
+            "Only online transactions",
+            "Only physical transactions",
+            "Both physical and online transactions",
+            "Neither physical nor online transactions"
+          ],
+          "answer": 2,
+          "explain": "BharatPe has received the license to operate as a payment aggregator for both physical and online transactions."
+        },
+        {
+          "q": "What is the minimum net worth required for a non-bank entity to apply for authorization as a payment aggregator?",
+          "options": [
+            "₹10 crore",
+            "₹15 crore",
+            "₹20 crore",
+            "₹25 crore"
+          ],
+          "answer": 1,
+          "explain": "The RBI mandates a minimum net worth of ₹15 crore at the time of application for payment aggregator authorization."
+        }
+      ]
+    },
+    {
+      "id": "upi-frauds-reach-1-701-crore-in-first-ei",
+      "category": "Economy & Banking",
+      "headline": "UPI Frauds Reach ₹1,701 Crore in First Eight Months of FY27",
+      "summary": "Government data presented in Parliament reveals that UPI-related frauds amounted to ₹1,701.29 crore during the first eight months of the current financial year (April-November 2026). The RBI is actively promoting awareness through various campaigns, including e-BAAT, to mitigate such risks.",
+      "facts": [
+        "Total UPI fraud amount in the first 8 months of FY27: ₹1,701.29 crore.",
+        "Total UPI fraud amount in the last four financial years: ₹3,586 crore.",
+        "Highest annual UPI fraud amount recorded: ₹1,300.43 crore in FY 2025-26.",
+        "e-BAAT stands for Electronic Banking Awareness and Training programmes.",
+        "Cyber fraud must be reported by companies within 6 hours.",
+        "The national cybercrime helpline number is 1930."
+      ],
+      "keywords": [
+        "UPI",
+        "Cyber Fraud",
+        "e-BAAT",
+        "RBI"
+      ],
+      "startSec": 2207,
+      "questions": [
+        {
+          "q": "What is the total amount involved in UPI frauds during the first eight months of FY 2026-27?",
+          "options": [
+            "₹1,300.43 crore",
+            "₹3,586 crore",
+            "₹1,701.29 crore",
+            "₹2,105.29 crore"
+          ],
+          "answer": 2,
+          "explain": "The government reported that UPI frauds totaled ₹1,701.29 crore in the first eight months of FY 2026-27."
+        },
+        {
+          "q": "What does the acronym 'e-BAAT' stand for, as launched by the RBI?",
+          "options": [
+            "Electronic Banking Audit and Training",
+            "Electronic Banking Awareness and Training",
+            "Electronic Banking Authentication and Tracking",
+            "Electronic Banking Assessment and Tracking"
+          ],
+          "answer": 1,
+          "explain": "e-BAAT stands for Electronic Banking Awareness and Training, an initiative by the RBI to spread awareness about cyber frauds."
+        }
+      ]
+    },
+    {
+      "id": "financial-health-of-public-sector-banks-",
+      "category": "Economy & Banking",
+      "headline": "Financial Health of Public Sector Banks (PSBs) Improves",
+      "summary": "The Minister of State for Finance, Pankaj Chaudhary, informed the Lok Sabha that the financial health of Public Sector Banks (PSBs) has significantly improved over the last five years. This improvement is characterized by a decline in Gross Non-Performing Assets (NPAs) and higher recovery rates on written-off loans.",
+      "facts": [
+        "Gross NPA ratio of PSBs declined from 7.28% to 1.93% in five years.",
+        "Slippage ratio of PSBs declined from 2.3% to 0.7% in five years.",
+        "Recovery rate in written-off loans for PSBs increased from 21.41% to 60.81%.",
+        "Gross NPA is defined as the sum of NPA amount and provisioned amount.",
+        "Net NPA is calculated by subtracting provisions from Gross NPA.",
+        "Provisioning is a process where banks reserve an amount based on loan risk.",
+        "Pankaj Chaudhary is the Minister of State for Finance.",
+        "Nirmala Sitharaman is the Union Minister of Finance."
+      ],
+      "keywords": [
+        "Public Sector Banks",
+        "Gross NPA",
+        "Net NPA",
+        "Pankaj Chaudhary",
+        "Slippage Ratio"
+      ],
+      "startSec": 2400,
+      "questions": [
+        {
+          "q": "What is the current Gross NPA ratio of Public Sector Banks as of March 2026?",
+          "options": [
+            "7.28%",
+            "2.3%",
+            "1.93%",
+            "0.7%"
+          ],
+          "answer": 2,
+          "explain": "The teacher stated that the Gross NPA ratio of Public Sector Banks has declined to 1.93% in March 2026."
+        },
+        {
+          "q": "What is the recovery rate in written-off loans for Public Sector Banks as of March 2026?",
+          "options": [
+            "21.41%",
+            "60.81%",
+            "17.30%",
+            "15.39%"
+          ],
+          "answer": 1,
+          "explain": "The recovery rate in written-off loans for Public Sector Banks has increased to 60.81% as of March 2026."
+        }
+      ]
+    },
+    {
+      "id": "capital-to-risk-weighted-assets-ratio-cr",
+      "category": "Economy & Banking",
+      "headline": "Capital to Risk-Weighted Assets Ratio (CRAR) of PSBs",
+      "summary": "The teacher explained the concept of Capital to Risk-Weighted Assets Ratio (CRAR), which is a key metric for bank stability under Basel norms. As of March 2026, the CRAR for Public Sector Banks stands at 16.6%, which is well above the minimum requirement set by Basel III.",
+      "facts": [
+        "CRAR formula: (Tier 1 Capital + Tier 2 Capital) / Risk-Weighted Assets * 100.",
+        "Tier 1 capital is core capital used for recovery.",
+        "Tier 2 capital is supplementary capital used after Tier 1.",
+        "Basel III norms require a minimum CRAR of 11.5%.",
+        "Current CRAR of Public Sector Banks is 16.6%."
+      ],
+      "keywords": [
+        "CRAR",
+        "Basel III",
+        "Tier 1 Capital",
+        "Tier 2 Capital"
+      ],
+      "startSec": 2820,
+      "questions": [
+        {
+          "q": "What is the current Capital to Risk-Weighted Assets Ratio (CRAR) of Public Sector Banks?",
+          "options": [
+            "11.5%",
+            "14.6%",
+            "15.6%",
+            "16.6%"
+          ],
+          "answer": 3,
+          "explain": "The teacher mentioned that the CRAR for Public Sector Banks is currently 16.6%."
+        },
+        {
+          "q": "According to Basel III norms, what is the minimum required CRAR?",
+          "options": [
+            "11.5%",
+            "14.6%",
+            "16.6%",
+            "15.5%"
+          ],
+          "answer": 0,
+          "explain": "The teacher stated that as per Basel III norms, the minimum required CRAR is 11.5%."
+        }
+      ]
+    },
+    {
+      "id": "india-supplies-12-000-hpv-diagnostic-kit",
+      "category": "International",
+      "headline": "India Supplies 12,000 HPV Diagnostic Kits to Somalia",
+      "summary": "India has provided 12,000 Human Papillomavirus (HPV) diagnostic and testing kits to Somalia to support cervical cancer screening and healthcare services. This initiative highlights India's commitment to addressing the high prevalence of cervical cancer in young women.",
+      "facts": [
+        "Recipient Country: Somalia",
+        "Capital of Somalia: Mogadishu",
+        "Assistance: 12,000 HPV diagnostic and testing kits",
+        "Objective: Support cervical cancer screening and healthcare services",
+        "HPV is a group of DNA viruses",
+        "HPV types 16 and 18 cause approximately 76% of cervical cancers worldwide"
+      ],
+      "keywords": [
+        "India",
+        "Somalia",
+        "HPV",
+        "Cervical Cancer"
+      ],
+      "startSec": 3134,
+      "questions": [
+        {
+          "q": "How many HPV diagnostic kits did India supply to Somalia?",
+          "options": [
+            "5,000",
+            "10,000",
+            "12,000",
+            "15,000"
+          ],
+          "answer": 2,
+          "explain": "The video states that India supplied 12,000 HPV diagnostic kits to Somalia."
+        },
+        {
+          "q": "What is the capital of Somalia?",
+          "options": [
+            "Hargeisa",
+            "Mogadishu",
+            "Berbera",
+            "Djibouti"
+          ],
+          "answer": 1,
+          "explain": "The video identifies Mogadishu as the capital of Somalia."
+        }
+      ]
+    },
+    {
+      "id": "msde-reports-39-06-lakh-people-trained-u",
+      "category": "Schemes & Policies",
+      "headline": "MSDE Reports 39.06 Lakh People Trained Under JSS Scheme",
+      "summary": "The Ministry of Skill Development and Entrepreneurship (MSDE) announced that over 39.06 lakh people have been trained under the Jan Shikshan Sansthan (JSS) scheme as of October 2026. The scheme aims to provide vocational skill development and lifelong learning to non-literates, neo-literates, and school dropouts up to class 12.",
+      "facts": [
+        "Scheme Name: Jan Shikshan Sansthan (JSS)",
+        "Ministry: Ministry of Skill Development and Entrepreneurship (MSDE)",
+        "People trained: Over 39.06 lakh (as of October 2026)",
+        "Number of centres: 294",
+        "Coverage: 290 districts across India",
+        "Women beneficiaries: 83%",
+        "JSS was incorporated into the Skill India Digital Hub (SIDH) portal in 2024-25",
+        "Original name: Shramik Vidyapeeth (1967, Worli, Mumbai)",
+        "Renamed to Jan Shikshan Sansthan in 2000",
+        "Transferred to MSDE in 2018"
+      ],
+      "keywords": [
+        "JSS",
+        "MSDE",
+        "Skill India",
+        "Vocational Training"
+      ],
+      "startSec": 3467,
+      "questions": [
+        {
+          "q": "What percentage of beneficiaries under the JSS scheme are women?",
+          "options": [
+            "70%",
+            "75%",
+            "80%",
+            "83%"
+          ],
+          "answer": 3,
+          "explain": "The video mentions that 83% of the beneficiaries under the JSS scheme are women."
+        },
+        {
+          "q": "In which year was the JSS scheme incorporated into the Skill India Digital Hub (SIDH) portal?",
+          "options": [
+            "2022-23",
+            "2023-24",
+            "2024-25",
+            "2025-26"
+          ],
+          "answer": 2,
+          "explain": "The video states that the JSS scheme was incorporated into the Skill India Digital Hub (SIDH) portal in 2024-25."
+        },
+        {
+          "q": "What is the primary target age group for the Jan Shikshan Sansthan (JSS) scheme?",
+          "options": [
+            "15-35 years",
+            "15-45 years",
+            "18-35 years",
+            "18-45 years"
+          ],
+          "answer": 1,
+          "explain": "The JSS scheme targets individuals between the ages of 15 and 45 years."
+        }
+      ]
+    },
+    {
+      "id": "nhai-launches-structural-health-monitori",
+      "category": "Science & Technology",
+      "headline": "NHAI Launches Structural Health Monitoring System for Reinforced Soil Walls",
+      "summary": "The National Highways Authority of India (NHAI) has introduced a structural health monitoring system for reinforced soil walls on national highways. This initiative aims to ensure the structural safety of critical Reinforced Earth (RE) and Reinforced Soil (RS) walls by using three safety trigger levels based on Indian and international guidelines.",
+      "facts": [
+        "Launched by: National Highways Authority of India (NHAI)",
+        "Objective: Monitor structural safety of RE and RS walls",
+        "Safety levels: Green (Alert), Amber (Action), Red (Critical)",
+        "Green: Initial warning level",
+        "Amber: Corrective intervention required",
+        "Red: Urgent intervention required"
+      ],
+      "keywords": [
+        "NHAI",
+        "Reinforced Soil Walls",
+        "Structural Health Monitoring",
+        "EWS"
+      ],
+      "startSec": 3751,
+      "questions": [
+        {
+          "q": "Which organization launched the structural health monitoring system for reinforced soil walls?",
+          "options": [
+            "Ministry of Road Transport and Highways",
+            "NHAI",
+            "BRO",
+            "IIT Delhi"
+          ],
+          "answer": 1,
+          "explain": "NHAI launched the structural health monitoring system for reinforced soil walls on national highways."
+        },
+        {
+          "q": "What does the 'Amber' signal indicate in the NHAI's new structural health monitoring system?",
+          "options": [
+            "Initial warning level",
+            "Corrective intervention required",
+            "Urgent intervention required",
+            "System failure"
+          ],
+          "answer": 1,
+          "explain": "The 'Amber' signal indicates that corrective intervention is required for the structure."
+        }
+      ]
+    },
+    {
+      "id": "aarogya-aarohan-app-for-oral-cancer-scre",
+      "category": "Science & Technology",
+      "headline": "Aarogya Aarohan App for Oral Cancer Screening",
+      "summary": "The Aarogya Aarohan (AA) app, developed by the Indian Institute of Science (IISc), Bengaluru, is an AI-powered tool for early detection of oral potentially malignant disorders and oral cancers. It is designed to be mobile-first, works offline, and provides instant results by analyzing oral images captured with a smartphone's white light.",
+      "facts": [
+        "Developed by: IISc, Bengaluru (AI Center of Excellence - TANUH)",
+        "Technology: AI-based oral cancer screening",
+        "People screened: Over 80,000",
+        "Collaborators: AIIMS and other partners",
+        "Key feature: Works without internet connectivity"
+      ],
+      "keywords": [
+        "Aarogya Aarohan",
+        "IISc",
+        "Oral Cancer",
+        "AI"
+      ],
+      "startSec": 3895,
+      "questions": [
+        {
+          "q": "Which institution developed the Aarogya Aarohan (AA) app?",
+          "options": [
+            "AIIMS",
+            "IIT Delhi",
+            "IISc, Bengaluru",
+            "ICMR"
+          ],
+          "answer": 2,
+          "explain": "The Aarogya Aarohan app was developed by the Indian Institute of Science (IISc), Bengaluru."
+        },
+        {
+          "q": "What is the primary objective of the Aarogya Aarohan (AA) app?",
+          "options": [
+            "Diabetes monitoring",
+            "Early detection of oral cancer",
+            "Heart rate tracking",
+            "Blood pressure management"
+          ],
+          "answer": 1,
+          "explain": "The app is designed for the early detection of oral potentially malignant disorders and oral cancers."
+        }
+      ]
+    },
+    {
+      "id": "first-export-of-gi-tagged-rice-varieties",
+      "category": "Business & Corporate",
+      "headline": "First Export of GI-Tagged Rice Varieties from West Bengal to USA",
+      "summary": "APEDA facilitated the first-ever export of two GI-tagged rice varieties, Tulaipanji and Gobindabhog, from West Bengal to the USA. Tulaipanji is a traditional, aromatic, non-basmati rice from the Uttar Dinajpur district, while Gobindabhog is a short-grain aromatic rice.",
+      "facts": [
+        "Facilitated by: APEDA",
+        "Export destination: USA",
+        "Exported from: West Bengal",
+        "Tulaipanji rice: 5 Metric Tonnes",
+        "Gobindabhog rice: 8 Metric Tonnes",
+        "India's first GI tag: Darjeeling Tea (West Bengal)",
+        "GI tag validity: 10 years",
+        "Target: 10,000 GI tags by 2030"
+      ],
+      "keywords": [
+        "APEDA",
+        "Tulaipanji",
+        "Gobindabhog",
+        "GI Tag",
+        "West Bengal"
+      ],
+      "startSec": 4053,
+      "questions": [
+        {
+          "q": "Which organization facilitated the export of Tulaipanji and Gobindabhog rice to the USA?",
+          "options": [
+            "Ministry of Commerce",
+            "APEDA",
+            "FSSAI",
+            "State Trading Corporation"
+          ],
+          "answer": 1,
+          "explain": "APEDA (Agricultural and Processed Food Products Export Development Authority) facilitated the export."
+        },
+        {
+          "q": "What is the validity period of a Geographical Indication (GI) tag?",
+          "options": [
+            "5 years",
+            "10 years",
+            "15 years",
+            "Lifetime"
+          ],
+          "answer": 1,
+          "explain": "A GI tag is valid for 10 years and must be renewed thereafter."
+        }
+      ]
+    },
+    {
+      "id": "india-s-first-indigenous-quantum-chip-un",
+      "category": "States",
+      "headline": "India's First Indigenous Quantum Chip Unveiled in Andhra Pradesh",
+      "summary": "India's first indigenous 10-qubit quantum processor chip was unveiled in Vijayawada, Andhra Pradesh, during the Quantum Leap Day 2026 event. The initiative, named Amaravati Quantum Valley (AQV), aims to promote domestic quantum computing technology under the theme 'Built in Amaravati. Made for the World'.",
+      "facts": [
+        "Event: Quantum Leap Day 2026",
+        "Venue: Dr. B.R. Ambedkar Kalavedika, Vijayawada, Andhra Pradesh",
+        "Processor: 10-qubit quantum processor",
+        "Theme: 'Built in Amaravati. Made for the World'",
+        "Initiative: Amaravati Quantum Valley (AQV)",
+        "Processor Capacity: 10-qubit",
+        "National Quantum Mission (NQM) Approved: April 2023",
+        "NQM Total Outlay: ₹6,003.65 crore",
+        "NQM Implementation Period: 2023-24 to 2030-31"
+      ],
+      "keywords": [
+        "Quantum Chip",
+        "Andhra Pradesh",
+        "Vijayawada",
+        "Amaravati Quantum Valley"
+      ],
+      "startSec": 4187,
+      "questions": [
+        {
+          "q": "Where was India's first indigenous quantum chip unveiled?",
+          "options": [
+            "Bengaluru",
+            "Hyderabad",
+            "Vijayawada",
+            "Delhi"
+          ],
+          "answer": 2,
+          "explain": "The chip was unveiled at the Dr. B.R. Ambedkar Kalavedika in Vijayawada, Andhra Pradesh."
+        },
+        {
+          "q": "What is the capacity of the indigenous quantum processor chip unveiled in Andhra Pradesh?",
+          "options": [
+            "5-qubit",
+            "8-qubit",
+            "10-qubit",
+            "12-qubit"
+          ],
+          "answer": 2,
+          "explain": "The unveiled indigenous quantum processor chip has a capacity of 10-qubit."
+        },
+        {
+          "q": "What is the total financial outlay for the National Quantum Mission (NQM)?",
+          "options": [
+            "₹5,000.50 crore",
+            "₹6,003.65 crore",
+            "₹7,000.00 crore",
+            "₹4,500.25 crore"
+          ],
+          "answer": 1,
+          "explain": "The National Quantum Mission (NQM) has a total approved outlay of ₹6,003.65 crore."
+        }
+      ]
+    },
+    {
+      "id": "odisha-approves-1-573-25-crore-rejuvenat",
+      "category": "Environment & Ecology",
+      "headline": "Odisha Approves ₹1,573.25 Crore Rejuvenation Plan for Chilika Lake",
+      "summary": "The Odisha government has approved a ₹1,573.25 crore rejuvenation plan to restore the ecological health of Chilika Lake. The project, supported by technical assessment from IIT Madras, aims to improve fisheries and promote sustainable tourism.",
+      "facts": [
+        "Approved Plan: ₹1,573.25 crore",
+        "Duration: 5 years",
+        "Technical Assessment: IIT Madras",
+        "Managing Authority: Chilika Development Authority (CDA)",
+        "Geographical Significance: Asia's largest brackish water lagoon",
+        "Ramsar Site Designation: 1981",
+        "Montreux Record: Included in 1993, removed in 2002"
+      ],
+      "keywords": [
+        "Chilika Lake",
+        "Odisha",
+        "Ramsar Site",
+        "Montreux Record"
+      ],
+      "startSec": 4260,
+      "questions": [
+        {
+          "q": "Which institution provided the technical assessment for the Chilika Lake rejuvenation plan?",
+          "options": [
+            "IIT Delhi",
+            "IIT Bombay",
+            "IIT Madras",
+            "IIT Kharagpur"
+          ],
+          "answer": 2,
+          "explain": "The technical assessment for the rejuvenation plan was provided by IIT Madras."
+        },
+        {
+          "q": "In which year was Chilika Lake designated as a Ramsar site?",
+          "options": [
+            "1971",
+            "1981",
+            "1993",
+            "2002"
+          ],
+          "answer": 1,
+          "explain": "Chilika Lake was designated as a Ramsar site in 1981."
+        }
+      ]
+    },
+    {
+      "id": "jaigarh-heritage-festival-2026-held-in-j",
+      "category": "Miscellaneous",
+      "headline": "Jaigarh Heritage Festival 2026 Held in Jaipur",
+      "summary": "The third edition of the Jaigarh Heritage Festival was celebrated at Jaigarh Fort in Jaipur, Rajasthan. The festival aims to showcase and promote the rich cultural heritage of Rajasthan.",
+      "facts": [
+        "Event: 3rd edition of Jaigarh Heritage Festival",
+        "Location: Jaigarh Fort, Jaipur, Rajasthan",
+        "Also Known As: Victory Fort",
+        "Built By: Maharaja Sawai Jai Singh II",
+        "Year of Construction: 1726",
+        "Architectural Style: Indo-Persian",
+        "Construction Material: Red sandstone and lime mortar"
+      ],
+      "keywords": [
+        "Jaigarh Fort",
+        "Jaipur",
+        "Rajasthan",
+        "Heritage Festival"
+      ],
+      "startSec": 4426,
+      "questions": [
+        {
+          "q": "Who built the Jaigarh Fort in Jaipur?",
+          "options": [
+            "Maharaja Man Singh",
+            "Maharaja Sawai Jai Singh II",
+            "Maharaja Pratap Singh",
+            "Maharaja Udai Singh"
+          ],
+          "answer": 1,
+          "explain": "Jaigarh Fort was built by Maharaja Sawai Jai Singh II in 1726."
+        },
+        {
+          "q": "What is the architectural style of Jaigarh Fort?",
+          "options": [
+            "Mughal",
+            "Rajput",
+            "Indo-Persian",
+            "Colonial"
+          ],
+          "answer": 2,
+          "explain": "Jaigarh Fort features an Indo-Persian architectural style."
+        }
+      ]
+    },
+    {
+      "id": "world-meditation-day-observed-on-21-dece",
+      "category": "Important Days",
+      "headline": "World Meditation Day Observed on 21 December",
+      "summary": "World Meditation Day is observed annually on 21 December to raise awareness about the benefits of meditation for physical and mental well-being.",
+      "facts": [
+        "Date: 21 December",
+        "Objective: Raise awareness about meditation and its contribution to physical and mental well-being"
+      ],
+      "keywords": [
+        "World Meditation Day",
+        "Meditation"
+      ],
+      "startSec": 4500,
+      "questions": [
+        {
+          "q": "On which date is World Meditation Day observed annually?",
+          "options": [
+            "21 November",
+            "21 December",
+            "1 December",
+            "15 December"
+          ],
+          "answer": 1,
+          "explain": "World Meditation Day is observed every year on 21 December."
+        },
+        {
+          "q": "What is the primary objective of World Meditation Day?",
+          "options": [
+            "Promote physical fitness",
+            "Raise awareness about meditation and its benefits",
+            "Encourage yoga practice",
+            "Celebrate mental health awareness"
+          ],
+          "answer": 1,
+          "explain": "The day aims to raise awareness about meditation and its positive contributions to physical and mental well-being."
+        }
+      ]
+    },
+    {
+      "id": "justice-b-v-nagarathna-expected-to-be-in",
+      "category": "Appointments & Resignations",
+      "headline": "Justice B.V. Nagarathna Expected to be India's First Woman Chief Justice",
+      "summary": "Justice B.V. Nagarathna is expected to become the 55th Chief Justice of India (CJI) in 2027. She will be the first woman to hold this position, though her tenure is expected to last for 36 days.",
+      "facts": [
+        "Expected Position: 55th Chief Justice of India (CJI)",
+        "Significance: Expected to be the first woman to head the Supreme Court of India",
+        "Expected Predecessor: Justice Vikram Nath"
+      ],
+      "keywords": [
+        "B.V. Nagarathna",
+        "Chief Justice of India",
+        "Supreme Court"
+      ],
+      "startSec": 4525,
+      "questions": [
+        {
+          "q": "Who is expected to become the first woman Chief Justice of India in 2027?",
+          "options": [
+            "Justice Indira Banerjee",
+            "Justice B.V. Nagarathna",
+            "Justice R. Banumathi",
+            "Justice Hima Kohli"
+          ],
+          "answer": 1,
+          "explain": "Justice B.V. Nagarathna is set to become the first woman Chief Justice of India in 2027."
+        },
+        {
+          "q": "How long is Justice B.V. Nagarathna's expected tenure as Chief Justice of India?",
+          "options": [
+            "1 year",
+            "6 months",
+            "36 days",
+            "2 years"
+          ],
+          "answer": 2,
+          "explain": "Justice B.V. Nagarathna is expected to serve as the Chief Justice of India for 36 days."
+        }
+      ]
+    }
+  ]
+}

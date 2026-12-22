@@ -85,6 +85,8 @@ export default function CaDayPage() {
         </Link>
       </div>
 
+      {day.warning && <p className="mt-3 rounded-xl bg-amber-50 px-4 py-2 text-sm text-amber-800 dark:bg-amber-500/10 dark:text-amber-300">⚠️ {day.warning} You can add the video again later to fill the gaps.</p>}
+
       <div className="mt-3 flex justify-between text-sm">
         {older ? (
           <Link to={`/general-awareness/current-affairs/day/${older.date}`} className="font-semibold text-slate-500 hover:text-indigo-600">

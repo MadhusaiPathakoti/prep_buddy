@@ -32,6 +32,8 @@ export interface CaDay {
   sourceUrl?: string
   addedAt: string
   items: CaItem[]
+  /** set when some parts of the video could not be read, so topics may be missing */
+  warning?: string
   /** true for a day added in this browser (it can be removed) */
   local?: boolean
 }
