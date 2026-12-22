@@ -192,6 +192,9 @@ const CaQuiz = lazyPage(() => import('./pages/awareness/CaQuiz'))
 const MindMapsPage = lazyPage(() => import('./pages/awareness/MindMapsPage'))
 const GuessState = lazyPage(() => import('./pages/awareness/GuessState'))
 const IndiaMapGame = lazyPage(() => import('./pages/awareness/IndiaMapGame'))
+const CurrentAffairsHub = lazyPage(() => import('./pages/awareness/currentAffairs/CurrentAffairsHub'))
+const CaDayPage = lazyPage(() => import('./pages/awareness/currentAffairs/CaDayPage'))
+const CaPlay = lazyPage(() => import('./pages/awareness/currentAffairs/CaPlay'))
 const ExamBankHub = lazyPage(() => import('./pages/awareness/exam/ExamBankHub'))
 const ExamBankBrowse = lazyPage(() => import('./pages/awareness/exam/ExamBankBrowse'))
 const ExamDaily = lazyPage(() => import('./pages/awareness/exam/ExamDaily'))
@@ -371,6 +374,9 @@ const routeTree = (
           <Route path="/english/descriptive/mock" element={<DescriptiveMock />} />
           <Route path="/general-awareness" element={<GeneralAwareness />} />
           <Route path="/general-awareness/india-map" element={<IndiaMapGame />} />
+          <Route path="/general-awareness/current-affairs" element={<CurrentAffairsHub />} />
+          <Route path="/general-awareness/current-affairs/day/:date" element={<CaDayPage />} />
+          <Route path="/general-awareness/current-affairs/play" element={<CaPlay />} />
           <Route path="/general-awareness/banking/exam-bank" element={<ExamBankHub />} />
           <Route path="/general-awareness/banking/exam-bank/browse" element={<ExamBankBrowse />} />
           <Route path="/general-awareness/banking/exam-bank/daily" element={<ExamDaily />} />
