@@ -199,6 +199,9 @@ const ExamBankHub = lazyPage(() => import('./pages/awareness/exam/ExamBankHub'))
 const ExamBankBrowse = lazyPage(() => import('./pages/awareness/exam/ExamBankBrowse'))
 const ExamDaily = lazyPage(() => import('./pages/awareness/exam/ExamDaily'))
 const ExamPractice = lazyPage(() => import('./pages/awareness/exam/ExamPractice'))
+const GaPyqHub = lazyPage(() => import('./pages/awareness/gaPyq/GaPyqHub'))
+const GaPyqBank = lazyPage(() => import('./pages/awareness/gaPyq/GaPyqBank'))
+const GaPyqRevise = lazyPage(() => import('./pages/awareness/gaPyq/GaPyqRevise'))
 const PyqHub = lazyPage(() => import('./pages/awareness/pyq/PyqHub'))
 const PyqBrowse = lazyPage(() => import('./pages/awareness/pyq/PyqBrowse'))
 const PyqPlay = lazyPage(() => import('./pages/awareness/pyq/PyqPlay'))
@@ -373,6 +376,9 @@ const routeTree = (
           <Route path="/english/descriptive/practice/:id" element={<DescriptiveWrite />} />
           <Route path="/english/descriptive/mock" element={<DescriptiveMock />} />
           <Route path="/general-awareness" element={<GeneralAwareness />} />
+          <Route path="/general-awareness/previous-years" element={<GaPyqHub />} />
+          <Route path="/general-awareness/previous-years/bank" element={<GaPyqBank />} />
+          <Route path="/general-awareness/previous-years/revise" element={<GaPyqRevise />} />
           <Route path="/general-awareness/india-map" element={<IndiaMapGame />} />
           <Route path="/general-awareness/current-affairs" element={<CurrentAffairsHub />} />
           <Route path="/general-awareness/current-affairs/day/:date" element={<CaDayPage />} />

@@ -22,6 +22,8 @@
     "verify:cloze": "tsx scripts/verify-cloze-statement.ts",
     "verify:awareness": "tsx scripts/verify-awareness.ts",
     "verify:exam-bank": "tsx scripts/verify-exam-bank.ts",
+    "build:ga-pyq": "tsx scripts/ga-pyq/build.ts",
+    "verify:ga-pyq": "tsx scripts/verify-ga-pyq.ts",
     "verify:daily": "tsx scripts/verify-daily.ts",
     "verify:mnemonic": "tsx scripts/verify-mnemonic.ts",
     "verify:bank-study": "tsx scripts/verify-bank-study.ts",

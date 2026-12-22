@@ -45,6 +45,19 @@ export default function GeneralAwareness() {
         ))}
 
         <Link
+          to="/general-awareness/previous-years"
+          className="group rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700 transition hover:-translate-y-0.5 hover:shadow-md"
+        >
+          <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 dark:bg-amber-500/10 text-2xl">📝</div>
+          <h2 className="mt-4 text-xl font-bold text-slate-900 dark:text-slate-100">Previous Year Questions</h2>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">GA, banking and financial awareness asked in SBI, IBPS and RRB PO &amp; Clerk Mains. Filter by exam and year, star, mark learnt, and revise by freshness.</p>
+          <div className="mt-4 flex items-center justify-between text-sm">
+            <span className="font-medium text-slate-400 dark:text-slate-500">6 exams · 2016–2026 · revise</span>
+            <span className="font-semibold text-indigo-600 dark:text-indigo-400 transition group-hover:translate-x-0.5">Open →</span>
+          </div>
+        </Link>
+
+        <Link
           to="/general-awareness/current-affairs"
           className="group rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700 transition hover:-translate-y-0.5 hover:shadow-md"
         >
