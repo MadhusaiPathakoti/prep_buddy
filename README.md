@@ -159,7 +159,7 @@ Without this env var configured, `api/lookup.js` returns a clear 500 error and e
 
 `/english/root-words` groups the single words of Mnemonic Vocab, The Hindu, Vocabulary, Synonyms & Antonyms and Word Usage by the Latin or Greek root they come from. Each word shows its pronunciation, part of speech, meaning (and Hindi where a bank has it), how it is built from the root, a usage note, up to three examples, synonyms and antonyms.
 
-- **Learn today**: 3, 4 or 5 roots a day picked at random from the roots not yet completed or starred; the set stays the same all day. Each root can be starred and marked completed.
+- **Learn today**: 1 to 5 roots a day (3 by default) picked at random from the roots not yet completed or starred; the set stays the same all day. Each root can be starred and marked completed.
 - **All roots**: search by root, meaning or word; filter by Not started / Completed / Favourites and by Latin or Greek.
 - **Revise roots**: a quiz on completed and/or starred roots, filtered by when they were marked (today, last 2, 5, 7, 15, 30 days, any time), with root → meaning, word → root, word → meaning, fill the blank (options from the same family), odd one out and synonym questions.
 

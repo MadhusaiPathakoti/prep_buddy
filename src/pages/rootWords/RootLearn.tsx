@@ -6,7 +6,7 @@ import { card, chip, primaryBtn, secondaryBtn } from './ui'
 import { useRoots } from './useRoots'
 
 /**
- * Learn today: a few new roots (3, 4 or 5) a day, one at a time, each with its whole family of words. The player marks a root
+ * Learn today: a few new roots (1 to 5) a day, one at a time, each with its whole family of words. The player marks a root
  * completed when they know it, or stars it to revise; today's set stays the same all day.
  */
 export default function RootLearn() {

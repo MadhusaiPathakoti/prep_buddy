@@ -14,7 +14,7 @@ export const ROOT_FAV_KEY = 'root-words'
 const LEARN_KEY = 'prepbuddy:root-words:learn'
 const TODAY_KEY = 'prepbuddy:root-words:learn-today'
 
-export const ROOT_DAILY_SIZES = [3, 4, 5]
+export const ROOT_DAILY_SIZES = [1, 2, 3, 4, 5]
 const DEFAULT_SIZE = 3
 
 export type SourceId = 'mnemonic' | 'hindu' | 'vocabulary' | 'wordbank' | 'usage'
