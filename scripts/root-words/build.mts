@@ -6,7 +6,8 @@
 // 1. collect   every single-word entry, merged across banks (pronunciation, Hindi, examples, synonyms, antonyms)
 // 2. classify  an AI names which roots of roots.mjs each word really comes from (at most two), or none
 // 3. verify    twice: a model of a different family writes each word's real etymology and confirms or rejects every
-//              root -> word claim, then a second model checks the accepted ones; a pair is kept only if both agree
+//              root -> word claim, a second model checks the accepted ones, and where they disagree a third decides
+//              (a pair is kept when 2 of the 3 accept it)
 // 4. enrich    pronunciation, a usage note, how the word breaks into root + rest, a third example, and any missing
 //              synonyms / antonyms; examples are kept only if they really use the word
 // Every answer is cached in scripts/root-words/.cache, so the script can be stopped and run again.
@@ -27,7 +28,27 @@ const SYSTEM = 'You are an expert in English etymology and vocabulary teaching. 
 const CLASSIFIERS = ['groq/openai/gpt-oss-120b', 'gemini/gemini-3.1-flash-lite']
 const VERIFIERS = ['gemini/gemini-3-flash-preview', 'gemini/gemini-3.5-flash-lite']
 // a second, independent check of every claim the first one accepted: a pair is kept only when both agree
-const SECOND_VERIFIERS = ['groq/openai/gpt-oss-120b', 'gemini/gemini-3-flash-preview']
+const SECOND_VERIFIERS = ['groq/openai/gpt-oss-120b', 'gemini/gemini-3-flash-preview', 'groq/openai/gpt-oss-20b']
+// where the first two checks disagree, a third model decides: a pair is kept when 2 of the 3 accept it
+// pairs removed on human review after the votes: the word does not come from that root
+const REVIEWED_OUT = new Set([
+  'fin|interminable', // Latin terminus "boundary", not finis
+  'mor|morbid', // Latin morbus "disease", not mors "death"
+  'gen|aboriginal', // Latin ab origine "from the beginning", not genus
+  'frag|fracas', // via French / Italian, origin uncertain
+  'fac|fictitious', // fingere "to shape"
+  'fac|figment', // fingere
+  'fac|effigy', // fingere
+  'fac|fabricate', // faber "craftsman"
+  'fac|fecund', // fecundus "fruitful"
+  'sta|withstand', // English "stand", not Latin stare
+  'sta|notwithstanding', // English "stand"
+  'plic|compliant', // comply, from complere "to fill"
+  'vers|overturn', // English "turn"
+  'fer|prolific', // proles + facere
+  'fid|trustworthy', // English "trust"
+])
+const TIE_BREAKERS = ['gemini/gemini-3-flash-preview', 'gemini/gemini-3.1-flash-lite', 'gemini/gemini-3.5-flash-lite']
 const WRITERS = ['gemini/gemini-3-flash-preview', 'groq/openai/gpt-oss-120b', 'gemini/gemini-3.1-flash-lite', 'gemini/gemini-3.5-flash-lite']
 const CONCURRENCY = 3
 const limitArg = process.argv.indexOf('--limit')
@@ -208,10 +229,15 @@ ${pairs.map((p, i) => `${i + 1}. ${p.w.key} (${p.w.meaning}) <- ${p.root.forms.j
 Respond with ONLY a JSON object: {"claims": [{"n": 1, "etymology": "...", "ok": true | false}]} with one entry per numbered line.`
 }
 
-async function verify(words: Word[], classified: ReturnType<typeof cache<string[]>>, pass: 1 | 2 = 1, first?: ReturnType<typeof cache<{ ok: boolean; why: string }>>) {
-  const c = cache<{ ok: boolean; why: string }>(pass === 1 ? 'verify2' : 'verify3')
-  const models = pass === 1 ? VERIFIERS : SECOND_VERIFIERS
-  const claimed = (id: string, w: Word) => (classified.get(w.key) ?? []).includes(id) && (pass === 1 || first!.get(`${id}|${w.key}`)?.ok === true)
+async function verify(words: Word[], classified: ReturnType<typeof cache<string[]>>, pass: 1 | 2 | 3 = 1, first?: ReturnType<typeof cache<{ ok: boolean; why: string }>>, second?: ReturnType<typeof cache<{ ok: boolean; why: string }>>) {
+  const c = cache<{ ok: boolean; why: string }>(['verify2', 'verify3', 'verify4'][pass - 1])
+  const models = [VERIFIERS, SECOND_VERIFIERS, TIE_BREAKERS][pass - 1]
+  const k = (id: string, w: Word) => `${id}|${w.key}`
+  const claimed = (id: string, w: Word) =>
+    (classified.get(w.key) ?? []).includes(id) &&
+    (pass === 1 || first!.get(k(id, w))?.ok === true) &&
+    // pass 3 looks only at the pairs pass 2 rejected (pass 1 having accepted them)
+    (pass !== 3 || second!.get(k(id, w))?.ok === false)
   const pairs: { root: Root; w: Word }[] = []
   for (const w of words) for (const id of classified.get(w.key) ?? []) if (claimed(id, w) && c.get(`${id}|${w.key}`) === undefined) pairs.push({ root: ROOT_BY_ID.get(id)!, w })
   const jobs = chunk(pairs, 30)
@@ -230,7 +256,13 @@ async function verify(words: Word[], classified: ReturnType<typeof cache<string[
   c.save()
   const groups = new Map<string, Word[]>()
   for (const root of ROOTS) {
-    const ok = words.filter((w) => claimed(root.id, w) && c.get(`${root.id}|${w.key}`)?.ok === true)
+    const ok = words.filter((w) => {
+      if (REVIEWED_OUT.has(k(root.id, w))) return false
+      if (pass !== 3) return claimed(root.id, w) && c.get(k(root.id, w))?.ok === true
+      // after the tie-break: accepted by pass 1, and by pass 2 or pass 3
+      if (!(classified.get(w.key) ?? []).includes(root.id) || first!.get(k(root.id, w))?.ok !== true) return false
+      return second!.get(k(root.id, w))?.ok === true || c.get(k(root.id, w))?.ok === true
+    })
     if (ok.length >= 2) groups.set(root.id, ok)
   }
   return groups
@@ -318,7 +350,8 @@ console.log(`${all.length} single words collected`)
 const byKey = new Map(all.map((w) => [w.key, w]))
 const classified = await classify(all)
 await verify(all, classified, 1)
-const groups = await verify(all, classified, 2, cache<{ ok: boolean; why: string }>('verify2'))
+await verify(all, classified, 2, cache<{ ok: boolean; why: string }>('verify2'))
+const groups = await verify(all, classified, 3, cache<{ ok: boolean; why: string }>('verify2'), cache<{ ok: boolean; why: string }>('verify3'))
 console.log(`${groups.size} roots with 2+ confirmed words, ${new Set([...groups.values()].flat().map((w) => w.key)).size} words`)
 const enriched = await enrich(groups, byKey)
 

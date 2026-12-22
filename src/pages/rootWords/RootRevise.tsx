@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import Stat from '../../components/Stat'
 import { formatTime } from '../../lib/format'
 import { ASK, buildRootQuiz, ROOT_QUESTION_TYPES, type RootQuestion, type RootQuestionType } from '../../lib/rootQuiz'
-import { rootLabel, type Root } from '../../lib/rootWords'
+import { partFor, rootLabel, type Root } from '../../lib/rootWords'
 import { addSession } from '../../lib/storage'
 import { Loading, Page, WordDetail } from './RootCard'
 import { card, chip, primaryBtn, secondaryBtn } from './ui'
@@ -191,7 +191,7 @@ function Quiz({ questions, onExit, onRestart }: { questions: RootQuestion[]; onE
               q.word && (
                 <p className="text-sm text-slate-600 dark:text-slate-300">
                   <strong>{q.word.word}</strong>: {q.word.meaning}
-                  {q.word.parts[q.root.id] && <span className="block text-amber-700 dark:text-amber-300">{q.word.parts[q.root.id]}</span>}
+                  {partFor(q.word, q.root.id) && <span className="block text-amber-700 dark:text-amber-300">{partFor(q.word, q.root.id)}</span>}
                 </p>
               )
             )}

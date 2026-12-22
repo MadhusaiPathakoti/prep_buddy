@@ -75,6 +75,9 @@ export function loadRoots(): Promise<Root[]> {
   return loading
 }
 
+/** How the word is built from `rootId`; a word whose breakdown was written under another root shows that one instead. */
+export const partFor = (w: Pick<RootWord, 'parts'>, rootId: string): string | undefined => w.parts[rootId] ?? Object.values(w.parts)[0]
+
 /** "spec / spect / spic" */
 export const rootLabel = (r: Pick<Root, 'forms'>) => r.forms.slice(0, 3).join(' / ')
 

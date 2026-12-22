@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { SpeakerButton } from '../../components/Pronounce'
-import { rootLabel, SOURCE_LABEL, type Root, type RootWord } from '../../lib/rootWords'
+import { partFor, rootLabel, SOURCE_LABEL, type Root, type RootWord } from '../../lib/rootWords'
 
 import { HOME } from './ui'
 
@@ -58,7 +58,7 @@ function Chips({ label, words, tone }: { label: string; words: string[]; tone: '
 
 /** Everything about one word of the family: pronunciation, part of speech, meaning, how it is built, usage, examples, synonyms, antonyms. */
 export function WordDetail({ w, root }: { w: RootWord; root: Root }) {
-  const part = w.parts[root.id]
+  const part = partFor(w, root.id)
   return (
     <div className="rounded-2xl bg-slate-50 dark:bg-slate-900/40 p-4 ring-1 ring-slate-100 dark:ring-slate-700/60">
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
