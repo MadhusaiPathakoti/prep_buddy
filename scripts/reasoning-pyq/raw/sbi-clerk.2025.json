@@ -1,0 +1,153 @@
+[
+  {
+    "id": "days7",
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "scheduling",
+    "passage": "Seven persons – K, L, M, N, O, P and Q – attend a training session on seven different days of the same week, from Monday to Sunday, one person per day.\n• P attends on Sunday.\n• L attends on the day immediately before P.\n• Only two persons attend between K and O.\n• O attends on a day after K.\n• N attends on the day immediately before K.\n• M attends on a day after Q.",
+    "solve": "return perms(['K','L','M','N','O','P','Q']).filter(d => { const p = x => d.indexOf(x); return p('P') === 6 && p('L') === 5 && p('O') - p('K') === 3 && p('N') === p('K') - 1 && p('M') > p('Q') })",
+    "grid": "Mon  N\nTue  K\nWed  Q\nThu  M\nFri  O\nSat  L\nSun  P",
+    "questions": [
+      {
+        "q": "Who attends on Wednesday?",
+        "options": [
+          "M",
+          "K",
+          "O",
+          "N",
+          "Q"
+        ],
+        "answer": 4,
+        "check": "S[2]",
+        "solution": "P = Sunday, so L = Saturday.\nO is three days after K and N is the day just before K, so K cannot be Monday.\nK = Tuesday → O = Friday, N = Monday ✓. K = Wednesday → O = Saturday (L's day) ✗. K = Thursday or later → O falls on Sunday or beyond ✗.\nWednesday and Thursday remain for M and Q; M is after Q → Q = Wednesday, M = Thursday.\nQ attends on Wednesday.\nTip: fix the end-of-week clues first (Sunday/Saturday) — they block the far cases of a 'gap' clue."
+      },
+      {
+        "q": "How many persons attend between N and M?",
+        "options": [
+          "One",
+          "Three",
+          "None",
+          "Four",
+          "Two"
+        ],
+        "answer": 4,
+        "check": "['None','One','Two','Three','Four'][Math.abs(S.indexOf('N') - S.indexOf('M')) - 1]",
+        "solution": "P = Sunday and L = Saturday.\nK must have N the day before it and O three days after it, with Saturday and Sunday taken → K = Tuesday, N = Monday, O = Friday.\nQ and M fill Wednesday and Thursday with M after Q → Q = Wednesday, M = Thursday.\nN is on Monday and M on Thursday.\nBetween them: K (Tuesday) and Q (Wednesday) → two persons.\nTip: number the days 1–7 (Mon = 1) to count gaps without mistakes."
+      },
+      {
+        "q": "Who attends immediately after O?",
+        "options": [
+          "L",
+          "P",
+          "M",
+          "Q",
+          "K"
+        ],
+        "answer": 0,
+        "check": "S[S.indexOf('O') + 1]",
+        "solution": "Sunday = P, Saturday = L (just before P).\nO is three days after K and N is just before K: K = Tuesday is the only day that keeps O off Saturday/Sunday and leaves room for N → N = Monday, K = Tuesday, O = Friday.\nQ = Wednesday, M = Thursday (M after Q).\nFinal week: Mon N, Tue K, Wed Q, Thu M, Fri O, Sat L, Sun P.\nThe day after Friday is Saturday → L.\nTip: a day/month list reads like a linear row — 'immediately after' is simply the next line."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "blood-relation",
+    "q": "J is the sister of K. K is the son of L. L is the wife of M. N is the father of M. How is N related to J?",
+    "options": [
+      "Father",
+      "Uncle",
+      "Brother",
+      "Father-in-law",
+      "Grandfather"
+    ],
+    "answer": 4,
+    "check": "(() => { const parentsOf = { K: ['L', 'M'] }; parentsOf.J = parentsOf.K; const father = { M: 'N' }; return parentsOf.J.some(x => father[x] === 'N') ? 'Grandfather' : 'Uncle' })()",
+    "solution": "K is the son of L, and L is the wife of M → K's parents are L (mother) and M (father).\nJ is K's sister → J has the same parents, L and M.\nN is the father of M → N is the father of J's father.\nSo N is J's grandfather (paternal).\nTip: 'wife of' links two people of the same generation — place them side by side before going up a generation."
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "alphanumeric",
+    "q": "Which letter of the English alphabet is 7th to the left of the 15th letter from the right end?",
+    "options": [
+      "F",
+      "D",
+      "E",
+      "S",
+      "G"
+    ],
+    "answer": 2,
+    "check": "letter(27 - 15 - 7)",
+    "solution": "The 15th letter from the right is the (27 − 15) = 12th letter from the left → L.\n7th to the left of L means 7 positions back: 12 − 7 = 5.\nThe 5th letter is E.\nTip: n-th from the right = (27 − n)-th from the left; 'to the left' subtracts, 'to the right' adds."
+  },
+  {
+    "id": "weights6",
+    "stage": "mains",
+    "year": 2025,
+    "topic": "misc-puzzle",
+    "passage": "Six friends – A, B, C, D, E and F – have different weights.\n• B is lighter than only one person.\n• C is lighter than E, and E is lighter than A.\n• F is heavier than A but lighter than B.\n• D is heavier than F.",
+    "solve": "return perms(['A','B','C','D','E','F']).filter(w => { const p = x => w.indexOf(x); return p('B') === 1 && p('C') > p('E') && p('E') > p('A') && p('F') < p('A') && p('F') > p('B') && p('D') < p('F') })",
+    "grid": "Heaviest → lightest:\nD > B > F > A > E > C",
+    "questions": [
+      {
+        "q": "Who is the third heaviest?",
+        "options": [
+          "A",
+          "B",
+          "D",
+          "F",
+          "E"
+        ],
+        "answer": 3,
+        "check": "S[2]",
+        "solution": "B is lighter than only one person → B is the 2nd heaviest.\nF is lighter than B but heavier than A, and A > E > C → B > F > A > E > C.\nOnly D is left, and someone must be heavier than B. D is heavier than F; the only free place above F is 1st → D is the heaviest.\nOrder: D > B > F > A > E > C.\nThird heaviest = F.\nTip: 'lighter than only one' = 2nd heaviest; 'heavier than only one' = 2nd lightest."
+      },
+      {
+        "q": "How many persons are lighter than A?",
+        "options": [
+          "One",
+          "Three",
+          "Four",
+          "Two",
+          "None"
+        ],
+        "answer": 3,
+        "check": "['None','One','Two','Three','Four'][5 - S.indexOf('A')]",
+        "solution": "B is 2nd heaviest (lighter than only one person).\nChain from the clues: B > F > A > E > C.\nD must be the one heavier than B (D is heavier than F and the 1st place is the only free spot) → D > B > F > A > E > C.\nA is 4th heaviest.\nPersons lighter than A: E and C → two.\nTip: once the full order is fixed, 'how many lighter than X' = number of names to the right of X."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "critical",
+    "q": "Statement: Over the last two years, the number of people using digital payments in small towns has risen sharply, while ATM withdrawals in the same towns have fallen.\nWhich of the following, if true, best explains the fall in ATM withdrawals?",
+    "options": [
+      "Many ATMs in big cities were upgraded during the same period.",
+      "Banks increased the interest rate on fixed deposits.",
+      "Local shops in these towns now accept payments through mobile QR codes, so people need less cash.",
+      "The population of small towns grew slowly during the period.",
+      "Some people still prefer to keep cash at home for emergencies."
+    ],
+    "answer": 2,
+    "check": "manual",
+    "solution": "We need a reason that links the rise of digital payments to the fall in ATM withdrawals in small towns.\nOption 3: if local shops accept QR payments, people can pay without cash, so they withdraw less from ATMs → directly explains the fall.\nOption 1 is about big cities, not small towns. Option 2 (deposit rates) does not explain cash use.\nOption 4 (slow population growth) would not cause withdrawals to fall sharply; option 5 would, if anything, keep withdrawals up.\nTip: in 'explain' questions pick the option that connects BOTH facts in the statement, within the same place and time."
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "syllogism",
+    "q": "Statements:\nSome keys are locks.\nAll locks are doors.\nNo door is a window.\nConclusions:\nI. Some keys are doors.\nII. No lock is a window.\nIII. Some keys are not windows.",
+    "options": [
+      "Only I follows",
+      "Only I and II follow",
+      "Only II and III follow",
+      "All follow",
+      "None follows"
+    ],
+    "answer": 3,
+    "check": "(() => { const f = sylF('Statements:\\nSome keys are locks.\\nAll locks are doors.\\nNo door is a window.\\nConclusions:\\nI. Some keys are doors.\\nII. No lock is a window.\\nIII. Some keys are not windows.'); const n = ['I', 'II', 'III'].filter((_, i) => f[i]); if (n.length === 3) return 'All follow'; if (!n.length) return 'None follows'; return n.length === 1 ? 'Only ' + n[0] + ' follows' : 'Only ' + n.join(' and ') + ' follow' })()",
+    "solution": "Draw: Keys overlap Locks; Locks lie inside Doors; Doors and Windows do not touch.\nI: the keys that are locks are inside Doors → some keys are doors ✓\nII: every lock is a door and no door is a window → no lock is a window ✓\nIII: those same keys (that are locks, hence doors) cannot be windows → some keys are not windows ✓\nAll three conclusions follow.\nTip: 'Some A are B' + 'All B are C' + 'No C is D' gives three standard results: Some A are C, No B is D, Some A are not D."
+  }
+]

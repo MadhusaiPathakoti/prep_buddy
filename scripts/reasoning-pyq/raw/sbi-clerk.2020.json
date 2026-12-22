@@ -1,0 +1,116 @@
+[
+  {
+    "id": "floor7",
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "floor-puzzle",
+    "passage": "Seven persons – P, Q, R, S, T, U and V – live on seven different floors of a building. The lowest floor is numbered 1 and the topmost floor is numbered 7.\n• Q lives on an odd-numbered floor above floor 3.\n• Only two persons live between Q and T.\n• U lives immediately above Q.\n• R lives on a floor below T.\n• P lives immediately below V.",
+    "solve": "return perms(['P','Q','R','S','T','U','V']).filter(f => { const fl = x => f.indexOf(x) + 1; return fl('Q') % 2 === 1 && fl('Q') > 3 && Math.abs(fl('Q') - fl('T')) === 3 && fl('U') === fl('Q') + 1 && fl('R') < fl('T') && fl('P') === fl('V') - 1 })",
+    "grid": "Floor 7: S\nFloor 6: U\nFloor 5: Q\nFloor 4: V\nFloor 3: P\nFloor 2: T\nFloor 1: R",
+    "questions": [
+      {
+        "q": "Who lives on the topmost floor?",
+        "options": [
+          "U",
+          "V",
+          "Q",
+          "S",
+          "P"
+        ],
+        "answer": 3,
+        "check": "S[6]",
+        "solution": "Q is on an odd floor above 3 → floor 5 or 7.\nU is immediately above Q, so Q cannot be on floor 7 → Q = 5, U = 6.\nTwo persons between Q and T → T = 2 (floor 8 does not exist).\nR is below T → R = 1.\nFloors 3, 4 and 7 are left for P, V and S. P is immediately below V → P = 3, V = 4, so S = 7.\nS lives on the topmost floor.\nTip: a clue like 'immediately above Q' instantly rules out the top floor for Q."
+      },
+      {
+        "q": "How many persons live between R and V?",
+        "options": [
+          "One",
+          "Three",
+          "Two",
+          "Four",
+          "None"
+        ],
+        "answer": 2,
+        "check": "['None','One','Two','Three','Four'][Math.abs(S.indexOf('R') - S.indexOf('V')) - 1]",
+        "solution": "Q must be on floor 5 (odd, above 3, and U needs the floor just above it) → U = 6, T = 2 (two persons between Q and T).\nR is below T → R = 1. P is immediately below V among floors 3, 4, 7 → P = 3, V = 4, S = 7.\nR is on floor 1 and V on floor 4.\nPersons between them: T (2) and P (3) → two persons.\nTip: persons between floors a and b = |a − b| − 1."
+      },
+      {
+        "q": "Which of the following persons lives on an even-numbered floor?",
+        "options": [
+          "R",
+          "P",
+          "T",
+          "Q",
+          "S"
+        ],
+        "answer": 2,
+        "check": "['R','P','T','Q','S'].filter(x => (S.indexOf(x) + 1) % 2 === 0)[0]",
+        "solution": "Fix Q first: odd floor above 3 with room for U just above → Q = 5, U = 6.\nOnly two persons between Q and T → T = 2. R below T → R = 1.\nP just below V on the remaining floors 3, 4, 7 → P = 3, V = 4, S = 7.\nEven floors are 2 (T), 4 (V) and 6 (U).\nAmong the options only T is on an even floor.\nTip: once the grid is fixed, odd/even questions are just a lookup — finish the grid neatly first."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "blood-relation",
+    "q": "A is the brother of B. C is the mother of B. D is the father of C. E is the son of D. How is E related to A?",
+    "options": [
+      "Father",
+      "Cousin",
+      "Grandfather",
+      "Maternal uncle",
+      "Brother"
+    ],
+    "answer": 3,
+    "check": "(() => { const mother = { A: 'C', B: 'C' }; const father = { C: 'D', E: 'D' }; const male = { A: true, D: true, E: true }; const m = mother.A; return father[m] === father.E && male.E ? 'Maternal uncle' : 'Cousin' })()",
+    "solution": "A is the brother of B, and C is the mother of B → C is also A's mother.\nD is the father of C → D is A's maternal grandfather.\nE is the son of D → E is C's brother.\nThe brother of one's mother is the maternal uncle.\nSo E is A's maternal uncle.\nTip: draw generations in rows (D on top, C and E in the middle, A and B at the bottom) — relations become visible at a glance."
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "coding-decoding",
+    "q": "In a certain code language, 'BRAIN' is written as 'CTDMS'. How will 'GLOBE' be written in that language?",
+    "options": [
+      "HNRFJ",
+      "HMQFJ",
+      "HNRGJ",
+      "INRFJ",
+      "HNSFJ"
+    ],
+    "answer": 0,
+    "check": "[...'GLOBE'].map((c, i) => letter(pos(c) + i + 1)).join('')",
+    "solution": "Compare BRAIN with CTDMS letter by letter: B→C (+1), R→T (+2), A→D (+3), I→M (+4), N→S (+5).\nSo the 1st letter moves 1 step forward, the 2nd 2 steps, and so on.\nGLOBE: G+1 = H, L+2 = N, O+3 = R, B+4 = F, E+5 = J.\nCode = HNRFJ.\nTip: learn the EJOTY positions (E5, J10, O15, T20, Y25) to shift letters quickly."
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "inequality",
+    "q": "In the following question, the symbols @, #, $, % and & are used with these meanings:\n'P @ Q' means 'P is neither greater than nor smaller than Q'.\n'P # Q' means 'P is not smaller than Q'.\n'P $ Q' means 'P is not greater than Q'.\n'P % Q' means 'P is neither smaller than nor equal to Q'.\n'P & Q' means 'P is neither greater than nor equal to Q'.\nStatements: D % K, K # T, T @ N\nConclusions:\nI. D % N\nII. T & K",
+    "options": [
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true",
+      "Only I is true"
+    ],
+    "answer": 4,
+    "check": "ineq2('D > K ≥ T = N', 'D > N', 'T < K')",
+    "solution": "Decode the symbols: @ is '=', # is '≥', $ is '≤', % is '>', & is '<'.\nStatements become: D > K, K ≥ T, T = N → D > K ≥ T = N.\nConclusion I: D % N means D > N. From the chain D > K ≥ T = N, D > N is definitely true.\nConclusion II: T & K means T < K. We only know K ≥ T, so T could equal K → not definite.\nOnly conclusion I is true.\nTip: decode all five symbols first and rewrite the statements as one chain before checking anything."
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "data-sufficiency",
+    "q": "In which direction is point M with respect to point R?\nI. M is 5 m north of point K, and K is 3 m east of R.\nII. R is 4 m south of point T, and T is 3 m west of M.",
+    "options": [
+      "The data in both statements I and II together are not sufficient to answer the question",
+      "The data in both statements I and II together are necessary to answer the question",
+      "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not",
+      "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not",
+      "The data either in statement I alone or in statement II alone are sufficient to answer the question"
+    ],
+    "answer": 4,
+    "check": "manual",
+    "solution": "From statement I: take R at (0, 0). K is 3 m east → (3, 0). M is 5 m north of K → (3, 5). M is to the North-East of R → I alone is sufficient.\nFrom statement II: R at (0, 0). T is 4 m north of R → (0, 4). M is 3 m east of T → (3, 4). M is again North-East of R → II alone is sufficient.\nEach statement alone answers the question.\nAnswer: the data in either statement I alone or statement II alone are sufficient.\nTip: in direction DS, place the asked reference point at the origin and check each statement separately before combining."
+  }
+]

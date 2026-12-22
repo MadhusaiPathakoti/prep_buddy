@@ -1,0 +1,134 @@
+[
+  {
+    "id": "months7",
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "scheduling",
+    "passage": "Seven persons – A, B, C, D, E, F and G – attend a seminar in seven different months of the same year: January, March, April, June, July, September and December (one person per month).\n• A attends in a month having 30 days.\n• Only two persons attend between A and C, and C attends after A.\n• D attends immediately after A.\n• F attends in a month having 30 days.\n• G also attends in a month having 30 days, but before F.\n• B attends in a month having 31 days.\n• E attends immediately after B.",
+    "solve": "const M = ['January','March','April','June','July','September','December']; const thirty = m => ['April','June','September'].includes(M[m]); return perms(['A','B','C','D','E','F','G']).filter(a => { const i = x => a.indexOf(x); return thirty(i('A')) && i('C') - i('A') === 3 && i('D') === i('A') + 1 && thirty(i('F')) && thirty(i('G')) && i('G') < i('F') && !thirty(i('B')) && i('E') === i('B') + 1 })",
+    "grid": "January   – B\nMarch     – E\nApril     – G\nJune      – A\nJuly      – D\nSeptember – F\nDecember  – C",
+    "questions": [
+      {
+        "q": "Who attends the seminar in July?",
+        "options": [
+          "A",
+          "F",
+          "D",
+          "C",
+          "G"
+        ],
+        "answer": 2,
+        "check": "S[4]",
+        "solution": "Only April, June and September have 30 days, and A, F and G all need a 30-day month → these three take exactly those three months.\nC is three slots after A in the list: A = April → C = September, a 30-day month that F or G needs ✗; A = September → no slot three places later ✗. So A = June, C = December, D = July.\nF and G take April and September; G is before F → G = April, F = September.\nB is in a 31-day month with E right after it: only January–March are free together → B = January, E = March.\nJuly → D.\nTip: when three people must share three special months, those months are \"used up\" — check C or D against them first."
+      },
+      {
+        "q": "How many persons attend between E and F?",
+        "options": [
+          "Two",
+          "One",
+          "Four",
+          "None",
+          "Three"
+        ],
+        "answer": 4,
+        "check": "['None','One','Two','Three','Four','Five'][Math.abs(S.indexOf('E') - S.indexOf('F')) - 1]",
+        "solution": "A, F, G occupy the three 30-day months (April, June, September).\nA = June is the only option that leaves C (three slots later) at December and D at July without clashing.\nG before F → G = April, F = September. B (31-day month) with E right after → B = January, E = March.\nOrder: B(Jan) E(Mar) G(Apr) A(Jun) D(Jul) F(Sep) C(Dec).\nBetween E (March) and F (September): G, A, D → three persons.\nTip: count slots in the given list of months, not calendar months — May, August etc. are not in the list."
+      },
+      {
+        "q": "In which month does G attend the seminar?",
+        "options": [
+          "June",
+          "April",
+          "March",
+          "September",
+          "January"
+        ],
+        "answer": 1,
+        "check": "['January','March','April','June','July','September','December'][S.indexOf('G')]",
+        "solution": "30-day months in the list: April, June, September — needed by A, F and G.\nIf A = April, C would be September and D June, leaving no 30-day months for F and G ✗. So A = June, D = July, C = December.\nF and G get April and September; G attends before F → G = April.\nTip: a \"before/after\" clue between two people sharing two slots decides them immediately."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "coding-decoding",
+    "q": "In a certain code language, 'MILK' is written as 'MNKO' and 'ROSE' is written as 'GUQT'. How is 'PLANT' written in that code language?",
+    "options": [
+      "RNCPV",
+      "VPCNR",
+      "VPCRN",
+      "UOBMQ",
+      "VQCNR"
+    ],
+    "answer": 1,
+    "check": "'PLANT'.split('').map(c => letter(pos(c) + 2)).reverse().join('')",
+    "solution": "Compare MILK with MNKO. Shift each letter of MILK forward by 2: M→O, I→K, L→N, K→M gives OKNM.\nWrite OKNM in reverse → MNKO ✓. Check ROSE: +2 gives TQUG, reversed → GUQT ✓.\nRule: move every letter 2 places forward, then reverse the word.\nPLANT: P→R, L→N, A→C, N→P, T→V → RNCPV.\nReverse → VPCNR.\nTip: if the code's letters look 'close' to the word's letters but in the wrong order, test 'shift + reverse'."
+  },
+  {
+    "id": "days-city6",
+    "stage": "mains",
+    "year": 2022,
+    "topic": "scheduling",
+    "passage": "Six persons – P, Q, R, S, T and U – visit six different cities – Agra, Delhi, Goa, Kochi, Pune and Surat – one person on each day from Monday to Saturday of the same week.\n• S visits on the day immediately before P.\n• Only one person visits between P and R, and R visits after P.\n• Q visits Pune, on a day before S.\n• Pune is not visited on Monday.\n• T visits Kochi, but not on Monday.\n• Surat is visited on the day immediately after Kochi.\n• U visits Delhi.\n• Goa is visited on the day immediately after Agra.",
+    "solve": "const out = []; const C6 = perms(['Agra','Delhi','Goa','Kochi','Pune','Surat']); for (const p of perms(['P','Q','R','S','T','U'])) { const i = x => p.indexOf(x); if (i('P') !== i('S') + 1 || i('R') !== i('P') + 2 || i('Q') >= i('S') || i('T') === 0) continue; for (const c of C6) { const j = x => c.indexOf(x); if (c[i('Q')] !== 'Pune' || j('Pune') === 0 || c[i('T')] !== 'Kochi' || j('Surat') !== j('Kochi') + 1 || c[i('U')] !== 'Delhi' || j('Goa') !== j('Agra') + 1) continue; out.push({ p, c }) } } return out",
+    "grid": "Day        Person  City\nMonday       U     Delhi\nTuesday      Q     Pune\nWednesday    S     Agra\nThursday     P     Goa\nFriday       T     Kochi\nSaturday     R     Surat",
+    "questions": [
+      {
+        "q": "Who visits Goa?",
+        "options": [
+          "S",
+          "R",
+          "T",
+          "P",
+          "Q"
+        ],
+        "answer": 3,
+        "check": "S.p[S.c.indexOf('Goa')]",
+        "solution": "S, P are consecutive and R is two days after P → S, P, _, R; so P can be Tuesday, Wednesday or Thursday.\nP = Tuesday → S = Monday, but Q must come before S ✗. P = Wednesday → S = Tuesday, Q = Monday, but Q visits Pune and Pune is not on Monday ✗.\nP = Thursday → S = Wednesday, R = Saturday; Q (not Monday) = Tuesday; T (not Monday) = Friday; U = Monday.\nCities: U Delhi (Mon), Q Pune (Tue), T Kochi (Fri), Surat right after Kochi → Saturday (R).\nAgra and Goa are left for Wednesday and Thursday; Goa comes right after Agra → S Agra, P Goa.\nTip: fix the person-order first with the block clue (S P _ R), then fill the city column."
+      },
+      {
+        "q": "On which day is Agra visited?",
+        "options": [
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Monday",
+          "Friday"
+        ],
+        "answer": 1,
+        "check": "['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][S.c.indexOf('Agra')]",
+        "solution": "The block S, P, _, R fits only with P on Thursday (Tuesday/Wednesday break the Q–Pune clues).\nSo the days are: Mon U, Tue Q, Wed S, Thu P, Fri T, Sat R.\nU–Delhi, Q–Pune, T–Kochi, R–Surat (the day after Kochi).\nAgra and Goa go to Wednesday and Thursday; Goa is immediately after Agra → Agra on Wednesday.\nTip: \"immediately after\" pairs of cities fill the last two empty consecutive days."
+      },
+      {
+        "q": "How many persons visit between U and T?",
+        "options": [
+          "Two",
+          "One",
+          "Four",
+          "Three",
+          "None"
+        ],
+        "answer": 3,
+        "check": "['None','One','Two','Three','Four','Five'][Math.abs(S.p.indexOf('U') - S.p.indexOf('T')) - 1]",
+        "solution": "S is immediately before P and R is two days after P → P = Thursday is the only case that lets Q (Pune, not Monday) come before S.\nOrder: Mon U, Tue Q, Wed S, Thu P, Fri T, Sat R.\nU is on Monday and T on Friday; between them are Q, S and P.\nThree persons visit between U and T.\nTip: persons between = difference of day numbers − 1 = 5 − 1 − 1 = 3."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "critical",
+    "q": "Statement: Several ATMs of a bank in a district ran out of cash during the festival week, causing great inconvenience to customers.\nCourses of action:\nI. The bank should plan cash replenishment for its ATMs on the basis of withdrawal patterns seen in past festival seasons.\nII. The bank should shut down all its ATMs in the district during festival weeks.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither I nor II follows",
+      "Both I and II follow"
+    ],
+    "answer": 0,
+    "check": "manual",
+    "solution": "A course of action should reduce or solve the problem in a practical way.\nCourse I: forecasting festival demand and loading more cash directly tackles the shortage → follows ✓\nCourse II: closing all ATMs would make customers' inconvenience worse, not better → does not follow ✗\nOnly course of action I follows.\nTip: reject actions that are extreme, punish the wrong party, or make the stated problem worse."
+  }
+]

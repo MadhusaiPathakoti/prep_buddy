@@ -1,0 +1,121 @@
+[
+  {
+    "id": "circ8",
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "seating-circular",
+    "passage": "Eight persons – A, B, C, D, E, F, G and H – sit around a circular table, all facing the centre.\n• B sits opposite A.\n• C sits second to the left of A.\n• E sits third to the left of C.\n• H sits immediately to the left of C.\n• G and D are immediate neighbours.\n• D is not an immediate neighbour of E.",
+    "solve": "const o = ['B','C','D','E','F','G','H']; return perms(o).map(r => ['A', ...r]).filter(a => { const p = x => a.indexOf(x); const L = (x, k) => a[(p(x) + k) % 8]; const adj = (x, y) => { const d = (p(x) - p(y) + 8) % 8; return d === 1 || d === 7 }; return p('B') === 4 && L('A', 2) === 'C' && L('C', 3) === 'E' && L('C', 1) === 'H' && adj('G', 'D') && !adj('D', 'E') })",
+    "grid": "Clockwise from A (all face the centre; left = clockwise):\nA → F → C → H → B → E → G → D → (back to A)\nOpposite pairs: A–B, F–E, C–G, H–D",
+    "questions": [
+      {
+        "q": "Who sits second to the right of E?",
+        "options": [
+          "G",
+          "H",
+          "B",
+          "D",
+          "C"
+        ],
+        "answer": 1,
+        "check": "S[(S.indexOf('E') - 2 + 8) % 8]",
+        "solution": "Facing the centre, a person's LEFT is the clockwise direction and RIGHT is anticlockwise.\nFix A. B is opposite A. C is second to the left of A → two seats clockwise from A.\nH is immediately left of C → the next seat clockwise after C. E is third to the left of C → the seat just after B.\nThree seats remain: one between A and C, and two after E. G and D are neighbours, so they take the two seats after E; F sits between A and C.\nD is not next to E → G is next to E and D is next to A.\nClockwise order: A, F, C, H, B, E, G, D.\nFrom E move anticlockwise (right): first B, second H → H is second to the right of E.\nTip: write 'left = clockwise' at the top of your rough sheet whenever everyone faces the centre."
+      },
+      {
+        "q": "Who sits immediately to the left of D?",
+        "options": [
+          "G",
+          "E",
+          "F",
+          "A",
+          "B"
+        ],
+        "answer": 3,
+        "check": "S[(S.indexOf('D') + 1) % 8]",
+        "solution": "Arrangement (all facing the centre): B opposite A, C second to the left of A, H immediately left of C, E third to the left of C.\nG and D are neighbours in the two seats after E; D is not next to E, so the order after E is G then D. F takes the last seat, between A and C.\nClockwise order: A, F, C, H, B, E, G, D.\nFor a person facing the centre, left = clockwise. The seat clockwise after D is A.\nSo A sits immediately to the left of D.\nTip: in a circle the last seat in your clockwise list wraps around to the first one."
+      },
+      {
+        "q": "What is the position of F with respect to G?",
+        "options": [
+          "Second to the right",
+          "Third to the right",
+          "Third to the left",
+          "Fourth to the left",
+          "Immediate left"
+        ],
+        "answer": 2,
+        "check": "['', 'Immediate left', 'Second to the left', 'Third to the left', 'Fourth to the left'][(S.indexOf('F') - S.indexOf('G') + 8) % 8]",
+        "solution": "Final clockwise order (worked out from the clues: B opposite A, C second left of A, H just left of C, E third left of C, G–D after E with D away from E, F between A and C): A, F, C, H, B, E, G, D.\nG faces the centre, so G's left is clockwise.\nCount clockwise from G: D (1st), A (2nd), F (3rd).\nSo F is third to the left of G (equivalently fifth to the right).\nTip: with 8 seats, k-th to the left is the same as (8 − k)-th to the right — options usually give the smaller count."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "syllogism",
+    "q": "Statements:\nAll pens are pencils.\nSome pencils are erasers.\nNo eraser is a sharpener.\nConclusions:\nI. Some pens are erasers.\nII. Some pencils are not sharpeners.",
+    "options": [
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": 4,
+    "check": "syl(\"Statements:\\nAll pens are pencils.\\nSome pencils are erasers.\\nNo eraser is a sharpener.\\nConclusions:\\nI. Some pens are erasers.\\nII. Some pencils are not sharpeners.\")",
+    "solution": "Draw: the Pens circle sits inside Pencils; Pencils overlaps Erasers; Erasers and Sharpeners do not touch.\nConclusion I: Erasers overlap Pencils, but nothing says the overlap is in the Pens part. Pens and Erasers can be drawn apart → I does not follow.\nConclusion II: the pencils that are erasers cannot be sharpeners (no eraser is a sharpener). So at least some pencils are not sharpeners → II follows.\nAnswer: only conclusion II follows.\nTip: 'Some A are B' + 'No B is C' always gives 'Some A are not C'."
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "inequality",
+    "q": "Statements: M ≥ N > O = P; Q < P ≤ R\nConclusions:\nI. M > Q\nII. R ≥ O",
+    "options": [
+      "Both I and II are true",
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true"
+    ],
+    "answer": 0,
+    "check": "ineq2(\"M ≥ N > O = P; Q < P ≤ R\", \"M > Q\", \"R ≥ O\")",
+    "solution": "Join the two statements through the common letter P: M ≥ N > O = P > Q and P ≤ R.\nConclusion I: M ≥ N > O = P > Q. The chain has a '>' sign and the rest are ≥ or =, so M > Q is definitely true.\nConclusion II: R ≥ P and P = O, so R ≥ O is definitely true.\nBoth conclusions are true.\nTip: a chain gives a definite '>' if every sign points the same way and at least one is strict."
+  },
+  {
+    "id": "io-alpha",
+    "stage": "mains",
+    "year": 2019,
+    "topic": "input-output",
+    "passage": "A word and number arrangement machine rearranges a line of words and numbers step by step. An illustration:\nInput: 85 sun 34 ocean 70 bread 12 lamp\nStep I: bread sun 34 ocean 70 12 lamp 85\nStep II: bread lamp sun 34 ocean 12 70 85\nStep III: bread lamp ocean sun 12 34 70 85\n(Step III is the last step.)\nUsing the same rule, answer the questions for the input:\nInput: fine 42 crowd 17 house 63 apple 29 jump 51",
+    "solve": "return [((tokens) => { const isNum = t => /^\\d+$/.test(t); const w = tokens.filter(t => !isNum(t)).sort(); const n = tokens.filter(isNum).map(Number).sort((a, b) => b - a).map(String); const out = []; let cur = tokens.join(' '); for (let k = 1; k <= Math.max(w.length, n.length); k++) { const L = w.slice(0, k); const R = n.slice(0, k).reverse(); const mid = tokens.filter(t => !L.includes(t) && !R.includes(t)); const next = [...L, ...mid, ...R]; if (next.join(' ') === cur) break; out.push(next); cur = next.join(' ') } return out })(\"fine 42 crowd 17 house 63 apple 29 jump 51\".split(' '))]",
+    "grid": "Input:    fine 42 crowd 17 house 63 apple 29 jump 51\nStep I   : apple fine 42 crowd 17 house 29 jump 51 63\nStep II  : apple crowd fine 42 17 house 29 jump 51 63\nStep III : apple crowd fine 17 house 29 jump 42 51 63\nStep IV  : apple crowd fine house 17 jump 29 42 51 63\nStep V   : apple crowd fine house jump 17 29 42 51 63",
+    "questions": [
+      {
+        "q": "In Step III, which element is third from the right end?",
+        "options": [
+          "29",
+          "jump",
+          "42",
+          "51",
+          "house"
+        ],
+        "answer": 2,
+        "check": "S[2][S[2].length - 3]",
+        "solution": "Find the rule from the illustration: in each step the alphabetically next word goes to the left side (after the words already placed), and the next LARGEST number goes to the right side (before the numbers already placed). Other elements keep their order.\nWords in order: apple, crowd, fine, house, jump. Numbers from largest: 63, 51, 42, 29, 17.\nStep I: apple fine 42 crowd 17 house 29 jump 51 63\nStep II: apple crowd fine 42 17 house 29 jump 51 63\nStep III: apple crowd fine 17 house 29 jump 42 51 63\nThird from the right end in Step III: 63 (1st), 51 (2nd), 42 (3rd) → 42.\nTip: after Step k the right end always holds the k largest numbers in ascending order, so you can write it without doing every step."
+      },
+      {
+        "q": "What is the sum of the numbers that are 4th and 7th from the left end in Step II?",
+        "options": [
+          "59",
+          "71",
+          "80",
+          "93",
+          "68"
+        ],
+        "answer": 1,
+        "check": "Number(S[1][3]) + Number(S[1][6])",
+        "solution": "Rule (from the illustration): each step places the next word in alphabetical order on the left and the next largest number on the right; the rest keep their order.\nStep I: apple fine 42 crowd 17 house 29 jump 51 63\nStep II: 'crowd' joins 'apple' on the left and 51 joins 63 on the right → apple crowd fine 42 17 house 29 jump 51 63\nPositions from the left: 1 apple, 2 crowd, 3 fine, 4 → 42, 5 → 17, 6 house, 7 → 29.\nSum = 42 + 29 = 71.\nTip: number the positions under the step line before reading off elements — it avoids off-by-one slips."
+      }
+    ]
+  }
+]

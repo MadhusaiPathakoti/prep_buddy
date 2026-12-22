@@ -1,0 +1,132 @@
+[
+  {
+    "id": "circle8",
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "seating-circular",
+    "passage": "Eight persons – A, B, C, D, E, F, G and H – sit around a circular table, all facing the centre.\n• B sits exactly opposite A.\n• E sits immediately to the left of B.\n• C sits third to the right of E.\n• H is an immediate neighbour of both C and B.\n• D sits second to the left of B.\n• G is not an immediate neighbour of C.",
+    "solve": "const others=['B','C','D','E','F','G','H']; return perms(others).map(p=>['A',...p]).filter(a=>{const s=x=>a.indexOf(x); const L=(x,k)=>a[(s(x)+k)%8]; const R=(x,k)=>a[((s(x)-k)%8+8)%8]; return L('A',4)==='B' && L('B',1)==='E' && R('E',3)==='C' && [L('H',1),R('H',1)].sort().join()==='B,C' && L('B',2)==='D' && L('C',1)!=='G' && R('C',1)!=='G'})",
+    "grid": "Clockwise from A (all face the centre; left = clockwise, right = anticlockwise):\nA → F → C → H → B → E → D → G → (back to A)",
+    "questions": [
+      {
+        "q": "Who sits second to the right of H?",
+        "options": [
+          "B",
+          "A",
+          "G",
+          "F",
+          "E"
+        ],
+        "answer": 3,
+        "solution": "Facing the centre, a person's left is the clockwise neighbour and right is the anticlockwise neighbour.\nPlace A; B is opposite A. E is immediately left of B (one seat clockwise from B).\nC is third to the right of E: three seats anticlockwise from E, which leaves exactly one seat between C and B.\nH neighbours both C and B, so H takes that seat between them. D is second to the left of B, i.e. just after E.\nTwo seats remain, one next to C and one next to A; G cannot be next to C, so G sits next to A and F next to C.\nClockwise order: A, F, C, H, B, E, D, G.\nSecond to the right of H = two seats anticlockwise from H: C, then F → F.\nTip: in a circle facing the centre, \"right\" moves anticlockwise — mark this once on your diagram before placing anyone.",
+        "check": "(()=>{const s=x=>S.indexOf(x); const L=(x,k)=>S[(s(x)+k)%8]; const R=(x,k)=>S[((s(x)-k)%8+8)%8]; return R('H',2)})()"
+      },
+      {
+        "q": "How many persons sit between A and D when counted from the left of A?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "Five",
+          "Six"
+        ],
+        "answer": 3,
+        "solution": "Build the arrangement: A, B opposite; E immediately left of B; C third to the right of E; H between C and B; D second to the left of B; G not next to C → F and G fill the last two seats.\nClockwise order: A, F, C, H, B, E, D, G.\nA faces the centre, so moving to A's left means moving clockwise.\nGoing clockwise from A: F, C, H, B, E and then D.\nPersons between A and D on that side: F, C, H, B, E → five.\nTip: in an 8-seat circle the persons between two people on both sides add up to 6 — on A's right side only G sits between A and D, so 6 − 1 = 5 ✓.",
+        "check": "(()=>{let n=0,i=S.indexOf('A'); for(;;){i=(i+1)%8; if(S[i]==='D')break; n++} return ['None','One','Two','Three','Four','Five','Six'][n]})()"
+      },
+      {
+        "q": "Which of the following pairs sit next to each other?",
+        "options": [
+          "C and B",
+          "F and H",
+          "A and E",
+          "G and A",
+          "D and H"
+        ],
+        "answer": 3,
+        "solution": "Build the arrangement: A, B opposite; E immediately left of B; C third to the right of E; H between C and B; D second to the left of B; G not next to C → F and G fill the last two seats.\nClockwise order: A, F, C, H, B, E, D, G (and G sits next to A, closing the circle).\nC and B: H sits between them ✗. F and H: C sits between them ✗.\nA and E: they are three seats apart ✗. D and H: B and E sit between them ✗.\nG and A: G is the last seat clockwise and A the first, so they are neighbours ✓.\nTip: when you write a circle as a line, remember the last and first names are also neighbours.",
+        "check": "(()=>{const adj=(x,y)=>{const d=Math.abs(S.indexOf(x)-S.indexOf(y)); return d===1||d===7}; const ps=[['C','B'],['F','H'],['A','E'],['G','A'],['D','H']]; const hit=ps.filter(p=>adj(p[0],p[1])); return hit.length===1?hit[0].join(' and '):'?'})()"
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "inequality",
+    "q": "In the following question, the symbols @, #, $, % and & are used as follows:\nP @ Q means P is greater than Q\nP # Q means P is smaller than Q\nP $ Q means P is equal to Q\nP % Q means P is either greater than or equal to Q\nP & Q means P is either smaller than or equal to Q\nStatements: M % N, N $ K, K # T, T @ R\nConclusions:\nI. M @ T\nII. T @ N",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "answer": 1,
+    "solution": "Decode the symbols: % = ≥, $ = =, # = <, @ = >.\nStatements become: M ≥ N = K < T > R.\nConclusion I (M @ T means M > T): between M and T the signs are ≥, = and < — they point in opposite directions, so no relation can be fixed. I is false.\nConclusion II (T @ N means T > N): reading from T to N we get T > K = N, so T > N is definite. II is true.\nOnly II is true.\nTip: decode the whole chain first, then join it into one line — opposite-facing signs between two letters mean \"no definite relation\".",
+    "check": "ineq2('M ≥ N = K < T > R', 'M > T', 'T > N')"
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "blood-relation",
+    "q": "A is the brother of B. B is the daughter of C. C is married to D. E is the son of D. E is married to F, who is the mother of G. How is F related to A?",
+    "options": [
+      "Sister",
+      "Sister-in-law",
+      "Mother",
+      "Aunt",
+      "Cannot be determined"
+    ],
+    "answer": 1,
+    "solution": "B is the daughter of C and A is B's brother, so A is also a child of C.\nC is married to D, so A, B are children of the couple C–D.\nE is the son of D, so E is A's brother.\nE is married to F, and F is a mother, so F is a woman — E's wife.\nThe wife of one's brother is one's sister-in-law → F is A's sister-in-law.\nTip: draw a quick family tree — couples on one line, children below — and gender-mark each person as soon as a clue reveals it.",
+    "check": "(()=>{const parents={A:['C','D'],B:['C','D'],E:['C','D']}; const spouse={E:'F',F:'E'}; const female={B:1,F:1}; const sib=(x,y)=>x!==y&&parents[x]&&parents[y]&&parents[x].join()===parents[y].join(); const h=spouse['F']; if(sib(h,'A')&&female.F) return 'Sister-in-law'; return 'Cannot be determined'})()"
+  },
+  {
+    "id": "io-num",
+    "stage": "mains",
+    "year": 2019,
+    "topic": "input-output",
+    "passage": "A number arrangement machine, when given an input line of numbers, rearranges them following a particular rule in each step. Illustration:\nInput: 36 81 12 57 90 23\nStep I: 90 36 81 57 23 12\nStep II: 90 81 36 57 23 12\nStep III: 90 81 57 36 23 12\nStep III is the last step for this input.\nAs per the rule followed above, find the steps for the input:\nInput: 58 31 94 27 63 45 72 19",
+    "questions": [
+      {
+        "q": "Which number is third from the right end in Step II?",
+        "options": [
+          "27",
+          "63",
+          "45",
+          "31",
+          "19"
+        ],
+        "answer": 2,
+        "solution": "Rule (from the illustration): in each step the largest remaining number goes to the left block (after the numbers already placed there) and the smallest remaining number goes to the right block (before the numbers already placed there); the rest keep their order.\nStep I: 94 to the left, 19 to the right → 94 58 31 27 63 45 72 19\nStep II: 72 to the left block, 27 to the right block → 94 72 58 31 63 45 27 19\nCounting from the right end of Step II: 19, 27, 45 → 45.\nTip: in such machines track only two blocks (left and right); the middle part keeps its original order.",
+        "check": "(()=>{const io=(inp)=>{const lines=[];let rem=inp.slice(),L=[],R=[];while(rem.length){const mx=Math.max(...rem);rem.splice(rem.indexOf(mx),1);L.push(mx);if(rem.length){const mn=Math.min(...rem);rem.splice(rem.indexOf(mn),1);R.unshift(mn)}lines.push([...L,...rem,...R])}return lines}; const l=io([58,31,94,27,63,45,72,19])[1]; return l[l.length-3]})()"
+      },
+      {
+        "q": "In which step is the arrangement \"94 72 63 58 45 31 27 19\" obtained for the first time?",
+        "options": [
+          "Step I",
+          "Step II",
+          "Step III",
+          "Step IV",
+          "It is not obtained"
+        ],
+        "answer": 2,
+        "solution": "Rule (from the illustration): in each step the largest remaining number goes to the left block (after the numbers already placed there) and the smallest remaining number goes to the right block (before the numbers already placed there); the rest keep their order.\nStep I: 94 58 31 27 63 45 72 19\nStep II: 94 72 58 31 63 45 27 19\nStep III: 94 72 63 58 45 31 27 19\nStep IV: 94 72 63 58 45 31 27 19\nIn Step III 63 goes left and 31 goes right, and the middle part left over is 58 45 — already in descending order.\nSo the fully descending line first appears in Step III (Step IV only repeats it).\nTip: stop as soon as the middle part is already in the required order — that step gives the final arrangement.",
+        "check": "(()=>{const io=(inp)=>{const lines=[];let rem=inp.slice(),L=[],R=[];while(rem.length){const mx=Math.max(...rem);rem.splice(rem.indexOf(mx),1);L.push(mx);if(rem.length){const mn=Math.min(...rem);rem.splice(rem.indexOf(mn),1);R.unshift(mn)}lines.push([...L,...rem,...R])}return lines}; const ls=io([58,31,94,27,63,45,72,19]); const i=ls.findIndex(l=>l.join(' ')==='94 72 63 58 45 31 27 19'); return i<0?'It is not obtained':'Step '+['I','II','III','IV','V'][i]})()"
+      },
+      {
+        "q": "What is the sum of the second and the fifth numbers from the left end in Step I?",
+        "options": [
+          "121",
+          "89",
+          "135",
+          "112",
+          "103"
+        ],
+        "answer": 0,
+        "solution": "Rule (from the illustration): in each step the largest remaining number goes to the left block (after the numbers already placed there) and the smallest remaining number goes to the right block (before the numbers already placed there); the rest keep their order.\nStep I: the largest number 94 moves to the left end and the smallest number 19 moves to the right end; the others keep their order.\nStep I: 94 58 31 27 63 45 72 19\nSecond from the left = 58, fifth from the left = 63.\nSum = 58 + 63 = 121.\nTip: write out each step fully once — most questions ask about positions within a single step.",
+        "check": "(()=>{const io=(inp)=>{const lines=[];let rem=inp.slice(),L=[],R=[];while(rem.length){const mx=Math.max(...rem);rem.splice(rem.indexOf(mx),1);L.push(mx);if(rem.length){const mn=Math.min(...rem);rem.splice(rem.indexOf(mn),1);R.unshift(mn)}lines.push([...L,...rem,...R])}return lines}; const l=io([58,31,94,27,63,45,72,19])[0]; return l[1]+l[4]})()"
+      }
+    ]
+  }
+]

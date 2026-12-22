@@ -92,6 +92,8 @@ const RankingOrder = lazyPage(() => import('./pages/games/RankingOrder'))
 const InputOutput = lazyPage(() => import('./pages/games/InputOutput'))
 const PuzzleSolver = lazyPage(() => import('./pages/games/PuzzleSolver'))
 const SyllogismSolver = lazyPage(() => import('./pages/games/SyllogismSolver'))
+const ReasoningPyqBank = lazyPage(() => import('./pages/reasoningPyq/PyqBank'))
+const ReasoningPyqPractice = lazyPage(() => import('./pages/reasoningPyq/PyqPractice'))
 const QuestionBank = lazyPage(() => import('./pages/quant/QuestionBank'))
 const QuestionPlay = lazyPage(() => import('./pages/quant/QuestionPlay'))
 const AddQuestion = lazyPage(() => import('./pages/quant/AddQuestion'))
@@ -294,6 +296,8 @@ const routeTree = (
           <Route path="/reasoning/input-output" element={<InputOutput />} />
           <Route path="/reasoning/puzzle-solver" element={<PuzzleSolver />} />
           <Route path="/reasoning/syllogism-solver" element={<SyllogismSolver />} />
+          <Route path="/reasoning/pyq" element={<ReasoningPyqBank />} />
+          <Route path="/reasoning/pyq/practice" element={<ReasoningPyqPractice />} />
           <Route path="/quant/bank" element={<QuestionBank />} />
           <Route path="/quant/bank/add" element={<AddQuestion />} />
           <Route path="/quant/bank/q/:id" element={<QuestionPlay />} />

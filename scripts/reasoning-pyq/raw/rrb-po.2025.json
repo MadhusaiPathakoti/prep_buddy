@@ -1,0 +1,116 @@
+[
+  {
+    "id": "flat8",
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "floor-puzzle",
+    "passage": "Eight persons – M, N, O, P, Q, R, S and T – live in a four-storey building. The ground floor is numbered 1 and the top floor 4. Each floor has two flats: Flat A on the west and Flat B on the east. Flat A of each floor is directly above Flat A of the floor below, and the same holds for Flat B. One person lives in each flat.\n• O lives in Flat B of an odd-numbered floor.\n• S lives in the flat immediately below O's flat.\n• Only one floor is between the floors of S and M, and M lives in Flat B.\n• N lives on the same floor as S.\n• T lives in Flat A on a floor above N.\n• P lives in Flat B.\n• Q lives on a floor above T.",
+    "solve": "return perms(['M','N','O','P','Q','R','S','T']).filter(a=>{const i=x=>a.indexOf(x); const fl=x=>Math.floor(i(x)/2)+1; const fb=x=>i(x)%2===1; return fb('O') && fl('O')%2===1 && fb('S') && fl('S')===fl('O')-1 && Math.abs(fl('S')-fl('M'))===2 && fb('M') && fl('N')===fl('S') && !fb('T') && fl('T')>fl('N') && fb('P') && fl('Q')>fl('T')})",
+    "grid": "Floor   Flat A (west)  Flat B (east)\n  4         Q              M\n  3         T              O\n  2         N              S\n  1         R              P",
+    "questions": [
+      {
+        "q": "Who lives in Flat A of floor 1?",
+        "options": [
+          "P",
+          "N",
+          "T",
+          "Q",
+          "R"
+        ],
+        "answer": 4,
+        "solution": "O is in Flat B of floor 1 or 3, and S is directly below O → O cannot be on floor 1, so O = 3B and S = 2B.\nM is in Flat B with one floor between S and M → M = 4B (floor 0 does not exist).\nN is on S's floor → N = 2A. P is in Flat B → only 1B is left → P = 1B.\nT is in Flat A above N → 3A or 4A; Q is above T → T = 3A, Q = 4A.\nThe last flat, 1A, goes to R.\nTip: in flat puzzles fill one column (Flat B here) first — most clues name the flat type.",
+        "check": "S[0]"
+      },
+      {
+        "q": "Who lives on the same floor as T?",
+        "options": [
+          "O",
+          "M",
+          "S",
+          "Q",
+          "N"
+        ],
+        "answer": 0,
+        "solution": "Fill the building: O is in flat B of an odd floor with S directly below → O = 3B, S = 2B; M in flat B two floors from S → 4B; N on S's floor → 2A; P in flat B → 1B; T in flat A above N with Q above T → T = 3A, Q = 4A, R = 1A.\nFloor 4: Q (A), M (B); Floor 3: T (A), O (B); Floor 2: N (A), S (B); Floor 1: R (A), P (B).\nT lives in Flat A of floor 3, and Flat B of floor 3 is O.\nSo O lives on the same floor as T.\nTip: once a single person is fixed in each flat type, the rest falls quickly — note each floor as a pair.",
+        "check": "S[S.indexOf('T')^1]"
+      },
+      {
+        "q": "How many persons live on the floors above N's floor?",
+        "options": [
+          "Two",
+          "Six",
+          "Three",
+          "Five",
+          "Four"
+        ],
+        "answer": 4,
+        "solution": "Fill the building: O is in flat B of an odd floor with S directly below → O = 3B, S = 2B; M in flat B two floors from S → 4B; N on S's floor → 2A; P in flat B → 1B; T in flat A above N with Q above T → T = 3A, Q = 4A, R = 1A.\nN lives on floor 2.\nFloors above it are 3 (T, O) and 4 (Q, M).\nPersons on the floors above N's floor: T, O, Q, M → four.\nTip: each floor holds exactly two persons, so persons above floor f = 2 × (4 − f).",
+        "check": "['None','One','Two','Three','Four','Five','Six'][S.length-2*(Math.floor(S.indexOf('N')/2)+1)]"
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "blood-relation",
+    "q": "A is the mother of B. B is the sister of C. D is the son of C. F is the father of A. How is F related to D?",
+    "options": [
+      "Grandfather",
+      "Great-grandfather",
+      "Uncle",
+      "Father",
+      "Great-uncle"
+    ],
+    "answer": 1,
+    "solution": "A is the mother of B, and B is the sister of C → A is also the mother of C.\nD is the son of C → A is D's grandmother.\nF is the father of A → F is one generation above A.\nGenerations from D upward: C (parent), A (grandparent), F (great-grandparent).\nF is male, so F is D's great-grandfather.\nTip: count generations between the two persons — 1 = parent, 2 = grandparent, 3 = great-grandparent.",
+    "check": "(()=>{const parent={B:'A',C:'A',D:'C',A:'F'}; let x='D',g=0; while(x!=='F'&&parent[x]){x=parent[x];g++} return x!=='F'?'?':['','Father','Grandfather','Great-grandfather'][g]})()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "alphanumeric",
+    "q": "Find the missing term in the series:\nCXF, EVJ, GTN, ?, KPV",
+    "options": [
+      "IRQ",
+      "HRR",
+      "IRR",
+      "ISR",
+      "JRR"
+    ],
+    "answer": 2,
+    "solution": "Look at each letter position separately.\nFirst letters: C, E, G, ?, K → +2 each time → I.\nSecond letters: X, V, T, ?, P → −2 each time → R.\nThird letters: F, J, N, ?, V → +4 each time → R.\nMissing term = IRR.\nTip: in letter-cluster series, split the terms into columns; each column usually has its own simple step.",
+    "check": "letter(pos('G')+2)+letter(pos('T')-2)+letter(pos('N')+4)"
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "inequality",
+    "q": "In the following question, the symbols ©, ★, ◆, ▲ and ■ are used as follows:\nA © B means A is not greater than B\nA ★ B means A is neither smaller than nor equal to B\nA ◆ B means A is neither greater than nor smaller than B\nA ▲ B means A is not smaller than B\nA ■ B means A is neither greater than nor equal to B\nStatements: R ▲ S, S ★ T, U ■ T, T ◆ V, V © W\nConclusions:\nI. R ★ U\nII. S ◆ W",
+    "options": [
+      "Both I and II are true",
+      "Only II is true",
+      "Neither I nor II is true",
+      "Only I is true",
+      "Either I or II is true"
+    ],
+    "answer": 3,
+    "solution": "Decode: © = ≤, ★ = >, ◆ = =, ▲ = ≥, ■ = <.\nStatements: R ≥ S > T, U < T = V ≤ W.\nI (R ★ U, i.e. R > U): R ≥ S > T > U → R > U is definite ✓\nII (S ◆ W, i.e. S = W): S > T and W ≥ T — both are above T but nothing links S and W directly ✗\nOnly I is true.\nTip: decode the symbols into a small table before reading the statements — \"neither greater nor equal\" means \"<\".",
+    "check": "ineq2('R ≥ S > T; U < T = V ≤ W', 'R > U', 'S = W')"
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "critical",
+    "q": "Statement: In the last two years, the number of digital payment transactions at the rural branches of a regional bank has doubled, while cash withdrawals at its rural counters have fallen by 30%.\nWhich of the following can be inferred from the statement?",
+    "options": [
+      "All rural customers of the bank now own smartphones.",
+      "The bank will close all its rural cash counters next year.",
+      "Some rural customers of the bank have shifted, at least partly, from cash to digital payments.",
+      "Urban branches of the bank saw no rise in digital transactions.",
+      "Cash withdrawals at rural branches will become zero within two years."
+    ],
+    "answer": 2,
+    "solution": "An inference must follow from the facts given, without adding new information.\nDigital transactions doubled and cash withdrawals fell at the same branches → some customers are using digital payments instead of cash. This follows ✓\n\"All customers own smartphones\" is too strong — digital payments do not need everyone to have one ✗\nClosing counters and \"zero withdrawals\" are future predictions not supported by the data ✗\nThe statement says nothing about urban branches ✗\nTip: pick the mildest option that is directly supported; reject words like \"all\", \"will\", \"never\" unless the statement says so.",
+    "check": "manual"
+  }
+]

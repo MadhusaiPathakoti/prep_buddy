@@ -1,0 +1,134 @@
+[
+  {
+    "id": "months6",
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "scheduling",
+    "passage": "Six persons – A, B, C, D, E and F – give lectures in six different months from January to June of the same year, one person per month.\n• C gives a lecture in a month that has 30 days.\n• Only two persons give lectures between C and E.\n• B gives a lecture in the month immediately after E.\n• F gives a lecture in a month before A.\n• D does not give a lecture in January.\n• A gives a lecture in the month immediately after D.",
+    "solve": "return perms('ABCDEF'.split('')).filter(a => { const m = x => a.indexOf(x) + 1; return (m('C') === 4 || m('C') === 6) && Math.abs(m('C') - m('E')) === 3 && m('B') === m('E') + 1 && m('F') < m('A') && m('D') !== 1 && m('A') === m('D') + 1 })",
+    "grid": "Jan  E\nFeb  B\nMar  F\nApr  C\nMay  D\nJun  A",
+    "questions": [
+      {
+        "q": "Who gives the lecture in March?",
+        "options": [
+          "D",
+          "B",
+          "A",
+          "F",
+          "C"
+        ],
+        "answer": 3,
+        "check": "S[2]",
+        "solution": "Among January–June, the 30-day months are April and June → C = April or June.\nCase C = June: E = March (two between), B = April. Left: Jan, Feb, May for A, D, F. D–A must be consecutive with D ≠ Jan → D = May needs A = June (taken) ✗.\nCase C = April: E = January, B = February. Left: Mar, May, Jun. D–A consecutive → D = May, A = June, so F = March (before A ✓).\nOrder: Jan E, Feb B, Mar F, Apr C, May D, Jun A → March: F.\nTip: in month puzzles, mark the 30/31-day months first — they cut the cases to two."
+      },
+      {
+        "q": "How many persons give lectures between B and A?",
+        "options": [
+          "Two",
+          "One",
+          "Three",
+          "Four",
+          "None"
+        ],
+        "answer": 2,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][Math.abs(S.indexOf('B') - S.indexOf('A')) - 1]",
+        "solution": "C is in a 30-day month: April or June. June fails (D and A cannot be consecutive in the free months), so C = April.\nThen E = January, B = February, D = May, A = June, F = March.\nB is in February and A in June → between them: March, April, May → F, C, D.\nThree persons.\nTip: persons between months a and b = |a − b| − 1 = 6 − 2 − 1 = 3."
+      },
+      {
+        "q": "In which month does D give the lecture?",
+        "options": [
+          "March",
+          "May",
+          "June",
+          "February",
+          "April"
+        ],
+        "answer": 1,
+        "check": "['January', 'February', 'March', 'April', 'May', 'June'][S.indexOf('D')]",
+        "solution": "C = April or June (30-day months).\nC = June → E = March, B = April; free months Jan, Feb, May cannot hold D then A consecutively with D ≠ January ✗.\nC = April → E = January, B = February; free months March, May, June → D = May, A = June, F = March.\nD gives the lecture in May.\nTip: a pair clue like \"A immediately after D\" needs two consecutive free months — check that first in each case."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "inequality",
+    "q": "Statements: J ≥ K > L = M; N ≤ L < P\nConclusions:\nI. N < M\nII. N = M",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "answer": 2,
+    "check": "ineq2('J ≥ K > L = M; N ≤ L < P', 'N < M', 'N = M')",
+    "solution": "Join the statements through the common letter L: N ≤ L = M.\nSo N ≤ M: N is either less than M or equal to M.\nI (N < M) alone is not certain, and II (N = M) alone is not certain.\nBut together they cover the only two possibilities (<, =) of N ≤ M, and they cannot both be true → Either I or II is true.\nTip: \"Either\" applies when the two conclusions use the same pair of letters and together make up the ≤ / ≥ relation."
+  },
+  {
+    "id": "desig6",
+    "stage": "mains",
+    "year": 2022,
+    "topic": "floor-puzzle",
+    "passage": "Six persons – A, B, C, D, E and F – live on six different floors of a building (floor 1 is the lowermost, floor 6 the topmost). Each holds a different designation – Director, GM, DGM, AGM, Manager and Clerk – in this order of seniority (Director is the most senior, Clerk the most junior).\n• B and D live on odd-numbered floors, and B lives above D.\n• The DGM lives on an even-numbered floor above floor 2.\n• Only one person lives between the DGM and C.\n• C is junior to the DGM but senior to E.\n• E lives immediately below the Director.\n• A is not the Director.\n• F is the Manager.\n• The Manager lives immediately above C.",
+    "solve": "const D = ['Director', 'GM', 'DGM', 'AGM', 'Manager', 'Clerk']; const out = []; const PP = perms('ABCDEF'.split('')), DD = perms(D); for (const p of PP) { const f = x => p.indexOf(x) + 1; if (!(f('B') > f('D') && f('B') % 2 === 1 && f('D') % 2 === 1)) continue; for (const d of DD) { const g = x => d.indexOf(x) + 1, des = x => d[p.indexOf(x)], rk = x => D.indexOf(des(x)); if (!(g('DGM') % 2 === 0 && g('DGM') > 2) || Math.abs(g('DGM') - f('C')) !== 2) continue; if (!(rk('C') > 2 && rk('C') < rk('E')) || f('E') !== g('Director') - 1 || des('A') === 'Director' || des('F') !== 'Manager' || g('Manager') !== f('C') + 1) continue; out.push({ p, d }) } } return out",
+    "grid": "Floor  Person  Designation\n  6      A      DGM\n  5      F      Manager\n  4      C      AGM\n  3      B      Director\n  2      E      Clerk\n  1      D      GM",
+    "questions": [
+      {
+        "q": "Who is the GM?",
+        "options": [
+          "A",
+          "B",
+          "E",
+          "D",
+          "C"
+        ],
+        "answer": 3,
+        "check": "S.p[S.d.indexOf('GM')]",
+        "solution": "C is junior to the DGM, and F (the Manager) lives just above C, so C is not the Manager → C is the AGM. E is junior to C and the Manager is F → E is the Clerk.\nDGM on floor 4 or 6. Case DGM = 4: C = 2 (C = 6 leaves no floor above for F) and F = 3; B, D on odd floors 1 and 5 → D = 1, B = 5; A and E get 4 and 6 — E (Clerk) cannot be on the DGM's floor 4, and E = 6 leaves no floor above for the Director ✗.\nCase DGM = 6: C = 4, F = 5; B, D on odd floors 1, 3 → D = 1, B = 3; E = 2 (Clerk), A = 6 (DGM).\nDirector is just above E → floor 3 = B. The only designation left, GM, goes to D on floor 1.\nTip: in designation puzzles, use the seniority clues first — they often fix two or three designations before any floor is placed."
+      },
+      {
+        "q": "Who lives immediately above the AGM?",
+        "options": [
+          "A",
+          "F",
+          "B",
+          "E",
+          "D"
+        ],
+        "answer": 1,
+        "check": "S.p[S.d.indexOf('AGM') + 1]",
+        "solution": "C is junior to the DGM but cannot be the Manager (F is) → C is the AGM; E is then the Clerk.\nDGM = 4 fails (E would need floor 4 or 6, and neither works), so DGM = 6, C = 4 and F = 5.\nB, D take odd floors with B above → D = 1, B = 3; E = 2, A = 6.\nThe AGM (C) is on floor 4; floor 5 above it is F.\nTip: \"The Manager lives immediately above C\" ties a designation to a person — use it as a two-floor block."
+      },
+      {
+        "q": "How many persons live between the Director and the DGM?",
+        "options": [
+          "One",
+          "None",
+          "Three",
+          "Four",
+          "Two"
+        ],
+        "answer": 4,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][Math.abs(S.d.indexOf('Director') - S.d.indexOf('DGM')) - 1]",
+        "solution": "C = AGM, E = Clerk, F = Manager from the seniority clues.\nOnly DGM = 6 works: C = 4, F = 5, D = 1, B = 3, E = 2, A = 6.\nDirector is just above E (floor 2) → floor 3, B. The DGM is A on floor 6.\nBetween floors 3 and 6: floors 4 and 5 → two persons (C and F).\nTip: persons between floors a and b = |a − b| − 1."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "data-sufficiency",
+    "q": "Question: Among P, Q, R, S and T, each of a different height, who is the tallest?\nI. P is taller than Q and R, but shorter than S.\nII. T is shorter than R.\nDecide whether the data in the statements are sufficient to answer the question.",
+    "options": [
+      "The data in statement I alone are sufficient, while the data in statement II alone are not sufficient",
+      "The data in statement II alone are sufficient, while the data in statement I alone are not sufficient",
+      "The data either in statement I alone or in statement II alone are sufficient",
+      "The data in both statements I and II together are not sufficient",
+      "The data in both statements I and II together are necessary"
+    ],
+    "answer": 4,
+    "check": "manual",
+    "solution": "From I: S > P > Q and S > P > R. Nothing is said about T, who may be taller than S → I alone is not sufficient.\nFrom II: only T < R is known → II alone is not sufficient.\nTogether: S > P > R > T and S > P > Q → S is taller than all the other four.\nBoth statements together are necessary.\nTip: for a \"tallest\" question, every person must be linked to the answer by at least one chain."
+  }
+]

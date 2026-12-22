@@ -1,0 +1,137 @@
+[
+  {
+    "id": "stack7",
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "box-puzzle",
+    "passage": "Seven boxes – P, Q, R, S, T, U and V – are placed one above another in a stack. The bottom position is numbered 1 and the top position 7.\n• Two boxes are placed between box S and box R.\n• Box R is placed above box S.\n• Box U is placed immediately below box R.\n• Box P is placed immediately below box U.\n• Only one box is placed between box P and box V.\n• Box Q is placed immediately below box V.\n• Box T is placed below box Q.",
+    "solve": "return perms(['P','Q','R','S','T','U','V']).filter(a => { const p = x => a.indexOf(x); return p('R') - p('S') === 3 && p('U') === p('R') - 1 && p('P') === p('U') - 1 && Math.abs(p('P') - p('V')) === 2 && p('Q') === p('V') - 1 && p('T') < p('Q') })",
+    "grid": "7  R\n6  U\n5  P\n4  S\n3  V\n2  Q\n1  T",
+    "questions": [
+      {
+        "q": "Which box is placed at the top of the stack?",
+        "options": [
+          "U",
+          "P",
+          "R",
+          "V",
+          "S"
+        ],
+        "answer": 2,
+        "check": "S[6]",
+        "solution": "R is three positions above S, with U just below R and P just below U → S, P, U, R are four consecutive boxes (S at the bottom of this block).\nV is two positions from P. Above P are U and R, so V sits two below P, i.e. just below S → block V, S, P, U, R.\nQ is just below V and T is below Q → T, Q, V, S, P, U, R uses all seven positions in order.\nSo T = 1, Q = 2, V = 3, S = 4, P = 5, U = 6, R = 7.\nBox R is at the top.\nTip: chain all 'immediately above/below' clues into one block first — the block's length often fixes its position."
+      },
+      {
+        "q": "How many boxes are placed above box V?",
+        "options": [
+          "Three",
+          "Four",
+          "Five",
+          "Two",
+          "Six"
+        ],
+        "answer": 1,
+        "check": "['None','One','Two','Three','Four','Five','Six'][6 - S.indexOf('V')]",
+        "solution": "Block from the clues: S, P, U, R are consecutive (R three above S, U just below R, P just below U).\nV must be two away from P; the positions above P are taken by U and R, so V is just below S.\nQ is just below V and T below Q → the stack from bottom is T, Q, V, S, P, U, R.\nV is at position 3.\nBoxes above V: S, P, U, R → four boxes.\nTip: boxes above position k in a 7-stack = 7 − k."
+      },
+      {
+        "q": "Which box is placed exactly midway between box T and box P?",
+        "options": [
+          "Q",
+          "S",
+          "U",
+          "V",
+          "R"
+        ],
+        "answer": 3,
+        "check": "S[(S.indexOf('T') + S.indexOf('P')) / 2]",
+        "solution": "Join the chained clues: S, P, U, R are consecutive; V is two below P (just below S); Q is just below V; T is below Q.\nThat is seven boxes in a row, so from the bottom: T(1), Q(2), V(3), S(4), P(5), U(6), R(7).\nT is at 1 and P is at 5.\nThe middle position is (1 + 5) / 2 = 3 → box V.\nTip: midway between positions a and b is (a + b) / 2; it exists only when a and b are both odd or both even."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "syllogism",
+    "q": "Statements:\nNo apple is a mango.\nSome mangoes are grapes.\nAll grapes are berries.\nConclusions:\nI. Some berries are mangoes.\nII. No apple is a grape.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 0,
+    "check": "syl(\"Statements:\\nNo apple is a mango.\\nSome mangoes are grapes.\\nAll grapes are berries.\\nConclusions:\\nI. Some berries are mangoes.\\nII. No apple is a grape.\")",
+    "solution": "Draw: Apples and Mangoes do not touch; Mangoes overlap Grapes; Grapes lie inside Berries.\nConclusion I: the mangoes that are grapes are also berries, so some berries are mangoes ✓\nConclusion II: apples are kept away from mangoes only. The part of Grapes outside Mangoes can overlap Apples without breaking any statement → 'No apple is a grape' is not certain ✗\nOnly conclusion I follows.\nTip: a 'No' statement passes only to the circles that sit fully inside the second term — Grapes are not inside Mangoes here."
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "inequality",
+    "q": "Statements: G < H ≤ J = K; L ≥ J > M\nConclusions:\nI. H < K\nII. H = K",
+    "options": [
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true",
+      "Only I is true",
+      "Only II is true"
+    ],
+    "answer": 0,
+    "check": "ineq2(\"G < H ≤ J = K; L ≥ J > M\", \"H < K\", \"H = K\")",
+    "solution": "Combine: G < H ≤ J = K and L ≥ J > M.\nBetween H and K: H ≤ J and J = K → H ≤ K.\nSo H is either less than K or equal to K, but we cannot say which.\nConclusion I (H < K) alone is not certain; conclusion II (H = K) alone is not certain.\nTogether they cover every possibility of 'H ≤ K' and both use the same pair → Either I or II is true.\nTip: 'Either' needs the same two letters, no definite answer, and the two conclusions must together cover ≤ (or ≥)."
+  },
+  {
+    "id": "io-rev",
+    "stage": "mains",
+    "year": 2023,
+    "topic": "input-output",
+    "passage": "A word and number arrangement machine rearranges a line of words and numbers step by step. An illustration:\nInput: 64 rose 19 king 53 apple 30 nest\nStep I: rose 64 king 53 apple 30 nest 19\nStep II: nest rose 64 king 53 apple 19 30\nStep III: king nest rose 64 apple 19 30 53\nStep IV: apple king nest rose 19 30 53 64\n(Step IV is the last step.)\nUsing the same rule, answer the questions for the input:\nInput: pearl 38 tiger 15 mango 72 drum 46 vivid 21",
+    "solve": "return [((tokens) => { const isNum = t => /^\\d+$/.test(t); const w = tokens.filter(t => !isNum(t)).sort().reverse(); const n = tokens.filter(isNum).map(Number).sort((a, b) => a - b).map(String); const out = []; let cur = tokens.join(' '); for (let k = 1; k <= Math.max(w.length, n.length); k++) { const L = w.slice(0, k).reverse(); const R = n.slice(0, k); const mid = tokens.filter(t => !L.includes(t) && !R.includes(t)); const next = [...L, ...mid, ...R]; if (next.join(' ') === cur) break; out.push(next); cur = next.join(' ') } return out })(\"pearl 38 tiger 15 mango 72 drum 46 vivid 21\".split(' '))]",
+    "grid": "Input:    pearl 38 tiger 15 mango 72 drum 46 vivid 21\nStep I   : vivid pearl 38 tiger mango 72 drum 46 21 15\nStep II  : tiger vivid pearl 38 mango 72 drum 46 15 21\nStep III : pearl tiger vivid mango 72 drum 46 15 21 38\nStep IV  : mango pearl tiger vivid 72 drum 15 21 38 46\nStep V   : drum mango pearl tiger vivid 15 21 38 46 72",
+    "questions": [
+      {
+        "q": "Which of the following is Step III?",
+        "options": [
+          "tiger pearl vivid mango 72 drum 46 15 21 38",
+          "pearl tiger vivid 72 mango drum 46 15 21 38",
+          "vivid tiger pearl mango 72 drum 46 15 21 38",
+          "pearl tiger vivid mango 72 drum 46 15 21 38",
+          "pearl tiger vivid mango drum 72 46 15 21 38"
+        ],
+        "answer": 3,
+        "check": "S[2].join(' ')",
+        "solution": "Rule from the illustration: in each step the word that comes LAST in the alphabet (among the remaining words) moves to the extreme left, and the SMALLEST remaining number moves to the extreme right. The rest keep their order.\nWords from last to first: vivid, tiger, pearl, mango, drum. Numbers from smallest: 15, 21, 38, 46, 72.\nStep I: vivid pearl 38 tiger mango 72 drum 46 21 15\nStep II: tiger vivid pearl 38 mango 72 drum 46 15 21\nStep III: pearl tiger vivid mango 72 drum 46 15 21 38\nTip: because each moved word goes to the extreme left, the words already moved appear in alphabetical order after a few steps — use that to check a step quickly."
+      },
+      {
+        "q": "In Step IV, how many elements are there between 'vivid' and '38'?",
+        "options": [
+          "Three",
+          "Five",
+          "Four",
+          "Two",
+          "Six"
+        ],
+        "answer": 2,
+        "check": "['None','One','Two','Three','Four','Five','Six'][Math.abs(S[3].indexOf('vivid') - S[3].indexOf('38')) - 1]",
+        "solution": "Rule: each step sends the alphabetically last remaining word to the extreme left and the smallest remaining number to the extreme right.\nStep III: pearl tiger vivid mango 72 drum 46 15 21 38\nStep IV: 'mango' goes to the left end and 46 to the right end → mango pearl tiger vivid 72 drum 15 21 38 46\nPositions: vivid is 4th, 38 is 9th from the left.\nElements between them: 72, drum, 15, 21 → four.\nTip: elements between positions a and b = |a − b| − 1."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "data-sufficiency",
+    "q": "How is J related to M?\nI. J is the brother of N, and N is the daughter of M.\nII. M is the mother of P, and P is the brother of J.",
+    "options": [
+      "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not",
+      "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not",
+      "The data either in statement I alone or in statement II alone are sufficient to answer the question",
+      "The data in both statements I and II together are not sufficient to answer the question",
+      "The data in both statements I and II together are necessary to answer the question"
+    ],
+    "answer": 0,
+    "check": "manual",
+    "solution": "Statement I: J is the brother of N, so J is male and has the same parents as N. N is M's daughter → J is M's son. I alone is sufficient.\nStatement II: P is the brother of J, so J is also M's child — but J's gender is not given, so J may be M's son or daughter. II alone is not sufficient.\nAnswer: statement I alone is sufficient, statement II alone is not.\nTip: in blood-relation DS, always check whether the gender of the person asked about is known."
+  }
+]

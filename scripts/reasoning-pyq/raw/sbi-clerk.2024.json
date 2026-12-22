@@ -1,0 +1,137 @@
+[
+  {
+    "id": "flats8",
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "floor-puzzle",
+    "passage": "Eight persons – E, F, G, H, I, J, K and L – live in a four-storey building (floor 1 is the lowest, floor 4 the top). Each floor has two flats: Flat A to the west and Flat B to the east. Flat A of each floor is directly above Flat A of the floor below, and the same holds for Flat B. One person lives in each flat.\n• F lives in Flat B on an even-numbered floor.\n• K lives in the same type of flat as F, but on the top floor.\n• E lives in Flat A on an odd-numbered floor.\n• G lives directly above E.\n• L lives on the same floor as E.\n• H and J both live in Flat A, and H lives on a floor below J.\n• I lives on a floor below F.",
+    "solve": "return perms(['E','F','G','H','I','J','K','L']).filter(a => { const p = x => a.indexOf(x); const fl = x => Math.floor(p(x) / 2) + 1; const flatA = x => p(x) % 2 === 0; return !flatA('F') && fl('F') % 2 === 0 && !flatA('K') && fl('K') === 4 && flatA('E') && fl('E') % 2 === 1 && p('G') === p('E') + 2 && fl('L') === fl('E') && flatA('H') && flatA('J') && fl('H') < fl('J') && fl('I') < fl('F') })",
+    "grid": "          Flat A (W)   Flat B (E)\nFloor 4       G            K\nFloor 3       E            L\nFloor 2       J            F\nFloor 1       H            I",
+    "questions": [
+      {
+        "q": "Who lives in Flat A on floor 3?",
+        "options": [
+          "G",
+          "J",
+          "L",
+          "H",
+          "E"
+        ],
+        "answer": 4,
+        "check": "S[4]",
+        "solution": "F is in Flat B on floor 2 or 4. K is in Flat B on the top floor → F = floor 2, Flat B; K = floor 4, Flat B.\nE is in Flat A on floor 1 or 3, with G directly above.\nCase E = floor 1: G = 2A, L = 1B. Flat A floors 3 and 4 go to H and J, and I gets 3B — but I must be below F (floor 2) ✗.\nCase E = floor 3: G = 4A, L = 3B. H and J take 1A and 2A with H lower → H = 1A, J = 2A; I = 1B, below F ✓.\nSo E lives in Flat A on floor 3.\nTip: a 'below/above' clue on the last remaining person is often what kills the wrong case — keep it for the end."
+      },
+      {
+        "q": "Who lives directly below L?",
+        "options": [
+          "I",
+          "F",
+          "K",
+          "J",
+          "E"
+        ],
+        "answer": 1,
+        "check": "S[S.indexOf('L') - 2]",
+        "solution": "F and K are both in Flat B; K is on the top floor and F on an even floor → F = 2B, K = 4B.\nE (Flat A, odd floor) cannot be on floor 1, because then I would be forced to 3B, above F ✗. So E = 3A, G = 4A, L = 3B.\nH = 1A, J = 2A, I = 1B.\nL is in Flat B on floor 3; directly below it is Flat B on floor 2.\nThat flat belongs to F.\nTip: 'directly below' means the same flat column, one floor lower."
+      },
+      {
+        "q": "Which of the following pairs live on the same floor?",
+        "options": [
+          "J and L",
+          "G and F",
+          "H and I",
+          "E and K",
+          "K and L"
+        ],
+        "answer": 2,
+        "check": "(() => { const fl = x => Math.floor(S.indexOf(x) / 2); return ['J and L', 'G and F', 'H and I', 'E and K', 'K and L'].find(pr => { const [a, b] = pr.split(' and '); return fl(a) === fl(b) }) })()",
+        "solution": "F = 2B and K = 4B (both Flat B; K on top, F on an even floor).\nE in Flat A on an odd floor: floor 1 forces I into 3B (above F) ✗, so E = 3A, G = 4A, L = 3B.\nH below J in Flat A → H = 1A, J = 2A; I = 1B.\nFloors: 4 – G, K; 3 – E, L; 2 – J, F; 1 – H, I.\nOnly H and I share a floor among the options.\nTip: write the final grid floor by floor; pair questions then need no extra work."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "coding-decoding",
+    "q": "In a certain code language:\n'sky is very blue' is written as 'ka lo mi tu',\n'blue water is deep' is written as 'tu ri lo sa',\n'very deep sea' is written as 'sa mi pe'.\nWhat is the code for 'sky'?",
+    "options": [
+      "lo",
+      "mi",
+      "tu",
+      "ka",
+      "pe"
+    ],
+    "answer": 3,
+    "check": "(() => { const s = [['sky is very blue', 'ka lo mi tu'], ['blue water is deep', 'tu ri lo sa'], ['very deep sea', 'sa mi pe']].map(([a, b]) => [a.split(' '), b.split(' ')]); const inc = s.filter(x => x[0].includes('sky')); const exc = s.filter(x => !x[0].includes('sky')); return inc.reduce((acc, x) => acc.filter(c => x[1].includes(c)), inc[0][1]).filter(c => !exc.some(x => x[1].includes(c))).join(',') })()",
+    "solution": "Sentences 1 and 2 share 'blue' and 'is', and their codes share 'tu' and 'lo' → blue/is = tu/lo.\nSentences 1 and 3 share 'very', and their codes share 'mi' → very = mi.\nSentence 1 is 'sky is very blue' = ka lo mi tu. Removing lo, tu (is, blue) and mi (very) leaves 'ka'.\nSo sky = ka.\nTip: match common words with common codes; the word that appears only once takes the code left over in its sentence."
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "word-letter",
+    "q": "Consider the five numbers: 528  371  946  615  283\nIf the digits of each number are arranged in ascending order within the number, what is the difference between the largest and the smallest of the new numbers?",
+    "options": [
+      "322",
+      "342",
+      "312",
+      "332",
+      "352"
+    ],
+    "answer": 3,
+    "check": "(() => { const n = [528, 371, 946, 615, 283].map(x => Number(String(x).split('').sort().join(''))); return Math.max(...n) - Math.min(...n) })()",
+    "solution": "Rearrange the digits of each number in ascending order:\n528 → 258, 371 → 137, 946 → 469, 615 → 156, 283 → 238.\nLargest new number = 469; smallest new number = 137.\nDifference = 469 − 137 = 332.\nTip: after rearranging, the largest number is simply the one with the biggest first digit — compare first digits before writing everything out."
+  },
+  {
+    "id": "square8",
+    "stage": "mains",
+    "year": 2024,
+    "topic": "seating-circular",
+    "passage": "Eight persons – S, T, U, V, W, X, Y and Z – sit around a square table. Four of them sit at the four corners and face the centre; the other four sit at the middle of the four sides and face away from the centre (outside).\n• S sits at one of the corners.\n• Z sits opposite S.\n• T sits immediately to the right of Z.\n• Y sits second to the left of S.\n• W sits immediately to the right of Y.\n• U sits second to the right of T.\n• U is not an immediate neighbour of V.",
+    "solve": "return perms(['T','U','V','W','X','Y','Z']).map(r => ['S', ...r]).filter(a => { const p = x => a.indexOf(x); const dir = x => (p(x) % 2 === 0 ? 1 : -1); const L = (x, k) => a[((p(x) + dir(x) * k) % 8 + 8) % 8]; const R = (x, k) => a[((p(x) - dir(x) * k) % 8 + 8) % 8]; const adj = (x, y) => { const d = (p(x) - p(y) + 8) % 8; return d === 1 || d === 7 }; return p('Z') === 4 && R('Z', 1) === 'T' && L('S', 2) === 'Y' && R('Y', 1) === 'W' && R('T', 2) === 'U' && !adj('U', 'V') })",
+    "grid": "Seats clockwise from S (corners face the centre, side seats face outside):\nS(corner) → W(side) → Y(corner) → T(side) → Z(corner) → U(side) → X(corner) → V(side) → back to S\nFacing centre: left = clockwise.  Facing outside: left = anticlockwise.",
+    "questions": [
+      {
+        "q": "Who sits immediately to the left of X?",
+        "options": [
+          "U",
+          "Z",
+          "V",
+          "S",
+          "W"
+        ],
+        "answer": 2,
+        "check": "S[(S.indexOf('X') + 1) % 8]",
+        "solution": "Go clockwise from S's corner. Corner persons face the centre (their left = clockwise); side persons face outside (their left = anticlockwise).\nZ is opposite S → the opposite corner. T is immediately right of Z; Z faces the centre, so right = anticlockwise → T sits in the side seat just before Z.\nY is second to the left of S → two seats clockwise → the corner after S. W is immediately right of Y (anticlockwise) → the side seat between S and Y.\nT faces outside, so its right is clockwise: 1st Z, 2nd the side seat after Z → U.\nSeats left: the corner after U and the side seat before S. U is not next to V → V takes the side seat before S, X the corner.\nClockwise: S, W, Y, T, Z, U, X, V. X is at a corner (faces the centre) → left = clockwise → V.\nTip: mark each seat 'in' or 'out' before placing anyone — left/right flip for outside-facing seats."
+      },
+      {
+        "q": "Who sits third to the right of W?",
+        "options": [
+          "T",
+          "X",
+          "U",
+          "Z",
+          "Y"
+        ],
+        "answer": 3,
+        "check": "(() => { const i = S.indexOf('W'); const right = i % 2 === 0 ? -1 : 1; return S[((i + 3 * right) % 8 + 8) % 8] })()",
+        "solution": "Arrangement (clockwise from S): S, W, Y, T, Z, U, X, V — worked out as Z opposite S, T just right of Z, Y second left of S, W just right of Y, U second right of T, and V kept away from U.\nW sits in a side seat, so W faces outside.\nFor an outside-facing person, right = clockwise.\nCount clockwise from W: Y (1st), T (2nd), Z (3rd).\nSo Z sits third to the right of W.\nTip: for an outside-facing person, simply reverse the rule you use for centre-facing persons."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "inequality",
+    "q": "In the following question, the symbols ©, ★, ◆, ▲ and ● are used with these meanings:\n'P © Q' means 'P is greater than Q'.\n'P ★ Q' means 'P is smaller than Q'.\n'P ◆ Q' means 'P is either greater than or equal to Q'.\n'P ▲ Q' means 'P is either smaller than or equal to Q'.\n'P ● Q' means 'P is equal to Q'.\nStatements: W ▲ X, X ● Y, Y ★ Z, V ◆ Z\nConclusions:\nI. W ★ V\nII. Y ★ V",
+    "options": [
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true",
+      "Only I is true",
+      "Only II is true"
+    ],
+    "answer": 2,
+    "check": "ineq2('W ≤ X = Y < Z; V ≥ Z', 'W < V', 'Y < V')",
+    "solution": "Decode: © is '>', ★ is '<', ◆ is '≥', ▲ is '≤', ● is '='.\nStatements: W ≤ X, X = Y, Y < Z, V ≥ Z → W ≤ X = Y < Z ≤ V.\nConclusion I: W ★ V means W < V. The chain from W to V contains a strict '<' (Y < Z) → definitely true.\nConclusion II: Y ★ V means Y < V. Y < Z ≤ V → definitely true.\nBoth conclusions are true.\nTip: rewrite 'V ≥ Z' as 'Z ≤ V' so the whole chain points one way."
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "id": "square8",
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "seating-circular",
+    "passage": "Eight persons – P, Q, R, S, T, U, V and W – sit around a square table. Four of them sit at the four corners and face the centre; the other four sit at the middle of the four sides and face away from the centre.\n• P sits at one of the corners.\n• S sits immediately to the right of P.\n• R sits at one of the corners and T sits immediately to the right of R.\n• U sits second to the left of R.\n• Q faces away from the centre and is not an immediate neighbour of P.\n• V sits immediately to the right of Q.",
+    "solve": "return perms(['P','Q','R','S','T','U','V','W']).filter(a => { const i = x => a.indexOf(x); if (i('P') > 1) return false; const L = (x, k) => { const j = i(x); return a[(((j % 2 === 0) ? j + k : j - k) % 8 + 8) % 8] }; const R = (x, k) => { const j = i(x); return a[(((j % 2 === 0) ? j - k : j + k) % 8 + 8) % 8] }; const d = Math.abs(i('Q') - i('P')); return i('P') % 2 === 0 && R('P', 1) === 'S' && i('R') % 2 === 0 && R('R', 1) === 'T' && L('R', 2) === 'U' && i('Q') % 2 === 1 && d !== 1 && d !== 7 && R('Q', 1) === 'V' })",
+    "grid": "Clockwise from P (corners face IN, middles face OUT):\nP(corner) → T(middle) → R(corner) → W(middle) → U(corner) → Q(middle) → V(corner) → S(middle)\nFacing centre: P, R, U, V   Facing outside: T, W, Q, S",
+    "questions": [
+      {
+        "q": "Who sits opposite P?",
+        "options": [
+          "R",
+          "V",
+          "W",
+          "U",
+          "Q"
+        ],
+        "answer": 3,
+        "check": "S[(S.indexOf('P') + 4) % 8]",
+        "solution": "Number the seats 1–8 clockwise with P at corner 1 (odd = corners facing in, even = middles facing out).\nFacing in, \"right\" is anticlockwise → S is at 8. Facing out, \"right\" is clockwise.\nR is a corner (3, 5 or 7); T is just right of R (seat R−1) and U is second left of R (seat R+2, a corner).\nR = 7 → U would be seat 1 (P) ✗. R = 5 → T = 4, U = 7; Q must be a middle not beside P → Q = 6, but Q's right (seat 7) is U, not V ✗.\nR = 3 → T = 2, U = 5; Q (middle, faces out) = 6, since Q = 4 would have U on its right; V = 7 on Q's right, W = 4.\nClockwise: P T R W U Q V S. Opposite seat 1 is seat 5 → U.\nTip: in square-table puzzles, mark which seats face in and out BEFORE placing anyone — left/right flips for the outward ones."
+      },
+      {
+        "q": "Who sits third to the left of T?",
+        "options": [
+          "S",
+          "V",
+          "U",
+          "R",
+          "W"
+        ],
+        "answer": 1,
+        "check": "(() => { const j = S.indexOf('T'); return S[(((j % 2 === 0) ? j + 3 : j - 3) % 8 + 8) % 8] })()",
+        "solution": "Final clockwise order (P at corner 1): P(1) T(2) R(3) W(4) U(5) Q(6) V(7) S(8) — R = 3 is the only corner where T, U, Q and V all fit.\nT sits at a middle seat, so T faces away from the centre.\nFor an outward-facing person, left is the anticlockwise direction.\nFrom T (2) go anticlockwise 3 seats: P (1), S (8), V (7).\nThird to the left of T is V.\nTip: for outward-facing persons, reverse your usual left/right direction."
+      },
+      {
+        "q": "Which of the following pairs of persons face the centre?",
+        "options": [
+          "P and T",
+          "R and V",
+          "Q and U",
+          "S and W",
+          "T and R"
+        ],
+        "answer": 1,
+        "check": "(() => { const opts = ['P and T','R and V','Q and U','S and W','T and R']; const inside = S.filter((x, i) => i % 2 === 0); return opts.find(o => o.split(' and ').every(p => inside.includes(p))) })()",
+        "solution": "Persons at the corners face the centre; persons at the middles of the sides face outside.\nFrom the clues the clockwise order is P T R W U Q V S with P at a corner.\nCorners (seats 1, 3, 5, 7): P, R, U, V → these face the centre.\nMiddles: T, W, Q, S → face outside.\nAmong the options only \"R and V\" has both persons at corners.\nTip: in a square table, alternate seats share the same facing direction."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "inequality",
+    "q": "Statements: J ≥ K > L = M; N < L ≤ O\nConclusions:\nI. O > M\nII. O = M",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "answer": 2,
+    "check": "ineq2(\"J ≥ K > L = M; N < L ≤ O\", \"O > M\", \"O = M\")",
+    "solution": "Join the two chains at L: J ≥ K > L = M and N < L ≤ O → O ≥ L = M, so O ≥ M.\nConclusion I (O > M) is not certain, because O could equal M.\nConclusion II (O = M) is not certain, because O could be greater.\nBut O ≥ M means one of them must be true, and they cover the same pair (O, M) without overlapping.\nSo \"Either I or II is true\".\nTip: when the derived relation is ≥ (or ≤) and the conclusions are \">\" and \"=\" for the same pair, the answer is Either–Or."
+  },
+  {
+    "id": "io-words-2",
+    "stage": "mains",
+    "year": 2024,
+    "topic": "input-output",
+    "passage": "A word and number arrangement machine rearranges an input line step by step. Illustration:\nInput:    rose 58 31 jade 94 mint 17 pearl 76\nStep I:   jade rose 58 31 mint 17 pearl 76 94\nStep II:  jade mint rose 58 31 17 pearl 76 94\nStep III: jade mint pearl rose 31 17 58 76 94\nStep IV:  jade mint pearl rose 17 31 58 76 94\nStep IV is the last step for this input.\nUsing the same rules, answer the questions for this input:\nInput: wheat 27 83 lime 45 fern 66 dusk 12",
+    "questions": [
+      {
+        "q": "How many elements are there between \"lime\" and \"66\" in Step II?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four",
+          "None"
+        ],
+        "answer": 1,
+        "check": "(() => { const machine = input => { const words = input.filter(x => isNaN(x)).sort(); const nums = input.filter(x => !isNaN(x)).map(Number).sort((a, b) => b - a); let cur = input.slice(); const steps = []; for (let k = 0; k < Math.max(words.length, nums.length); k++) { const L = words.slice(0, k + 1), R = nums.slice(0, k + 1).map(String); const mid = cur.filter(x => !L.includes(x) && !R.includes(x)); const next = [...L, ...mid, ...R.slice().reverse()]; if (next.join(' ') === cur.join(' ')) break; cur = next; steps.push(cur) } return steps }; const s = machine('wheat 27 83 lime 45 fern 66 dusk 12'.split(' '))[1]; return ['None','One','Two','Three','Four','Five'][Math.abs(s.indexOf('lime') - s.indexOf('66')) - 1] })()",
+        "solution": "Rule (from the illustration): each step moves the next word in dictionary order to the left block and the next largest number to the right block, largest at the far right.\nWords in order: dusk, fern, lime, wheat. Numbers largest first: 83, 66, 45, 27, 12.\nStep I: dusk wheat 27 lime 45 fern 66 12 83\nStep II: dusk fern wheat 27 lime 45 12 66 83\nBetween \"lime\" and \"66\" in Step II: 45 and 12 → two elements.\nTip: write only the step asked — you rarely need the full machine."
+      },
+      {
+        "q": "Which element is fourth from the left end in the last step?",
+        "options": [
+          "lime",
+          "wheat",
+          "12",
+          "fern",
+          "27"
+        ],
+        "answer": 1,
+        "check": "(() => { const machine = input => { const words = input.filter(x => isNaN(x)).sort(); const nums = input.filter(x => !isNaN(x)).map(Number).sort((a, b) => b - a); let cur = input.slice(); const steps = []; for (let k = 0; k < Math.max(words.length, nums.length); k++) { const L = words.slice(0, k + 1), R = nums.slice(0, k + 1).map(String); const mid = cur.filter(x => !L.includes(x) && !R.includes(x)); const next = [...L, ...mid, ...R.slice().reverse()]; if (next.join(' ') === cur.join(' ')) break; cur = next; steps.push(cur) } return steps }; const st = machine('wheat 27 83 lime 45 fern 66 dusk 12'.split(' ')); return st[st.length - 1][3] })()",
+        "solution": "The machine finally puts all words in dictionary order on the left and all numbers in ascending order on the right (largest at the far right).\nWords: dusk, fern, lime, wheat. Numbers: 12, 27, 45, 66, 83.\nLast step: dusk fern lime wheat 12 27 45 66 83 (reached at Step IV).\nFourth from the left: wheat.\nTip: the final step can be written directly from the rule without working through every step."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "critical",
+    "q": "Statement: Over the last three years, the share of digital payments in a small town's retail transactions has grown from 20% to 55%, while the number of bank branches in the town has remained the same.\nWhich of the following can be inferred from the statement?",
+    "options": [
+      "Bank branches in the town will soon be closed.",
+      "A larger share of retail transactions in the town is now settled without cash than three years ago.",
+      "All shopkeepers in the town accept digital payments.",
+      "Cash is no longer used in the town.",
+      "Digital payments have reduced crime in the town."
+    ],
+    "answer": 1,
+    "check": "manual",
+    "solution": "An inference must follow directly from the facts given, without extra assumptions.\nThe share of digital (non-cash) payments rose from 20% to 55% → more transactions are now settled without cash than before ✓ (option 2).\nOption 1 (closing branches) and option 5 (crime) bring in ideas not in the statement.\nOption 3 (\"all shopkeepers\") and option 4 (\"no cash\") are too extreme — 45% of transactions are still not digital.\nTip: in inference questions, reject options with words like \"all\", \"no longer\", \"will soon\" unless the statement forces them."
+  }
+]

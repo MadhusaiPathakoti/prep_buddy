@@ -1,0 +1,137 @@
+[
+  {
+    "id": "circle8",
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "seating-circular",
+    "passage": "Eight friends – A, B, C, D, E, F, G and H – sit around a circular table facing the centre.\n• B sits opposite A.\n• E sits immediately to the left of B.\n• D sits third to the left of B.\n• G is an immediate neighbour of both E and D.\n• C sits second to the right of B.\n• H is not an immediate neighbour of A.",
+    "solve": "return perms(['B','C','D','E','F','G','H']).map(r => ['A', ...r]).filter(a => { const p = x => a.indexOf(x); const L = (x, k) => (p(x) + k + 8) % 8; const nb = (x, y) => [1, 7].includes((p(x) - p(y) + 8) % 8); return p('B') === 4 && p('E') === L('B', 1) && p('D') === L('B', 3) && nb('G', 'E') && nb('G', 'D') && p('C') === L('B', -2) && !nb('H', 'A') })",
+    "grid": "Clockwise from A (facing the centre, left = clockwise):\nA → F → C → H → B → E → G → D → (back to A)\nOpposite pairs: A–B, F–E, C–G, H–D",
+    "questions": [
+      {
+        "q": "Who sits immediately to the right of C?",
+        "options": [
+          "H",
+          "B",
+          "F",
+          "A",
+          "G"
+        ],
+        "answer": 2,
+        "check": "S[(S.indexOf('C') + 7) % 8]",
+        "solution": "Facing the centre, a person's left is the clockwise neighbour and right is the anticlockwise neighbour.\nPut A at the top; B is opposite A. E is immediately left of B and D is third to the left of B (so one seat lies between E and D).\nG must touch both E and D → G takes the seat between them. C is second to the right of B.\nTwo seats are left: one beside A (between A and C) and one beside B (between C and B). H is not next to A → H sits between C and B, F sits between A and C.\nClockwise: A, F, C, H, B, E, G, D. The anticlockwise neighbour of C is F → F is to the right of C.\nTip: for centre-facing circles remember \"Left = Clockwise\"; draw the arrow once and reuse it."
+      },
+      {
+        "q": "Who sits opposite H?",
+        "options": [
+          "G",
+          "D",
+          "E",
+          "F",
+          "C"
+        ],
+        "answer": 1,
+        "check": "S[(S.indexOf('H') + 4) % 8]",
+        "solution": "Clockwise order (B opposite A, E left of B, D third left of B, G between E and D, C second right of B, H kept away from A): A, F, C, H, B, E, G, D.\nIn an 8-seat circle the opposite seat is 4 places away.\nFour places clockwise from H: B, E, G, D → D sits opposite H.\nTip: list the circle clockwise in one line; opposite = 4 steps ahead in that line."
+      },
+      {
+        "q": "What is the position of G with respect to A?",
+        "options": [
+          "Second to the left",
+          "Third to the right",
+          "Immediate right",
+          "Second to the right",
+          "Opposite"
+        ],
+        "answer": 3,
+        "check": "['Same person','Immediate left','Second to the left','Third to the left','Opposite','Third to the right','Second to the right','Immediate right'][(S.indexOf('G') - S.indexOf('A') + 8) % 8]",
+        "solution": "Clockwise order from the clues: A, F, C, H, B, E, G, D.\nGoing anticlockwise (towards A's right) from A: D is 1st, G is 2nd.\nSo G is second to the right of A (equivalently sixth to the left).\nTip: count the shorter way round and use the matching direction — anticlockwise = right for centre-facing people."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "blood-relation",
+    "q": "A is the brother of B. B is the daughter of C. C is the wife of D. E is the father of D. How is A related to E?",
+    "options": [
+      "Son",
+      "Grandson",
+      "Nephew",
+      "Brother",
+      "Son-in-law"
+    ],
+    "answer": 1,
+    "check": "(() => { const P = {}; const get = n => P[n] ??= { n, g: null, par: new Set(), sp: null };\nconst sib = (a, b) => { const A = get(a), B = get(b); if (!A.par.size && !B.par.size) { const v = get('_' + a + b); A.par.add(v.n); B.par.add(v.n); } for (const x of [...A.par]) B.par.add(x); for (const x of [...B.par]) A.par.add(x); };\nconst R = { father: (a, b) => { get(a).g = 'M'; get(b).par.add(a) }, mother: (a, b) => { get(a).g = 'F'; get(b).par.add(a) }, son: (a, b) => { get(a).g = 'M'; get(a).par.add(b) }, daughter: (a, b) => { get(a).g = 'F'; get(a).par.add(b) }, brother: (a, b) => { get(a).g = 'M'; sib(a, b) }, sister: (a, b) => { get(a).g = 'F'; sib(a, b) }, wife: (a, b) => { get(a).g = 'F'; get(b).g = 'M'; get(a).sp = b; get(b).sp = a }, husband: (a, b) => { get(a).g = 'M'; get(b).g = 'F'; get(a).sp = b; get(b).sp = a } };\nconst close = () => { for (let k = 0; k < 4; k++) for (const X of Object.values(P)) { for (const p of [...X.par]) { const s = get(p).sp; if (s) X.par.add(s) } for (const Y of Object.values(P)) if (X !== Y && [...X.par].some(p => Y.par.has(p))) for (const p of [...X.par]) Y.par.add(p) } };\nconst rel = (x, y) => { close(); const X = get(x), Y = get(y); const pick = (a, b) => X.g ? (X.g === 'M' ? a : b) : 'Cannot be determined'; const par = n => [...get(n).par]; const shares = (a, b) => a !== b && par(a).some(p => get(b).par.has(p));\n if (Y.par.has(x)) return pick('Father', 'Mother'); if (X.par.has(y)) return pick('Son', 'Daughter'); if (X.sp === y) return pick('Husband', 'Wife'); if (shares(x, y)) return pick('Brother', 'Sister');\n if (par(y).some(p => get(p).par.has(x))) return pick('Grandfather', 'Grandmother'); if (par(x).some(p => get(p).par.has(y))) return pick('Grandson', 'Granddaughter');\n if (par(y).some(p => shares(x, p) || (X.sp && shares(X.sp, p)))) return pick('Uncle', 'Aunt'); if (par(x).some(p => shares(y, p) || (Y.sp && shares(Y.sp, p)))) return pick('Nephew', 'Niece');\n if (Y.sp && get(Y.sp).par.has(x)) return pick('Father-in-law', 'Mother-in-law'); if (X.sp && get(X.sp).par.has(y)) return pick('Son-in-law', 'Daughter-in-law'); return 'Cannot be determined' }; R.brother('A', 'B'); R.daughter('B', 'C'); R.wife('C', 'D'); R.father('E', 'D'); return rel('A', 'E') })()",
+    "solution": "B is the daughter of C, and C is the wife of D → B is a daughter of C and D.\nA is the brother of B → A is a son of C and D.\nE is the father of D → E is the grandfather of D's children.\nA is male and a child of D → A is the grandson of E.\nTip: draw generations in rows (E on top, C–D in the middle, A and B at the bottom); a gap of two rows means grand-."
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "syllogism",
+    "q": "Statements:\nAll rings are chains.\nOnly a few chains are bangles.\nNo bangle is a watch.\nConclusions:\nI. Some chains are not watches.\nII. All rings can be bangles.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 4,
+    "check": "syl(\"Statements:\\nAll rings are chains.\\nOnly a few chains are bangles.\\nNo bangle is a watch.\\nConclusions:\\nI. Some chains are not watches.\\nII. All rings can be bangles.\")",
+    "solution": "\"Only a few chains are bangles\" = some chains are bangles and some chains are not bangles.\nRings sit inside chains; bangles and watches never touch.\nConclusion I: the chains that are bangles cannot be watches → some chains are not watches ✓\nConclusion II: rings may be drawn entirely inside the part of chains that is bangles; no statement stops it, so \"All rings can be bangles\" is possible ✓\nBoth conclusions follow.\nTip: \"Only a few A are B\" stops only \"All A are B\" — a smaller circle inside A is still free to be fully B."
+  },
+  {
+    "id": "floor-colour",
+    "stage": "mains",
+    "year": 2020,
+    "topic": "floor-puzzle",
+    "passage": "Six persons – P, Q, R, S, T and U – live on six different floors of a building (floor 1 is the lowest, floor 6 the top). Each likes a different colour among Red, Blue, Green, Pink, White and Black.\n• T lives on the top floor.\n• R lives on an even-numbered floor, immediately below the person who likes Black.\n• Only one person lives between R and P.\n• U lives immediately below R.\n• S lives below P.\n• The person who likes Green lives immediately below U.\n• Q likes Black.\n• The person who likes White lives immediately below the person who likes Blue.\n• Red is not liked by the person on floor 1.",
+    "solve": "const C = ['Red','Blue','Green','Pink','White','Black']; const out = []; for (const a of perms(['P','Q','R','S','T','U'])) { const f = x => a.indexOf(x) + 1; if (!(f('T') === 6 && f('R') % 2 === 0 && Math.abs(f('R') - f('P')) === 2 && f('U') === f('R') - 1 && f('S') < f('P'))) continue; for (const c of perms(C)) { const g = x => c.indexOf(x) + 1; if (g('Black') === f('R') + 1 && g('Green') === f('U') - 1 && g('Black') === f('Q') && g('White') === g('Blue') - 1 && g('Red') !== 1) out.push({ p: a, c }) } } return out",
+    "grid": "Floor  Person  Colour\n  6      T      Red\n  5      Q      Black\n  4      R      Blue\n  3      U      White\n  2      P      Green\n  1      S      Pink",
+    "questions": [
+      {
+        "q": "Who likes Pink?",
+        "options": [
+          "U",
+          "P",
+          "S",
+          "R",
+          "T"
+        ],
+        "answer": 2,
+        "check": "S.p[S.c.indexOf('Pink')]",
+        "solution": "T = 6. R is on an even floor (2 or 4) with U just below it.\nR = 2 → U = 1, but the Green lover must live just below U — there is no floor 0 ✗.\nSo R = 4, U = 3, and P (one person between R and P) = 2, since floor 6 is T. S below P → S = 1, leaving Q = 5.\nBlack is just above R → floor 5 (Q likes Black ✓). Green is just below U → floor 2 (P).\nLeft: Red, Blue, Pink, White for floors 1, 3, 4, 6. White just below Blue → White 3, Blue 4 (the only consecutive free pair). Red not on floor 1 → Red 6, Pink 1.\nFloor 1 is S → S likes Pink.\nTip: settle the persons first, then fill colours — a \"just below\" colour pair needs two consecutive free floors."
+      },
+      {
+        "q": "How many persons live between U and the person who likes Red?",
+        "options": [
+          "One",
+          "None",
+          "Three",
+          "Two",
+          "Four"
+        ],
+        "answer": 3,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][Math.abs(S.p.indexOf('U') - S.c.indexOf('Red')) - 1]",
+        "solution": "Persons (floor 1→6): S, P, U, R, Q, T — R = 4 is forced because R = 2 leaves no floor below U for Green.\nColours (floor 1→6): Pink, Green, White, Blue, Black, Red — White/Blue is the only consecutive free pair (3, 4), and Red cannot be on floor 1.\nU is on floor 3; Red is on floor 6 (T).\nBetween floors 3 and 6 are floors 4 and 5 → two persons (R and Q).\nTip: persons between = difference of floors − 1."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "data-sufficiency",
+    "q": "Among five friends A, B, C, D and E, who is the tallest?\nI. A is taller than B and C but shorter than D.\nII. E is shorter than C.",
+    "options": [
+      "The data in statement I alone are sufficient, while the data in statement II alone are not sufficient",
+      "The data in statement II alone are sufficient, while the data in statement I alone are not sufficient",
+      "The data either in statement I alone or in statement II alone are sufficient",
+      "The data in both statements I and II together are not sufficient",
+      "The data in both statements I and II together are necessary"
+    ],
+    "answer": 4,
+    "check": "manual",
+    "solution": "From I: D > A > B and A > C. D is taller than A, B and C, but E is not mentioned → I alone is not sufficient.\nFrom II: only E < C is known → II alone is not sufficient.\nTogether: E < C < A < D, and B < A < D → D is taller than everyone.\nSo both statements together are necessary.\nTip: for \"who is tallest\", every person must be compared, directly or through a chain, with the candidate."
+  }
+]

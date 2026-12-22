@@ -1,0 +1,132 @@
+[
+  {
+    "id": "linear6",
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "seating-linear",
+    "passage": "Six persons – P, Q, R, S, T and U – sit in a straight row, all facing north.\n• R sits at one of the extreme ends.\n• Only two persons sit between R and T.\n• U sits immediately to the right of T.\n• Q does not sit next to U.\n• P sits immediately to the left of Q.\n• S does not sit at an extreme end.",
+    "solve": "const ppl = ['P','Q','R','S','T','U']; return perms(ppl).filter(a => { const p = x => a.indexOf(x); return (p('R') === 0 || p('R') === 5) && Math.abs(p('R') - p('T')) === 3 && p('U') === p('T') + 1 && Math.abs(p('Q') - p('U')) > 1 && p('P') === p('Q') - 1 && p('S') !== 0 && p('S') !== 5 })",
+    "grid": "Seat:  1  2  3  4  5  6   (left → right, all face north)\n       P  Q  T  U  S  R",
+    "questions": [
+      {
+        "q": "Who sits at the right end of the row?",
+        "options": [
+          "U",
+          "S",
+          "R",
+          "Q",
+          "P"
+        ],
+        "answer": 2,
+        "check": "S[5]",
+        "solution": "Number the seats 1–6 from left to right. Everyone faces north, so their right is your right.\nR is at an end with exactly two people between R and T → (R, T) = (1, 4) or (6, 3).\nU is immediately right of T → Case 1: R=1, T=4, U=5. Case 2: R=6, T=3, U=4.\nCase 1: seats 2, 3, 6 are free. P–Q must be a pair of neighbours → P=2, Q=3, leaving S=6 (an end) ✗. Also Q=3 is not next to U=5, but S at an end breaks the last clue, so Case 1 fails.\nCase 2: seats 1, 2, 5 are free. P–Q neighbours → P=1, Q=2; S=5 (not an end) ✓; Q=2 is not next to U=4 ✓.\nFinal row: P Q T U S R → R is at the right end.\nTip: start with the clue that fixes an END plus a GAP — it leaves only two cases to test."
+      },
+      {
+        "q": "How many persons sit between P and U?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "None",
+          "Four"
+        ],
+        "answer": 1,
+        "check": "['None','One','Two','Three','Four'][Math.abs(S.indexOf('P') - S.indexOf('U')) - 1]",
+        "solution": "From the final row P Q T U S R (worked out in the first question of this set):\nP is in seat 1 and U is in seat 4.\nPersons between them: Q and T → two persons.\nTip: persons between seats a and b = |a − b| − 1 = |1 − 4| − 1 = 2."
+      },
+      {
+        "q": "Who sits immediately to the left of S?",
+        "options": [
+          "T",
+          "R",
+          "Q",
+          "U",
+          "P"
+        ],
+        "answer": 3,
+        "check": "S[S.indexOf('S') - 1]",
+        "solution": "Final row (left → right): P Q T U S R.\nS is in seat 5; facing north, its left is seat 4.\nSeat 4 is U → U sits immediately to the left of S."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "syllogism",
+    "q": "Statements:\nOnly a few cups are plates.\nAll plates are bowls.\nNo bowl is a spoon.\nConclusions:\nI. Some cups are not spoons.\nII. All cups being bowls is a possibility.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 4,
+    "check": "syl(\"Statements:\\nOnly a few cups are plates.\\nAll plates are bowls.\\nNo bowl is a spoon.\\nConclusions:\\nI. Some cups are not spoons.\\nII. All cups can be bowls.\")",
+    "solution": "Draw the picture: 'Only a few cups are plates' = some cups ARE plates and some cups are NOT plates.\nAll plates lie inside bowls; bowls and spoons do not touch at all.\nConclusion I: the cups that are plates are inside bowls, and no bowl is a spoon → those cups are not spoons. 'Some cups are not spoons' follows ✓\nConclusion II: the cups that are not plates are free — we may draw all of them inside bowls without breaking any statement. So 'All cups are bowls' is possible ✓\nBoth conclusions follow.\nTip: 'Only a few X are Y' blocks only 'All X are Y' (and 'No X is Y'); it does not stop X from fully entering a bigger circle like bowls."
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "direction",
+    "q": "Ankit starts from point X and walks 6 m towards North. He turns right and walks 5 m, then turns right again and walks 14 m. Finally he turns left and walks 10 m to reach point Y. How far and in which direction is point Y from point X?",
+    "options": [
+      "15 m, South-East",
+      "17 m, South-East",
+      "17 m, North-East",
+      "13 m, South-West",
+      "17 m, South"
+    ],
+    "answer": 1,
+    "check": "(() => { const [x, y] = walk('N6 E5 S14 E10'); return dist(x, y) + ' m, ' + dirOf(x, y) })()",
+    "solution": "Track the moves: North 6 → right turn from North = East 5 → right turn from East = South 14 → left turn from South = East 10.\nNorth–South total: 6 up, 14 down → 8 m South of X.\nEast–West total: 5 + 10 = 15 m East of X.\nDistance = √(15² + 8²) = √(225 + 64) = √289 = 17 m.\nY is both South and East of X → South-East.\nTip: add all N–S moves and all E–W moves separately, then use Pythagoras (8-15-17 is a common triple)."
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "data-sufficiency",
+    "q": "Five friends – P, Q, R, S and T – are of different heights. Who is the tallest?\nI. P is taller than Q and R, and S is shorter than T.\nII. T is taller than P and S; Q is shorter than T, and R is shorter than Q.",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not sufficient",
+      "Statement II alone is sufficient, but statement I alone is not sufficient",
+      "Either statement I alone or statement II alone is sufficient",
+      "Both statements I and II together are needed",
+      "Neither statement I nor II, even together, is sufficient"
+    ],
+    "answer": 1,
+    "check": "(() => { const P = perms([\"P\",\"Q\",\"R\",\"S\",\"T\"]); const i = (a, x) => a.indexOf(x); const I = a => i(a,'P') < i(a,'Q') && i(a,'P') < i(a,'R') && i(a,'T') < i(a,'S'); const II = a => i(a,'T') < i(a,'P') && i(a,'T') < i(a,'S') && i(a,'T') < i(a,'Q') && i(a,'Q') < i(a,'R'); const ans = f => { const s = new Set(P.filter(f).map(a => a[0])); return s.size === 1 }; const a1 = ans(I), a2 = ans(II), ab = ans(a => I(a) && II(a)); const D = [\"Statement I alone is sufficient, but statement II alone is not sufficient\",\"Statement II alone is sufficient, but statement I alone is not sufficient\",\"Either statement I alone or statement II alone is sufficient\",\"Both statements I and II together are needed\",\"Neither statement I nor II, even together, is sufficient\"]; return a1 && a2 ? D[2] : a1 ? D[0] : a2 ? D[1] : ab ? D[3] : D[4] })()",
+    "solution": "Write arrangements from tallest to shortest.\nStatement I: P > Q, P > R and T > S. The tallest could be P or T — not fixed ✗\nStatement II: T > P, T > S, T > Q and Q > R, so T > R as well → T is taller than all four others ✓\nSo statement II alone is sufficient and statement I alone is not.\nTip: for \"who is tallest\", a statement is enough only if ONE person is shown taller than every other person, directly or through a chain."
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "syllogism",
+    "q": "Statements:\nAll apples are mangoes.\nSome mangoes are grapes.\nNo grape is a lemon.\nConclusions:\nI. Some apples being lemons is a possibility.\nII. All grapes being apples is a possibility.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 3,
+    "check": "syl(\"Statements:\\nAll apples are mangoes.\\nSome mangoes are grapes.\\nNo grape is a lemon.\\nConclusions:\\nI. Some apples can be lemons.\\nII. All grapes can be apples.\")",
+    "solution": "Basic picture: Apples inside Mangoes; Mangoes overlap Grapes; Grapes and Lemons never touch.\nConclusion I: apples have no stated link with grapes or lemons, so lemons can overlap apples without breaking any statement → possible ✓\nConclusion II: grapes may lie fully inside apples (and so inside mangoes); \"some mangoes are grapes\" still holds and lemons stay apart → possible ✓\nBoth possibilities can be drawn, so both conclusions follow.\nTip: for \"possibility\" conclusions, try to draw ONE valid picture where it is true; it fails only if some statement forbids it."
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "critical",
+    "q": "A city's metro ridership rose by 30% in the year after it introduced a single travel card valid on both the metro and city buses. Officials concluded that the common card caused the rise in ridership.\nWhich of the following, if true, most strengthens the officials' conclusion?",
+    "options": [
+      "Metro fares were increased slightly during the same year.",
+      "Ridership on similar metro lines in other cities without such a card stayed almost flat during the same year.",
+      "Bus ridership in the city also rose by 5% during the year.",
+      "Many commuters say they prefer travelling by car during the monsoon.",
+      "The metro added two new stations in the following year."
+    ],
+    "answer": 1,
+    "check": "manual",
+    "solution": "The conclusion says the CARD caused the rise. To strengthen it, rule out other explanations.\nOption 2: comparable metros without the card saw no growth → the rise is unlikely to be a general trend, pointing to the card ✓\nOption 1 (fare increase) would normally reduce ridership — it does not support the card as the cause.\nOption 3 shows a small bus rise, which says little about why the metro grew; options 4 and 5 are irrelevant (another mode / a later year).\nSo option 2 strengthens the conclusion most.\nTip: a \"control group\" fact (same situation, cause absent, effect absent) is the strongest kind of strengthener."
+  }
+]

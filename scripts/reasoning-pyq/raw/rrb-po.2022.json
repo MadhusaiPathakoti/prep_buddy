@@ -1,0 +1,134 @@
+[
+  {
+    "id": "row8",
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "seating-linear",
+    "passage": "Eight persons – A, B, C, D, E, F, G and H – sit in a straight row, all facing north.\n• B sits fourth from the left end.\n• Only two persons sit between B and E.\n• C sits immediately to the right of E.\n• H sits immediately to the left of E.\n• A sits second to the left of B.\n• G sits immediately to the left of B.\n• F does not sit at an extreme end.",
+    "solve": "return perms(['A','B','C','D','E','F','G','H']).filter(a=>{const p=x=>a.indexOf(x); return p('B')===3 && Math.abs(p('B')-p('E'))===3 && p('C')===p('E')+1 && p('H')===p('E')-1 && p('A')===p('B')-2 && p('G')===p('B')-1 && p('F')!==0 && p('F')!==7})",
+    "grid": "Seat:  1  2  3  4  5  6  7  8   (left → right, all face north)\n       D  A  G  B  F  H  E  C",
+    "questions": [
+      {
+        "q": "How many persons sit to the right of F?",
+        "options": [
+          "Two",
+          "Four",
+          "One",
+          "Three",
+          "Five"
+        ],
+        "answer": 3,
+        "solution": "Number the seats 1–8 from the left; facing north, right is your right.\nB = 4. E is 3 seats from B → E = 1 or 7. C is immediately right of E.\nIf E = 1, there is no seat to E's left for H ✗. So E = 7, C = 8, H = 6.\nA is second to the left of B → A = 2; G immediately left of B → G = 3.\nSeats 1 and 5 remain for D and F; F is not at an end → F = 5, D = 1.\nRow: D A G B F H E C. To the right of F: H, E, C → three persons.\nTip: \"H sits immediately to the left of E\" rules out E at the left end at once — use such clues to kill end-seat cases.",
+        "check": "['None','One','Two','Three','Four','Five'][7-S.indexOf('F')]"
+      },
+      {
+        "q": "Who sits third to the left of H?",
+        "options": [
+          "A",
+          "G",
+          "B",
+          "D",
+          "F"
+        ],
+        "answer": 1,
+        "solution": "Arrange the row: B is 4th from the left; E is two seats away from B with C immediately to its right (E = 7, C = 8, since E = 1 leaves no seat to E's left for H); H immediately left of E (seat 6); A second to the left of B (seat 2); G immediately left of B (seat 3); F not at an end → F = 5, D = 1.\nFinal row (left → right): D A G B F H E C.\nH is in seat 6; third to the left is seat 6 − 3 = 3.\nSeat 3 is G.\nTip: facing north, \"k-th to the left\" of seat n is seat n − k.",
+        "check": "S[S.indexOf('H')-3]"
+      },
+      {
+        "q": "Which pair of persons sits at the two extreme ends of the row?",
+        "options": [
+          "A and C",
+          "D and E",
+          "D and C",
+          "G and C",
+          "D and H"
+        ],
+        "answer": 2,
+        "solution": "Arrange the row: B is 4th from the left; E is two seats away from B with C immediately to its right (E = 7, C = 8, since E = 1 leaves no seat to E's left for H); H immediately left of E (seat 6); A second to the left of B (seat 2); G immediately left of B (seat 3); F not at an end → F = 5, D = 1.\nFinal row (left → right): D A G B F H E C.\nLeft end (seat 1) = D, right end (seat 8) = C.\nThe pair at the extreme ends is D and C.\nTip: when a clue says someone is \"not at an end\", the end seats are usually filled last — keep them for the end of your working.",
+        "check": "S[0]+' and '+S[7]"
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "order-ranking",
+    "q": "In a row of students, Kiran is 14th from the left end and Varun is 9th from the right end. When they interchange their positions, Kiran becomes 22nd from the left end. How many students are there in the row?",
+    "options": [
+      "31",
+      "29",
+      "32",
+      "30",
+      "28"
+    ],
+    "answer": 3,
+    "solution": "After the interchange Kiran takes Varun's old seat.\nVarun's old seat was 9th from the right, and now Kiran there is 22nd from the left.\nSo one seat is 22nd from the left and 9th from the right.\nTotal = 22 + 9 − 1 = 30 students.\nKiran's old position (14th from the left) is not needed for this question.\nTip: total = (position from left) + (position from right) − 1, using the SAME person's two positions.",
+    "check": "22+9-1"
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "coding-decoding",
+    "q": "In a certain code language, \"GARDEN\" is written as \"HZSCFM\". How will \"MARKET\" be written in that code language?",
+    "options": [
+      "NBSJFU",
+      "NZSJFS",
+      "LZSJDS",
+      "NZQLFS",
+      "NZSLFS"
+    ],
+    "answer": 1,
+    "solution": "Compare GARDEN with HZSCFM letter by letter:\nG→H (+1), A→Z (−1), R→S (+1), D→C (−1), E→F (+1), N→M (−1).\nRule: letters in odd places move one step forward, letters in even places move one step back.\nMARKET: M→N, A→Z, R→S, K→J, E→F, T→S.\nCode = NZSJFS.\nTip: when the code alternates, write +1/−1 under each position once and reuse it; A − 1 wraps to Z.",
+    "check": "'MARKET'.split('').map((c,i)=>letter(pos(c)+(i%2===0?1:-1))).join('')"
+  },
+  {
+    "id": "month6",
+    "stage": "mains",
+    "year": 2022,
+    "topic": "scheduling",
+    "passage": "Six persons – P, Q, R, S, T and U – have meetings with a bank manager in three months of the same year: March, June and September. In each month there are two meetings, one on the 8th and one on the 19th. Only one person meets on each date.\n• P has a meeting on the 8th of a month that has 30 days.\n• Only one person has a meeting between P and S.\n• Q has a meeting immediately before S.\n• R and T have meetings in the same month.\n• R has a meeting before T.\n• U does not have a meeting in March.",
+    "solve": "return perms(['P','Q','R','S','T','U']).filter(a=>{const i=x=>a.indexOf(x); const m=x=>Math.floor(i(x)/2); return (i('P')===2||i('P')===4) && Math.abs(i('P')-i('S'))===2 && i('Q')===i('S')-1 && m('R')===m('T') && i('R')<i('T') && m('U')!==0})",
+    "grid": "Date          Person\n8 March       R\n19 March      T\n8 June        P\n19 June       Q\n8 September   S\n19 September  U",
+    "questions": [
+      {
+        "q": "Who has a meeting on 19 June?",
+        "options": [
+          "S",
+          "U",
+          "T",
+          "Q",
+          "P"
+        ],
+        "answer": 3,
+        "solution": "Order of dates: 8 Mar, 19 Mar, 8 Jun, 19 Jun, 8 Sep, 19 Sep. 30-day months here are June and September → P = 8 June or 8 September.\nCase P = 8 Sep: S is two places away → S = 8 June, Q = 19 March. Then March and June each have only one free date, so R and T cannot share a month ✗.\nCase P = 8 June: S = 8 March (Q would have no earlier date ✗) or S = 8 September with Q = 19 June ✓.\nFree dates: 8 Mar, 19 Mar, 19 Sep. R and T share a month → March (R on 8th, T on 19th); U = 19 September.\nThe person on 19 June is Q.\nTip: in month–date puzzles, write all slots in time order first and treat \"before/after\" as positions in that list.",
+        "check": "S[3]"
+      },
+      {
+        "q": "How many persons have meetings between T and S?",
+        "options": [
+          "One",
+          "Three",
+          "Two",
+          "None",
+          "Four"
+        ],
+        "answer": 2,
+        "solution": "Work out the schedule: P is on the 8th of a 30-day month (June or September); one person between P and S; Q just before S; R and T in the same month with R first; U not in March.\nOnly P = 8 June works, giving Q = 19 June and S = 8 September; R and T take March (R first), U = 19 September.\nTime order: R (8 Mar), T (19 Mar), P (8 Jun), Q (19 Jun), S (8 Sep), U (19 Sep).\nBetween T and S: P and Q → two persons.\nTip: count positions in the time list, not months.",
+        "check": "['None','One','Two','Three','Four'][Math.abs(S.indexOf('T')-S.indexOf('S'))-1]"
+      },
+      {
+        "q": "On which date does T have the meeting?",
+        "options": [
+          "8 March",
+          "19 June",
+          "19 March",
+          "8 September",
+          "19 September"
+        ],
+        "answer": 2,
+        "solution": "Work out the schedule: P is on the 8th of a 30-day month (June or September); one person between P and S; Q just before S; R and T in the same month with R first; U not in March.\nP = 8 September fails (R and T cannot share a month), so P = 8 June, Q = 19 June, S = 8 September.\nOnly March has both dates free, so R and T meet in March.\nR meets before T → R = 8 March, T = 19 March (U takes 19 September).\nT meets on 19 March.\nTip: a \"same month\" pair needs a month with both dates free — look for that month first.",
+        "check": "[\"8 March\",\"19 March\",\"8 June\",\"19 June\",\"8 September\",\"19 September\"][S.indexOf('T')]"
+      }
+    ]
+  }
+]

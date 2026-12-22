@@ -1,0 +1,137 @@
+[
+  {
+    "id": "linear7",
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "seating-linear",
+    "passage": "Seven persons – J, K, L, M, N, O and P – sit in a straight row, all facing north.\n• L sits exactly in the middle of the row.\n• Only two persons sit between L and N.\n• K sits immediately to the left of N.\n• M sits at one of the extreme ends.\n• Only one person sits between M and O.\n• J does not sit next to K.",
+    "solve": "return perms(['J','K','L','M','N','O','P']).filter(a => { const p = x => a.indexOf(x); return p('L') === 3 && Math.abs(p('L') - p('N')) === 3 && p('K') === p('N') - 1 && (p('M') === 0 || p('M') === 6) && Math.abs(p('M') - p('O')) === 2 && Math.abs(p('J') - p('K')) > 1 })",
+    "grid": "Seat:  1  2  3  4  5  6  7   (left → right, all face north)\n       M  J  O  L  P  K  N",
+    "questions": [
+      {
+        "q": "Who sits second to the right of O?",
+        "options": [
+          "L",
+          "K",
+          "J",
+          "P",
+          "N"
+        ],
+        "answer": 3,
+        "check": "S[S.indexOf('O') + 2]",
+        "solution": "Number seats 1–7 from the left; facing north, right = towards seat 7.\nL is in the middle → seat 4. Two persons between L and N → N = 1 or 7.\nK is immediately left of N, so N cannot be in seat 1 → N = 7, K = 6.\nM is at an extreme end; seat 7 is taken → M = 1. One person between M and O → O = 3.\nSeats 2 and 5 remain for J and P. J is not next to K (seat 6) → J = 2, P = 5.\nRow: M J O L P K N. Second to the right of O (seat 3) is seat 5 → P.\nTip: 'immediately to the left of N' rules out N at the left end — use such clues to kill cases fast."
+      },
+      {
+        "q": "How many persons sit to the right of J?",
+        "options": [
+          "Four",
+          "Three",
+          "Six",
+          "Two",
+          "Five"
+        ],
+        "answer": 4,
+        "check": "['None','One','Two','Three','Four','Five','Six'][6 - S.indexOf('J')]",
+        "solution": "L is in seat 4; N is three seats away and has K on its left → N = 7, K = 6.\nM takes the other end, seat 1; O is two seats from M → O = 3.\nJ cannot be next to K, so of seats 2 and 5, J = 2 and P = 5.\nRow (left → right): M J O L P K N.\nJ is in seat 2, so seats 3 to 7 are on his right → five persons.\nTip: persons to the right of seat s in a row of n = n − s."
+      },
+      {
+        "q": "Who sits exactly midway between L and K?",
+        "options": [
+          "P",
+          "O",
+          "N",
+          "J",
+          "M"
+        ],
+        "answer": 0,
+        "check": "S[(S.indexOf('L') + S.indexOf('K')) / 2]",
+        "solution": "Fix L in the middle (seat 4). N is three seats from L with K immediately on its left → N = 7, K = 6.\nM at the free end → seat 1; O one seat apart from M → seat 3.\nJ must avoid K → J = 2, P = 5.\nRow: M J O L P K N.\nL is in seat 4 and K in seat 6; the seat midway is seat 5 → P.\nTip: the seat midway between seats a and b is (a + b) / 2."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "direction",
+    "q": "Asha walks 10 m towards north, turns right and walks 6 m, turns right again and walks 4 m, then turns left and walks 2 m. How far and in which direction is she now from her starting point?",
+    "options": [
+      "8 m East",
+      "10 m South-East",
+      "10 m North-East",
+      "14 m North-East",
+      "6 m North"
+    ],
+    "answer": 2,
+    "check": "(() => { const [x, y] = walk('N10 E6 S4 E2'); return dist(x, y) + ' m ' + dirOf(x, y) })()",
+    "solution": "Start at (0, 0). 10 m north → (0, 10).\nRight from north is east: 6 m → (6, 10).\nRight from east is south: 4 m → (6, 6).\nLeft from south is east: 2 m → (8, 6).\nShe is 8 m east and 6 m north of the start → distance = √(8² + 6²) = √100 = 10 m, direction North-East.\nTip: 6–8–10 and 3–4–5 triangles appear again and again in direction questions."
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "alphanumeric",
+    "q": "Study the following arrangement:\nR 4 % K 7 @ B 2 E # 9 M & U 3 H $ 6 Z\nHow many numbers are there in the arrangement, each of which is immediately preceded by a letter and immediately followed by a symbol?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2",
+      "0"
+    ],
+    "answer": 3,
+    "check": "(() => { const s = 'R 4 % K 7 @ B 2 E # 9 M & U 3 H $ 6 Z'.split(' '); const L = t => /^[A-Z]$/.test(t), N = t => /^\\d$/.test(t), Y = t => !L(t) && !N(t); let c = 0; for (let i = 1; i < s.length - 1; i++) if (N(s[i]) && L(s[i - 1]) && Y(s[i + 1])) c++; return c })()",
+    "solution": "Look at each number with its neighbours (letter before, symbol after):\nR 4 % → letter, number, symbol ✓\nK 7 @ → letter, number, symbol ✓\nB 2 E → followed by a letter ✗;  # 9 M → preceded by a symbol ✗\nU 3 H → followed by a letter ✗;  $ 6 Z → preceded by a symbol ✗\nCount = 2.\nTip: scan only the numbers (there are fewer of them) and check their two neighbours."
+  },
+  {
+    "id": "box6",
+    "stage": "mains",
+    "year": 2021,
+    "topic": "box-puzzle",
+    "passage": "Six boxes – A, B, C, D, E and F – are kept one above another (position 1 is the bottom, position 6 the top). Each box has a different colour: Red, Blue, Green, Yellow, White and Pink.\n• Box C is kept at the bottom.\n• Box E is kept at an even-numbered position, immediately above the Green box.\n• Two boxes are kept between the Green box and box D.\n• The Yellow box is kept immediately below box D.\n• Box A is kept immediately below box E.\n• Box F is Red and is kept below box A.\n• The White box is kept below the Red box.\n• The Pink box is kept above the Green box, but not at the top.",
+    "solve": "const out = []; for (const b of perms(['A','B','C','D','E','F'])) { const pb = x => b.indexOf(x); if (pb('C') !== 0 || pb('A') !== pb('E') - 1 || pb('F') > pb('A') || pb('E') % 2 !== 1) continue; for (const c of perms(['Red','Blue','Green','Yellow','White','Pink'])) { const pc = x => c.indexOf(x); if (c[pb('F')] !== 'Red') continue; if (pc('Green') !== pb('E') - 1) continue; if (Math.abs(pc('Green') - pb('D')) !== 3) continue; if (pc('Yellow') !== pb('D') - 1) continue; if (pc('White') > pc('Red')) continue; if (!(pc('Pink') > pc('Green') && pc('Pink') !== 5)) continue; out.push({ b, c }) } } return out",
+    "grid": "Pos  Box  Colour\n 6    D   Blue\n 5    B   Yellow\n 4    E   Pink\n 3    A   Green\n 2    F   Red\n 1    C   White",
+    "questions": [
+      {
+        "q": "Which box is Pink?",
+        "options": [
+          "B",
+          "A",
+          "D",
+          "C",
+          "E"
+        ],
+        "answer": 4,
+        "check": "S.b[S.c.indexOf('Pink')]",
+        "solution": "E is at an even position with Green just below it, and A is just below E → A is Green.\nCase E = 2: A would have to be at position 1, which is C's place ✗.\nCase E = 6: Green = 5; the Pink box must be above Green but not at the top → impossible ✗.\nCase E = 4: A = 3 (Green). D is three places from Green → D = 6, and Yellow = 5.\nF is Red and below A → F = 2 (C is at 1). B takes position 5 (Yellow).\nWhite is below Red → White = 1 (C). Pink is above Green but not at the top → Pink = 4 (E), and Blue = 6 (D).\nSo box E is Pink.\nTip: when a box is fixed 'immediately below/above' another, test the few positions of that block first."
+      },
+      {
+        "q": "How many boxes are kept between the White box and box B?",
+        "options": [
+          "Two",
+          "One",
+          "Three",
+          "Four",
+          "None"
+        ],
+        "answer": 2,
+        "check": "['None','One','Two','Three','Four'][Math.abs(S.c.indexOf('White') - S.b.indexOf('B')) - 1]",
+        "solution": "E must be at position 4 (position 2 would push A onto C's place at the bottom; position 6 leaves no room for Pink above Green but below the top), so A = 3 and A is Green.\nD is three places above Green → D = 6; Yellow = 5. F (Red) is below A → F = 2; B = 5.\nWhite is below Red → White = 1, i.e. box C. Pink = 4 (E) and Blue = 6 (D).\nWhite box is at position 1 and box B at position 5.\nBoxes between them: positions 2, 3, 4 → three boxes.\nTip: keep a two-column grid (box, colour) — box-with-attribute puzzles are just two linked orders."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "syllogism",
+    "q": "Statements:\nSome boxes are cartons.\nAll cartons are crates.\nOnly a few crates are bags.\nConclusions:\nI. Some boxes are crates.\nII. All cartons being bags is a possibility.",
+    "options": [
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows"
+    ],
+    "answer": 1,
+    "check": "syl(\"Statements:\\nSome boxes are cartons.\\nAll cartons are crates.\\nOnly a few crates are bags.\\nConclusions:\\nI. Some boxes are crates.\\nII. All cartons can be bags.\")",
+    "solution": "Some boxes are cartons and every carton is a crate → those boxes are crates, so 'Some boxes are crates' follows ✓\n'Only a few crates are bags' means some crates are bags and some crates are NOT bags.\nFor conclusion II, draw all cartons inside the crate–bag overlap, and keep some other crates outside bags. Every statement still holds, so 'all cartons are bags' is possible ✓\nBoth conclusions follow.\nTip: 'Only a few X are Y' only forces some X to stay outside Y — a smaller group inside X can still lie wholly inside Y."
+  }
+]

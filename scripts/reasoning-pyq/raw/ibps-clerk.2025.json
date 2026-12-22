@@ -1,0 +1,116 @@
+[
+  {
+    "id": "height6",
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "misc-puzzle",
+    "passage": "Six friends – A, B, C, D, E and F – are of different heights.\n• B is taller than F but shorter than D.\n• A is shorter than F.\n• Only three persons are taller than A.\n• C is the shortest of all.",
+    "solve": "return perms(['A','B','C','D','E','F']).filter(a => { const r = x => a.indexOf(x); return r('D') < r('B') && r('B') < r('F') && r('F') < r('A') && r('A') === 3 && r('C') === 5 })",
+    "grid": "Tallest → shortest:\nD > B > F > A > E > C",
+    "questions": [
+      {
+        "q": "Who is the second tallest?",
+        "options": [
+          "F",
+          "D",
+          "A",
+          "E",
+          "B"
+        ],
+        "check": "S[1]",
+        "solution": "From the first two clues: D > B > F > A.\nOnly three persons are taller than A → A is 4th tallest, and those three must be D, B and F.\nC is the shortest → 6th. E takes the remaining 5th place.\nOrder: D > B > F > A > E > C.\nThe second tallest is B.\nTip: combine the comparison chain with the 'exactly n taller' clue — it fixes the whole top part at once.",
+        "answer": 4
+      },
+      {
+        "q": "How many persons are shorter than F?",
+        "options": [
+          "Two",
+          "Four",
+          "Three",
+          "One",
+          "None"
+        ],
+        "check": "['None','One','Two','Three','Four','Five','Six'][5 - S.indexOf('F')]",
+        "solution": "Chain: D > B > F > A. Exactly three persons are taller than A, so A is 4th and D, B, F are the top three.\nC is the shortest (6th), so E is 5th.\nOrder: D, B, F, A, E, C.\nShorter than F: A, E, C → three persons.\nTip: in a ranking of n, persons shorter than the k-th person = n − k = 6 − 3 = 3.",
+        "answer": 2
+      },
+      {
+        "q": "Who is immediately taller than E?",
+        "options": [
+          "A",
+          "C",
+          "F",
+          "B",
+          "D"
+        ],
+        "check": "S[S.indexOf('E') - 1]",
+        "solution": "D > B > F > A from the comparisons.\nA has exactly three persons taller → A is 4th; C is 6th (shortest), so E is 5th.\nOrder: D > B > F > A > E > C.\nThe person just above E (5th) is A (4th).\nTip: after fixing a ranking, write it in one line — 'immediately taller' is simply the name to the left.",
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "coding-decoding",
+    "q": "In a certain code language:\n'gold silver coin' is written as 'mo ta ri',\n'coin bank note' is written as 'ri ka su',\n'note gold paper' is written as 'su ta ve'.\nWhat is the code for 'silver'?",
+    "options": [
+      "ta",
+      "ri",
+      "mo",
+      "ka",
+      "Cannot be determined"
+    ],
+    "check": "(() => { const s = [['gold silver coin', 'mo ta ri'], ['coin bank note', 'ri ka su'], ['note gold paper', 'su ta ve']].map(([w, c]) => [w.split(' '), c.split(' ')]); const known = {}; for (let k = 0; k < 5; k++) for (const [ws] of s) for (const w of ws) { const rows = s.filter(([x]) => x.includes(w)); let set = rows[0][1].slice(); for (const [, cs] of rows.slice(1)) set = set.filter(c => cs.includes(c)); set = set.filter(x => !Object.entries(known).some(([kw, kc]) => kw !== w && kc === x)); if (set.length === 1) known[w] = set[0]; } return known.silver ?? 'Cannot be determined'; })()",
+    "solution": "gold is in lines 1 and 3; the common code is 'ta' → gold = ta.\ncoin is in lines 1 and 2; the common code is 'ri' → coin = ri.\nLine 1 'gold silver coin' = 'mo ta ri'. Remove ta (gold) and ri (coin) → silver = mo.\n(Similarly note = su, bank = ka, paper = ve.)\nTip: a word appearing in two sentences takes the code common to both; then eliminate inside the remaining sentence.",
+    "answer": 2
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "word-letter",
+    "q": "Consider the numbers: 482 735 619 357 926\nIf the first and third digits of each number are interchanged, what is the sum of the digits of the second highest number thus formed?",
+    "options": [
+      "16",
+      "17",
+      "15",
+      "14",
+      "13"
+    ],
+    "check": "(() => { const n = [482,735,619,357,926].map(x => String(x)).map(s => Number(s[2] + s[1] + s[0])).sort((a, b) => b - a); return String(n[1]).split('').reduce((t, d) => t + Number(d), 0); })()",
+    "solution": "Interchange first and third digits: 482 → 284, 735 → 537, 619 → 916, 357 → 753, 926 → 629.\nArrange the new numbers: 916 > 753 > 629 > 537 > 284.\nThe second highest is 753.\nSum of its digits = 7 + 5 + 3 = 15.\nTip: after the swap, compare only the new first digits (9, 7, 6, 5, 2) — the order is clear without writing everything.",
+    "answer": 2
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "inequality",
+    "q": "In the following question, the symbols %, @, #, $ and & are used with these meanings:\n'P % Q' means P is either greater than or equal to Q.\n'P @ Q' means P is equal to Q.\n'P # Q' means P is greater than Q.\n'P $ Q' means P is either smaller than or equal to Q.\n'P & Q' means P is smaller than Q.\nStatements: D % F, F @ G, G # H, H $ J, J & K\nConclusions:\nI. G # J\nII. K # H",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "check": "ineq2('D ≥ F = G > H ≤ J < K', 'G > J', 'K > H')",
+    "solution": "Decode: D ≥ F, F = G, G > H, H ≤ J, J < K → D ≥ F = G > H ≤ J < K.\nConclusion I (G # J means G > J): G > H but H ≤ J — the signs turn around at H, so G and J cannot be compared ✗\nConclusion II (K # H means K > H): K > J ≥ H → K > H ✓\nOnly II is true.\nTip: once the chain changes direction (> then ≤), the letters on opposite sides of the turn have no definite relation.",
+    "answer": 1
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "critical",
+    "q": "Statement: Several banks have reported a sharp rise in digital payment frauds after a large number of first-time users started using UPI apps.\nWhich of the following courses of action is the most appropriate?",
+    "options": [
+      "Banks should stop allowing UPI payments for new customers.",
+      "All digital payments above ₹100 should be banned.",
+      "Banks should run awareness campaigns on safe digital payment practices for new users.",
+      "Customers who lose money to fraud should be denied further banking services.",
+      "Banks should close their mobile apps until frauds stop."
+    ],
+    "check": "manual",
+    "solution": "A good course of action solves or reduces the problem without causing bigger harm.\nThe frauds are linked to inexperienced first-time users → teaching them safe practices targets the cause ✓\nStopping UPI, banning payments or closing apps are extreme and hurt every honest user ✗\nPunishing victims does nothing to reduce frauds ✗\nTip: reject courses of action that use words like 'ban', 'stop all' or 'close' — exams prefer practical, targeted steps.",
+    "answer": 2
+  }
+]

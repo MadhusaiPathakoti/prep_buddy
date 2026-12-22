@@ -209,6 +209,20 @@ export default function Reasoning() {
         </Link>
       </div>
 
+      <Link
+        to="/reasoning/pyq"
+        className="group mb-6 flex items-center gap-4 rounded-3xl bg-gradient-to-r from-indigo-600 to-violet-600 p-6 text-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+      >
+        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/15 text-2xl">📚</div>
+        <div className="min-w-0 flex-1">
+          <h2 className="text-xl font-bold">Previous Year Questions</h2>
+          <p className="mt-1 text-sm text-indigo-100">
+            SBI, IBPS &amp; IBPS RRB PO / Clerk — Prelims and Mains. Filter by exam and year, star and mark questions learnt, revise later, with step-by-step solutions.
+          </p>
+        </div>
+        <span className="font-semibold transition group-hover:translate-x-0.5">Open →</span>
+      </Link>
+
       <div className="grid gap-5 sm:grid-cols-2">
         {REASONING_GAMES.map((g) => {
           const summary = getSummary(g.id)

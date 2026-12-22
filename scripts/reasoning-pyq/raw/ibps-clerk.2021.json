@@ -1,0 +1,137 @@
+[
+  {
+    "id": "box7",
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "box-puzzle",
+    "passage": "Seven boxes – P, Q, R, S, T, U and V – are kept one above another in a stack. The bottom position is numbered 1 and the top position is numbered 7.\n• Three boxes are kept between R and S, and R is above S.\n• S is kept at an odd-numbered position.\n• U is kept immediately above S.\n• Only one box is kept between U and V.\n• Only one box is kept between Q and V.\n• T is kept somewhere above Q, and Q is not at the top.\n• P is not kept adjacent to R.",
+    "solve": "return perms(['P','Q','R','S','T','U','V']).filter(a => { const f = x => a.indexOf(x) + 1; return f('R') - f('S') === 4 && f('S') % 2 === 1 && f('U') === f('S') + 1 && Math.abs(f('U') - f('V')) === 2 && Math.abs(f('Q') - f('V')) === 2 && f('T') > f('Q') && f('Q') !== 7 && Math.abs(f('P') - f('R')) > 1 })",
+    "grid": "7: T\n6: Q\n5: R\n4: V\n3: P\n2: U\n1: S",
+    "questions": [
+      {
+        "q": "Which box is kept immediately above V?",
+        "options": [
+          "Q",
+          "T",
+          "P",
+          "R",
+          "U"
+        ],
+        "check": "S[S.indexOf('V') + 1]",
+        "solution": "R is 4 positions above S and S is odd → (S, R) = (1, 5) or (3, 7).\nCase S = 3, R = 7: U = 4, so V = 2 or 6. V = 6 needs Q on 4 (taken) or 8 ✗; V = 2 needs Q on 4 (taken) or 0 ✗. Case fails.\nCase S = 1, R = 5: U = 2, V = 4. Q is two away from V → Q = 6 (2 is taken).\nT is above Q → T = 7. P takes 3, which is not next to R (5) ✓.\nStack from bottom: S U P V R Q T. The box immediately above V (4) is R (5).\nTip: begin with the clue that fixes a gap plus odd/even — it leaves just two cases.",
+        "answer": 3
+      },
+      {
+        "q": "How many boxes are kept between P and T?",
+        "options": [
+          "Two",
+          "Four",
+          "None",
+          "Three",
+          "One"
+        ],
+        "check": "['None','One','Two','Three','Four','Five','Six'][S.indexOf('T') - S.indexOf('P') - 1]",
+        "solution": "Only S = 1, R = 5 works (with S = 3, R = 7 there is no place for Q two away from V).\nThen U = 2, V = 4, Q = 6, T = 7 and P = 3.\nP is at 3 and T at 7: boxes between are V (4), R (5) and Q (6).\nSo three boxes lie between P and T.\nTip: boxes between positions a and b = |a − b| − 1.",
+        "answer": 3
+      },
+      {
+        "q": "Which box is kept at the top of the stack?",
+        "options": [
+          "R",
+          "Q",
+          "T",
+          "V",
+          "P"
+        ],
+        "check": "S[6]",
+        "solution": "Try S = 1 or 3 (odd) with R four places above.\nS = 3 puts R on top and U at 4; V must be 2 or 6 and then Q (two away from V) has no free position ✗.\nS = 1: R = 5, U = 2, V = 4, Q = 6. T must be above Q → T = 7.\nP fills position 3.\nSo T is at the top.\nTip: 'X is above Y' with Y already near the top often pins X to the top position.",
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "order-ranking",
+    "q": "In a row of 40 students facing north, Ankit is 14th from the left end and Bina is 9th from the right end. How many students sit between Ankit and Bina?",
+    "options": [
+      "16",
+      "18",
+      "15",
+      "17",
+      "19"
+    ],
+    "check": "(() => { const n = 40, a = 14, b = n - 9 + 1; return b - a - 1; })()",
+    "solution": "Convert Bina's position to one counted from the left: 40 − 9 + 1 = 32nd from the left.\nAnkit is 14th from the left, so Bina is to his right.\nStudents between them = 32 − 14 − 1 = 17.\nTip: position from the other end = total − position + 1; persons between = difference − 1.",
+    "answer": 3
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "coding-decoding",
+    "q": "In a certain code language, 'FLOWER' is written as 'SFXPMG'. How is 'GARDEN' written in that code language?",
+    "options": [
+      "OFESBH",
+      "HBSEFO",
+      "OFEDBH",
+      "MDCQZF",
+      "OEFSBH"
+    ],
+    "check": "'GARDEN'.split('').map(c => letter(pos(c) + 1)).reverse().join('')",
+    "solution": "Compare FLOWER with SFXPMG. Shift each letter of FLOWER one place forward: F→G, L→M, O→P, W→X, E→F, R→S gives GMPXFS.\nReverse GMPXFS → SFXPMG ✓. So the rule is: +1 to each letter, then write the word backwards.\nGARDEN +1 → G→H, A→B, R→S, D→E, E→F, N→O = HBSEFO.\nReverse it → OFESBH.\nTip: if the code's first letter is close to the word's last letter, try 'shift then reverse'.",
+    "answer": 0
+  },
+  {
+    "id": "exam-months",
+    "stage": "mains",
+    "year": 2021,
+    "topic": "scheduling",
+    "passage": "Six persons – H, J, K, L, M and N – have exams in six different months of the same year: January, February, April, June, September and November (in that order). Each likes a different colour among Blue, Red, White, Green, Pink and Black.\n• J has the exam in a month having 30 days, and J likes Green.\n• Only two persons have exams between J and the one who likes Blue.\n• K has the exam immediately after the one who likes Blue.\n• The one who likes White has the exam immediately before J.\n• L likes Pink and has the exam after J.\n• The one who likes Black has the exam after L.\n• H likes neither White nor Black.\n• M has the exam before N, and N does not like Blue.",
+    "solve": "const out = []; const P = perms(['H','J','K','L','M','N']); const C = perms(['Blue','Red','White','Green','Pink','Black']); for (const a of P) { const m = x => a.indexOf(x); if (m('J') < 2 || m('L') <= m('J') || m('M') >= m('N')) continue; for (const c of C) { const k = x => c.indexOf(x); if (k('Green') !== m('J') || Math.abs(m('J') - k('Blue')) !== 3 || m('K') !== k('Blue') + 1 || k('White') !== m('J') - 1 || k('Pink') !== m('L') || k('Black') <= m('L') || k('White') === m('H') || k('Black') === m('H') || k('Blue') === m('N')) continue; out.push({ p: a, c }) } } return out",
+    "grid": "Month      Person  Colour\nJanuary    H       Blue\nFebruary   K       Red\nApril      M       White\nJune       J       Green\nSeptember  L       Pink\nNovember   N       Black",
+    "questions": [
+      {
+        "q": "Who has the exam in June?",
+        "options": [
+          "M",
+          "L",
+          "K",
+          "J",
+          "N"
+        ],
+        "check": "S.p[3]",
+        "solution": "J is in a 30-day month: April, June, September or November.\nL (after J) and the Black-lover (after L) need two later months → J is April or June.\nJ = April: Blue would be 3 places away = November, but K must come right after Blue ✗. So J = June and Blue = January.\nK = February (after Blue), White = April (before J), L = September (Pink), Black = November.\nH, M, N fill January, April, November. H is not White or Black → H = January (Blue); M before N → M = April, N = November; K gets Red.\nSo J has the exam in June.\nTip: clues saying 'after X' and 'after that' push X towards the front — use them to cut cases quickly.",
+        "answer": 3
+      },
+      {
+        "q": "Which colour does the person who has the exam in November like?",
+        "options": [
+          "Pink",
+          "Black",
+          "Red",
+          "Blue",
+          "White"
+        ],
+        "check": "S.c[5]",
+        "solution": "J (Green) must leave two later months for L and the Black-lover, so J is April or June; April fails because Blue would then be November with no month after it for K.\nSo J = June, Blue = January, K = February, White = April, L = September (Pink).\nThe Black-lover is after L → November.\nN takes November (H can't be White or Black, and M is before N).\nSo the November person (N) likes Black.\nTip: a clue chain like 'J → L after J → Black after L' fixes the last months almost immediately.",
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "data-sufficiency",
+    "q": "Question: Among five friends P, Q, R, S and T, who is the tallest?\nStatement I: P is taller than both Q and R, and T is shorter than S.\nStatement II: S is taller than P.",
+    "options": [
+      "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient",
+      "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient",
+      "The data either in statement I alone or in statement II alone are sufficient to answer the question",
+      "The data in both the statements I and II together are not sufficient to answer the question",
+      "The data in both the statements I and II together are necessary to answer the question"
+    ],
+    "check": "manual",
+    "solution": "Statement I alone: P > Q, P > R and S > T, but we do not know how P compares with S → the tallest could be P or S ✗.\nStatement II alone: S > P only; Q, R and T are unknown ✗.\nTogether: S > P > Q, R and S > T → S is taller than everyone.\nBoth statements together are necessary.\nTip: in DS, test each statement alone first; combine only when both fail alone.",
+    "answer": 4
+  }
+]

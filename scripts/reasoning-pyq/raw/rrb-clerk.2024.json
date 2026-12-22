@@ -1,0 +1,116 @@
+[
+  {
+    "id": "linear6-ns",
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "seating-linear",
+    "passage": "Six persons – A, B, C, D, E and F – sit in a straight row. Some of them face north and the rest face south. (Seats are numbered 1–6 from the left end as seen by a north-facing person.)\n• B sits second from the right end.\n• C sits immediately to the left of B.\n• A sits second to the right of C.\n• E sits third to the right of F.\n• The persons sitting at the two extreme ends face opposite directions.\n• F and A face opposite directions.\n• D faces the same direction as B.\n• Both immediate neighbours of C face north.\n• Exactly three persons face north.",
+    "solve": "const out = []; for (const a of perms(['A','B','C','D','E','F'])) { const p = x => a.indexOf(x); if (p('B') !== 4) continue; for (let m = 0; m < 64; m++) { const f = [0,1,2,3,4,5].map(i => (m >> i) & 1 ? 'N' : 'S'); const F = x => f[p(x)]; const rt = (x, k) => F(x) === 'N' ? p(x) + k : p(x) - k; if (rt('B', -1) !== p('C') || rt('C', 2) !== p('A') || rt('F', 3) !== p('E')) continue; if (f[0] === f[5] || F('F') === F('A') || F('D') !== F('B')) continue; const c = p('C'); if (![c - 1, c + 1].filter(i => i >= 0 && i < 6).every(i => f[i] === 'N')) continue; if (f.filter(x => x === 'N').length !== 3) continue; out.push({ p: a, f }) } } return out",
+    "grid": "Seat:    1  2  3  4  5  6\nPerson:  D  A  F  C  B  E\nFacing:  N  S  N  S  N  S",
+    "questions": [
+      {
+        "q": "Who sits at the extreme left end?",
+        "options": [
+          "E",
+          "A",
+          "F",
+          "D",
+          "C"
+        ],
+        "answer": 3,
+        "check": "S.p[0]",
+        "solution": "B = seat 5. C is immediately left of B: if B faces north C = 4, if B faces south C = 6.\nC = 6 would leave C with one neighbour, B, who would face south — but C's neighbours must face north ✗. So B faces north and C = 4.\nA is second to the right of C: C facing north → A = 6; C facing south → A = 2.\nIf A = 6, F and E (E third to the right of F) need seats among 1, 2, 3 three apart ✗. So C faces south and A = 2. Then F = 3 facing north with E = 6 (F facing south would need seat 0 ✗).\nD takes seat 1. A faces opposite to F → south; D faces like B → north; the ends face opposite → E faces south. North: D, F, B = three ✓.\nRow: D A F C B E → D is at the extreme left end.\nTip: when facing is mixed, first decide the facing of the person a clue is measured from — it fixes the side."
+      },
+      {
+        "q": "Who sits immediately to the right of F?",
+        "options": [
+          "A",
+          "C",
+          "D",
+          "B",
+          "E"
+        ],
+        "answer": 1,
+        "check": "S.p[S.f[S.p.indexOf('F')] === 'N' ? S.p.indexOf('F') + 1 : S.p.indexOf('F') - 1]",
+        "solution": "Final row (seat 1 → 6): D A F C B E with facings N S N S N S (B faces north so that C = 4; C faces south so that A = 2; F = 3 faces north so that E = 6).\nF faces north, so F's right is towards seat 4.\nSeat 4 is C → C sits immediately to the right of F.\nTip: right of a north-facing person = your right; right of a south-facing person = your left."
+      },
+      {
+        "q": "How many persons sit between D and C?",
+        "options": [
+          "One",
+          "Three",
+          "None",
+          "Two",
+          "Four"
+        ],
+        "answer": 3,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][Math.abs(S.p.indexOf('D') - S.p.indexOf('C')) - 1]",
+        "solution": "From the clues the row is D A F C B E (seats 1 → 6): B = 5 facing north, C = 4, A = 2, F = 3, E = 6, D = 1.\nD is in seat 1 and C in seat 4.\nBetween them: A and F → two persons.\nTip: counting persons between does not depend on facing — use seat numbers only."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "order-ranking",
+    "q": "In a row of students, Rahul is 14th from the left end and Sameer is 9th from the right end. When they interchange their positions, Rahul becomes 22nd from the left end. How many students are there in the row?",
+    "options": [
+      "29",
+      "31",
+      "30",
+      "32",
+      "28"
+    ],
+    "answer": 2,
+    "check": "(() => { const rahulNewLeft = 22, sameerOldRight = 9; return rahulNewLeft + sameerOldRight - 1 })()",
+    "solution": "After interchanging, Rahul sits in Sameer's old seat.\nThat seat is 22nd from the left (Rahul's new rank) and 9th from the right (Sameer's old rank).\nTotal = left rank + right rank − 1 = 22 + 9 − 1 = 30.\nRahul's old rank (14th) is extra information here.\nTip: in interchange questions, look for one seat whose rank you know from BOTH ends."
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "syllogism",
+    "q": "Statements:\nOnly a few routers are cables.\nAll cables are wires.\nNo wire is a plug.\nConclusions:\nI. Some routers can be plugs.\nII. No cable is a plug.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 4,
+    "check": "syl(\"Statements:\\nOnly a few routers are cables.\\nAll cables are wires.\\nNo wire is a plug.\\nConclusions:\\nI. Some routers can be plugs.\\nII. No cable is a plug.\")",
+    "solution": "\"Only a few routers are cables\" = some routers are cables and some routers are not cables.\nCables lie inside wires, and wires never touch plugs.\nConclusion II: every cable is a wire and no wire is a plug → no cable is a plug ✓\nConclusion I: the routers that are not cables are free; they may be drawn outside wires and touching plugs → \"Some routers can be plugs\" is possible ✓\nBoth conclusions follow.\nTip: All + No = No (All cables are wires + No wire is a plug → No cable is a plug)."
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "inequality",
+    "q": "In these questions the symbols mean:\nP % Q – P is not greater than Q\nP @ Q – P is neither greater than nor equal to Q\nP # Q – P is not smaller than Q\nP $ Q – P is neither smaller than nor equal to Q\nP & Q – P is neither greater than nor smaller than Q\n\nStatements: M # R $ T & W; V % T @ Z\nConclusions:\nI. M $ V\nII. W @ Z",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "answer": 4,
+    "check": "ineq2('M ≥ R > T = W; V ≤ T < Z', 'M > V', 'W < Z')",
+    "solution": "Decode: % = ≤, @ = <, # = ≥, $ = >, & = =.\nStatements: M ≥ R > T = W and V ≤ T < Z.\nI (M $ V means M > V): M ≥ R > T ≥ V → strict sign on the path → true ✓\nII (W @ Z means W < Z): W = T < Z → true ✓\nBoth I and II are true.\nTip: \"not greater than\" = ≤ and \"neither greater nor equal\" = < — learn the five phrases once, they repeat every year."
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "direction",
+    "q": "In a certain code:\nP # Q means P is 6 m to the north of Q\nP $ Q means P is 4 m to the east of Q\nP % Q means P is 3 m to the south of Q\nP & Q means P is 4 m to the west of Q\n\nIf A # B $ C % D & E, what is the position of E with respect to A?",
+    "options": [
+      "3 m South",
+      "3 m North",
+      "4 m East",
+      "5 m South-West",
+      "6 m South"
+    ],
+    "answer": 0,
+    "check": "(() => { const A = [0, 0]; const B = [A[0], A[1] - 6]; const C = [B[0] - 4, B[1]]; const D = [C[0], C[1] + 3]; const E = [D[0] + 4, D[1]]; const dx = E[0] - A[0], dy = E[1] - A[1]; return dist(dx, dy) + ' m ' + dirOf(dx, dy) })()",
+    "solution": "Put A at (0, 0).\nA # B: A is 6 m north of B → B = (0, −6).\nB $ C: B is 4 m east of C → C = (−4, −6).\nC % D: C is 3 m south of D → D = (−4, −3).\nD & E: D is 4 m west of E → E = (0, −3).\nE is straight below A by 3 m → E is 3 m South of A.\nTip: \"P is north of Q\" means you go SOUTH from P to reach Q — read each pair from the second person's side."
+  }
+]

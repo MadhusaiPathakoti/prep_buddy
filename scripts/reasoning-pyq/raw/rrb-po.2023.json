@@ -1,0 +1,135 @@
+[
+  {
+    "id": "height6",
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "misc-puzzle",
+    "passage": "Six friends – A, B, C, D, E and F – are of different heights.\n• A is taller than only two persons.\n• C is taller than D but shorter than F.\n• E is the shortest of all.\n• B is taller than A.\n• B is shorter than C.",
+    "solve": "return perms(['A','B','C','D','E','F']).filter(a=>{const r=x=>a.indexOf(x); return r('A')===3 && r('C')<r('D') && r('F')<r('C') && r('E')===5 && r('B')<r('A') && r('C')<r('B')})",
+    "grid": "Tallest → shortest:\nF > C > B > A > D > E",
+    "questions": [
+      {
+        "q": "Who is the second tallest?",
+        "options": [
+          "B",
+          "F",
+          "D",
+          "C",
+          "A"
+        ],
+        "answer": 3,
+        "solution": "Six persons: \"A is taller than only two\" puts A 4th from the top.\nE is the shortest → 6th.\nF > C and C > B > A, so F, C and B are all taller than A → they take places 1–3 in the order F, C, B.\nC > D and the only place left is 5th → D is 5th.\nOrder: F > C > B > A > D > E. The second tallest is C.\nTip: \"taller than only k persons\" fixes the exact rank: rank from top = total − k.",
+        "check": "S[1]"
+      },
+      {
+        "q": "How many persons are taller than D?",
+        "options": [
+          "Three",
+          "Four",
+          "Two",
+          "Five",
+          "One"
+        ],
+        "answer": 1,
+        "solution": "Rank everyone: E is the shortest and A is taller than only two (so A is 4th tallest); F > C > D and C > B > A; so F, C, B take the top three places and D is 5th.\nFinal order: F > C > B > A > D > E.\nD is 5th from the top, so the persons taller than D are F, C, B and A → four.\nTip: persons taller than someone at rank r from the top = r − 1.",
+        "check": "['None','One','Two','Three','Four','Five','Six'][S.indexOf('D')]"
+      },
+      {
+        "q": "Who is taller than A but shorter than C?",
+        "options": [
+          "D",
+          "F",
+          "B",
+          "E",
+          "No one"
+        ],
+        "answer": 2,
+        "solution": "Rank everyone: E is the shortest and A is taller than only two (so A is 4th tallest); F > C > D and C > B > A; so F, C, B take the top three places and D is 5th.\nFinal order: F > C > B > A > D > E.\nBetween C (2nd) and A (4th) there is only the 3rd place, which is B.\nSo B is taller than A but shorter than C.\nTip: two direct clues (B > A, B < C) already sandwich B — such clues often answer a question without the full order.",
+        "check": "(()=>{const r=x=>S.indexOf(x); const w=S.filter(x=>r(x)<r('A')&&r(x)>r('C')); return w.length===1?w[0]:'No one'})()"
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "inequality",
+    "q": "Statements: J ≥ K > L = M; N < L ≤ O\nConclusions:\nI. O > M\nII. O = M",
+    "options": [
+      "Only I is true",
+      "Either I or II is true",
+      "Only II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "answer": 1,
+    "solution": "Join the chains through L: M = L ≤ O, so O ≥ M.\nI (O > M): not definite, because O could equal M.\nII (O = M): not definite, because O could be greater than M.\nBut together I and II cover O ≥ M completely, and exactly one must hold.\nEither I or II is true.\nTip: \"≥\" split into \">\" and \"=\" for the same two letters gives an Either–or answer.",
+    "check": "ineq2('J ≥ K > L = M; N < L ≤ O', 'O > M', 'O = M')"
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "word-letter",
+    "q": "How many pairs of letters are there in the word \"TRANSFORM\" each of which has as many letters between them in the word as there are between them in the English alphabet (in either direction)?",
+    "options": [
+      "One",
+      "None",
+      "Three",
+      "Two",
+      "More than three"
+    ],
+    "answer": 3,
+    "solution": "Write the alphabet positions: T20 R18 A1 N14 S19 F6 O15 R18 M13.\nA pair qualifies when the gap in the word equals the gap in the alphabet.\nN (14) and R (18, the second R): 4 places apart in the word and 4 apart in the alphabet ✓\nO (15) and M (13): 2 places apart in the word and 2 apart in the alphabet ✓\nNo other pair matches (e.g. T–R: 1 apart in the word but 2 in the alphabet).\nTotal = two pairs.\nTip: for each letter only check letters up to about 6 places ahead — pairs that far apart in the word rarely match.",
+    "check": "(()=>{const w='TRANSFORM'; let n=0; for(let i=0;i<w.length;i++) for(let j=i+1;j<w.length;j++) if(Math.abs(pos(w[i])-pos(w[j]))===j-i) n++; return n>3?'More than three':['None','One','Two','Three'][n]})()"
+  },
+  {
+    "id": "io-word",
+    "stage": "mains",
+    "year": 2023,
+    "topic": "input-output",
+    "passage": "A word and number arrangement machine, when given an input line of words and numbers, rearranges them following a particular rule in each step. Illustration:\nInput: 18 bliss 76 gate apple 34 dream 59\nStep I: apple 18 bliss gate 34 dream 59 76\nStep II: apple bliss 18 gate 34 dream 59 76\nStep III: apple bliss dream 18 gate 34 59 76\nStep IV: apple bliss dream gate 18 34 59 76\nStep IV is the last step for this input.\nAs per the rule followed above, find the steps for the input:\nInput: fight 41 crane 67 burst 22 ocean 85",
+    "questions": [
+      {
+        "q": "Which element is third from the right end in Step II?",
+        "options": [
+          "22",
+          "ocean",
+          "41",
+          "fight",
+          "67"
+        ],
+        "answer": 1,
+        "solution": "Rule: in each step, the word that comes first in dictionary order goes to the left block (after the words already placed) and the largest remaining number goes to the right block (before the numbers already placed); the rest keep their order.\nStep I: \"burst\" (first in dictionary order) goes left, 85 goes right → burst fight 41 crane 67 22 ocean 85\nStep II: \"crane\" joins the left block, 67 joins the right block → burst crane fight 41 22 ocean 67 85\nFrom the right end of Step II: 85, 67, ocean → ocean.\nTip: the right block grows leftwards — the newest number always sits just left of the earlier ones.",
+        "check": "(()=>{const io=(inp)=>{const lines=[];let rem=inp.slice(),L=[],R=[];const isN=x=>/^[0-9]+$/.test(x);while(rem.length){const ws=rem.filter(x=>!isN(x)).sort();const ns=rem.filter(isN).map(Number).sort((a,b)=>b-a);if(ws.length){rem.splice(rem.indexOf(ws[0]),1);L.push(ws[0])}if(ns.length){const s=String(ns[0]);rem.splice(rem.indexOf(s),1);R.unshift(s)}lines.push([...L,...rem,...R])}return lines}; const l=io([\"fight\",\"41\",\"crane\",\"67\",\"burst\",\"22\",\"ocean\",\"85\"])[1]; return l[l.length-3]})()"
+      },
+      {
+        "q": "How many steps are required to complete the arrangement of the given input?",
+        "options": [
+          "Three",
+          "Five",
+          "Four",
+          "Six",
+          "Seven"
+        ],
+        "answer": 2,
+        "solution": "Rule: in each step, the word that comes first in dictionary order goes to the left block (after the words already placed) and the largest remaining number goes to the right block (before the numbers already placed); the rest keep their order.\nStep I: burst fight 41 crane 67 22 ocean 85\nStep II: burst crane fight 41 22 ocean 67 85\nStep III: burst crane fight 22 ocean 41 67 85\nStep IV: burst crane fight ocean 22 41 67 85\nEach step places one word and one number; with four words and four numbers, four steps are needed.\nIn Step III the leftover middle is \"22 ocean\", which is not yet in order, so Step IV is required.\nTip: with an equal number of words and numbers, steps needed = number of words, unless the line becomes final earlier.",
+        "check": "(()=>{const io=(inp)=>{const lines=[];let rem=inp.slice(),L=[],R=[];const isN=x=>/^[0-9]+$/.test(x);while(rem.length){const ws=rem.filter(x=>!isN(x)).sort();const ns=rem.filter(isN).map(Number).sort((a,b)=>b-a);if(ws.length){rem.splice(rem.indexOf(ws[0]),1);L.push(ws[0])}if(ns.length){const s=String(ns[0]);rem.splice(rem.indexOf(s),1);R.unshift(s)}lines.push([...L,...rem,...R])}return lines}; return ['','One','Two','Three','Four','Five','Six','Seven'][io([\"fight\",\"41\",\"crane\",\"67\",\"burst\",\"22\",\"ocean\",\"85\"]).length]})()"
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "critical",
+    "q": "Statement: \"Open a savings account in just five minutes from your phone with our new mobile app — no branch visit needed.\" — an advertisement by Bank X.\nAssumptions:\nI. Many people would prefer to open a bank account quickly without visiting a branch.\nII. All other banks take more than a day to open a savings account.",
+    "options": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither I nor II is implicit",
+      "Both I and II are implicit"
+    ],
+    "answer": 0,
+    "solution": "An assumption is something the advertiser must take for granted for the advertisement to make sense.\nI: the bank stresses speed and \"no branch visit\", so it must believe people value these features — implicit ✓\nII: the advertisement does not compare itself with other banks; it need not assume anything about how long they take, and \"all\" makes it extreme ✗\nOnly I is implicit.\nTip: advertisements assume that customers want the advertised feature; they rarely assume facts about competitors.",
+    "check": "manual"
+  }
+]

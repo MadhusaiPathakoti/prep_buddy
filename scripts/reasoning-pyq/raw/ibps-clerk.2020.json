@@ -1,0 +1,136 @@
+[
+  {
+    "id": "circle8",
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "seating-circular",
+    "passage": "Eight persons – B, D, F, G, J, N, Q and W – sit around a circular table, all facing the centre.\n• Q sits immediately to the left of B.\n• Only two persons sit between Q and W.\n• B sits opposite W.\n• D sits second to the left of J.\n• F sits immediately to the right of J.\n• G sits immediately to the right of B.\n• N is not an immediate neighbour of W.",
+    "solve": "return perms(['Q','F','J','W','D','N','G']).map(r => ['B', ...r]).filter(a => { const s = x => a.indexOf(x); const d = (x, y) => (s(y) - s(x) + 8) % 8; return d('B','Q') === 1 && (d('Q','W') === 3 || d('W','Q') === 3) && d('B','W') === 4 && d('J','D') === 2 && d('F','J') === 1 && d('G','B') === 1 && d('N','W') !== 1 && d('W','N') !== 1 })",
+    "grid": "Seats clockwise from B (all face the centre, so left = clockwise):\n1 B  2 Q  3 F  4 J  5 W  6 D  7 N  8 G\n\n        B\n    G       Q\n  N           F\n    D       J\n        W",
+    "questions": [
+      {
+        "q": "Who sits second to the right of N?",
+        "options": [
+          "D",
+          "W",
+          "G",
+          "J",
+          "B"
+        ],
+        "check": "S[(S.indexOf('N') + 6) % 8]",
+        "solution": "Facing the centre, a person's left is the clockwise neighbour. Number seats clockwise with B = 1.\nQ is immediately left of B → Q = 2. W is opposite B → W = 5 (and Q–W have two persons between them ✓).\nG is immediately right of B → G = 8. Seats 3, 4, 6, 7 remain for D, F, J, N.\nD is second to the left of J and F is immediately right of J: J = 4 gives F = 3, D = 6. (J = 3 would need F on seat 2, taken; J = 6 or 7 leaves D or F on a taken seat.) N takes 7, which is not next to W (5) ✓.\nClockwise: B Q F J W D N G. From N (seat 7), moving right (anticlockwise) two places: 6 (D), then 5 (W).\nSo W is second to the right of N.\nTip: in a circle facing the centre, right = anticlockwise; count seats rather than imagining directions.",
+        "answer": 1
+      },
+      {
+        "q": "Who sits opposite F?",
+        "options": [
+          "N",
+          "G",
+          "D",
+          "B",
+          "Q"
+        ],
+        "check": "S[(S.indexOf('F') + 4) % 8]",
+        "solution": "Seat B at 1 and count clockwise (left of a centre-facing person). Q = 2 (left of B), W = 5 (opposite B), G = 8 (right of B).\nJ must have F on its right and D two places to its left; only J = 4, F = 3, D = 6 fits.\nN gets the last seat 7.\nFinal clockwise order: B Q F J W D N G.\nOpposite seat = 4 places away: F is on 3 → seat 7 → N.\nTip: in an 8-seat circle, the person opposite is exactly 4 seats away in either direction.",
+        "answer": 0
+      },
+      {
+        "q": "What is the position of G with respect to D?",
+        "options": [
+          "Immediate left",
+          "Third to the right",
+          "Second to the right",
+          "Second to the left",
+          "Opposite"
+        ],
+        "check": "(() => { const k = (S.indexOf('G') - S.indexOf('D') + 8) % 8; return k === 4 ? 'Opposite' : k < 4 ? ['Immediate left', 'Second to the left', 'Third to the left'][k - 1] : ['Immediate right', 'Second to the right', 'Third to the right'][8 - k - 1]; })()",
+        "solution": "Arrangement (clockwise, all facing the centre): B Q F J W D N G — found from Q left of B, W opposite B, G right of B, then J = 4, F = 3, D = 6, N = 7.\nFor a centre-facing person, moving clockwise is moving to the left.\nFrom D (seat 6) clockwise: seat 7 (N), then seat 8 (G).\nSo G is second to the left of D.\nTip: write the circle as a clockwise list; 'k-th to the left' = k steps forward in that list.",
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "blood-relation",
+    "q": "P is the mother of Q. Q is the sister of R. R is married to S. S is the daughter of T, and T is the husband of U. How is P related to S?",
+    "options": [
+      "Mother",
+      "Aunt",
+      "Mother-in-law",
+      "Sister-in-law",
+      "Grandmother"
+    ],
+    "check": "(() => { const mother = { Q: 'P' }; mother.R = mother.Q; const spouse = { R: 'S', S: 'R' }; const parentsOfS = ['T', 'U']; return mother[spouse.S] === 'P' && !parentsOfS.includes('P') ? 'Mother-in-law' : 'Other'; })()",
+    "solution": "P is the mother of Q, and Q is the sister of R → P is also the mother of R.\nR is married to S, so S is the spouse of P's child.\nS's own parents are T and U, so P is not S's mother.\nThe mother of one's husband or wife is one's mother-in-law.\nSo P is the mother-in-law of S.\nTip: draw generations in rows — P on top, Q and R below, S beside R with a marriage line — the relation reads off at once.",
+    "answer": 2
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "alphanumeric",
+    "q": "Study the arrangement:\nR 4 % K 7 E @ 2 M 9 # U A 5 $ D 3 * H 8 & B\nHow many symbols in the arrangement are immediately preceded by a number and immediately followed by a letter?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "One",
+      "Five"
+    ],
+    "check": "(() => { const a = 'R 4 % K 7 E @ 2 M 9 # U A 5 $ D 3 * H 8 & B'.split(' '); const num = x => /^\\d$/.test(x), let_ = x => /^[A-Z]$/.test(x), sym = x => !num(x) && !let_(x); let n = 0; for (let i = 1; i + 1 < a.length; i++) if (sym(a[i]) && num(a[i - 1]) && let_(a[i + 1])) n++; return ['None','One','Two','Three','Four','Five','Six'][n]; })()",
+    "solution": "Pattern to find: number – symbol – letter.\nThe symbols are %, @, #, $, * and &. Look one place on each side of every symbol.\n4 % K ✓, E @ 2 ✗ (preceded by a letter), 9 # U ✓, 5 $ D ✓, 3 * H ✓, 8 & B ✓.\nSo five symbols fit the pattern.\nTip: scan symbol by symbol and look one place either side; do not forget the symbols near the end of the series.",
+    "answer": 4
+  },
+  {
+    "id": "io-wordnum",
+    "stage": "mains",
+    "year": 2020,
+    "topic": "input-output",
+    "passage": "A word and number arrangement machine rearranges an input line step by step following a particular rule. An illustration:\nInput: rust 45 aim 92 jolt 27 fern 63 dove 18\nStep I: aim rust 45 jolt 27 fern 63 dove 18 92\nStep II: aim dove rust 45 jolt 27 fern 18 63 92\nStep III: aim dove fern rust jolt 27 18 45 63 92\nStep IV: aim dove fern jolt rust 18 27 45 63 92\nStep IV is the last step for this input.\nFollowing the same rule, answer the questions for this input:\nInput: melt 34 tide 81 crow 57 pine 12 brag 66",
+    "grid": "Input:    melt 34 tide 81 crow 57 pine 12 brag 66\nStep I:   brag melt 34 tide crow 57 pine 12 66 81\nStep II:  brag crow melt 34 tide 57 pine 12 66 81\nStep III: brag crow melt 34 tide pine 12 57 66 81\nStep IV:  brag crow melt pine tide 12 34 57 66 81",
+    "questions": [
+      {
+        "q": "Which element is fourth from the left end in Step II?",
+        "options": [
+          "melt",
+          "tide",
+          "34",
+          "crow",
+          "57"
+        ],
+        "check": "((input) => { let cur = input.split(' '); const out = []; let L = 0, R = 0; const isNum = x => /^\\d+$/.test(x); for (;;) { const mid = cur.slice(L, cur.length - R); const ws = mid.filter(x => !isNum(x)).sort(); const ns = mid.filter(isNum).sort((a, b) => b - a); if (!mid.length) break; const w = ws[0], n = ns[0]; const rest = mid.filter(x => x !== w && x !== n); const next = [...cur.slice(0, L), ...(w ? [w] : []), ...rest, ...(n ? [n] : []), ...cur.slice(cur.length - R)]; L += w ? 1 : 0; R += n ? 1 : 0; if (next.join(' ') !== cur.join(' ')) out.push(next.join(' ')); cur = next } return out })('melt 34 tide 81 crow 57 pine 12 brag 66')[1].split(' ')[3]",
+        "solution": "Find the rule from the illustration: in each step one word moves to the left (in dictionary order: aim, dove, fern …) and one number moves to the right (largest first: 92, 63, 45 …), next to the ones already placed; the rest keep their order.\nInput: melt 34 tide 81 crow 57 pine 12 brag 66\nStep I: brag goes to the left end, 81 to the right end → brag melt 34 tide crow 57 pine 12 66 81\nStep II: crow joins brag on the left, 66 joins 81 on the right → brag crow melt 34 tide 57 pine 12 66 81\nCounting from the left in Step II: brag, crow, melt, 34 → the fourth element is 34.\nTip: in word–number machines the placed block grows by one at each end every step — rewrite only the middle part.",
+        "answer": 2
+      },
+      {
+        "q": "How many steps are required to complete the arrangement?",
+        "options": [
+          "Three",
+          "Five",
+          "Four",
+          "Six",
+          "Seven"
+        ],
+        "check": "['None','One','Two','Three','Four','Five','Six'][((input) => { let cur = input.split(' '); const out = []; let L = 0, R = 0; const isNum = x => /^\\d+$/.test(x); for (;;) { const mid = cur.slice(L, cur.length - R); const ws = mid.filter(x => !isNum(x)).sort(); const ns = mid.filter(isNum).sort((a, b) => b - a); if (!mid.length) break; const w = ws[0], n = ns[0]; const rest = mid.filter(x => x !== w && x !== n); const next = [...cur.slice(0, L), ...(w ? [w] : []), ...rest, ...(n ? [n] : []), ...cur.slice(cur.length - R)]; L += w ? 1 : 0; R += n ? 1 : 0; if (next.join(' ') !== cur.join(' ')) out.push(next.join(' ')); cur = next } return out })('melt 34 tide 81 crow 57 pine 12 brag 66').length]",
+        "solution": "Rule (from the illustration): each step places the next word in dictionary order on the left and the next largest number on the right.\nStep I: brag melt 34 tide crow 57 pine 12 66 81\nStep II: brag crow melt 34 tide 57 pine 12 66 81\nStep III: brag crow melt 34 tide pine 12 57 66 81\nStep IV: brag crow melt pine tide 12 34 57 66 81\nAfter Step IV all words (brag crow melt pine tide) and all numbers (12 34 57 66 81) are in place, so nothing changes further → 4 steps.\nTip: a step that would leave the line unchanged is not counted — stop as soon as both ends are fully ordered.",
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "direction",
+    "q": "'P # Q' means P is 5 m to the north of Q.\n'P @ Q' means P is 3 m to the east of Q.\n'P $ Q' means P is 4 m to the south of Q.\n'P & Q' means P is 2 m to the west of Q.\nGiven: A # B, C @ B, D $ C, E & D.\nIn which direction is E with respect to A?",
+    "options": [
+      "South-West",
+      "South-East",
+      "North-East",
+      "South",
+      "East"
+    ],
+    "check": "(() => { const B = [0, 0]; const A = [B[0], B[1] + 5]; const C = [B[0] + 3, B[1]]; const D = [C[0], C[1] - 4]; const E = [D[0] - 2, D[1]]; return dirOf(E[0] - A[0], E[1] - A[1]); })()",
+    "solution": "Place B at (0, 0) (east = +x, north = +y).\nA # B → A is 5 m north of B → A = (0, 5).\nC @ B → C is 3 m east of B → C = (3, 0).\nD $ C → D is 4 m south of C → D = (3, −4).\nE & D → E is 2 m west of D → E = (1, −4).\nFrom A (0, 5) to E (1, −4): 1 m east and 9 m south → E is South-East of A.\nTip: always decode as 'first letter relative to second letter' — reversing it is the most common mistake.",
+    "answer": 1
+  }
+]

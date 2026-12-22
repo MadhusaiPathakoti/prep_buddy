@@ -1,0 +1,137 @@
+[
+  {
+    "id": "days7",
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "scheduling",
+    "passage": "Seven persons – A, B, C, D, E, F and G – attend a computer class on different days of the same week, from Monday to Sunday (one person per day).\n• Only two persons attend between A and C, and C attends after A.\n• G attends on the day immediately before A.\n• D attends on the day immediately after A.\n• Only one person attends between B and A.\n• B attends before G.\n• E attends before B.",
+    "solve": "return perms(['A','B','C','D','E','F','G']).filter(a => { const d = x => a.indexOf(x); return d('C') === d('A') + 3 && d('G') === d('A') - 1 && d('D') === d('A') + 1 && Math.abs(d('B') - d('A')) === 2 && d('B') < d('G') && d('E') < d('B') })",
+    "grid": "Day        Person\nMonday       E\nTuesday      B\nWednesday    G\nThursday     A\nFriday       D\nSaturday     F\nSunday       C",
+    "questions": [
+      {
+        "q": "Who attends the class on Saturday?",
+        "options": [
+          "C",
+          "D",
+          "F",
+          "G",
+          "B"
+        ],
+        "answer": 2,
+        "check": "S[5]",
+        "solution": "G, A, D attend on three consecutive days and C is three days after A, so A can only be Tuesday, Wednesday or Thursday.\nB is two days away from A and must be before G → B is two days before A. E is before B, so B cannot be Monday.\nA = Tuesday → B would fall before Monday ✗. A = Wednesday → B = Monday, leaving no day before it for E ✗.\nA = Thursday → G = Wednesday, D = Friday, C = Sunday, B = Tuesday, E = Monday ✓.\nThe only free day, Saturday, goes to F.\nTip: join \"immediately before / after\" clues into one block (G A D) first, then slide the block."
+      },
+      {
+        "q": "How many persons attend between E and D?",
+        "options": [
+          "Two",
+          "Four",
+          "Three",
+          "One",
+          "Five"
+        ],
+        "answer": 2,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][Math.abs(S.indexOf('E') - S.indexOf('D')) - 1]",
+        "solution": "Block G A D with C three days after A; B two days before A (B is before G); E before B → only A = Thursday works.\nWeek: E (Mon), B (Tue), G (Wed), A (Thu), D (Fri), F (Sat), C (Sun).\nBetween E (Monday) and D (Friday): B, G, A → three persons.\nTip: persons between = difference of day numbers − 1."
+      },
+      {
+        "q": "On which day does G attend the class?",
+        "options": [
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Monday",
+          "Friday"
+        ],
+        "answer": 1,
+        "check": "['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'][S.indexOf('G')]",
+        "solution": "C = A + 3 days and G = A − 1 day → A is Tuesday, Wednesday or Thursday.\nB = A − 2 days (it must be before G) and E must be before B, so B cannot be Monday → A = Thursday.\nG is immediately before A → Wednesday.\nTip: a \"before\" chain E < B < G < A needs at least four days, so A is at least Thursday."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "coding-decoding",
+    "q": "In a certain code language, 'FARMER' is written as 'GZSLFQ'. How will 'CREDIT' be written in that code language?",
+    "options": [
+      "DQFCJS",
+      "DSFEJU",
+      "BQDCHS",
+      "DQFEJS",
+      "DQGCJS"
+    ],
+    "answer": 0,
+    "check": "'CREDIT'.split('').map((c, i) => letter(pos(c) + (i % 2 === 0 ? 1 : -1))).join('')",
+    "solution": "Compare FARMER with GZSLFQ letter by letter: F→G (+1), A→Z (−1), R→S (+1), M→L (−1), E→F (+1), R→Q (−1).\nRule: letters in odd places +1, letters in even places −1.\nCREDIT: C+1 = D, R−1 = Q, E+1 = F, D−1 = C, I+1 = J, T−1 = S.\nCode: DQFCJS.\nTip: A→Z means the alphabet wraps around; whenever you see such a jump, test ±1 first."
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "inequality",
+    "q": "Statements: A ≥ B > C; D = C ≤ E < F\nConclusions:\nI. A > D\nII. E > D",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "answer": 0,
+    "check": "ineq2('A ≥ B > C; D = C ≤ E < F', 'A > D', 'E > D')",
+    "solution": "Join the chains through C: A ≥ B > C = D, and D = C ≤ E.\nI: A ≥ B > C = D → the path has a \">\" sign → A > D ✓\nII: E ≥ C = D → E ≥ D, so E could equal D; \"E > D\" is not certain ✗\nOnly I is true.\nTip: a conclusion with \">\" needs at least one strict sign on the path; a path with only ≥ and = is not enough."
+  },
+  {
+    "id": "circle6-city",
+    "stage": "mains",
+    "year": 2023,
+    "topic": "seating-circular",
+    "passage": "Six persons – K, L, M, N, O and P – sit around a circular table facing the centre. Each belongs to a different city among Delhi, Pune, Agra, Surat, Patna and Kochi.\n• L sits opposite K.\n• The person from Delhi sits immediately to the right of L.\n• M sits second to the right of L.\n• N is not an immediate neighbour of L.\n• O sits immediately to the left of L.\n• The person from Kochi sits between K and the person from Delhi.\n• The person from Patna sits opposite M.\n• K is from neither Pune nor Surat.\n• L is not from Pune.",
+    "solve": "const C = ['Delhi','Pune','Agra','Surat','Patna','Kochi']; const out = []; for (const r of perms(['L','M','N','O','P'])) { const a = ['K', ...r]; const p = x => a.indexOf(x); const s = i => (i + 6) % 6; const nb = (x, y) => [1, 5].includes(s(p(x) - p(y))); if (!(p('L') === 3 && p('M') === s(p('L') - 2) && !nb('N', 'L') && p('O') === s(p('L') + 1))) continue; for (const c of perms(C)) { const q = x => c.indexOf(x); if (q('Delhi') === s(p('L') - 1) && ((q('Kochi') === s(p('K') + 1) && s(p('K') + 2) === q('Delhi')) || (q('Kochi') === s(p('K') - 1) && s(p('K') - 2) === q('Delhi'))) && q('Patna') === s(p('M') + 3) && c[p('K')] !== 'Pune' && c[p('K')] !== 'Surat' && c[p('L')] !== 'Pune') out.push({ p: a, c }) } } return out",
+    "grid": "Clockwise (left = clockwise for centre-facing people):\nK(Agra) → M(Kochi) → P(Delhi) → L(Surat) → O(Patna) → N(Pune) → back to K\nOpposite pairs: K–L, M–O, P–N",
+    "questions": [
+      {
+        "q": "Who is from Surat?",
+        "options": [
+          "K",
+          "N",
+          "L",
+          "P",
+          "O"
+        ],
+        "answer": 2,
+        "check": "S.p[S.c.indexOf('Surat')]",
+        "solution": "Seat K; L is opposite. For centre-facing people, right = anticlockwise and left = clockwise.\nM is second to the right of L and O is immediately left of L. N cannot touch L → N takes the seat between O and K; P takes the seat immediately right of L.\nClockwise: K, M, P, L, O, N. Delhi is immediately right of L → P is from Delhi.\nKochi sits between K and P → M. Patna is opposite M → O.\nAgra, Surat, Pune remain for K, L, N. K is not Pune/Surat → K = Agra; L is not Pune → L = Surat, N = Pune.\nSo L is from Surat.\nTip: fix persons first using seat clues, then cities that depend on seats."
+      },
+      {
+        "q": "Who sits immediately to the left of the person from Pune?",
+        "options": [
+          "M",
+          "K",
+          "O",
+          "L",
+          "P"
+        ],
+        "answer": 1,
+        "check": "S.p[(S.c.indexOf('Pune') + 1) % 6]",
+        "solution": "Clockwise order (L opposite K, M second right of L, O left of L, N away from L): K, M, P, L, O, N.\nCities: K–Agra, M–Kochi, P–Delhi, L–Surat, O–Patna, N–Pune.\nThe person from Pune is N. For a centre-facing person, left is the clockwise neighbour.\nClockwise after N comes K → K sits immediately to the left of the person from Pune.\nTip: write the circle clockwise once; \"left of X\" is simply the next name in that list."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "data-sufficiency",
+    "q": "How is M related to J?\nI. J is the sister of K, and K is the son of M.\nII. M is the husband of N, and N is the mother of J.",
+    "options": [
+      "The data in statement I alone are sufficient, while the data in statement II alone are not sufficient",
+      "The data in statement II alone are sufficient, while the data in statement I alone are not sufficient",
+      "The data either in statement I alone or in statement II alone are sufficient",
+      "The data in both statements I and II together are not sufficient",
+      "The data in both statements I and II together are necessary"
+    ],
+    "answer": 1,
+    "check": "manual",
+    "solution": "From I: J is the sister of K and K is the son of M → J is M's daughter. But M's gender is unknown (father or mother) → I alone is not sufficient.\nFrom II: N is J's mother and M is N's husband → M is J's father → II alone is sufficient.\nSo II alone is sufficient and I alone is not.\nTip: in blood-relation DS, check that the gender of the person asked about is fixed — a missing gender makes a statement insufficient."
+  }
+]

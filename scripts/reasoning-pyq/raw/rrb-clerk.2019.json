@@ -1,0 +1,151 @@
+[
+  {
+    "id": "linear8",
+    "stage": "prelims",
+    "year": 2019,
+    "shift": "Shift 1",
+    "topic": "seating-linear",
+    "passage": "Eight persons – J, K, L, M, N, O, P and Q – sit in a straight row, all facing north.\n• M sits third from the left end.\n• Only two persons sit between M and Q.\n• K sits immediately to the right of Q.\n• O sits at one of the extreme ends.\n• J is not an immediate neighbour of M.\n• L and N sit next to each other, with L to the left of N.\n• P sits immediately to the left of J.",
+    "solve": "return perms(['J','K','L','M','N','O','P','Q']).filter(a => { const p = x => a.indexOf(x); return p('M') === 2 && Math.abs(p('M') - p('Q')) === 3 && p('K') === p('Q') + 1 && (p('O') === 0 || p('O') === 7) && Math.abs(p('J') - p('M')) > 1 && p('N') === p('L') + 1 && p('P') === p('J') - 1 })",
+    "grid": "Seat:  1  2  3  4  5  6  7  8   (left → right, all face north)\n       L  N  M  P  J  Q  K  O",
+    "questions": [
+      {
+        "q": "Who sits at the extreme right end of the row?",
+        "options": [
+          "L",
+          "K",
+          "J",
+          "O",
+          "N"
+        ],
+        "answer": 3,
+        "check": "S[7]",
+        "solution": "Number the seats 1–8 from the left. All face north, so their right is your right.\nM is 3rd from the left → M = 3. Two persons between M and Q → Q = 6 (there is no seat 0).\nK is immediately right of Q → K = 7. O is at an end → O = 1 or 8.\nCase O = 1: free seats 2, 4, 5, 8. The pairs L–N and P–J each need two neighbouring free seats, but only 4–5 is such a pair ✗.\nCase O = 8: free seats 1, 2, 4, 5. J cannot be next to M (seats 2, 4) and P is just left of J → J = 5, P = 4; then L = 1, N = 2 ✓.\nFinal row: L N M P J Q K O → O sits at the extreme right end.\nTip: fix the absolute clue (M = 3rd from left) first; every other clue then hangs off it."
+      },
+      {
+        "q": "How many persons sit between N and K?",
+        "options": [
+          "Three",
+          "Two",
+          "Four",
+          "Five",
+          "One"
+        ],
+        "answer": 2,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][Math.abs(S.indexOf('N') - S.indexOf('K')) - 1]",
+        "solution": "Final row (M = 3, Q = 6, K = 7, then O = 8 because O = 1 leaves room for only one neighbouring pair): L N M P J Q K O.\nN is in seat 2 and K is in seat 7.\nPersons between them: M, P, J, Q → four persons.\nTip: persons between seats a and b = |a − b| − 1 = |2 − 7| − 1 = 4."
+      },
+      {
+        "q": "Which pair of persons sits at the two extreme ends of the row?",
+        "options": [
+          "J and O",
+          "L and K",
+          "N and O",
+          "L and O",
+          "P and K"
+        ],
+        "answer": 3,
+        "check": "S[0] + ' and ' + S[7]",
+        "solution": "M = 3 and Q = 6 (two between), K = 7 (right of Q).\nO at an end: O = 1 leaves seats 2, 4, 5, 8, where the pairs L–N and P–J cannot both fit → O = 8.\nJ not next to M and P just left of J → P = 4, J = 5; L–N take seats 1 and 2.\nRow: L N M P J Q K O → the ends are L (left) and O (right).\nTip: in a pair-placement clue, count the free blocks of two neighbouring seats — it kills wrong cases fast."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "shift": "Shift 1",
+    "topic": "syllogism",
+    "q": "Statements:\nSome pens are pencils.\nAll pencils are erasers.\nNo eraser is a sharpener.\nConclusions:\nI. Some pens are erasers.\nII. Some pencils are sharpeners.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 0,
+    "check": "syl(\"Statements:\\nSome pens are pencils.\\nAll pencils are erasers.\\nNo eraser is a sharpener.\\nConclusions:\\nI. Some pens are erasers.\\nII. Some pencils are sharpeners.\")",
+    "solution": "Draw pencils fully inside erasers; pens overlap pencils; sharpeners stay completely outside erasers.\nConclusion I: the pens that are pencils lie inside erasers → \"Some pens are erasers\" follows ✓\nConclusion II: every pencil is an eraser and no eraser is a sharpener → no pencil can be a sharpener. II does not follow ✗\nSo only conclusion I follows.\nTip: Some + All = Some (Some pens are pencils + All pencils are erasers → Some pens are erasers)."
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "shift": "Shift 1",
+    "topic": "inequality",
+    "q": "Statements: P > Q ≥ R = S; T ≤ S < U\nConclusions:\nI. Q > T\nII. Q = T",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "answer": 2,
+    "check": "ineq2('P > Q ≥ R = S; T ≤ S < U', 'Q > T', 'Q = T')",
+    "solution": "Join the chain through S: Q ≥ R = S ≥ T (T ≤ S is the same as S ≥ T).\nSo the link between Q and T is Q ≥ T — no strict sign on the path.\nI (Q > T) is not certain and II (Q = T) is not certain on its own.\nBut Q ≥ T means one of them must be true, and both use the same pair Q, T.\nHence either I or II is true.\nTip: when the path gives ≥ and the conclusions are \">\" and \"=\" for the same pair, the answer is \"Either\"."
+  },
+  {
+    "id": "io-words",
+    "stage": "mains",
+    "year": 2019,
+    "topic": "input-output",
+    "passage": "A word and number arrangement machine rearranges an input line step by step. In each step it moves the word that comes first in alphabetical order (among the words not yet arranged) to the left, just after the words already arranged, and moves the largest number not yet arranged to the right, just before the numbers already arranged there. It stops when the arrangement is complete.\nIllustration:\nInput: 32 kite 75 bat 19 hen\nStep I: bat 32 kite 19 hen 75\nStep II: bat hen kite 19 32 75\n\nNow the input is: 48 store 17 grape 63 lucky 25 ocean",
+    "questions": [
+      {
+        "q": "How many steps are needed to complete the arrangement?",
+        "options": [
+          "Three",
+          "Five",
+          "Four",
+          "Six",
+          "Two"
+        ],
+        "answer": 0,
+        "check": "(() => { const ioSteps = () => { let s = \"48 store 17 grape 63 lucky 25 ocean\".split(' '); const isN = x => /^[0-9]+$/.test(x); const out = []; let k = 0; const done = () => { const w = s.filter(x => !isN(x)), n = s.filter(isN); return s.join(' ') === [...[...w].sort(), ...[...n].sort((a, b) => a - b)].join(' ') }; while (!done()) { const w = s.slice(k).filter(x => !isN(x)).sort()[0]; if (w !== undefined) { s = s.filter(x => x !== w); s.splice(k, 0, w) } const nums = s.filter((x, i) => isN(x) && i < s.length - k); if (nums.length) { const n = nums.sort((a, b) => b - a)[0]; s = s.filter(x => x !== n); s.splice(s.length - k, 0, n) } k++; out.push(s.slice()) } return out }; return ['None','One','Two','Three','Four','Five','Six','Seven'][ioSteps().length] })()",
+        "solution": "Input: 48 store 17 grape 63 lucky 25 ocean\nStep I: grape 48 store 17 lucky 25 ocean 63\nStep II: grape lucky store 17 25 ocean 48 63\nStep III: grape lucky ocean store 17 25 48 63\nSteps I–III place grape, lucky, ocean on the left and 63, 48, 25 on the right.\nAfter Step III, store and 17 are already in their final places, so the words are in alphabetical order and the numbers in ascending order towards the right end.\nSo the arrangement is complete in 3 steps — not four.\nTip: with 4 words and 4 numbers the answer is usually 4 steps — but always check whether the last pair is already in place."
+      },
+      {
+        "q": "In Step II, which element is third from the right end?",
+        "options": [
+          "63",
+          "ocean",
+          "25",
+          "store",
+          "48"
+        ],
+        "answer": 1,
+        "check": "(() => { const ioSteps = () => { let s = \"48 store 17 grape 63 lucky 25 ocean\".split(' '); const isN = x => /^[0-9]+$/.test(x); const out = []; let k = 0; const done = () => { const w = s.filter(x => !isN(x)), n = s.filter(isN); return s.join(' ') === [...[...w].sort(), ...[...n].sort((a, b) => a - b)].join(' ') }; while (!done()) { const w = s.slice(k).filter(x => !isN(x)).sort()[0]; if (w !== undefined) { s = s.filter(x => x !== w); s.splice(k, 0, w) } const nums = s.filter((x, i) => isN(x) && i < s.length - k); if (nums.length) { const n = nums.sort((a, b) => b - a)[0]; s = s.filter(x => x !== n); s.splice(s.length - k, 0, n) } k++; out.push(s.slice()) } return out }; const s = ioSteps()[1]; return s[s.length - 3] })()",
+        "solution": "Input: 48 store 17 grape 63 lucky 25 ocean\nStep I: grape (first alphabetically) goes to the left end, 63 (largest) goes to the right end → grape 48 store 17 lucky 25 ocean 63\nStep II: lucky goes just after grape, 48 goes just before 63 → grape lucky store 17 25 ocean 48 63\nCount from the right of Step II: 63 (1st), 48 (2nd), ocean (3rd).\nTip: write each step on a new line under the previous one; only two elements move per step."
+      },
+      {
+        "q": "In Step I, how many elements are there between 'store' and 'ocean'?",
+        "options": [
+          "Two",
+          "Four",
+          "One",
+          "Three",
+          "None"
+        ],
+        "answer": 3,
+        "check": "(() => { const ioSteps = () => { let s = \"48 store 17 grape 63 lucky 25 ocean\".split(' '); const isN = x => /^[0-9]+$/.test(x); const out = []; let k = 0; const done = () => { const w = s.filter(x => !isN(x)), n = s.filter(isN); return s.join(' ') === [...[...w].sort(), ...[...n].sort((a, b) => a - b)].join(' ') }; while (!done()) { const w = s.slice(k).filter(x => !isN(x)).sort()[0]; if (w !== undefined) { s = s.filter(x => x !== w); s.splice(k, 0, w) } const nums = s.filter((x, i) => isN(x) && i < s.length - k); if (nums.length) { const n = nums.sort((a, b) => b - a)[0]; s = s.filter(x => x !== n); s.splice(s.length - k, 0, n) } k++; out.push(s.slice()) } return out }; const s = ioSteps()[0]; return ['None','One','Two','Three','Four','Five','Six','Seven'][Math.abs(s.indexOf('store') - s.indexOf('ocean')) - 1] })()",
+        "solution": "Input: 48 store 17 grape 63 lucky 25 ocean\nStep I: grape (first in alphabetical order) moves to the left end and 63 (largest number) moves to the right end.\nStep I: grape 48 store 17 lucky 25 ocean 63\nstore is in position 3 and ocean in position 7.\nBetween them: 17, lucky, 25 → three elements.\nTip: when only two elements move, the others keep their order — you can write Step I in seconds."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "inequality",
+    "q": "In these questions the symbols mean:\nP @ Q – P is greater than Q\nP # Q – P is smaller than Q\nP $ Q – P is equal to Q\nP % Q – P is either greater than or equal to Q\nP & Q – P is either smaller than or equal to Q\n\nStatements: H % K @ L $ M; N & M # R\nConclusions:\nI. H @ N\nII. K % R",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "answer": 0,
+    "check": "ineq2('H ≥ K > L = M; N ≤ M < R', 'H > N', 'K ≥ R')",
+    "solution": "Decode the statements: H ≥ K > L = M and N ≤ M < R.\nConclusion I (H @ N means H > N): H ≥ K > L = M ≥ N — the path has a \">\" sign, so H > N ✓\nConclusion II (K % R means K ≥ R): K > M and R > M — both are greater than M, so K and R cannot be compared ✗\nOnly conclusion I is true.\nTip: decode every symbol first and write a single chain; two elements on the same side of a common term can never be compared."
+  }
+]

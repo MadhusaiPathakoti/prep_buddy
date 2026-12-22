@@ -1,0 +1,150 @@
+[
+  {
+    "id": "days6",
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "scheduling",
+    "passage": "Six persons – L, M, N, O, P and Q – visit a branch on different days of the same week, from Monday to Saturday.\n• Only two persons visit between L and M.\n• M visits on a day after L.\n• O visits on the day immediately before M.\n• P visits on the day immediately after L.\n• N visits on a day before Q.\n• Q does not visit on Saturday.",
+    "solve": "return perms(['L','M','N','O','P','Q']).filter(a=>{const i=x=>a.indexOf(x); return i('M')-i('L')===3 && i('O')===i('M')-1 && i('P')===i('L')+1 && i('N')<i('Q') && i('Q')!==5})",
+    "grid": "Mon  Tue  Wed  Thu  Fri  Sat\n N    Q    L    P    O    M",
+    "questions": [
+      {
+        "q": "Who visits on Thursday?",
+        "options": [
+          "O",
+          "L",
+          "Q",
+          "M",
+          "P"
+        ],
+        "answer": 4,
+        "solution": "M is three days after L → (L, M) = (Mon, Thu), (Tue, Fri) or (Wed, Sat).\n(Mon, Thu): P = Tue, O = Wed; N and Q take Fri and Sat with N first → Q = Saturday ✗.\n(Tue, Fri): P = Wed, O = Thu; N and Q take Mon and Sat → Q = Saturday ✗.\n(Wed, Sat): P = Thu, O = Fri; N = Mon, Q = Tue ✓.\nOrder: N, Q, L, P, O, M. Thursday → P.\nTip: list all positions for the \"gap\" clue first; the negative clue (Q not on Saturday) usually kills the extra cases.",
+        "check": "S[3]"
+      },
+      {
+        "q": "How many persons visit between N and O?",
+        "options": [
+          "Two",
+          "One",
+          "Four",
+          "None",
+          "Three"
+        ],
+        "answer": 4,
+        "solution": "Work out the order: two persons between L and M with M later gives (L, M) = (Mon, Thu), (Tue, Fri) or (Wed, Sat); P right after L, O right before M; N before Q and Q not on Saturday leave only L = Wednesday.\nFinal order: N (Mon), Q (Tue), L (Wed), P (Thu), O (Fri), M (Sat).\nBetween N (Monday) and O (Friday): Q, L, P → three persons.\nTip: persons between = difference of day numbers − 1 = 5 − 1 − 1 = 3.",
+        "check": "['None','One','Two','Three','Four'][Math.abs(S.indexOf('N')-S.indexOf('O'))-1]"
+      },
+      {
+        "q": "Who visits immediately after Q?",
+        "options": [
+          "L",
+          "N",
+          "P",
+          "O",
+          "M"
+        ],
+        "answer": 0,
+        "solution": "Work out the order: two persons between L and M with M later gives (L, M) = (Mon, Thu), (Tue, Fri) or (Wed, Sat); P right after L, O right before M; N before Q and Q not on Saturday leave only L = Wednesday.\nFinal order: N, Q, L, P, O, M (Monday to Saturday).\nQ visits on Tuesday; Wednesday is L.\nL visits immediately after Q.\nTip: blocks such as L–P and O–M move together — slide them as units when testing cases.",
+        "check": "S[S.indexOf('Q')+1]"
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "direction",
+    "q": "Ravi walks 6 km towards the north. He turns right and walks 4 km. He again turns right and walks 9 km. Finally he turns left and walks 2 km. In which direction is Ravi now with respect to his starting point?",
+    "options": [
+      "North-East",
+      "South",
+      "South-West",
+      "East",
+      "South-East"
+    ],
+    "answer": 4,
+    "solution": "Start at (0, 0). 6 km north → (0, 6).\nFacing north, a right turn means east: 4 km → (4, 6).\nFacing east, a right turn means south: 9 km → (4, −3).\nFacing south, a left turn means east: 2 km → (6, −3).\nFinal point is 6 km east and 3 km south of the start → South-East.\nTip: track the facing direction after every turn (right = clockwise, left = anticlockwise) and add up east–west and north–south separately.",
+    "check": "(()=>{const [x,y]=walk('N6 E4 S9 E2'); return dirOf(x,y)})()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "syllogism",
+    "q": "Statements:\nNo pin is a clip.\nAll clips are hooks.\nSome hooks are nails.\nConclusions:\nI. Some hooks are not pins.\nII. All nails being clips is a possibility.",
+    "options": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Only conclusion I follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows"
+    ],
+    "answer": 1,
+    "solution": "Draw clips inside hooks; pins do not touch clips; nails overlap hooks.\nI: the hooks that are clips can never be pins (no pin is a clip) → some hooks are not pins ✓\nII: nothing stops us from drawing all nails inside clips — they would still be inside hooks, so \"some hooks are nails\" stays true, and no statement about pins is broken ✓\nBoth conclusions follow.\nTip: for a possibility, try to draw it; if no statement breaks, it follows.",
+    "check": "syl(\"Statements:\\nNo pin is a clip.\\nAll clips are hooks.\\nSome hooks are nails.\\nConclusions:\\nI. Some hooks are not pins.\\nII. All nails can be clips.\")"
+  },
+  {
+    "id": "square8",
+    "stage": "mains",
+    "year": 2024,
+    "topic": "seating-circular",
+    "passage": "Eight persons – A, B, C, D, E, F, G and H – sit around a square table. Four of them sit at the four corners and face outside (away from the centre); the other four sit at the middle of the four sides and face the centre.\n• A sits at one of the corners.\n• B sits third to the left of A.\n• C sits third to the right of B.\n• F sits opposite A.\n• E is an immediate neighbour of both A and C.\n• G sits immediately to the left of F.\n• D faces the centre.",
+    "solve": "const others=['B','C','D','E','F','G','H']; return perms(others).map(p=>['A',...p]).filter(a=>{const s=x=>a.indexOf(x); const out=i=>i%2===0; const L=(x,k)=>{const i=s(x);return a[(((out(i)?i-k:i+k))%8+8)%8]}; const R=(x,k)=>{const i=s(x);return a[(((out(i)?i+k:i-k))%8+8)%8]}; const nb=x=>[a[(s(x)+1)%8],a[(s(x)+7)%8]]; return L('A',3)==='B' && R('B',3)==='C' && a[4]==='F' && nb('E').sort().join()==='A,C' && L('F',1)==='G' && s('D')%2===1})",
+    "grid": "Clockwise from A (corners face outside, middles face the centre):\nA (corner) → E (middle) → C (corner) → G (middle) → F (corner) → B (middle) → H (corner) → D (middle) → back to A",
+    "questions": [
+      {
+        "q": "Who sits second to the right of H?",
+        "options": [
+          "D",
+          "B",
+          "A",
+          "F",
+          "E"
+        ],
+        "answer": 2,
+        "solution": "Number seats clockwise with A at a corner. A person facing the centre has \"left\" = clockwise; a person facing outside has \"left\" = anticlockwise.\nA faces outside, so third to A's left (anticlockwise) is a middle seat → B. B faces the centre, so third to B's right (anticlockwise) is a corner → C.\nF is opposite A (a corner). E neighbours both A and C → E is the middle seat between them.\nF faces outside, so the seat immediately to F's left (anticlockwise) is the middle between C and F → G.\nD faces the centre → D takes the remaining middle seat (between H and A); H takes the remaining corner.\nClockwise: A, E, C, G, F, B, H, D. H faces outside, so its right is clockwise: D, then A → A.\nTip: decide each person's facing first — corners outside reverse left and right compared with the middle seats.",
+        "check": "(()=>{const s=x=>S.indexOf(x); const out=i=>i%2===0; const L=(x,k)=>{const i=s(x);return S[(((out(i)?i-k:i+k))%8+8)%8]}; const R=(x,k)=>{const i=s(x);return S[(((out(i)?i+k:i-k))%8+8)%8]}; return R('H',2)})()"
+      },
+      {
+        "q": "Who sits immediately to the right of D?",
+        "options": [
+          "H",
+          "A",
+          "B",
+          "E",
+          "G"
+        ],
+        "answer": 0,
+        "solution": "Build the table: A at a corner; B third to the left of A; C third to the right of B; F opposite A; E between A and C; G immediately left of F; D faces the centre, so D takes the last middle seat and H the last corner.\nClockwise order: A, E, C, G, F, B, H, D.\nD sits at a middle seat and faces the centre, so D's right is the anticlockwise neighbour.\nAnticlockwise from D is H.\nTip: a person facing the centre has right = anticlockwise, exactly like a normal circular table.",
+        "check": "(()=>{const s=x=>S.indexOf(x); const out=i=>i%2===0; const L=(x,k)=>{const i=s(x);return S[(((out(i)?i-k:i+k))%8+8)%8]}; const R=(x,k)=>{const i=s(x);return S[(((out(i)?i+k:i-k))%8+8)%8]}; return R('D',1)})()"
+      },
+      {
+        "q": "What is the position of E with respect to G?",
+        "options": [
+          "Second to the left",
+          "Immediate right",
+          "Second to the right",
+          "Third to the left",
+          "Opposite"
+        ],
+        "answer": 2,
+        "solution": "Build the table: A at a corner; B third to the left of A; C third to the right of B; F opposite A; E between A and C; G immediately left of F; D faces the centre, so D takes the last middle seat and H the last corner.\nClockwise order: A, E, C, G, F, B, H, D.\nG is at a middle seat facing the centre, so G's right is anticlockwise.\nAnticlockwise from G: C (immediate right), then E → E is second to the right of G.\nTip: always answer \"position of X with respect to Y\" from Y's point of view — Y's facing decides left and right.",
+        "check": "(()=>{const s=x=>S.indexOf(x); const out=i=>i%2===0; const L=(x,k)=>{const i=s(x);return S[(((out(i)?i-k:i+k))%8+8)%8]}; const R=(x,k)=>{const i=s(x);return S[(((out(i)?i+k:i-k))%8+8)%8]}; for(const [k,w] of [[1,'Immediate'],[2,'Second'],[3,'Third']]){ if(R('G',k)==='E') return k===1?'Immediate right':w+' to the right'; if(L('G',k)==='E') return k===1?'Immediate left':w+' to the left'; } return 'Opposite'})()"
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "data-sufficiency",
+    "q": "In a certain code language, what is the code for \"fast\"?\nI. \"run fast now\" is written as \"la pi to\" and \"now go run\" is written as \"to la re\".\nII. \"fast car run\" is written as \"pi mo la\" and \"run is good\" is written as \"la ne su\".",
+    "options": [
+      "The data in statement I alone are sufficient, while the data in statement II alone are not sufficient",
+      "The data in statement II alone are sufficient, while the data in statement I alone are not sufficient",
+      "The data in either statement I alone or statement II alone are sufficient",
+      "The data in both statements I and II together are not sufficient",
+      "The data in both statements I and II together are necessary"
+    ],
+    "answer": 0,
+    "solution": "From I alone: the common words of the two sentences are \"run\" and \"now\", and the common codes are \"la\" and \"to\".\nSo \"run\" and \"now\" take \"la\" and \"to\" (in some order), and the remaining code \"pi\" must be \"fast\". I alone is sufficient.\nFrom II alone: the common word is \"run\" = \"la\", so \"fast\" and \"car\" share \"pi\" and \"mo\" — \"fast\" could be either. II alone is not sufficient.\nAnswer: statement I alone is sufficient, statement II alone is not.\nTip: in coding DS, a word is fixed once every other word of its sentence is paired off by common words in another sentence.",
+    "check": "manual"
+  }
+]

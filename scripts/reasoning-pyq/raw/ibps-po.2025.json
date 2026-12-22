@@ -1,0 +1,134 @@
+[
+  {
+    "id": "lin6ns",
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "seating-linear",
+    "passage": "Six persons – U, V, W, X, Y and Z – sit in a straight row from west to east. Some face north and some face south.\n• W sits at one of the extreme ends and faces north.\n• Y sits second to the right of W.\n• The persons at the two extreme ends face the same direction.\n• Y faces south, and X sits immediately to the left of Y.\n• X faces south.\n• U is an immediate neighbour of X and faces the same direction as Y.\n• Z faces north and does not sit at an extreme end.\n• V faces the opposite direction to U.",
+    "solve": "const out = []; for (const a of perms('UVWXYZ'.split(''))) { for (let m = 0; m < 64; m++) { const f = [0, 1, 2, 3, 4, 5].map(k => (m >> k) & 1 ? 'N' : 'S'); const p = x => a.indexOf(x), F = x => f[p(x)], rt = (x, k) => p(x) + (F(x) === 'N' ? k : -k), lt = (x, k) => rt(x, -k); if (!((p('W') === 0 || p('W') === 5) && F('W') === 'N') || rt('W', 2) !== p('Y') || f[0] !== f[5]) continue; if (F('Y') !== 'S' || lt('Y', 1) !== p('X') || F('X') !== 'S' || Math.abs(p('U') - p('X')) !== 1 || F('U') !== F('Y')) continue; if (F('Z') !== 'N' || p('Z') === 0 || p('Z') === 5 || F('V') === F('U')) continue; out.push({ a, f }) } } return out",
+    "grid": "Seat (west → east):  1  2  3  4  5  6\nPerson:              W  Z  Y  X  U  V\nFaces:               N  N  S  S  S  N",
+    "questions": [
+      {
+        "q": "Who sits immediately to the right of U?",
+        "options": [
+          "V",
+          "Y",
+          "Z",
+          "X",
+          "W"
+        ],
+        "answer": 3,
+        "check": "(() => { const i = S.a.indexOf('U'); return S.a[S.f[i] === 'N' ? i + 1 : i - 1] })()",
+        "solution": "Number seats 1–6 from west. North-facing: right = east. South-facing: right = west.\nW faces north at an end; Y is second to W's right (east) → W = 1, Y = 3 (W at seat 6 would have no seats to its right).\nY faces south, so Y's left is east → X = 4, facing south. U is next to X → U = 5, facing south like Y.\nZ faces north and is not at an end → Z = 2; V = 6. V faces opposite to U → north (ends W and V both north ✓).\nU (seat 5) faces south, so its right is west → seat 4 → X.\nTip: when people face different directions, write an arrow under each seat before answering left/right questions."
+      },
+      {
+        "q": "How many persons face north?",
+        "options": [
+          "Two",
+          "Four",
+          "Three",
+          "One",
+          "Five"
+        ],
+        "answer": 2,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][S.f.filter(x => x === 'N').length]",
+        "solution": "W = 1 (north), Y = 3 (south) since Y is second to the right of W.\nX = 4 (south) sits to Y's left; U = 5 faces south like Y.\nZ = 2 faces north; V = 6 faces opposite to U → north.\nNorth-facing: W, Z, V → three persons.\nTip: settle the direction of every person before counting — clues like \"same as Y\" and \"opposite to U\" decide the rest."
+      },
+      {
+        "q": "Who sits immediately to the left of Z?",
+        "options": [
+          "W",
+          "Y",
+          "X",
+          "V",
+          "No one"
+        ],
+        "answer": 0,
+        "check": "(() => { const i = S.a.indexOf('Z'); return S.a[S.f[i] === 'N' ? i - 1 : i + 1] })()",
+        "solution": "Arrangement (west → east): W(N) Z(N) Y(S) X(S) U(S) V(N), found from W = 1, Y = 3, X = 4, U = 5, Z = 2, V = 6.\nZ faces north, so Z's left is west.\nZ is in seat 2; seat 1 to its west is W.\nTip: a north-facing person's left is the west side of the row."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "inequality",
+    "q": "Statements: A > B ≥ C = D; D ≤ E < F; G ≥ F\nConclusions:\nI. G > E\nII. A > E",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "answer": 0,
+    "check": "ineq2('A > B ≥ C = D; D ≤ E < F; G ≥ F', 'G > E', 'A > E')",
+    "solution": "Combine: A > B ≥ C = D ≤ E < F ≤ G.\nI. G > E: G ≥ F > E → G > E ✓\nII. A > E: from A down to D the signs are > and ≥, but D ≤ E reverses the direction → A and E cannot be compared ✗\nOnly I is true.\nTip: if the signs between two letters change direction (≥ then ≤), no conclusion is possible."
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "word-letter",
+    "q": "How many pairs of letters are there in the word 'PERSONAL' which have as many letters between them in the word as in the English alphabet (in either direction)?",
+    "options": [
+      "Three",
+      "Four",
+      "Six",
+      "Five",
+      "Seven"
+    ],
+    "answer": 2,
+    "check": "(() => { const w = 'PERSONAL'; let c = 0; for (let i = 0; i < w.length; i++) for (let j = i + 1; j < w.length; j++) if (Math.abs(pos(w[i]) - pos(w[j])) === j - i) c++; return ['None', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'][c] })()",
+    "solution": "Write the alphabet positions: P 16, E 5, R 18, S 19, O 15, N 14, A 1, L 12.\nA pair counts when the gap in the word equals the gap in the alphabet.\nP–R: 2 places apart in the word, 16→18 is also 2 ✓. P–S: 3 and 3 ✓. R–S: 1 and 1 ✓.\nO–N: 1 and 1 ✓. O–L: 3 and 3 (15→12) ✓. N–L: 2 and 2 ✓. No other pair matches.\nTotal = 6 pairs.\nTip: pick each letter and only check letters within about 5–6 positions of it — far-apart pairs rarely match."
+  },
+  {
+    "id": "floorcity",
+    "stage": "mains",
+    "year": 2025,
+    "topic": "floor-puzzle",
+    "passage": "Six persons – G, H, I, J, K and L – live on six different floors of a building (floor 1 is the lowermost, floor 6 the topmost). Each belongs to a different city – Delhi, Pune, Agra, Goa, Kochi and Surat.\n• The person from Goa lives on an odd-numbered floor above floor 3.\n• Only two persons live between the person from Goa and J.\n• The person from Kochi lives immediately above I.\n• H is from Agra and lives on an even-numbered floor.\n• L lives immediately below the person from Pune.\n• Only one person lives between G and the person from Surat.\n• I lives above J.\n• K lives above H.",
+    "solve": "const C = ['Delhi', 'Pune', 'Agra', 'Goa', 'Kochi', 'Surat']; const out = []; for (const p of perms('GHIJKL'.split(''))) { const f = x => p.indexOf(x) + 1; if (!(f('I') > f('J') && f('K') > f('H') && f('H') % 2 === 0)) continue; for (const c of perms(C)) { const g = x => c.indexOf(x) + 1, city = x => c[p.indexOf(x)]; if (g('Goa') % 2 === 1 && g('Goa') > 3 && Math.abs(g('Goa') - f('J')) === 3 && g('Kochi') === f('I') + 1 && city('H') === 'Agra' && f('L') === g('Pune') - 1 && Math.abs(f('G') - g('Surat')) === 2) out.push({ p, c }) } } return out",
+    "grid": "Floor  Person  City\n  6      K      Kochi\n  5      I      Goa\n  4      H      Agra\n  3      G      Delhi\n  2      J      Pune\n  1      L      Surat",
+    "questions": [
+      {
+        "q": "Who is from Delhi?",
+        "options": [
+          "L",
+          "J",
+          "K",
+          "I",
+          "G"
+        ],
+        "answer": 4,
+        "check": "S.p[S.c.indexOf('Delhi')]",
+        "solution": "Goa is on an odd floor above 3 → floor 5. Two persons between Goa and J → J = 2.\nI is above J and Kochi is immediately above I → I = 3 (Kochi 4), I = 4 (Kochi 5 = Goa ✗) or I = 5 (Kochi 6).\nCase I = 3: Kochi is floor 4, so H (Agra, even floor) = 6, but K must be above H ✗.\nCase I = 5 (Goa): Kochi = 6. H (Agra) on an even floor with K above → H = 4, K = 6. G and L take floors 1 and 3; L just below Pune → L = 1, Pune = 2 (J) (L = 3 would make H the Pune person ✗). So G = 3.\nOne person between G (3) and Surat → Surat = 1 (floor 5 is Goa) → L. The remaining city, Delhi, goes to G.\nTip: in two-attribute floor puzzles, fix the floor of the attribute with the tightest clue (Goa) first."
+      },
+      {
+        "q": "Which city does the person on floor 2 belong to?",
+        "options": [
+          "Surat",
+          "Agra",
+          "Pune",
+          "Delhi",
+          "Kochi"
+        ],
+        "answer": 2,
+        "check": "S.c[1]",
+        "solution": "Goa = floor 5 and J = floor 2 (two persons between).\nI = 3 fails (it forces H to floor 6 with no floor above for K), so I = 5 (Goa), Kochi = 6, H = 4 (Agra), K = 6.\nL is immediately below the Pune person: L = 1 makes floor 2 Pune; L = 3 would make H (Agra) the Pune person ✗.\nFloor 2 is J, from Pune.\nTip: a clue linking a person to a city (\"L below Pune\") is a two-floor block — test it on the few floors still free."
+      },
+      {
+        "q": "How many persons live between the person from Surat and the person from Kochi?",
+        "options": [
+          "Three",
+          "Two",
+          "Five",
+          "Four",
+          "One"
+        ],
+        "answer": 3,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][Math.abs(S.c.indexOf('Surat') - S.c.indexOf('Kochi')) - 1]",
+        "solution": "From the clues: Goa = 5, J = 2, I = 5, Kochi = 6 (K), H = 4 (Agra), L = 1, G = 3.\nG is on floor 3 with one person between G and Surat → Surat is floor 1 or 5; floor 5 is Goa → Surat = 1 (L).\nSurat is floor 1 and Kochi is floor 6 → floors 2, 3, 4, 5 lie between them.\nFour persons.\nTip: persons between floors a and b = |a − b| − 1 = 6 − 1 − 1 = 4."
+      }
+    ]
+  }
+]

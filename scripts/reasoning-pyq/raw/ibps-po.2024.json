@@ -1,0 +1,134 @@
+[
+  {
+    "id": "floorflat",
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "floor-puzzle",
+    "passage": "Eight persons – M, N, O, P, Q, R, S and T – live in a four-storey building (floor 1 is the lowermost, floor 4 the topmost). Each floor has two flats: Flat X on the west and Flat Y on the east. Flat X of each floor is directly above Flat X of the floor below, and likewise for Flat Y. One person lives in each flat.\n• N lives in Flat Y on an even-numbered floor.\n• Q lives directly below N.\n• Only one floor is between the floors of Q and T. T lives in Flat X.\n• S lives on the same floor as T, on a floor above Q.\n• M lives directly above O.\n• P lives on an even-numbered floor.\n• R and M live in different types of flats.",
+    "solve": "return perms('MNOPQRST'.split('')).filter(a => { const i = x => a.indexOf(x), fl = x => (i(x) >> 1) + 1, fx = x => i(x) % 2; return fx('N') === 1 && fl('N') % 2 === 0 && i('Q') === i('N') - 2 && Math.abs(fl('Q') - fl('T')) === 2 && fx('T') === 0 && fl('S') === fl('T') && fl('S') > fl('Q') && i('M') === i('O') + 2 && fl('P') % 2 === 0 && fx('R') !== fx('M') })",
+    "grid": "Floor   Flat X   Flat Y\n  4       P        R\n  3       T        S\n  2       M        N\n  1       O        Q",
+    "questions": [
+      {
+        "q": "Who lives in Flat X on floor 4?",
+        "options": [
+          "R",
+          "T",
+          "M",
+          "P",
+          "O"
+        ],
+        "answer": 3,
+        "check": "S[6]",
+        "solution": "N is in Flat Y on floor 2 or 4, and Q is directly below N (Flat Y, one floor lower) → Q on floor 1 or 3.\nT is two floors away from Q in Flat X, and S (Flat Y) shares T's floor above Q. Q = 3 would put T and S on floor 1, below Q ✗.\nSo N = 2Y, Q = 1Y, T = 3X, S = 3Y.\nM directly above O: the only free stacked pair is 1X–2X → O = 1X, M = 2X.\nP and R take floor 4; R is not in Flat X (M is) → R = 4Y, P = 4X.\nTip: in flat puzzles, \"directly above/below\" means same flat type, adjacent floor — use it to lock two flats at once."
+      },
+      {
+        "q": "Who lives directly below S?",
+        "options": [
+          "Q",
+          "M",
+          "N",
+          "O",
+          "T"
+        ],
+        "answer": 2,
+        "check": "S[S.indexOf('S') - 2]",
+        "solution": "N in Flat Y of an even floor, Q directly below. Q = 3Y fails because S must be above Q on T's floor, two floors from Q.\nSo N = 2Y, Q = 1Y, T = 3X, S = 3Y; then O = 1X, M = 2X, P = 4X, R = 4Y.\nS is in Flat Y on floor 3; directly below is Flat Y on floor 2 → N.\nTip: \"directly below\" = same column (flat type) in the grid."
+      },
+      {
+        "q": "Which of the following pairs lives on the same floor?",
+        "options": [
+          "O and M",
+          "T and R",
+          "Q and N",
+          "M and N",
+          "S and P"
+        ],
+        "answer": 3,
+        "check": "(() => { const o = [['O', 'M'], ['T', 'R'], ['Q', 'N'], ['M', 'N'], ['S', 'P']]; const r = o.filter(([x, y]) => (S.indexOf(x) >> 1) === (S.indexOf(y) >> 1)); return r.length === 1 ? r[0].join(' and ') : 'many' })()",
+        "solution": "From the clues: N = 2Y, Q = 1Y, T = 3X, S = 3Y (Q on 3 fails since S must be above Q), O = 1X, M = 2X, P = 4X, R = 4Y.\nFloor 1: O, Q. Floor 2: M, N. Floor 3: T, S. Floor 4: P, R.\nO–M, T–R, Q–N and S–P are on different floors.\nM and N both live on floor 2 ✓.\nTip: draw the 4 × 2 grid once; same floor = same row."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "syllogism",
+    "q": "Statements:\nOnly a few stars are moons.\nAll moons are planets.\nNo planet is a comet.\nConclusions:\nI. Some comets are stars.\nII. No moon is a comet.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 1,
+    "check": "syl(\"Statements:\\nOnly a few stars are moons.\\nAll moons are planets.\\nNo planet is a comet.\\nConclusions:\\nI. Some comets are stars.\\nII. No moon is a comet.\")",
+    "solution": "\"Only a few stars are moons\" = some stars are moons AND some stars are not moons.\nMoons lie fully inside planets; planets and comets do not overlap at all.\nConclusion I: the stars that are not moons may or may not touch comets — nothing forces it, so \"Some comets are stars\" is not definite ✗\nConclusion II: every moon is a planet and no planet is a comet → no moon is a comet ✓\nOnly conclusion II follows.\nTip: \"All A are B\" + \"No B is C\" → \"No A is C\" always follows."
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "alphanumeric",
+    "q": "Study the series:\nR 4 # K 7 E @ 2 M U 9 % B 5 D & H 3 A 8 * F\nHow many symbols in the series are immediately preceded by a number and immediately followed by a letter?",
+    "options": [
+      "One",
+      "Two",
+      "Four",
+      "Three",
+      "None"
+    ],
+    "answer": 3,
+    "check": "(() => { const s = 'R 4 # K 7 E @ 2 M U 9 % B 5 D & H 3 A 8 * F'.split(' '); let c = 0; for (let i = 1; i < s.length - 1; i++) if (/[^A-Z0-9]/.test(s[i]) && /[0-9]/.test(s[i - 1]) && /[A-Z]/.test(s[i + 1])) c++; return ['None', 'One', 'Two', 'Three', 'Four'][c] })()",
+    "solution": "List every symbol with its neighbours: 4 # K, E @ 2, 9 % B, D & H, 8 * F.\n# : preceded by 4 (number), followed by K (letter) ✓\n@ : preceded by E (letter) ✗. & : preceded by D (letter) ✗.\n% : 9 before, B after ✓. * : 8 before, F after ✓.\nTotal = 3.\nTip: scan only the symbols (there are few), then check the element on each side."
+  },
+  {
+    "id": "rows",
+    "stage": "mains",
+    "year": 2024,
+    "topic": "seating-linear",
+    "passage": "Ten persons sit in two parallel rows of five persons each. In Row 1, A, B, C, D and E sit facing south. In Row 2, P, Q, R, S and T sit facing north. Each person in Row 1 faces exactly one person of Row 2.\n• B sits second to the right of E.\n• The person who faces B sits immediately to the left of S.\n• R sits at one of the extreme ends of the row.\n• Q faces one of the immediate neighbours of E.\n• A sits at the extreme left end of the row.\n• T is not an immediate neighbour of S.\n• D does not face R.\n• C is not an immediate neighbour of A.",
+    "solve": "const out = []; for (const r1 of perms('ABCDE'.split(''))) for (const r2 of perms('PQRST'.split(''))) { const c = x => r1.includes(x) ? r1.indexOf(x) : r2.indexOf(x); if (c('B') === c('E') - 2 && c('S') - 1 === c('B') && (c('R') === 0 || c('R') === 4) && Math.abs(c('Q') - c('E')) === 1 && c('A') === 4 && Math.abs(c('T') - c('S')) !== 1 && c('D') !== c('R') && Math.abs(c('C') - c('A')) !== 1) out.push({ r1: r1.join(''), r2: r2.join('') }) } return out",
+    "grid": "Columns 1–5 from west to east\nRow 1 (facing south):  B  C  E  D  A\nRow 2 (facing north):  R  S  P  Q  T",
+    "questions": [
+      {
+        "q": "Who faces E?",
+        "options": [
+          "Q",
+          "S",
+          "P",
+          "R",
+          "T"
+        ],
+        "answer": 2,
+        "check": "S.r2[S.r1.indexOf('E')]",
+        "solution": "Number the columns 1–5 from west. Row 1 faces south, so its right is west; Row 2 faces north, so its right is east.\nA is at the extreme left of Row 1 → column 5. B is second to the right of E → (E, B) = (3, 1) or (4, 2).\nThe one facing B is just left (west) of S → S is one column east of B.\nCase E = 4, B = 2: S = 3; Q faces a neighbour of E → Q = 5; R at an end → R = 1; T must take 2 or 4, both next to S ✗.\nCase E = 3, B = 1: S = 2, Q = 4, T = 5 (not next to S), R = 1, P = 3. C not next to A → C = 2, D = 4.\nE is in column 3 and P faces column 3 → P.\nTip: write the \"right\" direction of each row on top before placing anyone."
+      },
+      {
+        "q": "Who sits immediately to the right of Q?",
+        "options": [
+          "T",
+          "P",
+          "S",
+          "R",
+          "No one"
+        ],
+        "answer": 0,
+        "check": "S.r2[S.r2.indexOf('Q') + 1]",
+        "solution": "A at column 5 (left end of a south-facing row). E = 4, B = 2 fails because T would have to sit next to S, so E = 3, B = 1.\nS = 2 (just east of the person facing B), Q = 4 (facing D, a neighbour of E), T = 5, R = 1, P = 3.\nRow 2 faces north, so right means east. Q is in column 4; column 5 is T.\nTip: in a north-facing row right = east; in a south-facing row right = west."
+      },
+      {
+        "q": "Who sits second to the left of C?",
+        "options": [
+          "E",
+          "B",
+          "A",
+          "D",
+          "P"
+        ],
+        "answer": 3,
+        "check": "S.r1[S.r1.indexOf('C') + 2]",
+        "solution": "A = column 5. E = 3, B = 1 (the other case forces T next to S).\nRow 1: C and D take columns 2 and 4; C cannot be next to A (column 5) → C = 2, D = 4.\nRow 1 faces south, so left means east. From C (column 2), second to the left is column 4 → D.\nRow 1: B C E D A (west → east).\nTip: for a south-facing row, count leftwards towards the east."
+      }
+    ]
+  }
+]

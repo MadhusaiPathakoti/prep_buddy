@@ -1,0 +1,169 @@
+[
+  {
+    "id": "circle8",
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "seating-circular",
+    "passage": "Eight persons – A, B, C, D, E, F, G and H – sit around a circular table, all facing the centre.\n• B sits second to the left of A.\n• Only three persons sit between B and F.\n• C sits immediately to the right of F.\n• D is not an immediate neighbour of A.\n• G sits third to the right of D.\n• H is not an immediate neighbour of B.",
+    "solve": "const L8 = (a, x, k) => a[(a.indexOf(x) + k) % 8]; const R8 = (a, x, k) => a[((a.indexOf(x) - k) % 8 + 8) % 8]; return perms(['B','C','D','E','F','G','H']).map(p => ['A', ...p]).filter(a => { const i = x => a.indexOf(x); return L8(a,'A',2) === 'B' && Math.abs(i('B') - i('F')) === 4 && R8(a,'F',1) === 'C' && L8(a,'A',1) !== 'D' && R8(a,'A',1) !== 'D' && R8(a,'D',3) === 'G' && L8(a,'B',1) !== 'H' && R8(a,'B',1) !== 'H' })",
+    "grid": "Clockwise from A (facing the centre, clockwise = each person's LEFT):\nA → G → B → E → D → C → F → H → back to A\nOpposite pairs: A–D, G–C, B–F, E–H",
+    "questions": [
+      {
+        "q": "Who sits immediately to the left of D?",
+        "options": [
+          "C",
+          "E",
+          "F",
+          "H",
+          "G"
+        ],
+        "answer": 0,
+        "check": "S[(S.indexOf('D') + 1) % 8]",
+        "solution": "Facing the centre, a person's LEFT is the clockwise side. Put A at the top and go clockwise.\nB is second to the left of A → A, _, B. B and F have three persons between them → F is exactly opposite B.\nC is immediately right of F → C is the seat just anticlockwise of F.\nD is not next to A, so D can only take the seat opposite A or the seat just left of B. G must be third to the right of D: if D sits just left of B, G would land on A ✗. So D sits opposite A and G sits immediately left of A.\nThe two seats left go to E and H; H cannot be next to B, so E sits just left of B and H sits just right of A.\nClockwise: A G B E D C F H. The person clockwise of D is C → C is immediately left of D.\nTip: in a circle facing the centre, left = clockwise; fix one person first so you do not draw rotations."
+      },
+      {
+        "q": "Who sits opposite E?",
+        "options": [
+          "A",
+          "G",
+          "H",
+          "C",
+          "B"
+        ],
+        "answer": 2,
+        "check": "S[(S.indexOf('E') + 4) % 8]",
+        "solution": "Work out the circle: A first; B second to A's left (clockwise); F opposite B; C just right of F.\nD is not next to A and G is third to D's right — only D opposite A works (the other free seat would push G onto A). So G is immediately left of A.\nE and H fill the last two seats; H cannot touch B, so E is next to B and H is next to A.\nClockwise order: A G B E D C F H.\nWith 8 seats, the opposite seat is 4 places away: from E (4th) count 4 more → H (8th).\nTip: in an 8-seat circle, opposite = 4 seats away in either direction."
+      },
+      {
+        "q": "How many persons sit between A and D, counting from the left of A?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four",
+          "None"
+        ],
+        "answer": 2,
+        "check": "['None','One','Two','Three','Four','Five','Six'][(S.indexOf('D') - S.indexOf('A') + 8) % 8 - 1]",
+        "solution": "Final clockwise order (worked out from the clues): A G B E D C F H.\nFacing the centre, moving to A's left means moving clockwise.\nFrom A going clockwise: G, B, E, then D.\nPersons between A and D on that side = G, B and E → three.\nTip: since D is opposite A, the count is 3 on both sides — a quick self-check in an 8-seat circle."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "inequality",
+    "q": "In the following question, the symbols @, #, $, % and & are used as follows:\nP @ Q means P is greater than Q\nP # Q means P is smaller than Q\nP $ Q means P is equal to Q\nP % Q means P is either greater than or equal to Q\nP & Q means P is either smaller than or equal to Q\nStatements: M % N, N $ K, K @ L, L & J\nConclusions:\nI. M @ L\nII. J @ K",
+    "options": [
+      "Only II is true",
+      "Either I or II is true",
+      "Only I is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "answer": 2,
+    "check": "ineq2(\"M ≥ N = K > L ≤ J\", \"M > L\", \"J > K\")",
+    "solution": "Decode every symbol first: % → ≥, $ → =, @ → >, & → ≤, # → <.\nStatements become: M ≥ N, N = K, K > L, L ≤ J → combined chain M ≥ N = K > L ≤ J.\nConclusion I: M @ L means M > L. Path M ≥ N = K > L contains one strict \">\" → M > L is definitely true ✓\nConclusion II: J @ K means J > K. K > L but L ≤ J — the signs point in opposite directions at L, so J and K cannot be compared ✗\nOnly conclusion I is true.\nTip: a comparison is definite only when every sign on the path points the same way (all ≥/= with at least one > gives >)."
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "syllogism",
+    "q": "Statements:\nSome pens are pencils.\nNo pencil is an eraser.\nAll erasers are sharpeners.\nConclusions:\nI. Some sharpeners are not pencils.\nII. Some pens are not erasers.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 4,
+    "check": "syl(\"Statements:\\nSome pens are pencils.\\nNo pencil is an eraser.\\nAll erasers are sharpeners.\\nConclusions:\\nI. Some sharpeners are not pencils.\\nII. Some pens are not erasers.\")",
+    "solution": "Draw circles: Pens overlap Pencils; Pencils and Erasers do not touch; Erasers sit fully inside Sharpeners.\nConclusion I: every eraser is a sharpener and no eraser is a pencil → those sharpeners (the erasers) are not pencils. \"Some sharpeners are not pencils\" follows ✓\nConclusion II: the pens that are pencils can never be erasers (no pencil is an eraser) → \"Some pens are not erasers\" follows ✓\nBoth conclusions follow.\nTip: \"Some A are B\" + \"No B is C\" always gives \"Some A are not C\"."
+  },
+  {
+    "id": "floorcolour6",
+    "stage": "mains",
+    "year": 2019,
+    "topic": "floor-puzzle",
+    "passage": "Six persons – A, B, C, D, E and F – live on six different floors of a building (floor 1 is the lowest, floor 6 the top). Each likes a different colour: Red, Blue, Green, Pink, White and Black.\n• The one who likes Green lives on an even-numbered floor, immediately below A.\n• The one who likes Black lives immediately below the one who likes Green.\n• Only two persons live between A and E.\n• C lives on a floor below E.\n• B lives immediately above the one who likes Blue.\n• D likes White and lives on a floor above F.\n• The one who likes Pink lives on an odd-numbered floor below the one who likes Black.",
+    "solve": "const out = []; const C6 = perms(['Red','Blue','Green','Pink','White','Black']); for (const p of perms(['A','B','C','D','E','F'])) { const i = x => p.indexOf(x); if (Math.abs(i('A') - i('E')) !== 3 || i('C') >= i('E') || i('D') <= i('F')) continue; for (const c of C6) { const j = x => c.indexOf(x); if ((j('Green') + 1) % 2 !== 0 || p[j('Green') + 1] !== 'A') continue; if (j('Black') !== j('Green') - 1) continue; if (i('B') === 0 || c[i('B') - 1] !== 'Blue') continue; if (c[i('D')] !== 'White') continue; if ((j('Pink') + 1) % 2 !== 1 || j('Pink') >= j('Black')) continue; out.push({ p, c }) } } return out",
+    "grid": "Floor  Person  Colour\n  6      D      White\n  5      A      Red\n  4      F      Green\n  3      B      Black\n  2      E      Blue\n  1      C      Pink",
+    "questions": [
+      {
+        "q": "Who likes Green?",
+        "options": [
+          "A",
+          "B",
+          "E",
+          "D",
+          "F"
+        ],
+        "answer": 4,
+        "check": "S.p[S.c.indexOf('Green')]",
+        "solution": "Green is on an even floor with A just above: (Green, A) = (2, 3) or (4, 5). Black is just below Green.\nCase Green = 2: Black = 1, but Pink must be on an odd floor below Black — impossible ✗.\nCase Green = 4, A = 5, Black = 3; Pink is odd and below 3 → Pink = 1.\nA = 5 → E = 2 (two persons between). C below E → C = 1.\nD likes White: floors 2 and 5 are E and A, and floors 1, 3, 4 already have other colours, so D = 6 (White). B is just above Blue: B = 3 (Blue on 2) works, B = 4 would need Blue on 3 (Black) ✗. So B = 3, F = 4, E likes Blue, A likes Red.\nGreen is on floor 4 → F.\nTip: in two-attribute puzzles, chain the attribute clues (Green → Black → Pink) first; they usually kill cases fastest."
+      },
+      {
+        "q": "Which colour does B like?",
+        "options": [
+          "Blue",
+          "Red",
+          "Black",
+          "Pink",
+          "Green"
+        ],
+        "answer": 2,
+        "check": "S.c[S.p.indexOf('B')]",
+        "solution": "Green with A just above → Green on 2 or 4; Black just below Green; Pink on an odd floor below Black.\nGreen = 2 forces Black = 1 and leaves no floor for Pink ✗ → Green = 4, A = 5, Black = 3, Pink = 1.\nE is three floors from A → E = 2; C below E → C = 1; D (White) must be on 6.\nB just above Blue: B = 3 with Blue = 2 is the only fit, so F = 4.\nB is on floor 3, whose colour is Black.\nTip: the \"immediately above Blue\" clue is easiest to test once the colour column is partly filled."
+      },
+      {
+        "q": "On which floor does the person who likes Red live?",
+        "options": [
+          "Floor 2",
+          "Floor 6",
+          "Floor 3",
+          "Floor 4",
+          "Floor 5"
+        ],
+        "answer": 4,
+        "check": "'Floor ' + (S.c.indexOf('Red') + 1)",
+        "solution": "Green (even floor) is immediately below A, Black immediately below Green, Pink on an odd floor below Black → Pink 1, Black 3, Green 4, A 5.\nE is 3 floors from A → floor 2; C below E → floor 1; D likes White and must be on 6.\nB is immediately above Blue → B = 3, Blue = floor 2 (E); F = 4.\nColours left for A: only Red remains (White–D, Blue–E, Green–F, Black–B, Pink–C).\nA lives on floor 5, so Red is on floor 5.\nTip: the last attribute is found by elimination — no clue mentions Red at all."
+      }
+    ]
+  },
+  {
+    "id": "io-words",
+    "stage": "mains",
+    "year": 2019,
+    "topic": "input-output",
+    "passage": "A word and number arrangement machine rearranges an input line step by step. Illustration:\nInput:    for 52 all 96 46 sun 29 key\nStep I:   all for 52 46 sun 29 key 96\nStep II:  all for 46 sun 29 key 52 96\nStep III: all for key sun 29 46 52 96\nStep III is the last step for this input.\nUsing the same rules, answer the questions for this input:\nInput: grape 34 72 bold 18 nest 61 cave",
+    "questions": [
+      {
+        "q": "Which step will be the last step for the given input?",
+        "options": [
+          "Step II",
+          "Step III",
+          "Step IV",
+          "Step V",
+          "Step VI"
+        ],
+        "answer": 2,
+        "check": "(() => { const machine = input => { const words = input.filter(x => isNaN(x)).sort(); const nums = input.filter(x => !isNaN(x)).map(Number).sort((a, b) => b - a); let cur = input.slice(); const steps = []; for (let k = 0; k < Math.max(words.length, nums.length); k++) { const L = words.slice(0, k + 1), R = nums.slice(0, k + 1).map(String); const mid = cur.filter(x => !L.includes(x) && !R.includes(x)); const next = [...L, ...mid, ...R.slice().reverse()]; if (next.join(' ') === cur.join(' ')) break; cur = next; steps.push(cur) } return steps }; return 'Step ' + ['I','II','III','IV','V','VI','VII'][machine('grape 34 72 bold 18 nest 61 cave'.split(' ')).length - 1] })()",
+        "solution": "Find the rule from the illustration: in each step, the next word in dictionary order goes to the left block, and the next largest number goes to the right block (largest at the far right).\nWords in order: bold, cave, grape, nest. Numbers largest first: 72, 61, 34, 18.\nStep I: bold grape 34 18 nest 61 cave 72\nStep II: bold cave grape 34 18 nest 61 72\nStep III: bold cave grape 18 nest 34 61 72\nStep IV: bold cave grape nest 18 34 61 72 — words ascending, numbers ascending; nothing more can move.\nTip: the number of steps can be less than the number of pairs when some elements are already in place (here grape was already third after Step II)."
+      },
+      {
+        "q": "In Step II, which element is third from the right end?",
+        "options": [
+          "18",
+          "61",
+          "34",
+          "nest",
+          "grape"
+        ],
+        "answer": 3,
+        "check": "(() => { const machine = input => { const words = input.filter(x => isNaN(x)).sort(); const nums = input.filter(x => !isNaN(x)).map(Number).sort((a, b) => b - a); let cur = input.slice(); const steps = []; for (let k = 0; k < Math.max(words.length, nums.length); k++) { const L = words.slice(0, k + 1), R = nums.slice(0, k + 1).map(String); const mid = cur.filter(x => !L.includes(x) && !R.includes(x)); const next = [...L, ...mid, ...R.slice().reverse()]; if (next.join(' ') === cur.join(' ')) break; cur = next; steps.push(cur) } return steps }; const s = machine('grape 34 72 bold 18 nest 61 cave'.split(' '))[1]; return s[s.length - 3] })()",
+        "solution": "Rule (from the illustration): each step sends the next word alphabetically to the left block and the next largest number to the right block.\nStep I: \"bold\" goes to the far left and 72 to the far right → bold grape 34 18 nest 61 cave 72.\nStep II: \"cave\" goes next to bold and 61 goes just left of 72 → bold cave grape 34 18 nest 61 72.\nCounting from the right end of Step II: 72 (1st), 61 (2nd), nest (3rd).\nTip: elements not yet arranged keep their original relative order between the two blocks."
+      }
+    ]
+  }
+]

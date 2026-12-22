@@ -1,0 +1,132 @@
+[
+  {
+    "id": "months7",
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "scheduling",
+    "passage": "Seven persons – Q, R, S, T, U, V and W – visit a museum in seven different months from January to July of the same year, one person per month.\n• Q visits in a month that has 30 days.\n• Only two persons visit between Q and T.\n• R visits immediately after U, and R also visits in a month that has 30 days.\n• S visits in the month immediately before W.\n• V visits before S.",
+    "solve": "return perms(['Q','R','S','T','U','V','W']).filter(m => { const p = x => m.indexOf(x); const thirty = [3, 5]; return thirty.includes(p('Q')) && Math.abs(p('Q') - p('T')) === 3 && p('R') === p('U') + 1 && thirty.includes(p('R')) && p('W') === p('S') + 1 && p('V') < p('S') })",
+    "grid": "Jan  V\nFeb  S\nMar  W\nApr  Q\nMay  U\nJun  R\nJul  T",
+    "questions": [
+      {
+        "q": "Who visits in February?",
+        "options": [
+          "W",
+          "V",
+          "U",
+          "S",
+          "R"
+        ],
+        "answer": 3,
+        "check": "S[1]",
+        "solution": "Between January and July the 30-day months are April and June, so Q and R share April and June.\nCase Q = June, R = April: U is just before R → U = March. T is three months from Q → March, which U already has ✗.\nCase Q = April, R = June: U = May. T is three months from April → January or July.\nIf T = January, the free months are February, March and July; S–W need two consecutive months (Feb–Mar) and V would be July, after S ✗.\nSo T = July, and January–March are left: V before S, and W right after S → V = Jan, S = Feb, W = Mar.\nS visits in February.\nTip: in month puzzles, list the 30/31-day months first — they cut the cases sharply."
+      },
+      {
+        "q": "How many persons visit between V and U?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "One",
+          "Five"
+        ],
+        "answer": 1,
+        "check": "['None','One','Two','Three','Four','Five'][Math.abs(S.indexOf('V') - S.indexOf('U')) - 1]",
+        "solution": "Q and R must take the two 30-day months (April, June). With Q = June, R = April forces U = March and T = March together ✗, so Q = April, R = June, U = May.\nT is three months from Q and must leave two consecutive months for S–W with V before S → T = July.\nThen V = January, S = February, W = March.\nOrder: V, S, W, Q, U, R, T. V is in January and U in May.\nBetween them: S, W, Q → three persons.\nTip: between month a and month b there are |a − b| − 1 persons when one person visits per month."
+      },
+      {
+        "q": "Who visits immediately before Q?",
+        "options": [
+          "W",
+          "S",
+          "T",
+          "U",
+          "V"
+        ],
+        "answer": 0,
+        "check": "S[S.indexOf('Q') - 1]",
+        "solution": "30-day months between January and July: April and June → Q and R occupy them.\nQ = June fails (R = April, U = March clashes with T = March). So Q = April, R = June, U = May.\nT = July (T = January would leave no valid place for V before the S–W pair).\nJanuary to March: V, S, W in that order.\nFinal: Jan V, Feb S, Mar W, Apr Q, May U, Jun R, Jul T.\nThe month before April is March → W.\nTip: write the months in a column and fill it; 'immediately before' then reads straight off the list."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "order-ranking",
+    "q": "In a row of students, Kiran is 14th from the left end and Meena is 9th from the right end. When they interchange their positions, Kiran becomes 20th from the left end. How many students are there in the row?",
+    "options": [
+      "27",
+      "29",
+      "26",
+      "30",
+      "28"
+    ],
+    "answer": 4,
+    "check": "(() => { const kiranNewFromLeft = 20; const meenaFromRight = 9; return kiranNewFromLeft + meenaFromRight - 1 })()",
+    "solution": "After the interchange Kiran stands at Meena's old place.\nSo Meena's old place is 20th from the left, and it is also 9th from the right.\nTotal students = position from left + position from right − 1 = 20 + 9 − 1 = 28.\nKiran's old position (14th from left) is not needed.\nTip: after an interchange, combine the NEW position of one person with the OLD position of the other from the opposite end."
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "word-letter",
+    "q": "How many pairs of letters are there in the word 'MONITOR', each of which has as many letters between them in the word as in the English alphabet (counting both forward and backward)?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": 3,
+    "check": "(() => { const w = 'MONITOR'; let c = 0; for (let i = 0; i < w.length; i++) for (let j = i + 1; j < w.length; j++) if (Math.abs(pos(w[i]) - pos(w[j])) === j - i) c++; return c })()",
+    "solution": "Write the alphabet positions: M13 O15 N14 I9 T20 O15 R18.\nA pair works when the gap in positions equals the gap in the word.\nO–N (word gap 1, alphabet 15−14 = 1) ✓\nN–R (word gap 4: N, I, T, O, R; alphabet 18−14 = 4) ✓\nT–R (word gap 2; alphabet 20−18 = 2) ✓\nNo other pair matches (e.g. M–N: word gap 2, alphabet gap 1 ✗).\nTotal = 3 pairs.\nTip: compare position differences, not letters — start from each letter and look only to its right."
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "blood-relation",
+    "q": "'A @ B' means 'A is the mother of B'.\n'A # B' means 'A is the brother of B'.\n'A $ B' means 'A is the wife of B'.\n'A & B' means 'A is the father of B'.\nIf 'P $ Q & R # S @ T', how is Q related to T?",
+    "options": [
+      "Paternal grandfather",
+      "Maternal grandfather",
+      "Uncle",
+      "Father-in-law",
+      "Father"
+    ],
+    "answer": 1,
+    "check": "(() => { const male = { Q: true, R: true }; const father = { R: 'Q' }; father.S = father.R; const mother = { T: 'S' }; const m = mother.T; return father[m] === 'Q' && male.Q ? 'Maternal grandfather' : father.T === 'Q' ? 'Father' : 'Uncle' })()",
+    "solution": "Decode: P $ Q → P is the wife of Q (Q is male).\nQ & R → Q is the father of R.\nR # S → R is the brother of S, so Q is also S's father.\nS @ T → S is the mother of T (S is female).\nQ is the father of T's mother → Q is T's maternal grandfather.\nTip: decode each symbol into a short arrow (Q → R father) and chain them left to right."
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "critical",
+    "q": "Statement: The city corporation has announced that from next month households which separate wet and dry waste at source will get a 5% rebate on their property tax.\nWhich of the following can be an assumption implicit in the statement?",
+    "options": [
+      "Most households in the city already separate their waste.",
+      "A money benefit can encourage households to separate waste at source.",
+      "Property tax is the only income of the city corporation.",
+      "Separating waste is harmful to households.",
+      "Households that do not separate waste will be fined heavily."
+    ],
+    "answer": 1,
+    "check": "manual",
+    "solution": "An assumption is what the decision-maker must take for granted for the step to make sense.\nThe corporation offers a tax rebate to get more households to separate waste — this only makes sense if a money benefit can change behaviour → option 2 is assumed.\nOption 1 works against the scheme (no need for an incentive if most already do it).\nOption 3 is extreme ('only income') and not needed; option 4 contradicts the aim; option 5 talks of fines that are never mentioned.\nTip: in assumption questions pick the option without which the policy would be pointless — avoid extreme words like 'only' or 'all'."
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "direction",
+    "q": "Point A is 8 m west of point B. Point C is 6 m north of B. Point D is 4 m east of C. Point E is 10 m south of D. In which direction is point E with respect to point A?",
+    "options": [
+      "North-East",
+      "South",
+      "South-West",
+      "South-East",
+      "East"
+    ],
+    "answer": 3,
+    "check": "(() => { const A = [-8, 0]; const D = [4, 6]; const E = [D[0], D[1] - 10]; return dirOf(E[0] - A[0], E[1] - A[1]) })()",
+    "solution": "Place B at (0, 0). A is 8 m west → A = (−8, 0).\nC is 6 m north of B → (0, 6). D is 4 m east of C → (4, 6).\nE is 10 m south of D → (4, −4).\nFrom A to E: 12 m east and 4 m south.\nSo E is to the South-East of A.\nTip: for 'direction of X with respect to Y', always subtract Y's coordinates from X's."
+  }
+]

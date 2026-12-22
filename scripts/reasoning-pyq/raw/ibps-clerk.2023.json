@@ -1,0 +1,132 @@
+[
+  {
+    "id": "week7",
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "scheduling",
+    "passage": "Seven persons – P, Q, R, S, T, U and V – attend a class on seven different days of the same week, starting from Monday and ending on Sunday.\n• P attends the class on Thursday.\n• Only two persons attend between P and S.\n• Q attends immediately before S.\n• R attends on a day before V, but not on Monday.\n• Only one person attends between T and V.\n• U attends on a day after P.",
+    "solve": "return perms(['P','Q','R','S','T','U','V']).filter(a => { const d = x => a.indexOf(x); return d('P') === 3 && Math.abs(d('P') - d('S')) === 3 && d('Q') === d('S') - 1 && d('R') < d('V') && d('R') !== 0 && Math.abs(d('T') - d('V')) === 2 && d('U') > d('P') })",
+    "grid": "Mon  T\nTue  R\nWed  V\nThu  P\nFri  U\nSat  Q\nSun  S",
+    "questions": [
+      {
+        "q": "Who attends the class on Wednesday?",
+        "options": [
+          "R",
+          "T",
+          "V",
+          "U",
+          "Q"
+        ],
+        "check": "S[2]",
+        "solution": "P = Thursday. S is three days from P → Monday or Sunday.\nQ is immediately before S, and no day comes before Monday → S = Sunday, Q = Saturday.\nU is after P → U = Friday (the only free day after Thursday).\nR, T, V take Monday, Tuesday, Wednesday. R is not Monday and is before V → R = Tuesday, V = Wednesday, T = Monday (T and V have one day between ✓).\nSo V attends on Wednesday.\nTip: 'immediately before S' instantly rules out S = Monday — use such edge clues first.",
+        "answer": 2
+      },
+      {
+        "q": "How many persons attend the class between T and U?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "One",
+          "Five"
+        ],
+        "check": "['None','One','Two','Three','Four','Five','Six'][Math.abs(S.indexOf('U') - S.indexOf('T')) - 1]",
+        "solution": "P = Thursday; S must be Sunday (Monday leaves no day for Q before it), so Q = Saturday.\nU after P → U = Friday.\nR not Monday and before V → R = Tuesday, V = Wednesday, so T = Monday.\nT (Monday) to U (Friday): Tuesday, Wednesday and Thursday lie between → R, V, P.\nSo three persons attend between T and U.\nTip: count only the days strictly between the two — the end days themselves are not counted.",
+        "answer": 1
+      },
+      {
+        "q": "On which day does R attend the class?",
+        "options": [
+          "Monday",
+          "Wednesday",
+          "Saturday",
+          "Friday",
+          "Tuesday"
+        ],
+        "check": "['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'][S.indexOf('R')]",
+        "solution": "Fix P on Thursday; S is Sunday and Q Saturday (S cannot be Monday since Q is just before S).\nU is after P → Friday.\nMonday, Tuesday, Wednesday remain for R, T, V.\nR is not on Monday and must be before V → R = Tuesday, V = Wednesday, T = Monday.\nTip: when only three slots and three people are left, one 'not' clue plus one 'before' clue usually settles everything.",
+        "answer": 4
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "direction",
+    "q": "Sita walks 10 m towards south. She turns left and walks 6 m, then turns left again and walks 4 m. Finally she turns right and walks 2 m. How far and in which direction is she from her starting point?",
+    "options": [
+      "12 m South-East",
+      "10 m South-West",
+      "8 m East",
+      "10 m South-East",
+      "14 m South"
+    ],
+    "check": "(() => { const [x, y] = walk('S10 E6 N4 E2'); return dist(x, y) + ' m ' + dirOf(x, y); })()",
+    "solution": "Start at (0, 0). Walk 10 m south → (0, −10).\nFacing south, a left turn faces east: 6 m → (6, −10).\nFacing east, a left turn faces north: 4 m → (6, −6).\nFacing north, a right turn faces east: 2 m → (8, −6).\nNet: 8 m east and 6 m south. Distance = √(8² + 6²) = √100 = 10 m, direction South-East.\nTip: watch for the 6–8–10 and 3–4–5 triangles — exam setters love them.",
+    "answer": 3
+  },
+  {
+    "stage": "prelims",
+    "year": 2023,
+    "topic": "inequality",
+    "q": "Which of the following expressions makes the expression 'M > R' definitely true?",
+    "options": [
+      "M > K ≥ L ≤ R",
+      "R ≥ K > L = M",
+      "M ≥ K = L > R",
+      "M = K < L > R",
+      "K ≤ M > L < R"
+    ],
+    "check": "[\"M > K ≥ L ≤ R\",\"R ≥ K > L = M\",\"M ≥ K = L > R\",\"M = K < L > R\",\"K ≤ M > L < R\"].find(e => ineq(e, 'M > R'))",
+    "solution": "Check each expression for a path from M down to R with at least one strict '>' and no sign reversing.\nM > K ≥ L ≤ R → the sign turns at L (L ≤ R), so R could be bigger ✗\nR ≥ K > L = M → this gives R > M ✗\nM ≥ K = L > R → M ≥ L > R → M > R ✓\nM = K < L > R and K ≤ M > L < R → the signs change direction between M and R, so no definite relation ✗\nTip: the moment the signs flip direction (> then <) between the two letters, the relation is undetermined.",
+    "answer": 2
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "syllogism",
+    "q": "Statements:\nOnly a few doctors are engineers.\nNo engineer is a teacher.\nSome teachers are lawyers.\nConclusions:\nI. Some doctors are not teachers.\nII. All doctors being teachers is a possibility.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "check": "syl(\"Statements:\\nOnly a few doctors are engineers.\\nNo engineer is a teacher.\\nSome teachers are lawyers.\\nConclusions:\\nI. Some doctors are not teachers.\\nII. All doctors can be teachers.\")",
+    "solution": "'Only a few doctors are engineers' means some doctors ARE engineers and some are NOT.\nNo engineer is a teacher, so the doctors who are engineers can never be teachers.\nI: those doctor-engineers are not teachers → 'Some doctors are not teachers' follows ✓\nII: since some doctors must be engineers (and hence non-teachers), all doctors can never be teachers ✗\nOnly conclusion I follows.\nTip: 'Only a few A are B' + 'No B is C' kills 'All A can be C' — part of A is locked inside B.",
+    "answer": 0
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "input-output",
+    "q": "A word arrangement machine rearranges an input line step by step following a particular rule. An illustration:\nInput: rope desk vane clip mint hare yarn\nStep I: clip rope desk vane mint hare yarn\nStep II: clip desk rope mint hare vane yarn\nStep III: clip desk hare mint rope vane yarn\nStep III is the last step.\nInput: glow ship army torn bead fuel kite\nWhich word is third from the right end in Step II?",
+    "options": [
+      "glow",
+      "fuel",
+      "kite",
+      "ship",
+      "torn"
+    ],
+    "check": "(() => { const s = ((input) => { let cur = input.split(' '); const out = []; let L = 0, R = 0; for (;;) { const mid = cur.slice(L, cur.length - R); if (!mid.length) break; const s = [...mid].sort(); const w = s[0], z = s[s.length - 1]; const rest = mid.filter(x => x !== w && x !== z); const next = [...cur.slice(0, L), w, ...rest, ...(z !== w ? [z] : []), ...cur.slice(cur.length - R)]; L++; if (z !== w) R++; if (next.join(' ') !== cur.join(' ')) out.push(next.join(' ')); cur = next } return out })('glow ship army torn bead fuel kite')[1].split(' '); return s[s.length - 3]; })()",
+    "solution": "Rule from the illustration: in each step the word that comes FIRST in the dictionary moves to the left (after words already placed there) and the word that comes LAST moves to the right (before words already placed there); the others keep their order.\nInput: glow ship army torn bead fuel kite\nStep I: army to the left end, torn to the right end → army glow ship bead fuel kite torn\nStep II: bead joins army on the left, ship joins torn on the right → army bead glow fuel kite ship torn\nFrom the right in Step II: torn, ship, kite → third from the right is kite.\nTip: each step fixes one word at each end, so after Step II the two outermost words on each side are already final.",
+    "answer": 2
+  },
+  {
+    "stage": "mains",
+    "year": 2023,
+    "topic": "critical",
+    "q": "A company claims that moving its staff to a four-day work week has increased productivity.\nWhich of the following, if true, most strengthens the company's claim?",
+    "options": [
+      "Many employees used the extra day off for travel.",
+      "Competitors have not adopted a four-day week.",
+      "The company also raised the prices of its products during the same period.",
+      "Output per employee rose by 12% in the six months after the change, while the number of employees and working methods stayed the same.",
+      "Some employees said they found the longer working days tiring."
+    ],
+    "check": "manual",
+    "solution": "The claim links the four-day week (cause) to higher productivity (effect).\nA strengthener shows productivity actually rose AND rules out other causes.\nThe option on output per employee gives a measured rise with staff and methods unchanged — the new schedule is left as the likely cause ✓\nTravel, competitors and price rises say nothing about output per employee; 'longer days were tiring' weakens the claim ✗\nTip: the best strengthener supplies data for the effect while holding other factors constant.",
+    "answer": 3
+  }
+]

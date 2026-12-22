@@ -1,0 +1,150 @@
+[
+  {
+    "id": "floor7",
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "floor-puzzle",
+    "passage": "Seven persons – A, B, C, D, E, F and G – live on seven different floors of a building, one person per floor. The lowermost floor is numbered 1 and the topmost floor is numbered 7.\n• D lives on an odd-numbered floor above the fourth floor.\n• Only two persons live between D and B.\n• F lives immediately above B.\n• C lives on a floor below F but not on the lowermost floor.\n• E lives immediately above A.\n• G does not live on the topmost floor.",
+    "solve": "return perms('ABCDEFG'.split('')).filter(a => { const f = x => a.indexOf(x) + 1; return (f('D') === 5 || f('D') === 7) && Math.abs(f('D') - f('B')) === 3 && f('F') === f('B') + 1 && f('C') < f('F') && f('C') !== 1 && f('E') === f('A') + 1 && f('G') !== 7 })",
+    "grid": "Floor 7  D\nFloor 6  G\nFloor 5  F\nFloor 4  B\nFloor 3  C\nFloor 2  E\nFloor 1  A",
+    "questions": [
+      {
+        "q": "Who lives on floor 3?",
+        "options": [
+          "E",
+          "G",
+          "C",
+          "B",
+          "A"
+        ],
+        "answer": 2,
+        "check": "S[2]",
+        "solution": "D is on an odd floor above 4 → D = 5 or 7.\nCase D = 5: two persons between D and B → B = 2, so F = 3. C must be below F and not on floor 1 → C = 2, but B is there ✗.\nCase D = 7: B = 4 and F = 5. C is below 5 and not on 1 → C = 2 or 3.\nIf C = 2, floors 1, 3, 6 are left for A, E, G — no two of them are consecutive, so \"E immediately above A\" fails ✗.\nSo C = 3, A = 1, E = 2 and G = 6 (G not on top ✓). Floor 3 → C.\nTip: begin with the clue that gives the fewest options (D = 5 or 7) and kill each case with the \"immediately above\" clues."
+      },
+      {
+        "q": "How many persons live between A and F?",
+        "options": [
+          "One",
+          "Two",
+          "None",
+          "Four",
+          "Three"
+        ],
+        "answer": 4,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][Math.abs(S.indexOf('A') - S.indexOf('F')) - 1]",
+        "solution": "D = 5 would force B = 2, F = 3 and leave no floor for C (below F, not floor 1) ✗, so D = 7, B = 4, F = 5.\nC = 2 would leave floors 1, 3, 6 with no consecutive pair for A and E ✗, so C = 3, A = 1, E = 2, G = 6.\nFinal order (1 → 7): A, E, C, B, F, G, D.\nA is on floor 1 and F on floor 5 → persons between them: E, C, B = three.\nTip: persons between floors a and b = |a − b| − 1 = 5 − 1 − 1 = 3."
+      },
+      {
+        "q": "Who lives immediately above G?",
+        "options": [
+          "D",
+          "F",
+          "B",
+          "No one",
+          "E"
+        ],
+        "answer": 0,
+        "check": "S[S.indexOf('G') + 1]",
+        "solution": "D = 5 fails (B = 2, F = 3 leaves no floor for C), so D = 7, B = 4, F = 5.\nC = 3 (C = 2 leaves no consecutive floors for A and E), then A = 1, E = 2, G = 6.\nG is on floor 6, the floor above it is 7 → D.\nTip: an \"odd floor above 4\" in a 7-floor building means only 5 or 7 — test both quickly."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "syllogism",
+    "q": "Statements:\nSome pens are inks.\nAll inks are papers.\nNo paper is a file.\nConclusions:\nI. Some pens are not files.\nII. Some files are inks.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 0,
+    "check": "syl(\"Statements:\\nSome pens are inks.\\nAll inks are papers.\\nNo paper is a file.\\nConclusions:\\nI. Some pens are not files.\\nII. Some files are inks.\")",
+    "solution": "Draw inks fully inside papers, and keep files completely apart from papers.\nSome pens overlap inks, so those pens are also papers.\nConclusion I: those pens are papers and no paper is a file → they are not files. \"Some pens are not files\" follows ✓\nConclusion II: every ink is a paper and no paper is a file, so no ink can be a file. \"Some files are inks\" is false ✗\nOnly conclusion I follows.\nTip: \"Some A are B\" + \"All B are C\" + \"No C is D\" always gives \"Some A are not D\"."
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "inequality",
+    "q": "In this question, 'P @ Q' means P is greater than or equal to Q, 'P # Q' means P is greater than Q, 'P $ Q' means P is equal to Q, 'P % Q' means P is less than Q and 'P & Q' means P is less than or equal to Q.\nStatements: M # N, N @ K, K $ L, L % R\nConclusions:\nI. M # L\nII. N # R",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "answer": 0,
+    "check": "ineq2('M > N ≥ K; K = L < R', 'M > L', 'N > R')",
+    "solution": "Decode: M # N → M > N; N @ K → N ≥ K; K $ L → K = L; L % R → L < R.\nCombined chain: M > N ≥ K = L < R.\nI. M # L means M > L: M > N ≥ K = L → M > L ✓ (one strict sign is enough).\nII. N # R means N > R: N ≥ L but L < R — the signs point in opposite directions, so N and R cannot be compared ✗\nOnly I is true.\nTip: decode the symbols first and write one chain; a relation follows only if every sign between the two letters points the same way."
+  },
+  {
+    "id": "io-words",
+    "stage": "mains",
+    "year": 2019,
+    "topic": "input-output",
+    "passage": "A word and number arrangement machine, when given an input line, rearranges it step by step following a particular rule. The input and the first two steps are shown:\nInput:   48 tulip 15 mango 73 cedar 26 apple 91 lotus\nStep I:  apple 48 tulip 15 mango 73 cedar 26 lotus 91\nStep II: cedar apple 48 tulip 15 mango 26 lotus 91 73\nThe machine continues with the same rule until the arrangement is complete.",
+    "solve": "const a0 = '48 tulip 15 mango 73 cedar 26 apple 91 lotus'.split(' '); let a = a0.slice(); const steps = [a.slice()]; const pw = new Set(), pn = new Set(); for (;;) { const ws = a.filter(x => isNaN(x) && !pw.has(x)).sort(); const ns = a.filter(x => !isNaN(x) && !pn.has(x)).sort((x, y) => y - x); if (!ws.length && !ns.length) break; if (ws.length) { a.splice(a.indexOf(ws[0]), 1); a.unshift(ws[0]); pw.add(ws[0]) } if (ns.length) { a.splice(a.indexOf(ns[0]), 1); a.push(ns[0]); pn.add(ns[0]) } steps.push(a.slice()) } return [steps]",
+    "grid": "Input:    48 tulip 15 mango 73 cedar 26 apple 91 lotus\nStep I:   apple 48 tulip 15 mango 73 cedar 26 lotus 91\nStep II:  cedar apple 48 tulip 15 mango 26 lotus 91 73\nStep III: lotus cedar apple tulip 15 mango 26 91 73 48\nStep IV:  mango lotus cedar apple tulip 15 91 73 48 26\nStep V:   tulip mango lotus cedar apple 91 73 48 26 15",
+    "questions": [
+      {
+        "q": "How many steps are needed to complete the arrangement?",
+        "options": [
+          "Four",
+          "Five",
+          "Six",
+          "Seven",
+          "Three"
+        ],
+        "answer": 1,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][S.length - 1]",
+        "solution": "Find the rule from Steps I and II: in each step the word that comes first in dictionary order goes to the extreme LEFT end, and the largest number goes to the extreme RIGHT end.\nStep I moves apple and 91; Step II moves cedar and 73.\nStep III moves lotus and 48; Step IV moves mango and 26; Step V moves tulip and 15.\nAfter Step V all words are on the left and all numbers on the right → five steps.\nTip: one word and one number move per step, and there are 5 of each, so 5 steps (unless something is already in place)."
+      },
+      {
+        "q": "In Step III, which element is fourth from the right end?",
+        "options": [
+          "48",
+          "mango",
+          "15",
+          "26",
+          "91"
+        ],
+        "answer": 3,
+        "check": "S[3][S[3].length - 4]",
+        "solution": "Rule: each step sends the alphabetically next word to the extreme left and the next largest number to the extreme right.\nStep II: cedar apple 48 tulip 15 mango 26 lotus 91 73.\nStep III: lotus goes to the left end and 48 to the right end → lotus cedar apple tulip 15 mango 26 91 73 48.\nCounting from the right: 48 (1st), 73 (2nd), 91 (3rd), 26 (4th).\nTip: write each step on one line under the previous one — the unmoved elements keep their relative order."
+      },
+      {
+        "q": "In Step IV, which element is exactly midway between \"lotus\" and \"15\"?",
+        "options": [
+          "cedar",
+          "tulip",
+          "apple",
+          "mango",
+          "91"
+        ],
+        "answer": 2,
+        "check": "(() => { const s = S[4]; const i = s.indexOf('lotus'), j = s.indexOf('15'); return s[(i + j) / 2] })()",
+        "solution": "Rule: word first in dictionary order → extreme left; largest number → extreme right, one of each per step.\nStep III: lotus cedar apple tulip 15 mango 26 91 73 48.\nStep IV moves mango (left) and 26 (right) → mango lotus cedar apple tulip 15 91 73 48 26.\nlotus is 2nd and 15 is 6th from the left; the middle position is the 4th → apple.\nTip: midway position = (first position + second position) ÷ 2."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "critical",
+    "q": "Statement: The city municipal corporation has announced that, from next month, households that separate wet and dry waste will get a 5% rebate on their property tax.\nAssumptions:\nI. Many residents are likely to respond to a money-saving incentive.\nII. The corporation does not collect any property tax at present.\nWhich of the assumptions is/are implicit in the statement?",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Either I or II is implicit",
+      "Neither I nor II is implicit",
+      "Both I and II are implicit"
+    ],
+    "answer": 0,
+    "check": "manual",
+    "solution": "An assumption is something the decision-maker must take for granted for the plan to make sense.\nI: a rebate is offered only because the corporation expects people to change their habit to save money → implicit ✓\nII: a rebate ON property tax means property tax is already being collected — II contradicts the statement ✗\nOnly assumption I is implicit.\nTip: an assumption that contradicts the statement can never be implicit."
+  }
+]

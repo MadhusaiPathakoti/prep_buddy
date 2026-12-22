@@ -1,0 +1,132 @@
+[
+  {
+    "id": "floor7",
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "floor-puzzle",
+    "passage": "Seven persons – J, K, L, M, N, O and P – live on different floors of a seven-storey building. The lowest floor is numbered 1 and the top floor is numbered 7.\n• K lives on an even-numbered floor above floor 4.\n• Only two persons live between K and N.\n• As many persons live above J as below J.\n• L lives on an even-numbered floor.\n• O lives immediately below L.\n• P does not live on the top floor.",
+    "solve": "return perms(['J','K','L','M','N','O','P']).filter(a => { const f = x => a.indexOf(x) + 1; return f('K') % 2 === 0 && f('K') > 4 && Math.abs(f('K') - f('N')) === 3 && f('J') === 4 && f('L') % 2 === 0 && f('O') === f('L') - 1 && f('P') !== 7 })",
+    "grid": "Floor 7: M\nFloor 6: K\nFloor 5: P\nFloor 4: J\nFloor 3: N\nFloor 2: L\nFloor 1: O",
+    "questions": [
+      {
+        "q": "Who lives on the top floor?",
+        "options": [
+          "P",
+          "K",
+          "N",
+          "M",
+          "O"
+        ],
+        "answer": 3,
+        "check": "S[6]",
+        "solution": "K: even floor above 4 → only floor 6 is possible.\nTwo persons between K and N → N is on floor 3 (floor 9 does not exist).\nSame number above and below J → J is on the middle floor, 4.\nL on an even floor: 2, 4, 6 — only 2 is free → L = 2, and O immediately below → O = 1.\nFloors 5 and 7 are left for M and P; P is not on top → P = 5, M = 7.\nSo M lives on the top floor.\nTip: \"as many above as below\" in an odd building means the exact middle floor."
+      },
+      {
+        "q": "How many persons live between P and O?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four",
+          "None"
+        ],
+        "answer": 2,
+        "check": "['None','One','Two','Three','Four','Five'][Math.abs(S.indexOf('P') - S.indexOf('O')) - 1]",
+        "solution": "Fix the building: K = 6 (only even floor above 4), N = 3 (two between K and N), J = 4 (middle floor).\nL = 2 (only free even floor), O = 1 (just below L).\nP cannot be on 7, so P = 5 and M = 7.\nP is on floor 5 and O on floor 1 → floors 2, 3, 4 lie between: L, N, J.\nThree persons live between P and O.\nTip: persons between floors a and b = |a − b| − 1 = 5 − 1 − 1 = 3."
+      },
+      {
+        "q": "Who lives immediately above J?",
+        "options": [
+          "P",
+          "N",
+          "K",
+          "L",
+          "M"
+        ],
+        "answer": 0,
+        "check": "S[S.indexOf('J') + 1]",
+        "solution": "K must be on floor 6 (even and above 4); N is three floors away → floor 3.\nJ has as many persons above as below → floor 4.\nL takes the only free even floor, 2; O is just below on floor 1.\nOf floors 5 and 7, P cannot take 7 → P = 5, M = 7.\nFloor 5, just above J, belongs to P.\nTip: pin the \"fixed\" persons (K, J) first; the rest follow in one pass."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "blood-relation",
+    "q": "A is the mother of B. B is the sister of C. C is married to D. E is the son of C and D. F is the father of A. How is F related to E?",
+    "options": [
+      "Grandfather",
+      "Great-grandfather",
+      "Uncle",
+      "Father-in-law",
+      "Great-uncle"
+    ],
+    "answer": 1,
+    "check": "(() => { const gen = { F: 0, A: 1, B: 2, C: 2, D: 2, E: 3 }; const male = { F: true }; const d = gen.E - gen.F; return male.F ? ['Self', 'Father', 'Grandfather', 'Great-grandfather'][d] : 'Unknown' })()",
+    "solution": "Write generations from the top. F is the father of A → F is generation 1, A generation 2.\nA is the mother of B, and B is C's sister → B and C are both A's children (generation 3).\nC is married to D and E is their son → E is generation 4.\nSo F → A → C → E is a chain of three parent–child steps: F is the father of E's grandparent A.\nThe father of one's grandparent is a great-grandparent; F is male → great-grandfather.\nTip: count generation gaps — 1 = parent, 2 = grandparent, 3 = great-grandparent."
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "alphanumeric",
+    "q": "Study the arrangement:\nR 4 # T 7 E @ 2 K M 9 $ U 3 A & P 5 % B 8 L\nHow many numbers in the arrangement are immediately preceded by a letter and immediately followed by a symbol?",
+    "options": [
+      "None",
+      "One",
+      "Two",
+      "Three",
+      "More than three"
+    ],
+    "answer": 3,
+    "check": "(() => { const s = 'R4#T7E@2KM9$U3A&P5%B8L'.split(''); const L = c => /[A-Z]/.test(c), N = c => /[0-9]/.test(c), Y = c => !L(c) && !N(c); let n = 0; for (let i = 1; i < s.length - 1; i++) if (N(s[i]) && L(s[i - 1]) && Y(s[i + 1])) n++; return ['None', 'One', 'Two', 'Three', 'More than three'][Math.min(n, 4)] })()",
+    "solution": "Go through every NUMBER and look at its two neighbours (letter before, symbol after).\n4: R before, # after → letter–4–symbol ✓\n7: T before, E after → followed by a letter ✗; 2: @ before ✗\n9: M before, $ after ✓; 3: U before, A after ✗\n5: P before, % after ✓; 8: B before, L after ✗\nQualifying numbers: 4, 9, 5 → three.\nTip: scan only the numbers (there are just seven) instead of every element."
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "blood-relation",
+    "q": "A + B means A is the father of B\nA − B means A is the wife of B\nA × B means A is the brother of B\nA ÷ B means A is the daughter of B\nIf M ÷ P + Q × R − S, how is S related to M?",
+    "options": [
+      "Brother",
+      "Husband",
+      "Brother-in-law",
+      "Son-in-law",
+      "Cousin"
+    ],
+    "answer": 2,
+    "check": "(() => { const g = { M: 'F', P: 'M', Q: 'M', R: 'F', S: 'M' }; const par = { M: 'P', Q: 'P', R: 'P' }; const sp = { R: 'S', S: 'R' }; const sib = (a, b) => a !== b && !!par[a] && par[a] === par[b]; const x = 'S', y = 'M'; if (sp[x] && sib(sp[x], y)) return g[x] === 'M' ? 'Brother-in-law' : 'Sister-in-law'; if (sib(x, y)) return g[x] === 'M' ? 'Brother' : 'Sister'; return 'Unknown' })()",
+    "solution": "Decode piece by piece.\nM ÷ P → M is the daughter of P (M is female).\nP + Q → P is the father of Q. So M and Q are both P's children.\nQ × R → Q is the brother of R, so R is also P's child (M, Q, R are siblings).\nR − S → R is the wife of S, so S is R's husband.\nS is the husband of M's sister R → S is M's brother-in-law.\nTip: decode left to right and note each person's gender as it appears — the last symbol usually fixes the answer."
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "data-sufficiency",
+    "q": "Five persons – J, K, L, M and N – sit in a row facing north. Who sits at the extreme left end?\nI. J sits third from the left end and L sits immediately to the left of J.\nII. K sits immediately to the right of N.",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not sufficient",
+      "Statement II alone is sufficient, but statement I alone is not sufficient",
+      "Either statement I alone or statement II alone is sufficient",
+      "Both statements I and II together are needed",
+      "Neither statement I nor II, even together, is sufficient"
+    ],
+    "answer": 3,
+    "check": "(() => { const P = perms([\"J\",\"K\",\"L\",\"M\",\"N\"]); const i = (a, x) => a.indexOf(x); const I = a => i(a,'J') === 2 && i(a,'L') === 1; const II = a => i(a,'K') === i(a,'N') + 1; const ans = f => { const s = new Set(P.filter(f).map(a => a[0])); return s.size === 1 }; const a1 = ans(I), a2 = ans(II), ab = ans(a => I(a) && II(a)); const D = [\"Statement I alone is sufficient, but statement II alone is not sufficient\",\"Statement II alone is sufficient, but statement I alone is not sufficient\",\"Either statement I alone or statement II alone is sufficient\",\"Both statements I and II together are needed\",\"Neither statement I nor II, even together, is sufficient\"]; return a1 && a2 ? D[2] : a1 ? D[0] : a2 ? D[1] : ab ? D[3] : D[4] })()",
+    "solution": "Statement I alone: J = 3, L = 2; K, M, N can be in seats 1, 4, 5 in any order → left end not fixed ✗\nStatement II alone: N–K can be any adjacent pair, so many arrangements → not sufficient ✗\nTogether: seats 1, 4, 5 are free; N and K must be adjacent with K to the right → N = 4, K = 5.\nThen M = 1 → M sits at the extreme left. Both together are needed.\nTip: in DS, test each statement alone first; combine only when both fail alone."
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "critical",
+    "q": "Statement: The municipal corporation has announced that from next month, residents who segregate household waste into wet and dry categories will get a 5% rebate on property tax.\nAssumptions:\nI. A tax rebate will motivate many residents to segregate their waste.\nII. The corporation is able to collect and process wet and dry waste separately.",
+    "options": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Either I or II is implicit",
+      "Neither I nor II is implicit",
+      "Both I and II are implicit"
+    ],
+    "answer": 4,
+    "check": "manual",
+    "solution": "An assumption is what the decision-maker must take for granted before announcing the step.\nAssumption I: a rebate is offered only if the corporation believes money saving will change residents' behaviour → implicit ✓\nAssumption II: rewarding segregation makes sense only if the corporation can keep wet and dry waste separate after collection → implicit ✓\nBoth assumptions are implicit.\nTip: for a scheme/incentive, ask (1) will people respond? (2) can the authority deliver? — both are usually assumed."
+  }
+]

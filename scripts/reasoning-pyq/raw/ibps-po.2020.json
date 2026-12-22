@@ -1,0 +1,134 @@
+[
+  {
+    "id": "linear8",
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "seating-linear",
+    "passage": "Eight persons – J, K, L, M, N, O, P and Q – sit in a straight row, all facing north.\n• M sits third from the left end.\n• Only two persons sit between M and Q.\n• O sits immediately to the right of Q.\n• J sits at one of the extreme ends.\n• L sits second to the right of K.\n• N is not an immediate neighbour of M.\n• P sits somewhere to the left of L.",
+    "solve": "return perms('JKLMNOPQ'.split('')).filter(a => { const p = x => a.indexOf(x); return p('M') === 2 && Math.abs(p('M') - p('Q')) === 3 && p('O') === p('Q') + 1 && (p('J') === 0 || p('J') === 7) && p('L') === p('K') + 2 && Math.abs(p('N') - p('M')) > 1 && p('P') < p('L') })",
+    "grid": "Seat:  1  2  3  4  5  6  7  8   (left → right, all face north)\n       P  K  M  L  N  Q  O  J",
+    "questions": [
+      {
+        "q": "Who sits second to the left of Q?",
+        "options": [
+          "M",
+          "N",
+          "K",
+          "L",
+          "O"
+        ],
+        "answer": 3,
+        "check": "S[S.indexOf('Q') - 2]",
+        "solution": "Number the seats 1–8 from the left. M = 3.\nTwo persons between M and Q → Q = 6 (seat 0 does not exist). O is right of Q → O = 7.\nFree seats: 1, 2, 4, 5, 8. L is two seats right of K → the only free pair is K = 2, L = 4.\nP is left of L → P = 1. J is at an end → J = 8, and N = 5 (not next to M ✓).\nRow: P K M L N Q O J. Second to the left of Q (seat 6) is seat 4 → L.\nTip: in a north-facing row, \"left\" simply means a smaller seat number."
+      },
+      {
+        "q": "How many persons sit to the right of N?",
+        "options": [
+          "Two",
+          "Four",
+          "Three",
+          "One",
+          "Five"
+        ],
+        "answer": 2,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][7 - S.indexOf('N')]",
+        "solution": "M = 3, so Q = 6 and O = 7.\nK and L need two free seats two apart → K = 2, L = 4.\nP left of L → P = 1; J at an end → J = 8; N = 5.\nRow: P K M L N Q O J. Right of N (seat 5): Q, O, J → three persons.\nTip: persons to the right of seat k in a row of n = n − k = 8 − 5 = 3."
+      },
+      {
+        "q": "Which pair sits at the two extreme ends of the row?",
+        "options": [
+          "K and J",
+          "P and O",
+          "J and P",
+          "M and J",
+          "P and Q"
+        ],
+        "answer": 2,
+        "check": "[S[0], S[7]].sort().join(' and ')",
+        "solution": "M = 3 → Q = 6 (two persons between) → O = 7.\nThe only free seats two apart for K and L are 2 and 4.\nP must be left of L → P = 1; J sits at an end → J = 8; N = 5.\nRow: P K M L N Q O J → the ends are P and J.\nTip: fix the absolute clue (M third from left) first, then chain the relative clues from it."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "blood-relation",
+    "q": "P is the father of Q. Q is the only daughter of R. S is the brother of R's son T. U is married to S, and V is the daughter of U. How is V related to P?",
+    "options": [
+      "Daughter",
+      "Niece",
+      "Granddaughter",
+      "Grandson",
+      "Daughter-in-law"
+    ],
+    "answer": 2,
+    "check": "(() => { const parents = { Q: ['P', 'R'], T: ['P', 'R'], S: ['P', 'R'], V: ['S', 'U'] }; const female = { Q: 1, R: 1, U: 1, V: 1 }; const grand = (parents.V || []).some(x => (parents[x] || []).includes('P')); return grand ? (female.V ? 'Granddaughter' : 'Grandson') : 'Other' })()",
+    "solution": "P is the father of Q, and Q is the only daughter of R → R is the mother of Q, so P and R are a couple.\nT is the son of R; S is the brother of T → S is also a son of P and R.\nU is married to S and V is the daughter of U → V is the daughter of S.\nV is the daughter of P's son → V is P's granddaughter.\nTip: draw a quick family tree — couples on one line, children one level below — and count generations."
+  },
+  {
+    "id": "circ-inout",
+    "stage": "mains",
+    "year": 2020,
+    "topic": "seating-circular",
+    "passage": "Eight persons – P, Q, R, S, T, U, V and W – sit around a circular table. Some face the centre and some face outside (away from the centre).\n• P faces the centre. Q sits third to the left of P.\n• R sits second to the right of Q. R faces outside.\n• Only two persons sit between R and T.\n• T faces the same direction as P.\n• U sits immediately to the right of T.\n• The two immediate neighbours of S face opposite directions.\n• V sits second to the left of W. W faces the centre.\n• Exactly three persons face outside.",
+    "solve": "const out = []; for (const r of perms('QRSTUVW'.split(''))) { const a = ['P', ...r]; const n = 8, p = x => a.indexOf(x); for (let m = 0; m < 256; m++) { const f = [...Array(8)].map((_, k) => (m >> k) & 1); const F = x => f[p(x)], rt = (x, k) => (((p(x) + (F(x) ? -k : k)) % n) + n) % n, lt = (x, k) => rt(x, -k); if (!F('P') || a[lt('P', 3)] !== 'Q' || a[rt('Q', 2)] !== 'R' || F('R')) continue; const d = (p('R') - p('T') + n) % n; if (!(d === 3 || d === 5) || F('T') !== F('P') || a[rt('T', 1)] !== 'U') continue; if (f[(p('S') + 1) % n] === f[(p('S') + n - 1) % n] || a[lt('W', 2)] !== 'V' || !F('W') || f.filter(x => !x).length !== 3) continue; out.push({ a, f }) } } return out",
+    "grid": "Clockwise from P (C = faces centre, O = faces outside):\nP(C) → U(C) → T(C) → Q(O) → W(C) → R(O) → V(O) → S(C) → back to P",
+    "questions": [
+      {
+        "q": "Who sits immediately to the right of W?",
+        "options": [
+          "R",
+          "V",
+          "Q",
+          "T",
+          "S"
+        ],
+        "answer": 2,
+        "check": "(() => { const n = 8, i = S.a.indexOf('W'); return S.a[S.f[i] ? (i + n - 1) % n : (i + 1) % n] })()",
+        "solution": "P faces the centre, so P's left is clockwise → Q sits 3 seats clockwise of P.\nIf Q faced the centre, R (second to Q's right) would sit next to P; then T (two persons from R, facing centre) and U (to T's right) leave no way to seat W facing the centre with V second to its left while S's two neighbours face opposite directions ✗.\nSo Q faces outside and its right is clockwise: R sits 2 seats clockwise of Q (5th seat from P). T, facing the centre with two persons between it and R, takes the 2nd seat; U, on T's right (anticlockwise), takes the 1st seat.\nSeats 4 and 6 remain for V and W: W faces the centre in seat 4 and V (second to W's left, i.e. clockwise) sits in seat 6; S takes seat 7, between V (outside) and P (centre) ✓.\nOrder clockwise: P, U, T, Q, W, R, V, S. W faces the centre, so its right is anticlockwise → Q.\nTip: for a person facing the centre, right = anticlockwise; for one facing outside, right = clockwise."
+      },
+      {
+        "q": "Which three persons face outside?",
+        "options": [
+          "Q, R and S",
+          "R, V and W",
+          "Q, R and V",
+          "Q, U and V",
+          "R, T and V"
+        ],
+        "answer": 2,
+        "check": "(() => { const o = S.a.filter((x, i) => !S.f[i]).sort(); return o[0] + ', ' + o[1] + ' and ' + o[2] })()",
+        "solution": "Q is 3 seats clockwise of P (P faces the centre). Q facing the centre leads to a dead end, so Q faces outside and R sits 2 seats clockwise of Q (5th seat).\nT (faces the centre) has two persons between it and R → T is in the 2nd seat; U (right of T) in the 1st.\nW faces the centre in seat 4, V sits second to its left in seat 6, and S takes seat 7.\nR faces outside (given) and Q faces outside (case above). With exactly three facing outside, and S's neighbours (V and P) facing opposite ways, the third one is V.\nOutside-facing persons: Q, R and V.\nTip: a count clue (\"exactly three face outside\") is best used at the end to fix the last unknown directions."
+      },
+      {
+        "q": "What is the position of S with respect to T?",
+        "options": [
+          "Second to the left",
+          "Third to the right",
+          "Immediate right",
+          "Fourth to the right",
+          "Second to the right"
+        ],
+        "answer": 1,
+        "check": "(() => { const n = 8, t = S.a.indexOf('T'), s = S.a.indexOf('S'); const r = S.f[t] ? (t - s + n) % n : (s - t + n) % n; return ['Immediate right', 'Second to the right', 'Third to the right', 'Fourth to the right', 'Fifth to the right', 'Sixth to the right', 'Seventh to the right'][r - 1] })()",
+        "solution": "Final order clockwise (worked out from the clues): P, U, T, Q, W, R, V, S, with P, U, T, W, S facing the centre and Q, R, V facing outside.\nT faces the centre, so T's right is the anticlockwise direction.\nGoing anticlockwise from T: U (1st), P (2nd), S (3rd).\nS is third to the right of T.\nTip: always count from the reference person (T) in that person's own right/left direction."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "data-sufficiency",
+    "q": "Question: How is M related to T?\nI. M is the only daughter of K's father, and T is K's son.\nII. M and T belong to different generations, and M is a female.\nDecide whether the data in the statements are sufficient to answer the question.",
+    "options": [
+      "The data in statement I alone are sufficient, while the data in statement II alone are not sufficient",
+      "The data in statement II alone are sufficient, while the data in statement I alone are not sufficient",
+      "The data either in statement I alone or in statement II alone are sufficient",
+      "The data in both statements I and II together are not sufficient",
+      "The data in both statements I and II together are necessary"
+    ],
+    "answer": 0,
+    "check": "manual",
+    "solution": "From I: M is the only daughter of K's father, and M is a different person from K, so M is K's sister.\nT is K's son, so M is the sister of T's parent → M is T's aunt. I alone is sufficient ✓\nFrom II: M is a female of a different generation — she could be T's mother, aunt or grandmother. II alone is not sufficient ✗\nAnswer: statement I alone is sufficient.\nTip: in DS, test each statement alone first; combine them only if both fail."
+  }
+]

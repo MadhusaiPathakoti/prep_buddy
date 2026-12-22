@@ -1,0 +1,137 @@
+[
+  {
+    "id": "flat8",
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "floor-puzzle",
+    "passage": "Eight persons – G, K, L, N, R, T, W and Y – live in a four-storey building. The ground floor is numbered 1 and the top floor is numbered 4. Each floor has two flats, Flat A (west) and Flat B (east); Flat A of each floor is exactly above Flat A of the floor below, and likewise for Flat B. Each flat has one person.\n• T lives in Flat A on an odd-numbered floor.\n• K lives on the same floor as T.\n• R lives immediately above K.\n• G lives in Flat B on a floor below K.\n• L lives immediately below G.\n• N and Y both live in Flat A, and Y lives on a floor below N.\n• W lives on a floor above N.",
+    "solve": "return perms(['G','K','L','N','R','T','W','Y']).filter(a => { const i = x => a.indexOf(x); const fl = x => Math.floor(i(x) / 2) + 1; const A = x => i(x) % 2 === 0; return A('T') && fl('T') % 2 === 1 && i('K') === i('T') + 1 && i('R') === i('K') + 2 && !A('G') && fl('G') < fl('K') && i('L') === i('G') - 2 && A('N') && A('Y') && fl('Y') < fl('N') && fl('W') > fl('N') })",
+    "grid": "Floor   Flat A   Flat B\n  4       W        R\n  3       T        K\n  2       N        G\n  1       Y        L",
+    "questions": [
+      {
+        "q": "Who lives in Flat A on floor 2?",
+        "options": [
+          "Y",
+          "T",
+          "G",
+          "N",
+          "W"
+        ],
+        "check": "S[2]",
+        "solution": "T is in Flat A of floor 1 or 3, and K is in Flat B of the same floor (T has Flat A).\nIf T is on floor 1, K is on floor 1 too, but G must be on a floor below K — impossible ✗. So T = 3A, K = 3B, R = 4B.\nG is in Flat B below K with L just below G → G = 2B, L = 1B.\nFlat A on floors 1, 2, 4 remains for N, Y, W. Y below N and W above N → Y = 1A, N = 2A, W = 4A.\nSo N lives in Flat A on floor 2.\nTip: in floor-flat puzzles, draw a 4 × 2 grid and fill the vertical chains (immediately above / below) first.",
+        "answer": 3
+      },
+      {
+        "q": "Who lives on the same floor as L?",
+        "options": [
+          "N",
+          "Y",
+          "G",
+          "T",
+          "W"
+        ],
+        "check": "S[S.indexOf('L') ^ 1]",
+        "solution": "T must be on floor 3 (on floor 1, there would be no floor below K for G). So T = 3A, K = 3B, R = 4B.\nG is in Flat B below K, and L is immediately below G → G = 2B, L = 1B.\nY, N, W fill Flat A of floors 1, 2, 4 in the order Y < N < W → Y = 1A, N = 2A, W = 4A.\nL is on floor 1 (Flat B); the other flat on floor 1 belongs to Y.\nTip: 'same floor' means the other flat of that floor — look across, not up or down.",
+        "answer": 1
+      },
+      {
+        "q": "Who lives immediately above T?",
+        "options": [
+          "R",
+          "K",
+          "W",
+          "N",
+          "No one"
+        ],
+        "check": "S[S.indexOf('T') + 2]",
+        "solution": "T in Flat A on floor 1 fails (G would have no floor below K), so T = 3A, K = 3B, R = 4B.\nG = 2B and L = 1B (L immediately below G).\nY, N, W take Flat A of floors 1, 2, 4 with Y below N below W → W = 4A.\n'Immediately above T' is Flat A of floor 4 → W.\nTip: 'immediately above' in a flat puzzle means the same flat, one floor higher.",
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "alphanumeric",
+    "q": "What comes next in the series?\nBDF, GIK, LNP, QSU, ?",
+    "options": [
+      "UWY",
+      "VWX",
+      "WYA",
+      "VXZ",
+      "VXY"
+    ],
+    "check": "(() => { const g = ['BDF', 'GIK', 'LNP', 'QSU']; const step = pos(g[1][0]) - pos(g[0][0]); return g[3].split('').map(c => letter(pos(c) + step)).join(''); })()",
+    "solution": "Within each group the letters go up by 2: B(2) D(4) F(6), G(7) I(9) K(11), and so on.\nFrom one group to the next, each first letter goes up by 5: B → G → L → Q → V.\nSo the next group starts at V (22) and follows +2: V, X, Z.\nAnswer: VXZ.\nTip: in letter-group series, check the step inside a group and the step between groups separately.",
+    "answer": 3
+  },
+  {
+    "stage": "prelims",
+    "year": 2024,
+    "topic": "blood-relation",
+    "q": "Pointing to a woman in a photograph, Kavin (a man) said, 'Her mother's only son is my father's only son.' How is the woman related to Kavin?",
+    "options": [
+      "Mother",
+      "Cousin",
+      "Aunt",
+      "Sister",
+      "Daughter"
+    ],
+    "check": "(() => { const fathersOnlySon = 'Kavin'; const herMothersOnlySon = fathersOnlySon; return herMothersOnlySon === 'Kavin' ? 'Sister' : 'Other'; })()",
+    "solution": "'My father's only son' — Kavin is a man, so his father's only son is Kavin himself.\nSo 'her mother's only son' is Kavin → Kavin is the son of the woman's mother.\nThe woman and Kavin share the same mother, so she is Kavin's sister.\nTip: 'my father's only son' (said by a male) always means the speaker himself — replace such phrases first.",
+    "answer": 3
+  },
+  {
+    "id": "hex-mixed",
+    "stage": "mains",
+    "year": 2024,
+    "topic": "seating-circular",
+    "passage": "Six persons – H, J, K, L, M and N – sit around a circular table. Some face the centre and some face away from the centre (outside).\n• H faces the centre, and J sits immediately to the left of H.\n• J faces outside, and L sits second to the right of J.\n• L and K both face the centre.\n• M sits immediately to the left of L, and M and L face opposite directions.\n• N faces outside and sits immediately to the right of M.",
+    "solve": "const out = []; for (const r of perms(['J','K','L','M','N'])) { const a = ['H', ...r]; for (let m = 0; m < 64; m++) { const fin = x => !((m >> a.indexOf(x)) & 1); const s = x => a.indexOf(x); const at = i => a[((i % 6) + 6) % 6]; const left = (x, k) => at(s(x) + (fin(x) ? k : -k)); const right = (x, k) => left(x, -k); if (fin('H') && left('H', 1) === 'J' && !fin('J') && right('J', 2) === 'L' && fin('L') && fin('K') && left('L', 1) === 'M' && fin('M') !== fin('L') && !fin('N') && right('M', 1) === 'N') out.push({ a, fin: a.map(fin) }) } } return out",
+    "grid": "Seats clockwise from H:\n1 H (centre)  2 J (outside)  3 K (centre)  4 L (centre)  5 M (outside)  6 N (outside)",
+    "questions": [
+      {
+        "q": "How many persons face outside?",
+        "options": [
+          "Two",
+          "Four",
+          "One",
+          "Three",
+          "Five"
+        ],
+        "check": "['None','One','Two','Three','Four','Five','Six'][S.fin.filter(f => !f).length]",
+        "solution": "Number seats clockwise with H = 1. Facing the centre, left = clockwise; facing outside, left = anticlockwise.\nH faces the centre and J is on its left → J = 2. J faces outside, so J's right is clockwise: second to the right of J → seat 4 = L.\nL faces the centre; M is immediately left of L → M = 5, and M faces outside (opposite of L).\nM faces outside, so M's right is clockwise → N = 6, facing outside. K takes seat 3 and faces the centre.\nFacing outside: J, M, N → three persons.\nTip: flip left/right for anyone facing outside before you count seats.",
+        "answer": 3
+      },
+      {
+        "q": "Who sits second to the right of K?",
+        "options": [
+          "J",
+          "H",
+          "N",
+          "L",
+          "M"
+        ],
+        "check": "(() => { const i = S.a.indexOf('K'); const k = S.fin[i] ? -2 : 2; return S.a[((i + k) % 6 + 6) % 6]; })()",
+        "solution": "From the clues (seats clockwise, H = 1): J = 2 (outside), L = 4 (centre), M = 5 (outside), N = 6 (outside), K = 3 (centre).\nK faces the centre, so K's right is the anticlockwise direction.\nFrom K (3) going anticlockwise: seat 2 (J), then seat 1 (H).\nSo H is second to the right of K.\nTip: for a centre-facing person right = anticlockwise; for an outward-facing person right = clockwise.",
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2024,
+    "topic": "data-sufficiency",
+    "q": "Question: In which direction is point Q with respect to point P?\nStatement I: P is 4 m to the east of R, and R is 3 m to the north of Q.\nStatement II: S is 5 m to the south of P, and S is 4 m to the east of Q.",
+    "options": [
+      "The data in statement I alone are sufficient to answer the question, while the data in statement II alone are not sufficient",
+      "The data in statement II alone are sufficient to answer the question, while the data in statement I alone are not sufficient",
+      "The data either in statement I alone or in statement II alone are sufficient to answer the question",
+      "The data in both the statements I and II together are not sufficient to answer the question",
+      "The data in both the statements I and II together are necessary to answer the question"
+    ],
+    "check": "manual",
+    "solution": "Statement I: take Q = (0, 0). R is 3 m north of Q → R = (0, 3). P is 4 m east of R → P = (4, 3).\nQ is 4 m west and 3 m south of P → South-West. Statement I alone is sufficient ✓\nStatement II: take P = (0, 0). S = (0, −5). Q is 4 m west of S → Q = (−4, −5) → South-West of P. Statement II alone is sufficient ✓\nEither statement alone is sufficient.\nTip: in direction DS, put one point at the origin and build coordinates — never assume extra positions.",
+    "answer": 2
+  }
+]

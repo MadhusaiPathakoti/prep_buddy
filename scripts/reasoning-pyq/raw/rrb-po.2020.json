@@ -1,0 +1,132 @@
+[
+  {
+    "id": "floor7",
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "floor-puzzle",
+    "passage": "Seven persons – P, Q, R, S, T, U and V – live on different floors of a seven-storey building. The ground floor is numbered 1 and the top floor 7.\n• P lives on an even-numbered floor.\n• Only two persons live between P and S.\n• Q lives immediately below S.\n• V lives immediately above R.\n• R does not live on floor 1.\n• U lives on a floor above V.\n• P lives on a floor below Q.",
+    "solve": "return perms(['P','Q','R','S','T','U','V']).filter(a=>{const f=x=>a.indexOf(x)+1; return f('P')%2===0 && Math.abs(f('P')-f('S'))===3 && f('Q')===f('S')-1 && f('V')===f('R')+1 && f('R')!==1 && f('U')>f('V') && f('P')<f('Q')})",
+    "grid": "Floor 7: S\nFloor 6: Q\nFloor 5: U\nFloor 4: P\nFloor 3: V\nFloor 2: R\nFloor 1: T",
+    "questions": [
+      {
+        "q": "Who lives immediately above V?",
+        "options": [
+          "U",
+          "R",
+          "P",
+          "Q",
+          "T"
+        ],
+        "answer": 2,
+        "solution": "P is on floor 2, 4 or 6, and S is three floors away from P.\nP = 2 → S = 5, Q = 4; then the pair R–V (R not on 1) must be 6–7, leaving no floor above V for U ✗.\nP = 6 → S = 3 and Q = 2, but P must be below Q ✗.\nP = 4 → S = 7 (S = 1 leaves no floor for Q), Q = 6.\nFloors 1, 2, 3, 5 are left: R–V together with R ≠ 1 → R = 2, V = 3; U above V → U = 5; T = 1.\nV is on floor 3, so the person immediately above is P (floor 4).\nTip: begin with the clue that gives the fewest cases (P on an even floor) and kill each case with one clue.",
+        "check": "S[S.indexOf('V')+1]"
+      },
+      {
+        "q": "How many persons live between T and Q?",
+        "options": [
+          "Three",
+          "Five",
+          "Two",
+          "Four",
+          "One"
+        ],
+        "answer": 3,
+        "solution": "Work out the building: P is on an even floor with two persons between P and S, Q just below S, V just above R (R not on floor 1), U above V and P below Q.\nOnly P = 4 survives (P = 2 leaves no room for U above V; P = 6 puts P above Q).\nFinal order from floor 1 up: T, R, V, P, U, Q, S.\nT is on floor 1 and Q on floor 6.\nPersons between them: R, V, P, U → four.\nTip: persons between floors a and b = |a − b| − 1 = 6 − 1 − 1 = 4.",
+        "check": "['None','One','Two','Three','Four','Five'][Math.abs(S.indexOf('T')-S.indexOf('Q'))-1]"
+      },
+      {
+        "q": "On which floor does U live?",
+        "options": [
+          "Floor 3",
+          "Floor 6",
+          "Floor 5",
+          "Floor 2",
+          "Floor 7"
+        ],
+        "answer": 2,
+        "solution": "Work out the building: P is on an even floor with two persons between P and S, Q just below S, V just above R (R not on floor 1), U above V and P below Q.\nP = 4, S = 7, Q = 6 is the only case that works.\nFree floors 1, 2, 3, 5: R and V are consecutive with R not on 1 → R = 2, V = 3.\nU must be above V and the only free floor above 3 is 5 → U lives on floor 5 (T takes floor 1).\nTip: \"immediately above/below\" pairs are blocks of two — place blocks before single persons.",
+        "check": "'Floor '+(S.indexOf('U')+1)"
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "syllogism",
+    "q": "Statements:\nSome pens are pencils.\nAll pencils are erasers.\nNo eraser is a sharpener.\nConclusions:\nI. Some pens are erasers.\nII. Some pencils are sharpeners.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 0,
+    "solution": "Draw pencils fully inside erasers, and pens overlapping pencils.\nErasers and sharpeners do not touch at all.\nConclusion I: the pens that are pencils are inside erasers → some pens are erasers ✓\nConclusion II: every pencil is an eraser and no eraser is a sharpener, so no pencil can be a sharpener ✗\nOnly conclusion I follows.\nTip: Some + All = Some (I + A = I); and All + No = No (A + E = E) — use these to decide quickly.",
+    "check": "syl(\"Statements:\\nSome pens are pencils.\\nAll pencils are erasers.\\nNo eraser is a sharpener.\\nConclusions:\\nI. Some pens are erasers.\\nII. Some pencils are sharpeners.\")"
+  },
+  {
+    "stage": "prelims",
+    "year": 2020,
+    "topic": "syllogism",
+    "q": "Statements:\nAll rings are chains.\nSome chains are coins.\nNo coin is a bell.\nConclusions:\nI. Some rings are coins.\nII. No ring is a coin.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 2,
+    "solution": "Rings lie inside chains; coins overlap chains, but nothing links coins to rings directly.\nConclusion I (Some rings are coins): coins may touch only the part of chains outside rings, so I does not follow on its own.\nConclusion II (No ring is a coin): coins may also overlap the ring part, so II does not follow on its own.\nBut the two conclusions are about the same pair (rings, coins) — one says \"some are\", the other says \"none are\". Exactly one of them must be true.\nSo either conclusion I or II follows.\nTip: \"Either–or\" needs both conclusions false individually, the same two terms, and a Some / No (or Some / Some-not, All / Some-not) complementary pair.",
+    "check": "syl(\"Statements:\\nAll rings are chains.\\nSome chains are coins.\\nNo coin is a bell.\\nConclusions:\\nI. Some rings are coins.\\nII. No ring is a coin.\")"
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "data-sufficiency",
+    "q": "Among five persons A, B, C, D and E, who is the tallest?\nI. A is taller than both B and C. D is shorter than E.\nII. E is taller than A.",
+    "options": [
+      "The data in statement I alone are sufficient, while the data in statement II alone are not sufficient",
+      "The data in statement II alone are sufficient, while the data in statement I alone are not sufficient",
+      "The data in either statement I alone or statement II alone are sufficient",
+      "The data in both statements I and II together are not sufficient",
+      "The data in both statements I and II together are necessary"
+    ],
+    "answer": 4,
+    "solution": "From I alone: A > B, A > C and E > D. The tallest could be A or E — not sufficient.\nFrom II alone: E > A, but nothing about B, C or D — not sufficient.\nCombining: E > A > B, C and E > D, so E is taller than all four others.\nE is the tallest only when both statements are used together.\nAnswer: the data in both statements together are necessary.\nTip: test each statement alone first and write \"not sufficient\" quickly when two candidates remain; only then combine.",
+    "check": "manual"
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "data-sufficiency",
+    "q": "In which direction is point R with respect to point P?\nI. P is 5 m to the west of Q. R is 3 m to the north of Q.\nII. T is 2 m to the north of P. R is 6 m to the east of T.",
+    "options": [
+      "The data in statement I alone are sufficient, while the data in statement II alone are not sufficient",
+      "The data in statement II alone are sufficient, while the data in statement I alone are not sufficient",
+      "The data in either statement I alone or statement II alone are sufficient",
+      "The data in both statements I and II together are not sufficient",
+      "The data in both statements I and II together are necessary"
+    ],
+    "answer": 2,
+    "solution": "From I alone: put P at (0, 0). Q is 5 m east of P → Q (5, 0). R is 3 m north of Q → R (5, 3).\nR is east and north of P → North-East. Statement I alone is sufficient.\nFrom II alone: T is 2 m north of P → T (0, 2). R is 6 m east of T → R (6, 2).\nAgain R is east and north of P → North-East. Statement II alone is also sufficient.\nAnswer: either statement I alone or statement II alone is sufficient.\nTip: in direction DS, a single statement is enough as soon as it links both points through a chain of fixed distances and directions.",
+    "check": "manual"
+  },
+  {
+    "stage": "mains",
+    "year": 2020,
+    "topic": "critical",
+    "q": "Statement: Many farmers in a district could not sell their vegetables for a week because the main wholesale market was closed after heavy rain flooded its approach road.\nCourses of action:\nI. The district administration should set up temporary collection centres near the villages until the market reopens.\nII. All wholesale markets in the state should be shut down permanently.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither I nor II follows",
+      "Both I and II follow"
+    ],
+    "answer": 0,
+    "solution": "A course of action should reduce the problem in the statement and be practical.\nThe problem: farmers cannot reach a buyer while the market is closed.\nI: temporary collection centres give farmers a place to sell immediately — practical and directly solves the problem ✓\nII: shutting all markets permanently would make the problem worse for every farmer in the state ✗\nOnly I follows.\nTip: reject any course of action that is extreme (\"all\", \"permanently\", \"ban\") or that worsens the stated problem.",
+    "check": "manual"
+  }
+]

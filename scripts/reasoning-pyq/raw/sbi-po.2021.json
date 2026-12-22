@@ -1,0 +1,119 @@
+[
+  {
+    "id": "box7",
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "box-puzzle",
+    "passage": "Seven boxes – P, Q, R, S, T, U and V – are kept one above another. The bottom position is numbered 1 and the top position is numbered 7.\n• Only three boxes are kept between Q and U, and Q is above U.\n• T is kept immediately above R.\n• Only one box is kept between R and V.\n• P is kept somewhere above T.\n• S is kept somewhere below R.\n• Only three boxes are kept between S and V.",
+    "solve": "return perms(['P','Q','R','S','T','U','V']).filter(a => { const p = x => a.indexOf(x) + 1; return p('Q') - p('U') === 4 && p('T') === p('R') + 1 && Math.abs(p('R') - p('V')) === 2 && p('P') > p('T') && p('S') < p('R') && Math.abs(p('S') - p('V')) === 4 })",
+    "grid": "Position 7: P\nPosition 6: Q\nPosition 5: V\nPosition 4: T\nPosition 3: R\nPosition 2: U\nPosition 1: S",
+    "questions": [
+      {
+        "q": "Which box is kept at the top?",
+        "options": [
+          "Q",
+          "V",
+          "P",
+          "T",
+          "S"
+        ],
+        "answer": 2,
+        "check": "S[6]",
+        "solution": "Q is four places above U → (U, Q) = (1, 5), (2, 6) or (3, 7).\nCase U=1, Q=5: R–T must be a pair with P above → R=2, T=3, V=4; S must be below R → S=1, but U is there ✗.\nCase U=3, Q=7: R=1/T=2 leaves V at 3 (taken) ✗; R=4/T=5 puts V at 2 or 6, and then S (below R) cannot be exactly four places from V ✗; R=5/T=6 leaves no room for P above T ✗.\nCase U=2, Q=6: R=3, T=4 → V = 1 or 5; S below R → S = 1, so V = 5 (three boxes between S and V ✓). P above T → P = 7.\n(R=4, T=5 fails here: V would be 3 with S = 1, only one box between them.)\nFinal (bottom→top): S U R T V Q P → P is at the top.\nTip: start from the \"gap\" clue between two named boxes — it gives at most three cases."
+      },
+      {
+        "q": "How many boxes are kept between S and T?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "None",
+          "Four"
+        ],
+        "answer": 1,
+        "check": "['None','One','Two','Three','Four','Five'][Math.abs(S.indexOf('S') - S.indexOf('T')) - 1]",
+        "solution": "Q is four places above U, so (U, Q) is (1, 5), (2, 6) or (3, 7); only U = 2, Q = 6 lets R–T, V, P and S all fit.\nThen R = 3, T = 4, S = 1 (below R), V = 5 (one box from R, three boxes from S), P = 7.\nStack (bottom→top): S U R T V Q P.\nS is at position 1 and T at position 4 → U and R lie between → two boxes.\nTip: boxes between positions a and b = |a − b| − 1."
+      },
+      {
+        "q": "Which box is kept immediately below Q?",
+        "options": [
+          "T",
+          "P",
+          "R",
+          "U",
+          "V"
+        ],
+        "answer": 4,
+        "check": "S[S.indexOf('Q') - 1]",
+        "solution": "Q–U gap: three boxes between, Q above → try U = 1, 2, 3.\nOnly U = 2, Q = 6 survives: R = 3, T = 4, S = 1 (below R), V = 5 (one box between R and V, three between S and V), P = 7 (above T).\nStack (bottom→top): S U R T V Q P.\nPosition 5, just below Q at 6, holds V.\nTip: when a clue says \"only one box between R and V\", write both V positions and let the S–V clue choose."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "order-ranking",
+    "q": "In a row of students, Kiran is 14th from the left end and Nisha is 9th from the right end. When they interchange their positions, Kiran becomes 22nd from the left end. How many students are there in the row?",
+    "options": [
+      "29",
+      "30",
+      "31",
+      "32",
+      "28"
+    ],
+    "answer": 1,
+    "check": "(() => { const kiranNewLeft = 22, nishaRight = 9; return kiranNewLeft + nishaRight - 1 })()",
+    "solution": "After the swap Kiran sits exactly where Nisha sat.\nSo Nisha's old seat is 22nd from the left — and it was 9th from the right.\nTotal students = position from left + position from right − 1 = 22 + 9 − 1 = 30.\nKiran's original \"14th from left\" is extra information not needed for the total.\nTip: after an interchange, combine the NEW left position with the OTHER person's right position."
+  },
+  {
+    "id": "io-numbers",
+    "stage": "mains",
+    "year": 2021,
+    "topic": "input-output",
+    "passage": "A number machine processes an input in steps:\nStep I: the digits of each number are reversed.\nStep II: each number of Step I is replaced by the difference between its two digits (larger digit − smaller digit).\nStep III: each number of Step II is replaced by its square plus 1.\nInput: 48 73 29 91 65 34",
+    "questions": [
+      {
+        "q": "What is the sum of all the numbers in Step III?",
+        "options": [
+          "151",
+          "153",
+          "149",
+          "161",
+          "147"
+        ],
+        "answer": 1,
+        "check": "(() => { const inp = [48, 73, 29, 91, 65, 34]; const s1 = inp.map(n => Number(String(n).split('').reverse().join(''))); const s2 = s1.map(n => Math.abs(Math.floor(n / 10) - n % 10)); const s3 = s2.map(n => n * n + 1); return s3.reduce((a, b) => a + b, 0) })()",
+        "solution": "Step I (reverse digits): 84 37 92 19 56 43.\nStep II (difference of digits): 8−4=4, 7−3=4, 9−2=7, 9−1=8, 6−5=1, 4−3=1 → 4 4 7 8 1 1.\nStep III (square + 1): 17 17 50 65 2 2.\nSum = 17 + 17 + 50 + 65 + 2 + 2 = 153.\nTip: reversing does not change the difference of digits — you could skip Step I for this question."
+      },
+      {
+        "q": "Which number is third from the left in Step I?",
+        "options": [
+          "29",
+          "92",
+          "37",
+          "19",
+          "56"
+        ],
+        "answer": 1,
+        "check": "(() => { const inp = [48, 73, 29, 91, 65, 34]; return Number(String(inp[2]).split('').reverse().join('')) })()",
+        "solution": "Step I reverses the digits of every number, keeping their order.\nInput: 48 73 29 91 65 34 → Step I: 84 37 92 19 56 43.\nThird from the left: 92 (from 29).\nTip: positions do not change in this machine; only the values do."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "direction",
+    "q": "P # Q means P is 3 m to the North of Q\nP $ Q means P is 4 m to the East of Q\nP @ Q means P is 5 m to the South of Q\nP % Q means P is 2 m to the West of Q\nIf A # B, B $ C, D @ C and E % D, then how far and in which direction is E from A?",
+    "options": [
+      "10 m, South-West",
+      "8 m, South-West",
+      "10 m, North-East",
+      "10 m, South-East",
+      "12 m, South"
+    ],
+    "answer": 0,
+    "check": "(() => { const C = [0, 0]; const B = [C[0] + 4, C[1]]; const A = [B[0], B[1] + 3]; const D = [C[0], C[1] - 5]; const E = [D[0] - 2, D[1]]; const dx = E[0] - A[0], dy = E[1] - A[1]; return dist(dx, dy) + ' m, ' + dirOf(dx, dy) })()",
+    "solution": "Put C at the origin (0, 0).\nB $ C → B is 4 m east of C → B (4, 0). A # B → A is 3 m north of B → A (4, 3).\nD @ C → D is 5 m south of C → D (0, −5). E % D → E is 2 m west of D → E (−2, −5).\nFrom A to E: 6 m west and 8 m south → distance √(36 + 64) = 10 m.\nE is to the South-West of A.\nTip: put the person who appears most often at the origin and read each code as \"first person relative to second\"."
+  }
+]

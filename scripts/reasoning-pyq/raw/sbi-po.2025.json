@@ -1,0 +1,116 @@
+[
+  {
+    "id": "flats8",
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "floor-puzzle",
+    "passage": "Eight persons – K, L, M, N, O, P, Q and R – live in a four-storey building (floor 1 at the bottom, floor 4 at the top). Each floor has two flats: Flat A on the west and Flat B on the east. Flat A of every floor is exactly above Flat A of the floor below, and likewise for Flat B. One person lives in each flat.\n• K lives in Flat B on an even-numbered floor.\n• N lives directly above R.\n• O lives on the same floor as R.\n• Q lives directly below O.\n• M lives in Flat B on an odd-numbered floor, somewhere below Q.\n• P lives in Flat A, on a floor below L.\n• L and Q live on the same floor.",
+    "solve": "return perms(['K','L','M','N','O','P','Q','R']).filter(a => { const i = x => a.indexOf(x); const fo = x => Math.floor(i(x) / 2) + 1, fb = x => i(x) % 2; return fb('K') === 1 && fo('K') % 2 === 0 && i('N') === i('R') + 2 && fo('O') === fo('R') && i('Q') === i('O') - 2 && fb('M') === 1 && fo('M') % 2 === 1 && fo('M') < fo('Q') && fb('P') === 0 && fo('P') < fo('L') && fo('L') === fo('Q') })",
+    "grid": "          Flat A (W)  Flat B (E)\nFloor 4:      N           K\nFloor 3:      R           O\nFloor 2:      L           Q\nFloor 1:      P           M",
+    "questions": [
+      {
+        "q": "Who lives in Flat A on floor 3?",
+        "options": [
+          "O",
+          "R",
+          "N",
+          "L",
+          "Q"
+        ],
+        "answer": 1,
+        "check": "S[4]",
+        "solution": "R and O share a floor (call it f); N is directly above R (floor f+1, same flat); Q is directly below O (floor f−1), and L shares Q's floor.\nSo f is 2 or 3. If f = 2, Q and L are on floor 1 and M (odd floor below Q) has no room ✗. So f = 3.\nR, O on floor 3; Q, L on floor 2; N on floor 4. M is on an odd floor below 2 → floor 1, Flat B; P (Flat A, below L) → floor 1, Flat A.\nK needs Flat B on an even floor; floor 2 is full → K = 4B, so N = 4A and R (directly below N) = 3A, O = 3B, Q = 2B, L = 2A.\nFlat A, floor 3 → R.\nTip: chain the \"same floor / directly above / directly below\" clues into one vertical block first — it fixes the floor numbers."
+      },
+      {
+        "q": "Who lives directly below K?",
+        "options": [
+          "Q",
+          "N",
+          "M",
+          "O",
+          "R"
+        ],
+        "answer": 3,
+        "check": "S[S.indexOf('K') - 2]",
+        "solution": "The R–O floor must be floor 3 (floor 2 would leave no odd floor below Q for M).\nThen N is on floor 4, Q and L on floor 2, M and P on floor 1 (M in B, P in A).\nK takes the only even-floor Flat B still free: floor 4, Flat B. N goes to 4A, so R = 3A, O = 3B, Q = 2B, L = 2A.\nDirectly below K (4B) is Flat B of floor 3 → O.\nTip: \"directly below\" means same flat letter, one floor down."
+      },
+      {
+        "q": "Who lives on the same floor as P?",
+        "options": [
+          "M",
+          "L",
+          "K",
+          "Q",
+          "N"
+        ],
+        "answer": 0,
+        "check": "S[S.indexOf('P') ^ 1]",
+        "solution": "Link the clues: R and O on one floor, N directly above R, Q directly below O, L with Q → a block over three floors.\nThe block must sit on floors 2–4 (Q, L on floor 2; R, O on 3; N on 4) so that M can be on floor 1 in Flat B.\nP lives in Flat A below L → floor 1, Flat A.\nSo floor 1 holds P (A) and M (B).\nTip: once two people are fixed on floor 1 by \"below\" clues, check the flat letters to place them."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "syllogism",
+    "q": "Statements:\nOnly a few books are notes.\nNo note is a diary.\nAll diaries are files.\nConclusions:\nI. All books being files is a possibility.\nII. No note is a file.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "answer": 0,
+    "check": "syl(\"Statements:\\nOnly a few books are notes.\\nNo note is a diary.\\nAll diaries are files.\\nConclusions:\\nI. All books can be files.\\nII. No note is a file.\")",
+    "solution": "Picture it: some books are notes and some books are not notes; notes and diaries never touch; diaries lie inside files.\nConclusion I: nothing stops the files circle from covering every book (and the notes inside them) — no statement forbids a note being a file. So \"all books are files\" is possible ✓\nConclusion II: notes and files have no direct relation; notes may or may not be files, so \"No note is a file\" is not definite ✗\nOnly conclusion I follows.\nTip: a \"No\" statement blocks only the two groups it names — it says nothing about the bigger circle containing one of them."
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "word-letter",
+    "q": "Five three-digit numbers are given: 743 518 962 385 627\nIf 1 is subtracted from the first digit of each number and then the digits of each number are arranged in descending order, which original number will give the second highest new number?",
+    "options": [
+      "743",
+      "518",
+      "962",
+      "385",
+      "627"
+    ],
+    "answer": 3,
+    "check": "(() => { const nums = ['743','518','962','385','627']; const nw = n => Number(String(Number(n[0]) - 1).concat(n.slice(1)).split('').sort().reverse().join('')); const sorted = nums.slice().sort((a, b) => nw(b) - nw(a)); return sorted[1] })()",
+    "solution": "Step 1 – subtract 1 from the first digit: 743→643, 518→418, 962→862, 385→285, 627→527.\nStep 2 – arrange the digits of each in descending order: 643→643, 418→841, 862→862, 285→852, 527→752.\nOrder of the new numbers: 862 > 852 > 841 > 752 > 643.\nThe second highest is 852, which came from 385.\nTip: apply the operations strictly in the given order — the subtraction is on the original first digit, before rearranging."
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "critical",
+    "q": "Statement I: The central bank raised the repo rate by 50 basis points.\nStatement II: Several commercial banks increased the interest rates on their home loans.\nRead both statements and choose the correct relation.",
+    "options": [
+      "Statement I is the cause and statement II is its effect",
+      "Statement II is the cause and statement I is its effect",
+      "Both statements are independent causes",
+      "Both statements are effects of independent causes",
+      "Both statements are effects of some common cause"
+    ],
+    "answer": 0,
+    "check": "manual",
+    "solution": "Repo rate is the rate at which banks borrow from the central bank.\nWhen the repo rate rises, banks' cost of funds rises, so they raise lending rates such as home-loan rates.\nThe home-loan hike (II) is a direct result of the repo hike (I); the reverse direction makes no sense.\nSo statement I is the cause and statement II is its effect.\nTip: in cause–effect, check the time order and the mechanism — a policy action usually comes first and its market reaction follows."
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "blood-relation",
+    "q": "A @ B means A is the mother of B\nA & B means A is the brother of B\nA * B means A is the husband of B\nA % B means A is the son of B\nIf G % H @ K & L * N, how is N related to H?",
+    "options": [
+      "Daughter",
+      "Daughter-in-law",
+      "Sister-in-law",
+      "Niece",
+      "Granddaughter"
+    ],
+    "answer": 1,
+    "check": "(() => { const g = { G: 'M', H: 'F', K: 'M', L: 'M', N: 'F' }; const par = { G: 'H', K: 'H', L: 'H' }; const sp = { L: 'N', N: 'L' }; const x = 'N', y = 'H'; if (sp[x] && par[sp[x]] === y) return g[x] === 'F' ? 'Daughter-in-law' : 'Son-in-law'; if (par[x] === y) return g[x] === 'F' ? 'Daughter' : 'Son'; return 'Unknown' })()",
+    "solution": "Decode each symbol in order.\nG % H → G is the son of H. H @ K → H is the mother of K (H is female).\nK & L → K is the brother of L, so L is also H's child.\nL * N → L is the husband of N, so L is male and N is female.\nN is the wife of H's son L → N is H's daughter-in-law.\nTip: \"wife of my son\" = daughter-in-law; mark genders as soon as a symbol reveals them."
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "row7",
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "seating-linear",
+    "passage": "Seven persons – B, C, D, F, G, H and K – sit in a straight row facing north.\n• B sits exactly in the middle of the row.\n• Only two persons sit between B and F.\n• C sits immediately to the left of F.\n• G sits at one of the extreme ends.\n• Only one person sits between G and K.\n• D is an immediate neighbour of G.\n• H sits to the right of B.",
+    "solve": "return perms(['B','C','D','F','G','H','K']).filter(a => { const s = x => a.indexOf(x); return s('B') === 3 && Math.abs(s('B') - s('F')) === 3 && s('C') === s('F') - 1 && (s('G') === 0 || s('G') === 6) && Math.abs(s('G') - s('K')) === 2 && Math.abs(s('D') - s('G')) === 1 && s('H') > s('B') })",
+    "grid": "Seat:  1  2  3  4  5  6  7   (left → right, facing north)\n       G  D  K  B  H  C  F",
+    "questions": [
+      {
+        "q": "Who sits second to the right of B?",
+        "options": [
+          "H",
+          "F",
+          "K",
+          "C",
+          "D"
+        ],
+        "check": "S[S.indexOf('B') + 2]",
+        "solution": "Seats 1–7 from left; facing north, right = towards seat 7. B is in the middle → B = 4.\nF is 3 seats from B → F = 1 or 7. C is immediately left of F, so F cannot be on seat 1 → F = 7, C = 6.\nG is at an end; seat 7 is taken → G = 1. K is two seats from G → K = 3. D is next to G → D = 2.\nH takes the last seat 5 (right of B ✓).\nRow: G D K B H C F. Second to the right of B (4) is seat 6 → C.\nTip: 'immediately left of F' rules F out of the left end at once.",
+        "answer": 3
+      },
+      {
+        "q": "How many persons sit to the left of H?",
+        "options": [
+          "Three",
+          "Five",
+          "Two",
+          "Four",
+          "Six"
+        ],
+        "check": "['None','One','Two','Three','Four','Five','Six'][S.indexOf('H')]",
+        "solution": "B = 4 (middle). F = 7 with C = 6 (F can't be at the left end because C must be on its left).\nG = 1 (the free end), K = 3, D = 2, so H = 5.\nRow: G D K B H C F.\nPersons to the left of H (seat 5): G, D, K, B → four.\nTip: persons to the left of seat n in a north-facing row = n − 1.",
+        "answer": 3
+      },
+      {
+        "q": "Which pair sits at the two extreme ends of the row?",
+        "options": [
+          "G, C",
+          "D, F",
+          "K, F",
+          "G, F",
+          "G, H"
+        ],
+        "check": "S[0] + ', ' + S[6]",
+        "solution": "B sits in the middle (seat 4). F is three seats away and has C on its left → F = 7, C = 6.\nG must be at an end, and only seat 1 is free → G = 1.\nThen K = 3, D = 2 and H = 5.\nRow: G D K B H C F → the end seats hold G and F.\nTip: fix the 'middle' person first in an odd-sized row — the other clues count outward from there.",
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "word-letter",
+    "q": "How many pairs of letters are there in the word 'TRIANGLE' which have as many letters between them in the word as in the English alphabet (counting both forward and backward)?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four",
+      "More than four"
+    ],
+    "check": "(() => { const w = 'TRIANGLE'; let n = 0; for (let i = 0; i < w.length; i++) for (let j = i + 1; j < w.length; j++) if (Math.abs(pos(w[i]) - pos(w[j])) === j - i) n++; return ['None','One','Two','Three','Four'][n] ?? 'More than four'; })()",
+    "solution": "Write the alphabet numbers: T(20) R(18) I(9) A(1) N(14) G(7) L(12) E(5).\nA pair qualifies when the distance between the letters in the word equals the difference of their alphabet numbers.\nA–E: distance in word 4 (A N G L E), alphabet 5 − 1 = 4 ✓\nN–L: distance 2, alphabet 14 − 12 = 2 ✓\nG–E: distance 2, alphabet 7 − 5 = 2 ✓\nEvery other pair fails (for example T–R: distance 1 but alphabet difference 2; I–G: distance 3 but difference 2).\nSo there are three pairs: AE, NL, GE.\nTip: take each letter in turn and compare only with letters to its right — distance in the word vs difference in the alphabet.",
+    "answer": 2
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "syllogism",
+    "q": "Statements:\nAll roses are lilies.\nNo lily is a tulip.\nSome tulips are daisies.\nConclusions:\nI. No rose is a tulip.\nII. Some daisies are not lilies.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "check": "syl(\"Statements:\\nAll roses are lilies.\\nNo lily is a tulip.\\nSome tulips are daisies.\\nConclusions:\\nI. No rose is a tulip.\\nII. Some daisies are not lilies.\")",
+    "solution": "Roses sit fully inside lilies; lilies and tulips do not touch; tulips partly overlap daisies.\nI: every rose is a lily and no lily is a tulip → no rose is a tulip ✓\nII: the daisies that are tulips cannot be lilies (no lily is a tulip) → some daisies are not lilies ✓\nBoth conclusions follow.\nTip: 'Some A are B' + 'No B is C' → 'Some A are not C' — here A = daisies, B = tulips, C = lilies.",
+    "answer": 4
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "blood-relation",
+    "q": "'A + B' means A is the father of B.\n'A − B' means A is the wife of B.\n'A × B' means A is the brother of B.\n'A ÷ B' means A is the daughter of B.\nIf P × Q ÷ R − S + T, how is P related to S?",
+    "options": [
+      "Brother",
+      "Son",
+      "Nephew",
+      "Father",
+      "Son-in-law"
+    ],
+    "check": "(() => { const g = { P: 'M' }; const mother = { Q: 'R' }; const husbandOf = { R: 'S' }; mother.P = mother.Q; const father = { P: husbandOf[mother.P] }; return father.P === 'S' ? (g.P === 'M' ? 'Son' : 'Daughter') : 'Other'; })()",
+    "solution": "Decode left to right: P × Q → P is the brother of Q (P is male).\nQ ÷ R → Q is the daughter of R.\nR − S → R is the wife of S, so R is Q's mother and S is Q's father.\nS + T → S is the father of T (extra information).\nP is Q's brother, so P is also a child of R and S. P is male → P is the son of S.\nTip: in coded relations, mark gender as you decode — '×' (brother) and '−' (wife) tell you who is male and female.",
+    "answer": 1
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "critical",
+    "q": "Statement: The city municipal corporation has announced that from next month a fine of ₹500 will be charged on anyone found throwing garbage on the roads.\nWhich of the following is an assumption implicit in the statement?",
+    "options": [
+      "Most citizens of the city are unable to pay a fine of ₹500.",
+      "The fine will discourage people from throwing garbage on the roads.",
+      "The corporation will stop cleaning the roads after the fine is introduced.",
+      "Garbage on roads is the only civic problem in the city.",
+      "Other cities have already stopped such fines."
+    ],
+    "check": "manual",
+    "solution": "An implicit assumption is something the speaker must believe for the action to make sense.\nThe corporation introduces a fine only because it expects the fine to change behaviour → 'The fine will discourage people…' is assumed ✓\n'Citizens cannot pay' would make the fine pointless — the opposite of what is assumed ✗\nStopping road cleaning, 'only civic problem' and other cities are not needed for the decision ✗\nTip: ask 'Why would they do this?' — the answer is usually the assumption.",
+    "answer": 1
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "input-output",
+    "q": "A machine rearranges an input line step by step following a particular rule. An illustration:\nInput: bolt 62 rain 35 tusk 90 fig 47 note 13\nStep I: 13 bolt 62 rain 35 90 fig 47 note tusk\nStep II: 13 35 bolt 62 90 fig 47 note rain tusk\nStep III: 13 35 47 bolt 62 90 fig note rain tusk\nStep IV: 13 35 47 62 bolt 90 fig note rain tusk\nStep V: 13 35 47 62 90 bolt fig note rain tusk\nStep V is the last step.\nFor the input 'sand 29 mild 74 cart 51 wolf 16 hint 88', in which step will the following arrangement appear?\n'16 29 51 74 cart hint 88 mild sand wolf'",
+    "options": [
+      "Step II",
+      "Step IV",
+      "Step III",
+      "Step V",
+      "There is no such step"
+    ],
+    "check": "'Step ' + ['I','II','III','IV','V','VI'][((input) => { let cur = input.split(' '); const out = []; let L = 0, R = 0; const isNum = x => /^\\d+$/.test(x); for (;;) { const mid = cur.slice(L, cur.length - R); const ws = mid.filter(x => !isNum(x)).sort().reverse(); const ns = mid.filter(isNum).sort((a, b) => a - b); if (!mid.length) break; const n = ns[0], w = ws[0]; const rest = mid.filter(x => x !== w && x !== n); const next = [...cur.slice(0, L), ...(n ? [n] : []), ...rest, ...(w ? [w] : []), ...cur.slice(cur.length - R)]; L += n ? 1 : 0; R += w ? 1 : 0; if (next.join(' ') !== cur.join(' ')) out.push(next.join(' ')); cur = next } return out })('sand 29 mild 74 cart 51 wolf 16 hint 88').indexOf('16 29 51 74 cart hint 88 mild sand wolf')]",
+    "solution": "Rule from the illustration: in each step the smallest remaining number moves to the left (next to numbers already placed) and the word that comes LAST in the dictionary moves to the right (next to words already placed).\nInput: sand 29 mild 74 cart 51 wolf 16 hint 88\nStep I: 16 to the left, wolf to the right → 16 sand 29 mild 74 cart 51 hint 88 wolf\nStep II: 29 left, sand right → 16 29 mild 74 cart 51 hint 88 sand wolf\nStep III: 51 left, mild right → 16 29 51 74 cart hint 88 mild sand wolf\nThis matches the given line, so it is Step III.\nTip: count how many numbers are already lined up in order at the left — with one number placed per step, that count is the step number.",
+    "answer": 2
+  }
+]

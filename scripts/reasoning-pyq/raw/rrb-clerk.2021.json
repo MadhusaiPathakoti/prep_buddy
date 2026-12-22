@@ -1,0 +1,140 @@
+[
+  {
+    "id": "box7",
+    "stage": "prelims",
+    "year": 2021,
+    "shift": "Shift 2",
+    "topic": "box-puzzle",
+    "passage": "Seven boxes – A, B, C, D, E, F and G – are kept one above another (position 1 is the bottom, position 7 the top).\n• Box E is kept at the top.\n• Only one box is kept between E and D.\n• Only two boxes are kept between C and G.\n• Box A is kept immediately below G.\n• Box F is kept somewhere below A.\n• Box B is kept above D.",
+    "solve": "return perms(['A','B','C','D','E','F','G']).filter(a => { const p = x => a.indexOf(x) + 1; return p('E') === 7 && Math.abs(p('E') - p('D')) === 2 && Math.abs(p('C') - p('G')) === 3 && p('A') === p('G') - 1 && p('F') < p('A') && p('B') > p('D') })",
+    "grid": "Position  Box\n   7       E\n   6       B\n   5       D\n   4       G\n   3       A\n   2       F\n   1       C",
+    "questions": [
+      {
+        "q": "Which box is kept immediately above box A?",
+        "options": [
+          "D",
+          "G",
+          "F",
+          "B",
+          "C"
+        ],
+        "answer": 1,
+        "check": "S[S.indexOf('A') + 1]",
+        "solution": "E = 7 and one box between E and D → D = 5.\nC and G have two boxes between them: possible (C, G) = (1, 4), (4, 1), (3, 6), (6, 3).\nA is just below G, so G = 1 is impossible; G = 6 puts A on 5 (D's place) ✗.\nG = 3 → A = 2, C = 6; F below A → F = 1, so B = 4 — but B must be above D = 5 ✗.\nG = 4 → A = 3, C = 1; F below A → F = 2, B = 6 (above D ✓).\nBox immediately above A (3) is G (4).\nTip: test the \"gap\" clue (C–G) case by case and kill each case with the \"immediately below\" clue."
+      },
+      {
+        "q": "How many boxes are kept between F and B?",
+        "options": [
+          "Two",
+          "Four",
+          "One",
+          "None",
+          "Three"
+        ],
+        "answer": 4,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][Math.abs(S.indexOf('F') - S.indexOf('B')) - 1]",
+        "solution": "Final stack (bottom → top): C, F, A, G, D, B, E.\nWhy: E top, D two below E; G = 4 with A = 3 below it and C = 1; the case G = 3 fails because B would end up below D.\nF is at 2 and B is at 6.\nBoxes between them: A, G, D → three boxes.\nTip: boxes between = |6 − 2| − 1 = 3."
+      },
+      {
+        "q": "Which box is kept at the bottom?",
+        "options": [
+          "F",
+          "A",
+          "C",
+          "D",
+          "B"
+        ],
+        "answer": 2,
+        "check": "S[0]",
+        "solution": "E = 7, D = 5. The C–G gap of two with A just below G leaves two cases: G = 4 (C = 1) or G = 3 (C = 6).\nG = 3 forces B below D, which breaks \"B is above D\" → G = 4, A = 3, C = 1, F = 2, B = 6.\nSo box C is at the bottom.\nTip: always note which positions are still free after each clue — it makes the last boxes fall into place."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "shift": "Shift 2",
+    "topic": "direction",
+    "q": "Neha starts from point P and walks 10 m towards North. She turns right and walks 6 m, turns right again and walks 4 m, then turns left and walks 2 m to reach point Q. How far and in which direction is Q from P?",
+    "options": [
+      "10 m North-East",
+      "12 m North-East",
+      "10 m North-West",
+      "8 m East",
+      "6 m South-East"
+    ],
+    "answer": 0,
+    "check": "(() => { const [x, y] = walk('N10 E6 S4 E2'); return dist(x, y) + ' m ' + dirOf(x, y) })()",
+    "solution": "Start at P = (0, 0). North 10 → (0, 10).\nFacing North, right is East: 6 m → (6, 10).\nFacing East, right is South: 4 m → (6, 6).\nFacing South, left is East: 2 m → (8, 6) = Q.\nQ is 8 m East and 6 m North of P → distance = √(8² + 6²) = 10 m, direction North-East.\nTip: 6-8-10 and 3-4-5 triangles appear very often — spot them to skip the square root."
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "shift": "Shift 2",
+    "topic": "alphanumeric",
+    "q": "Study the series:\nR 4 # K 7 E @ 2 M U 9 $ A 3 % P 6 B & 8 H\nHow many symbols are immediately preceded by a number and immediately followed by a letter?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four",
+      "None"
+    ],
+    "answer": 2,
+    "check": "(() => { const s = 'R 4 # K 7 E @ 2 M U 9 $ A 3 % P 6 B & 8 H'.split(' '); const isNum = x => /^[0-9]$/.test(x), isLet = x => /^[A-Z]$/.test(x); let n = 0; for (let i = 1; i < s.length - 1; i++) if (!isNum(s[i]) && !isLet(s[i]) && isNum(s[i - 1]) && isLet(s[i + 1])) n++; return ['None','One','Two','Three','Four','Five','Six','Seven'][n] })()",
+    "solution": "List every symbol with its neighbours: 4 # K, E @ 2, 9 $ A, 3 % P, B & 8.\n# : before it 4 (number), after it K (letter) ✓\n@ : before it E (letter) ✗\n$ : before it 9 (number), after it A (letter) ✓\n% : before it 3 (number), after it P (letter) ✓\n& : before it B (letter) ✗\nThree symbols satisfy the condition.\nTip: scan only the symbols (there are few) and check both neighbours — faster than scanning all elements."
+  },
+  {
+    "id": "months7",
+    "stage": "mains",
+    "year": 2021,
+    "topic": "scheduling",
+    "passage": "Seven persons – L, M, N, O, P, Q and R – attend a training programme in seven different months from January to July of the same year (one person per month).\n• L attends in a month that has 31 days, but not in January.\n• Only two persons attend between L and M.\n• P attends in the month immediately after L.\n• O attends in July.\n• R attends in a month that has 31 days.\n• N attends before Q.\n• Only two persons attend between Q and R.\n• M attends in a month that has 30 days.",
+    "solve": "const D31 = [1, 3, 5, 7], D30 = [4, 6]; return perms(['L','M','N','O','P','Q','R']).filter(a => { const m = x => a.indexOf(x) + 1; return D31.includes(m('L')) && m('L') !== 1 && Math.abs(m('L') - m('M')) === 3 && m('P') === m('L') + 1 && m('O') === 7 && D31.includes(m('R')) && m('N') < m('Q') && Math.abs(m('Q') - m('R')) === 3 && D30.includes(m('M')) })",
+    "grid": "Month     Person\nJanuary     N\nFebruary    Q\nMarch       L\nApril       P\nMay         R\nJune        M\nJuly        O",
+    "questions": [
+      {
+        "q": "Who attends the training in February?",
+        "options": [
+          "N",
+          "R",
+          "M",
+          "Q",
+          "P"
+        ],
+        "answer": 3,
+        "check": "S[1]",
+        "solution": "31-day months here: January, March, May, July; 30-day months: April, June (February has 28/29).\nO = July. L is in a 31-day month other than January and July → L = March or May.\nL = May → P = June and M (two between) = February ✗ (M needs a 30-day month).\nL = March → P = April, M = June ✓. Free months: January, February, May for N, Q, R.\nR is in a 31-day month → January or May. R = January → Q must be three months later = April ✗ (taken). R = May → Q = February ✓, N = January (before Q ✓).\nSo Q attends in February.\nTip: list the month lengths before starting — \"31 days\" / \"30 days\" clues are the main filters in month puzzles."
+      },
+      {
+        "q": "How many persons attend between N and R?",
+        "options": [
+          "Two",
+          "One",
+          "Four",
+          "Three",
+          "None"
+        ],
+        "answer": 3,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][Math.abs(S.indexOf('N') - S.indexOf('R')) - 1]",
+        "solution": "L = March (L = May fails since M would fall in February), P = April, M = June, O = July.\nR must be in a 31-day month with Q three months away: R = May, Q = February; N = January.\nOrder: N (Jan), Q (Feb), L (Mar), P (Apr), R (May), M (Jun), O (Jul).\nBetween N (January) and R (May): Q, L, P → three persons.\nTip: persons between = difference of month numbers − 1 = (5 − 1) − 1 = 3."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "critical",
+    "q": "Statement: The state government has announced a 50% subsidy on drip-irrigation equipment for farmers who switch from flood irrigation.\nWhich of the following is an assumption implicit in the statement?",
+    "options": [
+      "Flood irrigation will be banned in the state next year.",
+      "The cost of the equipment is one of the reasons farmers have not adopted drip irrigation.",
+      "All farmers in the state already use drip irrigation.",
+      "Drip irrigation reduces crop yield.",
+      "The subsidy will be withdrawn after one month."
+    ],
+    "answer": 1,
+    "check": "manual",
+    "solution": "An assumption is something the decision-maker must take for granted for the step to make sense.\nA subsidy halves the cost — this is useful only if cost has been holding farmers back. So option 2 is assumed.\nA ban (option 1) or a withdrawal date (option 5) is not needed for the announcement.\nIf all farmers already used drip (option 3) the scheme would be pointless — it contradicts the statement.\nLower yield (option 4) would make the government discourage drip, not support it.\nTip: ask \"why would they do this?\" — the hidden reason behind the action is usually the assumption."
+  }
+]

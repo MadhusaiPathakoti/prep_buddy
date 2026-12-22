@@ -1,0 +1,151 @@
+[
+  {
+    "id": "stack7",
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "box-puzzle",
+    "passage": "Seven boxes – J, K, L, M, N, O and P – are placed one above another in a single stack. The bottom position is numbered 1 and the top position 7.\n• Only four boxes are placed between K and M.\n• K is placed above M.\n• J is placed immediately above P.\n• N is placed immediately above L.\n• L is placed somewhere above J.\n• O is placed below M.",
+    "solve": "return perms(['J','K','L','M','N','O','P']).filter(a=>{const f=x=>a.indexOf(x)+1; return Math.abs(f('K')-f('M'))===5 && f('K')>f('M') && f('J')===f('P')+1 && f('N')===f('L')+1 && f('L')>f('J') && f('O')<f('M')})",
+    "grid": "Position 7 (top): K\nPosition 6: N\nPosition 5: L\nPosition 4: J\nPosition 3: P\nPosition 2: M\nPosition 1 (bottom): O",
+    "questions": [
+      {
+        "q": "Which box is placed immediately below box L?",
+        "options": [
+          "N",
+          "P",
+          "M",
+          "J",
+          "O"
+        ],
+        "answer": 3,
+        "solution": "Four boxes between K and M, K above M → (M, K) = (1, 6) or (2, 7).\nO must be below M, so M cannot be at position 1 → M = 2, K = 7, O = 1.\nPositions 3–6 are left for the blocks P–J (J on top of P) and L–N (N on top of L), with L above J.\nSo P = 3, J = 4, L = 5, N = 6.\nBox immediately below L (position 5) is J (position 4).\nTip: when a clue says \"X below Y\" and Y could be at the bottom, that case dies at once — look for such clues first.",
+        "check": "S[S.indexOf('L')-1]"
+      },
+      {
+        "q": "How many boxes are placed between O and N?",
+        "options": [
+          "Three",
+          "Four",
+          "Five",
+          "Two",
+          "None"
+        ],
+        "answer": 1,
+        "solution": "Build the stack: Four boxes between K and M with K above M gives (M, K) = (1, 6) or (2, 7); P–J and L–N are two-box blocks with L above J; O below M rules out M = 1.\nFinal stack from the bottom: O, M, P, J, L, N, K.\nO is at position 1 and N at position 6.\nBoxes between them: M, P, J, L → four.\nTip: boxes between = difference of positions − 1.",
+        "check": "['None','One','Two','Three','Four','Five'][Math.abs(S.indexOf('O')-S.indexOf('N'))-1]"
+      },
+      {
+        "q": "Which box is placed second from the bottom?",
+        "options": [
+          "P",
+          "O",
+          "L",
+          "K",
+          "M"
+        ],
+        "answer": 4,
+        "solution": "Build the stack: Four boxes between K and M with K above M gives (M, K) = (1, 6) or (2, 7); P–J and L–N are two-box blocks with L above J; O below M rules out M = 1.\nCase M = 1 fails because O has to be below M.\nSo M = 2, K = 7, O = 1, and the blocks fill 3–6 as P, J, L, N.\nFinal stack from the bottom: O, M, P, J, L, N, K.\nSecond from the bottom is M.\nTip: \"Only n boxes between\" with a fixed stack height usually gives just 2–3 cases — list them all before using other clues.",
+        "check": "S[1]"
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "alphanumeric",
+    "q": "Study the following arrangement carefully and answer the question.\nR 4 # T 7 K @ 2 E $ M 9 U 5 % B 3 H & A 8 F\nHow many numbers in the above arrangement are immediately preceded by a letter and immediately followed by a symbol?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four",
+      "None"
+    ],
+    "answer": 1,
+    "solution": "Look at every number with its neighbours (letter before, symbol after):\nR 4 # → letter, number, symbol ✓\nT 7 K → followed by a letter ✗; @ 2 E → preceded by a symbol ✗; M 9 U → followed by a letter ✗\nU 5 % → letter, number, symbol ✓\nB 3 H → followed by a letter ✗; A 8 F → followed by a letter ✗\nSo there are two such numbers (4 and 5).\nTip: scan only the numbers and check both neighbours — never scan every element.",
+    "check": "(()=>{const s='R 4 # T 7 K @ 2 E $ M 9 U 5 % B 3 H & A 8 F'.split(' '); const isL=c=>/^[A-Z]$/.test(c), isN=c=>/^[0-9]$/.test(c), isS=c=>!isL(c)&&!isN(c); let n=0; for(let i=1;i<s.length-1;i++) if(isN(s[i])&&isL(s[i-1])&&isS(s[i+1])) n++; return ['None','One','Two','Three','Four'][n]})()"
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "alphanumeric",
+    "q": "Study the following arrangement carefully and answer the question.\nR 4 # T 7 K @ 2 E $ M 9 U 5 % B 3 H & A 8 F\nWhich element is fourth to the left of the twelfth element from the left end?",
+    "options": [
+      "7",
+      "E",
+      "2",
+      "@",
+      "K"
+    ],
+    "answer": 2,
+    "solution": "\"Fourth to the left of the 12th from the left\" is the (12 − 4) = 8th element from the left.\nCount from the left: R(1) 4(2) #(3) T(4) 7(5) K(6) @(7) 2(8).\nThe 8th element is 2.\nCheck: the 12th element is 9; going four steps left: M, $, E, 2 ✓\nTip: same direction → subtract (left of left-count); opposite directions → use total + 1 − n.",
+    "check": "'R 4 # T 7 K @ 2 E $ M 9 U 5 % B 3 H & A 8 F'.split(' ')[12-4-1]"
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "blood-relation",
+    "q": "In a certain code:\nA + B means A is the father of B.\nA − B means A is the sister of B.\nA × B means A is the wife of B.\nA ÷ B means A is the son of B.\nIf M × N + K − J, then how is M related to J?",
+    "options": [
+      "Sister",
+      "Aunt",
+      "Mother",
+      "Grandmother",
+      "Cannot be determined"
+    ],
+    "answer": 2,
+    "solution": "Decode step by step:\nM × N → M is the wife of N.\nN + K → N is the father of K.\nK − J → K is the sister of J, so J is also a child of N.\nM is N's wife, so M is the mother of N's children K and J.\nM is the mother of J.\nTip: decode each symbol into one short sentence and draw the tree as you go — read the chain left to right.",
+    "check": "(()=>{const code={'+':'father','-':'sister','×':'wife','÷':'son'}; const e='M × N + K - J'.split(' '); const rel=[]; for(let i=1;i<e.length;i+=2) rel.push([e[i-1],code[e[i]],e[i+1]]); const kids={}; let wifeOf={}; for(const [a,r,b] of rel){ if(r==='father') (kids[a]??=[]).push(b); if(r==='wife') wifeOf[a]=b; } for(const [a,r,b] of rel) if(r==='sister') for(const p in kids) if(kids[p].includes(a)) kids[p].push(b); const h=wifeOf['M']; return h&&kids[h]&&kids[h].includes('J')?'Mother':'Cannot be determined'})()"
+  },
+  {
+    "id": "coded-dir",
+    "stage": "mains",
+    "year": 2021,
+    "topic": "direction",
+    "passage": "In a certain code:\nP # Q means P is 3 m to the north of Q.\nP @ Q means P is 4 m to the east of Q.\nP $ Q means P is 2 m to the south of Q.\nP & Q means P is 5 m to the west of Q.\nGiven: A # B, C @ B, D $ C, E & D",
+    "questions": [
+      {
+        "q": "In which direction is point E with respect to point A?",
+        "options": [
+          "South-East",
+          "North-West",
+          "South",
+          "South-West",
+          "West"
+        ],
+        "answer": 3,
+        "solution": "Take B as the origin (0, 0).\nA # B → A is 3 m north of B → A (0, 3).\nC @ B → C is 4 m east of B → C (4, 0).\nD $ C → D is 2 m south of C → D (4, −2).\nE & D → E is 5 m west of D → E (−1, −2).\nFrom A (0, 3) to E (−1, −2): 1 m west and 5 m south → E is South-West of A.\nTip: fix one point as (0, 0) and convert each code into a coordinate — direction and distance then come in one step.",
+        "check": "(()=>{const B=[0,0], A=[0,3], C=[4,0], D=[C[0],C[1]-2], E=[D[0]-5,D[1]]; return dirOf(E[0]-A[0],E[1]-A[1])})()"
+      },
+      {
+        "q": "What is the shortest distance between points A and C?",
+        "options": [
+          "7 m",
+          "6 m",
+          "4 m",
+          "5 m",
+          "3 m"
+        ],
+        "answer": 3,
+        "solution": "Take B as (0, 0). A # B → A (0, 3). C @ B → C (4, 0).\nA, B and C form a right angle at B: AB = 3 m (north–south) and BC = 4 m (east–west).\nAC = √(3² + 4²) = √25 = 5 m.\nTip: 3-4-5 is the most common right triangle in direction questions — spot it instantly.",
+        "check": "(()=>{const A=[0,3], C=[4,0]; return dist(C[0]-A[0],C[1]-A[1])})()"
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "syllogism",
+    "q": "Statements:\nOnly a few bags are wallets.\nNo wallet is a purse.\nAll purses are belts.\nConclusions:\nI. Some bags are not purses.\nII. Some belts are not wallets.\nIII. All bags can be purses.",
+    "options": [
+      "Only I follows",
+      "Only III follows",
+      "Only I and II follow",
+      "Only II and III follow",
+      "All follow"
+    ],
+    "answer": 2,
+    "solution": "\"Only a few bags are wallets\" means some bags are wallets and some bags are not wallets.\nI: the bags that are wallets cannot be purses (no wallet is a purse) → some bags are not purses ✓\nII: every purse is a belt and no purse is a wallet → those belts (the purse part) are not wallets ✓\nIII: some bags are wallets, and a wallet can never be a purse, so \"all bags are purses\" is impossible ✗\nOnly I and II follow.\nTip: a possibility conclusion fails whenever it clashes with a definite statement — check it against \"No\" statements first.",
+    "check": "(()=>{const f=sylF(\"Statements:\\nOnly a few bags are wallets.\\nNo wallet is a purse.\\nAll purses are belts.\\nConclusions:\\nI. Some bags are not purses.\\nII. Some belts are not wallets.\\nIII. All bags can be purses.\"); const k=['I','II','III'].filter((_,i)=>f[i]); if(!k.length) return 'None follows'; if(k.length===3) return 'All follow'; return k.length===1?'Only '+k[0]+' follows':'Only '+k.join(' and ')+' follow'})()"
+  }
+]

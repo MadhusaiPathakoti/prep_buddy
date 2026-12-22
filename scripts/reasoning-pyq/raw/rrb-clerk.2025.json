@@ -1,0 +1,137 @@
+[
+  {
+    "id": "weights6",
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "misc-puzzle",
+    "passage": "Six persons – P, Q, R, S, T and U – have different weights.\n• Q is heavier than only two persons.\n• S is heavier than R but lighter than U.\n• T is lighter than R.\n• P is lighter than only one person.\n• The lightest person weighs 42 kg and Q weighs 55 kg.",
+    "solve": "return perms(['P','Q','R','S','T','U']).filter(a => { const w = x => a.indexOf(x); return w('Q') === 2 && w('S') > w('R') && w('S') < w('U') && w('T') < w('R') && w('P') === 4 })",
+    "grid": "Lightest → Heaviest\nT < R < Q < S < P < U\n(T = 42 kg, Q = 55 kg)",
+    "questions": [
+      {
+        "q": "Who is the heaviest?",
+        "options": [
+          "P",
+          "S",
+          "U",
+          "Q",
+          "R"
+        ],
+        "answer": 2,
+        "check": "S[5]",
+        "solution": "Rank from lightest (1) to heaviest (6).\nQ is heavier than only two → Q = 3rd. P is lighter than only one → P = 5th.\nT < R < S < U must fill the remaining places 1, 2, 4, 6 in that order.\nSo T = 1, R = 2, S = 4, U = 6 → U is the heaviest.\nTip: \"heavier than only two\" = 3rd lightest; \"lighter than only one\" = 2nd heaviest — convert such phrases to ranks first."
+      },
+      {
+        "q": "How many persons are lighter than S?",
+        "options": [
+          "Two",
+          "Four",
+          "One",
+          "Three",
+          "Five"
+        ],
+        "answer": 3,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][S.indexOf('S')]",
+        "solution": "Ranks: Q = 3rd lightest, P = 5th lightest; T < R < S < U fill the rest.\nOrder (lightest → heaviest): T, R, Q, S, P, U.\nLighter than S: T, R, Q → three persons.\nTip: once the full order is written, \"lighter than X\" = number of names to its left."
+      },
+      {
+        "q": "Which of the following can be the weight of R?",
+        "options": [
+          "38 kg",
+          "58 kg",
+          "61 kg",
+          "47 kg",
+          "66 kg"
+        ],
+        "answer": 3,
+        "check": "(() => { const lightest = 42, q = 55; return ['38 kg','58 kg','61 kg','47 kg','66 kg'].find(o => parseFloat(o) > lightest && parseFloat(o) < q) })()",
+        "solution": "Order (lightest → heaviest): T, R, Q, S, P, U.\nThe lightest is T = 42 kg and Q = 55 kg.\nR lies between T and Q → 42 < R < 55.\nOnly 47 kg is in that range.\nTip: a \"possible value\" question needs only the two neighbours of the person in the order."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "inequality",
+    "q": "Statements: J > K = L ≥ M; N < M ≤ O\nConclusions:\nI. J > O\nII. N ≥ L",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "answer": 3,
+    "check": "ineq2('J > K = L ≥ M; N < M ≤ O', 'J > O', 'N ≥ L')",
+    "solution": "Join through M: J > K = L ≥ M ≤ O, and L ≥ M > N.\nI: J is above M and O is also above (or equal to) M → J and O cannot be compared ✗\nII: L ≥ M > N → L > N, so \"N ≥ L\" is definitely false ✗\nNeither I nor II is true.\nTip: when the signs point in opposite directions at the common term (≥ M ≤), there is no relation."
+  },
+  {
+    "stage": "prelims",
+    "year": 2025,
+    "topic": "word-letter",
+    "q": "Consider the numbers 538, 924, 671, 482 and 759. If the digits of each number are arranged in ascending order within the number, what is the difference between the largest and the smallest of the new numbers?",
+    "options": [
+      "412",
+      "331",
+      "409",
+      "422",
+      "392"
+    ],
+    "answer": 0,
+    "check": "(() => { const n = [538, 924, 671, 482, 759].map(x => Number(String(x).split('').sort().join(''))); return Math.max(...n) - Math.min(...n) })()",
+    "solution": "Rearrange digits in ascending order: 538 → 358, 924 → 249, 671 → 167, 482 → 248, 759 → 579.\nLargest new number = 579; smallest = 167.\nDifference = 579 − 167 = 412.\nTip: after rearranging, only the first digit usually decides largest and smallest — compare those first."
+  },
+  {
+    "id": "box6-colour",
+    "stage": "mains",
+    "year": 2025,
+    "topic": "box-puzzle",
+    "passage": "Six boxes – A, B, C, D, E and F – are kept one above another (position 1 is the bottom). Each box has a different colour among Red, Blue, Green, Yellow, Black and White.\n• Box B is kept at an even-numbered position, immediately below the Blue box.\n• Only one box is kept between B and the Red box.\n• Box C is kept at the top.\n• Box A is the Red box.\n• Only two boxes are kept between A and E, and E is above A.\n• The Yellow box is kept immediately above A.\n• Box D is kept below box F.\n• The White box is kept at the bottom.\n• The Green box is kept above the Black box.",
+    "solve": "const out = []; for (const b of perms(['A','B','C','D','E','F'])) { const p = x => b.indexOf(x) + 1; if (!(p('B') % 2 === 0 && p('C') === 6 && p('E') === p('A') + 3 && p('D') < p('F') && Math.abs(p('B') - p('A')) === 2)) continue; for (const c of perms(['Red','Blue','Green','Yellow','Black','White'])) { const q = x => c.indexOf(x) + 1; if (q('Blue') === p('B') + 1 && q('Red') === p('A') && q('Yellow') === p('A') + 1 && q('White') === 1 && q('Green') > q('Black')) out.push({ b, c }) } } return out",
+    "grid": "Position  Box  Colour\n   6       C    Green\n   5       E    Blue\n   4       B    Black\n   3       F    Yellow\n   2       A    Red\n   1       D    White",
+    "questions": [
+      {
+        "q": "Which box is Black?",
+        "options": [
+          "F",
+          "D",
+          "C",
+          "E",
+          "B"
+        ],
+        "answer": 4,
+        "check": "S.b[S.c.indexOf('Black')]",
+        "solution": "C = 6. A is the Red box and one box sits between B and A. B is at 2 or 4 (6 is C) with Blue just above it.\nCase B = 2: A = 4, but E must be three places above A → 7 ✗.\nCase B = 4: A = 2 (6 is C), E = 5, so Blue (just above B) = E; Yellow just above A = 3.\nD below F among the free positions 1 and 3 → D = 1, F = 3.\nWhite is at the bottom (D). Green and Black take positions 4 and 6 with Green above → Black = 4 (B), Green = 6 (C).\nSo box B is Black.\nTip: an \"E is above A by a gap\" clue often kills one case outright because it runs past the top."
+      },
+      {
+        "q": "How many boxes are kept between D and the Green box?",
+        "options": [
+          "Three",
+          "Two",
+          "Four",
+          "One",
+          "None"
+        ],
+        "answer": 2,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][Math.abs(S.b.indexOf('D') - S.c.indexOf('Green')) - 1]",
+        "solution": "B = 4 (B = 2 would push E above the top), so A = 2, E = 5, F = 3, D = 1, C = 6.\nColours (bottom → top): White, Red, Yellow, Black, Blue, Green.\nD is at position 1; the Green box (C) is at position 6.\nBoxes between: A, F, B, E → four boxes.\nTip: boxes between = |6 − 1| − 1 = 4."
+      }
+    ]
+  },
+  {
+    "stage": "mains",
+    "year": 2025,
+    "topic": "critical",
+    "q": "Statement: City Metro ridership rose by 30% in the three months after the metro authority cut fares by 20%. The authority claims that the fare cut caused the rise.\nWhich of the following, if true, most weakens the authority's claim?",
+    "options": [
+      "Bus fares in the city were not changed during the same period.",
+      "A large IT park next to three metro stations began operations in the same month as the fare cut.",
+      "Metro trains ran on time on most days during the period.",
+      "Many commuters said they find metro travel comfortable.",
+      "The fare cut was announced in advance in newspapers."
+    ],
+    "answer": 1,
+    "check": "manual",
+    "solution": "To weaken a cause-effect claim, show another cause that could explain the effect.\nOption 2: many new office-goers near three stations started travelling at the same time — the rise could come from them, not from cheaper fares. This weakens the claim.\nOption 1 removes a rival cause (buses) — if anything it supports the claim.\nOptions 3, 4 and 5 are neutral background facts; they do not separate the fare cut from other reasons.\nTip: \"alternative cause at the same time\" is the strongest weakener for any \"X caused Y\" claim."
+  }
+]

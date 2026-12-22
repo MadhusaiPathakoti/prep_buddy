@@ -1,0 +1,116 @@
+[
+  {
+    "id": "box6",
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "box-puzzle",
+    "passage": "Six boxes – P, Q, R, S, T and U – are kept one above another. The lowermost position is numbered 1 and the topmost is numbered 6.\n• Only one box is kept between P and R, and P is below R.\n• T is kept immediately above R.\n• Q is kept somewhere above T.\n• S is kept at an odd-numbered position.\n• U is kept somewhere above S.",
+    "solve": "return perms('PQRSTU'.split('')).filter(a => { const f = x => a.indexOf(x) + 1; return f('R') - f('P') === 2 && f('T') === f('R') + 1 && f('Q') > f('T') && f('S') % 2 === 1 && f('U') > f('S') })",
+    "grid": "6  Q\n5  T\n4  R\n3  U\n2  P\n1  S",
+    "questions": [
+      {
+        "q": "Which box is kept immediately below R?",
+        "options": [
+          "P",
+          "S",
+          "T",
+          "U",
+          "Q"
+        ],
+        "answer": 3,
+        "check": "S[S.indexOf('R') - 1]",
+        "solution": "P, R are two apart (R above), T is just above R and Q is higher still → P, R, T take positions p, p+2, p+3 and Q is above them.\np = 1: R = 3, T = 4, Q = 5 or 6. If Q = 5, the free spots 2 and 6 are even, so S has no odd spot ✗; if Q = 6, S = 5 leaves no spot above it for U ✗.\np = 2: R = 4, T = 5, Q = 6. Free: 1 and 3 → S = 1 (U must be above S), U = 3 ✓.\np = 3 would put T on 6 with no room for Q ✗.\nStack (1 → 6): S, P, U, R, T, Q. Below R (4) is position 3 → U.\nTip: group linked boxes (P _ R T, Q above) into a block and slide it through the stack."
+      },
+      {
+        "q": "How many boxes are kept above U?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "One",
+          "None"
+        ],
+        "answer": 1,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][5 - S.indexOf('U')]",
+        "solution": "The block P _ R T with Q above fits only as P = 2, R = 4, T = 5, Q = 6 (P = 1 leaves no valid spot for S with U above it; P = 3 leaves no room for Q).\nS takes an odd position → S = 1, and U above S → U = 3.\nStack (1 → 6): S, P, U, R, T, Q.\nAbove U (position 3): R, T, Q → three boxes.\nTip: boxes above position k in a stack of 6 = 6 − k."
+      },
+      {
+        "q": "Which of the following pairs has exactly one box kept between them?",
+        "options": [
+          "P and T",
+          "S and R",
+          "S and U",
+          "P and Q",
+          "U and Q"
+        ],
+        "answer": 2,
+        "check": "(() => { const o = [['P', 'T'], ['S', 'R'], ['S', 'U'], ['P', 'Q'], ['U', 'Q']]; const r = o.filter(([x, y]) => Math.abs(S.indexOf(x) - S.indexOf(y)) === 2); return r.length === 1 ? r[0].join(' and ') : 'many' })()",
+        "solution": "Placing P _ R T with Q above, only P = 2, R = 4, T = 5, Q = 6 works; then S = 1 and U = 3.\nStack (1 → 6): S, P, U, R, T, Q.\nP–T: 2 and 5 ✗; S–R: 1 and 4 ✗; P–Q: 2 and 6 ✗; U–Q: 3 and 6 ✗.\nS–U: 1 and 3 → exactly one box (P) between them ✓.\nTip: \"exactly one box between\" means the positions differ by 2."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2021,
+    "topic": "direction",
+    "q": "Ravi starts from point P and walks 6 m towards north. He turns right and walks 4 m, then turns right again and walks 11 m. Finally he turns left and walks 8 m to reach point Q. How far and in which direction is Q from P?",
+    "options": [
+      "13 m North-East",
+      "15 m South-East",
+      "13 m South-West",
+      "13 m South-East",
+      "12 m South-East"
+    ],
+    "answer": 3,
+    "check": "(() => { const [x, y] = walk('N6 E4 S11 E8'); return dist(x, y) + ' m ' + dirOf(x, y) })()",
+    "solution": "Start at P facing north: walk 6 m north.\nRight of north is east: 4 m east. Right of east is south: 11 m south. Left of south is east: 8 m east.\nNet east = 4 + 8 = 12 m; net north = 6 − 11 = −5, i.e. 5 m south.\nDistance = √(12² + 5²) = √169 = 13 m, and Q is to the south-east of P.\nTip: add all east–west moves and all north–south moves separately, then use Pythagoras (5-12-13 triple)."
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "direction",
+    "q": "'A # B' means A is 4 m to the north of B; 'A $ B' means A is 3 m to the east of B; 'A @ B' means A is 6 m to the south of B; 'A & B' means A is 2 m to the west of B.\nIf M # N, K $ N, J @ K and L & J, then in which direction is L with respect to M?",
+    "options": [
+      "South-West",
+      "South",
+      "South-East",
+      "East",
+      "North-East"
+    ],
+    "answer": 2,
+    "check": "(() => { const N = [0, 0], M = [N[0], N[1] + 4], K = [N[0] + 3, N[1]], J = [K[0], K[1] - 6], Lp = [J[0] - 2, J[1]]; return dirOf(Lp[0] - M[0], Lp[1] - M[1]) })()",
+    "solution": "Put N at (0, 0).\nM # N → M is 4 m north of N: M (0, 4). K $ N → K is 3 m east of N: K (3, 0).\nJ @ K → J is 6 m south of K: J (3, −6). L & J → L is 2 m west of J: L (1, −6).\nFrom M (0, 4) to L (1, −6): 1 m east and 10 m south → L is south-east of M.\nTip: in coded-direction questions read \"A # B\" as \"A from B\" and place every point on a grid with coordinates."
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "coding-decoding",
+    "q": "In a certain code language, 'LOGIC' is written as 'HMJQM' and 'BANK' is written as 'OQCC'. How will 'WATER' be written in that language?",
+    "options": [
+      "XCWIW",
+      "WIWDX",
+      "WIWCX",
+      "VIWCX",
+      "WHWCX"
+    ],
+    "answer": 2,
+    "check": "(() => { const w = 'WATER'; return w.split('').map((c, i) => letter(pos(c) + i + 1)).reverse().join('') })()",
+    "solution": "LOGIC: L+1 = M, O+2 = Q, G+3 = J, I+4 = M, C+5 = H → MQJMH, written in reverse → HMJQM ✓\nBANK: B+1 = C, A+2 = C, N+3 = Q, K+4 = O → CCQO, reversed → OQCC ✓\nRule: move each letter forward by its position in the word, then reverse the result.\nWATER: W+1 = X, A+2 = C, T+3 = W, E+4 = I, R+5 = W → XCWIW, reversed → WIWCX.\nTip: when code length equals word length, compare letter by letter from both ends — a reversal shows up immediately."
+  },
+  {
+    "stage": "mains",
+    "year": 2021,
+    "topic": "critical",
+    "q": "Statement: Several low-lying areas of a coastal town were flooded after two days of continuous heavy rain, and the drinking water supply there has been disrupted.\nCourses of action:\nI. The district administration should immediately arrange tanker supply of drinking water to the affected areas.\nII. The town should be permanently evacuated and all its residents relocated to another district.\nWhich of the courses of action logically follow(s)?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither I nor II follows",
+      "Both I and II follow"
+    ],
+    "answer": 0,
+    "check": "manual",
+    "solution": "A course of action must solve or reduce the problem and be practical.\nThe immediate problem is the loss of drinking water → I directly addresses it and is practical ✓\nII is an extreme step: a temporary flood does not justify permanently shifting a whole town ✗\nOnly I follows.\nTip: reject courses of action with extreme words like \"permanently\", \"all\", \"ban\" unless the problem is equally extreme."
+  }
+]

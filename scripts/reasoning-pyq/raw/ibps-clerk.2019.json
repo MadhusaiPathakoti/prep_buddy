@@ -1,0 +1,132 @@
+[
+  {
+    "id": "floor7",
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "floor-puzzle",
+    "passage": "Seven persons – K, L, M, P, R, T and V – live on seven different floors of a building. The lowermost floor is numbered 1 and the topmost floor is numbered 7.\n• T lives on an even-numbered floor.\n• Only two persons live between T and V, and V lives above T.\n• R lives immediately above T.\n• V lives immediately above L.\n• Only one person lives between M and R.\n• K lives on a floor below P, and P lives on a floor below R.",
+    "solve": "return perms(['K','L','M','P','R','T','V']).filter(a => { const f = x => a.indexOf(x) + 1; return f('T') % 2 === 0 && Math.abs(f('T') - f('V')) === 3 && f('V') > f('T') && f('R') === f('T') + 1 && f('V') === f('L') + 1 && Math.abs(f('M') - f('R')) === 2 && f('K') < f('P') && f('P') < f('R') })",
+    "grid": "Floor 7: V\nFloor 6: L\nFloor 5: R\nFloor 4: T\nFloor 3: M\nFloor 2: P\nFloor 1: K",
+    "questions": [
+      {
+        "q": "Who lives on floor 6?",
+        "options": [
+          "R",
+          "V",
+          "L",
+          "M",
+          "P"
+        ],
+        "check": "S[5]",
+        "solution": "T is on an even floor and V is 3 floors above T → (T, V) = (2, 5) or (4, 7). T = 6 is impossible as V would need floor 9.\nCase 1: T = 2, V = 5 → R = 3 (just above T), L = 4 (just below V). M is two floors from R → M = 1. K and P must take 6 and 7, but P must be below R (floor 3) ✗.\nCase 2: T = 4, V = 7 → R = 5, L = 6. M is two floors from R → M = 3 (7 is taken). K and P take 1 and 2 with K below P → K = 1, P = 2; P is below R ✓.\nFinal order from floor 1 up: K, P, M, T, R, L, V.\nSo L lives on floor 6.\nTip: when a clue ties two persons with a fixed gap and an even/odd floor, list only those few cases and kill each one with the remaining clues.",
+        "answer": 2
+      },
+      {
+        "q": "How many persons live between K and R?",
+        "options": [
+          "Two",
+          "One",
+          "Four",
+          "Three",
+          "None"
+        ],
+        "check": "['None','One','Two','Three','Four','Five','Six'][S.indexOf('R') - S.indexOf('K') - 1]",
+        "solution": "Fix T and V first: T on an even floor with V three floors above → T = 2 or 4.\nT = 2 fails because K and P would have to take floors 6 and 7, putting P above R; so T = 4, V = 7, R = 5, L = 6, M = 3, P = 2, K = 1.\nK is on floor 1 and R is on floor 5.\nPersons between them: P (2), M (3) and T (4) → three persons.\nTip: persons between floors a and b = |a − b| − 1 = 5 − 1 − 1 = 3.",
+        "answer": 3
+      },
+      {
+        "q": "Who lives immediately above M?",
+        "options": [
+          "P",
+          "T",
+          "R",
+          "K",
+          "No one"
+        ],
+        "check": "S[S.indexOf('M') + 1]",
+        "solution": "T = 4, V = 7 is the only case that works (with T = 2, P cannot be below R).\nThen R = 5, L = 6, M = 3 (two floors from R), K = 1 and P = 2.\nM is on floor 3, so the person immediately above M is on floor 4.\nFloor 4 belongs to T.\nTip: 'immediately above' means exactly one floor higher.",
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "syllogism",
+    "q": "Statements:\nSome pens are books.\nAll books are files.\nNo file is a bag.\nConclusions:\nI. Some pens are not bags.\nII. Some books are bags.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "check": "syl(\"Statements:\\nSome pens are books.\\nAll books are files.\\nNo file is a bag.\\nConclusions:\\nI. Some pens are not bags.\\nII. Some books are bags.\")",
+    "solution": "Draw it: some pens overlap books; the whole books circle sits inside files; files and bags do not touch.\nConclusion I: the pens that are books are also files, and no file is a bag → those pens are not bags. So 'Some pens are not bags' follows ✓\nConclusion II: books are inside files, and files never touch bags → no book can be a bag. 'Some books are bags' is false ✗\nOnly conclusion I follows.\nTip: 'All A are B' + 'No B is C' always gives 'No A is C' — so any 'Some A are C' conclusion is out.",
+    "answer": 0
+  },
+  {
+    "stage": "prelims",
+    "year": 2019,
+    "topic": "inequality",
+    "q": "Statement: J ≥ K > L = M ≤ N < O\nConclusions:\nI. J > M\nII. N > L",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "check": "ineq2('J ≥ K > L = M ≤ N < O', 'J > M', 'N > L')",
+    "solution": "Conclusion I (J > M): follow the chain J ≥ K > L = M. There is one strict '>' on the way, so J > M ✓\nConclusion II (N > L): read L = M ≤ N, i.e. N ≥ M = L. Only '≥' and '=' appear, so N ≥ L — N may equal L. 'N > L' is not definite ✗\nOnly I is true.\nTip: the result between two letters is '>' only if the path between them has at least one strict sign and no sign pointing the other way.",
+    "answer": 0
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "inequality",
+    "q": "In the following question, the symbols @, #, $, % and & are used with these meanings:\n'A @ B' means A is greater than B.\n'A # B' means A is smaller than B.\n'A $ B' means A is equal to B.\n'A % B' means A is either greater than or equal to B.\n'A & B' means A is either smaller than or equal to B.\nStatements: X % Y, Y @ Z, Z $ W, W & V, V # U\nConclusions:\nI. Z $ V\nII. V @ Z",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "check": "ineq2('X ≥ Y > Z = W ≤ V < U', 'Z = V', 'V > Z')",
+    "solution": "Decode the symbols: X ≥ Y, Y > Z, Z = W, W ≤ V, V < U → X ≥ Y > Z = W ≤ V < U.\nConclusion I (Z $ V means Z = V): from Z = W ≤ V we only know V ≥ Z, so Z = V is possible but not certain.\nConclusion II (V @ Z means V > Z): again only V ≥ Z is known, so V > Z is possible but not certain.\nBut V ≥ Z means V is either equal to Z or greater than Z — exactly one of the two must hold.\nBoth conclusions are about the same pair and together cover '≥' → Either I or II is true.\nTip: when two conclusions on the same pair are '=' and '>' (or '<') and the chain gives '≥' (or '≤'), the answer is 'Either'.",
+    "answer": 2
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "direction",
+    "q": "Ravi starts from point P and walks 6 m towards north. He turns right and walks 4 m, then turns right again and walks 9 m. Finally he turns left and walks 4 m to reach point Q. In which direction is point Q with respect to point P?",
+    "options": [
+      "North-East",
+      "South",
+      "South-West",
+      "South-East",
+      "East"
+    ],
+    "check": "dirOf(...walk('N6 E4 S9 E4'))",
+    "solution": "Put P at (0, 0) with east as +x and north as +y.\nWalk 6 m north → (0, 6). Facing north, a right turn faces east: walk 4 m → (4, 6).\nFacing east, a right turn faces south: walk 9 m → (4, −3).\nFacing south, a left turn faces east: walk 4 m → (8, −3).\nQ is 8 m east and 3 m south of P → South-East.\nTip: track only the net east–west and north–south totals: east 4 + 4 = 8, north 6 − 9 = −3.",
+    "answer": 3
+  },
+  {
+    "stage": "mains",
+    "year": 2019,
+    "topic": "syllogism",
+    "q": "Statements:\nAll coins are notes.\nSome notes are cards.\nNo card is a wallet.\nConclusions:\nI. Some notes are not wallets.\nII. Some coins are cards.\nIII. All coins being wallets is a possibility.\nWhich conclusion(s) follow?",
+    "options": [
+      "Only I follows",
+      "Only II and III follow",
+      "Only I and III follow",
+      "All follow",
+      "Only III follows"
+    ],
+    "check": "(() => { const f = sylF(\"Statements:\\nAll coins are notes.\\nSome notes are cards.\\nNo card is a wallet.\\nConclusions:\\nI. Some notes are not wallets.\\nII. Some coins are cards.\\nIII. All coins can be wallets.\"); const n = ['I','II','III'].filter((x, i) => f[i]); return n.length === 3 ? 'All follow' : n.length === 0 ? 'None follows' : 'Only ' + n.join(' and ') + (n.length === 1 ? ' follows' : ' follow'); })()",
+    "solution": "Picture: coins sit inside notes; notes and cards overlap partly; cards and wallets do not touch.\nI: the notes that are cards cannot be wallets (no card is a wallet) → 'Some notes are not wallets' follows ✓\nII: coins are inside notes, but nothing ties coins to the card part of notes. We can draw the coins away from cards → 'Some coins are cards' is not definite ✗\nIII: keep coins outside cards and let the wallets circle cover all coins (wallets may overlap the non-card part of notes). No statement is broken → possible ✓\nSo only I and III follow.\nTip: a possibility conclusion follows unless some definite statement blocks it — check only the 'No' and 'All' links.",
+    "answer": 2
+  }
+]

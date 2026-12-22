@@ -1,0 +1,119 @@
+[
+  {
+    "id": "floor8",
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "floor-puzzle",
+    "passage": "Eight persons – B, C, D, E, F, G, H and I – live on eight different floors of a building. The lowest floor is numbered 1 and the top floor 8.\n• B lives on an even-numbered floor.\n• Only three persons live between B and E.\n• F lives immediately above B.\n• H lives above F but not on the top floor.\n• C lives immediately below H.\n• D lives immediately above G.\n• I lives immediately above D.",
+    "solve": "return perms(['B','C','D','E','F','G','H','I']).filter(a => { const f = x => a.indexOf(x) + 1; return f('B') % 2 === 0 && Math.abs(f('B') - f('E')) === 4 && f('F') === f('B') + 1 && f('H') > f('F') && f('H') !== 8 && f('C') === f('H') - 1 && f('D') === f('G') + 1 && f('I') === f('D') + 1 })",
+    "grid": "Floor  Person\n  8      E\n  7      H\n  6      C\n  5      F\n  4      B\n  3      I\n  2      D\n  1      G",
+    "questions": [
+      {
+        "q": "Who lives on the top floor?",
+        "options": [
+          "H",
+          "C",
+          "F",
+          "E",
+          "I"
+        ],
+        "answer": 3,
+        "check": "S[7]",
+        "solution": "B is on an even floor and F is just above B, so B = 2, 4 or 6. Also G–D–I live on three consecutive floors (G lowest).\nB = 6 → F = 7, and H (above F, not top) has no floor ✗.\nB = 2 → F = 3, E = 6. C–H need two consecutive floors above 3 other than 6 → C = 4, H = 5. G, D, I would get 1, 7, 8 — not consecutive ✗.\nB = 4 → F = 5, E = 8 (three between). H above F, not on 8 → H = 6 or 7; H = 6 puts C on 5 (F) ✗ → H = 7, C = 6. G, D, I take 1, 2, 3 ✓.\nTop floor (8) → E.\nTip: a block of three consecutive persons (G–D–I) needs three free consecutive floors — use it to kill cases."
+      },
+      {
+        "q": "Who lives immediately below B?",
+        "options": [
+          "D",
+          "G",
+          "I",
+          "C",
+          "F"
+        ],
+        "answer": 2,
+        "check": "S[S.indexOf('B') - 1]",
+        "solution": "Only B = 4 works (B = 2 leaves no room for the G–D–I block; B = 6 leaves no floor for H).\nSo F = 5, E = 8, H = 7, C = 6, and G = 1, D = 2, I = 3.\nImmediately below B (floor 4) is floor 3 → I.\nTip: once a three-person block is placed, the floor just under the next person is read off directly."
+      },
+      {
+        "q": "How many persons live between D and C?",
+        "options": [
+          "Two",
+          "Four",
+          "One",
+          "Three",
+          "Five"
+        ],
+        "answer": 3,
+        "check": "['None','One','Two','Three','Four','Five','Six','Seven'][Math.abs(S.indexOf('D') - S.indexOf('C')) - 1]",
+        "solution": "Final building (floor 1 → 8): G, D, I, B, F, C, H, E (B = 4 is the only case where both H–C and G–D–I fit).\nD is on floor 2 and C on floor 6.\nBetween them: I, B, F → three persons.\nTip: persons between = |6 − 2| − 1 = 3."
+      }
+    ]
+  },
+  {
+    "stage": "prelims",
+    "year": 2022,
+    "topic": "word-letter",
+    "q": "How many pairs of letters are there in the word 'PRODUCTIVE' which have as many letters between them in the word as in the English alphabet (in both forward and backward directions)?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four",
+      "More than four"
+    ],
+    "answer": 2,
+    "check": "(() => { const w = 'PRODUCTIVE'; let n = 0; for (let i = 0; i < w.length; i++) for (let j = i + 1; j < w.length; j++) if (Math.abs(pos(w[i]) - pos(w[j])) === j - i) n++; return ['None','One','Two','Three','Four'][n] ?? 'More than four' })()",
+    "solution": "Write alphabet positions: P16 R18 O15 D4 U21 C3 T20 I9 V22 E5.\nA pair counts when the gap between the two letters in the word equals the gap between them in the alphabet (either direction).\nCheck each letter against the letters after it, e.g. P–O: 2 apart in the word but 1 apart in the alphabet ✗; R–O: 1 apart in the word but 3 in the alphabet ✗.\n✓ P–I (7 apart in the word; P=16, I=9 in the alphabet)\n✓ R–U (3 apart in the word; R=18, U=21 in the alphabet)\n✓ T–V (2 apart in the word; T=20, V=22 in the alphabet)\nTotal: 3 pairs.\nTip: convert to numbers once; from each letter, only letters within the word length can match, so check forwards only to avoid double counting."
+  },
+  {
+    "stage": "mains",
+    "year": 2022,
+    "topic": "blood-relation",
+    "q": "In a certain code:\nA @ B means A is the father of B\nA # B means A is the wife of B\nA $ B means A is the brother of B\nA % B means A is the daughter of B\n\nIn the expression P $ Q % R # S @ T, how is P related to T?",
+    "options": [
+      "Father",
+      "Uncle",
+      "Brother",
+      "Cousin",
+      "Son"
+    ],
+    "answer": 2,
+    "check": "(() => { const P = {}; const get = n => P[n] ??= { n, g: null, par: new Set(), sp: null };\nconst sib = (a, b) => { const A = get(a), B = get(b); if (!A.par.size && !B.par.size) { const v = get('_' + a + b); A.par.add(v.n); B.par.add(v.n); } for (const x of [...A.par]) B.par.add(x); for (const x of [...B.par]) A.par.add(x); };\nconst R = { father: (a, b) => { get(a).g = 'M'; get(b).par.add(a) }, mother: (a, b) => { get(a).g = 'F'; get(b).par.add(a) }, son: (a, b) => { get(a).g = 'M'; get(a).par.add(b) }, daughter: (a, b) => { get(a).g = 'F'; get(a).par.add(b) }, brother: (a, b) => { get(a).g = 'M'; sib(a, b) }, sister: (a, b) => { get(a).g = 'F'; sib(a, b) }, wife: (a, b) => { get(a).g = 'F'; get(b).g = 'M'; get(a).sp = b; get(b).sp = a }, husband: (a, b) => { get(a).g = 'M'; get(b).g = 'F'; get(a).sp = b; get(b).sp = a } };\nconst close = () => { for (let k = 0; k < 4; k++) for (const X of Object.values(P)) { for (const p of [...X.par]) { const s = get(p).sp; if (s) X.par.add(s) } for (const Y of Object.values(P)) if (X !== Y && [...X.par].some(p => Y.par.has(p))) for (const p of [...X.par]) Y.par.add(p) } };\nconst rel = (x, y) => { close(); const X = get(x), Y = get(y); const pick = (a, b) => X.g ? (X.g === 'M' ? a : b) : 'Cannot be determined'; const par = n => [...get(n).par]; const shares = (a, b) => a !== b && par(a).some(p => get(b).par.has(p));\n if (Y.par.has(x)) return pick('Father', 'Mother'); if (X.par.has(y)) return pick('Son', 'Daughter'); if (X.sp === y) return pick('Husband', 'Wife'); if (shares(x, y)) return pick('Brother', 'Sister');\n if (par(y).some(p => get(p).par.has(x))) return pick('Grandfather', 'Grandmother'); if (par(x).some(p => get(p).par.has(y))) return pick('Grandson', 'Granddaughter');\n if (par(y).some(p => shares(x, p) || (X.sp && shares(X.sp, p)))) return pick('Uncle', 'Aunt'); if (par(x).some(p => shares(y, p) || (Y.sp && shares(Y.sp, p)))) return pick('Nephew', 'Niece');\n if (Y.sp && get(Y.sp).par.has(x)) return pick('Father-in-law', 'Mother-in-law'); if (X.sp && get(X.sp).par.has(y)) return pick('Son-in-law', 'Daughter-in-law'); return 'Cannot be determined' }; const E = 'P $ Q % R # S @ T'.split(' '); const M = { '@': 'father', '#': 'wife', '$': 'brother', '%': 'daughter' }; for (let i = 1; i < E.length; i += 2) R[M[E[i]]](E[i - 1], E[i + 1]); return rel('P', 'T') })()",
+    "solution": "Decode left to right: P $ Q → P is the brother of Q.\nQ % R → Q is the daughter of R.\nR # S → R is the wife of S (so S is male, the husband of R).\nS @ T → S is the father of T. Since R is S's wife, R is T's mother.\nSo P, Q and T are all children of R and S, and P is male → P is the brother of T.\nTip: decode each symbol as a separate pair, then join them into one family tree; the gender of T does not matter for P's relation."
+  },
+  {
+    "id": "io-numbers",
+    "stage": "mains",
+    "year": 2022,
+    "topic": "input-output",
+    "passage": "A number arrangement machine rearranges a line of numbers step by step. In each step, among the numbers not yet arranged, the largest moves to the left (just after the numbers already arranged on the left) and the smallest moves to the right (just before the numbers already arranged on the right). It stops when the numbers are in descending order.\nInput: 34 81 26 59 47 72 15 63",
+    "questions": [
+      {
+        "q": "How many steps does the machine need to complete the arrangement?",
+        "options": [
+          "Four",
+          "Two",
+          "Five",
+          "Three",
+          "Six"
+        ],
+        "answer": 3,
+        "check": "(() => { const ioSteps = () => { let s = \"34 81 26 59 47 72 15 63\".split(' ').map(Number); const out = []; let k = 0; const fin = [...s].sort((a, b) => b - a).join(' '); while (s.join(' ') !== fin) { const mid = s.slice(k, s.length - k); const mx = Math.max(...mid), mn = Math.min(...mid); const rest = mid.filter(x => x !== mx && x !== mn); s = [...s.slice(0, k), mx, ...rest, mn, ...s.slice(s.length - k)]; k++; out.push(s.slice()) } return out }; return ['None','One','Two','Three','Four','Five','Six','Seven'][ioSteps().length] })()",
+        "solution": "Input: 34 81 26 59 47 72 15 63\nStep I: 81 34 26 59 47 72 63 15\nStep II: 81 72 34 59 47 63 26 15\nStep III: 81 72 63 59 47 34 26 15\nAfter Step III the line reads 81 72 63 59 47 34 26 15 — already in descending order, because 59 and 47 were left in the middle in the right order.\nSo only 3 steps are needed (not four).\nTip: before counting \"one step per pair\", check whether the middle numbers are already in order."
+      },
+      {
+        "q": "In Step II, which number is third from the left end?",
+        "options": [
+          "63",
+          "59",
+          "34",
+          "72",
+          "47"
+        ],
+        "answer": 2,
+        "check": "(() => { const ioSteps = () => { let s = \"34 81 26 59 47 72 15 63\".split(' ').map(Number); const out = []; let k = 0; const fin = [...s].sort((a, b) => b - a).join(' '); while (s.join(' ') !== fin) { const mid = s.slice(k, s.length - k); const mx = Math.max(...mid), mn = Math.min(...mid); const rest = mid.filter(x => x !== mx && x !== mn); s = [...s.slice(0, k), mx, ...rest, mn, ...s.slice(s.length - k)]; k++; out.push(s.slice()) } return out }; return ioSteps()[1][2] })()",
+        "solution": "Input: 34 81 26 59 47 72 15 63\nStep I: largest 81 to the left end, smallest 15 to the right end → 81 34 26 59 47 72 63 15\nStep II: next largest 72 after 81, next smallest 26 before 15 → 81 72 34 59 47 63 26 15\nThird from the left in Step II is 34.\nTip: only the two moved numbers change place; everything else keeps its relative order."
+      }
+    ]
+  }
+]
