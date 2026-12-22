@@ -104,7 +104,7 @@ export function removeLocalDay(date: string) {
 
 /** Asks the server to read a YouTube class; resolves with the day or rejects with a message to show. */
 export async function extractFromVideo(url: string, date: string, signal?: AbortSignal): Promise<CaDay> {
-  const res = await fetch('/api/currentAffairs', {
+  const res = await fetch('/api/qb?action=current-affairs', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ url, date }),

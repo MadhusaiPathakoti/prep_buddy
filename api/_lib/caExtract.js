@@ -6,7 +6,7 @@
 // is checked and cleaned here before anyone sees it: a topic without a headline, or an MCQ whose answer is not one of its
 // options, is dropped.
 //
-// Used by api/currentAffairs.js (the "Add a video" box in the app) and scripts/current-affairs/add.ts (adds a day to the
+// Used by api/_lib/currentAffairs.js via /api/qb?action=current-affairs (the "Add a video" box in the app) and scripts/current-affairs/add.ts (adds a day to the
 // bundled data).
 
 export const CATEGORIES = [

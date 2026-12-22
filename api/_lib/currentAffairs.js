@@ -1,14 +1,12 @@
-// Vercel serverless function (Node runtime). POST { url, date? } with a public YouTube link to a daily current-affairs
+// POST /api/qb?action=current-affairs (see api/qb.js — the Hobby plan caps the number of functions). Body { url, date? } with a public YouTube link to a daily current-affairs
 // class (Hindi, English or both); answers { day } — every news item taught, sorted into categories, with key facts, the
 // moment in the video it starts, and MCQs. The browser keeps the day (see src/lib/currentAffairs/store.ts). Uses
 // GEMINI_API_KEY: Gemini reads YouTube videos directly. A video is expensive to read, so this is capped hard per visitor.
 
-import { rateLimit } from './_lib/guard.js'
-import { extractCurrentAffairs } from './_lib/caExtract.js'
+import { rateLimit } from './guard.js'
+import { extractCurrentAffairs } from './caExtract.js'
 
-export const config = { maxDuration: 300 }
-
-export default async function handler(req, res) {
+export default async function handleCurrentAffairs(req, res) {
   res.setHeader('Cache-Control', 'no-store')
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST')
