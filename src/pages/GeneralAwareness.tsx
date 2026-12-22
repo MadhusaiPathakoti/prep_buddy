@@ -12,6 +12,21 @@ export default function GeneralAwareness() {
         <p className="mt-2 text-slate-500 dark:text-slate-400">Pick a subject to read, revise and quiz yourself on.</p>
       </div>
 
+      <Link
+        to="/general-awareness/india-map"
+        className="group mb-5 flex items-center gap-5 overflow-hidden rounded-3xl bg-gradient-to-br from-orange-500 via-rose-500 to-emerald-600 p-6 text-white shadow-md transition hover:-translate-y-0.5 hover:shadow-lg"
+      >
+        <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white/20 text-3xl ring-1 ring-white/30">🗺️</div>
+        <div className="min-w-0 flex-1">
+          <div className="text-xs font-bold uppercase tracking-widest text-white/80">New game</div>
+          <h2 className="text-xl font-extrabold">India Map Quiz</h2>
+          <p className="mt-1 text-sm text-white/90">
+            “Where is the oldest national park of India?” — click the state on the map. Learn Ramsar sites, UNESCO sites, parks, dances, dams and more state by state first.
+          </p>
+        </div>
+        <span className="hidden font-semibold transition group-hover:translate-x-0.5 sm:block">Play →</span>
+      </Link>
+
       <div className="grid gap-5 sm:grid-cols-2">
         {BOOKS.map((b) => (
           <Link

@@ -191,6 +191,7 @@ const QuestionBankPage = lazyPage(() => import('./pages/awareness/QuestionBankPa
 const CaQuiz = lazyPage(() => import('./pages/awareness/CaQuiz'))
 const MindMapsPage = lazyPage(() => import('./pages/awareness/MindMapsPage'))
 const GuessState = lazyPage(() => import('./pages/awareness/GuessState'))
+const IndiaMapGame = lazyPage(() => import('./pages/awareness/IndiaMapGame'))
 const ExamBankHub = lazyPage(() => import('./pages/awareness/exam/ExamBankHub'))
 const ExamBankBrowse = lazyPage(() => import('./pages/awareness/exam/ExamBankBrowse'))
 const ExamDaily = lazyPage(() => import('./pages/awareness/exam/ExamDaily'))
@@ -369,6 +370,7 @@ const routeTree = (
           <Route path="/english/descriptive/practice/:id" element={<DescriptiveWrite />} />
           <Route path="/english/descriptive/mock" element={<DescriptiveMock />} />
           <Route path="/general-awareness" element={<GeneralAwareness />} />
+          <Route path="/general-awareness/india-map" element={<IndiaMapGame />} />
           <Route path="/general-awareness/banking/exam-bank" element={<ExamBankHub />} />
           <Route path="/general-awareness/banking/exam-bank/browse" element={<ExamBankBrowse />} />
           <Route path="/general-awareness/banking/exam-bank/daily" element={<ExamDaily />} />

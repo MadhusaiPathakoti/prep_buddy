@@ -95,6 +95,17 @@ export default function BookHub() {
       description: 'The questions you have marked as learnt. Check you still know them, or put one back if it has slipped.',
       cta: 'Review →',
     },
+    ...(book.id === 'india' || book.id === 'geography'
+      ? [
+          {
+            to: '/general-awareness/india-map',
+            icon: '📍',
+            title: 'India Map Quiz',
+            description: 'Learn Ramsar sites, parks, UNESCO sites, dances and dams on the map of India, then find them by clicking the right state.',
+            cta: 'Play →',
+          },
+        ]
+      : []),
     ...(book.guessGame
       ? [
           {
