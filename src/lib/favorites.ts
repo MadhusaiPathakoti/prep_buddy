@@ -2,7 +2,7 @@ const STORAGE_PREFIX = 'prepbuddy:favorites:'
 const DAY_MS = 24 * 60 * 60 * 1000
 
 /** Recency windows (in days) offered for "recently favourited" filters. */
-export const FAVORITE_RECENCY_DAYS = [1, 2, 3, 7, 14, 30]
+export const FAVORITE_RECENCY_DAYS = [1, 2, 3, 5, 7, 14, 30]
 
 /** Favorited entry id -> ISO timestamp of when it was favorited, or null for favourites saved before dates were tracked. */
 export type FavoriteMap = ReadonlyMap<string, string | null>

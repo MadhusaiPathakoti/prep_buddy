@@ -5,6 +5,7 @@ import { basePath } from '../../lib/awareness/books'
 import { useBook } from '../../lib/awareness/bookContext'
 import { availableChapterIds, getReadChapters, loadAllQuestions } from '../../lib/awareness/data'
 import { EXAM_BANK_PATH } from '../../lib/awareness/examBank'
+import { PYQ_PATH } from '../../lib/awareness/pyq'
 import { getLearnt } from '../../lib/awareness/learnt'
 import { getFavorites } from '../../lib/favorites'
 import { getSummary } from '../../lib/storage'
@@ -68,8 +69,15 @@ export default function BookHub() {
             to: EXAM_BANK_PATH,
             icon: '🏦',
             title: 'Exam question bank',
-            description: '1,700+ questions for IBPS PO and SBI Clerk Mains 2026, with a daily quiz, favourites, learnt questions and a practice game.',
+            description: 'Thousands of questions for IBPS PO and SBI Clerk Mains, with a daily quiz, favourites, learnt questions and a practice game.',
             cta: 'Open bank →',
+          },
+          {
+            to: PYQ_PATH,
+            icon: '📝',
+            title: 'Previous year questions',
+            description: 'Questions asked in SBI, IBPS and RRB PO and Clerk Mains, tagged by exam and year. Learn them, star them, and play a quiz.',
+            cta: 'Open →',
           },
         ]
       : []),

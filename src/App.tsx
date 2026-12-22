@@ -195,6 +195,9 @@ const ExamBankHub = lazyPage(() => import('./pages/awareness/exam/ExamBankHub'))
 const ExamBankBrowse = lazyPage(() => import('./pages/awareness/exam/ExamBankBrowse'))
 const ExamDaily = lazyPage(() => import('./pages/awareness/exam/ExamDaily'))
 const ExamPractice = lazyPage(() => import('./pages/awareness/exam/ExamPractice'))
+const PyqHub = lazyPage(() => import('./pages/awareness/pyq/PyqHub'))
+const PyqBrowse = lazyPage(() => import('./pages/awareness/pyq/PyqBrowse'))
+const PyqPlay = lazyPage(() => import('./pages/awareness/pyq/PyqPlay'))
 const DailyHome = lazyPage(() => import('./pages/daily/DailyHome'))
 const DailyQuiz = lazyPage(() => import('./pages/daily/DailyQuiz'))
 const TypingHub = lazyPage(() => import('./pages/typing/TypingHub'))
@@ -370,6 +373,9 @@ const routeTree = (
           <Route path="/general-awareness/banking/exam-bank/browse" element={<ExamBankBrowse />} />
           <Route path="/general-awareness/banking/exam-bank/daily" element={<ExamDaily />} />
           <Route path="/general-awareness/banking/exam-bank/practice" element={<ExamPractice />} />
+          <Route path="/general-awareness/banking/previous-year" element={<PyqHub />} />
+          <Route path="/general-awareness/banking/previous-year/browse" element={<PyqBrowse />} />
+          <Route path="/general-awareness/banking/previous-year/play" element={<PyqPlay />} />
           <Route path="/general-awareness/:book" element={<BookGate />}>
             <Route index element={<BookHub />} />
             <Route path="book" element={<BookIndex />} />
