@@ -246,6 +246,7 @@ function MCQQuizRunnerBase({ gameId, questions, onExit, onRestart, showCorrectIn
           </div>
         )}
         <div className="text-center">
+          {current.image && <img key={current.id} src={current.image} alt="" className="mx-auto mb-4 max-h-60 max-w-full rounded-xl object-contain shadow-sm ring-1 ring-slate-200 dark:ring-slate-700" />}
           {current.instruction && (
             <div className="mb-2 text-xs font-semibold uppercase tracking-wide text-indigo-500 dark:text-indigo-400">{current.instruction}</div>
           )}

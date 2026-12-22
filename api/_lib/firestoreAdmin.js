@@ -87,6 +87,12 @@ export async function createDoc(collection, id, data) {
   throw new Error(`Firestore create failed (${res.status})`)
 }
 
+/** Creates or replaces a document. */
+export async function setDoc(collection, id, data) {
+  const res = await request(`${BASE}/${collection}/${encodeURIComponent(id)}`, { method: 'PATCH', body: JSON.stringify({ fields: encodeFields(data) }) })
+  if (!res.ok) throw new Error(`Firestore write failed (${res.status})`)
+}
+
 /** Deletes a document. Returns 'deleted' (a missing document counts: the result is the same). Anything else is an error. */
 export async function deleteDoc(collection, id) {
   const res = await request(`${BASE}/${collection}/${encodeURIComponent(id)}`, { method: 'DELETE' })

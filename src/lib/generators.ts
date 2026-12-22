@@ -268,6 +268,8 @@ export interface MCQQuestion {
   hint: string
   /** Short label shown above the term (e.g. "Find the next term"). Optional — other games just show the term. */
   instruction?: string
+  /** A picture shown above the term (a URL or data URL), e.g. "which word does this picture show?". Optional. */
+  image?: string
   /** Why the answer is right, shown under the question in the post-game review. Optional. */
   explanation?: string
   /** Background the question depends on (e.g. a set of coded statements), shown in a box above the term. Optional. */

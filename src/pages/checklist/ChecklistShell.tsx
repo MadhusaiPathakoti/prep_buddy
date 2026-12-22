@@ -9,12 +9,14 @@ interface Props {
   backLabel: string
   title: string
   intro: string
+  /** What a visitor is asked to sign in for. */
+  signInTitle?: string
   /** Rendered once someone is signed in; `uid` also keys it, so switching accounts starts the screen afresh. */
   children: (uid: string) => ReactNode
 }
 
 /** Frame of the Daily Checklist screens. Checklists belong to an account, so a visitor is asked to sign in first. */
-export default function ChecklistShell({ backTo, backLabel, title, intro, children }: Props) {
+export default function ChecklistShell({ backTo, backLabel, title, intro, signInTitle = 'Sign in to keep your checklists', children }: Props) {
   const { user, loading } = useAuth()
   const [signIn, setSignIn] = useState(false)
 
@@ -34,8 +36,8 @@ export default function ChecklistShell({ backTo, backLabel, title, intro, childr
         <div key={user.uid}>{children(user.uid)}</div>
       ) : (
         <div className="rounded-3xl bg-white dark:bg-slate-800 p-8 text-center shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
-          <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">Sign in to keep your checklists</h2>
-          <p className="mx-auto mt-2 max-w-md text-sm text-slate-500 dark:text-slate-400">Your checklists, history and scores are private to your account and open on any device you sign in on.</p>
+          <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">{signInTitle}</h2>
+          <p className="mx-auto mt-2 max-w-md text-sm text-slate-500 dark:text-slate-400">Your days, history and scores are private to your account and open on any device you sign in on.</p>
           <button onClick={() => setSignIn(true)} className="mt-5 rounded-xl bg-indigo-600 px-6 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500">
             Sign in
           </button>

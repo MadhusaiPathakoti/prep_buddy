@@ -113,6 +113,9 @@ const ChecklistHome = lazyPage(() => import('./pages/checklist/ChecklistHome'))
 const ChecklistDay = lazyPage(() => import('./pages/checklist/ChecklistDay'))
 const ChecklistBanks = lazyPage(() => import('./pages/checklist/ChecklistBanks'))
 const ChecklistPlay = lazyPage(() => import('./pages/checklist/ChecklistPlay'))
+const EditorialHome = lazyPage(() => import('./pages/editorial/EditorialHome'))
+const EditorialDay = lazyPage(() => import('./pages/editorial/EditorialDay'))
+const EditorialPlay = lazyPage(() => import('./pages/editorial/EditorialPlay'))
 const IdiomsHub = lazyPage(() => import('./pages/idioms/IdiomsHub'))
 const IdiomLibrary = lazyPage(() => import('./pages/idioms/IdiomLibrary'))
 const IdiomQuiz = lazyPage(() => import('./pages/idioms/IdiomQuiz'))
@@ -319,6 +322,9 @@ const routeTree = (
           <Route path="/english/daily-checklist/banks" element={<ChecklistBanks />} />
           <Route path="/english/daily-checklist/banks/:bank" element={<ChecklistBanks />} />
           <Route path="/english/daily-checklist/:date" element={<ChecklistDay />} />
+          <Route path="/english/daily-editorial" element={<EditorialHome />} />
+          <Route path="/english/daily-editorial/play" element={<EditorialPlay />} />
+          <Route path="/english/daily-editorial/:date" element={<EditorialDay />} />
           <Route path="/english/idioms" element={<IdiomsHub />} />
           <Route path="/english/idioms/library" element={<IdiomLibrary />} />
           <Route path="/english/idioms/quiz" element={<IdiomQuiz />} />

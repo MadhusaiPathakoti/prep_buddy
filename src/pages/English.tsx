@@ -10,6 +10,13 @@ export const ENGLISH_GAMES = [
     icon: '🗓️',
   },
   {
+    id: 'daily-editorial',
+    title: 'Daily Editorial Analysis',
+    description: "Upload each day's editorial PDF and learn its vocabulary (meaning, synonyms, antonyms, example), one-word substitutes, phrasal verbs and idioms, each with its picture. Play picture, meaning, synonym and fill-the-blank games, with your full history.",
+    to: '/english/daily-editorial',
+    icon: '📰',
+  },
+  {
     id: 'my-words-daily',
     title: 'My Words',
     description: 'Revise everything you learnt or starred in every English game: Daily Mixed Review, Fill the Blank, Match Pairs and Use It Right.',
