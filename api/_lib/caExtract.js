@@ -327,7 +327,12 @@ async function readPart(chain, apiKey, videoId, date, { segment, deadline, timeo
     }
     const left = deadline - Date.now()
     if (left < 20_000) break
-    const out = await callModel(model, apiKey, videoId, date, { segment, timeoutMs: Math.min(timeoutMs, left), signal })
+    let out = await callModel(model, apiKey, videoId, date, { segment, timeoutMs: Math.min(timeoutMs, left), signal })
+    // 502/503/504 from Gemini mean "overloaded right now", not "can't do it": one more try after a short pause usually works
+    if (!out.ok && out.status === 502 && /\((500|502|503|504)\)/.test(out.error) && deadline - Date.now() > 40_000) {
+      await new Promise((r) => setTimeout(r, 3000))
+      out = await callModel(model, apiKey, videoId, date, { segment, timeoutMs: Math.min(timeoutMs, deadline - Date.now()), signal })
+    }
     if (out.ok) return { ...out, model }
     if (out.status === 429) exhausted.add(model)
     last = out
