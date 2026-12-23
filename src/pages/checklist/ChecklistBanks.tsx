@@ -58,9 +58,14 @@ function Overview({ checklists }: { checklists: Checklist[] }) {
   const counts = useMemo(() => BANKS.map((b) => ({ ...b, count: bankWords(checklists, b.id).length })), [checklists])
   return (
     <div>
-      <Link to={`${HOME}/play?bank=all`} className="inline-block rounded-xl bg-indigo-600 px-5 py-2.5 font-semibold text-white shadow-sm transition hover:bg-indigo-500">
-        Play all banks
-      </Link>
+      <div className="flex flex-wrap items-center gap-3">
+        <Link to={`${HOME}/play?bank=all`} className="inline-block rounded-xl bg-indigo-600 px-5 py-2.5 font-semibold text-white shadow-sm transition hover:bg-indigo-500">
+          Play all banks
+        </Link>
+        <Link to="/english/daily-editorial/banks?source=both" className="text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
+          Revise with your editorials, by period →
+        </Link>
+      </div>
       <ul className="mt-6 grid gap-4 sm:grid-cols-2">
         {counts.map((b) => (
           <li key={b.id} className="flex items-center gap-3 rounded-2xl bg-white dark:bg-slate-800 p-5 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">

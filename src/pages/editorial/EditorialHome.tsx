@@ -58,7 +58,7 @@ function Days({ uid }: { uid: string }) {
   const addDay = (day: EditorialSummary) => setDays((list) => [day, ...(list ?? []).filter((d) => d.date !== day.date)].sort((a, b) => b.date.localeCompare(a.date)))
 
   async function remove(date: string) {
-    if (!window.confirm(`Delete the editorial of ${formatDay(date)}, its pictures and its progress? You can upload the PDF again later.`)) return
+    if (!window.confirm(`Delete the editorial of ${formatDay(date)}, its pictures and its progress?${learnt[date] ? ' Its cards also leave your banks.' : ''} You can upload the PDF again later.`)) return
     try {
       await deleteEditorial(uid, date)
       forgetEdDay(date)
@@ -117,6 +117,34 @@ function Days({ uid }: { uid: string }) {
             ))}
             {days.length > 2 && days.length < RANGES[RANGES.length - 1] && !RANGES.includes(days.length) && <Chip to={`play?last=${days.length}`}>All {days.length} days</Chip>}
             {missed > 0 && <Chip to="play?missed=1">Only ones I missed ({missed})</Chip>}
+          </div>
+        </section>
+      )}
+
+      {days && days.length > 0 && (
+        <section className="flex flex-wrap items-center gap-4 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
+          <div className="min-w-0 flex-1 basis-64">
+            <h2 className="text-lg font-bold text-slate-900 dark:text-slate-100">Word banks</h2>
+            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400" aria-live="polite">
+              {learntCount === 0
+                ? 'Mark a day as learnt and its cards are added to your vocabulary, synonyms, antonyms, one-word, phrasal verb and idiom banks. Revise or play them by period, from editorials, checklists or both.'
+                : `The cards of ${learntCount === 1 ? 'the day' : `the ${learntCount} days`} you marked as learnt, sorted into banks. Revise or play them by period, from editorials, checklists or both.`}
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2 text-sm font-semibold">
+            <Link to={`${ED_BASE}/banks`} className="rounded-xl bg-slate-100 dark:bg-slate-700 px-4 py-2 text-slate-700 dark:text-slate-200 transition hover:bg-slate-200 dark:hover:bg-slate-600">
+              Open banks
+            </Link>
+            {learntCount > 0 && (
+              <>
+                <Link to={`${ED_BASE}/revise?bank=all`} className="rounded-xl bg-emerald-600 px-4 py-2 text-white transition hover:bg-emerald-500">
+                  Revise all
+                </Link>
+                <Link to={`${ED_BASE}/play?bank=all`} className="rounded-xl bg-indigo-600 px-4 py-2 text-white transition hover:bg-indigo-500">
+                  Play all
+                </Link>
+              </>
+            )}
           </div>
         </section>
       )}

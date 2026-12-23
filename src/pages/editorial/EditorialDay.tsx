@@ -62,6 +62,11 @@ function Cards({ uid, date }: { uid: string; date: string }) {
           {covered ? 'Show meanings' : 'Cover meanings'}
         </button>
         <LearntButton on={learnt} onToggle={() => setLearnt(!!setEdLearnt(date, !learnt)[date])} />
+        {learnt && (
+          <Link to={`${ED_BASE}/banks`} className="text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
+            In your word banks →
+          </Link>
+        )}
       </div>
 
       <nav aria-label="Sections" className="sticky top-0 z-10 -mx-4 mt-6 flex gap-2 overflow-x-auto bg-slate-50/90 px-4 py-2 backdrop-blur dark:bg-slate-900/90">

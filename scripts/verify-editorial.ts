@@ -8,6 +8,9 @@ import { readPageData, type PdfOps } from '../src/lib/editorial/pageData'
 import { findDate, parseEditorial, usageFor } from '../src/lib/editorial/parse'
 import { blankOut, buildGame, cardsOf } from '../src/lib/editorial/questions'
 import type { EditorialDay } from '../src/lib/editorial/types'
+import { bankEntries, checklistAsDay, filterQuery, inPeriod, missedKeys, readFilters, recordBankGame, sortDays, withoutRepeats } from '../src/lib/editorial/banks'
+import { getResults } from '../src/lib/checklist/results'
+import { getEdResults } from '../src/lib/editorial/results'
 
 let failed = 0
 function check(name: string, ok: boolean, detail = '') {
@@ -104,6 +107,31 @@ check('saving again replaces', (again.body as { replaced: boolean }).replaced)
 await runEditorial('alice', { op: 'delete', date: '2026-12-19' }, redis as never, firestore as never)
 const after = await runEditorial('alice', { op: 'list' }, redis as never, firestore as never)
 check('delete removes words and pictures', (after.body as { days: unknown[] }).days.length === 0 && store.size === 0)
+
+// ---- banks ----
+const mem = new Map<string, string>()
+;(globalThis as { localStorage?: unknown }).localStorage = { getItem: (k: string) => mem.get(k) ?? null, setItem: (k: string, v: string) => void mem.set(k, v), removeItem: (k: string) => void mem.delete(k) }
+const f = readFilters(new URLSearchParams('source=both&last=7&missed=1'))
+check('filters read', f.source === 'both' && f.last === 7 && f.missed && !f.from)
+check('filters round trip', filterQuery(f, { bank: 'idiom' }) === 'bank=idiom&source=both&last=7&missed=1')
+check('default filters', filterQuery(readFilters(new URLSearchParams(''))) === '')
+const range = readFilters(new URLSearchParams('from=2026-12-01&to=2026-12-15'))
+check('date range', inPeriod('2026-12-01', range) && inPeriod('2026-12-15', range) && !inPeriod('2026-12-16', range) && !inPeriod('2026-11-30', range))
+const now = new Date(2026, 11, 23)
+check('last 7 days', inPeriod('2026-12-17', f, now) && !inPeriod('2026-12-16', f, now))
+const chk = checklistAsDay({ date: '2026-12-19', items: [
+  { kind: 'vocab', term: 'Virtuosity', meaning: 'skill', options: [], answer: '', asks: 'synonym', synonyms: [{ word: 'Mastery', meaning: 'm' }], antonyms: [{ word: 'Ineptitude', meaning: 'i' }] },
+  { kind: 'idiom', term: 'Bury the hatchet', meaning: 'make peace', options: [], answer: '', sentence: 'They agreed to bury the hatchet.' },
+] })
+check('checklist as a day', chk.date === 'chk:2026-12-19' && chk.vocab[0].synonyms[0] === 'Mastery' && chk.idiom[0].example.includes('hatchet'))
+const merged = withoutRepeats(sortDays([chk, day]))
+check('editorial first on the same day, repeats once', merged[0].date === '2026-12-19' && merged[1].vocab.length === 0 && merged[1].idiom.length === 1)
+check('bank entries', bankEntries(merged, 'idiom').map((e) => e.term).join() === 'Break a leg,Bury the hatchet' && bankEntries(merged, 'synonyms').length === 5)
+recordBankGame([{ date: 'chk:2026-12-19', itemKey: 'idiom:bury-the-hatchet', right: false }, { date: '2026-12-19', itemKey: 'vocab:thud', right: false }])
+check('results go back to their source', getResults()['2026-12-19']?.missed[0] === 'idiom:bury-the-hatchet' && getEdResults()['2026-12-19']?.missed[0] === 'vocab:thud' && getEdResults()['2026-12-19'].plays === 0)
+check('missed keys of both sources', missedKeys().has('chk:2026-12-19|idiom:bury-the-hatchet') && missedKeys().has('2026-12-19|vocab:thud'))
+const bankGame = buildGame(merged, {}, { topic: 'all', count: 30, kinds: ['idiom'] })
+check('bank game asks only its kind', bankGame.length > 0 && bankGame.every((q) => q.itemKey.startsWith('idiom:')))
 
 // ---- real PDFs ----
 const files = process.argv.slice(2)

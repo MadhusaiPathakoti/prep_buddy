@@ -193,10 +193,10 @@ function builders(card: EdCard, topic: EdTopic, pool: EdCard[], pictures: DayPic
 }
 
 /** Which topics these days have anything for (`pictures`: the pictures that are loaded). */
-export function availableTopics(days: EditorialDay[], pictures: DayPictures): Set<EdTopic> {
+export function availableTopics(days: EditorialDay[], pictures: DayPictures, kinds?: EdKind[]): Set<EdTopic> {
   const pool = days.flatMap(cardsOf)
   const out = new Set<EdTopic>()
-  for (const t of ED_TOPICS) if (pool.some((c) => builders(c, t.id, pool, pictures).length > 0)) out.add(t.id)
+  for (const t of ED_TOPICS) if (pool.some((c) => (!kinds || kinds.includes(c.kind)) && builders(c, t.id, pool, pictures).length > 0)) out.add(t.id)
   return out
 }
 
@@ -205,12 +205,14 @@ export interface EdGameOptions {
   count: number
   /** Only ask about these cards ("<date>|<card key>"), e.g. the ones missed before. */
   only?: Set<string>
+  /** Only ask about cards of these kinds (a bank's game); the other cards still give wrong options. */
+  kinds?: EdKind[]
 }
 
 /** A fresh, shuffled set of questions: every card comes up once before any comes up twice. */
-export function buildGame(days: EditorialDay[], pictures: DayPictures, { topic, count, only }: EdGameOptions): EdQuestion[] {
+export function buildGame(days: EditorialDay[], pictures: DayPictures, { topic, count, only, kinds }: EdGameOptions): EdQuestion[] {
   const pool = days.flatMap(cardsOf)
-  const queues = shuffle(pool.filter((c) => !only || only.has(`${c.date}|${c.key}`))).map((card) => ({ card, left: shuffle(builders(card, topic, pool, pictures)) }))
+  const queues = shuffle(pool.filter((c) => (!only || only.has(`${c.date}|${c.key}`)) && (!kinds || kinds.includes(c.kind)))).map((card) => ({ card, left: shuffle(builders(card, topic, pool, pictures)) }))
   const out: EdQuestion[] = []
   while (out.length < count && queues.some((q) => q.left.length)) {
     for (const { card, left } of queues) {

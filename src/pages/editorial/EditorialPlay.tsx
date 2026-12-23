@@ -3,11 +3,13 @@ import { useSearchParams } from 'react-router-dom'
 import MCQQuizRunner, { type RunnerResult } from '../../components/MCQQuizRunner'
 import { formatDay, isDayKey } from '../../lib/checklist/dates'
 import { listEditorials } from '../../lib/editorial/api'
+import { bankById, describePeriod, filterQuery, isChecklistDate, missedKeys as bankMissedKeys, readFilters, recordBankGame, type BankFilters } from '../../lib/editorial/banks'
 import { availableTopics, buildGame, ED_TOPICS, type DayPictures, type EdQuestion, type EdTopic } from '../../lib/editorial/questions'
 import { getEdResults, recordEdGame } from '../../lib/editorial/results'
-import type { EditorialDay } from '../../lib/editorial/types'
+import type { EditorialDay, EdKind } from '../../lib/editorial/types'
 import ChecklistShell from '../checklist/ChecklistShell'
 import { ED_BASE } from './EditorialHome'
+import { useBankDays } from './useBankDays'
 import { useEditorials, usePictures } from './useEditorials'
 
 const COUNTS = [10, 15, 25, 40]
@@ -30,7 +32,11 @@ export default function EditorialPlay() {
   const [params] = useSearchParams()
   const day = params.get('day') ?? ''
   const one = isDayKey(day)
-  const missed = !one && params.has('missed')
+  const bankParam = one ? null : params.get('bank')
+  const inBank = !!bankParam
+  const bank = bankById(bankParam)
+  const filters = readFilters(params)
+  const missed = !one && (inBank ? filters.missed : params.has('missed'))
   const last = Math.min(MAX_DAYS, Math.max(1, Math.floor(Number(params.get('last')) || 3)))
 
   const [game, setGame] = useState<{ questions: EdQuestion[]; round: number } | null>(null)
@@ -38,13 +44,16 @@ export default function EditorialPlay() {
   const [source, setSource] = useState<{ days: EditorialDay[]; pictures: DayPictures }>({ days: [], pictures: {} })
 
   function deal(days: EditorialDay[], pictures: DayPictures, options: GameSetup) {
-    const questions = buildGame(days, pictures, { ...options, only: missed ? missedKeys() : undefined })
+    const only = missed ? (inBank ? bankMissedKeys() : missedKeys()) : undefined
+    const questions = buildGame(days, pictures, { ...options, only, kinds: bank?.kinds })
     setGame((g) => (questions.length > 0 ? { questions, round: (g?.round ?? 0) + 1 } : null))
   }
 
   function finish({ missedIds }: RunnerResult) {
     const wrong = new Set(missedIds)
-    recordEdGame((game?.questions ?? []).map((q) => ({ date: q.date, itemKey: q.itemKey, right: !wrong.has(q.id) })), one)
+    const asked = (game?.questions ?? []).map((q) => ({ date: q.date, itemKey: q.itemKey, right: !wrong.has(q.id) }))
+    if (inBank) recordBankGame(asked)
+    else recordEdGame(asked, one)
   }
 
   if (game)
@@ -64,13 +73,28 @@ export default function EditorialPlay() {
 
   return (
     <ChecklistShell
-      backTo={one ? `${ED_BASE}/${day}` : ED_BASE}
-      backLabel={one ? "The day's cards" : 'Daily Editorial Analysis'}
-      title={one ? `Play: ${formatDay(day)}` : missed ? 'Play: ones you missed' : `Play: last ${last} days`}
-      intro="Every game is a new set of questions, so play as often as you like."
+      backTo={one ? `${ED_BASE}/${day}` : inBank ? `${ED_BASE}/banks${bank ? `/${bank.id}` : ''}${filterQuery(filters) ? `?${filterQuery(filters)}` : ''}` : ED_BASE}
+      backLabel={one ? "The day's cards" : inBank ? (bank ? `${bank.label} bank` : 'Word banks') : 'Daily Editorial Analysis'}
+      title={one ? `Play: ${formatDay(day)}` : inBank ? `Play: ${bank ? `${bank.label.toLowerCase()} bank` : 'all banks'}` : missed ? 'Play: ones you missed' : `Play: last ${last} days`}
+      intro={inBank ? `Your learnt cards, ${describePeriod(filters)}${filters.missed ? ', only the ones you missed' : ''}. Every game is a new set of questions.` : 'Every game is a new set of questions, so play as often as you like.'}
       signInTitle="Sign in to keep your editorial days"
     >
-      {(uid) => (
+      {(uid) =>
+        inBank ? (
+          <BankSetup
+            key={params.toString()}
+            uid={uid}
+            filters={filters}
+            fixedTopic={bank?.topic}
+            kinds={bank?.kinds}
+            initial={setup}
+            onStart={(days, pictures, options) => {
+              setSource({ days, pictures })
+              setSetup(options)
+              deal(days, pictures, options)
+            }}
+          />
+        ) : (
         <Setup
           key={params.toString()}
           uid={uid}
@@ -84,7 +108,8 @@ export default function EditorialPlay() {
             deal(days, pictures, options)
           }}
         />
-      )}
+        )
+      }
     </ChecklistShell>
   )
 }
@@ -150,8 +175,27 @@ function Setup({ uid, day, last, missed, initial, onStart }: SetupProps) {
       </p>
     )
 
+  return <GameForm topics={topics} topic={chosen} onTopic={setTopic} count={count} onCount={setCount} onStart={() => onStart(days, pictures, { topic: chosen, count })} />
+}
+
+interface GameFormProps {
+  topics: typeof ED_TOPICS
+  topic: EdTopic
+  onTopic: (t: EdTopic) => void
+  count: number
+  onCount: (n: number) => void
+  onStart: () => void
+  /** The bank decides what is asked (Synonyms, Antonyms): no topic to pick. */
+  hideTopics?: boolean
+}
+
+function GameForm({ topics, topic, onTopic, count, onCount, onStart, hideTopics = false }: GameFormProps) {
+  const chosen = topic
+  const setTopic = onTopic
+  const setCount = onCount
   return (
     <div className="rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
+      {!hideTopics && (
       <fieldset className="mb-6">
         <legend className="font-bold text-slate-900 dark:text-slate-100">What to play</legend>
         <div className="mt-3 grid gap-2 sm:grid-cols-2">
@@ -168,6 +212,7 @@ function Setup({ uid, day, last, missed, initial, onStart }: SetupProps) {
           ))}
         </div>
       </fieldset>
+      )}
       <fieldset>
         <legend className="font-bold text-slate-900 dark:text-slate-100">Questions, at most</legend>
         <div className="mt-3 flex flex-wrap gap-2">
@@ -183,9 +228,62 @@ function Setup({ uid, day, last, missed, initial, onStart }: SetupProps) {
           ))}
         </div>
       </fieldset>
-      <button onClick={() => onStart(days, pictures, { topic: chosen, count })} className="mt-8 w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]">
+      <button onClick={onStart} className="mt-8 w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]">
         Start
       </button>
     </div>
   )
+}
+
+interface BankSetupProps {
+  uid: string
+  filters: BankFilters
+  /** The bank's own topic (Synonyms, Antonyms), if it has one. */
+  fixedTopic?: EdTopic
+  /** The bank's kinds of card; all kinds when not given. */
+  kinds?: EdKind[]
+  initial: GameSetup
+  onStart: (days: EditorialDay[], pictures: DayPictures, options: GameSetup) => void
+}
+
+/** A game over the learnt days the bank filters select, from editorials, checklists or both. */
+function BankSetup({ uid, filters, fixedTopic, kinds, initial, onStart }: BankSetupProps) {
+  const { days, learntCount, error, retry } = useBankDays(uid, filters)
+  const pictureDates = useMemo(
+    () => (days ? days.filter((d) => !isChecklistDate(d.date) && [...d.vocab, ...d.oneword, ...d.phrasal, ...d.idiom].some((c) => c.img)).slice(0, MAX_PICTURE_DAYS).map((d) => d.date) : []),
+    [days],
+  )
+  const { pictures, done } = usePictures(uid, pictureDates)
+  const [topic, setTopic] = useState<EdTopic>(fixedTopic ?? initial.topic)
+  const [count, setCount] = useState(initial.count)
+
+  const topics = useMemo(() => {
+    if (!days || !done) return []
+    const available = availableTopics(days, pictures, kinds)
+    const only = filters.missed ? bankMissedKeys() : undefined
+    return ED_TOPICS.filter((t) => (!fixedTopic || t.id === fixedTopic) && available.has(t.id) && (!only || buildGame(days, pictures, { topic: t.id, count: 1, only, kinds }).length > 0))
+  }, [days, pictures, done, filters.missed, kinds, fixedTopic])
+  const chosen = topics.some((t) => t.id === topic) ? topic : (topics[0]?.id ?? 'all')
+
+  if (error)
+    return (
+      <p role="alert" className="text-sm text-rose-600 dark:text-rose-400">
+        {error}{' '}
+        <button onClick={retry} className="font-semibold underline">
+          Try again
+        </button>
+      </p>
+    )
+  if (!days || !done) return <p className="text-sm text-slate-500 dark:text-slate-400">{days ? 'Loading the pictures…' : 'Loading…'}</p>
+  if (topics.length === 0)
+    return (
+      <p className="text-sm text-slate-500 dark:text-slate-400">
+        {learntCount === 0
+          ? 'Your banks are empty. Mark a day as learnt and its cards are added.'
+          : filters.missed
+            ? 'Nothing to repeat: you got everything right the last time it came up.'
+            : `Nothing to play for ${describePeriod(filters)}. Change the filters or mark more days as learnt.`}
+      </p>
+    )
+  return <GameForm topics={topics} topic={chosen} onTopic={setTopic} count={count} onCount={setCount} hideTopics={!!fixedTopic} onStart={() => onStart(days, pictures, { topic: chosen, count })} />
 }
