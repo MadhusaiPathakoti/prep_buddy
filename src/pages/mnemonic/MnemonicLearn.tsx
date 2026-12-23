@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import LearnToday from '../../components/LearnToday'
 import MnemonicCard from '../../components/MnemonicCard'
-import { MNEMONIC_BANK_KEY, mnemonicLearn } from '../../lib/mnemonicVocab'
+import { MNEMONIC_BANK_KEY, mnemonicLearn, preloadMnemonicImages } from '../../lib/mnemonicVocab'
 import { useMnemonicBank } from '../../lib/useMnemonicBank'
 
 const NEXT_LINKS = [
@@ -33,8 +33,9 @@ export default function MnemonicLearn() {
       backTo="/english/mnemonic-vocab"
       backLabel="Mnemonic Vocabulary"
       nextLinks={NEXT_LINKS}
+      onSet={(set) => preloadMnemonicImages(set.map((w) => w.n))}
       renderCard={(w, fav) => (
-        <MnemonicCard word={w} isFavorite={fav.isFavorite} favoritedAt={fav.favoritedAt} onToggleFavorite={fav.onToggle} />
+        <MnemonicCard eagerImage word={w} isFavorite={fav.isFavorite} favoritedAt={fav.favoritedAt} onToggleFavorite={fav.onToggle} />
       )}
     />
   )

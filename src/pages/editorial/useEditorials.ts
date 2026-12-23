@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { loadEditorials, loadPictures } from '../../lib/editorial/api'
+import { loadEditorials, loadPictures, onPicturesChanged } from '../../lib/editorial/api'
 import type { DayPictures } from '../../lib/editorial/questions'
 import type { EditorialDay } from '../../lib/editorial/types'
 
@@ -42,8 +42,13 @@ export function usePictures(uid: string, dates: string[]): { pictures: DayPictur
         left--
         setState((s) => ({ key, pictures: { ...(s.key === key ? s.pictures : {}), [date]: images }, done: left === 0 }))
       })
+    // a stored copy was shown and the server has newer pictures for that day
+    const stop = onPicturesChanged((date, images) => {
+      if (!cancelled && list.includes(date)) setState((s) => (s.key === key ? { ...s, pictures: { ...s.pictures, [date]: images } } : s))
+    })
     return () => {
       cancelled = true
+      stop()
     }
   }, [uid, key])
 

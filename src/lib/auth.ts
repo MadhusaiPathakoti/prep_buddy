@@ -108,6 +108,8 @@ export async function reloadUser(): Promise<AuthUser | null> {
 export async function signOutUser(): Promise<void> {
   const { auth, mod } = await loadAuth()
   await mod.signOut(auth)
+  // pictures kept on this device for the editorial days belong to the account that signed out
+  await import('./editorial/pictureCache').then((m) => m.clearCachedPictures()).catch(() => undefined)
 }
 
 /** A fresh ID token for calling our own API (it proves who the user is to the server). Null when signed out. */

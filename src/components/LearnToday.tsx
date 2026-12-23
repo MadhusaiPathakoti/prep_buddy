@@ -27,6 +27,8 @@ interface LearnTodayProps<T extends LearnItem> {
   backLabel: string
   /** Renders one full word card; the star is part of it. */
   renderCard: (item: T, favorite: FavoriteControl) => ReactNode
+  /** Called with today's set as soon as it is dealt, e.g. to start fetching its pictures. */
+  onSet?: (items: T[]) => void
   /** Where to go after a set (first one is the primary button), e.g. the revision game and the library. */
   nextLinks: { to: string; label: string }[]
   /** What the items are called, singular and plural ("word" / "words" unless the bank is of idioms, phrasal verbs, ...). */
@@ -86,7 +88,7 @@ function AlphabetCoverage({ items, learned }: { items: LearnItem[]; learned: Rec
  * "Learn today": a few random new words (neither learned nor a favourite) from across the whole alphabet, one card at a time.
  * The player marks each word learned once they know it, or stars it to revise; the rest stay in the pool for another day.
  */
-export default function LearnToday<T extends LearnItem>({ items, store, favoritesKey, backTo, backLabel, renderCard, nextLinks, noun = 'word', nounPlural = 'words' }: LearnTodayProps<T>) {
+export default function LearnToday<T extends LearnItem>({ items, store, favoritesKey, backTo, backLabel, renderCard, onSet, nextLinks, noun = 'word', nounPlural = 'words' }: LearnTodayProps<T>) {
   const byNumber = useMemo(() => new Map(items.map((w) => [w.n, w])), [items])
   const allIds = useMemo<LearnKey[]>(() => items.map((w) => w.n), [items])
 
@@ -110,6 +112,10 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
   const [favorites, setFavorites] = useState<FavoriteMap>(init.favorites)
 
   const current = words[index]
+  const setKey = ids.join(',')
+  useEffect(() => {
+    if (setKey) onSet?.(words)
+  }, [setKey]) // eslint-disable-line react-hooks/exhaustive-deps -- once per set; onSet is usually an inline function
   // counted over the bank as it is now: an entry deleted since it was marked learned must not count as a learned word
   const learnedTotal = useMemo(() => items.filter((w) => progress.learned[w.n]).length, [items, progress.learned])
   const allLearned = learnedTotal >= items.length

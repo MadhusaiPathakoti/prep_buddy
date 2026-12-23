@@ -84,6 +84,7 @@ const redis = async (cmds: string[][]) =>
     const h = hash(key)
     if (op === 'HGETALL') return [...h].flat()
     if (op === 'HMGET') return rest.map((f) => h.get(f) ?? null)
+    if (op === 'HGET') return h.get(rest[0]) ?? null
     if (op === 'HSET') return h.set(rest[0], rest[1]) && 1
     if (op === 'HDEL') return Number(h.delete(rest[0]))
     if (op === 'HEXISTS') return Number(h.has(rest[0]))
@@ -102,7 +103,14 @@ check('another user sees nothing', (other.body as { days: unknown[] }).days.leng
 const got = await runEditorial('alice', { op: 'get', dates: ['2026-12-19', '2026-12-20'] }, redis as never, firestore as never)
 check('get', (got.body as { days: EditorialDay[] }).days.length === 1 && (got.body as { days: EditorialDay[] }).days[0].vocab.length === 5)
 const imgs = await runEditorial('alice', { op: 'images', date: '2026-12-19' }, redis as never, firestore as never)
-check('images', Object.keys((imgs.body as { images: object }).images).length === 1)
+check('images', Object.keys((imgs.body as { images: object }).images).length === 1 && (imgs.body as { savedAt: number }).savedAt === 1)
+const same = await runEditorial('alice', parseEditorialBody({ op: 'images', date: '2026-12-19', have: 1 }), redis as never, firestore as never)
+check('images unchanged: nothing sent again', (same.body as { unchanged?: boolean; images?: object }).unchanged === true && !('images' in same.body))
+const stale = await runEditorial('alice', parseEditorialBody({ op: 'images', date: '2026-12-19', have: 7 }), redis as never, firestore as never)
+check('images changed: sent again', Object.keys((stale.body as { images: object }).images).length === 1)
+const none = await runEditorial('alice', { op: 'images', date: '2026-12-20', have: 0 }, redis as never, firestore as never)
+check('images of a day not saved', JSON.stringify(none.body) === '{"images":{},"savedAt":0}')
+check('bad version ignored', parseEditorialBody({ op: 'images', date: '2026-12-19', have: 'x' }).have === 0)
 const again = await runEditorial('alice', body, redis as never, firestore as never, 2)
 check('saving again replaces', (again.body as { replaced: boolean }).replaced)
 await runEditorial('alice', { op: 'delete', date: '2026-12-19' }, redis as never, firestore as never)

@@ -1,10 +1,11 @@
 import { postJson } from '../qbank/addApi'
+import { deleteCachedPictures, getCachedPictures, putCachedPictures } from './pictureCache'
 import type { EditorialContent, EditorialDay, EditorialSummary, EdImages } from './types'
 
 /**
- * The signed-in user's saved editorial days, kept on the server so they are the same on every device. Days and pictures
- * that were opened are remembered until the page is reloaded; the memory is per user, so switching accounts never shows
- * somebody else's words.
+ * The signed-in user's saved editorial days, kept on the server so they are the same on every device. Days that were
+ * opened are remembered until the page is reloaded; pictures are also kept on this device (pictureCache), so they show
+ * at once on later visits. The memory is per user, so switching accounts never shows somebody else's words.
  */
 
 const TIMEOUT_MS = 30_000
@@ -48,17 +49,56 @@ export async function loadEditorials(uid: string, dates: string[]): Promise<Edit
   return dates.map((d) => days.get(d)).filter((d): d is EditorialDay => !!d)
 }
 
-/** A day's pictures (id -> data URL). A day whose pictures could not be loaded gives none, so its cards just show no picture. */
+type PicturesListener = (date: string, images: EdImages) => void
+const listeners = new Set<PicturesListener>()
+
+/** Called when a day's pictures turn out to have changed on the server after its stored copy was shown (re-uploaded on another device). */
+export function onPicturesChanged(fn: PicturesListener): () => void {
+  listeners.add(fn)
+  return () => void listeners.delete(fn)
+}
+
+/** Asks the server for a day's pictures, or only whether they changed when this device has the copy saved at `have`. */
+async function fetchPictures(uid: string, date: string, have?: number): Promise<{ images: EdImages; savedAt: number } | 'unchanged'> {
+  const out = await call({ op: 'images', date, ...(have ? { have } : {}) })
+  if (out.unchanged === true) return 'unchanged'
+  const images = out.images && typeof out.images === 'object' ? (out.images as EdImages) : {}
+  const savedAt = typeof out.savedAt === 'number' ? out.savedAt : 0
+  if (savedAt && Object.keys(images).length) void putCachedPictures(uid, date, { savedAt, images })
+  return { images, savedAt }
+}
+
+/**
+ * A day's pictures (id -> data URL). A copy kept on this device is given at once, and checked against the server in the
+ * background; otherwise they are fetched. A day whose pictures could not be loaded gives none, so its cards just show no
+ * picture.
+ */
 export function loadPictures(uid: string, date: string): Promise<EdImages> {
   forUser(uid)
   let p = pictures.get(date)
   if (!p) {
-    p = call({ op: 'images', date })
-      .then(({ images }) => (images && typeof images === 'object' ? (images as EdImages) : {}))
-      .catch(() => {
-        pictures.delete(date) // tried again next time
-        return {}
-      })
+    const forget = () => {
+      if (owner === uid) pictures.delete(date) // tried again next time
+    }
+    p = getCachedPictures(uid, date).then((cached) => {
+      if (!cached)
+        return fetchPictures(uid, date).then(
+          (got) => (got === 'unchanged' ? {} : got.images),
+          () => {
+            forget()
+            return {}
+          },
+        )
+      void fetchPictures(uid, date, cached.savedAt)
+        .then((got) => {
+          if (got === 'unchanged' || owner !== uid) return
+          pictures.set(date, Promise.resolve(got.images))
+          if (!got.savedAt) void deleteCachedPictures(uid, date) // the day's pictures are gone from the server
+          for (const fn of listeners) fn(date, got.images)
+        })
+        .catch(() => undefined) // offline: the stored copy is still right as far as we know
+      return cached.images
+    })
     pictures.set(date, p)
   }
   return p
@@ -70,6 +110,9 @@ export async function saveEditorial(uid: string, date: string, content: Editoria
   forUser(uid)
   days.set(date, { date, ...content })
   pictures.set(date, Promise.resolve(out.imagesSaved === true ? images : {}))
+  const savedAt = (out.day as EditorialSummary | undefined)?.savedAt
+  if (out.imagesSaved === true && typeof savedAt === 'number') void putCachedPictures(uid, date, { savedAt, images })
+  else void deleteCachedPictures(uid, date)
   return { day: out.day as EditorialSummary, replaced: out.replaced === true, imagesSaved: out.imagesSaved === true }
 }
 
@@ -78,4 +121,5 @@ export async function deleteEditorial(uid: string, date: string): Promise<void> 
   forUser(uid)
   days.delete(date)
   pictures.delete(date)
+  void deleteCachedPictures(uid, date)
 }

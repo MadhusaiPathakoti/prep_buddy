@@ -16,7 +16,7 @@
 // One request type, POST /api/qb?action=editorial with the sign-in token:
 //   { op: 'list' }                              -> { days: [{ date, counts, images, savedAt, file }] }   newest first
 //   { op: 'get', dates: [date, ...] }           -> { days: [{ date, vocab, oneword, phrasal, idiom }] } the ones that exist
-//   { op: 'images', date }                      -> { images: { id: dataUrl } }
+//   { op: 'images', date, have? }               -> { images: { id: dataUrl }, savedAt } or { unchanged: true, savedAt } when `have` is that savedAt
 //   { op: 'save', date, file, content, images } -> { day, replaced, imagesSaved }
 //   { op: 'delete', date }                      -> { ok }
 
@@ -106,7 +106,7 @@ export function parseEditorialBody(body) {
     return { op: 'get', dates: [...new Set(body.dates)] }
   }
   if (!validDate(body.date)) throw new BadRequest('Invalid date.')
-  if (body.op === 'images') return { op: 'images', date: body.date }
+  if (body.op === 'images') return { op: 'images', date: body.date, have: Number.isSafeInteger(body.have) && body.have > 0 ? body.have : 0 }
   if (body.op === 'delete') return { op: 'delete', date: body.date }
   if (body.op !== 'save') throw new BadRequest('Invalid request.')
   const content = cleanContent(body.content)
@@ -168,9 +168,14 @@ export async function runEditorial(uid, request, run = redisPipeline, pictures =
   }
 
   if (request.op === 'images') {
-    if (!pictures.configured()) return { status: 200, body: { images: {} } }
+    // `savedAt` says which version these are, so the browser can keep them and next time only ask whether they changed
+    const [entry] = await run([['HGET', index, request.date]])
+    const savedAt = parse(entry ?? 'null')?.savedAt
+    const version = typeof savedAt === 'number' ? savedAt : 0
+    if (!version || !pictures.configured()) return { status: 200, body: { images: {}, savedAt: 0 } }
+    if (request.have === version) return { status: 200, body: { unchanged: true, savedAt: version } }
     const images = await pictures.get(uid, request.date)
-    return { status: 200, body: { images: isPlainObject(images) ? images : {} } }
+    return { status: 200, body: { images: isPlainObject(images) ? images : {}, savedAt: version } }
   }
 
   if (request.op === 'delete') {
