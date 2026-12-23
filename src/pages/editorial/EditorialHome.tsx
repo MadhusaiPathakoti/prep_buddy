@@ -4,6 +4,7 @@ import LearntButton from '../../components/awareness/LearntButton'
 import { dayKey, formatDay } from '../../lib/checklist/dates'
 import { deleteEditorial, listEditorials } from '../../lib/editorial/api'
 import { forgetEdDay, getEdLearnt, getEdResults, setEdLearnt, type DayResult } from '../../lib/editorial/results'
+import { GAMES } from '../../lib/editorial/games'
 import type { EditorialSummary } from '../../lib/editorial/types'
 import { onUserDataApplied } from '../../lib/sync/userDataSync'
 import ChecklistShell from '../checklist/ChecklistShell'
@@ -117,6 +118,20 @@ function Days({ uid }: { uid: string }) {
             ))}
             {days.length > 2 && days.length < RANGES[RANGES.length - 1] && !RANGES.includes(days.length) && <Chip to={`play?last=${days.length}`}>All {days.length} days</Chip>}
             {missed > 0 && <Chip to="play?missed=1">Only ones I missed ({missed})</Chip>}
+          </div>
+        </section>
+      )}
+
+      {days && days.length > 0 && (
+        <section className="rounded-3xl bg-gradient-to-br from-indigo-600 to-violet-600 p-6 text-white shadow-sm">
+          <h2 className="text-lg font-bold">Practice games</h2>
+          <p className="mt-1 text-sm text-indigo-100">Use your words until they stick: across all your days, any period, particular PDFs and topics.</p>
+          <div className="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
+            {GAMES.map((g) => (
+              <Link key={g.id} to={`${ED_BASE}/games/${g.id}`} className="rounded-full bg-white/15 px-3 py-1.5 transition hover:bg-white/25">
+                {g.icon} {g.title}
+              </Link>
+            ))}
           </div>
         </section>
       )}

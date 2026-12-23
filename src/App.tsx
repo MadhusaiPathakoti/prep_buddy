@@ -118,6 +118,7 @@ const EditorialDay = lazyPage(() => import('./pages/editorial/EditorialDay'))
 const EditorialPlay = lazyPage(() => import('./pages/editorial/EditorialPlay'))
 const EditorialBanks = lazyPage(() => import('./pages/editorial/EditorialBanks'))
 const EditorialRevise = lazyPage(() => import('./pages/editorial/EditorialRevise'))
+const EditorialGame = lazyPage(() => import('./pages/editorial/games/EditorialGame'))
 const IdiomsHub = lazyPage(() => import('./pages/idioms/IdiomsHub'))
 const IdiomLibrary = lazyPage(() => import('./pages/idioms/IdiomLibrary'))
 const IdiomQuiz = lazyPage(() => import('./pages/idioms/IdiomQuiz'))
@@ -327,6 +328,8 @@ const routeTree = (
           <Route path="/english/daily-editorial" element={<EditorialHome />} />
           <Route path="/english/daily-editorial/play" element={<EditorialPlay />} />
           <Route path="/english/daily-editorial/revise" element={<EditorialRevise />} />
+          <Route path="/english/daily-editorial/games" element={<EditorialGame />} />
+          <Route path="/english/daily-editorial/games/:game" element={<EditorialGame />} />
           <Route path="/english/daily-editorial/banks" element={<EditorialBanks />} />
           <Route path="/english/daily-editorial/banks/:bank" element={<EditorialBanks />} />
           <Route path="/english/daily-editorial/:date" element={<EditorialDay />} />

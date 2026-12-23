@@ -11,6 +11,7 @@ import type { EditorialDay } from '../src/lib/editorial/types'
 import { bankEntries, checklistAsDay, filterQuery, inPeriod, missedKeys, readFilters, recordBankGame, sortDays, withoutRepeats } from '../src/lib/editorial/banks'
 import { getResults } from '../src/lib/checklist/results'
 import { getEdResults } from '../src/lib/editorial/results'
+import { blankFor, blankRounds, checkTyped, chosenDays, dayOptions, gameEntries, letterMask, oddRounds, pairRounds, pictureRounds, playable, readSelection, selectionQuery } from '../src/lib/editorial/games'
 
 let failed = 0
 function check(name: string, ok: boolean, detail = '') {
@@ -132,6 +133,44 @@ check('results go back to their source', getResults()['2026-12-19']?.missed[0] =
 check('missed keys of both sources', missedKeys().has('chk:2026-12-19|idiom:bury-the-hatchet') && missedKeys().has('2026-12-19|vocab:thud'))
 const bankGame = buildGame(merged, {}, { topic: 'all', count: 30, kinds: ['idiom'] })
 check('bank game asks only its kind', bankGame.length > 0 && bankGame.every((q) => q.itemKey.startsWith('idiom:')))
+
+// ---- practice games ----
+const sel = readSelection(new URLSearchParams('source=both&learnt=1&last=7&days=2026-12-19,chk:2026-12-18,bad&kinds=vocab,idiom'))
+check('game selection read', sel.source === 'both' && sel.learntOnly && sel.last === 7 && sel.days.join() === '2026-12-19,chk:2026-12-18' && sel.kinds.join() === 'vocab,idiom')
+check('game selection round trip', selectionQuery(sel) === 'source=both&learnt=1&last=7&days=2026-12-19%2Cchk%3A2026-12-18&kinds=vocab%2Cidiom')
+check('default game selection', selectionQuery(readSelection(new URLSearchParams(''))) === '')
+const ed = [{ date: '2026-12-22', cards: 22 }, { date: '2026-12-19', cards: 22 }, { date: '2026-11-01', cards: 22 }]
+const cl = [{ date: '2026-12-19', cards: 10 }, { date: '2026-12-18', cards: 10 }]
+const learnt = { editorial: { '2026-12-19': true, '2026-11-01': true }, checklist: { '2026-12-18': true } }
+const opts = dayOptions(ed, cl, learnt, readSelection(new URLSearchParams('source=both&last=7')), now)
+check('days on offer: both sources, period', opts.map((o) => o.id).join() === '2026-12-22,2026-12-19,chk:2026-12-19,chk:2026-12-18')
+check('days on offer: learnt only', dayOptions(ed, cl, learnt, readSelection(new URLSearchParams('source=both&learnt=1')), now).map((o) => o.id).join() === '2026-12-19,chk:2026-12-18,2026-11-01')
+check('days on offer: date range', dayOptions(ed, cl, learnt, readSelection(new URLSearchParams('from=2026-12-01&to=2026-12-20')), now).map((o) => o.id).join() === '2026-12-19')
+check('picked days', chosenDays(opts, readSelection(new URLSearchParams('days=2026-12-19,2026-11-01'))).join() === '2026-12-19')
+check('no picks = every day', chosenDays(opts, readSelection(new URLSearchParams(''))).length === 4)
+const pool = gameEntries([chk, day], [])
+check('game cards from every day, once each', pool.length === 9 && pool.filter((e) => e.term === 'Virtuosity').length === 1)
+check('game cards of chosen topics', gameEntries([chk, day], ['idiom']).every((e) => e.kind === 'idiom') && gameEntries([chk, day], ['idiom']).length === 2)
+check('typed answer right', checkTyped('  BIFURCATES ', ['bifurcates', 'Bifurcate']) === 'right' && checkTyped('bifurcate', ['bifurcates', 'Bifurcate']) === 'right')
+check('typed answer: one slip', checkTyped('bifurcte', ['Bifurcate']) === 'close' && checkTyped('thd', ['Thud']) === 'wrong' && checkTyped('', ['Thud']) === 'wrong')
+check('letter mask', letterMask('Break a leg') === 'B _ _ _ _   _   _ _ _' && letterMask('Thud', 2) === 'T H _ _')
+const bif = blankFor(pool.find((e) => e.term === 'Bifurcate')!)
+check('blank keeps the form used', bif?.answer === 'bifurcates' && bif.sentence === 'The main road _____ into two smaller roads.')
+const ran = blankFor(pool.find((e) => e.term === 'Run into')!)
+check('blank: phrasal verb in another tense', ran?.answer === 'ran into' && ran.sentence === 'I _____ my teacher.')
+check('blank rounds only where the word is in the sentence', blankRounds(pool, 20).every((r) => r.sentence.includes('_____')) && playable('fill-blanks', pool) === blankRounds(pool, 20).length)
+const rich = Array.from({ length: 6 }, (_, i) => ({ ...day.vocab[0], word: `Word${i}`, synonyms: [`same${i}a`, `same${i}b`, `same${i}c`], antonyms: [`opp${i}a`, `opp${i}b`, `opp${i}c`], img: '' }))
+const oddPool = gameEntries([{ ...day, vocab: rich }], [])
+const odd = oddRounds(oddPool, 10)
+check('odd one out', odd.length === 6 && odd.every((r) => r.options.length === 4 && new Set(r.options).size === 4 && r.options.includes(r.odd) && r.options.filter((w) => w !== r.odd).every((w) => r.entry[r.group].includes(w)) && !r.entry[r.group].includes(r.odd)))
+check('odd one out needs three of a kind', oddRounds(pool, 10).length === 0 && playable('odd-one-out', pool) === 0)
+const sets = pairRounds(pool, 'meaning', 3, 5)
+check('match rounds', sets.length === 1 && sets[0].length === 5 && sets.flat().every((p) => p.value === p.entry.meaning))
+const flat = pairRounds(pool, 'meaning', 2, 3).flat()
+check('pairs never repeat a card', new Set(flat.map((p) => p.entry.key)).size === flat.length)
+check('picture pairs only from editorial pictures', pairRounds(pool, 'picture', 5, 3).flat().every((p) => p.entry.img && !p.entry.date.startsWith('chk:')))
+check('synonym pairs', pairRounds(pool, 'synonym', 1, 5)[0].every((p) => p.entry.synonyms.includes(p.value)))
+check('picture recall', pictureRounds(pool, 10).length === pool.filter((e) => e.img && !e.date.startsWith('chk:')).length)
 
 // ---- real PDFs ----
 const files = process.argv.slice(2)

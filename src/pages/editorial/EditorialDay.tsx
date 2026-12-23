@@ -52,6 +52,9 @@ function Cards({ uid, date }: { uid: string; date: string }) {
         <Link to={`${ED_BASE}/play?day=${date}`} className="rounded-xl bg-indigo-600 px-5 py-2.5 font-semibold text-white shadow-sm transition hover:bg-indigo-500">
           Play this day
         </Link>
+        <Link to={`${ED_BASE}/games?days=${date}`} className="rounded-xl bg-violet-600 px-5 py-2.5 font-semibold text-white shadow-sm transition hover:bg-violet-500">
+          Practice games
+        </Link>
         <button
           onClick={() => {
             setCovered((c) => !c)
