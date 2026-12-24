@@ -1,5 +1,6 @@
 import type { BankEntry } from '../lib/types'
 import { PHRASAL_VERBS_BLACKBOOK } from './phrasalVerbsBlackbook'
+import { PHRASAL_VERBS_MAGAZINE } from './phrasalVerbsMagazine'
 
 const PHRASAL_VERBS_CORE: BankEntry[] = [
   // Easy
@@ -159,5 +160,5 @@ const PHRASAL_VERBS_CORE: BankEntry[] = [
   { id: 'tease-out', term: 'Tease out', meaning: 'To extract or discover information with care and effort', difficulty: 'hard', hint: 'To carefully untangle details', example: 'The researchers teased out a pattern from the data.', example2: "The editor carefully teased out the main message from the writer's long, confusing essay.", createdAt: '2026-01-01T00:00:00.000Z' },
 ]
 
-/** The bundled entries: the hand-picked set above, then everything transcribed from the Blackbook pages (de-duplicated against it). */
-export const PHRASAL_VERBS_BANK: BankEntry[] = [...PHRASAL_VERBS_CORE, ...PHRASAL_VERBS_BLACKBOOK]
+/** The bundled entries: the hand-picked set above, then the Blackbook pages, then the vocabulary magazines (each de-duplicated against the ones before). */
+export const PHRASAL_VERBS_BANK: BankEntry[] = [...PHRASAL_VERBS_CORE, ...PHRASAL_VERBS_BLACKBOOK, ...PHRASAL_VERBS_MAGAZINE]

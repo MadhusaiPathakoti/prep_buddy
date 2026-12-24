@@ -1,5 +1,6 @@
 import type { WordEntry } from '../lib/types'
 import { WORD_BANK_BLACKBOOK } from './wordBankBlackbook'
+import { WORD_BANK_MAGAZINE } from './magazineWords'
 
 /**
  * The shared word bank backing both the Synonyms and Antonyms games — one entry per word
@@ -142,5 +143,5 @@ const WORD_BANK_CORE: WordEntry[] = [
   { id: 'zealous', word: 'Zealous', partOfSpeech: 'adj', meaning: 'Having great energy for a cause', example: 'He was a zealous supporter of the campaign.', synonyms: ['Passionate'], antonyms: ['Indifferent'], difficulty: 'hard', createdAt: '2026-09-15T00:00:00.000Z' },
 ]
 
-/** The bundled entries: the hand-picked set above, then everything transcribed from the Blackbook pages (de-duplicated against it). */
-export const WORD_BANK: WordEntry[] = [...WORD_BANK_CORE, ...WORD_BANK_BLACKBOOK]
+/** The bundled entries: the hand-picked set above, then the Blackbook pages, then the vocabulary magazines (each de-duplicated against the ones before). */
+export const WORD_BANK: WordEntry[] = [...WORD_BANK_CORE, ...WORD_BANK_BLACKBOOK, ...WORD_BANK_MAGAZINE]

@@ -1,5 +1,6 @@
 import type { BankEntry } from '../lib/types'
 import { IDIOMS_BLACKBOOK } from './idiomsBlackbook'
+import { IDIOMS_MAGAZINE } from './idiomsMagazine'
 
 const IDIOMS_CORE: BankEntry[] = [
   // Easy
@@ -159,5 +160,5 @@ const IDIOMS_CORE: BankEntry[] = [
   { id: 'wind-out-of-sails', term: "Take the wind out of someone's sails", meaning: 'To suddenly make someone feel less confident or enthusiastic', difficulty: 'hard', hint: "Think of deflating someone's momentum", example: 'The harsh criticism took the wind out of her sails.', example2: "When the teacher pointed out one tiny error, it took the wind out of the proud boy's sails.", createdAt: '2026-01-01T00:00:00.000Z' },
 ]
 
-/** The bundled entries: the hand-picked set above, then everything transcribed from the Blackbook pages (de-duplicated against it). */
-export const IDIOMS_BANK: BankEntry[] = [...IDIOMS_CORE, ...IDIOMS_BLACKBOOK]
+/** The bundled entries: the hand-picked set above, then the Blackbook pages, then the vocabulary magazines (each de-duplicated against the ones before). */
+export const IDIOMS_BANK: BankEntry[] = [...IDIOMS_CORE, ...IDIOMS_BLACKBOOK, ...IDIOMS_MAGAZINE]

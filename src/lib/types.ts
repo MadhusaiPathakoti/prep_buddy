@@ -47,6 +47,9 @@ export interface BankEntry {
    * matching synonym/antonym word).
    */
   definition?: string
+  /** Words with a similar / the opposite meaning, shown under the meaning in the library. Vocabulary only. */
+  synonyms?: string[]
+  antonyms?: string[]
   /**
    * ISO timestamp of when this entry was added. Optional since older banks/entries predate
    * this field; a missing value is treated as "not recent" by freshness filtering.

@@ -304,6 +304,16 @@ export default function BankLibrary({ bank, bankKey, backTo, backLabel, title, n
               ) : (
                 <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{w.meaning}</p>
               )}
+              {!!w.synonyms?.length && (
+                <p className="mt-2 text-xs text-slate-600 dark:text-slate-300">
+                  <span className="font-semibold text-emerald-700 dark:text-emerald-300">Synonyms:</span> {w.synonyms.join(', ')}
+                </p>
+              )}
+              {!!w.antonyms?.length && (
+                <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">
+                  <span className="font-semibold text-rose-700 dark:text-rose-300">Antonyms:</span> {w.antonyms.join(', ')}
+                </p>
+              )}
               {(() => {
                 const examples = examplesOf(w)
                 const keyWord = pronounce === 'meaning' ? w.meaning : w.term

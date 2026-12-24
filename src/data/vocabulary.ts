@@ -1,6 +1,7 @@
 import type { BankEntry } from '../lib/types'
+import { VOCAB_MAGAZINE } from './magazineWords'
 
-export const VOCAB_BANK: BankEntry[] = [
+const VOCAB_CORE: BankEntry[] = [
   // Easy
   { id: 'abundant', term: 'Abundant', meaning: 'Existing in large quantities; plentiful', difficulty: 'easy', partOfSpeech: 'adj', hint: 'Opposite of scarce', example: 'The region has abundant natural resources.', createdAt: '2026-01-01T00:00:00.000Z' },
   { id: 'benevolent', term: 'Benevolent', meaning: 'Kind and generous', difficulty: 'easy', partOfSpeech: 'adj', hint: 'Think of a "benefactor"', example: 'She was known for her benevolent nature.', createdAt: '2026-01-01T00:00:00.000Z' },
@@ -307,3 +308,6 @@ export const VOCAB_BANK: BankEntry[] = [
   { id: 'lugubrious', term: 'Lugubrious', meaning: 'Looking or sounding sad and dismal', difficulty: 'hard', partOfSpeech: 'adj', hint: 'Mournful', example: 'He wore a lugubrious expression at the funeral.', createdAt: '2026-01-01T00:00:00.000Z' },
   { id: 'mercurial', term: 'Mercurial', meaning: 'Subject to sudden or unpredictable changes of mood', difficulty: 'hard', partOfSpeech: 'n', hint: 'Volatile in temperament', example: 'Her mercurial moods made her hard to work with.', createdAt: '2026-01-01T00:00:00.000Z' },
 ]
+
+/** The bundled entries: the hand-picked set above, then the words from the vocabulary magazines (de-duplicated against it). */
+export const VOCAB_BANK: BankEntry[] = [...VOCAB_CORE, ...VOCAB_MAGAZINE]

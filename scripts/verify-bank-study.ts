@@ -9,6 +9,7 @@
 import { IDIOMS_BANK } from '../src/data/idioms'
 import { ONE_WORD_BANK } from '../src/data/oneWordSubstitutes'
 import { PHRASAL_VERBS_BANK } from '../src/data/phrasalVerbs'
+import { VOCAB_BANK } from '../src/data/vocabulary'
 import { WORD_BANK } from '../src/data/wordBank'
 import { buildReviseQuestions, createBankStudy, createStatsStore, examplesOf, pickRevisionEntries, tooSimilar } from '../src/lib/bankStudy'
 import { pickRandomUnlearned } from '../src/lib/dailyLearn'
@@ -75,6 +76,27 @@ for (const { name, bank, ows } of banks) {
     })
     check(`${name}: both examples use the answer word`, missing.length <= 12, `${missing.length}: ${missing.slice(0, 8).map((e) => e.id).join(', ')}`)
   }
+}
+
+console.log('== vocabulary')
+{
+  const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[^a-z]/g, '')
+  const terms = VOCAB_BANK.map((e) => norm(e.term))
+  check(`${VOCAB_BANK.length} words, ids unique`, new Set(VOCAB_BANK.map((e) => e.id)).size === VOCAB_BANK.length)
+  check('no word appears twice', new Set(terms).size === terms.length, terms.filter((t, i) => terms.indexOf(t) !== i).slice(0, 5).join(', '))
+  const bad = VOCAB_BANK.filter(
+    (e) =>
+      !/^[a-z0-9-]{1,120}$/.test(e.id) || e.id.startsWith('custom-') ||
+      !e.term.trim() || e.term.length >= 100 || !e.meaning.trim() || !e.example.trim() || !e.partOfSpeech || !e.hint || e.hint.length >= 300 ||
+      !['easy', 'medium', 'hard'].includes(e.difficulty) ||
+      /[\u0900-\u097f\ufffd]/.test(JSON.stringify(e)),
+  )
+  check('every word has the required fields within the size limits', bad.length === 0, bad.slice(0, 5).map((e) => e.id).join(', '))
+  const listed = VOCAB_BANK.filter((e) => e.synonyms || e.antonyms)
+  const clash = listed.filter((e) => [...(e.synonyms ?? []), ...(e.antonyms ?? [])].some((s) => norm(s) === norm(e.term)) || e.synonyms?.some((s) => e.antonyms?.includes(s)))
+  check(`${listed.length} words list synonyms / antonyms, none of them the word itself or on both lists`, listed.length > 0 && clash.length === 0, clash.slice(0, 5).map((e) => e.id).join(', '))
+  const leaks = listed.filter((e) => norm(e.hint).includes(norm(e.term)))
+  check('no magazine hint contains its own word', leaks.length === 0, leaks.slice(0, 5).map((e) => e.id).join(', '))
 }
 
 console.log('== synonyms / antonyms word bank')

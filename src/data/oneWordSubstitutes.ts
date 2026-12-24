@@ -1,5 +1,6 @@
 import type { BankEntry } from '../lib/types'
 import { ONE_WORD_BLACKBOOK } from './oneWordBlackbook'
+import { ONE_WORD_MAGAZINE } from './oneWordMagazine'
 
 /**
  * Unlike vocabulary/idioms, here `term` is the descriptive phrase and `meaning` is the
@@ -164,5 +165,5 @@ const ONE_WORD_CORE: BankEntry[] = [
   { id: 'botanist', term: 'A person who studies plants', meaning: 'Botanist', difficulty: 'hard', hint: 'A plant scientist', example: 'The botanist catalogued hundreds of rare orchids.', example2: "The botanist planted a garden to study how ferns grow in shade.", createdAt: '2026-01-01T00:00:00.000Z' },
 ]
 
-/** The bundled entries: the hand-picked set above, then everything transcribed from the Blackbook pages (de-duplicated against it). */
-export const ONE_WORD_BANK: BankEntry[] = [...ONE_WORD_CORE, ...ONE_WORD_BLACKBOOK]
+/** The bundled entries: the hand-picked set above, then the Blackbook pages, then the vocabulary magazines (each de-duplicated against the ones before). */
+export const ONE_WORD_BANK: BankEntry[] = [...ONE_WORD_CORE, ...ONE_WORD_BLACKBOOK, ...ONE_WORD_MAGAZINE]
