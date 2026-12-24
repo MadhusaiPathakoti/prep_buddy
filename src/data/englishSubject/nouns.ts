@@ -1,0 +1,146 @@
+import { err, imp, pick, topic } from './types'
+
+export default topic({
+  id: 'nouns',
+  title: 'Nouns & Number',
+  icon: '🧮',
+  group: 'grammar',
+  summary: 'Countable or not, singular or plural, and the noun forms that follow "one of", numbers and quantities.',
+  idea: [
+    'Some things can be counted: one *loan*, two *loans*. Some cannot: we do not say "two informations". This one difference controls the plural **-s**, the article **a/an**, and words like **many/much** and **few/little**.',
+    'The exam picks everyday words that Indian speakers often count by mistake: *advices, furnitures, equipments, informations, staffs*.',
+  ],
+  method: {
+    name: 'Can I count it?',
+    steps: [
+      'Pick each noun and ask: can I say "one …, two …"?',
+      'If not: no -s, no "a/an", no "many/few".',
+      'After "one of", "a number of", "various", "these", "several": the noun must be plural.',
+      'When a number and noun come BEFORE another noun (a five-year plan), the first noun loses its -s.',
+    ],
+  },
+  table: {
+    title: 'Never add -s to these',
+    head: ['Uncountable word', 'How to count it'],
+    rows: [
+      ['information, advice, news', 'a piece of advice, two pieces of information'],
+      ['furniture, equipment, machinery, luggage', 'an item of furniture, a piece of equipment'],
+      ['work, research, evidence, knowledge', 'a piece of work, some research, much evidence'],
+      ['money, traffic, poetry, scenery', 'a sum of money, heavy traffic'],
+      ['staff (as a group)', 'staff members, members of staff'],
+    ],
+  },
+  rules: [
+    {
+      id: 'uncountable',
+      title: 'Uncountable nouns take no -s and no a/an',
+      say: 'Information, advice, furniture, equipment, luggage, machinery, evidence and research are always singular.',
+      pattern: 'information, advice, furniture, equipment → no -s, singular verb',
+      trap: 'The meaning is "many things", so an -s slips in.',
+      pairs: [
+        ['The bank bought new furnitures for the lobby.', 'The bank bought new furniture for the lobby.', '"Furniture" has no plural.'],
+        ['He gave me a good advice.', 'He gave me a good piece of advice.', 'No "a" directly with "advice".'],
+        ['The informations were shared with the police.', 'The information was shared with the police.', 'No -s, and a singular verb.'],
+      ],
+    },
+    {
+      id: 'after-one-of',
+      title: 'Plural noun after one of, each of, a number of, various',
+      say: 'These phrases pick from a group, and a group has more than one member. So the noun is plural.',
+      pattern: 'one of the / each of the / a number of / various / several + PLURAL noun',
+      trap: '"One" makes you write a singular noun.',
+      pairs: [
+        ['It is one of the busiest airport in Asia.', 'It is one of the busiest airports in Asia.', 'One out of many airports.'],
+        ['Various factor led to the delay.', 'Various factors led to the delay.', '"Various" needs a plural noun.'],
+        ['Each of the applicant must sign.', 'Each of the applicants must sign.', '"Each of the" + plural noun. (But: each applicant.)'],
+      ],
+    },
+    {
+      id: 'compound-number',
+      title: 'A five-year plan, not a five-years plan',
+      say: 'When a number and a noun work together as an adjective before another noun, the first noun stays singular.',
+      pattern: 'number-singular noun + noun: a ten-day tour, a 500-rupee note',
+      trap: 'The number is more than one, so -s looks right.',
+      pairs: [
+        ['The company signed a three-years contract.', 'The company signed a three-year contract.', '"Three-year" describes the contract.'],
+        ['She lost a five-hundred-rupees note.', 'She lost a five-hundred-rupee note.', '"Rupee" stays singular here.'],
+        ['The contract is for three year.', 'The contract is for three years.', 'No noun follows, so the plural is right here.'],
+      ],
+    },
+    {
+      id: 'hundreds',
+      title: 'Two hundred / hundreds of',
+      say: 'After an exact number, do not add -s to hundred, thousand, lakh, crore, dozen. Without an exact number, use the plural + of.',
+      pattern: 'five thousand people; thousands of people',
+      trap: 'Both forms are mixed: "five thousands people", "thousand of people".',
+      pairs: [
+        ['Nearly two thousands people applied.', 'Nearly two thousand people applied.', 'Exact number: no -s.'],
+        ['Thousand of people lined the streets.', 'Thousands of people lined the streets.', 'No exact number: thousands of.'],
+        ['The project cost five crores rupees.', 'The project cost five crore rupees.', 'Exact number: crore.'],
+      ],
+    },
+    {
+      id: 'much-many',
+      title: 'Many / much, few / little, fewer / less, number / amount',
+      say: 'Use many, few, fewer and number with things you can count. Use much, little, less and amount with things you cannot.',
+      pattern: 'many / few / fewer / number of + plural; much / little / less / amount of + uncountable',
+      trap: '"Less" and "amount" are used with people or things that can be counted.',
+      pairs: [
+        ['Less customers visit branches now.', 'Fewer customers visit branches now.', 'Customers can be counted.'],
+        ['A large amount of students failed.', 'A large number of students failed.', 'Students can be counted.'],
+        ['How many money do you need?', 'How much money do you need?', 'Money cannot be counted (rupees can).'],
+      ],
+    },
+    {
+      id: 'few-a-few',
+      title: 'Few / a few, little / a little',
+      say: '"A few" and "a little" mean some (positive). "Few" and "little" mean almost none (negative).',
+      pattern: 'few = hardly any; a few = some; the few = all of that small number',
+      trap: 'The tone of the rest of the sentence decides, and you do not read it.',
+      pairs: [
+        ['A few people trust him, so he has no support.', 'Few people trust him, so he has no support.', 'No support, so almost nobody trusts him.'],
+        ['We still have little time, so do not hurry.', 'We still have a little time, so do not hurry.', 'There is some time.'],
+        ['Little care would have saved the project.', 'A little care would have saved the project.', 'Some care was needed.'],
+      ],
+    },
+    {
+      id: 'possessive',
+      title: "Apostrophe: the manager's, the workers'",
+      say: "Add 's to a singular noun and only an apostrophe to a plural noun ending in -s. Time words take it too: a week's leave, two weeks' leave.",
+      pattern: "singular + 's; plural -s + '",
+      trap: "The noun is plural but written with 's, or the apostrophe is missing.",
+      pairs: [
+        ["He has taken two week's leave.", "He has taken two weeks' leave.", 'Two weeks is plural, so the apostrophe comes after s.'],
+        ['The government accepted the farmers demand.', "The government accepted the farmers' demand.", 'The demand belongs to the farmers.'],
+        ["The childrens' books are on sale.", "The children's books are on sale.", '"Children" is already plural without -s.'],
+      ],
+    },
+  ],
+  asked: [
+    { type: 'Error detection', how: 'A singular noun after "one of the", or an -s on an uncountable noun.' },
+    { type: 'Fillers', how: 'few / a few / little / a little, chosen by the tone of the sentence.' },
+    { type: 'Find the word in the wrong number', how: 'Some Clerk Mains papers asked for a singular-to-plural change in a sentence.' },
+  ],
+  traps: [
+    ['one of the, each of the, various, several', 'Plural noun.'],
+    ['information, advice, furniture, equipment, evidence', 'No -s, no a/an.'],
+    ['number + noun + noun', 'Middle noun singular: a two-day trip.'],
+    ['less, amount, much, little', 'Only with things you cannot count.'],
+    ['hundred, thousand, crore', 'With an exact figure, no -s.'],
+  ],
+  questions: [
+    err('after-one-of', ['Tourism remains one of', 'the largest source of income', 'for families living', 'along the coast.'], 1, 'After "one of" the noun is plural: "the largest sources of income".'),
+    err('uncountable', ['The hospital has ordered', 'modern equipments worth', 'nearly two crore rupees', 'for its new wing.'], 1, '"Equipment" has no plural: "modern equipment worth".'),
+    err('compound-number', ['The trainees will attend', 'a two-weeks workshop', 'on cyber safety', 'before they join their branches.'], 1, 'Before another noun, the first noun stays singular: "a two-week workshop".'),
+    err('hundreds', ['Thousands of commuters', 'were stranded for hours', 'because heavy rain had flooded', 'three of the main roads.'], 4, '"Thousands of commuters" has no exact figure, so the plural is right. No error.'),
+    imp('much-many', 'The new form asks for [[less details than]] the old one, so it can be filled in five minutes.', ['lesser details than', 'fewer details than', 'few details than', 'least details than'], 1, 'Details can be counted, so use "fewer", and "than" needs the comparing form.'),
+    pick('few-a-few', 'The lecture was so difficult that ______ students could follow it, and most left early.', ['a few', 'few', 'little', 'a little', 'much'], 1, 'Most left early, so almost nobody followed it: "few". Students can be counted, so "little" is wrong.'),
+    pick(
+      'uncountable',
+      'Which of the following sentences is grammatically correct?',
+      ['The police collected several evidences from the site.', 'She gave us many useful advices.', 'All the luggage was checked twice at the airport.', 'The informations on the website are old.', 'New machineries have been installed in the plant.'],
+      2,
+      'Evidence, advice, information, machinery and luggage cannot take -s. Only the sentence with "luggage was" follows this.',
+    ),
+  ],
+})

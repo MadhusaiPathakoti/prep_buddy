@@ -3,6 +3,13 @@ import { getSummary } from '../lib/storage'
 
 export const ENGLISH_GAMES = [
   {
+    id: 'english-subject',
+    title: 'Learn English',
+    description: 'The most asked English topics of SBI and IBPS exams, one chapter at a time: simple rules, exam traps, examples and new AI practice questions. Mark chapters as learnt, then revise them in a game.',
+    to: '/english/subject',
+    icon: '🎓',
+  },
+  {
     id: 'daily-checklist',
     title: 'Daily Checklist',
     description: "Upload each day's checklist PDF and learn its synonyms, antonyms, vocabulary, idioms, phrasal verbs and one-word substitutes. Play any day again, with your full history.",

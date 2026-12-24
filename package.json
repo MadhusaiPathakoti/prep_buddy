@@ -33,6 +33,8 @@
     "verify:checklist": "tsx scripts/verify-checklist.ts",
     "verify:editorial": "tsx scripts/verify-editorial.ts",
     "verify:perfection": "tsx scripts/verify-perfection.ts",
+    "build:english-topics": "tsx scripts/build-english-topics.ts",
+    "verify:english-subject": "tsx scripts/verify-english-subject.ts",
     "verify:usersync": "tsx scripts/verify-user-sync.ts",
     "verify:vedic": "tsx scripts/verify-vedic.ts",
     "verify:surds": "tsx scripts/verify-surds.ts",

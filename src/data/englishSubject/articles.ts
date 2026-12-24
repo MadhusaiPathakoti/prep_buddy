@@ -1,0 +1,141 @@
+import { err, imp, pick, topic } from './types'
+
+export default topic({
+  id: 'articles',
+  title: 'Articles & Determiners',
+  icon: '🅰️',
+  group: 'grammar',
+  summary: 'A, an, the or nothing: is it one of many, or the one we both know?',
+  idea: [
+    'Use **a/an** when you mean **any one** and the listener does not know which one: *I opened **an** account.* Use **the** when both of you know which one: ***The** account is now active.*',
+    'Use **no article** when you speak about things in general: ***Banks** lend money.* ***Honesty** is valuable.*',
+    'Two quick facts solve most questions. A single countable noun can almost never stand alone: it needs a, an, the, my, this and so on. And a/an depends on the **sound**, not on the letter.',
+  ],
+  method: {
+    name: 'Three questions',
+    steps: [
+      'Is the noun countable and singular? Then it must have an article (or my, this, each…).',
+      'Do we know which one? Yes → the. No → a/an.',
+      'Is it plural or uncountable, and general? → no article.',
+      'For a/an, say the next word aloud. A vowel SOUND takes "an".',
+    ],
+  },
+  table: {
+    title: 'The or nothing?',
+    head: ['Use "the"', 'Use no article'],
+    rows: [
+      ['the best, the first, the only, the same', 'most people, next week, last year'],
+      ['the Ganga, the Himalayas, the Indian Ocean', 'India, Mumbai, Mount Everest'],
+      ['the USA, the UK, the Netherlands', 'France, Japan, Asia'],
+      ['the rich, the poor, the unemployed', 'poor people, rich families'],
+      ['the Reserve Bank of India, the United Nations', 'SBI, NABARD (short names said as words or letters are usually bare)'],
+    ],
+  },
+  rules: [
+    {
+      id: 'a-an',
+      title: 'A or an: listen to the sound',
+      say: 'Use "an" before a vowel sound and "a" before a consonant sound. Silent h → an hour. "U" that sounds like "you" → a university.',
+      pattern: 'an hour, an MBA, an honest man; a university, a one-time password, a European',
+      trap: 'The spelling starts with a vowel but the sound does not, or the other way round.',
+      pairs: [
+        ['He waited for a hour at the counter.', 'He waited for an hour at the counter.', 'The h is silent: "our".'],
+        ['She studies at an university in Pune.', 'She studies at a university in Pune.', 'It sounds like "you-niversity".'],
+        ['He is a MBA from a reputed college.', 'He is an MBA from a reputed college.', 'M is said "em", a vowel sound.'],
+      ],
+    },
+    {
+      id: 'missing',
+      title: 'A single countable noun needs an article',
+      say: 'You cannot say "He is manager" or "She bought car". One countable thing needs a, an or the.',
+      pattern: 'He is A manager; She bought A car',
+      trap: 'The missing word is small, and the sentence still makes sense.',
+      pairs: [
+        ['She works as cashier in a hotel.', 'She works as a cashier in a hotel.', 'One cashier needs "a".'],
+        ['It was difficult decision for the board.', 'It was a difficult decision for the board.', '"Decision" is countable.'],
+        ['He made mistake in the form.', 'He made a mistake in the form.', '"Mistake" is countable.'],
+      ],
+    },
+    {
+      id: 'the-known',
+      title: 'Use "the" for the one we know',
+      say: 'Use "the" for something already mentioned, something made clear by "of…" or "that…", and things that are the only one of their kind.',
+      pattern: 'I saw a car. THE car was red; the capital of France; the sun',
+      trap: '"A" is used although the "of" phrase tells us exactly which one.',
+      pairs: [
+        ['He is a chairman of our bank.', 'He is the chairman of our bank.', 'There is only one chairman.'],
+        ['A purpose of this meeting is to elect a leader.', 'The purpose of this meeting is to elect a leader.', '"Of this meeting" makes it known.'],
+        ['She bought a phone, but a phone stopped working.', 'She bought a phone, but the phone stopped working.', 'The second time, we know which phone.'],
+      ],
+    },
+    {
+      id: 'superlative',
+      title: 'The + best, first, only, same',
+      say: 'The highest degree (best, largest, most useful) and first, last, only, same take "the". If my/his/its is already there, do not add "the".',
+      pattern: 'the most popular; the first; the same; his best (no "the")',
+      trap: '"The" is missing before "most + adjective".',
+      pairs: [
+        ['This is most popular scheme of the bank.', 'This is the most popular scheme of the bank.', 'the + most + adjective.'],
+        ['He is only person who knows the code.', 'He is the only person who knows the code.', 'the only.'],
+        ['It was the his best speech.', 'It was his best speech.', '"His" already does the job.'],
+      ],
+    },
+    {
+      id: 'general',
+      title: 'No article for general things',
+      say: 'Plural nouns and uncountable nouns take no article when you mean them in general. Also no "the" before school, hospital, prison, bed when they are used for their main purpose.',
+      pattern: 'Honesty is … ; Banks are … ; go to school (as a student)',
+      trap: '"The" is added before an idea such as education, poverty or inflation.',
+      pairs: [
+        ['The honesty is the best policy.', 'Honesty is the best policy.', 'Honesty in general.'],
+        ['The inflation hurts everyone.', 'Inflation hurts everyone.', 'Inflation in general. (But: the inflation of last year.)'],
+        ['He was sent to the prison for fraud.', 'He was sent to prison for fraud.', 'He went as a prisoner, which is its main purpose.'],
+      ],
+    },
+    {
+      id: 'names',
+      title: 'The with names',
+      say: 'Use "the" with rivers, seas, mountain ranges, groups of islands, newspapers and countries whose name has "states", "kingdom" or "republic". No "the" with most countries, cities or single mountains.',
+      pattern: 'the Ganga, the Alps, the USA; India, Mount Everest',
+      trap: 'One name with "the" and one name without it are placed together.',
+      pairs: [
+        ['He sailed across Atlantic Ocean.', 'He sailed across the Atlantic Ocean.', 'Oceans take "the".'],
+        ['She moved to the Canada last year.', 'She moved to Canada last year.', 'No article with most countries.'],
+        ['Ganga is a holy river.', 'The Ganga is a holy river.', 'Rivers take "the".'],
+      ],
+    },
+    {
+      id: 'the-adjective',
+      title: 'The poor, the elderly',
+      say: '"The" + adjective means all people of that kind. It is plural, so the verb is plural. Do not add -s to the adjective.',
+      pattern: 'the poor ARE; the unemployed NEED',
+      trap: 'It looks like one word, so a singular verb is used.',
+      pairs: [
+        ['The poor is the first to suffer.', 'The poor are the first to suffer.', 'The poor = poor people.'],
+        ['The scheme helps the elderlies.', 'The scheme helps the elderly.', 'No -s.'],
+        ['Unemployed need training.', 'The unemployed need training.', '"The" is needed.'],
+      ],
+    },
+  ],
+  asked: [
+    { type: 'Error detection', how: 'An article is missing before a singular noun, or "the" is missing before a superlative.' },
+    { type: 'Fillers', how: 'A double blank such as "______ honest officer … ______ university".' },
+    { type: 'Which sentences are correct?', how: 'One of the three sentences often has only an article mistake, so read slowly.' },
+  ],
+  traps: [
+    ['hour, honest, heir, MBA, FIR', 'an.'],
+    ['university, useful, one-time, European', 'a.'],
+    ['most, best, first, only, same', 'the.'],
+    ['single countable noun with nothing before it', 'Something is missing.'],
+    ['the + adjective (the poor)', 'Plural verb.'],
+  ],
+  questions: [
+    err('superlative', ['Solar power is now', 'one of cheapest ways', 'to supply electricity', 'to distant villages.'], 1, 'A superlative needs "the": "one of the cheapest ways".'),
+    err('a-an', ['The lawyer said that', 'it would take', 'at least a hour', 'to read the agreement.'], 2, 'The h in "hour" is silent: "at least an hour".'),
+    err('the-adjective', ['Critics argue that', 'the wealthy benefits more', 'from the tax cut', 'than ordinary workers do.'], 1, '"The wealthy" means wealthy people, so it is plural: "the wealthy benefit more".'),
+    err('names', ['The expedition crossed', 'the Pacific Ocean', 'and reached Japan', 'in less than three months.'], 4, '"The Pacific Ocean" takes "the" and "Japan" does not. No error.'),
+    imp('missing', 'After ten years in the army, he took a job [[as security officer]] at a private hospital.', ['as the security officers', 'as a security officer', 'as an security officer', 'like security officer'], 1, 'One countable noun needs an article: "as a security officer".'),
+    pick('a-an', 'He received ______ one-time password and then spoke to ______ agent who solved the problem.', ['a … an', 'an … an', 'an … a', 'a … a', 'the … a'], 0, '"One" begins with a "w" sound, so "a"; "agent" begins with a vowel sound, so "an".'),
+    pick('general', '______ is often called the enemy of saving, because money loses value every year.', ['The inflation', 'An inflation', 'Inflation', 'Inflations', 'The inflations'], 2, 'Inflation in general is uncountable and takes no article.'),
+  ],
+})

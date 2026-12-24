@@ -119,6 +119,10 @@ const EditorialPlay = lazyPage(() => import('./pages/editorial/EditorialPlay'))
 const EditorialBanks = lazyPage(() => import('./pages/editorial/EditorialBanks'))
 const EditorialRevise = lazyPage(() => import('./pages/editorial/EditorialRevise'))
 const EditorialGame = lazyPage(() => import('./pages/editorial/games/EditorialGame'))
+const SubjectHome = lazyPage(() => import('./pages/englishSubject/SubjectHome'))
+const SubjectTopic = lazyPage(() => import('./pages/englishSubject/TopicPage'))
+const SubjectPractice = lazyPage(() => import('./pages/englishSubject/TopicPractice'))
+const SubjectGame = lazyPage(() => import('./pages/englishSubject/SubjectGame'))
 const PerfectionHome = lazyPage(() => import('./pages/perfection/PerfectionHome'))
 const PerfectionDay = lazyPage(() => import('./pages/perfection/PerfectionDay'))
 const PerfectionPlay = lazyPage(() => import('./pages/perfection/PerfectionPlay'))
@@ -320,6 +324,10 @@ const routeTree = (
           <Route path="/quant/divisibility" element={<Divisibility />} />
           <Route path="/quant/percent-degree" element={<PercentDegree />} />
           <Route path="/english" element={<English />} />
+          <Route path="/english/subject" element={<SubjectHome />} />
+          <Route path="/english/subject/game" element={<SubjectGame />} />
+          <Route path="/english/subject/:topic" element={<SubjectTopic />} />
+          <Route path="/english/subject/:topic/practice" element={<SubjectPractice />} />
           <Route path="/english/vocabulary" element={<VocabularyHub />} />
           <Route path="/english/vocabulary/library" element={<VocabLibrary />} />
           <Route path="/english/vocabulary/quiz" element={<VocabQuiz />} />

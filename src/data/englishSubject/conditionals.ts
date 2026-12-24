@@ -1,0 +1,130 @@
+import { err, imp, pick, topic } from './types'
+
+export default topic({
+  id: 'conditionals',
+  title: 'Conditionals & Subjunctive',
+  icon: '🔀',
+  group: 'grammar',
+  summary: 'If this, then that: three fixed patterns, plus wish, as if, and "recommend that he be".',
+  idea: [
+    'A conditional has two parts: the **condition** (the if-part) and the **result**. The two parts are a matched set. If you know one part, the other is already decided.',
+    '**Possible:** If it *rains*, we *will stay*. **Imaginary now:** If I *had* wings, I *would fly*. **Too late, past:** If he *had studied*, he *would have passed*.',
+    'The golden rule: **never put will or would in the if-part**.',
+  ],
+  method: {
+    name: 'Match the set',
+    steps: [
+      'Find if, unless, had, were, wish, as if.',
+      'Look at the verb in the if-part: present, past, or had + V3?',
+      'present → will; past → would + V1; had + V3 → would have + V3.',
+      'See demand, suggest, recommend, insist + that? The verb after it is plain: he BE, she GO.',
+    ],
+  },
+  table: {
+    title: 'The matched sets',
+    head: ['Meaning', 'If-part', 'Result part'],
+    rows: [
+      ['Always true', 'If you heat ice (present)', 'it melts (present)'],
+      ['Possible in the future', 'If he comes (present)', 'I will tell him (will + V1)'],
+      ['Imaginary now', 'If I had time / were rich (past)', 'I would travel (would + V1)'],
+      ['Impossible, already past', 'If he had come (had + V3)', 'I would have told him (would have + V3)'],
+    ],
+  },
+  rules: [
+    {
+      id: 'first',
+      title: 'Possible: if + present, will + verb',
+      say: 'For something that may really happen, use the present in the if-part and "will" in the result.',
+      pattern: 'If + V1 / V1-s, … will / can / may + V1',
+      trap: '"Will" appears in both parts.',
+      pairs: [
+        ['If you will apply today, you will get a discount.', 'If you apply today, you will get a discount.', 'No "will" in the if-part.'],
+        ['If the rate falls, more people would borrow.', 'If the rate falls, more people will borrow.', 'present → will.'],
+        ['The bank will act if the customer will complain.', 'The bank will act if the customer complains.', 'The if-part can come second. The rule is the same.'],
+      ],
+    },
+    {
+      id: 'second',
+      title: 'Imaginary now: if + past, would + verb',
+      say: 'For something not true now, use the past form, although the meaning is present. Use "were" for everyone: if I were, if he were.',
+      pattern: 'If + V2 / were, … would / could + V1',
+      trap: '"Was" or "will" is used.',
+      pairs: [
+        ['If I was the manager, I would change this rule.', 'If I were the manager, I would change this rule.', 'I am not the manager: imaginary → were.'],
+        ['If she had more staff, she will finish early.', 'If she had more staff, she would finish early.', 'past → would.'],
+        ['If they would pay more, workers would stay.', 'If they paid more, workers would stay.', 'No "would" in the if-part.'],
+      ],
+    },
+    {
+      id: 'third',
+      title: 'Too late: if + had + V3, would have + V3',
+      say: 'For a past that did not happen, use had + V3 in the if-part and would have + V3 in the result.',
+      pattern: 'If + had + V3, … would have / could have + V3',
+      trap: '"Would have" is put in the if-part. This is a very common trap in the papers.',
+      pairs: [
+        ['If he would have called, I would have helped him.', 'If he had called, I would have helped him.', 'If-part: had + V3.'],
+        ['If the guard had been alert, the theft would be prevented last night.', 'If the guard had been alert, the theft would have been prevented last night.', 'Past result → would have + V3.'],
+        ['If they had checked the file, they would find the mistake that day.', 'If they had checked the file, they would have found the mistake that day.', 'had + V3 → would have + V3.'],
+      ],
+    },
+    {
+      id: 'no-if',
+      title: 'When "if" disappears: Had he, Were I, Should you',
+      say: 'You can drop "if" and put had, were or should first. The meaning and the result part stay the same. Do not keep "if" as well.',
+      pattern: 'Had he known = If he had known; Should you need = If you need',
+      trap: '"If" is kept too, or the result part does not match.',
+      pairs: [
+        ['Had he applied earlier, he will have got the loan.', 'Had he applied earlier, he would have got the loan.', 'Had + V3 → would have + V3.'],
+        ['If had I known, I would have come.', 'Had I known, I would have come.', 'Use either "if" or the change of order, not both.'],
+        ['Should you needed help, call us.', 'Should you need help, call us.', 'should + plain verb.'],
+      ],
+    },
+    {
+      id: 'subjunctive',
+      title: 'Recommend, demand, insist + that + plain verb',
+      say: 'After suggest, recommend, demand, insist, propose, order, and after "it is essential / important that", use the plain verb for everybody: he go, she be. No -s, no was.',
+      pattern: 'recommend that he BE; demand that she RESIGN',
+      trap: 'The subject is singular, so -s is added.',
+      pairs: [
+        ['The panel recommended that the clerk is suspended.', 'The panel recommended that the clerk be suspended.', 'Plain verb: be.'],
+        ['They demanded that the minister resigns.', 'They demanded that the minister resign.', 'Plain verb, no -s.'],
+        ['It is essential that every member attends the meeting.', 'It is essential that every member attend the meeting.', 'Formal rule: plain verb after "essential that".'],
+      ],
+    },
+    {
+      id: 'wish',
+      title: 'Wish, as if, it is time',
+      say: 'These speak about something not real, so move one step back in time. Unreal now → past (were). Unreal past → had + V3.',
+      pattern: 'I wish I WERE; as if he WERE; it is time we LEFT',
+      trap: 'The present tense or "was" is used because the meaning is now.',
+      pairs: [
+        ['He behaves as if he is the owner.', 'He behaves as if he were the owner.', 'He is not the owner: were.'],
+        ['I wish I have more time.', 'I wish I had more time.', 'Unreal now → past.'],
+        ['It is high time the bank updates its app.', 'It is high time the bank updated its app.', '"It is high time" + past.'],
+      ],
+    },
+  ],
+  asked: [
+    { type: 'Error detection', how: '"Would have" inside the if-part, or the two parts do not match.' },
+    { type: 'Which sentences are correct?', how: 'One of the sentences often begins with "Had" or uses "recommended that … be".' },
+    { type: 'Match the columns', how: 'Column I: "Had the bank acted earlier,". Column II: "the loss would have been avoided."' },
+    { type: 'Sentence improvement', how: 'The options differ only in will / would / would have.' },
+  ],
+  traps: [
+    ['if … will / would (same part)', 'Wrong. Remove will/would.'],
+    ['Had + subject + V3 at the start', 'Result = would have + V3.'],
+    ['suggest, demand, recommend, insist + that', 'Plain verb.'],
+    ['as if, wish', 'were / had, not is / have.'],
+    ['it is high time', 'Past form.'],
+    ['unless', 'Already means "if not".'],
+  ],
+  questions: [
+    err('third', ['If the airport staff', 'would have informed the passengers,', 'they would have booked', 'rooms in a nearby hotel.'], 1, 'No "would" in the if-part: "had informed the passengers".'),
+    err('subjunctive', ['The inquiry committee', 'has recommended that', 'the contractor pays', 'for all the repairs.'], 2, 'After "recommended that", use the plain verb: "the contractor pay".'),
+    err('wish', ['The new trainee gives orders', 'to senior colleagues', 'as if he is', 'the head of the department.'], 2, 'It is not real, so "as if he were".'),
+    err('no-if', ['Had the pilot ignored', 'the warning light,', 'the plane would have', 'run out of fuel.'], 4, '"Had … ignored" matches "would have run". No error.'),
+    imp('first', 'If the monsoon [[will arrive on time]], the price of vegetables will come down by August.', ['would arrive on time', 'arrives on time', 'arrived on time', 'had arrived on time'], 1, 'The result has "will", so the if-part takes the present: "arrives".'),
+    pick('second', 'If the city ______ a better drainage system, its streets would not flood every year.', ['has', 'had', 'will have', 'would have', 'had had'], 1, '"Would not flood every year" is imaginary now, so the if-part takes the past: "had".'),
+    pick('no-if', '______ the fire alarm worked, everyone would have left the building in time.', ['If', 'Had', 'Should', 'Were', 'Unless'], 1, '"Would have left" needs "If the alarm had worked", which can be written "Had the alarm worked".'),
+  ],
+})

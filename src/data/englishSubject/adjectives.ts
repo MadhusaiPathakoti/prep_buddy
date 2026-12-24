@@ -1,0 +1,153 @@
+import { err, imp, pick, topic } from './types'
+
+export default topic({
+  id: 'adjectives-adverbs',
+  title: 'Adjectives, Adverbs & Comparison',
+  icon: '📏',
+  group: 'grammar',
+  summary: 'Quick or quickly, better or best, and how to compare two things without doubling up.',
+  idea: [
+    'An **adjective** describes a noun: a **quick** reply. An **adverb** describes a verb, an adjective or another adverb: he replied **quickly**. Many adverbs are the adjective + **-ly**.',
+    'To compare **two** things, use **-er** or **more** + *than*. To pick **one from three or more**, use **the** + **-est** or **most**.',
+    'The exam makes two kinds of mistakes: the wrong type of word (quick for quickly), or the comparison done twice (more better).',
+  ],
+  method: {
+    name: 'What does it describe?',
+    steps: [
+      'Draw an arrow from the describing word to the word it describes.',
+      'Noun → adjective. Verb or adjective → adverb.',
+      'See "than"? The word before it must be -er or more. See "the … of all"? It must be -est or most.',
+      'Check that nothing is doubled: more + -er, most + -est.',
+    ],
+  },
+  table: {
+    title: 'Words that change their meaning',
+    head: ['Word', 'Meaning', 'Example'],
+    rows: [
+      ['hard / hardly', 'with effort / almost not', 'He worked **hard**. He **hardly** worked.'],
+      ['late / lately', 'not on time / recently', 'She came **late**. I have not seen her **lately**.'],
+      ['near / nearly', 'close / almost', 'The bank is **near**. It is **nearly** six.'],
+      ['high / highly', 'far up / very', 'It flew **high**. She is **highly** skilled.'],
+    ],
+  },
+  rules: [
+    {
+      id: 'adj-adv',
+      title: 'Adjective or adverb',
+      say: 'If the word tells HOW an action is done, use the -ly form. If it describes a noun, use the plain adjective.',
+      pattern: 'verb + -ly; noun ← adjective',
+      trap: 'The describing word is placed away from the verb it belongs to.',
+      pairs: [
+        ['The app works very smooth on old phones.', 'The app works very smoothly on old phones.', 'How does it work? Smoothly.'],
+        ['The prices rose sharp in June.', 'The prices rose sharply in June.', 'How did they rise? Sharply.'],
+        ['It was an extreme useful report.', 'It was an extremely useful report.', 'It describes the adjective "useful".'],
+      ],
+    },
+    {
+      id: 'linking',
+      title: 'After look, feel, seem, taste, become: adjective',
+      say: 'These verbs do not show an action here. They join the subject to its quality, so use an adjective.',
+      pattern: 'look / feel / sound / smell / taste / seem / become / remain + adjective',
+      trap: 'You learnt "verb + adverb", so -ly is added.',
+      pairs: [
+        ['The plan sounds perfectly for small towns.', 'The plan sounds perfect for small towns.', 'It describes the plan.'],
+        ['She felt badly about the mistake she had made.', 'She felt bad about the mistake she had made.', 'It describes her, not the way she touched something.'],
+        ['The market remained steadily all week.', 'The market remained steady all week.', 'It describes the market.'],
+      ],
+    },
+    {
+      id: 'double',
+      title: 'Never compare twice',
+      say: 'Use either -er or more, never both. The same is true of -est and most.',
+      pattern: 'better (not more better); cheapest (not most cheapest)',
+      trap: '"More" is separated from the -er word, or "much more better" is used for effect.',
+      pairs: [
+        ['This route is more shorter than the other.', 'This route is shorter than the other.', 'Shorter is already comparative.'],
+        ['It is the most cheapest plan on offer.', 'It is the cheapest plan on offer.', 'Cheapest is already superlative.'],
+        ['Her second answer was more better.', 'Her second answer was much better.', '"Much" can strengthen it, "more" cannot.'],
+      ],
+    },
+    {
+      id: 'than',
+      title: 'Than needs a comparative; two things need -er',
+      say: 'Use the -er/more form when "than" is there, or when you choose between two. Use the superlative for three or more.',
+      pattern: '-er / more … than; the -er of the two; the -est of three or more',
+      trap: 'The plain form is used with "than", or the superlative is used for two.',
+      pairs: [
+        ['The second quarter was profitable than the first.', 'The second quarter was more profitable than the first.', '"Than" needs "more".'],
+        ['She is the tallest of the two sisters.', 'She is the taller of the two sisters.', 'Two sisters → taller.'],
+        ['He is better in maths as his brother.', 'He is better at maths than his brother.', 'better … than.'],
+      ],
+    },
+    {
+      id: 'any-other',
+      title: 'Better than any other',
+      say: 'When you compare one member with the rest of its OWN group, add "other". Otherwise you compare it with itself too.',
+      pattern: 'X is bigger than any OTHER + singular noun; than all OTHER + plural noun',
+      trap: '"Other" is simply left out.',
+      pairs: [
+        ['Mumbai is richer than any city in India.', 'Mumbai is richer than any other city in India.', 'Mumbai is itself a city in India.'],
+        ['He is more careful than any other officers here.', 'He is more careful than any other officer here.', '"Any other" takes a singular noun.'],
+        ['This bank has more branches than any other banks.', 'This bank has more branches than any other bank.', 'any other + singular.'],
+      ],
+    },
+    {
+      id: 'as-as',
+      title: 'As … as, and twice as … as',
+      say: 'Between as and as, use the plain form. For "two times", say "twice as … as".',
+      pattern: 'as + plain adjective + as; twice as much as',
+      trap: 'The second "as" is replaced by "than", or the -er form is used inside.',
+      pairs: [
+        ['The new model is as cheaper as the old one.', 'The new model is as cheap as the old one.', 'Plain form inside as … as.'],
+        ['The fee is twice as high than last year.', 'The fee is twice as high as last year.', 'as … as.'],
+        ['He is as experienced or even more experienced than her.', 'He is as experienced as, or even more experienced than, her.', 'Each comparison needs its own joining word.'],
+      ],
+    },
+    {
+      id: 'the-the',
+      title: 'The more …, the more …',
+      say: 'When two things change together, both parts take "the" + comparative.',
+      pattern: 'The + comparative …, the + comparative …',
+      trap: 'The second "the" is missing, or the second part uses the plain form.',
+      pairs: [
+        ['The more you save, more secure you feel.', 'The more you save, the more secure you feel.', '"The" is needed in both parts.'],
+        ['The higher the risk, the great the return.', 'The higher the risk, the greater the return.', 'Both parts are comparative.'],
+        ['The earlier you start, the easy it becomes.', 'The earlier you start, the easier it becomes.', 'easier, not easy.'],
+      ],
+    },
+    {
+      id: 'enough-too',
+      title: 'Too, very, enough, so … that',
+      say: '"Too" means more than is good, and is followed by "to + verb". "Enough" comes AFTER the adjective. "So" is followed by "that".',
+      pattern: 'too weak TO walk; old enough TO vote; so weak THAT he could not walk',
+      trap: '"Too" is used for "very", or "enough" comes before the adjective.',
+      pairs: [
+        ['She is enough qualified for the post.', 'She is qualified enough for the post.', 'adjective + enough.'],
+        ['The box was so heavy to lift.', 'The box was too heavy to lift.', 'too … to.'],
+        ['He was too tired that he fell asleep.', 'He was so tired that he fell asleep.', 'so … that.'],
+      ],
+    },
+  ],
+  asked: [
+    { type: 'Error detection', how: 'An adjective is used in place of an adverb after a verb, or "more" is used with an -er word.' },
+    { type: 'Sentence improvement', how: 'The options offer sharp / sharply / sharper / more sharply.' },
+    { type: 'Match the columns', how: '"The more …" in Column I must be joined to "the more …" in Column II.' },
+  ],
+  traps: [
+    ['than', 'Is there -er or more before it?'],
+    ['more, most', 'Is the next word already -er or -est?'],
+    ['any, all (same group)', 'Add "other".'],
+    ['verb + describing word', 'Should it end in -ly?'],
+    ['look, seem, feel, remain', 'Adjective, not -ly.'],
+    ['hardly, lately, nearly', 'Different meaning from hard, late, near.'],
+  ],
+  questions: [
+    err('adj-adv', ['Online sales grew', 'surprising fast', 'during the festival season,', 'especially in smaller towns.'], 1, 'The word describes "fast", so it must be an adverb: "surprisingly fast".'),
+    err('double', ['Most customers feel', 'that the updated website', 'is much more easier', 'to use than the old one.'], 2, '"Easier" is already comparative: "is much easier".'),
+    err('the-the', ['The longer', 'a loan remains unpaid,', 'the difficult it becomes', 'for the bank to recover it.'], 2, 'Both parts need a comparative: "the more difficult it becomes".'),
+    err('linking', ['Although the results were poor,', 'the coach remained calm', 'and spoke politely', 'to every reporter.'], 4, '"Remained calm" (adjective) and "spoke politely" (adverb) are both right. No error.'),
+    imp('any-other', 'This hospital treats more patients every day [[than any hospital]] in the state.', ['than any other hospitals', 'than any other hospital', 'than all hospital', 'as any other hospital'], 1, 'The hospital belongs to the same group, so use "any other" + singular noun.'),
+    imp('as-as', 'The cost of the new bridge is nearly [[twice as high than]] the original estimate.', ['twice as high as', 'twice higher as', 'as twice high as', 'twice so high than'], 0, 'The pair is "as … as": "twice as high as".'),
+    pick('enough-too', 'The evidence was not ______ to prove that the clerk had taken the money.', ['enough strong', 'strong enough', 'too strong', 'so strong', 'strongly enough'], 1, '"Enough" comes after the adjective: "strong enough to prove".'),
+  ],
+})

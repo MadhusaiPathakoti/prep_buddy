@@ -1,0 +1,142 @@
+import { err, imp, pick, topic } from './types'
+
+export default topic({
+  id: 'pronouns',
+  title: 'Pronouns',
+  icon: '👤',
+  group: 'grammar',
+  summary: 'He or him, its or their, who or whom, which or that: the stand-in must match the noun.',
+  idea: [
+    'A pronoun is a **stand-in** for a noun. We say "The manager said **she** was busy" so that we do not repeat "the manager".',
+    'A stand-in must match in three ways: the same **number** (bank → its, banks → their), the right **job** in the sentence (I do the action, but it is done to **me**), and a **clear owner** (we must know who "he" is).',
+  ],
+  method: {
+    name: 'Who is it standing for?',
+    steps: [
+      'Circle the pronoun and draw an arrow to its noun.',
+      'Singular noun → singular pronoun. Plural noun → plural pronoun.',
+      'Doer → I, he, she, they, who. Receiver, or after a preposition → me, him, her, them, whom.',
+      'For two people ("he and I"), hide the other person and read again.',
+    ],
+  },
+  table: {
+    title: 'The right form for the job',
+    head: ['Doer', 'Receiver / after preposition', 'Owner before a noun', 'Owner alone', 'Self'],
+    rows: [
+      ['I', 'me', 'my', 'mine', 'myself'],
+      ['he', 'him', 'his', 'his', 'himself'],
+      ['she', 'her', 'her', 'hers', 'herself'],
+      ['they', 'them', 'their', 'theirs', 'themselves'],
+      ['it', 'it', 'its', 'its', 'itself'],
+      ['who', 'whom', 'whose', 'whose', '–'],
+    ],
+  },
+  rules: [
+    {
+      id: 'number',
+      title: 'Same number as the noun',
+      say: 'One bank → its. Many banks → their. Find the noun and count it.',
+      pattern: 'company / bank / country → it, its; companies → they, their',
+      trap: 'A company feels like a group of people, so "their" sounds natural.',
+      pairs: [
+        ['The company has increased the price of their products.', 'The company has increased the price of its products.', 'One company → its.'],
+        ['Banks must protect the data of its customers.', 'Banks must protect the data of their customers.', 'Banks → their.'],
+        ['The rules are strict, but it is fair.', 'The rules are strict, but they are fair.', 'Rules → they.'],
+      ],
+    },
+    {
+      id: 'case',
+      title: 'I or me, he or him',
+      say: 'Use I/he/she/they for the doer. Use me/him/her/them for the receiver and after every preposition.',
+      pattern: 'between you and ME; for HIM and ME; He and I went',
+      trap: '"You and I" sounds polite, so it is used even after "between".',
+      pairs: [
+        ['This is a secret between you and I.', 'This is a secret between you and me.', '"Between" is a preposition.'],
+        ['The manager thanked she and her team.', 'The manager thanked her and her team.', 'Hide "and her team": "thanked her".'],
+        ['Him and I prepared the report.', 'He and I prepared the report.', 'They are the doers.'],
+      ],
+    },
+    {
+      id: 'who-whom',
+      title: 'Who or whom',
+      say: 'Try he/him in its place. If "he" fits, use who. If "him" fits, use whom.',
+      pattern: 'who = he; whom = him',
+      trap: 'Words such as "I think" or "we believe" are pushed in after who.',
+      pairs: [
+        ['The officer whom solved the case was promoted.', 'The officer who solved the case was promoted.', 'HE solved the case → who.'],
+        ['The person who we met was the director.', 'The person whom we met was the director.', 'We met HIM → whom.'],
+        ['She is the candidate whom I think will win.', 'She is the candidate who I think will win.', 'Remove "I think": she will win → who.'],
+      ],
+    },
+    {
+      id: 'which-that',
+      title: 'Who for people, which for things, whose for owners',
+      say: 'Use who for people and which for things. "That" works for both, but not after a comma or a preposition. After all, everything, the only, the best, prefer "that".',
+      pattern: 'person → who; thing → which / that; owner → whose; the best … that',
+      trap: '"What" is used for "that", or "which" for a person.',
+      pairs: [
+        ['The clerk which helped me was polite.', 'The clerk who helped me was polite.', 'A person → who.'],
+        ['Everything what he said was true.', 'Everything that he said was true.', 'Everything → that.'],
+        ['The firm which its owner died was sold.', 'The firm whose owner died was sold.', 'Owner of → whose.'],
+      ],
+    },
+    {
+      id: 'self',
+      title: 'Myself, himself, themselves',
+      say: 'Use a -self word only when the doer and the receiver are the same person, or to stress it. It cannot be the subject on its own.',
+      pattern: 'He hurt HIMSELF; avail ONESELF of; not: Myself went',
+      trap: '"Myself" is used as a polite word for "I" or "me". Also, avail, absent and enjoy need a -self word.',
+      pairs: [
+        ['Ravi and myself will attend the meeting.', 'Ravi and I will attend the meeting.', 'The subject must be "I".'],
+        ['Customers can avail of the offer till Sunday.', 'Customers can avail themselves of the offer till Sunday.', 'avail + oneself + of.'],
+        ['They solved it by theirselves.', 'They solved it by themselves.', '"Theirselves" is not a word.'],
+      ],
+    },
+    {
+      id: 'extra',
+      title: 'No double subject',
+      say: 'If the noun is already there, do not add a pronoun for it again.',
+      pattern: 'The manager, who is new, IS … (not: he is)',
+      trap: 'A long phrase after the noun makes you feel the subject must be repeated.',
+      pairs: [
+        ['The officer who came yesterday he was rude.', 'The officer who came yesterday was rude.', '"The officer" is already the subject.'],
+        ['The report which I read it was useful.', 'The report which I read was useful.', '"Which" already stands for the report.'],
+        ['My brother he works in a bank.', 'My brother works in a bank.', 'One subject is enough.'],
+      ],
+    },
+    {
+      id: 'clear',
+      title: 'Clear owner, its or it’s',
+      say: 'The reader must know exactly who "he", "it" or "they" is. Also, "its" shows ownership, and "it\'s" means "it is".',
+      pattern: "its = belonging to it; it's = it is",
+      trap: 'Two people of the same kind are named, and then "he" or "she" appears.',
+      pairs: [
+        ["The bank changed it's logo.", 'The bank changed its logo.', 'Ownership → its, without an apostrophe.'],
+        ['When Ram met Shyam, he was angry.', 'Ram was angry when he met Shyam.', 'Now it is clear that Ram was angry.'],
+        ['One must do his duty.', "One must do one's duty.", '"One" is followed by "one\'s".'],
+      ],
+    },
+  ],
+  asked: [
+    { type: 'Error detection', how: '"Their" for a single company or country is the most common one. Next is a wrong form after a preposition.' },
+    { type: 'Sentence improvement', how: 'The options change who / whom / whose / which.' },
+    { type: 'Para jumble', how: 'A pronoun such as "they" or "this" tells you which sentence must come before.' },
+  ],
+  traps: [
+    ['company, bank, country, committee (one unit)', 'its, not their.'],
+    ['between, for, with, except', 'me, him, her, them.'],
+    ['who + I think / we believe', 'Remove those words, then test he/him.'],
+    ['myself as a subject', 'Change it to I.'],
+    ['avail', 'avail oneself of.'],
+    ['noun … who … he', 'Remove the extra pronoun.'],
+  ],
+  questions: [
+    err('number', ['The airline has promised', 'to improve the quality', 'of their in-flight meals', 'by the end of the year.'], 2, '"The airline" is one company: "of its in-flight meals".'),
+    err('case', ['The director said that', 'the final decision would be taken', 'by the chairman and I', 'after studying the report.'], 2, 'After the preposition "by" use "me": "by the chairman and me".'),
+    err('extra', ['The scientist who discovered', 'the new species of frog', 'she has written', 'three books on rainforests.'], 2, '"The scientist" is already the subject. Remove "she": "has written".'),
+    err('which-that', ['Villagers whose houses', 'were damaged in the storm', 'will receive money', 'to rebuild them before winter.'], 4, '"Whose" shows ownership and "them" stands for houses. No error.'),
+    imp('who-whom', 'The candidate [[whom the panel believes is]] the most suitable will be told by email.', ['who the panel believes is', 'whose the panel believes is', 'which the panel believes is', 'whom the panel believes to'], 0, 'Remove "the panel believes": "he is the most suitable" → who.'),
+    imp('self', 'Senior citizens can [[avail of the free health check]] at any of our centres this month.', ['avail the free health check', 'avail themselves of the free health check', 'avail themselves the free health check', 'be availed of the free health check'], 1, 'The full form is "avail oneself of": "avail themselves of".'),
+    pick('number', 'Each country must decide for ______ how fast it wants to move to clean energy.', ['themselves', 'itself', 'themself', 'ourselves', 'oneself'], 1, '"Each country" is singular and later becomes "it", so "itself".'),
+  ],
+})

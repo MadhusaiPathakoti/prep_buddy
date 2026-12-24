@@ -1,0 +1,148 @@
+import { err, imp, pick, topic } from './types'
+
+export default topic({
+  id: 'inversion',
+  title: 'Inversion & Word Order',
+  icon: '🔃',
+  group: 'grammar',
+  summary: 'After never, seldom, not only…, the helping verb comes before the subject. In reported questions it does not.',
+  idea: [
+    'Normal order is **subject + verb**: *He has seen it.* In a question we turn it round: ***Has he** seen it?* This turning is called **inversion**.',
+    'We also turn it when a **negative word opens the sentence**: *Never **have I** seen such a crowd.* It is not a question, but it has the order of a question.',
+    'The opposite mistake is just as common. When a question is placed **inside** another sentence, it goes back to normal order: *I asked where **he was*** (not: where was he).',
+  ],
+  method: {
+    name: 'Look at the first word',
+    steps: [
+      'Does the sentence open with a negative word: never, seldom, rarely, hardly, no sooner, not only, under no circumstances?',
+      'Yes → helping verb + subject. If there is no helping verb, add do / does / did and make the main verb plain.',
+      'Is there a question word (what, where, why, how) in the MIDDLE? → normal order: subject + verb.',
+      'Check that describing words sit next to what they describe.',
+    ],
+  },
+  table: {
+    title: 'Openers that turn the sentence',
+    head: ['Opener', 'Example'],
+    rows: [
+      ['Never, seldom, rarely', 'Rarely **does he** make a mistake.'],
+      ['Hardly, scarcely, no sooner', 'Hardly **had I** slept when the bell rang.'],
+      ['Not only', 'Not only **did they** win, but they also set a record.'],
+      ['Under no circumstances, in no way, on no account', 'Under no circumstances **should you** share the PIN.'],
+      ['Only then, only when, only after', 'Only then **did he** agree.'],
+      ['So + adjective, nor, neither', 'So strong **was the wind** that trees fell.'],
+    ],
+  },
+  rules: [
+    {
+      id: 'negative-first',
+      title: 'Negative word first → turn it round',
+      say: 'If never, seldom, rarely, little, or nowhere opens the sentence, put the helping verb before the subject.',
+      pattern: 'Never / Seldom / Rarely + helping verb + subject + verb',
+      trap: 'The order is normal, and it does not sound wrong at first.',
+      pairs: [
+        ['Never I have seen such a long queue.', 'Never have I seen such a long queue.', 'Never + have + I.'],
+        ['Rarely the bank rejects a complete form.', 'Rarely does the bank reject a complete form.', 'Add "does", and the verb becomes plain.'],
+        ['Little he knew about the danger.', 'Little did he know about the danger.', 'Add "did", and the verb becomes plain.'],
+      ],
+    },
+    {
+      id: 'not-only',
+      title: 'Not only at the start',
+      say: 'When "not only" opens the sentence, turn only the FIRST part. The second part keeps the normal order.',
+      pattern: 'Not only did S + V1 …, but S also + V …',
+      trap: 'The first part is not turned, or the main verb still shows the past after "did".',
+      pairs: [
+        ['Not only he lost the file, but he also blamed others.', 'Not only did he lose the file, but he also blamed others.', 'Not only + did + he + lose.'],
+        ['Not only did she won, but she also set a record.', 'Not only did she win, but she also set a record.', 'did + plain verb.'],
+        ['Not only is the app free, but also is it safe.', 'Not only is the app free, but it is also safe.', 'The second part keeps the normal order.'],
+      ],
+    },
+    {
+      id: 'no-circumstances',
+      title: 'Under no circumstances, on no account',
+      say: 'These phrases are negative too, so the helping verb comes before the subject. Do not add another "not".',
+      pattern: 'Under no circumstances + should / will + subject + V1',
+      trap: 'Normal order, or an extra "not".',
+      pairs: [
+        ['Under no circumstances you should share your password.', 'Under no circumstances should you share your password.', 'should + you.'],
+        ['On no account the door must be left open.', 'On no account must the door be left open.', 'must + the door.'],
+        ['In no way are we not responsible for the loss.', 'In no way are we responsible for the loss.', 'One negative is enough.'],
+      ],
+    },
+    {
+      id: 'only',
+      title: 'Only then, only when, only after',
+      say: 'When "only + time" opens the sentence, turn the MAIN part, not the part right after only.',
+      pattern: 'Only when he came DID WE start',
+      trap: 'The part right after "only when" is turned, or nothing is.',
+      pairs: [
+        ['Only when the rain stopped we could leave.', 'Only when the rain stopped could we leave.', 'The main part turns: could we.'],
+        ['Only after did he read the letter he understood.', 'Only after he read the letter did he understand.', 'Turn the main part only.'],
+        ['Only then the truth came out.', 'Only then did the truth come out.', 'did + subject + plain verb.'],
+      ],
+    },
+    {
+      id: 'reported',
+      title: 'A question inside a sentence is not turned',
+      say: 'After ask, know, wonder, tell me, explain, the order is normal: subject, then verb. There is no do/does/did.',
+      pattern: 'He asked where I LIVED (not: where did I live)',
+      trap: 'Question order is kept because you see "what" or "why".',
+      pairs: [
+        ['He asked me what was my name.', 'He asked me what my name was.', 'Normal order: my name was.'],
+        ['I do not know why did she leave.', 'I do not know why she left.', 'No "did".'],
+        ['Tell me where is the nearest ATM.', 'Tell me where the nearest ATM is.', 'Normal order: the ATM is.'],
+      ],
+    },
+    {
+      id: 'placement',
+      title: 'Keep describing words next to their word',
+      say: 'Only, almost, even, nearly, and phrases such as "with a red cover" must stand beside what they describe. Otherwise the meaning changes.',
+      pattern: 'only + the word it limits; noun + its description',
+      trap: 'The sentence has correct words, but in a place that gives a silly meaning.',
+      pairs: [
+        ['The man bought a car from a dealer with no brakes.', 'The man bought a car with no brakes from a dealer.', 'The car has no brakes, not the dealer.'],
+        ['We need a table for clerks with strong legs.', 'We need a table with strong legs for clerks.', 'The table has strong legs.'],
+        ['She almost spent all her salary.', 'She spent almost all her salary.', '"Almost" describes "all".'],
+      ],
+    },
+    {
+      id: 'so-neither',
+      title: 'So do I, neither does he',
+      say: 'To agree with a positive sentence, use so + helping verb + subject. To agree with a negative one, use neither/nor + helping verb + subject.',
+      pattern: 'So AM I; neither DOES she',
+      trap: 'The helping verb does not match the first sentence.',
+      pairs: [
+        ['He works late, and so I do.', 'He works late, and so do I.', 'so + do + I.'],
+        ['She cannot swim, and neither I can.', 'She cannot swim, and neither can I.', 'neither + can + I.'],
+        ['He was absent, and so did his friend.', 'He was absent, and so was his friend.', 'was → was.'],
+      ],
+    },
+  ],
+  asked: [
+    { type: 'Error detection', how: 'Part A opens with Seldom, Not only or Under no circumstances, and part B keeps normal order.' },
+    { type: 'Which sentence is correct?', how: 'Five sentences with negative openers or a question inside a sentence.' },
+    { type: 'Match the columns', how: 'Column I holds "Only when the audit ended", and Column II holds "did the firm admit its mistake".' },
+  ],
+  traps: [
+    ['first word is negative', 'Helping verb before the subject.'],
+    ['did / does added', 'Main verb becomes plain.'],
+    ['asked, wonder, know + question word', 'Normal order.'],
+    ['Only when / Only after', 'Turn the main part.'],
+    ['under no circumstances', 'No extra "not".'],
+  ],
+  questions: [
+    err('negative-first', ['Seldom the villagers have received', 'such prompt help', 'from the district office', 'during a flood.'], 0, 'A negative opener needs inversion: "Seldom have the villagers received".'),
+    err('reported', ['The customer wanted to know', 'why had his card', 'been blocked', 'without any warning.'], 1, 'A question inside a sentence keeps normal order: "why his card had been blocked".'),
+    err('not-only', ['Not only did the storm', 'damaged hundreds of homes,', 'but it also cut off', 'the power supply for two days.'], 1, 'After "did", use the plain verb: "damage hundreds of homes".'),
+    err('only', ['Only after the parents complained', 'did the school agree', 'to repair', 'the broken staircase.'], 4, 'The main part is turned correctly ("did the school agree"). No error.'),
+    imp('no-circumstances', 'Under no circumstances [[visitors are allowed]] to enter the control room alone.', ['visitors are not allowed', 'are visitors allowed', 'are visitors not allowed', 'visitors allowed'], 1, 'A negative opener needs helping verb + subject, with no extra "not".'),
+    pick(
+      'reported',
+      'Which of the following sentences is grammatically correct?',
+      ['Can you tell me what time does the bank open?', 'Can you tell me what time the bank opens?', 'Can you tell me what time is the bank opening?', 'Can you tell me what time do the bank opens?', 'Can you tell me what time the bank does opens?'],
+      1,
+      'The question is inside another sentence, so the order is normal: subject + verb, without "does".',
+    ),
+    pick('so-neither', 'The first witness did not recognise the man, and ______ the second.', ['so did', 'neither did', 'neither was', 'nor does', 'so was'], 1, 'The first sentence is negative with "did", so "neither did the second".'),
+  ],
+})

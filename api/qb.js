@@ -9,6 +9,7 @@
 //   POST /api/qb?action=checklist  a signed-in user's daily English checklists: list, get, save, delete  (_lib/checklist.js)
 //   POST /api/qb?action=editorial  a signed-in user's Daily Editorial Analysis days and pictures          (_lib/editorial.js)
 //   POST /api/qb?action=perfection a signed-in user's Perfection Vocab word lists                       (_lib/perfection.js)
+//   POST /api/qb?action=english-learn  new AI questions and examples for the Learn English chapters      (_lib/englishLearn.js)
 //   POST /api/qb?action=add        add a question: duplicate checks, AI solve + verify, publish   (_lib/qbAdd.js)
 //   POST /api/qb?action=addquad    add a quadratic-equations question from its two equations: exact solver, no AI  (_lib/qbAddQuadratic.js)
 //   POST /api/qb?action=addpractice  add arithmetic practice questions to the bank: the server re-creates them, no browser text stored  (_lib/qbAddPractice.js)
@@ -22,6 +23,7 @@
 
 import handleChecklist from './_lib/checklist.js'
 import handleEditorial from './_lib/editorial.js'
+import handleEnglishLearn from './_lib/englishLearn.js'
 import handlePerfection from './_lib/perfection.js'
 import handleCurrentAffairs from './_lib/currentAffairs.js'
 import handleDwEvaluate from './_lib/dwEvaluate.js'
@@ -35,7 +37,7 @@ import { handleIndex, handleQuestion } from './_lib/qbRead.js'
 import handleSync from './_lib/qbSync.js'
 import handleUserSync from './_lib/userSync.js'
 
-const ACTIONS = { sync: handleSync, usersync: handleUserSync, add: handleAdd, addquad: handleAddQuadratic, addpractice: handleAddPractice, ocr: handleOcr, options: handleSuggestOptions, index: handleIndex, question: handleQuestion, 'delete-start': handleDelete, delete: handleDelete, dwevaluate: handleDwEvaluate, checklist: handleChecklist, editorial: handleEditorial, perfection: handlePerfection, 'current-affairs': handleCurrentAffairs }
+const ACTIONS = { sync: handleSync, usersync: handleUserSync, add: handleAdd, addquad: handleAddQuadratic, addpractice: handleAddPractice, ocr: handleOcr, options: handleSuggestOptions, index: handleIndex, question: handleQuestion, 'delete-start': handleDelete, delete: handleDelete, dwevaluate: handleDwEvaluate, checklist: handleChecklist, editorial: handleEditorial, perfection: handlePerfection, 'english-learn': handleEnglishLearn, 'current-affairs': handleCurrentAffairs }
 
 export default async function handler(req, res) {
   const action = typeof req.query?.action === 'string' ? req.query.action : ''

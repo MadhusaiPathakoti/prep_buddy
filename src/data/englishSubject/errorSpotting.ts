@@ -1,0 +1,121 @@
+import { err, pick, topic } from './types'
+
+export default topic({
+  id: 'error-detection',
+  title: 'Error Detection: the Exam Routine',
+  icon: '🔍',
+  group: 'exam',
+  summary: 'Asked in nearly every shift. A fixed checking order that uses all the grammar chapters together.',
+  idea: [
+    'In an error question, the sentence hides **one** mistake from a small list. You do not need to feel that it is wrong. You need a **checking order**, like a pilot before a flight.',
+    'In the past papers we checked, subject–verb agreement alone made about one-third of the grammar errors. So always check the **verb first**.',
+  ],
+  method: {
+    name: 'V-P-T-L check',
+    steps: [
+      '**V – Verb:** find the real subject. Do they match in number?',
+      '**P – Preposition:** is each small word the right partner? Is one missing or extra?',
+      '**T – Tense and form:** the time word, and the form after has / did / must.',
+      '**L – Links and lists:** no sooner…than, although, not only…but also, lists with "and".',
+      'Nothing found after this? Mark "No error" and move on. Do not invent a mistake.',
+    ],
+  },
+  table: {
+    title: 'What the past papers tested (82 errors we classified)',
+    head: ['Rule', 'Errors found'],
+    rows: [
+      ['Subject–verb agreement', '27'],
+      ['Prepositions', '9'],
+      ['Tenses and verb forms', '7'],
+      ['Conditionals and subjunctive', '7'],
+      ['Nouns and number', '6'],
+      ['Conjunctions', '5'],
+      ['Inversion and word order', '5'],
+      ['Adjectives, adverbs, comparison', '4'],
+      ['Parallelism', '4'],
+      ['Articles and determiners', '3'],
+      ['Gerund, voice, redundancy', '5'],
+    ],
+  },
+  rules: [
+    {
+      id: 'verb-first',
+      title: 'Check the verb first',
+      say: 'Find each verb and its real subject. This one check catches the largest group of errors.',
+      pattern: 'verb → who does it? → match',
+      trap: 'A long phrase stands between the subject and the verb.',
+      pairs: [
+        ['The price of all essential medicines have gone up.', 'The price of all essential medicines has gone up.', 'The subject is "price".'],
+        ['The keys to the main vault was missing.', 'The keys to the main vault were missing.', 'The subject is "keys", not "vault".'],
+      ],
+    },
+    {
+      id: 'small-words',
+      title: 'Then the small words',
+      say: 'Check every preposition and article. They are short, so the eye jumps over them.',
+      pattern: 'word + its partner; singular noun + a/the',
+      trap: 'The long, difficult words in the sentence are all correct. The error is in a two-letter word.',
+      pairs: [
+        ['He congratulated her for her success.', 'He congratulated her on her success.', 'congratulate ON.'],
+        ['She is best singer in the group.', 'She is the best singer in the group.', 'the + superlative.'],
+      ],
+    },
+    {
+      id: 'forms',
+      title: 'Then the verb forms and links',
+      say: 'After has → V3, after did/must → V1. Then look for half of a pair (no sooner, hardly, not only, prefer).',
+      pattern: 'helping verb → form; first half → partner',
+      trap: 'The form is only one letter different: choose / chose, lead / led.',
+      pairs: [
+        ['He must have forgot the key.', 'He must have forgotten the key.', 'have + V3.'],
+        ['Hardly had we started than it rained.', 'Hardly had we started when it rained.', 'hardly … when.'],
+      ],
+    },
+    {
+      id: 'no-error',
+      title: 'Trust "No error"',
+      say: 'Some sentences are right. If your four checks find nothing, choose "No error". Do not change a sentence only because you would say it in a different way.',
+      pattern: 'A different style is not an error',
+      trap: 'A correct but unusual form (the poor are, he be suspended, had he known) looks wrong.',
+      pairs: [
+        ['Marking "The poor are…" as an error', 'The poor are the worst affected. (correct)', 'the + adjective = plural people.'],
+        ['Marking "that he be told" as an error', 'She insisted that he be told. (correct)', 'insist that + plain verb.'],
+      ],
+    },
+  ],
+  pairLabels: ['Wrong', 'Right'],
+  asked: [
+    { type: 'Four parts + No error', how: 'The classic form. One part has the error.' },
+    { type: 'Which sentence is correct / incorrect?', how: 'Five full sentences, or sentences I, II, III with "Only I", "Both II and III". Common in Mains.' },
+    { type: 'Errors in more than one part', how: 'A newer Mains form: the options are combinations such as "B, D and E".' },
+    { type: 'Error in a passage', how: 'Phrases inside a paragraph are marked, and you judge each one.' },
+  ],
+  traps: [
+    ['a long phrase after the subject', 'Cut it and check the verb.'],
+    ['has, have, had, did, must', 'Check the next verb form.'],
+    ['sentence opens with a negative word', 'Turned order?'],
+    ['three items in a list', 'Same form?'],
+    ['nothing wrong after four checks', 'No error.'],
+  ],
+  questions: [
+    err('verb-first', ['The quality of the vegetables', 'sold in the evening market', 'vary from day to day,', 'depending on the weather.'], 2, 'The subject is "The quality", so the verb is singular: "varies from day to day".'),
+    err('small-words', ['The chairman congratulated', 'the young athlete for', 'winning two gold medals', 'at the national games.'], 1, 'The fixed pair is "congratulate … on": "the young athlete on".'),
+    err('forms', ['Hardly had the show begun', 'when the lights', 'went out', 'in the entire theatre.'], 4, '"Hardly had … when" is the right pair and order. No error.'),
+    err('forms', ['The museum has hired', 'an expert to clean the statue,', 'repair its base', 'and restoring its colour.'], 3, 'The list after "to" is clean, repair, … so the last item is "and restore its colour".'),
+    pick(
+      'no-error',
+      'Which of the following sentences are grammatically correct?\nI. The judge ordered that the witness be protected.\nII. Neither of the lifts are working today.\nIII. No sooner had we reached the station than the train left.',
+      ['Only I', 'Only II', 'Only I and III', 'Only II and III', 'All I, II and III'],
+      2,
+      'I: ordered that + plain verb. II is wrong: "Neither of the lifts is". III: no sooner … than.',
+      { fixed: true },
+    ),
+    pick(
+      'verb-first',
+      'Which of the following sentences is grammatically INCORRECT?',
+      ['The committee has published its report.', 'One of the windows was left open.', 'The children, along with their teacher, was waiting outside.', 'Ten kilometres is a long walk.', 'There are two reasons for the delay.'],
+      2,
+      'The subject is "The children", which is plural: "were waiting outside".',
+    ),
+  ],
+})
