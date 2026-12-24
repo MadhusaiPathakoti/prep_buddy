@@ -17,6 +17,13 @@ export const ENGLISH_GAMES = [
     icon: '📰',
   },
   {
+    id: 'perfection-vocab',
+    title: 'Perfection Vocab',
+    description: "Upload each day's Vocab of Perfection PDF and learn its words with meanings and example sentences. Mark a day as learnt to add its words to your bank, then revise with flashcards, a quiz and six games.",
+    to: '/english/perfection-vocab',
+    icon: '💎',
+  },
+  {
     id: 'my-words-daily',
     title: 'My Words',
     description: 'Revise everything you learnt or starred in every English game: Daily Mixed Review, Fill the Blank, Match Pairs and Use It Right.',

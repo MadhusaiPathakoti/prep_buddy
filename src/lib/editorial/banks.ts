@@ -2,6 +2,8 @@ import { getResults, recordGame, type AskedItem } from '../checklist/results'
 import type { Checklist } from '../checklist/types'
 import { cardKey, type EdTopic } from './questions'
 import { getEdResults, recordEdGame } from './results'
+import { getPvResults, recordPvGame } from '../perfection/results'
+import type { PerfectionDay } from '../perfection/types'
 import { ED_LABEL, type EditorialDay, type EdKind } from './types'
 
 // The word banks of Daily Editorial Analysis: the cards of every editorial day marked as learnt, and, when asked for,
@@ -96,8 +98,23 @@ export function describePeriod(f: BankFilters): string {
 
 export const CHECKLIST_PREFIX = 'chk:'
 export const isChecklistDate = (date: string) => date.startsWith(CHECKLIST_PREFIX)
+/** Perfection Vocab days (a section of its own, src/pages/perfection) play in the same games, marked the same way. */
+export const PERFECTION_PREFIX = 'pv:'
+export const isPerfectionDate = (date: string) => date.startsWith(PERFECTION_PREFIX)
 /** The calendar day of a (possibly prefixed) date. */
-export const plainDay = (date: string) => (isChecklistDate(date) ? date.slice(CHECKLIST_PREFIX.length) : date)
+export const plainDay = (date: string) => date.replace(/^(?:chk|pv):/, '')
+/** Which section a (possibly prefixed) date belongs to. */
+export const sourceName = (date: string) => (isChecklistDate(date) ? 'Checklist' : isPerfectionDate(date) ? 'Perfection Vocab' : 'Editorial')
+
+export function perfectionAsDay(d: PerfectionDay): EditorialDay {
+  return {
+    date: `${PERFECTION_PREFIX}${d.date}`,
+    vocab: d.words.map((w) => ({ word: w.word, pron: '', meaning: w.meaning, synonyms: w.synonyms, antonyms: w.antonyms, example: w.example, img: '' })),
+    oneword: [],
+    phrasal: [],
+    idiom: [],
+  }
+}
 
 export function checklistAsDay(c: Checklist): EditorialDay {
   const day: EditorialDay = { date: `${CHECKLIST_PREFIX}${c.date}`, vocab: [], oneword: [], phrasal: [], idiom: [] }
@@ -170,18 +187,21 @@ export function allEntries(days: EditorialDay[]): BankEntry[] {
 // ---- results --------------------------------------------------------------------------------------------------------
 
 /** Files what was asked in a bank game or revision under each source's own results (never as a scored play of a day). */
-/** "<date>|<card key>" of everything missed the last time it came up, in either source (checklist dates prefixed). */
+/** "<date>|<card key>" of everything missed the last time it came up, in any source (dates prefixed as above). */
 export function missedKeys(): Set<string> {
   const out = new Set<string>()
   for (const [date, r] of Object.entries(getEdResults())) for (const key of r.missed) out.add(`${date}|${key}`)
   for (const [date, r] of Object.entries(getResults())) for (const key of r.missed) out.add(`${CHECKLIST_PREFIX}${date}|${key}`)
+  for (const [date, r] of Object.entries(getPvResults())) for (const key of r.missed) out.add(`${PERFECTION_PREFIX}${date}|${key}`)
   return out
 }
 
 export function recordBankGame(asked: AskedItem[], at = new Date().toISOString()) {
-  const editorial = asked.filter((a) => !isChecklistDate(a.date))
+  const editorial = asked.filter((a) => !isChecklistDate(a.date) && !isPerfectionDate(a.date))
   const checklist = asked.filter((a) => isChecklistDate(a.date)).map((a) => ({ ...a, date: plainDay(a.date) }))
+  const perfection = asked.filter((a) => isPerfectionDate(a.date)).map((a) => ({ ...a, date: plainDay(a.date) }))
   if (editorial.length) recordEdGame(editorial, false, at)
   if (checklist.length) recordGame(checklist, false, at)
+  if (perfection.length) recordPvGame(perfection, false, at)
 }
 

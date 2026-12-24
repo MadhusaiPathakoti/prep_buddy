@@ -119,6 +119,12 @@ const EditorialPlay = lazyPage(() => import('./pages/editorial/EditorialPlay'))
 const EditorialBanks = lazyPage(() => import('./pages/editorial/EditorialBanks'))
 const EditorialRevise = lazyPage(() => import('./pages/editorial/EditorialRevise'))
 const EditorialGame = lazyPage(() => import('./pages/editorial/games/EditorialGame'))
+const PerfectionHome = lazyPage(() => import('./pages/perfection/PerfectionHome'))
+const PerfectionDay = lazyPage(() => import('./pages/perfection/PerfectionDay'))
+const PerfectionPlay = lazyPage(() => import('./pages/perfection/PerfectionPlay'))
+const PerfectionBank = lazyPage(() => import('./pages/perfection/PerfectionBank'))
+const PerfectionRevise = lazyPage(() => import('./pages/perfection/PerfectionRevise'))
+const PerfectionGame = lazyPage(() => import('./pages/perfection/PerfectionGame'))
 const IdiomsHub = lazyPage(() => import('./pages/idioms/IdiomsHub'))
 const IdiomLibrary = lazyPage(() => import('./pages/idioms/IdiomLibrary'))
 const IdiomQuiz = lazyPage(() => import('./pages/idioms/IdiomQuiz'))
@@ -333,6 +339,13 @@ const routeTree = (
           <Route path="/english/daily-editorial/banks" element={<EditorialBanks />} />
           <Route path="/english/daily-editorial/banks/:bank" element={<EditorialBanks />} />
           <Route path="/english/daily-editorial/:date" element={<EditorialDay />} />
+          <Route path="/english/perfection-vocab" element={<PerfectionHome />} />
+          <Route path="/english/perfection-vocab/play" element={<PerfectionPlay />} />
+          <Route path="/english/perfection-vocab/revise" element={<PerfectionRevise />} />
+          <Route path="/english/perfection-vocab/games" element={<PerfectionGame />} />
+          <Route path="/english/perfection-vocab/games/:game" element={<PerfectionGame />} />
+          <Route path="/english/perfection-vocab/bank" element={<PerfectionBank />} />
+          <Route path="/english/perfection-vocab/:date" element={<PerfectionDay />} />
           <Route path="/english/idioms" element={<IdiomsHub />} />
           <Route path="/english/idioms/library" element={<IdiomLibrary />} />
           <Route path="/english/idioms/quiz" element={<IdiomQuiz />} />

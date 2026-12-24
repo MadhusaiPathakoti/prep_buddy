@@ -17,7 +17,7 @@ const MAX_DAYS = 60
 /** Picture questions use the pictures of at most this many days (each day's are about 400 KB). */
 const MAX_PICTURE_DAYS = 7
 
-interface GameSetup {
+export interface GameSetup {
   topic: EdTopic
   count: number
 }
@@ -189,7 +189,7 @@ interface GameFormProps {
   hideTopics?: boolean
 }
 
-function GameForm({ topics, topic, onTopic, count, onCount, onStart, hideTopics = false }: GameFormProps) {
+export function GameForm({ topics, topic, onTopic, count, onCount, onStart, hideTopics = false }: GameFormProps) {
   const chosen = topic
   const setTopic = onTopic
   const setCount = onCount

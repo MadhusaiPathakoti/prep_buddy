@@ -194,6 +194,24 @@ export function FillBlanksGame({ rounds, picture, onQuit, onDone }: { rounds: Bl
   return <TypedGame title="Fill in the Blanks" rounds={typed} onQuit={onQuit} onDone={onDone} />
 }
 
+/** Only the meaning is shown: type the word it belongs to. */
+export function MeaningRecallGame({ entries, onQuit, onDone }: { entries: BankEntry[]; onQuit: () => void; onDone: (f: Finished) => void }) {
+  const [typed] = useState<Round[]>(() =>
+    entries.map((e) => ({
+      entry: e,
+      answers: [e.term],
+      prompt: (
+        <div className="text-center">
+          <p className="text-lg leading-relaxed text-slate-900 dark:text-slate-100 sm:text-xl">{e.meaning}</p>
+          <p className="mt-3 text-sm text-slate-500 dark:text-slate-400">Which word means this?</p>
+        </div>
+      ),
+      hints: [...(e.example ? [{ label: 'Example', show: <>Example: {hiddenExample(e)}</> }] : []), ...synonymHint(e)],
+    })),
+  )
+  return <TypedGame title="Meaning Recall" rounds={typed} onQuit={onQuit} onDone={onDone} />
+}
+
 export function PictureRecallGame({ entries, picture, onQuit, onDone }: { entries: BankEntry[]; picture: (e: BankEntry) => string | undefined; onQuit: () => void; onDone: (f: Finished) => void }) {
   const [typed] = useState<Round[]>(() =>
     entries.map((e) => ({

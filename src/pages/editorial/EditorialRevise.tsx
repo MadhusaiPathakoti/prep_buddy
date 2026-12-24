@@ -3,7 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { SpeakerButton } from '../../components/Pronounce'
 import { formatDay } from '../../lib/checklist/dates'
 import { shuffle } from '../../lib/generators'
-import { allEntries, bankById, bankEntries, describePeriod, filterQuery, isChecklistDate, missedKeys, plainDay, readFilters, recordBankGame, type BankEntry, type BankFilters } from '../../lib/editorial/banks'
+import { allEntries, bankById, bankEntries, describePeriod, filterQuery, isChecklistDate, isPerfectionDate, missedKeys, plainDay, readFilters, recordBankGame, sourceName, type BankEntry, type BankFilters } from '../../lib/editorial/banks'
 import { ED_LABEL } from '../../lib/editorial/types'
 import { loadPictures } from '../../lib/editorial/api'
 import ChecklistShell from '../checklist/ChecklistShell'
@@ -56,10 +56,11 @@ function Revise({ uid, bank, filters }: { uid: string; bank: string; filters: Ba
         {filters.missed ? 'Nothing to repeat here: you knew everything the last time it came up.' : `Nothing to revise for ${describePeriod(filters)}. Change the filters or mark more days as learnt.`}
       </p>
     )
-  return <Deck uid={uid} entries={entries} bank={bank} filters={filters} />
+  return <Deck uid={uid} entries={entries} playTo={`${ED_BASE}/play?${filterQuery(filters, { bank })}`} />
 }
 
-function Deck({ uid, entries, bank, filters }: { uid: string; entries: BankEntry[]; bank: string; filters: BankFilters }) {
+/** Flashcards, one at a time, with "knew it" / "didn't know". Shared with Perfection Vocab. */
+export function Deck({ uid, entries, playTo }: { uid: string; entries: BankEntry[]; playTo: string }) {
   const [deck, setDeck] = useState(() => shuffle(entries))
   const [index, setIndex] = useState(0)
   const [flipped, setFlipped] = useState(false)
@@ -71,7 +72,7 @@ function Deck({ uid, entries, bank, filters }: { uid: string; entries: BankEntry
 
   // the picture of the card on screen (each day's pictures are fetched once and remembered)
   useEffect(() => {
-    if (!card?.img || isChecklistDate(card.date)) return
+    if (!card?.img || isChecklistDate(card.date) || isPerfectionDate(card.date)) return
     let cancelled = false
     void loadPictures(uid, card.date).then((images) => {
       const src = images[card.img]
@@ -116,7 +117,7 @@ function Deck({ uid, entries, bank, filters }: { uid: string; entries: BankEntry
           <button onClick={() => restart(entries)} className="rounded-xl bg-slate-100 dark:bg-slate-700 px-5 py-2.5 text-slate-700 dark:text-slate-200 transition hover:bg-slate-200 dark:hover:bg-slate-600">
             Start again
           </button>
-          <Link to={`${ED_BASE}/play?${filterQuery(filters, { bank })}`} className="rounded-xl bg-indigo-600 px-5 py-2.5 text-white transition hover:bg-indigo-500">
+          <Link to={playTo} className="rounded-xl bg-indigo-600 px-5 py-2.5 text-white transition hover:bg-indigo-500">
             Play these as a game
           </Link>
         </div>
@@ -140,7 +141,7 @@ function Deck({ uid, entries, bank, filters }: { uid: string; entries: BankEntry
 
       <article className="rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
         <p className="text-center text-xs font-semibold uppercase tracking-wide text-indigo-500 dark:text-indigo-400">
-          {ED_LABEL[card.kind]} · {isChecklistDate(card.date) ? 'Checklist' : 'Editorial'} of {formatDay(plainDay(card.date))}
+          {ED_LABEL[card.kind]} · {sourceName(card.date)} of {formatDay(plainDay(card.date))}
         </p>
         {src && <img src={src} alt="" className="mx-auto mt-4 max-h-56 max-w-full rounded-xl object-contain ring-1 ring-slate-200 dark:ring-slate-700" />}
         <div className="mt-4 flex items-center justify-center gap-2">

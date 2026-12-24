@@ -3,6 +3,8 @@ import { LAST_DAYS, SOURCES, type BankFilters } from '../../lib/editorial/banks'
 interface Props {
   filters: BankFilters
   onChange: (filters: BankFilters) => void
+  /** False for a section with one source. */
+  sources?: boolean
 }
 
 const chip = (on: boolean) =>
@@ -12,13 +14,14 @@ const chip = (on: boolean) =>
   ].join(' ')
 
 /** Which learnt days the banks draw from: editorials, checklists or both; a period; and only the ones missed. */
-export default function BankFilterBar({ filters, onChange }: Props) {
+export default function BankFilterBar({ filters, onChange, sources = true }: Props) {
   const set = (patch: Partial<BankFilters>) => onChange({ ...filters, ...patch })
   const custom = !filters.last && !!(filters.from || filters.to)
   const allTime = !filters.last && !custom
 
   return (
     <section aria-label="Filters" className="space-y-3 rounded-2xl bg-white dark:bg-slate-800 p-4 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
+      {sources && (
       <div className="flex flex-wrap items-center gap-2">
         <span className="w-16 text-xs font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">From</span>
         {SOURCES.map((s) => (
@@ -27,6 +30,7 @@ export default function BankFilterBar({ filters, onChange }: Props) {
           </button>
         ))}
       </div>
+      )}
       <div className="flex flex-wrap items-center gap-2">
         <span className="w-16 text-xs font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">Days</span>
         <button onClick={() => set({ last: 0, from: '', to: '' })} aria-pressed={allTime} className={chip(allTime)}>

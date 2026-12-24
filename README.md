@@ -71,6 +71,14 @@ Each of these three banks (still the shared Firestore banks described above) now
 
 `npm run verify:bank-study` checks the data and the logic; `npm run verify:usersync` includes the signed-out → first sign-in case for these banks.
 
+### Perfection Vocab (daily PDF, signed-in users)
+
+`/english/perfection-vocab` works like Daily Checklist and Daily Editorial Analysis, for the "Vocab of Perfection" PDFs. The PDF is read in the browser and never uploaded; only its words are saved, privately to the account (`POST /api/qb?action=perfection`, `api/_lib/perfection.js`, Redis).
+
+- **What is read** — the VOCABULARY list (word and meaning) and the date. Each word's example is the sentence of that day's own passages that uses it. The PDF has no synonyms, so words that are also in the app's banks get theirs from there, only when the two meanings agree (`src/lib/perfection/enrich.ts`).
+- **Bank** — marking a day as learnt adds its words to the bank; un-marking or deleting it takes them out. Filter by days or "only ones I missed", then use flashcards, a quiz, or six games (Fill in the Blanks, Meaning Recall, Match, Memory Flip, Word Ladder, Odd One Out), which share the Daily Editorial game components.
+- `npm run verify:perfection -- "path/to.pdf"` checks the parser, storage and games, and any PDF given.
+
 ### The Hindu Vocabulary (static bank, no backend)
 
 `/english/hindu-vocab` is a second static bank: 1,787 "power words" from The Hindu editorials, each with a Hindi and an English meaning, five synonyms, five antonyms and two example sentences (the book has one; the second was written for every word). Data lives in `src/data/hinduVocab.json` (its own lazily-loaded chunk); see `scripts/hindu-vocab/README.md` for how it was extracted.

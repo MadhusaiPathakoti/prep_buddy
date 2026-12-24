@@ -6,7 +6,8 @@ import { formatDay } from '../checklist/dates'
 import { shuffle } from '../generators'
 import { getHistory } from '../storage'
 import { tooSimilar } from '../bankStudy'
-import { allEntries, CHECKLIST_PREFIX, isChecklistDate, LAST_DAYS, plainDay, SOURCES, withoutRepeats, type BankEntry, type Source } from './banks'
+import { allEntries, CHECKLIST_PREFIX, isChecklistDate, LAST_DAYS, plainDay, sourceName, SOURCES, withoutRepeats, type BankEntry, type Source } from './banks'
+import { closeInMeaning } from './questions'
 import { ED_KINDS, type EditorialDay, type EdKind } from './types'
 
 export { LAST_DAYS, SOURCES }
@@ -72,9 +73,9 @@ export function inSelectionPeriod(date: string, s: Pick<Selection, 'last' | 'fro
 }
 
 export interface DayOption {
-  /** The day's id: its date, prefixed `chk:` for a checklist. */
+  /** The day's id: its date, prefixed `chk:` for a checklist and `pv:` for Perfection Vocab. */
   id: string
-  source: 'editorial' | 'checklist'
+  source: 'editorial' | 'checklist' | 'perfection'
   date: string
   learnt: boolean
   cards: number
@@ -171,8 +172,11 @@ export function blankFor(entry: BankEntry): BlankRound | null {
   const text = entry.example
   if (!text) return null
   const words = entry.term.trim().split(/\s+/)
-  let re: RegExp
-  if (words.length === 1) {
+  // the word exactly as the card has it, else in another form
+  let re = new RegExp(`(?<![\\p{L}-])${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('\\s+')}(?![\\p{L}-])`, 'iu')
+  if (re.test(text)) {
+    /* found */
+  } else if (words.length === 1) {
     const w = words[0].replace(/[^A-Za-z]/g, '')
     if (w.length < 3) return null
     const stem = w.length > 6 ? w.slice(0, w.length - 2) : w.length > 4 ? w.slice(0, w.length - 1) : w
@@ -261,7 +265,7 @@ export function pairRounds(entries: BankEntry[], mode: MatchMode, rounds: number
   for (const entry of shuffle(entries.filter((e) => canPair(e, mode)))) {
     if (out.length >= rounds) break
     const value = valueOf(entry, mode)
-    const clash = (p: Pair) => p.entry.term.toLowerCase() === entry.term.toLowerCase() || (mode !== 'picture' && tooSimilar(p.value, value)) || p.entry.synonyms.includes(value) || entry.synonyms.includes(p.value)
+    const clash = (p: Pair) => p.entry.term.toLowerCase() === entry.term.toLowerCase() || (mode !== 'picture' && tooSimilar(p.value, value)) || (mode === 'meaning' && closeInMeaning(p.value, value)) || p.entry.synonyms.includes(value) || entry.synonyms.includes(p.value)
     if (!value || set.some(clash)) continue
     set.push({ entry, value })
     if (set.length === size) {
@@ -318,10 +322,11 @@ export function playable(game: GameId, entries: BankEntry[]): number {
 
 export const LADDER_TIMES = [60, 90, 120]
 
-export const ladderGameId = (seconds: number) => `editorial-ladder-${seconds}`
+/** `section`: each section keeps its own best scores. */
+export const ladderGameId = (seconds: number, section = 'editorial') => `${section}-ladder-${seconds}`
 
 /** The best score of a ladder length, from the game's history (which the account sync carries). */
-export const ladderBest = (seconds: number) => getHistory(ladderGameId(seconds)).reduce((best, s) => Math.max(best, s.correct), 0)
+export const ladderBest = (seconds: number, section = 'editorial') => getHistory(ladderGameId(seconds, section)).reduce((best, s) => Math.max(best, s.correct), 0)
 
 /** "Editorial · Sat, 19 Dec 2026": where a card came from. */
-export const sourceLabel = (e: BankEntry) => `${isChecklistDate(e.date) ? 'Checklist' : 'Editorial'} · ${formatDay(plainDay(e.date))}`
+export const sourceLabel = (e: BankEntry) => `${sourceName(e.date)} · ${formatDay(plainDay(e.date))}`

@@ -23,13 +23,15 @@ interface Props {
   available: number | null
   /** What a round is called ("sentences", "rounds"). */
   unit: string
+  /** The days come from one section that only has words: no source or topics to choose. */
+  wordsOnly?: boolean
   /** The game's own choices (length, what to match with, ...). */
   children?: ReactNode
   onStart: () => void
 }
 
 /** Before every game: which days (period, particular PDFs), from which source, and which kinds of card. */
-export default function GameSetup({ selection, onChange, pool, kinds = ED_KINDS, available, unit, children, onStart }: Props) {
+export default function GameSetup({ selection, onChange, pool, kinds = ED_KINDS, available, unit, wordsOnly = false, children, onStart }: Props) {
   const set = (patch: Partial<Selection>) => onChange({ ...selection, ...patch })
   const [showDays, setShowDays] = useState(selection.days.length > 0)
   const custom = !selection.last && !!(selection.from || selection.to)
@@ -51,17 +53,21 @@ export default function GameSetup({ selection, onChange, pool, kinds = ED_KINDS,
       <section className={box}>
         <h2 className={heading}>Cards from</h2>
         <div className="mt-3 flex flex-wrap items-center gap-2">
-          {SOURCES.map((s) => (
-            <button key={s.id} onClick={() => set({ source: s.id, days: [] })} aria-pressed={selection.source === s.id} className={chip(selection.source === s.id)}>
-              {s.label}
-            </button>
-          ))}
-          <span className="mx-1 h-5 w-px bg-slate-200 dark:bg-slate-600" aria-hidden />
+          {!wordsOnly && (
+            <>
+              {SOURCES.map((s) => (
+                <button key={s.id} onClick={() => set({ source: s.id, days: [] })} aria-pressed={selection.source === s.id} className={chip(selection.source === s.id)}>
+                  {s.label}
+                </button>
+              ))}
+              <span className="mx-1 h-5 w-px bg-slate-200 dark:bg-slate-600" aria-hidden />
+            </>
+          )}
           <button onClick={() => set({ learntOnly: false, days: [] })} aria-pressed={!selection.learntOnly} className={chip(!selection.learntOnly)}>
             Every uploaded day
           </button>
           <button onClick={() => set({ learntOnly: true, days: [] })} aria-pressed={selection.learntOnly} className={chip(selection.learntOnly)}>
-            Only learnt days (banks)
+            {wordsOnly ? 'Only learnt days (your bank)' : 'Only learnt days (banks)'}
           </button>
         </div>
       </section>
@@ -122,9 +128,11 @@ export default function GameSetup({ selection, onChange, pool, kinds = ED_KINDS,
                       <label className="flex cursor-pointer items-center gap-3 rounded-xl px-3 py-2 text-sm hover:bg-slate-50 dark:hover:bg-slate-700/50">
                         <input type="checkbox" checked={picked.has(o.id)} onChange={() => toggleDay(o.id)} className="h-4 w-4 accent-indigo-600" />
                         <span className="font-semibold text-slate-800 dark:text-slate-200">{formatDay(o.date)}</span>
-                        <span className={['rounded-full px-2 py-0.5 text-xs font-semibold', o.source === 'editorial' ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300' : 'bg-amber-50 text-amber-700 dark:bg-amber-500/15 dark:text-amber-300'].join(' ')}>
-                          {o.source === 'editorial' ? 'Editorial' : 'Checklist'}
-                        </span>
+                        {!wordsOnly && (
+                          <span className={['rounded-full px-2 py-0.5 text-xs font-semibold', o.source === 'editorial' ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300' : 'bg-amber-50 text-amber-700 dark:bg-amber-500/15 dark:text-amber-300'].join(' ')}>
+                            {o.source === 'editorial' ? 'Editorial' : 'Checklist'}
+                          </span>
+                        )}
                         <span className="ml-auto text-xs text-slate-500 dark:text-slate-400">
                           {o.cards} cards{o.learnt ? ' · learnt' : ''}
                         </span>
@@ -138,6 +146,7 @@ export default function GameSetup({ selection, onChange, pool, kinds = ED_KINDS,
         </div>
       </section>
 
+      {!wordsOnly && (
       <section className={box}>
         <h2 className={heading}>Topics</h2>
         <div className="mt-3 flex flex-wrap gap-2">
@@ -149,6 +158,7 @@ export default function GameSetup({ selection, onChange, pool, kinds = ED_KINDS,
         </div>
         {kinds.length < ED_KINDS.length && <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">This game uses {kinds.map((k) => ED_LABEL[k].toLowerCase()).join(' and ')} only.</p>}
       </section>
+      )}
 
       {children && <section className={box}>{children}</section>}
 
@@ -159,9 +169,9 @@ export default function GameSetup({ selection, onChange, pool, kinds = ED_KINDS,
             : !options || available === null
               ? 'Loading your days…'
               : options.length === 0
-                ? 'No days match. Change the source or the period.'
+                ? wordsOnly ? 'No days match. Change the period.' : 'No days match. Change the source or the period.'
                 : available === 0
-                  ? 'These cards cannot make this game. Pick more days or other topics.'
+                  ? `These cards cannot make this game. Pick more days${wordsOnly ? '' : ' or other topics'}.`
                   : `${pool.chosen.length} ${pool.chosen.length === 1 ? 'day' : 'days'} · ${available} ${unit} available`}
         </p>
         {pool.error ? (

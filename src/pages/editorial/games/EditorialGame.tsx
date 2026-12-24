@@ -67,7 +67,7 @@ function Hub() {
     <ul className="grid gap-4 sm:grid-cols-2">
       {GAMES.map((g) => {
         const summary = g.id === 'word-ladder' ? null : getSummary(gameId(g.id))
-        const best = g.id === 'word-ladder' ? Math.max(...LADDER_TIMES.map(ladderBest)) : 0
+        const best = g.id === 'word-ladder' ? Math.max(...LADDER_TIMES.map((t) => ladderBest(t))) : 0
         return (
           <li key={g.id}>
             <Link to={`${GAMES_BASE}/${g.id}${query ? `?${query}` : ''}`} className="flex h-full flex-col rounded-3xl bg-white dark:bg-slate-800 p-5 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700 transition hover:ring-indigo-300">

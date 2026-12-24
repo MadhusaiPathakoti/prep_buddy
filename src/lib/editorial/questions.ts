@@ -77,10 +77,34 @@ function related(a: EdCard, b: EdCard): boolean {
   return [...wordsOf(a)].some((x) => w.has(x))
 }
 
+const COMMON = new Set(['about', 'after', 'another', 'because', 'being', 'between', 'from', 'having', 'into', 'more', 'someone', 'something', 'that', 'their', 'thing', 'things', 'this', 'using', 'very', 'way', 'ways', 'when', 'which', 'while', 'with', 'without', 'person', 'people', 'particular', 'especially'])
+const gistCache = new Map<string, Set<string>>()
+/** The main words of a meaning, cut to their stems. */
+function gist(meaning: string): Set<string> {
+  let g = gistCache.get(meaning)
+  if (!g) gistCache.set(meaning, (g = new Set((meaning.toLowerCase().match(/[a-z]{4,}/g) ?? []).filter((w) => !COMMON.has(w)).map((w) => w.slice(0, 5)))))
+  return g
+}
+/** How many main words two meanings share. */
+export function sharedGist(a: string, b: string): number {
+  const gb = [...gist(b)]
+  let shared = 0
+  for (const w of gist(a)) if (gb.some((x) => x.startsWith(w) || w.startsWith(x))) shared++ // "harm" and "harmf(ul)"
+  return shared
+}
+/** Two meanings close enough ("causes harm" / "produces harmful results") that either word could be defended as the answer. */
+export const closeInMeaning = (a: string, b: string) => sharedGist(a, b) >= 2
+/** Shuffled, with the cards that nearly mean the same as `card` at the end, so they are wrong options only when nothing else is left. */
+function clearFirst(card: EdCard, others: EdCard[]): EdCard[] {
+  const near = new Set(others.filter((c) => closeInMeaning(c.meaning, card.meaning)))
+  const mixed = shuffle(others)
+  return [...mixed.filter((c) => !near.has(c)), ...mixed.filter((c) => near.has(c))]
+}
+
 /** Terms to offer as wrong options: the same kind first, then any other card. */
 function otherTerms(card: EdCard, pool: EdCard[]): string[] {
   const others = pool.filter((c) => !related(c, card))
-  return [...shuffle(others.filter((c) => c.kind === card.kind)), ...shuffle(others.filter((c) => c.kind !== card.kind))].map((c) => c.term)
+  return [...clearFirst(card, others.filter((c) => c.kind === card.kind)), ...clearFirst(card, others.filter((c) => c.kind !== card.kind))].map((c) => c.term)
 }
 
 const ASK_TERM: Record<EdKind, string> = {
@@ -93,6 +117,9 @@ const ASK_TERM: Record<EdKind, string> = {
 /** The example with the card's word(s) taken out, or '' when the sentence does not use them recognisably. */
 export function blankOut(card: EdCard): string {
   if (!card.example) return ''
+  // the word exactly as the card has it, else in another form
+  const exact = new RegExp(`(?<![\\p{L}-])${card.term.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+')}(?![\\p{L}-])`, 'giu')
+  if (exact.test(card.example)) return card.example.replace(exact, '_____')
   const words = card.term.trim().split(/\s+/)
   if (words.length === 1) {
     // "bifurcate" also matches "bifurcates", "decimate" matches "decimated"
@@ -138,8 +165,8 @@ function builders(card: EdCard, topic: EdTopic, pool: EdCard[], pictures: DayPic
         noPronounce: !isWord(card.term),
         correctMeaning: card.meaning,
         wrong: wrongOptions(card.meaning, [
-          ...shuffle(pool.filter((c) => c.kind === card.kind && !related(c, card))),
-          ...shuffle(pool.filter((c) => c.kind !== card.kind && !related(c, card))),
+          ...clearFirst(card, pool.filter((c) => c.kind === card.kind && !related(c, card))),
+          ...clearFirst(card, pool.filter((c) => c.kind !== card.kind && !related(c, card))),
         ].map((c) => c.meaning)),
         hint: card.example || `The meaning starts "${card.meaning.split(' ').slice(0, 2).join(' ')} …"`,
         explanation: explain(card),

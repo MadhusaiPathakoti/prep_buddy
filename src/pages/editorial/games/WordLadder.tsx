@@ -11,7 +11,7 @@ const RUNGS = 10
 const TOP_BONUS = 5
 
 /** Quick questions against the clock. A right answer climbs a rung, a wrong one slides two down. */
-export default function WordLadderGame({ days, kinds, entries, seconds, onQuit, onDone }: { days: EditorialDay[]; kinds: EdKind[]; entries: BankEntry[]; seconds: number; onQuit: () => void; onDone: (f: Finished) => void }) {
+export default function WordLadderGame({ days, kinds, entries, seconds, section, onQuit, onDone }: { days: EditorialDay[]; kinds: EdKind[]; entries: BankEntry[]; seconds: number; section?: string; onQuit: () => void; onDone: (f: Finished) => void }) {
   const deal = () => buildGame(days, {}, { topic: 'all', count: 400, kinds: kinds.length ? kinds : undefined }).filter((q) => q.options.length >= 3)
   const [queue, setQueue] = useState<EdQuestion[]>(deal)
   const [index, setIndex] = useState(0)
@@ -22,7 +22,7 @@ export default function WordLadderGame({ days, kinds, entries, seconds, onQuit, 
   const [left, setLeft] = useState(seconds)
   const [outcomes, setOutcomes] = useState<{ key: string; right: boolean }[]>([])
   const [start] = useState(() => Date.now())
-  const [best] = useState(() => ladderBest(seconds))
+  const [best] = useState(() => ladderBest(seconds, section))
   const ended = useRef(false)
 
   // the clock; the game ends the moment it runs out
