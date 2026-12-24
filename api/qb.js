@@ -19,13 +19,13 @@
 //   GET  /api/qb?action=index     the list of questions people have added                       (_lib/qbRead.js)
 //   GET  /api/qb?action=question   one added question in full                                    (_lib/qbRead.js)
 //   POST /api/qb?action=dwevaluate score a Descriptive Writing answer out of 10 with feedback      (_lib/dwEvaluate.js)
-//   POST /api/qb?action=current-affairs  read a YouTube current-affairs class into notes + MCQs (up to ~285 s)  (_lib/currentAffairs.js)
+//   POST /api/qb?action=ca-pdf     a signed-in user's daily Current Affairs PDFs: notes, infographics and quiz questions   (_lib/caPdf.js)
 
 import handleChecklist from './_lib/checklist.js'
 import handleEditorial from './_lib/editorial.js'
 import handleEnglishLearn from './_lib/englishLearn.js'
 import handlePerfection from './_lib/perfection.js'
-import handleCurrentAffairs from './_lib/currentAffairs.js'
+import handleCaPdf from './_lib/caPdf.js'
 import handleDwEvaluate from './_lib/dwEvaluate.js'
 import handleAdd from './_lib/qbAdd.js'
 import handleAddPractice from './_lib/qbAddPractice.js'
@@ -37,7 +37,7 @@ import { handleIndex, handleQuestion } from './_lib/qbRead.js'
 import handleSync from './_lib/qbSync.js'
 import handleUserSync from './_lib/userSync.js'
 
-const ACTIONS = { sync: handleSync, usersync: handleUserSync, add: handleAdd, addquad: handleAddQuadratic, addpractice: handleAddPractice, ocr: handleOcr, options: handleSuggestOptions, index: handleIndex, question: handleQuestion, 'delete-start': handleDelete, delete: handleDelete, dwevaluate: handleDwEvaluate, checklist: handleChecklist, editorial: handleEditorial, perfection: handlePerfection, 'english-learn': handleEnglishLearn, 'current-affairs': handleCurrentAffairs }
+const ACTIONS = { sync: handleSync, usersync: handleUserSync, add: handleAdd, addquad: handleAddQuadratic, addpractice: handleAddPractice, ocr: handleOcr, options: handleSuggestOptions, index: handleIndex, question: handleQuestion, 'delete-start': handleDelete, delete: handleDelete, dwevaluate: handleDwEvaluate, checklist: handleChecklist, editorial: handleEditorial, perfection: handlePerfection, 'english-learn': handleEnglishLearn, 'ca-pdf': handleCaPdf }
 
 export default async function handler(req, res) {
   const action = typeof req.query?.action === 'string' ? req.query.action : ''

@@ -88,8 +88,7 @@
     "verify:study": "tsx scripts/verify-study.ts",
     "verify:descriptive": "tsx scripts/verify-descriptive.ts",
     "preview": "vite preview",
-    "verify:qbank-delete": "tsx scripts/verify-qb-delete.ts",
-    "ca:add": "tsx --env-file=.env.local scripts/current-affairs/add.ts"
+    "verify:qbank-delete": "tsx scripts/verify-qb-delete.ts"
   },
   "dependencies": {
     "firebase": "^12.19.0",

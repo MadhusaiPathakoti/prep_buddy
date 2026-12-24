@@ -63,9 +63,9 @@ export default function GeneralAwareness() {
         >
           <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-rose-50 dark:bg-rose-500/10 text-2xl">📰</div>
           <h2 className="mt-4 text-xl font-bold text-slate-900 dark:text-slate-100">Current Affairs</h2>
-          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Paste the day's YouTube class (Hindi or English): get day-wise notes sorted by topic, then play a quiz on any day or range of days.</p>
+          <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Upload each day's current-affairs PDF: notes by section with the infographics, mark them learnt, and play four games on one day or all your learnt PDFs.</p>
           <div className="mt-4 flex items-center justify-between text-sm">
-            <span className="font-medium text-slate-400 dark:text-slate-500">daily · notes · game · revise</span>
+            <span className="font-medium text-slate-400 dark:text-slate-500">daily PDF · notes · 4 games</span>
             <span className="font-semibold text-indigo-600 dark:text-indigo-400 transition group-hover:translate-x-0.5">Open →</span>
           </div>
         </Link>
