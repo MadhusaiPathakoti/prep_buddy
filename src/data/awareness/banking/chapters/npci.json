@@ -14,6 +14,7 @@
           "type": "keyvalue",
           "title": "Genesis",
           "rows": [
+            ["Incorporated", "**2008**, as an initiative of the **RBI** and the **IBA**"],
             ["Legal basis", "Created under the **Payment and Settlement Systems Act, 2007** to build a robust payment and settlement infrastructure."],
             ["Company status", "Incorporated as a **'Not for Profit' company** under **Section 25 of the Companies Act 1956** (now **Section 8 of the Companies Act 2013**)."],
             ["Aim", "Provide infrastructure for the whole banking system for physical and electronic payment and settlement, bring technology-led innovation to retail payments, and widen their reach."]
@@ -62,6 +63,38 @@
           "kind": "remember",
           "title": "Section 25 became Section 8",
           "text": "NPCI was a Section 25 company under the 1956 Act. The same 'not for profit' provision is **Section 8** of the Companies Act 2013."
+        },
+        {
+          "type": "table",
+          "title": "NPCI products at a glance",
+          "headers": ["Product", "What it is for"],
+          "rows": [
+            ["UPI", "Instant bank-to-bank payments on a mobile app"],
+            ["RuPay", "India's own card network"],
+            ["IMPS", "Instant inter-bank transfer, 24x7"],
+            ["BBPS (Bharat Connect)", "Bill payments on one platform"],
+            ["AePS", "Banking with Aadhaar at a Micro ATM"],
+            ["NFS", "Inter-bank ATM transactions"],
+            ["NETC (FASTag)", "Electronic toll payment"],
+            ["BHIM", "NPCI's UPI app"],
+            ["e-RUPI", "Purpose-specific prepaid e-voucher"],
+            ["*99#", "Mobile banking without internet (USSD)"],
+            ["CTS", "Cheque clearing by image"],
+            ["NACH", "Bulk, repetitive credits and debits"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "NPCI's key objectives",
+          "items": [
+            "Build robust payment infrastructure",
+            "Promote a less-cash economy",
+            "Widen financial inclusion",
+            "Standardise the different payment systems",
+            "Keep payments affordable",
+            "Encourage innovation in digital payments",
+            "Build a secure digital payment ecosystem"
+          ]
         }
       ]
     },
@@ -74,9 +107,21 @@
           "type": "keyvalue",
           "rows": [
             ["Aadhaar Enabled Payment System (AePS)", "A **bank-led model** that allows basic, interoperable banking transactions at a **PoS (Micro ATM)** through the **business correspondent of any bank**, using **Aadhaar authentication**. It is a network of Micro ATMs using Aadhaar authentication."],
-            ["Basic AePS services", "Balance enquiry, cash withdrawal, cash deposit and Aadhaar-to-Aadhaar fund transfer. A small overdraft facility is **not** one of them."],
-            ["Inputs for a customer", "Aadhaar number, fingerprint (biometric) and the Issuer Identification Number of the bank."],
+            ["Basic AePS services", "Balance enquiry, cash withdrawal, cash deposit, Aadhaar-to-Aadhaar fund transfer and mini statement. **BHIM Aadhaar Pay** (paying a merchant by Aadhaar and biometric) also runs on AePS. A small overdraft facility is **not** one of them."],
+            ["Inputs for a customer", "Aadhaar number (12 digits), biometric (**fingerprint or iris**) and the bank's name or Issuer Identification Number."],
             ["Aadhaar Payment Bridge System (APBS)", "A payment service of NPCI that uses the **Aadhaar number issued by UIDAI**. Government departments and agencies use it to transfer benefits and subsidies under **Direct Benefit Transfer (DBT)** schemes."]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "How an AePS transaction works",
+          "items": [
+            ["Visit the BC", "Agent has a Micro ATM or PoS device"],
+            ["Give Aadhaar number", "Choose the bank and the service"],
+            ["Scan biometric", "Fingerprint or iris"],
+            ["NPCI switch", "Sends the check to UIDAI"],
+            ["Customer's bank", "Authorises the transaction"]
           ]
         },
         {
@@ -84,6 +129,18 @@
           "kind": "trap",
           "title": "AePS vs APBS",
           "text": "**AePS** is for customer banking transactions at a Micro ATM through a business correspondent. **APBS** is the government's channel for **DBT subsidy payments**."
+        },
+        {
+          "type": "table",
+          "title": "AePS vs APBS vs UPI",
+          "headers": ["Point", "AePS", "APBS", "UPI"],
+          "rows": [
+            ["Purpose", "Basic banking through an agent", "Sends government benefits (DBT) to accounts", "Instant account-to-account payments"],
+            ["Main users", "Customers who bank through a BC", "Government departments and beneficiaries", "Individuals and merchants"],
+            ["Authentication", "Aadhaar number + biometric", "Account is linked (seeded) with Aadhaar", "UPI PIN"],
+            ["Smartphone", "Not needed", "Not needed to receive money", "Generally needed (*99# and 123PAY are exceptions)"],
+            ["Example", "Withdrawing wages at a BC with a fingerprint", "Government crediting wages to a worker", "Paying a shop by scanning a QR code"]
+          ]
         }
       ]
     },
@@ -95,6 +152,16 @@
         {
           "type": "text",
           "text": "**BBPS** is an integrated, **interoperable** bill payment system conceptualised by the **RBI** and driven by the **NPCI**. It is a one-stop ecosystem offering 'Anytime Anywhere' bill payment with certainty, reliability and safety. Customers get instant confirmation by SMS or receipt, and a mechanism to handle complaints is in place."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Who runs it",
+          "rows": [
+            ["Also known as", "**Bharat Connect**"],
+            ["Conceptualised by", "The **RBI**"],
+            ["Operated by", "**NPCI Bharat BillPay Limited (NBBL)**, a wholly owned subsidiary of NPCI"],
+            ["Clearing and settlement", "Done by the central unit (**BBPCU**) between the customer's bank and the biller"]
+          ]
         },
         {
           "type": "timeline",
@@ -109,9 +176,21 @@
           "title": "How it works",
           "rows": [
             ["Availability", "**24x7x365**, including all public holidays."],
-            ["Bill categories", "Electricity, telecom, DTH, gas, water and more through a single window. Possible additions: insurance premium, mutual funds, school and institution fees, credit cards, local taxes, invoice payments."],
+            ["Bill categories", "Electricity, water, piped gas and LPG; telecom, broadband and DTH; loan EMIs, insurance premiums and credit card bills; education fees; FASTag recharge and NCMC top-up; municipal and property tax, e-challans; cable TV and OTT."],
             ["Channels", "Internet, internet banking, mobile, mobile banking, mobile wallets, mPoS (mobile point of sale), kiosk, ATM, bank branch, agents and business correspondents."],
             ["Payment modes", "Cards (credit, debit, prepaid), NEFT, internet banking, UPI, wallets, Aadhaar-based payments and cash (cheques also accepted)."]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Paying a bill on BBPS",
+          "items": [
+            ["Pick the biller", "Enter the consumer details"],
+            ["Bill is fetched", "From the biller's system"],
+            ["Pay", "UPI, card, net banking, wallet or cash"],
+            ["Confirmation", "Instant SMS or receipt"],
+            ["Settlement", "BBPCU settles bank and biller"]
           ]
         }
       ]
@@ -192,7 +271,9 @@
           "rows": [
             ["What it is", "A **USSD-based mobile banking service** of NPCI, first launched in **November 2012**."],
             ["Code", "The USSD code is *99#"],
-            ["Purpose", "Takes banking to every common person; a common technology platform that lets banks and telecom service providers (TSPs) integrate to provide banking over **basic as well as smart phones**."]
+            ["Purpose", "Takes banking to every common person; a common technology platform that lets banks and telecom service providers (TSPs) integrate to provide banking over **basic as well as smart phones**."],
+            ["What it can do", "Send money between banks, check the balance and manage the **UPI PIN**, all without internet"],
+            ["Reach", "Offered in **13 languages** by all GSM operators and **83 banks** (figures from class notes; these change)"]
           ]
         },
         {
@@ -226,6 +307,15 @@
         },
         {
           "type": "keyvalue",
+          "title": "UPI basics",
+          "rows": [
+            ["Launched", "**2016** by NPCI"],
+            ["P2P", "Person-to-Person: sending money to another individual"],
+            ["P2M", "Person-to-Merchant: paying a shop or business"]
+          ]
+        },
+        {
+          "type": "keyvalue",
           "title": "Ways to send or request money on UPI",
           "rows": [
             ["VPA / UPI ID", "Send or request money to or from the bank account mapped to a Virtual Payment Address."],
@@ -252,6 +342,149 @@
           "kind": "fact",
           "title": "UPI Autopay",
           "text": "**UPI Autopay** was launched by NPCI in **August 2020**. It lets customers set up **recurring e-mandates** through any UPI app for mobile bills, EMI payments, OTT subscriptions, insurance and mutual funds."
+        }
+      ]
+    },
+    {
+      "id": "upi-milestones",
+      "title": "UPI: year by year",
+      "icon": "📈",
+      "blocks": [
+        {
+          "type": "timeline",
+          "title": "UPI milestones",
+          "items": [
+            ["Apr 2016", "Pilot launch with **21 member banks**."],
+            ["Aug 2016", "Opened to the public."],
+            ["Dec 2016", "**BHIM** app launched."],
+            ["2017", "Dynamic QR codes for shop payments."],
+            ["2018", "**UPI 2.0**: invoice in the inbox, signed intent and QR, one-time mandates and linking of overdraft accounts."],
+            ["2019", "**SEBI** allows UPI as a payment option for **IPOs**; UPI crosses **1 billion** transactions a month (October)."],
+            ["2020", "**UPI AutoPay** for recurring payments."],
+            ["2021", "UPI goes abroad: **Bhutan**."],
+            ["2022", "**123PAY** for feature phones, **UPI Lite** for small PIN-less payments, RuPay credit cards on UPI; **5 billion** a month crossed (March)."],
+            ["2023", "**Credit Line on UPI**: pay from a pre-approved bank loan."],
+            ["2024", "**UPI Circle** (delegated payments); tax payment limit raised from ₹1 lakh to **₹5 lakh**; 123PAY limit raised to **₹10,000**; UPI Lite raised to **₹1,000** a payment and **₹5,000** in the wallet."],
+            ["2025", "Fingerprint or face unlock on the phone to approve payments; Aadhaar face authentication to set a UPI PIN."]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "2024 UPI limits: 1-5-10-5",
+          "phrase": "Lite pays 1, holds 5; 123PAY sends 10; Tax takes 5 lakh.",
+          "letters": [
+            ["₹1,000", "UPI Lite, per payment"],
+            ["₹5,000", "UPI Lite, wallet balance"],
+            ["₹10,000", "UPI 123PAY, per transaction"],
+            ["₹5 lakh", "Tax payments by UPI"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upi-global",
+      "title": "UPI abroad and for visitors",
+      "icon": "🌐",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Taking UPI abroad is a priority of the **RBI** under **Payments Vision 2025**, and the **Ministry of External Affairs** promotes it. The work is done by **NPCI International Payments Limited (NIPL)**. By late 2026 UPI was live in **11 countries** outside India, for merchant payments, cross-border remittances or both."
+        },
+        {
+          "type": "table",
+          "title": "The 11 countries",
+          "headers": ["Country", "Since", "Partner or note"],
+          "rows": [
+            ["Bhutan", "2021", "Royal Monetary Authority; the first country abroad"],
+            ["UAE", "2021 tie-up", "Mashreq Bank; AANI"],
+            ["Singapore", "2023", "Linked with **PayNow**"],
+            ["France", "2024", "Lyra network; began at the Eiffel Tower"],
+            ["Mauritius", "2024", "Local banks"],
+            ["Sri Lanka", "2024", "LankaPay"],
+            ["Nepal", "2024", "Fonepay"],
+            ["Qatar", "2025", "Qatar National Bank (QNB)"],
+            ["Cambodia", "2026", "ACLEDA Bank; KHQR codes"],
+            ["Greece", "2026", "Eurobank; mainly remittances to India so far"],
+            ["Maldives", "2026", "The latest to join; reported for remittances"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "The 11 UPI countries",
+          "phrase": "Many Sing Near Big Umbrellas; Quiet Cats Get Free Milk Shakes.",
+          "letters": [
+            ["Many", "Maldives"],
+            ["Sing", "Singapore"],
+            ["Near", "Nepal"],
+            ["Big", "Bhutan"],
+            ["Umbrellas", "UAE"],
+            ["Quiet", "Qatar"],
+            ["Cats", "Cambodia"],
+            ["Get", "Greece"],
+            ["Free", "France"],
+            ["Milk", "Mauritius"],
+            ["Shakes", "Sri Lanka"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Two different facilities",
+          "rows": [
+            ["NRIs", "Can link their **overseas mobile number** to an NRE or NRO account and pay in rupees in India. **12 countries**: Australia, Canada, France, Hong Kong, Malaysia, Oman, Qatar, Saudi Arabia, Singapore, UAE, UK and USA."],
+            ["UPI One World", "A UPI-linked prepaid wallet for **foreign visitors** to India. It needs **full KYC with passport and valid visa**."]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "11 countries or 12?",
+          "text": "**11** = countries outside India where UPI is live. **12** = countries whose mobile numbers NRIs can use for UPI in India. USA and UK are on the NRI list, **not** on the list of 11."
+        }
+      ]
+    },
+    {
+      "id": "upi-mdr",
+      "title": "MDR on UPI (deferred)",
+      "icon": "💹",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Merchant Discount Rate (MDR)** is the fee a **merchant** pays to banks and payment companies for accepting a digital payment. UPI has been free of MDR. In September 2026 a new MDR framework was announced for some UPI payments to merchants, to start on **15 October 2026**, but it was put on hold before it began."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Status: on hold",
+          "text": "The framework was **deferred on 13 October 2026**. On **22 December 2026** the government told the Rajya Sabha that it remains deferred and has **no new date**. So the rates below are announced rates, **not yet charged**. Check the latest news before the exam."
+        },
+        {
+          "type": "table",
+          "title": "Announced MDR rates",
+          "headers": ["Payment", "MDR"],
+          "rows": [
+            ["Person to person (P2P)", "Nil"],
+            ["To a merchant, up to ₹2,000", "Nil"],
+            ["To a merchant, above ₹2,000", "**0.4%**"],
+            ["₹75,000 and above", "Capped at **₹300** per transaction"],
+            ["Railways, telecom, insurance, fuel, farm inputs (above ₹2,000)", "Flat **₹5**"],
+            ["Mutual funds, securities, stockbrokers", "**0.02%**, capped at ₹300"],
+            ["Small merchants (P2PM) receiving up to ₹1 lakh a month by QR", "Nil on all payments"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "Other points",
+          "items": [
+            "Only about **4%** of merchant transactions would be affected, as per the Finance Ministry.",
+            "Banks must make sure merchants do **not** pass the cost on to customers.",
+            "**5%** of the MDR collected is to go to a fund that promotes UPI among small merchants."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Why ₹300 at ₹75,000?",
+          "text": "0.4% of ₹75,000 is exactly **₹300**. That is why the cap starts there."
         }
       ]
     },
@@ -289,7 +522,8 @@
             ["What it is", "An Indian mobile payment app developed by NPCI, based on **UPI**."],
             ["Name and launch", "Named after **B. R. Ambedkar**; launched on **30 December 2016**, as part of the push for cashless payments after the 2016 demonetisation."],
             ["Banks", "Works with all Indian banks that use UPI; UPI itself is built over the **IMPS** infrastructure; usable on all mobile devices."],
-            ["What it can do", "Send or receive money to or from UPI payment addresses, or to non-UPI accounts by scanning a QR with account number and IFSC, or with an **MMID** (Mobile Money Identifier)."]
+            ["What it can do", "Send or receive money to or from UPI payment addresses, or to non-UPI accounts by scanning a QR with account number and IFSC, or with an **MMID** (Mobile Money Identifier)."],
+            ["Languages", "Available in **20 languages** (January 2023), with a plan to cover all **22** languages of the Eighth Schedule"]
           ]
         },
         {
@@ -340,7 +574,13 @@
           "title": "Immediate Payment Service (IMPS)",
           "rows": [
             ["What it is", "An **instant inter-bank electronic funds transfer** service through mobile phones."],
-            ["Availability", "**24x7** throughout the year, including bank holidays, unlike RTGS."]
+            ["Availability", "**24x7** throughout the year, including bank holidays, unlike RTGS."],
+            ["Launch", "Pilot in **August 2010**; public launch on **22 November 2010** in Mumbai by **Shyamala Gopinath**, then RBI Deputy Governor"],
+            ["Limit", "Up to **₹5 lakh** per transaction, except through SMS and IVR, which have a lower limit"],
+            ["Ways to send", "Account number + IFSC, or mobile number + **MMID** (now a legacy method)"],
+            ["Channels", "Mobile banking, internet banking, ATM, SMS and bank branch"],
+            ["Used for", "Person-to-person, person-to-account and person-to-merchant payments"],
+            ["Members", "Banks and **PPI issuers** (wallets): around 1,000"]
           ]
         },
         {
@@ -364,6 +604,17 @@
           "text": "The **NFS** is the **largest domestic ATM network** in India and a leader in providing inter-bank ATM services to the maximum number of customers."
         },
         {
+          "type": "keyvalue",
+          "title": "How NFS works",
+          "rows": [
+            ["First developed by", "**IDRBT** (Institute for Development and Research in Banking Technology), under RBI's guidance"],
+            ["Run by", "**NPCI**; regulated by the RBI"],
+            ["Acquiring bank", "The bank that **owns the ATM**"],
+            ["Issuing bank", "The **customer's own bank**, which issued the card"],
+            ["Role of the switch", "Routes the request from the acquiring bank to the issuing bank in real time, then helps the two banks settle"]
+          ]
+        },
+        {
           "type": "bullets",
           "title": "Services on the NFS network",
           "items": [
@@ -384,6 +635,40 @@
       ]
     },
     {
+      "id": "netc-fastag",
+      "title": "NETC and FASTag",
+      "icon": "🛣️",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**National Electronic Toll Collection (NETC)** is NPCI's nationwide, interoperable system for paying road tolls electronically. **FASTag** is the tag on the vehicle that uses it."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Key facts",
+          "rows": [
+            ["Technology", "**RFID** (Radio Frequency Identification)"],
+            ["Where it is fixed", "On the vehicle's **windscreen**"],
+            ["How it pays", "The toll is taken automatically from the linked account while the vehicle is **moving**"],
+            ["Interoperable", "One FASTag works at **any toll plaza**, whichever bank handles that plaza"],
+            ["Clearing house", "NETC also settles the money between banks and handles **disputes**"]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "A FASTag toll payment",
+          "items": [
+            ["Vehicle arrives", "Tag is on the windscreen"],
+            ["RFID reader", "Reads the tag"],
+            ["NETC (NPCI)", "Routes the request"],
+            ["Tag issuer bank", "Debits the linked account"],
+            ["Gate opens", "No need to stop for cash"]
+          ]
+        }
+      ]
+    },
+    {
       "id": "rupay",
       "title": "RuPay",
       "icon": "💳",
@@ -391,6 +676,16 @@
         {
           "type": "text",
           "text": "**RuPay** enables electronic payments at all Indian banks and financial institutions. It was conceived and launched by NPCI on **26 March 2012**. To help RuPay gain international acceptance, NPCI maintains ties with **Discover Financial** and **JCB**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "RuPay basics",
+          "rows": [
+            ["Type", "India's **domestic card payment network**"],
+            ["Mission", "To meet the RBI's vision of a **domestic, open-loop, multilateral** payment system"],
+            ["Open loop", "The card works at any bank's ATM and any merchant, not at just one issuer"],
+            ["Data", "Transaction and customer data stays within India"]
+          ]
         },
         {
           "type": "bullets",
@@ -425,9 +720,9 @@
     "NPCI is a not-for-profit company: Section 25 of Companies Act 1956, now Section 8 of Companies Act 2013.",
     "10 promoter banks: SBI, PNB, Canara, Bank of Baroda, Union Bank, Bank of India, ICICI, HDFC, Citibank and HSBC.",
     "AePS: bank-led, Aadhaar-authenticated transactions at Micro ATMs through business correspondents; APBS is used for DBT subsidies.",
-    "BBPS: RBI conceptualised, NPCI driven, launched 31 August 2016 on G. Padmanabhan Committee advice; 24x7x365.",
+    "BBPS (Bharat Connect): RBI conceptualised, run by NPCI's subsidiary NBBL, launched 31 August 2016 on G. Padmanabhan Committee advice.",
     "SWIFT: Belgium-based, bank-owned non-profit cooperative society, operational since May 1977, used in 200+ countries.",
-    "RTGS opened 29 April 2004 (24x7 from 4 Dec 2020); NEFT introduced November 2005 (24x7 from Dec 2019, no limit).",
+    "RTGS opened 29 April 2004 (24x7 from 14 Dec 2020); NEFT introduced November 2005 (24x7 from Dec 2019, no limit).",
     "NUUP (*99#) was launched in November 2012 as a USSD-based mobile banking service.",
     "IFSC has 11 characters: 4 alphabetic for the bank and 6 for the branch.",
     "UPI sends or requests money using VPA, mobile number, account plus IFSC, Aadhaar or QR; UPI Autopay began August 2020.",
@@ -435,7 +730,12 @@
     "BHIM: named after B. R. Ambedkar, launched 30 December 2016, built on UPI; it moves money between bank accounts and is not a wallet.",
     "CTS sends a cheque image instead of the physical cheque; IMPS is 24x7 instant transfer via mobile.",
     "NACH is a centralised clearing service for high-volume, low-value repetitive payments and replaces regional ECS.",
-    "NFS is the largest domestic ATM network; RuPay launched 26 March 2012 with Discover Financial and JCB ties."
+    "NFS is the largest domestic ATM network; RuPay launched 26 March 2012 with Discover Financial and JCB ties.",
+    "IMPS: public launch 22 November 2010, Mumbai, by Shyamala Gopinath; limit ₹5 lakh per transaction.",
+    "UPI is live in 11 countries outside India; NRIs from 12 countries can use UPI with their overseas numbers.",
+    "UPI One World is for foreign visitors: full KYC with passport and valid visa.",
+    "UPI MDR (0.4% above ₹2,000, cap ₹300) was announced for 15 October 2026 but deferred; no new date as of 22 December 2026.",
+    "NETC (FASTag) uses RFID; NFS was first developed by IDRBT and is run by NPCI."
   ],
   "mindmap": {
     "center": "NPCI and its Products",
@@ -446,11 +746,11 @@
       },
       {
         "label": "Aadhaar-based",
-        "children": ["AePS with Micro ATM", "APBS for DBT", "Aadhaar authentication"]
+        "children": ["AePS with Micro ATM", "APBS for DBT", "Aadhaar authentication", "BHIM Aadhaar Pay"]
       },
       {
         "label": "Bills and QR",
-        "children": ["BBPS (31 Aug 2016)", "Bharat QR (Sep 2016)", "24x7x365", "Padmanabhan Committee"]
+        "children": ["BBPS (31 Aug 2016)", "Bharat QR (Sep 2016)", "24x7x365", "Padmanabhan Committee", "Bharat Connect, run by NBBL"]
       },
       {
         "label": "Fund transfers",
@@ -462,11 +762,15 @@
       },
       {
         "label": "Cards and ATMs",
-        "children": ["RuPay 26 Mar 2012", "Discover and JCB ties", "NFS largest ATM network", "Card-to-card transfer"]
+        "children": ["RuPay 26 Mar 2012", "Discover and JCB ties", "NFS largest ATM network", "Card-to-card transfer", "NETC FASTag uses RFID"]
       },
       {
         "label": "Codes and cheques",
         "children": ["IFSC 11 characters", "BIC / SWIFT code", "Cheque Truncation System"]
+      },
+      {
+        "label": "UPI: what is new",
+        "children": ["Live in 11 countries", "NRIs from 12 countries", "UPI One World for visitors", "Circle, Lite, 123PAY", "MDR 0.4%: deferred"]
       }
     ]
   }

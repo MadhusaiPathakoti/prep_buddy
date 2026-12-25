@@ -782,5 +782,13 @@
   "answer": 2,
   "explain": "The independents were Indian Overseas Bank, UCO Bank, Bank of Maharashtra, Punjab and Sind Bank, Bank of India and Central Bank of India.",
   "section": "bank-mergers"
+ },
+ {
+  "id": "banking-evolution-61",
+  "q": "Which early bank was set up in 1786 and failed in 1791?",
+  "options": ["Bank of Bengal", "General Bank of India", "Bank of Hindustan", "Bank of Madras"],
+  "answer": 1,
+  "explain": "The General Bank of India came after the Bank of Hindustan (1770) and closed in 1791.",
+  "section": "presidency-imperial"
  }
 ]

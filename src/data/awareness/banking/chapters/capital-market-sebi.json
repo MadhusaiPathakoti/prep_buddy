@@ -68,6 +68,22 @@
           "type": "mnemonic",
           "title": "1-2-1-5",
           "phrase": "Chair 1, Finance 2, RBI 1, Others 5: nine at the SEBI table."
+        },
+        {
+          "type": "bullets",
+          "title": "What SEBI does",
+          "items": [
+            "**Protects** investors",
+            "**Regulates** stock exchanges, mutual funds, brokers and listed companies",
+            "**Prevents** fraud and **insider trading** (trading on secret company information)",
+            "**Develops** the market and educates investors"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "1988 or 1992?",
+          "text": "SEBI was set up on **12 April 1988** without legal powers. It became a **statutory body on 30 January 1992**. Some notes give 12 April 1992, so read the options carefully."
         }
       ]
     },
@@ -478,7 +494,8 @@
     "CRISIL, ICRA and CARE are credit rating agencies.",
     "SEBI dropped solution-oriented funds and added Life Cycle Funds on 26 February 2026.",
     "Life Cycle Funds: 5 to 30 years, in multiples of 5.",
-    "SEBI has regulated commodity derivatives since FMC merged with it in September 2015."
+    "SEBI has regulated commodity derivatives since FMC merged with it in September 2015.",
+    "SEBI’s three jobs: protect investors, regulate the market, develop the market. It also acts against insider trading."
   ],
   "mindmap": {
     "center": "Capital market",

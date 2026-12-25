@@ -731,5 +731,21 @@
     "answer": 3,
     "explain": "The 2015 Act had set the limit at 49%.",
     "section": "reforms-developments"
+  },
+  {
+    "id": "insurance-57",
+    "q": "IRDAI was set up under which law?",
+    "options": ["Insurance Act, 1938", "LIC Act, 1956", "IRDA Act, 1999", "Companies Act, 2013"],
+    "answer": 2,
+    "explain": "The Insurance Regulatory and Development Authority Act was passed in 1999.",
+    "section": "irdai-ombudsman"
+  },
+  {
+    "id": "insurance-58",
+    "q": "Who fixes the qualifications and code of conduct for insurance agents in India?",
+    "options": ["LIC", "SEBI", "Insurance Ombudsman", "IRDAI"],
+    "answer": 3,
+    "explain": "IRDAI regulates insurers, agents and other intermediaries. The Ombudsman only settles complaints.",
+    "section": "irdai-ombudsman"
   }
 ]

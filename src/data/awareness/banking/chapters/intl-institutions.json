@@ -30,6 +30,14 @@
           "kind": "remember",
           "title": "Must-know",
           "text": "World Bank and IMF: both born at **Bretton Woods** and both headquartered in **Washington, D.C.** The World Bank lends for **development**, the IMF protects **monetary stability**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "The President",
+          "rows": [
+            ["Who", "**Ajay Banga**, the **14th** President of the World Bank Group; born in India (Pune)"],
+            ["Term", "Five years from **2 June 2023**"]
+          ]
         }
       ]
     },
@@ -137,6 +145,21 @@
             ["Two", "Main results: IMF and IBRD"],
             ["17", "Departments in the IMF"]
           ]
+        },
+        {
+          "type": "bullets",
+          "title": "Main functions of the IMF",
+          "items": [
+            "Short and medium-term loans to members with **balance-of-payments** problems",
+            "Watching the world economy and advising countries (**surveillance**), including their exchange rates",
+            "Training and technical help (**capacity development**)"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "The newest member",
+          "text": "**Liechtenstein** became the **191st member** of the IMF on **21 October 2024**."
         }
       ]
     },
@@ -217,7 +240,7 @@
           "title": "Asian and BRICS development banks",
           "headers": ["Bank", "Key facts", "Headquarters"],
           "rows": [
-            ["Asian Development Bank (ADB)", "Regional development bank; set up on **19 December 1966**; members of UNESCAP and non-regional developed countries; **68** members (as per the source)", "Mandaluyong, Metro Manila, Philippines"],
+            ["Asian Development Bank (ADB)", "Regional development bank; set up on **19 December 1966**; members of UNESCAP and non-regional developed countries; **69** members: **50** regional and **19** non-regional", "Mandaluyong, Metro Manila, Philippines"],
             ["New Development Bank (NDB)", "Set up by **Brazil, Russia, India, China and South Africa (BRICS)**; agreement signed at the **sixth BRICS Summit, Fortaleza (2014)**; BRICS share of votes never below **55%**", "Shanghai, China"],
             ["Asian Infrastructure Investment Bank (AIIB)", "Began operations in **January 2016**; **57** founding members; **102** approved members (as per the source); India a member since 2016", "Beijing, China"]
           ]
@@ -438,7 +461,7 @@
           "title": "New Development Bank",
           "rows": [
             ["Capital", "Authorised capital of US$ 100 billion"],
-            ["Newer members", "Bangladesh, UAE, Egypt and Algeria, among others"],
+            ["Newer members", "Bangladesh, UAE, Egypt, Algeria and **Uzbekistan** (10th member, June 2026)"],
             ["President", "Dilma Rousseff"],
             ["Votes", "The five founders have equal shares"]
           ]
@@ -463,11 +486,85 @@
           "type": "mnemonic",
           "title": "ICSID and IsDB: no India",
           "phrase": "Two names that start with I and leave India out."
+        },
+        {
+          "type": "timeline",
+          "title": "How the NDB began",
+          "items": [
+            ["15 July 2014", "Agreement signed at the BRICS Summit in **Fortaleza, Brazil**. It was earlier called the **BRICS Development Bank**."],
+            ["2015", "The bank becomes operational in **Shanghai**."]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "NDB: offices and capital",
+          "rows": [
+            ["Regional offices", "**Johannesburg** (South Africa) for Africa; others include São Paulo (Brazil) and Moscow (Russia)"],
+            ["Authorised capital", "US$ **100 billion**"],
+            ["Initial subscribed capital", "US$ **50 billion**, shared **equally** by the five founders (US$ 10 billion each)"],
+            ["Who can join", "Any member of the **United Nations**"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wto-bis",
+      "title": "WTO and BIS",
+      "icon": "⚖️",
+      "blocks": [
+        {
+          "type": "keyvalue",
+          "title": "World Trade Organization (WTO)",
+          "rows": [
+            ["Set up", "**1 January 1995**, in place of **GATT** (General Agreement on Tariffs and Trade)"],
+            ["Headquarters", "**Geneva**, Switzerland"],
+            ["Members", "**166**; India is a founder member"],
+            ["Aim", "Freer and fairer world trade, by lowering tariffs and other barriers"],
+            ["Head", "Director-General **Ngozi Okonjo-Iweala** (Nigeria)"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "What the WTO does",
+          "items": [
+            "Gives countries a place to **negotiate** trade rules",
+            "**Settles disputes** between members",
+            "**Oversees** how trade agreements are carried out"
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Bank for International Settlements (BIS)",
+          "rows": [
+            ["Set up", "**1930**; the oldest international financial institution"],
+            ["Headquarters", "**Basel**, Switzerland"],
+            ["Known as", "The **bank for central banks**"],
+            ["Aim", "Cooperation among central banks for monetary and financial stability"],
+            ["Link with Basel norms", "It hosts the **Basel Committee on Banking Supervision**, which sets the capital rules for banks"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two Swiss cities",
+          "text": "**WTO is in Geneva. BIS is in Basel.** The Basel norms are named after the city where the BIS sits."
+        },
+        {
+          "type": "mnemonic",
+          "title": "B for B, G for G",
+          "phrase": "BIS sits in Basel; GATT's child sits in Geneva.",
+          "letters": [
+            ["B", "BIS: Basel, 1930"],
+            ["G", "GATT became the WTO: Geneva, 1995"]
+          ]
         }
       ]
     }
   ],
-  "revision": ["World Bank: headquartered in **Washington, D.C.**; 189 members (as per the source); fights poverty in middle- and low-income countries.", "World Bank Group has **five** members: IBRD, IDA, IFC, ICSID and MIGA.", "IBRD lends to middle-income countries; **IDA** gives interest-free loans to poor countries (soft loan window).", "**IFC** supports the private sector, **ICSID** arbitrates investment disputes, **MIGA** promotes FDI through guarantees.", "IMF and IBRD were created at **Bretton Woods** (1 to 22 July 1944, 44 nations); IMF HQ is **Washington, D.C.**", "IMF voting follows **quotas**; its resources come mainly from members’ quotas; it has **17** departments.", "**SDR** created in **1969** by the IMF; basket of five currencies; the Renminbi was added in **2016**.", "IDA loans run **30 to 38 years** with a 5 to 10 year grace period; IDA serves the 76 poorest countries.", "**ADB**: set up 19 December 1966; HQ Mandaluyong, Manila; 68 members (as per the source).", "**NDB**: set up by BRICS (2014, Fortaleza); BRICS votes never below 55%; HQ **Shanghai**.", "**AIIB**: began January 2016 with 57 founding members; HQ **Beijing**; India a member since 2016.", "G-7 has seven countries; Russia was expelled in **2014**. FATF was founded in **1989** to fight money laundering.", "G-20: 19 countries plus the EU; began in 1999; **India hosted** the 2023 summit. G-15 HQ is **Geneva**.", "E-9 (nine countries) is linked to UNESCO’s **Education For All**.", "European Investment Bank: Luxembourg (1958). WTO: Geneva. IFAD: Rome. World Economic Outlook: IMF.", "IMF: 191 members; quota changes need 85% of votes; the USA holds about 16.5%."],
+  "revision": ["World Bank: headquartered in **Washington, D.C.**; 189 members (as per the source); fights poverty in middle- and low-income countries.", "World Bank Group has **five** members: IBRD, IDA, IFC, ICSID and MIGA.", "IBRD lends to middle-income countries; **IDA** gives interest-free loans to poor countries (soft loan window).", "**IFC** supports the private sector, **ICSID** arbitrates investment disputes, **MIGA** promotes FDI through guarantees.", "IMF and IBRD were created at **Bretton Woods** (1 to 22 July 1944, 44 nations); IMF HQ is **Washington, D.C.**", "IMF voting follows **quotas**; its resources come mainly from members’ quotas; it has **17** departments.", "**SDR** created in **1969** by the IMF; basket of five currencies; the Renminbi was added in **2016**.", "IDA loans run **30 to 38 years** with a 5 to 10 year grace period; IDA serves the 76 poorest countries.", "**ADB**: set up 19 December 1966; HQ Mandaluyong, Manila; 69 members (50 regional, 19 non-regional).", "**NDB**: set up by BRICS (2014, Fortaleza); BRICS votes never below 55%; HQ **Shanghai**.", "**AIIB**: began January 2016 with 57 founding members; HQ **Beijing**; India a member since 2016.", "G-7 has seven countries; Russia was expelled in **2014**. FATF was founded in **1989** to fight money laundering.", "G-20: 19 countries plus the EU; began in 1999; **India hosted** the 2023 summit. G-15 HQ is **Geneva**.", "E-9 (nine countries) is linked to UNESCO’s **Education For All**.", "European Investment Bank: Luxembourg (1958). WTO: Geneva. IFAD: Rome. World Economic Outlook: IMF.", "IMF: 191 members; quota changes need 85% of votes; the USA holds about 16.5%.",
+    "**BIS**: set up 1930, **Basel**; the bank for central banks. **WTO**: 1 January 1995, replaced GATT, **Geneva**, 166 members.",
+    "World Bank President: **Ajay Banga** (14th, from 2 June 2023). IMF’s 191st member: **Liechtenstein** (October 2024).",
+    "NDB: US$ 100 billion authorised and US$ 50 billion subscribed capital, shared equally by five founders; regional office in Johannesburg."],
   "mindmap": {
     "center": "World Bank, IMF & Global Banks",
     "branches": [
@@ -501,7 +598,7 @@
       },
       {
         "label": "Other bodies",
-        "children": ["EIB: Luxembourg, 1958", "WTO: Geneva", "IFAD: Rome", "Fed: USA central bank"]
+        "children": ["EIB: Luxembourg, 1958", "WTO: Geneva, 1995", "BIS: Basel, 1930", "IFAD: Rome", "Fed: USA central bank"]
       }
     ]
   }

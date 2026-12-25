@@ -56,6 +56,66 @@
       ]
     },
     {
+      "id": "fi-classification",
+      "title": "Types of financial institutions and who regulates them",
+      "icon": "🧭",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "India's financial institutions fall into two groups: **banking institutions** and **non-banking financial institutions (NBFIs)**. Both move savings to people and firms that need money. Only banks accept deposits that can be withdrawn on demand by cheque."
+        },
+        {
+          "type": "table",
+          "title": "The two groups",
+          "headers": ["Group", "Members", "Main job"],
+          "rows": [
+            ["Banking", "Commercial banks (public, private, foreign)", "Deposits, loans and payment services"],
+            ["Banking", "Cooperative banks", "Credit for farmers and small businesses in rural and semi-urban areas"],
+            ["Banking", "Regional Rural Banks (RRBs)", "Affordable credit in remote and rural areas"],
+            ["Non-banking", "Development banks (NABARD, SIDBI, EXIM Bank)", "Long-term and refinance support to one sector"],
+            ["Non-banking", "Insurance companies (LIC and others)", "Cover risk and collect long-term savings"],
+            ["Non-banking", "Mutual funds", "Pool investors' money into shares, bonds and government securities"],
+            ["Non-banking", "Pension funds (NPS, EPF)", "Retirement savings"],
+            ["Non-banking", "Microfinance institutions (MFIs)", "Small loans to low-income households"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Who regulates whom",
+          "headers": ["Regulator", "Looks after"],
+          "rows": [
+            ["RBI", "Banks, NBFCs (including MFIs), payment systems and foreign exchange"],
+            ["SEBI", "Capital market, stock exchanges and mutual funds"],
+            ["IRDAI", "Insurance companies and agents"],
+            ["PFRDA", "NPS and Atal Pension Yojana"],
+            ["Ministry of Finance (DFS)", "Owner's role over public sector banks and government DFIs"],
+            ["NABARD", "Supervises RRBs and rural cooperative banks; the RBI remains their regulator"]
+          ]
+        },
+        {
+          "type": "timeline",
+          "title": "Three eras",
+          "items": [
+            ["Before 1947", "Few banks, mostly in cities."],
+            ["1947 to 1991", "Nationalisation of **14 banks (1969)** and **6 banks (1980)** to take credit to villages and priority sectors."],
+            ["1991 onwards", "Liberalisation: new private banks and more foreign banks; technology changes banking."]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Five kinds of NBFI: D-I-M-M-P",
+          "phrase": "Do Invest Money, Make Profit",
+          "letters": [
+            ["D", "Development banks"],
+            ["I", "Insurance companies"],
+            ["M", "Mutual funds"],
+            ["M", "Microfinance institutions"],
+            ["P", "Pension funds"]
+          ]
+        }
+      ]
+    },
+    {
       "id": "nabard",
       "title": "NABARD: history and capital",
       "icon": "🌾",
@@ -386,6 +446,12 @@
           "kind": "tip",
           "title": "Quick pair",
           "text": "NABARD (rural credit) and EXIM Bank (trade credit) both began in 1982, each under a 1981 Act."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Start date",
+          "text": "EXIM Bank was established on **1 January 1982**, about six months before NABARD (**12 July 1982**). It also gives **guarantees** for export projects and advises the government on trade."
         }
       ]
     },
@@ -654,6 +720,66 @@
           "phrase": "SIDBI, EXIM, NABARD, NHB, NaBFID: the five AIFIs."
         }
       ]
+    },
+    {
+      "id": "pfrda-pension",
+      "title": "PFRDA, NPS and EPF",
+      "icon": "👵",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The **Pension Fund Regulatory and Development Authority (PFRDA)** regulates and develops the pension sector in India. It works under the **Department of Financial Services, Ministry of Finance**."
+        },
+        {
+          "type": "keyvalue",
+          "title": "PFRDA at a glance",
+          "rows": [
+            ["Set up", "**August 2003**, by a government resolution"],
+            ["Statutory status", "PFRDA Act, 2013, in force from **February 2014**"],
+            ["Headquarters", "**New Delhi**"],
+            ["Regulates", "**National Pension System (NPS)** and **Atal Pension Yojana (APY)**"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "title": "What PFRDA does",
+          "items": [
+            "Promotes income security in old age.",
+            "Protects the interests of pension subscribers.",
+            "Appoints and supervises intermediaries such as pension funds and record-keeping agencies.",
+            "Makes the rules for the schemes under it."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "NPS and EPF compared",
+          "headers": ["Point", "NPS", "EPF"],
+          "rows": [
+            ["Started", "2004", "1952"],
+            ["Looked after by", "PFRDA (Ministry of Finance)", "EPFO (Ministry of Labour and Employment)"],
+            ["For", "Government staff who joined from 2004; open to all citizens since 2009", "Employees of covered establishments"],
+            ["Money goes into", "Government securities, corporate bonds and equity", "Mostly government securities and bonds, with a small part in equity funds"],
+            ["Return", "Depends on the market", "Interest rate declared every year"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "EPF is not under PFRDA",
+          "text": "PFRDA covers **NPS and APY**. **EPF** is run by the **EPFO** under the **Labour Ministry**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "PFRDA dates",
+          "phrase": "Plan in 03, NPS in 04, Act in 13, Power in 14.",
+          "letters": [
+            ["2003", "PFRDA set up"],
+            ["2004", "NPS starts"],
+            ["2013", "PFRDA Act passed"],
+            ["2014", "Act in force: PFRDA becomes statutory"]
+          ]
+        }
+      ]
     }
   ],
   "revision": [
@@ -671,7 +797,10 @@
     "NHB: 9 July 1988 under the NHB Act 1987; HQ New Delhi; wholly owned by the Government since the Finance Act 2018.",
     "IIFCL set up 2006 for infrastructure loans; IWRFC formed 29 March 2008 and merged with IIFCL in 2016.",
     "UTI: Act 30 Dec 1963, set up 1 Feb 1964, HQ Mumbai; UTI Bank became Axis Bank (2007). IIBI: 1971, Kolkata, closed in 2012.",
-    "BFS (1994) supervises banks, financial institutions and NBFCs; mutual funds are regulated by SEBI."
+    "BFS (1994) supervises banks, financial institutions and NBFCs; mutual funds are regulated by SEBI.",
+    "Financial institutions = banking (commercial, cooperative, RRB) + non-banking (development banks, insurers, mutual funds, MFIs, pension funds).",
+    "RBI: banks and NBFCs; SEBI: capital market and mutual funds; IRDAI: insurance; PFRDA: NPS and APY.",
+    "PFRDA: set up August 2003, statutory from February 2014, HQ New Delhi. EPF (1952) is under EPFO and the Labour Ministry."
   ],
   "mindmap": {
     "center": "Financial organisations of India",
@@ -706,7 +835,7 @@
       },
       {
         "label": "Regulators and facts",
-        "children": ["BFS 1994", "SEBI and mutual funds", "Capital SFB Jalandhar", "RXIL SIDBI and NSE"]
+        "children": ["PFRDA: NPS and APY, New Delhi", "BFS 1994", "SEBI and mutual funds", "Capital SFB Jalandhar", "RXIL SIDBI and NSE"]
       }
     ]
   }

@@ -271,7 +271,8 @@
           "rows": [
             ["Full form", "Insurance Regulatory and Development Authority of India"],
             ["Head office", "Hyderabad"],
-            ["Chairman (as listed in the 2024-25 book)", "S. C. Khuntia"],
+            ["Set up under", "**IRDA Act, 1999**"],
+            ["Chairman", "**Ajay Seth** (appointed July 2025)"],
             ["Tagline", "“Promoting Insurance Protecting Insured”"],
             ["Role", "Regulator of the Indian insurance industry; protects policyholders’ interests and works for the orderly growth of the industry"],
             ["Rule-making power", "Frames regulations under Section 114A of the Insurance Act, 1938"]
@@ -312,6 +313,18 @@
             ["N", "New India Assurance"]
           ],
           "note": "HDFC Life and ICICI Prudential are not D-SIIs."
+        },
+        {
+          "type": "bullets",
+          "title": "What IRDAI does",
+          "items": [
+            "Registers and licenses insurance companies",
+            "Protects policyholders",
+            "Fixes the qualifications and code of conduct for agents and other intermediaries",
+            "Regulates how insurers invest their money",
+            "Promotes efficiency in the insurance business",
+            "Settles matters between insurers and intermediaries"
+          ]
         }
       ]
     },
@@ -494,7 +507,8 @@
       ]
     }
   ],
-  "revision": ["Insurance is a contract: the insurer indemnifies the insured for a specified loss in return for a premium.", "Insurance has two families: life and non-life (general); health, travel, motor and property are general types.", "Driving without motor insurance in a public place is a punishable offence; third-party liability is the legal minimum.", "Marine cargo covers goods in transit, marine hull covers ships and boats, aviation covers planes and helicopters.", "LIC (Mumbai) was formed on 1 September 1956, is the only public life insurer, and holds 49.24 % of IDBI Bank.", "LIC IPO ran 4 to 9 May 2022 and was subscribed 2.95 times.", "General insurance was nationalised in 1972: 107 insurers merged into National, New India, Oriental and United India.", "GIC was notified as the Indian Reinsurer in Nov 2000; ownership of its four subsidiaries moved to the Government in March 2003.", "Head offices: National – Kolkata, Oriental – New Delhi, United India – Chennai, New India – Mumbai.", "Incorporation: National 1906, New India 1919 (Dorabji Tata), United India 1938, Oriental 1947.", "IRDAI (Hyderabad) regulates insurance and frames rules under Section 114A of the Insurance Act 1938.", "D-SIIs are LIC, GIC Re and New India Assurance.", "68 insurers: 24 life, 27 general, 6 standalone health, 11 re-insurers; 8 public and 60 private.", "Tie-up limits per line of business: corporate agent 9 insurers, insurance marketing firm 6; sandbox lasts up to 36 months.", "Bancassurance is selling insurance through banks; earlier a bank-agent could tie up with one life and one non-life insurer.", "Insurance Ombudsman gives out-of-court, low-cost redress to individual policyholders."],
+  "revision": ["Insurance is a contract: the insurer indemnifies the insured for a specified loss in return for a premium.", "Insurance has two families: life and non-life (general); health, travel, motor and property are general types.", "Driving without motor insurance in a public place is a punishable offence; third-party liability is the legal minimum.", "Marine cargo covers goods in transit, marine hull covers ships and boats, aviation covers planes and helicopters.", "LIC (Mumbai) was formed on 1 September 1956, is the only public life insurer, and holds 49.24 % of IDBI Bank.", "LIC IPO ran 4 to 9 May 2022 and was subscribed 2.95 times.", "General insurance was nationalised in 1972: 107 insurers merged into National, New India, Oriental and United India.", "GIC was notified as the Indian Reinsurer in Nov 2000; ownership of its four subsidiaries moved to the Government in March 2003.", "Head offices: National – Kolkata, Oriental – New Delhi, United India – Chennai, New India – Mumbai.", "Incorporation: National 1906, New India 1919 (Dorabji Tata), United India 1938, Oriental 1947.", "IRDAI (Hyderabad) regulates insurance and frames rules under Section 114A of the Insurance Act 1938.", "D-SIIs are LIC, GIC Re and New India Assurance.", "68 insurers: 24 life, 27 general, 6 standalone health, 11 re-insurers; 8 public and 60 private.", "Tie-up limits per line of business: corporate agent 9 insurers, insurance marketing firm 6; sandbox lasts up to 36 months.", "Bancassurance is selling insurance through banks; earlier a bank-agent could tie up with one life and one non-life insurer.", "Insurance Ombudsman gives out-of-court, low-cost redress to individual policyholders.",
+    "IRDAI: set up under the IRDA Act, 1999; Hyderabad; licenses insurers, regulates agents and how insurers invest."],
   "mindmap": {
     "center": "Insurance Industry",
     "branches": [

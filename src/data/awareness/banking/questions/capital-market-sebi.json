@@ -271,5 +271,21 @@
     "answer": 3,
     "explain": "National Commodity and Derivatives Exchange deals mostly in farm goods; MCX in metals and energy.",
     "section": "commodity-derivatives"
+  },
+  {
+    "id": "capital-market-sebi-22",
+    "q": "Buying or selling shares using secret, price-sensitive information about a company is called:",
+    "options": ["Insider trading", "Hedging", "Arbitrage", "Short selling"],
+    "answer": 0,
+    "explain": "Insider trading is illegal, and SEBI acts against it.",
+    "section": "evolution-sebi"
+  },
+  {
+    "id": "capital-market-sebi-23",
+    "q": "On which date did SEBI become a statutory body?",
+    "options": ["12 April 1988", "30 January 1992", "1 April 1935", "28 September 2015"],
+    "answer": 1,
+    "explain": "SEBI was set up on 12 April 1988 and got statutory powers on 30 January 1992.",
+    "section": "evolution-sebi"
   }
 ]
