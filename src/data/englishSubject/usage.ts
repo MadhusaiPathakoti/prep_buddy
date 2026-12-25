@@ -7,8 +7,8 @@ export default topic({
   group: 'grammar',
   summary: 'Cut words that repeat the meaning (return back), and separate twins such as affect and effect.',
   idea: [
-    'Some words already contain the meaning of the next word. *Return* means "go **back**", so "return back" says it twice. This is called **redundancy**: cut the extra word.',
-    'Other words **look or sound alike** but mean different things: *affect / effect, principal / principle, rise / raise*. In the exam they appear in error detection, misspelt-word and word-usage questions.',
+    'Some words already contain the meaning of the next word. "Return" means "go **back**", so "return back" says it twice. This is called **redundancy**: cut the extra word.',
+    'Other words **look or sound alike** but mean different things: "affect / effect, principal / principle, rise / raise". In the exam they appear in error detection, misspelt-word and word-usage questions.',
   ],
   method: {
     name: 'Said twice? Right twin?',

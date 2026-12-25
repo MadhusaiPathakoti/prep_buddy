@@ -7,7 +7,7 @@ export default topic({
   group: 'grammar',
   summary: 'Time words choose the tense, and helping verbs choose the form of the verb.',
   idea: [
-    'A verb tells you **when** something happens. The sentence almost always gives you a clue about the time: *yesterday*, *since 2020*, *by the time*, *every day*.',
+    'A verb tells you **when** something happens. The sentence almost always gives you a clue about the time: "yesterday", "since 2020", "by the time", "every day".',
     'There are only two things to check. First, does the **tense** agree with the time clue? Second, is the **form** right after the helping verb? After **has/have/had** use the third form (gone, written). After **will/can/must/did/to** use the plain form (go, write).',
     'So do not try to remember twelve tenses in the exam. Find the time clue, then check the helping verb.',
   ],

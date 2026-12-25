@@ -11,6 +11,7 @@ const memory = new Map<string, string>()
 Object.assign(globalThis, { localStorage: { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => void memory.set(k, v), removeItem: (k: string) => void memory.delete(k) } })
 const { diffWords, prepare } = await import('../src/lib/englishSubject/session')
 const game = await import('../src/lib/englishSubject/game')
+const tags = await import('../src/lib/englishSubject/tagGame')
 const progress = await import('../src/lib/englishSubject/progress')
 
 let failures = 0
@@ -30,6 +31,8 @@ for (const t of TOPICS) {
   check(rules.size === t.rules.length, `${t.id}: rule ids repeat`)
   check(t.questions.length >= 5, `${t.id}: only ${t.questions.length} questions`)
   if (t.table) for (const row of t.table.rows) check(row.length === t.table.head.length, `${t.id}: table row "${row[0]}" has the wrong number of cells`)
+  // the lessons can show **bold** only: any other asterisk would appear as it is
+  check(!JSON.stringify(t).replace(/\*\*[^*]+\*\*/g, '').includes('*'), `${t.id}: a stray * in the text`)
   const pairs = t.rules.flatMap((r) => r.pairs)
   check(new Set(pairs.map((p) => p[0])).size === pairs.length, `${t.id}: an example repeats`)
   for (const r of t.rules) {
@@ -89,6 +92,37 @@ check(game.buildFromTopics(['cloze'], 'mixed', 10, {}).length === 5, 'mixed fall
 check(game.buildFromTopics(['subject-verb'], 'mixed', 20, {}).length === 20, 'one chapter fills a 20-round game')
 check(game.buildFromPractised(progress.practised(), 10).length === 10, 'practised questions fill a game')
 check(game.pointsFor(0, 0, 0) === 10 && game.pointsFor(9, 15, 15) === 25, 'points')
+
+/* question tag game */
+const tagTopic = topicById(tags.TAG_TOPIC)!
+check(tags.TAG_RULES.join() === tagTopic.rules.map((r) => r.id).join(), 'tag game rules differ from the chapter rules')
+const PRONOUN = /^(?:he|she|it|they|we|you|I|there)$/
+const NEEDS: Record<string, RegExp> = { he: /^(is|was|has|does)/, she: /^(is|was|has|does)/, it: /^(is|was|has|does)/, they: /^(are|were|have|do(?!es))/, you: /^(are|were|have|do(?!es))/, we: /^(are|were|have|do(?!es))/ }
+for (const rule of tags.TAG_RULES) {
+  for (let i = 0; i < 1500; i++) {
+    const item = tags.makeTagItem(rule)
+    const wrong = tags.wrongTags(item)
+    const [verb, pronoun, extra] = item.tag.split(' ')
+    check(!!verb && PRONOUN.test(pronoun) && !extra, `${rule}: bad tag "${item.tag}"`)
+    if (/^(is|was|has|do|are|were|have)/.test(verb) && NEEDS[pronoun]) check(NEEDS[pronoun].test(verb) || verb.startsWith('did'), `${rule}: "${item.tag}" does not agree`)
+    check(wrong.length === 3 && new Set([item.tag, ...wrong]).size === 4 && !wrong.some((w) => item.accepted?.includes(w)), `${rule}: bad options for "${item.text}": ${wrong}`)
+    check(!/undefined|  /.test(item.text + item.tag + wrong + item.why), `${rule}: broken text "${item.text}"`)
+    if (rule !== 'orders') {
+      const negative = /\b(not|cannot|never|seldom|rarely|hardly|nobody|no one|nothing)\b|^few |^little |I don't/i.test(item.text)
+      check(item.tag.includes("n't") !== negative, `${rule}: wrong sign: ${item.text}, ${item.tag}?`)
+    }
+  }
+  for (const mode of ['fill', 'judge'] as const) {
+    const rounds = tags.buildTagGame([rule], mode, 20)
+    check(rounds.length === 20, `${rule}: only ${rounds.length} different sentences`)
+    for (const r of rounds) {
+      if (r.kind === 'exam') check(r.item.options.length === 4 && r.item.answer >= 0, `${rule}: bad fill round`)
+      if (r.kind === 'judge') check(r.pair[0] !== r.pair[1] && r.sentence === r.pair[r.isRight ? 1 : 0], `${rule}: bad judge round`)
+    }
+  }
+}
+const mixedTags = tags.buildTagGame(tags.TAG_RULES, 'mixed', 20)
+check(mixedTags.filter((r) => r.kind === 'judge').length === 10 && new Set(mixedTags.map((r) => r.ruleId)).size === 10, 'a mixed tag game does not cover both kinds and every rule')
 
 /* server checks */
 const good = { kind: 'error', rule: 'v3', parts: ['He has', 'went home', 'after the', 'long meeting.'], answer: 1, fix: 'gone home', why: 'After has use the third form: gone home.' }

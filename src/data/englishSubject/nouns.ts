@@ -7,8 +7,8 @@ export default topic({
   group: 'grammar',
   summary: 'Countable or not, singular or plural, and the noun forms that follow "one of", numbers and quantities.',
   idea: [
-    'Some things can be counted: one *loan*, two *loans*. Some cannot: we do not say "two informations". This one difference controls the plural **-s**, the article **a/an**, and words like **many/much** and **few/little**.',
-    'The exam picks everyday words that Indian speakers often count by mistake: *advices, furnitures, equipments, informations, staffs*.',
+    'Some things can be counted: one "loan", two "loans". Some cannot: we do not say "two informations". This one difference controls the plural **-s**, the article **a/an**, and words like **many/much** and **few/little**.',
+    'The exam picks everyday words that Indian speakers often count by mistake: "advices, furnitures, equipments, informations, staffs".',
   ],
   method: {
     name: 'Can I count it?',

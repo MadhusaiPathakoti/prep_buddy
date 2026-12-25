@@ -8,7 +8,7 @@ export default topic({
   summary: 'Joining words: the right meaning, the right partner (no sooner…than), and never two for one job.',
   idea: [
     'A conjunction is a **bridge** between two ideas. The bridge tells the reader how the ideas are related: a reason (**because**), a surprise (**although**), a result (**so**), a condition (**if, unless**).',
-    'Three things go wrong in the exam: the bridge has the **wrong meaning**, the **wrong partner** (no sooner … *when*), or there are **two bridges** where one is enough (although … *but*).',
+    'Three things go wrong in the exam: the bridge has the **wrong meaning**, the **wrong partner** (no sooner … "when"), or there are **two bridges** where one is enough (although … "but").',
   ],
   method: {
     name: 'Same way or U-turn?',

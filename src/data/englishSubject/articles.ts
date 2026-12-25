@@ -7,8 +7,8 @@ export default topic({
   group: 'grammar',
   summary: 'A, an, the or nothing: is it one of many, or the one we both know?',
   idea: [
-    'Use **a/an** when you mean **any one** and the listener does not know which one: *I opened **an** account.* Use **the** when both of you know which one: ***The** account is now active.*',
-    'Use **no article** when you speak about things in general: ***Banks** lend money.* ***Honesty** is valuable.*',
+    'Use **a/an** when you mean **any one** and the listener does not know which one: "I opened **an** account." Use **the** when both of you know which one: "**The** account is now active."',
+    'Use **no article** when you speak about things in general: "**Banks** lend money." "**Honesty** is valuable."',
     'Two quick facts solve most questions. A single countable noun can almost never stand alone: it needs a, an, the, my, this and so on. And a/an depends on the **sound**, not on the letter.',
   ],
   method: {

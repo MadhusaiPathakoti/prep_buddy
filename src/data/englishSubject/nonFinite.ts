@@ -7,8 +7,8 @@ export default topic({
   group: 'grammar',
   summary: 'To do, doing or done: the verb before it decides the form.',
   idea: [
-    'When two verbs come together, the first one is the **boss**. It decides the form of the second: *decide* **to go**, *avoid* **going**, *make him* **go**.',
-    'A **gerund** is the -ing form used as a noun: ***Saving** is a habit.* An **infinitive** is *to* + verb: *I want **to save**.* A **participle** describes a noun: a **broken** lock, a man **carrying** a bag.',
+    'When two verbs come together, the first one is the **boss**. It decides the form of the second: "decide" **to go**, "avoid" **going**, "make him" **go**.',
+    'A **gerund** is the -ing form used as a noun: "**Saving** is a habit." An **infinitive** is "to" + verb: "I want **to save**." A **participle** describes a noun: a **broken** lock, a man **carrying** a bag.',
     'So learn which bosses want -ing, which want "to", and which want the plain verb.',
   ],
   method: {

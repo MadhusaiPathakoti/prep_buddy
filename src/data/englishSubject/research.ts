@@ -30,6 +30,7 @@ export const EVIDENCE: Record<string, Evidence> = {
   'gerund-infinitive': { priority: 'Medium', seen: '2 of 82 grammar errors' },
   'redundancy-usage': { priority: 'Good to know', seen: '1 of 82 grammar errors; misspelt words in 13 of 51 shifts' },
   pronouns: { priority: 'Good to know', seen: 'None in our 82 errors, but part of every syllabus' },
+  'question-tags': { priority: 'Good to know', seen: 'None in our 82 errors, but a common grammar topic' },
   'reading-comprehension': { priority: 'Very high', seen: 'All 51 shifts, about 9 questions' },
   'error-detection': { priority: 'Very high', seen: '48 of 51 shifts, about 5 questions' },
   'para-jumble': { priority: 'Very high', seen: '43 of 51 shifts, about 5 questions' },

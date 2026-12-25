@@ -7,9 +7,9 @@ export default topic({
   group: 'grammar',
   summary: 'Small words (in, on, at, to, for, with) that are fixed after certain verbs, adjectives and nouns.',
   idea: [
-    'A preposition is a small word that joins a noun to the rest of the sentence: *in* the bank, *at* noon, *depend* **on** *savings*.',
-    'Some prepositions tell place and time, and these have simple rules. But most exam questions are about **fixed partners**: certain words always go with one preposition. We say *depend on*, never *depend of*. There is no logic to find. You learn the pair as one word.',
-    'Also learn the short list of verbs that take **no preposition at all**, such as *discuss*, *reach* and *enter*. The exam loves adding an extra word there.',
+    'A preposition is a small word that joins a noun to the rest of the sentence: "in" the bank, "at" noon, "depend" **on** "savings".',
+    'Some prepositions tell place and time, and these have simple rules. But most exam questions are about **fixed partners**: certain words always go with one preposition. We say "depend on", never "depend of". There is no logic to find. You learn the pair as one word.',
+    'Also learn the short list of verbs that take **no preposition at all**, such as "discuss", "reach" and "enter". The exam loves adding an extra word there.',
   ],
   method: {
     name: 'Find the partner',

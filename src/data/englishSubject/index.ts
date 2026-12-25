@@ -13,6 +13,7 @@ import paraJumble from './paraJumble'
 import parallelism from './parallelism'
 import prepositions from './prepositions'
 import pronouns from './pronouns'
+import questionTags from './questionTags'
 import reading from './reading'
 import subjectVerb from './subjectVerb'
 import tenses from './tenses'
@@ -21,7 +22,7 @@ import usage from './usage'
 import wordSwap from './wordSwap'
 import wordUsage from './wordUsage'
 
-export const GRAMMAR_TOPICS: Topic[] = [subjectVerb, prepositions, tenses, conditionals, nouns, conjunctions, inversion, adjectives, parallelism, articles, nonFinite, usage, pronouns]
+export const GRAMMAR_TOPICS: Topic[] = [subjectVerb, prepositions, tenses, conditionals, nouns, conjunctions, inversion, adjectives, parallelism, articles, nonFinite, usage, pronouns, questionTags]
 export const EXAM_TOPICS: Topic[] = [reading, errorSpotting, paraJumble, cloze, fillers, wordUsage, wordSwap]
 export const TOPICS: Topic[] = [...GRAMMAR_TOPICS, ...EXAM_TOPICS]
 

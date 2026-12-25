@@ -7,7 +7,7 @@ export default topic({
   group: 'grammar',
   summary: 'Singular subject, singular verb; plural subject, plural verb. The whole game is finding the real subject.',
   idea: [
-    'Every sentence has a **doer** (the subject) and an **action** (the verb). They must match in number: *one* officer **works**, *two* officers **work**.',
+    'Every sentence has a **doer** (the subject) and an **action** (the verb). They must match in number: "one" officer **works**, "two" officers **work**.',
     'Notice the funny part: a noun takes **-s** to become plural, but a verb takes **-s** to become singular. So usually only one of the two carries the s.',
     'The rule is easy. The exam makes it hard by putting ten words between the subject and the verb, so you match the verb to the nearest noun instead of the real subject.',
   ],

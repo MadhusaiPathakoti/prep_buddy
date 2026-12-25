@@ -8,7 +8,7 @@ export default topic({
   summary: 'If this, then that: three fixed patterns, plus wish, as if, and "recommend that he be".',
   idea: [
     'A conditional has two parts: the **condition** (the if-part) and the **result**. The two parts are a matched set. If you know one part, the other is already decided.',
-    '**Possible:** If it *rains*, we *will stay*. **Imaginary now:** If I *had* wings, I *would fly*. **Too late, past:** If he *had studied*, he *would have passed*.',
+    '**Possible:** If it "rains", we "will stay". **Imaginary now:** If I "had" wings, I "would fly". **Too late, past:** If he "had studied", he "would have passed".',
     'The golden rule: **never put will or would in the if-part**.',
   ],
   method: {

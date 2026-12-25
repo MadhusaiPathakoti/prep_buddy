@@ -12,13 +12,15 @@ export type Mode = 'mixed' | 'quick' | 'exam'
 export type Round =
   | { kind: 'judge'; id: string; topicId: string; ruleId: string; sentence: string; isRight: boolean; pair: Pair }
   | { kind: 'tap'; id: string; topicId: string; ruleId: string; words: { word: string; changed: boolean }[]; pair: Pair }
-  | { kind: 'exam'; id: string; topicId: string; item: Prepared }
+  /** `generated` questions are made for one game and not kept in the learner's records. */
+  | { kind: 'exam'; id: string; topicId: string; item: Prepared; ruleId?: string; generated?: boolean }
 
 export const LIVES = 3
 /** Seconds allowed for each kind of round. */
 export function secondsFor(round: Round): number {
   if (round.kind === 'judge') return 15
   if (round.kind === 'tap') return 20
+  if (round.generated) return 20
   return round.item.q.passage ? 90 : 45
 }
 

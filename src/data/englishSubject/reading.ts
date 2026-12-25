@@ -16,7 +16,7 @@ export default topic({
   summary: 'The biggest scorer in every paper: 7 to 18 questions. Find the line that proves the answer.',
   idea: [
     'Every right answer in reading comprehension has a **proof line** in the passage. The right option says the same thing as that line in **different words**. If you cannot put your finger on a line, the option is only your opinion.',
-    'Wrong options are not silly. They are made in four ways: too strong (*all, never, only*), reversed, true in real life but **not said** in the passage, or copied words with a twisted meaning.',
+    'Wrong options are not silly. They are made in four ways: too strong ("all, never, only"), reversed, true in real life but **not said** in the passage, or copied words with a twisted meaning.',
   ],
   method: {
     name: 'Map, question, proof',

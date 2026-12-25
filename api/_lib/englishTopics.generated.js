@@ -778,6 +778,82 @@ export default {
    }
   ]
  },
+ "question-tags": {
+  "title": "Question Tags",
+  "group": "grammar",
+  "rules": [
+   {
+    "id": "opposite",
+    "title": "The sign is opposite",
+    "say": "A positive sentence takes a negative tag. A negative sentence takes a positive tag.",
+    "pattern": "Positive sentence, negative tag?  Negative sentence, positive tag?",
+    "trap": "The sentence and the tag are both positive, or both negative."
+   },
+   {
+    "id": "same-helper",
+    "title": "Repeat the same helping verb",
+    "say": "If the sentence has a helping verb (is, was, has, will, can, should), use that same verb in the tag. If there are two helping verbs, use the first one.",
+    "pattern": "has finished → hasn't;  will be → won't;  can → can't",
+    "trap": "The tag uses a different helping verb, or a different tense."
+   },
+   {
+    "id": "do-does-did",
+    "title": "No helping verb? Use do, does or did",
+    "say": "When the sentence has only a main verb, borrow a helper. Use **do** or **does** for the present and **did** for the past.",
+    "pattern": "works → doesn't;  work → don't;  worked → didn't",
+    "trap": "\"Isn't\" or \"wasn't\" is used although the sentence has no form of be."
+   },
+   {
+    "id": "pronoun",
+    "title": "The tag ends with a pronoun",
+    "say": "Never repeat the noun in the tag. **This** and **that** become it. **These** and **those** become they. **There** stays there.",
+    "pattern": "my father → he;  this → it;  these → they;  there → there",
+    "trap": "The tag repeats the noun, or uses \"this\" or \"it\" for \"there\"."
+   },
+   {
+    "id": "everyone-nothing",
+    "title": "Everyone, nobody, nothing",
+    "say": "For **people** words (everyone, somebody, nobody, no one) use **they** in the tag. For **thing** words (everything, nothing) use **it**. Nobody, no one and nothing are negative.",
+    "pattern": "Everyone has → haven't they?  Nobody came → did they?  Nothing is → is it?",
+    "trap": "The verb in the sentence is singular, but the tag needs \"they\" and a plural verb."
+   },
+   {
+    "id": "half-negative",
+    "title": "Hidden negatives",
+    "say": "**Never, seldom, rarely, hardly, scarcely, barely, few** and **little** make a sentence negative without \"not\". The tag is positive. But **a few** and **a little** are positive.",
+    "pattern": "He hardly speaks → does he?  A few people came → didn't they?",
+    "trap": "You see no \"not\", so you choose a negative tag."
+   },
+   {
+    "id": "orders",
+    "title": "Orders and Let's",
+    "say": "For an order or a request, use **will you**. After \"Don't …\", only **will you** is right. For a suggestion with **Let's**, use **shall we**. (After a polite order without \"Don't\", \"won't you\" is also accepted, so it is never the wrong answer there.)",
+    "pattern": "Open it, will you?  Don't be late, will you?  Let's go, shall we?",
+    "trap": "\"Do you\" or \"don't we\" is used because the sentence seems to need it."
+   },
+   {
+    "id": "i-am",
+    "title": "I am → aren't I",
+    "say": "English has no word \"amn't\". So \"I am\" takes **aren't I**. \"I am not\" is normal: **am I**.",
+    "pattern": "I am late, aren't I?  I am not late, am I?",
+    "trap": "\"Amn't I\" or \"isn't I\" is offered as an option."
+   },
+   {
+    "id": "special-verbs",
+    "title": "Used to, has to, had better, and short forms",
+    "say": "**Used to** takes didn't. **Have to** takes don't, doesn't or didn't. **Had better** takes hadn't, and **would rather** takes wouldn't. Open short forms first: **'s** can be is or has, and **'d** can be had or would.",
+    "pattern": "used to → didn't;  has to → doesn't;  'd better → hadn't;  'd rather → wouldn't",
+    "trap": "The short form hides the real verb: \"He's left\" is \"He HAS left\"."
+   },
+   {
+    "id": "long-sentence",
+    "title": "Long sentences: which part gets the tag?",
+    "say": "Normally the tag follows the **main part** of the sentence. But after **I think, I believe, I suppose**, it follows the part that comes next, because that is what you are really asking.",
+    "pattern": "He said that she was ill, didn't he?  I think she is ill, isn't she?",
+    "trap": "The tag matches the nearest verb although that verb is not in the main part."
+   }
+  ]
+ },
  "reading-comprehension": {
   "title": "Reading Comprehension",
   "group": "exam",

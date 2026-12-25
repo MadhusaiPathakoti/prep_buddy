@@ -7,9 +7,9 @@ export default topic({
   group: 'grammar',
   summary: 'After never, seldom, not only…, the helping verb comes before the subject. In reported questions it does not.',
   idea: [
-    'Normal order is **subject + verb**: *He has seen it.* In a question we turn it round: ***Has he** seen it?* This turning is called **inversion**.',
-    'We also turn it when a **negative word opens the sentence**: *Never **have I** seen such a crowd.* It is not a question, but it has the order of a question.',
-    'The opposite mistake is just as common. When a question is placed **inside** another sentence, it goes back to normal order: *I asked where **he was*** (not: where was he).',
+    'Normal order is **subject + verb**: "He has seen it." In a question we turn it round: "**Has he** seen it?" This turning is called **inversion**.',
+    'We also turn it when a **negative word opens the sentence**: "Never **have I** seen such a crowd." It is not a question, but it has the order of a question.',
+    'The opposite mistake is just as common. When a question is placed **inside** another sentence, it goes back to normal order: "I asked where **he was**" (not: where was he).',
   ],
   method: {
     name: 'Look at the first word',

@@ -8,7 +8,7 @@ export default topic({
   summary: 'Quick or quickly, better or best, and how to compare two things without doubling up.',
   idea: [
     'An **adjective** describes a noun: a **quick** reply. An **adverb** describes a verb, an adjective or another adverb: he replied **quickly**. Many adverbs are the adjective + **-ly**.',
-    'To compare **two** things, use **-er** or **more** + *than*. To pick **one from three or more**, use **the** + **-est** or **most**.',
+    'To compare **two** things, use **-er** or **more** + "than". To pick **one from three or more**, use **the** + **-est** or **most**.',
     'The exam makes two kinds of mistakes: the wrong type of word (quick for quickly), or the comparison done twice (more better).',
   ],
   method: {

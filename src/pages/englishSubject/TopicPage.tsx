@@ -5,6 +5,7 @@ import { EVIDENCE } from '../../data/englishSubject/research'
 import type { LessonRule, Pair, Topic } from '../../data/englishSubject/types'
 import { fetchExamples } from '../../lib/englishSubject/api'
 import { learntTopics, setTopicLearnt, statsByTopic } from '../../lib/englishSubject/progress'
+import { TAG_TOPIC } from '../../lib/englishSubject/tagGame'
 import { Rich } from '../../study/StudyBlocks'
 import NotFound from '../NotFound'
 import { BASE, card, greyBtn, heading, PairCard, primaryBtn, PriorityChip, quiet } from './shared'
@@ -29,6 +30,11 @@ function Chapter({ topic }: { topic: Topic }) {
       <Link to={`${BASE}/${topic.id}/practice`} className={primaryBtn}>
         ✏️ Practise questions
       </Link>
+      {topic.id === TAG_TOPIC && (
+        <Link to={`${BASE}/${TAG_TOPIC}/game`} className={primaryBtn}>
+          🎯 Tag game
+        </Link>
+      )}
       <button type="button" aria-pressed={learnt} onClick={() => setLearnt(!!setTopicLearnt(topic.id, !learnt)[topic.id])} className={learnt ? 'rounded-xl bg-emerald-100 px-4 py-2.5 text-sm font-semibold text-emerald-700 transition hover:bg-emerald-200 dark:bg-emerald-500/20 dark:text-emerald-300' : greyBtn}>
         {learnt ? '✓ Chapter learnt' : 'Mark chapter as learnt'}
       </button>

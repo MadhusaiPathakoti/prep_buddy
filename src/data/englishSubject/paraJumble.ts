@@ -18,7 +18,7 @@ export default topic({
   group: 'exam',
   summary: 'Put sentences in order by finding pairs that must stay together. Usually about 5 marks.',
   idea: [
-    'A good paragraph is a **chain**. Each sentence holds the hand of the one before it, using words such as *this, they, however, the second*. Your job is to find the hands.',
+    'A good paragraph is a **chain**. Each sentence holds the hand of the one before it, using words such as "this, they, however, the second". Your job is to find the hands.',
     'Do not try to guess the whole order at once. Find **one sure pair**, then another. Two pairs are often enough to answer all the questions.',
   ],
   method: {
