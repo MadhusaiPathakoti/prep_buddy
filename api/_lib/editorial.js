@@ -17,6 +17,7 @@
 //   { op: 'list' }                              -> { days: [{ date, counts, images, savedAt, file }] }   newest first
 //   { op: 'get', dates: [date, ...] }           -> { days: [{ date, vocab, oneword, phrasal, idiom }] } the ones that exist
 //   { op: 'images', date, have? }               -> { images: { id: dataUrl }, savedAt } or { unchanged: true, savedAt } when `have` is that savedAt
+//   { op: 'pictures', want: { date: [id] } }    -> { days: { date: { savedAt, images } } }  only those pictures (a game's); a day that could not be read is left out
 //   { op: 'save', date, file, content, images } -> { day, replaced, imagesSaved }
 //   { op: 'delete', date }                      -> { ok }
 
@@ -32,6 +33,8 @@ const MAX_IMAGES = 60
 const MAX_IMAGE_CHARS = 120_000
 /** Firestore keeps at most 1 MiB in a document. */
 const MAX_IMAGES_CHARS = 950_000
+/** Pictures one 'pictures' request may ask for, so the reply stays well under the platform's limit. */
+export const MAX_WANTED = 40
 const IMAGES = 'editorialImages'
 const IMAGE_ID = /^[vopi]\d{1,2}$/
 const DATA_URL = /^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+/]+=*$/
@@ -105,6 +108,13 @@ export function parseEditorialBody(body) {
     if (!Array.isArray(body.dates) || body.dates.length === 0 || body.dates.length > MAX_DATES_PER_GET || !body.dates.every(validDate)) throw new BadRequest('Invalid dates.')
     return { op: 'get', dates: [...new Set(body.dates)] }
   }
+  if (body.op === 'pictures') {
+    const entries = isPlainObject(body.want) ? Object.entries(body.want) : []
+    const want = Object.fromEntries(entries.slice(0, MAX_DATES_PER_GET + 1).map(([date, ids]) => [date, [...new Set(Array.isArray(ids) ? ids : [])]]))
+    const ids = Object.values(want).flat()
+    if (!ids.length || ids.length > MAX_WANTED || entries.length > MAX_DATES_PER_GET || !Object.keys(want).every(validDate) || !ids.every(imageId)) throw new BadRequest('Invalid pictures.')
+    return { op: 'pictures', want }
+  }
   if (!validDate(body.date)) throw new BadRequest('Invalid date.')
   if (body.op === 'images') return { op: 'images', date: body.date, have: Number.isSafeInteger(body.have) && body.have > 0 ? body.have : 0 }
   if (body.op === 'delete') return { op: 'delete', date: body.date }
@@ -126,6 +136,11 @@ const parse = (json) => {
 export const firestoreImages = {
   configured: firestoreConfigured,
   get: async (uid, date) => (await getDoc(IMAGES, `${uid}_${date}`))?.images ?? {},
+  /** Only these pictures of the day; the whole day is read if that gives nothing. */
+  some: async (uid, date, ids) => {
+    const part = await getDoc(IMAGES, `${uid}_${date}`, ids.map((id) => `images.${id}`)).catch(() => null)
+    return part?.images ?? (await firestoreImages.get(uid, date))
+  },
   set: (uid, date, images) => setDoc(IMAGES, `${uid}_${date}`, { uid, date, images }),
   remove: (uid, date) => deleteDoc(IMAGES, `${uid}_${date}`),
 }
@@ -176,6 +191,26 @@ export async function runEditorial(uid, request, run = redisPipeline, pictures =
     if (request.have === version) return { status: 200, body: { unchanged: true, savedAt: version } }
     const images = await pictures.get(uid, request.date)
     return { status: 200, body: { images: isPlainObject(images) ? images : {}, savedAt: version } }
+  }
+
+  if (request.op === 'pictures') {
+    const dates = Object.keys(request.want)
+    const [entries] = await run([['HMGET', index, ...dates]])
+    const days = {}
+    await Promise.all(
+      dates.map(async (date, i) => {
+        const savedAt = parse(entries?.[i] ?? 'null')?.savedAt
+        if (typeof savedAt !== 'number' || !pictures.configured()) return void (days[date] = { savedAt: 0, images: {} })
+        try {
+          const ids = request.want[date]
+          const got = pictures.some ? await pictures.some(uid, date, ids) : await pictures.get(uid, date)
+          days[date] = { savedAt, images: Object.fromEntries(ids.filter((id) => typeof got?.[id] === 'string').map((id) => [id, got[id]])) }
+        } catch {
+          // this day is left out; the others are still useful
+        }
+      }),
+    )
+    return { status: 200, body: { days } }
   }
 
   if (request.op === 'delete') {

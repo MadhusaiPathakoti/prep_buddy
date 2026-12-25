@@ -106,9 +106,10 @@ export function serverSecret() {
   return key ? `qb-server-secret-v1|${key}` : null
 }
 
-/** Reads one document as a plain object, or null when it does not exist. */
-export async function getDoc(collection, id) {
-  const res = await request(`${BASE}/${collection}/${encodeURIComponent(id)}`, { method: 'GET' })
+/** Reads one document as a plain object, or null when it does not exist. With `fields` ("images.v1"), only those parts are read. */
+export async function getDoc(collection, id, fields = []) {
+  const mask = fields.map((f) => `mask.fieldPaths=${encodeURIComponent(f)}`).join('&')
+  const res = await request(`${BASE}/${collection}/${encodeURIComponent(id)}${mask ? `?${mask}` : ''}`, { method: 'GET' })
   if (res.status === 404) return null
   if (!res.ok) throw new Error(`Firestore read failed (${res.status})`)
   return decodeFields((await res.json()).fields)

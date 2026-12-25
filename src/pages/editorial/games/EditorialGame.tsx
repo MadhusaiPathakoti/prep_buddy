@@ -1,7 +1,7 @@
 import { useCallback, useMemo, useState } from 'react'
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
 import { getSummary } from '../../../lib/storage'
-import { loadPictures } from '../../../lib/editorial/api'
+import { loadSomePictures } from '../../../lib/editorial/api'
 import type { BankEntry } from '../../../lib/editorial/banks'
 import {
   blankRounds,
@@ -15,7 +15,7 @@ import {
   MATCH_MODES,
   oddRounds,
   pairRounds,
-  pictureDaysOf,
+  picturesOf,
   pictureRounds,
   playable,
   readSelection,
@@ -41,6 +41,9 @@ import WordLadderGame from './WordLadder'
 
 const GAMES_BASE = `${ED_BASE}/games`
 const gameId = (g: GameId) => `editorial-${g}`
+
+/** How long Fill in the Blanks waits for its picture hints. */
+const HINT_WAIT_MS = 1500
 
 /** `/games` lists the practice games; `/games/:game` sets one up and plays it. */
 export default function EditorialGame() {
@@ -153,12 +156,14 @@ function Play({ uid, game }: { uid: string; game: GameId }) {
       needPictures = chosen
     } else next = { game, seconds: settings.seconds }
 
-    const days = pictureDaysOf(needPictures)
+    // only this game's pictures, not every picture of the days they come from
+    const want = picturesOf(needPictures)
     let loaded = pictures
-    if (days.length) {
+    if (Object.keys(want).length) {
       setPhase('preparing')
-      const got = await Promise.all(days.map((d) => loadPictures(uid, d)))
-      loaded = { ...pictures, ...Object.fromEntries(days.map((d, i) => [d, got[i]])) }
+      const load = loadSomePictures(uid, want)
+      // in Fill in the Blanks a picture is only one of the hints, so a slow connection does not hold the game up
+      loaded = game === 'fill-blanks' ? await Promise.race([load, new Promise<DayPictures>((r) => setTimeout(() => r({}), HINT_WAIT_MS))]) : await load
       setPictures(loaded)
     }
     const has = (e: BankEntry) => !!(e.img && loaded[e.date]?.[e.img])

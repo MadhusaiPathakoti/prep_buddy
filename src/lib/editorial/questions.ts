@@ -219,6 +219,45 @@ function builders(card: EdCard, topic: EdTopic, pool: EdCard[], pictures: DayPic
   return out
 }
 
+/** Stands for a picture that is not loaded yet, so a game can be put together first and only its own pictures fetched. */
+const PENDING = 'pending:'
+
+/** Every picture the cards point at, as not loaded yet, except the ones in `without` ("<date>|<id>"). */
+export function pendingPictures(days: EditorialDay[], without: Set<string> = new Set()): DayPictures {
+  const out: DayPictures = {}
+  for (const c of days.flatMap(cardsOf)) {
+    if (!c.img || without.has(`${c.date}|${c.img}`)) continue
+    ;(out[c.date] ??= {})[c.img] = `${PENDING}${c.date}|${c.img}`
+  }
+  return out
+}
+
+/** Builds a game and loads just the pictures its questions show. A question whose picture cannot be loaded is replaced. */
+export async function buildGameWithPictures(days: EditorialDay[], options: EdGameOptions, load: (want: Record<string, string[]>) => Promise<DayPictures>): Promise<EdQuestion[]> {
+  const failed = new Set<string>()
+  for (let attempt = 1; ; attempt++) {
+    const questions = buildGame(days, pendingPictures(days, failed), options)
+    const want: Record<string, string[]> = {}
+    const idOf = (q: EdQuestion) => (q.image?.startsWith(PENDING) ? q.image.slice(PENDING.length).split('|') : null)
+    for (const q of questions) {
+      const at = idOf(q)
+      if (at) (want[at[0]] ??= []).push(at[1])
+    }
+    if (!Object.keys(want).length) return questions
+    const loaded = await load(want)
+    const before = failed.size
+    const ready = questions.flatMap((q) => {
+      const at = idOf(q)
+      if (!at) return [q]
+      const image = loaded[at[0]]?.[at[1]]
+      if (image) return [{ ...q, image }]
+      failed.add(at.join('|'))
+      return []
+    })
+    if (failed.size === before || attempt === 2) return ready
+  }
+}
+
 /** Which topics these days have anything for (`pictures`: the pictures that are loaded). */
 export function availableTopics(days: EditorialDay[], pictures: DayPictures, kinds?: EdKind[]): Set<EdTopic> {
   const pool = days.flatMap(cardsOf)

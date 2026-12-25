@@ -3,9 +3,11 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { SpeakerButton } from '../../components/Pronounce'
 import { formatDay } from '../../lib/checklist/dates'
 import { shuffle } from '../../lib/generators'
-import { allEntries, bankById, bankEntries, describePeriod, filterQuery, isChecklistDate, isPerfectionDate, missedKeys, plainDay, readFilters, recordBankGame, sourceName, type BankEntry, type BankFilters } from '../../lib/editorial/banks'
+import { allEntries, bankById, bankEntries, describePeriod, filterQuery, isPerfectionDate, missedKeys, plainDay, readFilters, recordBankGame, sourceName, type BankEntry, type BankFilters } from '../../lib/editorial/banks'
 import { ED_LABEL } from '../../lib/editorial/types'
-import { loadPictures } from '../../lib/editorial/api'
+import { loadSomePictures } from '../../lib/editorial/api'
+import { picturesOf } from '../../lib/editorial/games'
+import type { DayPictures } from '../../lib/editorial/questions'
 import ChecklistShell from '../checklist/ChecklistShell'
 import { ED_BASE } from './EditorialHome'
 import { useBankDays } from './useBankDays'
@@ -59,6 +61,9 @@ function Revise({ uid, bank, filters }: { uid: string; bank: string; filters: Ba
   return <Deck uid={uid} entries={entries} playTo={`${ED_BASE}/play?${filterQuery(filters, { bank })}`} />
 }
 
+/** Flashcard pictures are fetched in groups of this many cards. */
+const AHEAD = 6
+
 /** Flashcards, one at a time, with "knew it" / "didn't know". Shared with Perfection Vocab. */
 export function Deck({ uid, entries, playTo }: { uid: string; entries: BankEntry[]; playTo: string }) {
   const [deck, setDeck] = useState(() => shuffle(entries))
@@ -66,22 +71,25 @@ export function Deck({ uid, entries, playTo }: { uid: string; entries: BankEntry
   const [flipped, setFlipped] = useState(false)
   const [unknown, setUnknown] = useState<BankEntry[]>([])
   const [known, setKnown] = useState(0)
-  const [picture, setPicture] = useState<{ key: string; src: string } | null>(null)
+  const [pictures, setPictures] = useState<DayPictures>({})
   const card = deck[index]
-  const cardId = card ? `${card.date}|${card.key}` : ''
 
-  // the picture of the card on screen (each day's pictures are fetched once and remembered)
+  // The pictures of the next cards, a group at a time and one group ahead, so a card's picture is there when it comes up.
+  const group = Math.floor(index / AHEAD)
   useEffect(() => {
-    if (!card?.img || isChecklistDate(card.date) || isPerfectionDate(card.date)) return
     let cancelled = false
-    void loadPictures(uid, card.date).then((images) => {
-      const src = images[card.img]
-      if (!cancelled && src) setPicture({ key: cardId, src })
-    })
+    const show = (from: number) => {
+      const want = picturesOf(deck.slice(from * AHEAD, (from + 1) * AHEAD).filter((e) => !isPerfectionDate(e.date)))
+      if (!Object.keys(want).length) return Promise.resolve()
+      return loadSomePictures(uid, want).then((got) => {
+        if (!cancelled) setPictures((old) => Object.fromEntries([...Object.entries(old), ...Object.entries(got).map(([d, images]) => [d, { ...old[d], ...images }] as const)]))
+      })
+    }
+    void show(group).then(() => (cancelled ? undefined : show(group + 1)))
     return () => {
       cancelled = true
     }
-  }, [uid, card, cardId])
+  }, [uid, deck, group])
 
   function answer(knew: boolean) {
     if (!card) return
@@ -124,7 +132,7 @@ export function Deck({ uid, entries, playTo }: { uid: string; entries: BankEntry
       </div>
     )
 
-  const src = picture?.key === cardId ? picture.src : ''
+  const src = card.img ? (pictures[card.date]?.[card.img] ?? '') : ''
   return (
     <div>
       <div className="mb-3 flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">

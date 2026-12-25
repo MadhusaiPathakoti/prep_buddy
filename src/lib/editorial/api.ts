@@ -1,5 +1,5 @@
 import { postJson } from '../qbank/addApi'
-import { deleteCachedPictures, getCachedPictures, putCachedPictures } from './pictureCache'
+import { addSomeCachedPictures, deleteCachedPictures, getCachedPictures, getSomeCachedPictures, putCachedPictures } from './pictureCache'
 import type { EditorialContent, EditorialDay, EditorialSummary, EdImages } from './types'
 
 /**
@@ -14,12 +14,15 @@ const MAX_DATES_PER_GET = 31
 let owner = ''
 let days = new Map<string, EditorialDay>()
 let pictures = new Map<string, Promise<EdImages>>()
+/** When each day was last saved, from the latest list: tells whether a copy on this device is still right. Null until listed. */
+let versions: Map<string, number> | null = null
 
 function forUser(uid: string) {
   if (owner !== uid) {
     owner = uid
     days = new Map()
     pictures = new Map()
+    versions = null
   }
 }
 
@@ -35,7 +38,9 @@ async function call(body: object): Promise<Record<string, unknown>> {
 /** Every saved day, newest first. */
 export async function listEditorials(): Promise<EditorialSummary[]> {
   const { days: list } = await call({ op: 'list' })
-  return Array.isArray(list) ? (list as EditorialSummary[]) : []
+  const all = Array.isArray(list) ? (list as EditorialSummary[]) : []
+  versions = new Map(all.map((d) => [d.date, d.savedAt]))
+  return all
 }
 
 /** The given days, in that order. Days with nothing saved are left out. */
@@ -104,6 +109,62 @@ export function loadPictures(uid: string, date: string): Promise<EdImages> {
   return p
 }
 
+/** The server's limits for one request (MAX_DATES_PER_GET and MAX_WANTED in api/_lib/editorial.js). */
+const MAX_WANTED = 40
+
+/** Splits the wanted pictures into requests the server accepts. */
+export function wantedBatches(want: Record<string, string[]>): Record<string, string[]>[] {
+  const out: Record<string, string[]>[] = []
+  let left = 0
+  for (const [date, ids] of Object.entries(want))
+    for (const id of ids) {
+      const last = out[out.length - 1]
+      if (!last || left === 0 || (!last[date] && Object.keys(last).length >= MAX_DATES_PER_GET)) {
+        out.push({ [date]: [id] })
+        left = MAX_WANTED - 1
+      } else {
+        ;(last[date] ??= []).push(id)
+        left--
+      }
+    }
+  return out
+}
+
+/**
+ * Just these pictures (date -> picture ids), for a game that draws on many days: a whole day is about 400 KB, one picture
+ * about 20 KB. Copies on this device are used when the day has not been saved again since; the rest come in one request.
+ * Pictures that cannot be loaded are left out.
+ */
+export async function loadSomePictures(uid: string, want: Record<string, string[]>): Promise<Record<string, EdImages>> {
+  forUser(uid)
+  if (!versions) await listEditorials().catch(() => undefined)
+  const known = versions
+  const out: Record<string, EdImages> = {}
+  const missing: Record<string, string[]> = {}
+  await Promise.all(
+    Object.entries(want).map(async ([date, ids]) => {
+      // without a list (offline) the stored copies are the best there is
+      const right = (c: { savedAt: number } | null) => !!c && (!known || known.get(date) === c.savedAt)
+      const [day, some] = await Promise.all([getCachedPictures(uid, date), getSomeCachedPictures(uid, date)])
+      const have: EdImages = { ...(right(some) ? some?.images : {}), ...(right(day) ? day?.images : {}) }
+      out[date] = Object.fromEntries(ids.filter((id) => have[id]).map((id) => [id, have[id]]))
+      const rest = ids.filter((id) => !have[id])
+      if (rest.length) missing[date] = rest
+    }),
+  )
+  await Promise.all(
+    wantedBatches(missing).map(async (batch) => {
+      const reply = await call({ op: 'pictures', want: batch }).catch(() => null)
+      const got = (reply?.days ?? {}) as Record<string, { savedAt: number; images: EdImages }>
+      for (const [date, { savedAt, images }] of Object.entries(got)) {
+        out[date] = { ...out[date], ...images }
+        if (savedAt && Object.keys(images).length) void addSomeCachedPictures(uid, date, { savedAt, images })
+      }
+    }),
+  )
+  return out
+}
+
 /** Saves a day with its pictures. If that day was saved before, the new one takes its place (`replaced`). */
 export async function saveEditorial(uid: string, date: string, content: EditorialContent, images: EdImages, file: string): Promise<{ day: EditorialSummary; replaced: boolean; imagesSaved: boolean }> {
   const out = await call({ op: 'save', date, file, content, images })
@@ -111,6 +172,7 @@ export async function saveEditorial(uid: string, date: string, content: Editoria
   days.set(date, { date, ...content })
   pictures.set(date, Promise.resolve(out.imagesSaved === true ? images : {}))
   const savedAt = (out.day as EditorialSummary | undefined)?.savedAt
+  if (typeof savedAt === 'number') versions?.set(date, savedAt)
   if (out.imagesSaved === true && typeof savedAt === 'number') void putCachedPictures(uid, date, { savedAt, images })
   else void deleteCachedPictures(uid, date)
   return { day: out.day as EditorialSummary, replaced: out.replaced === true, imagesSaved: out.imagesSaved === true }
@@ -121,5 +183,6 @@ export async function deleteEditorial(uid: string, date: string): Promise<void> 
   forUser(uid)
   days.delete(date)
   pictures.delete(date)
+  versions?.delete(date)
   void deleteCachedPictures(uid, date)
 }

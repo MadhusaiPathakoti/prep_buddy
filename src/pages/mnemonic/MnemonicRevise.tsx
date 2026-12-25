@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import FavoriteRecencyChips from '../../components/FavoriteRecencyChips'
 import MnemonicCard, { MnemonicImage } from '../../components/MnemonicCard'
@@ -49,6 +49,10 @@ export default function MnemonicRevise() {
   // read fresh on every visit to setup, so stars added elsewhere are counted
   const [favorites, setFavorites] = useState<FavoriteMap>(() => getFavorites(MNEMONIC_BANK_KEY))
 
+  // the next game's words are picked while the settings are on screen, so their pictures are already here when it starts
+  const planned = useMemo(() => (bank && !session ? pickRevisionWords(bank, favorites, recency, order, count) : []), [bank, session, favorites, recency, order, count])
+  useEffect(() => preloadMnemonicImages(planned.map((w) => w.n)), [planned])
+
   const back = (
     <Link to="/english/mnemonic-vocab" className="text-sm text-slate-400 dark:text-slate-500 hover:text-slate-600">
       ← Mnemonic Vocabulary
@@ -74,7 +78,7 @@ export default function MnemonicRevise() {
 
   function start() {
     if (!bank) return
-    const words = pickRevisionWords(bank, getFavorites(MNEMONIC_BANK_KEY), recency, order, count)
+    const words = planned.length ? planned : pickRevisionWords(bank, getFavorites(MNEMONIC_BANK_KEY), recency, order, count)
     if (words.length === 0) return
     setSession((s) => ({ questions: buildQuestions(bank, words, mode), key: (s?.key ?? 0) + 1, isReplay: false }))
   }

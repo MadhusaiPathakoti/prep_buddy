@@ -1,21 +1,19 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import MCQQuizRunner, { type RunnerResult } from '../../components/MCQQuizRunner'
 import { formatDay, isDayKey } from '../../lib/checklist/dates'
-import { listEditorials } from '../../lib/editorial/api'
-import { bankById, describePeriod, filterQuery, isChecklistDate, missedKeys as bankMissedKeys, readFilters, recordBankGame, type BankFilters } from '../../lib/editorial/banks'
-import { availableTopics, buildGame, ED_TOPICS, type DayPictures, type EdQuestion, type EdTopic } from '../../lib/editorial/questions'
+import { listEditorials, loadSomePictures } from '../../lib/editorial/api'
+import { bankById, describePeriod, filterQuery, missedKeys as bankMissedKeys, readFilters, recordBankGame, type BankFilters } from '../../lib/editorial/banks'
+import { availableTopics, buildGame, buildGameWithPictures, ED_TOPICS, pendingPictures, type EdQuestion, type EdTopic } from '../../lib/editorial/questions'
 import { getEdResults, recordEdGame } from '../../lib/editorial/results'
 import type { EditorialDay, EdKind } from '../../lib/editorial/types'
 import ChecklistShell from '../checklist/ChecklistShell'
 import { ED_BASE } from './EditorialHome'
 import { useBankDays } from './useBankDays'
-import { useEditorials, usePictures } from './useEditorials'
+import { useEditorials } from './useEditorials'
 
 const COUNTS = [10, 15, 25, 40]
 const MAX_DAYS = 60
-/** Picture questions use the pictures of at most this many days (each day's are about 400 KB). */
-const MAX_PICTURE_DAYS = 7
 
 export interface GameSetup {
   topic: EdTopic
@@ -41,11 +39,18 @@ export default function EditorialPlay() {
 
   const [game, setGame] = useState<{ questions: EdQuestion[]; round: number } | null>(null)
   const [setup, setSetup] = useState<GameSetup>({ topic: 'all', count: 15 })
-  const [source, setSource] = useState<{ days: EditorialDay[]; pictures: DayPictures }>({ days: [], pictures: {} })
+  const [source, setSource] = useState<{ uid: string; days: EditorialDay[] }>({ uid: '', days: [] })
+  const [preparing, setPreparing] = useState(false)
+  const dealNo = useRef(0)
 
-  function deal(days: EditorialDay[], pictures: DayPictures, options: GameSetup) {
+  /** Puts a game together, then fetches only the pictures its questions show. */
+  async function deal(uid: string, days: EditorialDay[], options: GameSetup) {
+    const turn = ++dealNo.current
     const only = missed ? (inBank ? bankMissedKeys() : missedKeys()) : undefined
-    const questions = buildGame(days, pictures, { ...options, only, kinds: bank?.kinds })
+    setPreparing(true)
+    const questions = await buildGameWithPictures(days, { ...options, only, kinds: bank?.kinds }, (want) => loadSomePictures(uid, want))
+    if (turn !== dealNo.current) return
+    setPreparing(false)
     setGame((g) => (questions.length > 0 ? { questions, round: (g?.round ?? 0) + 1 } : null))
   }
 
@@ -67,7 +72,7 @@ export default function EditorialPlay() {
         replayWrong
         onFinish={finish}
         onExit={() => setGame(null)}
-        onRestart={() => deal(source.days, source.pictures, setup)}
+        onRestart={() => void deal(source.uid, source.days, setup)}
       />
     )
 
@@ -88,10 +93,11 @@ export default function EditorialPlay() {
             fixedTopic={bank?.topic}
             kinds={bank?.kinds}
             initial={setup}
-            onStart={(days, pictures, options) => {
-              setSource({ days, pictures })
+            preparing={preparing}
+          onStart={(days, options) => {
+              setSource({ uid, days })
               setSetup(options)
-              deal(days, pictures, options)
+              void deal(uid, days, options)
             }}
           />
         ) : (
@@ -102,10 +108,11 @@ export default function EditorialPlay() {
           last={last}
           missed={missed}
           initial={setup}
-          onStart={(days, pictures, options) => {
-            setSource({ days, pictures })
+          preparing={preparing}
+          onStart={(days, options) => {
+            setSource({ uid, days })
             setSetup(options)
-            deal(days, pictures, options)
+            void deal(uid, days, options)
           }}
         />
         )
@@ -120,15 +127,15 @@ interface SetupProps {
   last: number
   missed: boolean
   initial: GameSetup
-  onStart: (days: EditorialDay[], pictures: DayPictures, options: GameSetup) => void
+  /** The chosen game's pictures are being fetched. */
+  preparing: boolean
+  onStart: (days: EditorialDay[], options: GameSetup) => void
 }
 
-function Setup({ uid, day, last, missed, initial, onStart }: SetupProps) {
+function Setup({ uid, day, last, missed, initial, preparing, onStart }: SetupProps) {
   const [dates, setDates] = useState<string | null>(day)
   const [listError, setListError] = useState('')
   const { days, error, retry } = useEditorials(uid, dates)
-  const pictureDates = useMemo(() => (days ? days.filter((d) => [...d.vocab, ...d.oneword, ...d.phrasal, ...d.idiom].some((c) => c.img)).slice(0, MAX_PICTURE_DAYS).map((d) => d.date) : []), [days])
-  const { pictures, done } = usePictures(uid, pictureDates)
   const [topic, setTopic] = useState<EdTopic>(initial.topic)
   const [count, setCount] = useState(initial.count)
 
@@ -149,11 +156,12 @@ function Setup({ uid, day, last, missed, initial, onStart }: SetupProps) {
   }, [day, last, missed])
 
   const topics = useMemo(() => {
-    if (!days || !done) return []
+    if (!days) return []
+    const pictures = pendingPictures(days) // loaded only for the game that is started
     const available = availableTopics(days, pictures)
     const only = missed ? missedKeys() : undefined
     return ED_TOPICS.filter((t) => available.has(t.id) && (!only || buildGame(days, pictures, { topic: t.id, count: 1, only }).length > 0))
-  }, [days, pictures, done, missed])
+  }, [days, missed])
   const chosen = topics.some((t) => t.id === topic) ? topic : 'all'
 
   if (error || listError)
@@ -167,7 +175,7 @@ function Setup({ uid, day, last, missed, initial, onStart }: SetupProps) {
         )}
       </p>
     )
-  if (!days || !done) return <p className="text-sm text-slate-500 dark:text-slate-400">{days ? 'Loading the pictures…' : 'Loading…'}</p>
+  if (!days) return <p className="text-sm text-slate-500 dark:text-slate-400">Loading…</p>
   if (topics.length === 0)
     return (
       <p className="text-sm text-slate-500 dark:text-slate-400">
@@ -175,7 +183,7 @@ function Setup({ uid, day, last, missed, initial, onStart }: SetupProps) {
       </p>
     )
 
-  return <GameForm topics={topics} topic={chosen} onTopic={setTopic} count={count} onCount={setCount} onStart={() => onStart(days, pictures, { topic: chosen, count })} />
+  return <GameForm topics={topics} topic={chosen} onTopic={setTopic} count={count} onCount={setCount} preparing={preparing} onStart={() => onStart(days, { topic: chosen, count })} />
 }
 
 interface GameFormProps {
@@ -185,11 +193,13 @@ interface GameFormProps {
   count: number
   onCount: (n: number) => void
   onStart: () => void
+  /** The game's pictures are being fetched. */
+  preparing?: boolean
   /** The bank decides what is asked (Synonyms, Antonyms): no topic to pick. */
   hideTopics?: boolean
 }
 
-export function GameForm({ topics, topic, onTopic, count, onCount, onStart, hideTopics = false }: GameFormProps) {
+export function GameForm({ topics, topic, onTopic, count, onCount, onStart, preparing = false, hideTopics = false }: GameFormProps) {
   const chosen = topic
   const setTopic = onTopic
   const setCount = onCount
@@ -228,8 +238,8 @@ export function GameForm({ topics, topic, onTopic, count, onCount, onStart, hide
           ))}
         </div>
       </fieldset>
-      <button onClick={onStart} className="mt-8 w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]">
-        Start
+      <button onClick={onStart} disabled={preparing} className="mt-8 w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99] disabled:opacity-60">
+        {preparing ? 'Getting ready…' : 'Start'}
       </button>
     </div>
   )
@@ -243,26 +253,24 @@ interface BankSetupProps {
   /** The bank's kinds of card; all kinds when not given. */
   kinds?: EdKind[]
   initial: GameSetup
-  onStart: (days: EditorialDay[], pictures: DayPictures, options: GameSetup) => void
+  /** The chosen game's pictures are being fetched. */
+  preparing: boolean
+  onStart: (days: EditorialDay[], options: GameSetup) => void
 }
 
 /** A game over the learnt days the bank filters select, from editorials, checklists or both. */
-function BankSetup({ uid, filters, fixedTopic, kinds, initial, onStart }: BankSetupProps) {
+function BankSetup({ uid, filters, fixedTopic, kinds, initial, preparing, onStart }: BankSetupProps) {
   const { days, learntCount, error, retry } = useBankDays(uid, filters)
-  const pictureDates = useMemo(
-    () => (days ? days.filter((d) => !isChecklistDate(d.date) && [...d.vocab, ...d.oneword, ...d.phrasal, ...d.idiom].some((c) => c.img)).slice(0, MAX_PICTURE_DAYS).map((d) => d.date) : []),
-    [days],
-  )
-  const { pictures, done } = usePictures(uid, pictureDates)
   const [topic, setTopic] = useState<EdTopic>(fixedTopic ?? initial.topic)
   const [count, setCount] = useState(initial.count)
 
   const topics = useMemo(() => {
-    if (!days || !done) return []
+    if (!days) return []
+    const pictures = pendingPictures(days) // loaded only for the game that is started
     const available = availableTopics(days, pictures, kinds)
     const only = filters.missed ? bankMissedKeys() : undefined
     return ED_TOPICS.filter((t) => (!fixedTopic || t.id === fixedTopic) && available.has(t.id) && (!only || buildGame(days, pictures, { topic: t.id, count: 1, only, kinds }).length > 0))
-  }, [days, pictures, done, filters.missed, kinds, fixedTopic])
+  }, [days, filters.missed, kinds, fixedTopic])
   const chosen = topics.some((t) => t.id === topic) ? topic : (topics[0]?.id ?? 'all')
 
   if (error)
@@ -274,7 +282,7 @@ function BankSetup({ uid, filters, fixedTopic, kinds, initial, onStart }: BankSe
         </button>
       </p>
     )
-  if (!days || !done) return <p className="text-sm text-slate-500 dark:text-slate-400">{days ? 'Loading the pictures…' : 'Loading…'}</p>
+  if (!days) return <p className="text-sm text-slate-500 dark:text-slate-400">Loading…</p>
   if (topics.length === 0)
     return (
       <p className="text-sm text-slate-500 dark:text-slate-400">
@@ -285,5 +293,5 @@ function BankSetup({ uid, filters, fixedTopic, kinds, initial, onStart }: BankSe
             : `Nothing to play for ${describePeriod(filters)}. Change the filters or mark more days as learnt.`}
       </p>
     )
-  return <GameForm topics={topics} topic={chosen} onTopic={setTopic} count={count} onCount={setCount} hideTopics={!!fixedTopic} onStart={() => onStart(days, pictures, { topic: chosen, count })} />
+  return <GameForm topics={topics} topic={chosen} onTopic={setTopic} count={count} onCount={setCount} hideTopics={!!fixedTopic} preparing={preparing} onStart={() => onStart(days, { topic: chosen, count })} />
 }

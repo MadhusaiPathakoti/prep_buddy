@@ -6,7 +6,8 @@ import fs from 'node:fs'
 import { BadRequest, parseEditorialBody, runEditorial } from '../api/_lib/editorial.js'
 import { readPageData, type PdfOps } from '../src/lib/editorial/pageData'
 import { findDate, parseEditorial, usageFor } from '../src/lib/editorial/parse'
-import { blankOut, buildGame, cardsOf } from '../src/lib/editorial/questions'
+import { wantedBatches } from '../src/lib/editorial/api'
+import { blankOut, buildGame, buildGameWithPictures, cardsOf } from '../src/lib/editorial/questions'
 import type { EditorialDay } from '../src/lib/editorial/types'
 import { bankEntries, checklistAsDay, filterQuery, inPeriod, missedKeys, readFilters, recordBankGame, sortDays, withoutRepeats } from '../src/lib/editorial/banks'
 import { getResults } from '../src/lib/checklist/results'
@@ -110,6 +111,29 @@ const stale = await runEditorial('alice', parseEditorialBody({ op: 'images', dat
 check('images changed: sent again', Object.keys((stale.body as { images: object }).images).length === 1)
 const none = await runEditorial('alice', { op: 'images', date: '2026-12-20', have: 0 }, redis as never, firestore as never)
 check('images of a day not saved', JSON.stringify(none.body) === '{"images":{},"savedAt":0}')
+// only the pictures a game needs
+let askedFor: string[] = []
+const partial = { ...firestore, some: async (u: string, d: string, ids: string[]) => ((askedFor = ids), firestore.get(u, d)) }
+const few = await runEditorial('alice', parseEditorialBody({ op: 'pictures', want: { '2026-12-19': ['v1', 'v2'], '2026-12-20': ['v1'] } }), redis as never, partial as never)
+const fewDays = (few.body as { days: Record<string, { savedAt: number; images: Record<string, string> }> }).days
+check('some pictures: only the ones asked for', askedFor.join() === 'v1,v2' && Object.keys(fewDays['2026-12-19'].images).join() === 'v1' && fewDays['2026-12-19'].savedAt === 1)
+check('some pictures: a day not saved has none', fewDays['2026-12-20'].savedAt === 0 && Object.keys(fewDays['2026-12-20'].images).length === 0)
+const bobs = await runEditorial('bob', parseEditorialBody({ op: 'pictures', want: { '2026-12-19': ['v1'] } }), redis as never, partial as never)
+check('some pictures: never another user’s', Object.keys((bobs.body as { days: typeof fewDays }).days['2026-12-19'].images).length === 0)
+const broken = await runEditorial('alice', parseEditorialBody({ op: 'pictures', want: { '2026-12-19': ['v1'] } }), redis as never, { ...firestore, some: async () => { throw new Error('down') } } as never)
+check('some pictures: a day that fails is left out', broken.status === 200 && JSON.stringify(broken.body) === '{"days":{}}')
+const refuses = (want: unknown) => { try { parseEditorialBody({ op: 'pictures', want }); return false } catch { return true } }
+check('some pictures: bad requests refused', refuses({}) && refuses(null) && refuses({ '2026-12-19': ['x.y'] }) && refuses({ nope: ['v1'] }) && refuses({ '2026-12-19': 'v1' }) && refuses(Object.fromEntries(Array.from({ length: 32 }, (_, i) => [`2026-0${1 + Math.floor(i / 28)}-${String((i % 28) + 1).padStart(2, '0')}`, ['v1']]))))
+const many = Object.fromEntries(Array.from({ length: 50 }, (_, i) => [`2026-0${1 + Math.floor(i / 28)}-${String((i % 28) + 1).padStart(2, '0')}`, ['v1', 'v2']]))
+const batches = wantedBatches(many)
+check('big games are split into requests the server accepts', batches.every((b) => !refuses(b)) && batches.flatMap((b) => Object.values(b).flat()).length === 100)
+const oneDay = JSON.parse(JSON.stringify([{ date: '2026-12-19', ...body.content }])) as EditorialDay[]
+let loads = 0
+const played = await buildGameWithPictures(oneDay, { topic: 'picture', count: 3 }, async (want) => (loads++, Object.fromEntries(Object.entries(want).map(([d, ids]) => [d, Object.fromEntries(ids.map((id) => [id, `data:${id}`]))]))))
+check('a game asks once for its pictures and shows them', loads === 1 && played.length > 0 && played.every((q) => q.image?.startsWith('data:')))
+const offline = await buildGameWithPictures(oneDay, { topic: 'all', count: 5 }, async () => ({}))
+check('without pictures a game still has questions, none with an empty picture', offline.length > 0 && offline.every((q) => !q.image))
+
 check('bad version ignored', parseEditorialBody({ op: 'images', date: '2026-12-19', have: 'x' }).have === 0)
 const again = await runEditorial('alice', body, redis as never, firestore as never, 2)
 check('saving again replaces', (again.body as { replaced: boolean }).replaced)

@@ -56,6 +56,8 @@ export function preloadMnemonicImages(ns: number[]): void {
     if (preloaded.has(n)) continue
     const img = new Image()
     img.decoding = 'async'
+    img.fetchPriority = 'low' // the picture on screen goes first
+    img.onerror = () => preloaded.delete(n) // tried again next time
     img.src = mnemonicImageUrl(n)
     preloaded.set(n, img) // kept so the browser does not drop the request
   }

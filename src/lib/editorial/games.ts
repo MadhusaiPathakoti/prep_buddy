@@ -277,8 +277,12 @@ export function pairRounds(entries: BankEntry[], mode: MatchMode, rounds: number
   return out
 }
 
-/** The days whose pictures a set of pairs needs. */
-export const pictureDaysOf = (entries: BankEntry[]) => [...new Set(entries.filter((e) => e.img && !isChecklistDate(e.date)).map((e) => e.date))]
+/** The pictures these cards need: date -> picture ids. */
+export function picturesOf(entries: BankEntry[]): Record<string, string[]> {
+  const out: Record<string, string[]> = {}
+  for (const e of entries) if (e.img && !isChecklistDate(e.date) && !out[e.date]?.includes(e.img)) (out[e.date] ??= []).push(e.img)
+  return out
+}
 
 // ---- Picture Recall -------------------------------------------------------------------------------------------------
 
