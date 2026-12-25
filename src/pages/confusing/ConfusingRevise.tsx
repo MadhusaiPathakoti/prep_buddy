@@ -1,9 +1,9 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
+import DateRangeFilter from '../../components/DateRangeFilter'
 import MCQQuizRunner from '../../components/MCQQuizRunner'
 import { CONFUSING_SETS } from '../../data/confusingWords'
-import { localDateKey } from '../../lib/dailyLearn'
-import { buildConfusingQuiz, CONFUSING_BANK, CONFUSING_BASE, confusingStore, favouriteSets, lastDays, recordQuiz, type DateRange } from '../../lib/englishSubject/confusing'
+import { buildConfusingQuiz, CONFUSING_BANK, CONFUSING_BASE, confusingStore, favouriteSets, recordQuiz, type DateRange } from '../../lib/englishSubject/confusing'
 import { getFavorites, toggleFavorite, type FavoriteMap } from '../../lib/favorites'
 import type { MCQQuestion } from '../../lib/generators'
 import { pillClass } from '../../lib/grammarUi'
@@ -11,16 +11,8 @@ import ConfusingCard from './ConfusingCard'
 import { card, heading, primaryBtn, quiet } from '../englishSubject/shared'
 
 const ANY: DateRange = { from: '', to: '' }
-const QUICK = [
-  { label: 'Any time', range: () => ANY },
-  { label: 'Today', range: () => lastDays(1) },
-  { label: 'Last 3 days', range: () => lastDays(3) },
-  { label: 'Last 7 days', range: () => lastDays(7) },
-  { label: 'Last 30 days', range: () => lastDays(30) },
-]
 const COUNTS = [5, 10, 20, 30]
 const label = 'font-semibold text-slate-800 dark:text-slate-200'
-const dateInput = 'rounded-lg border border-slate-300 bg-white px-3 py-2 text-slate-800 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200'
 
 /** Revises the starred sets of a date range, as cards or as a quiz. */
 export default function ConfusingRevise() {
@@ -34,7 +26,6 @@ export default function ConfusingRevise() {
   const inRange = useMemo(() => favouriteSets(CONFUSING_SETS, favourites, range), [favourites, range])
   const chosen = hideLearnt ? inRange.filter((s) => !learnt[s.id]) : inRange
   const starred = CONFUSING_SETS.filter((s) => favourites.has(s.id)).length
-  const today = localDateKey()
   const start = () => {
     setQuiz((q) => ({ questions: buildConfusingQuiz(chosen, count), no: (q?.no ?? 0) + 1 }))
     window.scrollTo(0, 0)
@@ -53,9 +44,6 @@ export default function ConfusingRevise() {
       />
     )
 
-  // choosing a day past the other end moves that end too, so the range is never upside down
-  const setFrom = (from: string) => setRange((r) => ({ from, to: r.to && from > r.to ? from : r.to }))
-  const setTo = (to: string) => setRange((r) => ({ to, from: r.from && to && to < r.from ? to : r.from }))
   return (
     <div className="mx-auto max-w-2xl px-4 py-10">
       <Link to={CONFUSING_BASE} className="text-sm text-slate-400 hover:text-slate-600 dark:text-slate-500">
@@ -74,30 +62,7 @@ export default function ConfusingRevise() {
       ) : (
         <>
           <section className={`mt-6 space-y-6 ${card}`}>
-            <div>
-              <h2 className={label}>Added to favourites</h2>
-              <div className="mt-2 flex flex-wrap gap-2">
-                {QUICK.map((q) => {
-                  const r = q.range()
-                  const on = r.from === range.from && r.to === range.to
-                  return (
-                    <button key={q.label} type="button" aria-pressed={on} onClick={() => setRange(r)} className={pillClass(on)}>
-                      {q.label}
-                    </button>
-                  )
-                })}
-              </div>
-              <div className="mt-3 flex flex-wrap items-center gap-3 text-sm text-slate-600 dark:text-slate-300">
-                <label className="flex items-center gap-2">
-                  From
-                  <input type="date" value={range.from} max={today} onChange={(e) => setFrom(e.target.value)} className={dateInput} />
-                </label>
-                <label className="flex items-center gap-2">
-                  To
-                  <input type="date" value={range.to} max={today} onChange={(e) => setTo(e.target.value)} className={dateInput} />
-                </label>
-              </div>
-            </div>
+            <DateRangeFilter range={range} onChange={setRange} />
             <label className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-300">
               <input type="checkbox" checked={hideLearnt} onChange={(e) => setHideLearnt(e.target.checked)} className="h-4 w-4 accent-indigo-600" />
               Leave out pairs I marked as learned

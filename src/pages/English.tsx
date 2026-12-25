@@ -184,6 +184,14 @@ export const ENGLISH_GAMES = [
     to: '/english/sentence-improvement',
     icon: '🛠️',
   },
+  // keep the dictionary last
+  {
+    id: 'dictionary',
+    title: 'PrepBuddy Dictionary',
+    description: 'Search any word for its meaning, pronunciation, synonyms, antonyms, two examples and a picture to remember it. Star words and revise them in a game.',
+    to: '/english/dictionary',
+    icon: '📕',
+  },
 ]
 
 export default function English() {
