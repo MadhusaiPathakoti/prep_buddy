@@ -123,6 +123,8 @@ const SubjectHome = lazyPage(() => import('./pages/englishSubject/SubjectHome'))
 const SubjectTopic = lazyPage(() => import('./pages/englishSubject/TopicPage'))
 const SubjectPractice = lazyPage(() => import('./pages/englishSubject/TopicPractice'))
 const SubjectGame = lazyPage(() => import('./pages/englishSubject/SubjectGame'))
+const ConfusingDaily = lazyPage(() => import('./pages/englishSubject/ConfusingDaily'))
+const ConfusingRevise = lazyPage(() => import('./pages/englishSubject/ConfusingRevise'))
 const TagGame = lazyPage(() => import('./pages/englishSubject/TagGame'))
 const PerfectionHome = lazyPage(() => import('./pages/perfection/PerfectionHome'))
 const PerfectionDay = lazyPage(() => import('./pages/perfection/PerfectionDay'))
@@ -328,6 +330,8 @@ const routeTree = (
           <Route path="/english/subject" element={<SubjectHome />} />
           <Route path="/english/subject/game" element={<SubjectGame />} />
           <Route path="/english/subject/question-tags/game" element={<TagGame />} />
+          <Route path="/english/subject/confusing-words/daily" element={<ConfusingDaily />} />
+          <Route path="/english/subject/confusing-words/revise" element={<ConfusingRevise />} />
           <Route path="/english/subject/:topic" element={<SubjectTopic />} />
           <Route path="/english/subject/:topic/practice" element={<SubjectPractice />} />
           <Route path="/english/vocabulary" element={<VocabularyHub />} />

@@ -2,7 +2,7 @@ import { err, imp, pick, topic } from './types'
 
 export default topic({
   id: 'redundancy-usage',
-  title: 'Extra Words & Confusing Words',
+  title: 'Extra Words & Word Choice',
   icon: '✂️',
   group: 'grammar',
   summary: 'Cut words that repeat the meaning (return back), and separate twins such as affect and effect.',

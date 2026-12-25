@@ -124,6 +124,40 @@ for (const rule of tags.TAG_RULES) {
 const mixedTags = tags.buildTagGame(tags.TAG_RULES, 'mixed', 20)
 check(mixedTags.filter((r) => r.kind === 'judge').length === 10 && new Set(mixedTags.map((r) => r.ruleId)).size === 10, 'a mixed tag game does not cover both kinds and every rule')
 
+/* confusing words: bank, daily 10, favourites by date, quiz */
+const { CONFUSING_SETS: sets } = await import('../src/data/confusingWords')
+const conf = await import('../src/lib/englishSubject/confusing')
+check(new Set(sets.map((s) => s.id)).size === sets.length && sets.length >= 100, 'confusing words: ids repeat or too few sets')
+for (const s of sets) {
+  check(/^[a-z]+(-[a-z]+){1,2}$/.test(s.id) && s.trick.length > 8 && !s.trick.includes('...'), `${s.id}: bad id or trick`)
+  check(new Set(s.words.map((w) => w.meaning)).size === s.words.length, `${s.id}: same meaning twice`)
+  for (const w of s.words) {
+    const gaps = [...w.example.matchAll(/\[([^\]]+)\]/g)].map((m) => m[1].toLowerCase())
+    check(gaps.length === 1 && gaps[0] === w.word.toLowerCase() && /[.?!]$/.test(w.example), `${s.id}: bad example for ${w.word}`)
+    check(!!w.pos && !!w.meaning, `${s.id}: ${w.word} has no meaning`)
+  }
+}
+const setIds = sets.map((s) => s.id)
+const dealt = conf.confusingStore.getTodaySet(setIds)
+check(dealt.length === 10 && new Set(dealt).size === 10, 'the daily set is not 10')
+conf.confusingStore.markLearned(dealt[0])
+check(conf.confusingStore.getTodaySet(setIds, undefined, new Map([[dealt[1], new Date().toISOString()]])).join() === dealt.join(), 'the daily set changes during the day')
+const day = (n: number, h = 12) => new Date(2026, 10, n, h).toISOString()
+const stars = new Map<string, string | null>([[setIds[0], day(1, 0)], [setIds[1], day(5, 23)], [setIds[2], day(9)], [setIds[3], null]])
+const within = (from: string, to: string) => conf.favouriteSets(sets, stars, { from, to }).map((s) => setIds.indexOf(s.id)).join()
+check(within('', '') === '2,1,0,3', 'any time must show every favourite, newest first')
+check(within('2026-11-01', '2026-11-05') === '1,0' && within('2026-11-06', '') === '2' && within('', '2026-11-01') === '0' && within('2026-12-01', '2026-12-02') === '', 'date range of favourites')
+check(JSON.stringify(conf.lastDays(3, new Date(2026, 2, 1, 9))) === '{"from":"2026-02-27","to":"2026-03-01"}', 'last 3 days')
+for (let i = 0; i < 50; i++) {
+  const quiz = conf.buildConfusingQuiz(sets.slice(0, 5), 10, {})
+  check(quiz.length === 10 && new Set(quiz.map((q) => q.id)).size === 10 && new Set(quiz.slice().map((q) => q.id.split('|')[0])).size === 5, 'confusing quiz is not spread over the sets')
+  check(quiz.every((q) => q.options.includes(q.correctMeaning) && new Set(q.options).size === q.options.length && !q.term.includes('[')), 'bad confusing quiz question')
+}
+const quizNow = conf.buildConfusingQuiz(sets.slice(0, 3), 3, {})
+conf.recordQuiz(quizNow, [quizNow[0].id])
+check(conf.buildConfusingQuiz(sets.slice(0, 3), 1)[0].id.split('|')[0] === quizNow[0].id.split('|')[0], 'missed sets do not come first')
+for (const key of ['prepbuddy:confusing-words:learn', 'prepbuddy:confusing-words:stats']) check((parseCollection(collectionForKey(key)!, memory.get(key) ?? null)?.size ?? 0) > 0, `${key} is not synced`)
+
 /* server checks */
 const good = { kind: 'error', rule: 'v3', parts: ['He has', 'went home', 'after the', 'long meeting.'], answer: 1, fix: 'gone home', why: 'After has use the third form: gone home.' }
 const kept = extractQuestions({ questions: [good, { ...good, parts: ['a', 'b'] }, { ...good, answer: 7 }, { ...good, parts: ['x y', 'b', 'c', 'd'], why: 'Option B is wrong here.' }, good] }, 'tenses')
@@ -149,7 +183,7 @@ for (let i = 0; i < 200; i++) {
   check(sw.options[sw.answer] === 'A and B' && sw.stem.includes('new (A) reduce will (B) policy') && sw.stem.includes('(D) farmers."') && new Set(sw.options).size === 5, 'swap key')
 }
 
-console.log(`${TOPICS.length} chapters, ${TOPICS.reduce((n, t) => n + t.rules.length, 0)} rules, ${TOPICS.reduce((n, t) => n + t.rules.reduce((m, r) => m + r.pairs.length, 0), 0)} example pairs, ${questions} questions`)
+console.log(`${sets.length} confusing sets; ${TOPICS.length} chapters, ${TOPICS.reduce((n, t) => n + t.rules.length, 0)} rules, ${TOPICS.reduce((n, t) => n + t.rules.reduce((m, r) => m + r.pairs.length, 0), 0)} example pairs, ${questions} questions`)
 if (failures) {
   console.error(`${failures} problem(s)`)
   process.exit(1)

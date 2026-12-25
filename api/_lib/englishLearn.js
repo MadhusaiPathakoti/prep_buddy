@@ -36,6 +36,13 @@ const FORMATS = {
 
 const GRAMMAR_FORMAT = `Use a mix: about 4 "error", 2 "improve" and 1 "choose" (a filler, or "Which sentence is correct?").\n${ERROR_SHAPE}\n${IMPROVE_SHAPE}\n${CHOOSE_SHAPE}`
 
+/** Extra instructions for some grammar chapters. */
+const EXTRA_NOTES = {
+  'active-passive-voice': 'Two of the questions must be "choose" questions with the stem: Choose the correct passive form: "<active sentence>" (or: Choose the correct active form: "<passive sentence>"). The right option keeps the tense and the whole meaning. Each wrong option has a clear mistake of tense, agreement or verb form.',
+  'direct-indirect-speech': 'Two of the questions must be "choose" questions with the stem: Choose the correct indirect form: <sentence with a quotation>. The right option changes the person, the tense and the time words. Each wrong option has a clear mistake in one of these. Outside these two questions, after a past reporting verb use "will", "can" or a present tense as an error only when the sentence shows that the time is over, because the present is also correct for something still true.',
+  'confusing-words': 'The only mistake in a wrong part or option is a real English word used in place of its twin (a homophone or a look-alike). You may also use common pairs that are not in the rules, such as brake/break, desert/dessert, formally/formerly or waive/wave. The rest of the sentence must make the intended meaning certain. Use British spelling.',
+}
+
 const describeRules = (rules) => rules.map((r) => `- ${r.id}: ${r.title}. ${r.say}${r.pattern ? ` Pattern: ${r.pattern}` : ''} Usual trap: ${r.trap}`).join('\n')
 
 export function practicePrompt(topicId, seed = Math.random()) {
@@ -49,7 +56,7 @@ The rules of this chapter (use the ids in "rule", and test different rules):
 ${describeRules(t.rules)}
 
 Question formats:
-${FORMATS[topicId] ?? GRAMMAR_FORMAT}
+${FORMATS[topicId] ?? GRAMMAR_FORMAT}${EXTRA_NOTES[topicId] ? `\n${EXTRA_NOTES[topicId]}` : ''}
 
 Strict requirements:
 - Exactly ONE answer can be defended. If a careful teacher could argue for another option, write a different question.

@@ -558,6 +558,96 @@ export default {
    }
   ]
  },
+ "active-passive-voice": {
+  "title": "Active & Passive Voice",
+  "group": "grammar",
+  "rules": [
+   {
+    "id": "receiver",
+    "title": "The receiver of the action needs \"be\"",
+    "say": "If the subject **receives** the action, the third form alone is not enough. Put a form of **be** before it.",
+    "pattern": "Receiver + be + V3 (+ by + doer)",
+    "trap": "\"Be\" is missing. Many verbs have the same second and third form, so the sentence looks like a normal past sentence."
+   },
+   {
+    "id": "simple",
+    "title": "Simple tenses: is, are, was, were + V3",
+    "say": "\"Be\" carries the tense and matches the **new subject**. Use is/am/are for the present and was/were for the past.",
+    "pattern": "cleans → is cleaned;  cleaned → was cleaned",
+    "trap": "\"Be\" is in the wrong tense, or it matches the old subject."
+   },
+   {
+    "id": "being",
+    "title": "Action still going on: being + V3",
+    "say": "If the action is (or was) in progress, put **being** between \"be\" and the third form.",
+    "pattern": "is repairing → is being repaired;  was repairing → was being repaired",
+    "trap": "A thing is shown doing the work (\"the road is repairing\"), or \"been\" is written for \"being\"."
+   },
+   {
+    "id": "been",
+    "title": "Has, have, had: been + V3",
+    "say": "After **has, have** or **had**, the passive needs **been**. Remember the partners: \"is/was\" goes with **being**, and \"has/have/had\" goes with **been**.",
+    "pattern": "has sent → has been sent;  had sent → had been sent",
+    "trap": "\"Been\" is left out, so the thing seems to do the action."
+   },
+   {
+    "id": "modals",
+    "title": "Will, can, must, should: be + V3",
+    "say": "After will, can, may, must, should and similar verbs, use the plain word **be** and then the third form. For the past, use **have been** + V3.",
+    "pattern": "must pay → must be paid;  should have paid → should have been paid",
+    "trap": "\"Be\" is missing, or the verb after \"be\" is not in the third form."
+   },
+   {
+    "id": "to-be",
+    "title": "After \"to\": to be + V3",
+    "say": "After **has to, is going to, needs to, wants to, is likely to**, the passive is **to be** + third form.",
+    "pattern": "has to sign → has to be signed",
+    "trap": "The active form \"to sell\" is kept although the subject is a thing."
+   },
+   {
+    "id": "no-passive",
+    "title": "Verbs that have no passive",
+    "say": "A verb without an object cannot be passive: **happen, occur, die, arrive, rise, fall, appear, disappear, exist**. Some verbs of state also stay active: **contain, belong to, consist of, resemble**.",
+    "pattern": "happened (never \"was happened\");  consists of (never \"is consisted of\")",
+    "trap": "\"Was\" or \"is\" is added because the event was nobody's choice."
+   },
+   {
+    "id": "by-with",
+    "title": "By, with, in, to: the word after the verb",
+    "say": "Use **by** for the doer and **with** for the tool. Some third forms have their own partner: **filled with, interested in, married to, satisfied with, engaged in**.",
+    "pattern": "cut by the cook, cut with a knife",
+    "trap": "\"By\" is put before a tool, or a fixed partner is changed."
+   },
+   {
+    "id": "small-word",
+    "title": "Keep the small word of the verb",
+    "say": "In **look after, laugh at, put off, listen to, deal with**, the small word belongs to the verb. It stays in the passive, even when \"by\" comes next.",
+    "pattern": "laughed at him → He was laughed at by them",
+    "trap": "The small word is dropped because two small words together look strange."
+   },
+   {
+    "id": "it-is-said",
+    "title": "It is said that … / He is said to …",
+    "say": "When people in general say or believe something, there are two correct patterns. With **it**, use \"that\". With a **person or thing**, use \"to\". Never mix them.",
+    "pattern": "It is said that he is rich = He is said to be rich",
+    "trap": "The two patterns are mixed: \"He is said that he is rich\"."
+   },
+   {
+    "id": "questions",
+    "title": "Passive questions",
+    "say": "Put the form of **be** (or the helping verb) before the subject. The third form stays **after** the subject. Do not use do, does or did. \"Who wrote it?\" becomes \"**By whom** was it written?\" or \"**Who** was it written **by**?\"",
+    "pattern": "Question word + be + subject + V3?",
+    "trap": "The third form jumps before the subject, or \"did\" is kept."
+   },
+   {
+    "id": "orders",
+    "title": "Orders and requests",
+    "say": "An order becomes **Let + object + be + V3**. A polite request becomes **You are requested to …**. Advice can become **should be + V3**.",
+    "pattern": "Close the gate → Let the gate be closed;  Please wait → You are requested to wait",
+    "trap": "\"Is\" is used in place of \"be\" after \"Let\", or the third form is missing."
+   }
+  ]
+ },
  "articles": {
   "title": "Articles & Determiners",
   "group": "grammar",
@@ -610,6 +700,96 @@ export default {
     "say": "\"The\" + adjective means all people of that kind. It is plural, so the verb is plural. Do not add -s to the adjective.",
     "pattern": "the poor ARE; the unemployed NEED",
     "trap": "It looks like one word, so a singular verb is used."
+   }
+  ]
+ },
+ "confusing-words": {
+  "title": "Homophones & Confusing Words",
+  "group": "grammar",
+  "rules": [
+   {
+    "id": "noun-verb",
+    "title": "C for the noun, S for the verb",
+    "say": "In British spelling, which these exams use, the noun has **c** and the verb has **s**: advi**c**e / advi**s**e, devi**c**e / devi**s**e, practi**c**e / practi**s**e, licen**c**e / licen**s**e. Trick: **ice** is a noun, and adv**ice** and dev**ice** are nouns too.",
+    "pattern": "noun: advice, device, practice, licence;  verb: advise, devise, practise, license",
+    "trap": "Look at the word before it. \"Some, a, the, his\" needs a noun. \"To, will, must\" needs a verb."
+   },
+   {
+    "id": "affect-effect",
+    "title": "Affect or effect?",
+    "say": "**A**ffect is the **a**ction (verb). **E**ffect is the **e**nd result (noun). One rare use: \"**effect a change**\" means to make a change happen.",
+    "pattern": "X affects Y;  X has an effect on Y",
+    "trap": "After \"an, the, no, any, little\", you need the noun \"effect\"."
+   },
+   {
+    "id": "short-forms",
+    "title": "Its / it's, your / you're, whose / who's, their / there",
+    "say": "The mark in **it's, you're, who's, they're** means that a letter is missing: it is, you are, who is, they are. If the long form does not fit, use **its, your, whose, their**. T**here** has \"**here**\" in it, so it is a place.",
+    "pattern": "it's = it is / it has;  its = belonging to it",
+    "trap": "We add 's to show belonging (the dog's tail), so \"it's tail\" looks right. It is not."
+   },
+   {
+    "id": "same-sound",
+    "title": "Principal, stationery, council, cite",
+    "say": "**Principal** = head or main (he can be your **pal**); **principle** = a ru**le**. Station**e**ry = pap**e**r; station**a**ry = p**a**rked. **Council** = a group; **counsel** = advice, or to advise. **Cite** = quote, **site** = place, **sight** = seeing.",
+    "pattern": "principal / principle;  stationary / stationery;  council / counsel;  cite / site / sight",
+    "trap": "They sound the same, so reading the sentence in your head does not help. Check the meaning."
+   },
+   {
+    "id": "short-words",
+    "title": "Than / then, lose / loose, quiet / quite, passed / past",
+    "say": "**Than** compares; **then** is about time. You **lose** a key; a shirt is **loose**. **Quiet** = silent; **quite** = fairly. **Passed** is a verb; **past** is the time or the direction. **Weather** = rain and sun; **whether** = if.",
+    "pattern": "better than;  and then;  lose a game;  walked past;  passed the test",
+    "trap": "The words are so common that your eye jumps over them."
+   },
+   {
+    "id": "complement",
+    "title": "Complement or compliment?",
+    "say": "Compl**e**ment = something that makes a thing compl**e**te. Compl**i**ment = praise (\"**I** like compliments\"). **Complimentary** also means free.",
+    "pattern": "The scarf complements the dress;  She paid me a compliment",
+    "trap": "Both are nouns and verbs, so grammar does not help. Only the meaning decides."
+   },
+   {
+    "id": "first-letters",
+    "title": "Accept / except, access / excess, adapt / adopt",
+    "say": "**Accept** = receive or agree; **except** = leaving out (**ex** = out). **Access** = a way in; **excess** = too much. **Adapt** = change to fit; **adopt** = take as your own; **adept** = skilled.",
+    "pattern": "accept an offer;  all except him;  access to a room;  adapt to change",
+    "trap": "Only one or two letters differ, and both words fit the grammar."
+   },
+   {
+    "id": "ill-im-in",
+    "title": "Eminent / imminent, illicit / elicit, illusion / allusion",
+    "say": "**Eminent** = famous; **imminent** = about to happen (**imm**ediately). **Illicit** = **ill**egal; **elicit** = draw out an answer. **Illusion** = a false picture; **allusion** = an indirect mention.",
+    "pattern": "an eminent doctor;  imminent danger;  illicit trade;  elicit a reply",
+    "trap": "These are favourites in Mains, because both words look equally difficult."
+   },
+   {
+    "id": "endings",
+    "title": "Same root, different ending",
+    "say": "**Economic** = about the economy; **economical** = saving money. **Historic** = important in history; **historical** = about the past. **Industrial** = of factories; **industrious** = hard-working. **Considerable** = large; **considerate** = kind. **Sensible** = wise; **sensitive** = easily hurt.",
+    "pattern": "an economical car;  a historic win;  an industrious girl;  a considerate man",
+    "trap": "The two words belong to one family, so both seem to suit the sentence."
+   },
+   {
+    "id": "one-or-two",
+    "title": "One word or two?",
+    "say": "**Already** = before now; **all ready** = everyone is ready. **Everyday** = ordinary; **every day** = each day. **Maybe** = perhaps; **may be** = a verb. **Altogether** = completely; **all together** = in one group.",
+    "pattern": "everyday clothes, but I walk every day;  Maybe he is ill, but He may be ill",
+    "trap": "Both spellings exist. Try \"each day\" or \"perhaps\" in the place: if it fits, you know which one to use."
+   },
+   {
+    "id": "extra-letter",
+    "title": "Beside / besides, later / latter, moral / morale",
+    "say": "**Beside** = next to; **besides** = in addition to. **Later** = after some time; **latter** = the second of two. **Moral** = right and wrong, or a lesson; **morale** = the spirit of a team. **Personal** = private; **personnel** = staff.",
+    "pattern": "sit beside me;  besides English, she speaks French;  the latter of the two",
+    "trap": "One extra letter changes the word completely."
+   },
+   {
+    "id": "office-words",
+    "title": "Ensure / assure / insure, precede / proceed",
+    "say": "**Ensure** = make certain; **assure** = tell a person so that they stop worrying; **insure** = cover with insurance. **Precede** = come before (**pre** = before); **proceed** = go ahead. **Disburse** = pay out money; **disperse** = scatter.",
+    "pattern": "ensure that …;  assure a person;  insure a car;  proceed to the gate",
+    "trap": "These come up in banking and office sentences, where every option sounds formal."
    }
   ]
  },
@@ -676,7 +856,7 @@ export default {
   ]
  },
  "redundancy-usage": {
-  "title": "Extra Words & Confusing Words",
+  "title": "Extra Words & Word Choice",
   "group": "grammar",
   "rules": [
    {
@@ -775,6 +955,96 @@ export default {
     "say": "The reader must know exactly who \"he\", \"it\" or \"they\" is. Also, \"its\" shows ownership, and \"it's\" means \"it is\".",
     "pattern": "its = belonging to it; it's = it is",
     "trap": "Two people of the same kind are named, and then \"he\" or \"she\" appears."
+   }
+  ]
+ },
+ "direct-indirect-speech": {
+  "title": "Direct & Indirect Speech",
+  "group": "grammar",
+  "rules": [
+   {
+    "id": "say-tell",
+    "title": "Say or tell?",
+    "say": "After **tell**, name the listener, with no \"to\": told me. After **say**, go straight to \"that\". If you name the listener after say, use \"to\": said to me.",
+    "pattern": "told + person + that …;  said (+ to person) + that …",
+    "trap": "\"Said me\", \"told to me\" or \"told that\" is used."
+   },
+   {
+    "id": "person",
+    "title": "Change the person",
+    "say": "**I** and **we** follow the speaker. **You** follows the listener. **He, she, it, they** do not change.",
+    "pattern": "I → the speaker;  you → the listener;  he, she, they → no change",
+    "trap": "\"I\" or \"my\" is copied from the quotation, so it now means the wrong person."
+   },
+   {
+    "id": "tense-back",
+    "title": "Move the tense one step back",
+    "say": "After a past reporting verb (said, told), present becomes past. Past and present perfect both become **had + V3**.",
+    "pattern": "is → was;  works → worked;  has worked / worked → had worked",
+    "trap": "The tense in the quotation is copied without any change."
+   },
+   {
+    "id": "no-change",
+    "title": "When the tense does not change",
+    "say": "Do not change the tense when the reporting verb is **present or future** (says, will say). Exam books also keep the present tense for a fact that is **always true**.",
+    "pattern": "He says, \"I am …\" → He says that he is …;  The earth moves … → moves",
+    "trap": "The tense is moved back by habit, without looking at the reporting verb."
+   },
+   {
+    "id": "modals",
+    "title": "Will → would, can → could, may → might",
+    "say": "Helping verbs also move back. **Must** becomes **had to** when it is a duty. **Would, could, should, might** and **ought to** stay the same.",
+    "pattern": "will → would;  can → could;  may → might;  must → had to",
+    "trap": "\"Will\" or \"can\" is kept after \"said\" although the time has passed."
+   },
+   {
+    "id": "time-place",
+    "title": "Change the time and place words",
+    "say": "Move the time words away from \"now\". Tomorrow becomes **the next day**, yesterday becomes **the day before**, ago becomes **before**, and here becomes **there**.",
+    "pattern": "today → that day;  tomorrow → the next day;  ago → before",
+    "trap": "The tense is changed correctly, but \"tomorrow\" or \"yesterday\" is left as it was."
+   },
+   {
+    "id": "yes-no",
+    "title": "Yes/no questions: if or whether",
+    "say": "Use **asked** with **if** or **whether**. Then write a normal sentence: subject first, no do/does/did, no question mark.",
+    "pattern": "\"Do you like tea?\" → He asked me if I liked tea",
+    "trap": "\"That\" is used in place of \"if\", or the question order is kept."
+   },
+   {
+    "id": "wh-question",
+    "title": "Question words: keep the word, turn the order",
+    "say": "Keep **what, where, when, why, how**. Do not add \"that\" or \"if\". After the question word, write the subject and then the verb.",
+    "pattern": "\"Where do you live?\" → He asked me where I lived",
+    "trap": "\"That\" is added before the question word, or \"did\" stays in the sentence."
+   },
+   {
+    "id": "orders",
+    "title": "Orders and requests: to + plain verb",
+    "say": "Change \"said\" to a verb that fits: **told, ordered, requested, advised, warned**. Then name the listener and use **to** + plain verb. For \"Don't\", use **not to**.",
+    "pattern": "\"Sit down\" → told me to sit down;  \"Don't run\" → told me not to run",
+    "trap": "\"That\" is used with an order, or \"don't\" is kept."
+   },
+   {
+    "id": "suggest",
+    "title": "Let's → suggested",
+    "say": "\"Let's\" is a suggestion. Use **suggested + -ing**, or **suggested that + subject + should**. Never \"suggested to go\" and never \"suggested me to\".",
+    "pattern": "\"Let's go\" → He suggested going / He suggested that they should go",
+    "trap": "\"Suggest\" is treated like \"tell\" or \"ask\"."
+   },
+   {
+    "id": "exclaim",
+    "title": "Exclamations and wishes",
+    "say": "Use **exclaimed that** and turn the words into a plain statement with \"very\" or \"great\". Drop Oh, Hurrah and Alas, and say \"with joy\" or \"with sorrow\". Greetings take **wished**.",
+    "pattern": "\"What a lovely garden!\" → He exclaimed that it was a very lovely garden",
+    "trap": "\"What a\" or \"how\" is kept after \"exclaimed that\"."
+   },
+   {
+    "id": "verb-pattern",
+    "title": "Each reporting verb has its own pattern",
+    "say": "Learn them in groups. **To:** promised to, refused to, offered to. **Person + to:** advised me to, warned me to. **-ing:** denied, admitted. **Preposition + -ing:** accused me of, apologised for, insisted on.",
+    "pattern": "accused him OF taking;  denied taking;  refused TO take",
+    "trap": "The meaning is clear, so you do not notice the wrong pattern after the verb."
    }
   ]
  },

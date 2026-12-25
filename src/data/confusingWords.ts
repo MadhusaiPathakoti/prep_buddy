@@ -1,0 +1,162 @@
+// Homophones and confusing words for the daily 10 and its revision quiz. Each entry is a set of two or three words that get
+// mixed up. In every example the word stands in [brackets]: the quiz blanks it out and offers the words of the set, so a
+// sentence must fit ONE word of its set only. Favourites and learnt marks are saved under the id (the words joined by "-"),
+// so do not rename or reorder the words of a set. Checked by scripts/verify-english-subject.ts.
+
+export interface ConfusingWord {
+  word: string
+  /** "noun", "verb", "adjective", ... */
+  pos: string
+  meaning: string
+  /** A sentence with the word in [brackets]. */
+  example: string
+}
+
+export interface ConfusingSet {
+  id: string
+  words: ConfusingWord[]
+  /** Pronounced the same (homophones); otherwise the words only look or sound close. */
+  same: boolean
+  trick: string
+}
+
+type Row = [word: string, pos: string, meaning: string, example: string]
+const make = (same: boolean) => (trick: string, ...rows: Row[]): ConfusingSet => ({
+  id: rows.map((r) => r[0].toLowerCase().replace(/[^a-z]+/g, '')).join('-'),
+  words: rows.map(([word, pos, meaning, example]) => ({ word, pos, meaning, example })),
+  same,
+  trick,
+})
+/** Same sound. */
+const same = make(true)
+/** Close in look or sound. */
+const near = make(false)
+
+export const CONFUSING_SETS: ConfusingSet[] = [
+  near('ICE is a noun, so advICE is the noun.', ['advice', 'noun', 'a suggestion about what to do', 'The doctor gave me good [advice].'], ['advise', 'verb', 'to give a suggestion', 'Doctors [advise] us to drink more water.']),
+  near('A for Action (affect), E for End result (effect).', ['affect', 'verb', 'to change or influence something', 'Loud music can [affect] your hearing.'], ['effect', 'noun', 'a result', 'The medicine had no [effect] on him.']),
+  near('devICE is a thing, like ice.', ['device', 'noun', 'a tool or machine', 'This small [device] measures heat.'], ['devise', 'verb', 'to invent or plan', 'We must [devise] a better plan.']),
+  same('British spelling: C for the noun, S for the verb.', ['practice', 'noun', 'doing something often to get better', 'Football [practice] starts at five.'], ['practise', 'verb', 'to do something often to get better', 'You must [practise] the piano daily.']),
+  same('British spelling: C for the card you hold, S for the action.', ['licence', 'noun', 'an official paper that allows something', 'He lost his driving [licence].'], ['license', 'verb', 'to give official permission', 'The city will [license] new taxis next year.']),
+  near('-cy is the noun, -sy is the verb.', ['prophecy', 'noun', 'a statement about the future', 'The old [prophecy] came true.'], ['prophesy', 'verb', 'to say what will happen in the future', 'Nobody can [prophesy] the end of the war.']),
+  same('A principAL can be your PAL. A principLE is a ruLE.', ['principal', 'noun / adjective', 'the head of a school; main', 'The [principal] of the college welcomed the new students.'], ['principle', 'noun', 'a rule or belief', 'He refused the bribe on [principle].']),
+  same('stationAry = pArked, stationEry = Envelopes.', ['stationary', 'adjective', 'not moving', 'The truck hit a [stationary] bus.'], ['stationery', 'noun', 'paper, pens and envelopes', 'The shop sells [stationery] and books.']),
+  same('complEment complEtes. "I like complIments."', ['complement', 'verb / noun', 'to go well with; something that completes', 'The curtains [complement] the blue walls.'], ['compliment', 'noun / verb', 'praise; to praise', 'She blushed at the [compliment] on her singing.']),
+  near('counCIL is a group. counSEL gives sound advice.', ['council', 'noun', 'a group chosen to make decisions', 'The village [council] has nine members.'], ['counsel', 'verb / noun', 'to advise; advice', 'Trained teachers [counsel] worried students.']),
+  near('LOSE has lost an O.', ['lose', 'verb', 'to not have any more; to not win', 'Do not [lose] your ticket.'], ['loose', 'adjective', 'not tight', 'This shirt is too [loose] for me.']),
+  near('thAn compAres, thEn tells whEn.', ['than', 'conjunction', 'used to compare', 'My bag is heavier [than] yours.'], ['then', 'adverb', 'after that; at that time', 'Wash your hands and [then] eat.']),
+  same('"It\'s" always opens to "it is" or "it has".', ['its', 'pronoun', 'belonging to it', 'The dog wagged [its] tail.'], ["it's", 'short form', 'it is, or it has', 'Take an umbrella, because [it\'s] raining.']),
+  same('"You\'re" always opens to "you are".', ['your', 'pronoun', 'belonging to you', 'Is this [your] pen?'], ["you're", 'short form', 'you are', 'I think [you\'re] right about him.']),
+  same('tHERE has HERE in it, so it is a place.', ['their', 'pronoun', 'belonging to them', 'The girls packed [their] bags.'], ['there', 'adverb', 'in that place', 'Put the box over [there].'], ["they're", 'short form', 'they are', 'My cousins say [they\'re] coming tomorrow.']),
+  same('"Who\'s" always opens to "who is" or "who has".', ['whose', 'pronoun', 'belonging to which person', '[Whose] umbrella is this?'], ["who's", 'short form', 'who is, or who has', 'Do you know [who\'s] at the door?']),
+  near('quiET = silEnT.', ['quiet', 'adjective', 'with little noise', 'Please be [quiet] in the library.'], ['quite', 'adverb', 'fairly; completely', 'The soup is [quite] hot.']),
+  same('Passed is an action. Past is a time or a direction.', ['passed', 'verb', 'went by; was successful in a test', 'She [passed] the test easily.'], ['past', 'noun / preposition', 'the time before now; beyond', 'He drove [past] the school.']),
+  same('wHETHER offers a cHoice; wEAther has hEAt.', ['weather', 'noun', 'rain, sun, wind and heat', 'The [weather] is cold today.'], ['whether', 'conjunction', 'if', 'I do not know [whether] he will come.']),
+  near('EXcept = EXclude.', ['accept', 'verb', 'to receive or agree to', 'Please [accept] this small gift.'], ['except', 'preposition', 'leaving out', 'Everyone came [except] Ravi.']),
+  near('EXcess = EXtra.', ['access', 'noun', 'a way to enter or use', 'We have free [access] to the library.'], ['excess', 'noun / adjective', 'more than needed', 'Cut off the [excess] cloth.']),
+  near('adApt = Alter, adOpt = take as Own, adEpt = Expert.', ['adapt', 'verb', 'to change to suit new conditions', 'Camels [adapt] well to dry places.'], ['adopt', 'verb', 'to take as your own', 'They want to [adopt] a child.'], ['adept', 'adjective', 'very skilled', 'She is [adept] at solving puzzles.']),
+  near('IMMinent = IMMediate.', ['eminent', 'adjective', 'famous and respected', 'An [eminent] scientist opened the fair.'], ['imminent', 'adjective', 'about to happen', 'Dark clouds show that rain is [imminent].']),
+  near('ILLicit = ILLegal.', ['elicit', 'verb', 'to draw out an answer or feeling', 'The question did not [elicit] any reply.'], ['illicit', 'adjective', 'not allowed by law', 'Police stopped the [illicit] trade in ivory.']),
+  near('ILLusion = ILL eyes that see wrongly. ALLusion = ALLudes to something.', ['allusion', 'noun', 'an indirect mention', 'The poem makes an [allusion] to an old story.'], ['illusion', 'noun', 'a false picture or idea', 'The mirror gives the [illusion] of a bigger room.']),
+  same('Cite = quote, site = place, sight = eyes.', ['cite', 'verb', 'to mention as proof', 'Please [cite] two examples from the text.'], ['site', 'noun', 'a place for a building or event', 'Workers wore helmets at the building [site].'], ['sight', 'noun', 'the power to see; a view', 'He lost his [sight] in an accident.']),
+  near('besideS has an extra S: something extra.', ['beside', 'preposition', 'next to', 'Come and sit [beside] me.'], ['besides', 'preposition / adverb', 'in addition to', '[Besides] Hindi, she speaks Tamil and French.']),
+  near('laTTer = the second of Two.', ['later', 'adverb', 'after some time', 'I will call you [later].'], ['latter', 'noun', 'the second of two', 'Of the two plans, I prefer the [latter].']),
+  near('moralE has Energy.', ['moral', 'noun / adjective', 'a lesson; about right and wrong', 'Every fable has a [moral].'], ['morale', 'noun', 'the spirit of a group', 'The win lifted the [morale] of the team.']),
+  near('personNEL = a Number of Employees.', ['personal', 'adjective', 'private; of one person', 'Do not ask [personal] questions.'], ['personnel', 'noun', 'the staff of an organisation', 'All security [personnel] wear a badge.']),
+  near('Assure a person, Ensure an event, Insure a car.', ['assure', 'verb', 'to tell someone firmly so that they do not worry', 'I [assure] you that the dog is friendly.'], ['ensure', 'verb', 'to make certain', 'Guards [ensure] that the gates are shut at night.'], ['insure', 'verb', 'to protect with insurance', 'Did you [insure] your car against theft?']),
+  near('PREcede = come beFORE. PROceed = go FORWARD.', ['precede', 'verb', 'to come before', 'Dark clouds often [precede] a storm.'], ['proceed', 'verb', 'to go ahead', 'Please [proceed] to counter three.']),
+  near('disBURSE has PURSE in its sound: money.', ['disburse', 'verb', 'to pay out money', 'The bank will [disburse] the loan on Monday.'], ['disperse', 'verb', 'to scatter', 'The crowd began to [disperse] after the match.']),
+  near('economicAL = you save ALL your money.', ['economic', 'adjective', 'about the economy', 'The minister spoke about [economic] growth.'], ['economical', 'adjective', 'saving money', 'A small car is more [economical] on fuel.']),
+  near('historic = it made history. historicAL = ALL about the past.', ['historic', 'adjective', 'very important in history', 'The first moon landing was a [historic] moment.'], ['historical', 'adjective', 'about the past', 'She writes [historical] novels set in the 1700s.']),
+  near('industriOUS people are bUSy.', ['industrial', 'adjective', 'about factories', 'The river is polluted by [industrial] waste.'], ['industrious', 'adjective', 'hard-working', 'Ants are [industrious] insects.']),
+  near('considerATE people wAit To hElp.', ['considerable', 'adjective', 'large in amount', 'The storm did [considerable] damage.'], ['considerate', 'adjective', 'kind and careful about others', 'It was [considerate] of you to wait for me.']),
+  near('sensiBLE = aBLE to think well.', ['sensible', 'adjective', 'wise and practical', 'Wear [sensible] shoes for the long walk.'], ['sensitive', 'adjective', 'easily hurt or affected', 'My teeth are [sensitive] to cold water.']),
+  near('One word means "before now". Two words mean "everyone is ready".', ['already', 'adverb', 'before now', 'The film has [already] started.'], ['all ready', 'phrase', 'everyone or everything is prepared', 'The bags are packed and we are [all ready] to go.']),
+  near('Try "each day". If it fits, write two words.', ['everyday', 'adjective', 'ordinary', 'These are my [everyday] clothes.'], ['every day', 'phrase', 'each day', 'I walk to school [every day].']),
+  near('Try "perhaps". If it fits, write one word.', ['maybe', 'adverb', 'perhaps', '[Maybe] the bus is late.'], ['may be', 'verb', 'is possibly', 'He [may be] in the garden.']),
+  near('altogether = completely. all together = in one group.', ['altogether', 'adverb', 'completely; in total', 'The old bridge was [altogether] unsafe.'], ['all together', 'phrase', 'in one group', 'The family was [all together] for the festival.']),
+  same('You brEAk brEAd. A brAKE stops a cAr.', ['brake', 'noun / verb', 'the part that stops a vehicle', 'He pressed the [brake] and the car stopped.'], ['break', 'verb / noun', 'to damage; a short rest', 'Glass cups [break] easily.']),
+  same('A bEAr has EArs.', ['bare', 'adjective', 'with no cover', 'He walked on the hot sand with [bare] feet.'], ['bear', 'verb / noun', 'to tolerate; a large animal', 'I cannot [bear] this noise.']),
+  same('cOArse like OAk bark: rough.', ['coarse', 'adjective', 'rough', 'The sack is made of [coarse] cloth.'], ['course', 'noun', 'a series of lessons; a route', 'She joined a cooking [course].']),
+  near('dAIry has mIlk after A; DIary is DaIly.', ['dairy', 'noun', 'a place for milk and butter', 'We buy fresh milk from the [dairy].'], ['diary', 'noun', 'a book for daily notes', 'She writes in her [diary] every night.']),
+  near('deSSert has two S: Sweet Stuff.', ['desert', 'noun', 'a dry, sandy land', 'Camels live in the [desert].'], ['dessert', 'noun', 'a sweet dish after a meal', 'We had ice cream for [dessert].']),
+  same('duAl = A pair. duEl = Enemies.', ['dual', 'adjective', 'double', 'The room has a [dual] purpose: office and bedroom.'], ['duel', 'noun', 'a fight between two people', 'The two knights fought a [duel].']),
+  near('formERly = EaRlier.', ['formally', 'adverb', 'in an official way', 'Guests must dress [formally] for the dinner.'], ['formerly', 'adverb', 'in the past', 'Chennai was [formerly] called Madras.']),
+  same('hEAL = hEALth. hEEL = fEEt.', ['heal', 'verb', 'to become well again', 'The cut will [heal] in a week.'], ['heel', 'noun', 'the back of the foot', 'My new shoe hurts my [heel].']),
+  same('You hOARD things in a cupbOARD. A hordE is made of pEoplE.', ['hoard', 'verb / noun', 'to store secretly', 'Some traders [hoard] onions to raise the price.'], ['horde', 'noun', 'a large crowd', 'A [horde] of fans ran onto the field.']),
+  same('prAy = Ask God. prEy = gets Eaten.', ['pray', 'verb', 'to speak to God', 'They [pray] at the temple every morning.'], ['prey', 'noun', 'an animal hunted for food', 'The eagle dived towards its [prey].']),
+  same('roLL like a baLL.', ['role', 'noun', 'a part or duty', 'She played the [role] of a queen.'], ['roll', 'verb / noun', 'to turn over and over', 'The ball began to [roll] down the hill.']),
+  same('soLe = onLy. soUl = inside yoU.', ['sole', 'adjective / noun', 'only; the bottom of a shoe', 'He was the [sole] survivor of the crash.'], ['soul', 'noun', 'the spirit of a person', 'They prayed for the peace of his [soul].']),
+  same('vAIn = "I Am great". A vEIn carries blood to the hEart.', ['vain', 'adjective', 'too proud; without success', 'The [vain] prince looked in the mirror all day.'], ['vein', 'noun', 'it carries blood to the heart', 'The nurse found a [vein] in my arm.']),
+  same('waIve = gIve up.', ['waive', 'verb', 'to give up a right or a charge', 'The bank agreed to [waive] the late fee.'], ['wave', 'verb / noun', 'to move the hand; moving water', 'The children [wave] at every passing train.']),
+  near('wAnder = wAlk. wOnder = "Oh!"', ['wander', 'verb', 'to walk without aim', 'Cows [wander] through the streets.'], ['wonder', 'verb / noun', 'to ask yourself; surprise', 'I [wonder] who sent this letter.']),
+  same('tOO has one O tOO many. tWo is like tWice.', ['to', 'preposition', 'towards', 'We are going [to] the market.'], ['too', 'adverb', 'also; more than needed', 'This tea is [too] sweet to drink.'], ['two', 'number', 'the number 2', 'She has [two] brothers.']),
+  same('You hEAR with your EAR.', ['hear', 'verb', 'to notice a sound', 'Can you [hear] the birds?'], ['here', 'adverb', 'in this place', 'Come [here] and sit down.']),
+  same('KNEW comes from KNOW. New is not old.', ['knew', 'verb', 'past of know', 'I [knew] the answer.'], ['new', 'adjective', 'not old', 'He bought a [new] phone.']),
+  same('Write has the W of Word.', ['right', 'adjective', 'correct; opposite of left', 'That is the [right] answer.'], ['write', 'verb', 'to put words on paper', 'Please [write] your name here.'], ['rite', 'noun', 'a religious ceremony', 'The wedding [rite] lasted an hour.']),
+  same('piEce of piE.', ['peace', 'noun', 'a time without war or noise', 'Both countries want [peace].'], ['piece', 'noun', 'a part of something', 'May I have a [piece] of cake?']),
+  same('mEAt you EAt; mEEt = two people, two Es.', ['meat', 'noun', 'the flesh of animals as food', 'Lions eat [meat].'], ['meet', 'verb', 'to come together', 'Let us [meet] at the station.']),
+  same('To stEAl is to tAke. stEEl is a metal, hard as a whEEl.', ['steal', 'verb', 'to take without permission', 'Monkeys [steal] food from tourists.'], ['steel', 'noun', 'a strong metal', 'The bridge is made of [steel].']),
+  same('wEEk = sEven days with two Es. weAk = like a leAf.', ['weak', 'adjective', 'not strong', 'He felt [weak] after the fever.'], ['week', 'noun', 'seven days', 'The shop is closed this [week].']),
+  same('The Whole has the W: nothing is missing, not even the W.', ['hole', 'noun', 'an opening', 'There is a [hole] in my sock.'], ['whole', 'adjective', 'complete', 'He ate the [whole] cake alone.']),
+  same('faIr = nIce and just. fare = what you pAy.', ['fair', 'adjective / noun', 'just and equal; a large market', 'The judge gave a [fair] decision.'], ['fare', 'noun', 'the price of a journey', 'The bus [fare] has gone up again.']),
+  same('A flEA is tiny; to flEE is to run with fEEt.', ['flea', 'noun', 'a tiny jumping insect', 'The dog has a [flea] in its fur.'], ['flee', 'verb', 'to run away', 'People had to [flee] from the flood.']),
+  same('floUr = to make a loaf. flOWer grOWs.', ['flour', 'noun', 'powder made from grain', 'Mix the [flour] with water to make bread.'], ['flower', 'noun', 'the coloured part of a plant', 'She wore a [flower] in her hair.']),
+  same('mAIl = by AIr. mAlE = mAn.', ['mail', 'noun', 'letters and parcels', 'The postman brings the [mail] at noon.'], ['male', 'adjective', 'of the sex of men and boys', 'The [male] peacock has a long tail.']),
+  same('plAIn = nothing AddEd. plAnE flies.', ['plain', 'adjective / noun', 'simple; flat land', 'He wore a [plain] white shirt.'], ['plane', 'noun', 'an aircraft', 'The [plane] landed on time.']),
+  same('sAIl with AIr. sAlE at a price.', ['sail', 'verb / noun', 'to travel by boat', 'They will [sail] across the lake.'], ['sale', 'noun', 'selling; a time of low prices', 'The house is for [sale].']),
+  same('tAIl of an anImal. tAlE = to tEll.', ['tail', 'noun', 'the part at the back of an animal', 'The cat has a long [tail].'], ['tale', 'noun', 'a story', 'Grandmother told us a [tale] about a clever fox.']),
+  same('waIst = mIddle. wasTE = Thrown away.', ['waist', 'noun', 'the middle of the body', 'He tied a rope round his [waist].'], ['waste', 'verb / noun', 'to use badly; rubbish', 'Do not [waste] water.']),
+  same('waIt = tIme. weIGHt = eIGHt kilos.', ['wait', 'verb', 'to stay until something happens', 'Please [wait] for me outside.'], ['weight', 'noun', 'how heavy something is', 'The [weight] of the bag is ten kilos.']),
+  same('thrEW is the past of throw, like blEW and flEW. You go thROUGH a tunnel.', ['threw', 'verb', 'past of throw', 'She [threw] the ball to me.'], ['through', 'preposition', 'from one side to the other', 'The train went [through] a tunnel.']),
+  same('Allowed = Allow + ed. Aloud has LOUD in it.', ['allowed', 'verb', 'given permission', 'Pets are not [allowed] in this hotel.'], ['aloud', 'adverb', 'in a voice that others can hear', 'The teacher read the poem [aloud].']),
+  same('altAr = prAyer. altEr = changE.', ['altar', 'noun', 'the holy table of a church or temple', 'They placed flowers on the [altar].'], ['alter', 'verb', 'to change', 'The tailor can [alter] the dress.']),
+  near('An angEL is hEavenLy. An angLE is made by two LinEs.', ['angel', 'noun', 'a spirit from heaven', 'She sang like an [angel].'], ['angle', 'noun', 'the space between two lines that meet', 'A square has a right [angle] at each corner.']),
+  same('A bOArd is wOod. bORed = dull, "Oh, Really?"', ['board', 'noun / verb', 'a flat piece of wood; a group of directors', 'Write the date on the [board].'], ['bored', 'adjective', 'tired because nothing is interesting', 'The children were [bored] on the long journey.']),
+  same('A celL is smalL. To sell needs a Shop.', ['cell', 'noun', 'a small room in a prison; a tiny part of the body', 'The prisoner sat in a dark [cell].'], ['sell', 'verb', 'to give for money', 'They [sell] fresh fruit here.']),
+  same('You eat CEReal. A SERial is a SERies.', ['cereal', 'noun', 'grain such as rice and wheat', 'Rice is the main [cereal] of the region.'], ['serial', 'noun / adjective', 'a story shown in parts', 'My aunt watches a television [serial] every evening.']),
+  same('A Cent is a Coin. A SCent is a Smell. SeNt comes from SeNd.', ['cent', 'noun', 'a small coin; one hundredth of a dollar', 'This pencil costs one [cent].'], ['scent', 'noun', 'a pleasant smell', 'The [scent] of roses filled the room.'], ['sent', 'verb', 'past of send', 'He [sent] me a birthday card.']),
+  same('A cHord is sung by a cHoir. A cord is a rope.', ['chord', 'noun', 'musical notes played together', 'She learnt a new [chord] on the guitar.'], ['cord', 'noun', 'a thin rope', 'Tie the parcel with a strong [cord].']),
+  near('clotHEs you wear tHEm. cloTH is the material.', ['cloth', 'noun', 'material used to make things', 'Wipe the table with a damp [cloth].'], ['clothes', 'noun', 'things that you wear', 'He packed his [clothes] in a suitcase.']),
+  same('currAnt = smAll fruit. currEnt = Electricity, or prEsEnt.', ['currant', 'noun', 'a small dried grape', 'She put a [currant] on top of each bun.'], ['current', 'adjective / noun', 'of the present time; a flow', 'What is your [current] address?']),
+  near('decEnt = good EnougH. deScent = go down the Slope. diSSent = diSagree.', ['decent', 'adjective', 'good enough; respectable', 'Every worker needs a [decent] wage.'], ['descent', 'noun', 'the act of going down', 'The [descent] from the mountain took five hours.'], ['dissent', 'noun', 'disagreement with an official opinion', 'The judge wrote a note of [dissent].']),
+  near('diSEase = sick. deCEase = CEase to live.', ['disease', 'noun', 'an illness', 'Malaria is a [disease] spread by mosquitoes.'], ['decease', 'noun', 'death (formal)', 'On the owner\'s [decease], the house went to his son.']),
+  same('discrEEt = the two Es stay together, keeping a secret. discrETe = Ts separate them.', ['discreet', 'adjective', 'careful not to tell secrets', 'Please be [discreet] about her illness.'], ['discrete', 'adjective', 'separate', 'The course has four [discrete] parts.']),
+  near('UNinterested = NOT interested. Disinterested = fair, with no gain.', ['disinterested', 'adjective', 'fair, because you gain nothing', 'A judge must be a [disinterested] person.'], ['uninterested', 'adjective', 'not interested', 'The bored child was [uninterested] in the toy.']),
+  same('drAFt = a First version. draUGHt = coUGH in the cold air.', ['draft', 'noun / verb', 'a first version', 'This is only the first [draft] of my essay.'], ['draught', 'noun', 'cold air that blows into a room', 'Close the window, because there is a cold [draught].']),
+  near('In a drOUGHt life is tOUGH. A drAught is cold Air.', ['drought', 'noun', 'a long time without rain', 'Crops died in the long [drought].'], ['draught', 'noun', 'cold air that blows into a room', 'A cold [draught] came under the door.']),
+  same('dIE has I and E, like lIE. dYE changes the colour of Your clothes.', ['die', 'verb', 'to stop living', 'Plants [die] without water.'], ['dye', 'verb / noun', 'to change the colour of', 'She wants to [dye] her hair brown.']),
+  near('emIGRate = Exit. IMMigrate = come IN.', ['emigrate', 'verb', 'to leave your country for good', 'Many people had to [emigrate] from Ireland.'], ['immigrate', 'verb', 'to come to live in a new country', 'Thousands [immigrate] to Canada each year.']),
+  near('enVELOPE is the thing. envelop is the act.', ['envelop', 'verb', 'to cover completely', 'Thick fog will [envelop] the valley tonight.'], ['envelope', 'noun', 'a paper cover for a letter', 'Put the letter in an [envelope].']),
+  near('exHAUSTIVE = the full list. exhausTING = tiring.', ['exhausting', 'adjective', 'very tiring', 'The climb was so [exhausting] that we slept at once.'], ['exhaustive', 'adjective', 'complete, leaving nothing out', 'The book gives an [exhaustive] list of Indian birds.']),
+  near('expAnd = grow in Area. expEnd = spEnd.', ['expand', 'verb', 'to become or make larger', 'Metals [expand] when they are heated.'], ['expend', 'verb', 'to spend or use up', 'Do not [expend] all your energy in the first lap.']),
+  near('fictional = in a fiction book. fictitious = a lie, such as a false name.', ['fictional', 'adjective', 'imagined, from a story', 'Sherlock Holmes is a [fictional] detective.'], ['fictitious', 'adjective', 'false, invented to deceive', 'The thief gave a [fictitious] name to the police.']),
+  same('forEword = a word at the front of a book. forWARD = toWARDs the front.', ['foreword', 'noun', 'the short introduction to a book', 'A famous writer wrote the [foreword] to the book.'], ['forward', 'adverb', 'towards the front', 'Please take one step [forward].']),
+  near('fOURth has FOUR in it.', ['forth', 'adverb', 'out; forward', 'He walked back and [forth] in the room.'], ['fourth', 'adjective', 'number four in order', 'April is the [fourth] month.']),
+  same('gAIt = how you wAlk. gatE = the Entrance.', ['gait', 'noun', 'a way of walking', 'The old man has a slow [gait].'], ['gate', 'noun', 'the door in a wall or fence', 'Shut the garden [gate].']),
+  same('grEAt = big. grATe the cheese.', ['grate', 'verb', 'to rub into small pieces', 'Please [grate] some cheese over the pasta.'], ['great', 'adjective', 'very good or large', 'We had a [great] time at the fair.']),
+  same('hAIR has AIR in it. A hARE is an animal: "You ARE fast!"', ['hair', 'noun', 'it grows on the head', 'She has long black [hair].'], ['hare', 'noun', 'an animal like a large rabbit', 'The [hare] ran faster than the tortoise.']),
+  near('hangAr = Aircraft. hangEr = clothEs.', ['hangar', 'noun', 'a building for aircraft', 'The plane was kept in the [hangar].'], ['hanger', 'noun', 'a frame to hang clothes on', 'Put your coat on a [hanger].']),
+  near('hUMAN = a person. humanE = kind to Everyone.', ['human', 'adjective / noun', 'of people', 'The [human] body has 206 bones.'], ['humane', 'adjective', 'kind, not cruel', 'Animals deserve [humane] treatment.']),
+  near('ingenIous = Intelligent. ingenUous = trUsting.', ['ingenious', 'adjective', 'clever and full of ideas', 'He found an [ingenious] way to save water.'], ['ingenuous', 'adjective', 'innocent and trusting', 'The [ingenuous] child believed every word of the liar.']),
+  near('judicIAL = trIAL. judicioUS = Uses Sense.', ['judicial', 'adjective', 'about courts and judges', 'The case ended after a long [judicial] process.'], ['judicious', 'adjective', 'wise and careful', 'Make [judicious] use of your free time.']),
+  near('lEnd = givE. borrow = tAke.', ['borrow', 'verb', 'to take for a short time', 'May I [borrow] a pen from you?'], ['lend', 'verb', 'to give for a short time', 'Can you [lend] me a pen?']),
+  near('lIghtning strIkes. lightEning = making lightEr.', ['lightning', 'noun', 'the flash in the sky during a storm', '[Lightning] struck the tall tree.'], ['lightening', 'verb', 'making lighter', 'She is [lightening] the load by removing two boxes.']),
+  near('luxuriANT = plANTs. luxuriOUS = hOUSe.', ['luxuriant', 'adjective', 'growing thickly', 'The hills are covered with [luxuriant] forests.'], ['luxurious', 'adjective', 'very comfortable and costly', 'They stayed in a [luxurious] hotel.']),
+  same('A minER is a workER in a mine. minOr = not majOr.', ['miner', 'noun', 'a person who digs for coal or metal', 'The coal [miner] wore a lamp on his helmet.'], ['minor', 'adjective / noun', 'small; a person under 18', 'He had only a [minor] injury.']),
+  near('momentary = only a moment. momentOUS = enormOUS importance.', ['momentary', 'adjective', 'lasting a very short time', 'There was a [momentary] flash of light.'], ['momentous', 'adjective', 'very important', 'Independence was a [momentous] event for the nation.']),
+  near('negligENT = a careless studENT. negligIBLE = invisIBLE, tiny.', ['negligent', 'adjective', 'careless', 'The [negligent] guard fell asleep on duty.'], ['negligible', 'adjective', 'too small to matter', 'The difference in price is [negligible].']),
+  near('offICIAL = office. offICIOUS = too bossy.', ['official', 'adjective', 'from someone in authority', 'The [official] results will come out on Monday.'], ['officious', 'adjective', 'too ready to give orders', 'The [officious] clerk kept shouting orders at everyone.']),
+  near('pErsecute = trEat badly. prOsecute = in cOurt.', ['persecute', 'verb', 'to treat cruelly for beliefs', 'The king used to [persecute] people of other faiths.'], ['prosecute', 'verb', 'to take to court', 'The shop will [prosecute] every thief in court.']),
+  near('PREscribe gives a PREscription. PROscribe = PROhibit.', ['prescribe', 'verb', 'to order as a medicine or rule', 'The doctor will [prescribe] some tablets.'], ['proscribe', 'verb', 'to forbid by law', 'Many countries [proscribe] the sale of ivory.']),
+  same('proFIT = beneFIT. A proPHet Preaches.', ['profit', 'noun', 'money gained in business', 'The shop made a small [profit] this year.'], ['prophet', 'noun', 'a person who speaks for God', 'The [prophet] spoke to his followers.']),
+  same('rAIn = wAter. rEIn = hold the horsE. rEIGn = kinG.', ['rain', 'noun', 'water from the clouds', 'The [rain] stopped at noon.'], ['reign', 'noun / verb', 'the time when a king rules', 'The fort was built during the [reign] of Akbar.'], ['rein', 'noun', 'a strap to control a horse', 'The rider pulled the [rein] to stop the horse.']),
+  near('respectFUL = full of respect. respectIVE = each its own.', ['respectful', 'adjective', 'showing respect', 'Be [respectful] to your elders.'], ['respective', 'adjective', 'belonging to each one separately', 'The players went back to their [respective] homes.']),
+  same('A rOAd is lOng. She rOdE a horsE.', ['road', 'noun', 'a way for vehicles', 'The [road] to the village is narrow.'], ['rode', 'verb', 'past of ride', 'He [rode] a bicycle to work.']),
+  same('A sEAm holds a shirt togEther At the side. To sEEm is what you sEE.', ['seam', 'noun', 'a line where two pieces of cloth are joined', 'The shirt tore along the [seam].'], ['seem', 'verb', 'to look or appear', 'You [seem] tired today.']),
+  near('SOCial = people. SOCiable = able to make friends.', ['social', 'adjective', 'about society', 'Poverty is a [social] problem.'], ['sociable', 'adjective', 'friendly, fond of company', 'She is a [sociable] girl who makes friends easily.']),
+  same('stAIrs go up. To stAre is to look hArd.', ['stair', 'noun', 'one step in a set of steps', 'He slipped on the bottom [stair].'], ['stare', 'verb', 'to look for a long time', 'It is rude to [stare] at people.']),
+  near('suIT = clothes that fIT. suITE = a set of rooms.', ['suit', 'noun / verb', 'a jacket and trousers; to be right for', 'He wore a black [suit] to the wedding.'], ['suite', 'noun', 'a set of connected rooms', 'The film star booked a [suite] with three rooms.']),
+  near('veRAcious = tRuth, RAre. voRAcious = eats a lOt.', ['veracious', 'adjective', 'truthful', 'The court trusted him as a [veracious] witness.'], ['voracious', 'adjective', 'very hungry or eager', 'She is a [voracious] reader who finishes a book a day.']),
+  same('A yOke is for Oxen. A yoLk is yeLLow.', ['yoke', 'noun', 'a wooden bar across the necks of oxen', 'The farmer put the [yoke] on the two oxen.'], ['yolk', 'noun', 'the yellow part of an egg', 'Separate the [yolk] from the white of the egg.']),
+]

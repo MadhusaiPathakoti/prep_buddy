@@ -5,6 +5,7 @@ import { EVIDENCE } from '../../data/englishSubject/research'
 import type { LessonRule, Pair, Topic } from '../../data/englishSubject/types'
 import { fetchExamples } from '../../lib/englishSubject/api'
 import { learntTopics, setTopicLearnt, statsByTopic } from '../../lib/englishSubject/progress'
+import { CONFUSING_TOPIC } from '../../lib/englishSubject/confusing'
 import { TAG_TOPIC } from '../../lib/englishSubject/tagGame'
 import { Rich } from '../../study/StudyBlocks'
 import NotFound from '../NotFound'
@@ -34,6 +35,16 @@ function Chapter({ topic }: { topic: Topic }) {
         <Link to={`${BASE}/${TAG_TOPIC}/game`} className={primaryBtn}>
           🎯 Tag game
         </Link>
+      )}
+      {topic.id === CONFUSING_TOPIC && (
+        <>
+          <Link to={`${BASE}/${CONFUSING_TOPIC}/daily`} className={primaryBtn}>
+            📅 Today's 10 pairs
+          </Link>
+          <Link to={`${BASE}/${CONFUSING_TOPIC}/revise`} className={greyBtn}>
+            ⭐ Revise favourites
+          </Link>
+        </>
       )}
       <button type="button" aria-pressed={learnt} onClick={() => setLearnt(!!setTopicLearnt(topic.id, !learnt)[topic.id])} className={learnt ? 'rounded-xl bg-emerald-100 px-4 py-2.5 text-sm font-semibold text-emerald-700 transition hover:bg-emerald-200 dark:bg-emerald-500/20 dark:text-emerald-300' : greyBtn}>
         {learnt ? '✓ Chapter learnt' : 'Mark chapter as learnt'}
@@ -92,8 +103,8 @@ function Chapter({ topic }: { topic: Topic }) {
             <table className="w-full text-sm">
               <thead>
                 <tr className="bg-slate-50 text-left dark:bg-slate-900/40">
-                  {topic.table.head.map((h) => (
-                    <th key={h} className="px-3 py-2.5 font-semibold text-slate-600 dark:text-slate-300">
+                  {topic.table.head.map((h, i) => (
+                    <th key={i} className="px-3 py-2.5 font-semibold text-slate-600 dark:text-slate-300">
                       {h}
                     </th>
                   ))}

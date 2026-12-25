@@ -34,6 +34,9 @@ interface LearnTodayProps<T extends LearnItem> {
   /** What the items are called, singular and plural ("word" / "words" unless the bank is of idioms, phrasal verbs, ...). */
   noun?: string
   nounPlural?: string
+  title?: string
+  /** The day's set never changes: always 10, no other sizes and no extra sets, and coming back shows the whole set again. */
+  fixed?: boolean
 }
 
 const chip = (on: boolean) =>
@@ -88,7 +91,7 @@ function AlphabetCoverage({ items, learned }: { items: LearnItem[]; learned: Rec
  * "Learn today": a few random new words (neither learned nor a favourite) from across the whole alphabet, one card at a time.
  * The player marks each word learned once they know it, or stars it to revise; the rest stay in the pool for another day.
  */
-export default function LearnToday<T extends LearnItem>({ items, store, favoritesKey, backTo, backLabel, renderCard, onSet, nextLinks, noun = 'word', nounPlural = 'words' }: LearnTodayProps<T>) {
+export default function LearnToday<T extends LearnItem>({ items, store, favoritesKey, backTo, backLabel, renderCard, onSet, nextLinks, noun = 'word', nounPlural = 'words', title = 'Learn today', fixed = false }: LearnTodayProps<T>) {
   const byNumber = useMemo(() => new Map(items.map((w) => [w.n, w])), [items])
   const allIds = useMemo<LearnKey[]>(() => items.map((w) => w.n), [items])
 
@@ -102,12 +105,18 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
     const set = store.getTodaySet(allIds, progress, starred)
     // Coming back to a half-done set: only the words still new are dealt again. A set with none left opens on its summary.
     const left = set.filter((n) => isNewWord(n, progress.learned, starred))
-    return { progress, favorites, ids: left.length > 0 ? left : set, done: set.length > 0 && left.length === 0 }
+    return {
+      progress,
+      favorites,
+      ids: left.length > 0 && !fixed ? left : set,
+      index: fixed ? Math.max(0, set.indexOf(left[0])) : 0,
+      done: set.length > 0 && left.length === 0,
+    }
   })
   const [progress, setProgress] = useState<LearnProgress>(init.progress)
   const [ids, setIds] = useState<LearnKey[]>(init.ids)
   const words = ids.map((n) => byNumber.get(n)).filter((w): w is T => !!w)
-  const [index, setIndex] = useState(0)
+  const [index, setIndex] = useState(init.index)
   const [finished, setFinished] = useState(init.done)
   const [favorites, setFavorites] = useState<FavoriteMap>(init.favorites)
 
@@ -159,20 +168,22 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
   const header = (
     <>
       <div className="mt-2">
-        <h1 className="text-3xl font-extrabold text-slate-900 dark:text-slate-100">Learn today</h1>
+        <h1 className="text-3xl font-extrabold text-slate-900 dark:text-slate-100">{title}</h1>
         <p className="mt-2 text-slate-500 dark:text-slate-400">
           {store.learnedOn(progress)} learned today · {learnedTotal} of {items.length} learned in total
         </p>
       </div>
       <AlphabetCoverage items={items} learned={progress.learned} />
-      <div className="mt-4 flex flex-wrap items-center gap-2">
-        <span className="text-sm font-semibold text-slate-800 dark:text-slate-200">New {nounPlural} per day</span>
-        {DAILY_SIZES.map((s) => (
-          <button key={s} onClick={() => changeSize(s)} className={chip(progress.size === s)}>
-            {s}
-          </button>
-        ))}
-      </div>
+      {!fixed && (
+        <div className="mt-4 flex flex-wrap items-center gap-2">
+          <span className="text-sm font-semibold text-slate-800 dark:text-slate-200">New {nounPlural} per day</span>
+          {DAILY_SIZES.map((s) => (
+            <button key={s} onClick={() => changeSize(s)} className={chip(progress.size === s)}>
+              {s}
+            </button>
+          ))}
+        </div>
+      )}
     </>
   )
 
@@ -243,13 +254,17 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
             })}
           </div>
           <div className="mt-6 flex flex-col gap-3">
-            <button
-              onClick={() => startNewSet(progress.size)}
-              disabled={noneNew}
-              className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 disabled:cursor-not-allowed disabled:opacity-40"
-            >
-              {noneNew ? `No new ${nounPlural} left` : `Get ${progress.size} more random ${nounPlural}`}
-            </button>
+            {fixed ? (
+              <p className="text-center text-sm text-slate-500 dark:text-slate-400">{noneNew ? `There are no new ${nounPlural} left.` : `A new set of ${nounPlural} comes tomorrow.`}</p>
+            ) : (
+              <button
+                onClick={() => startNewSet(progress.size)}
+                disabled={noneNew}
+                className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 disabled:cursor-not-allowed disabled:opacity-40"
+              >
+                {noneNew ? `No new ${nounPlural} left` : `Get ${progress.size} more random ${nounPlural}`}
+              </button>
+            )}
             {nextLinks.map((l) => (
               <Link
                 key={l.to}

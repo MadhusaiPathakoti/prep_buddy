@@ -3,6 +3,7 @@ import adjectives from './adjectives'
 import articles from './articles'
 import cloze from './cloze'
 import conditionals from './conditionals'
+import confusingWords from './confusingWords'
 import conjunctions from './conjunctions'
 import errorSpotting from './errorSpotting'
 import fillers from './fillers'
@@ -15,14 +16,16 @@ import prepositions from './prepositions'
 import pronouns from './pronouns'
 import questionTags from './questionTags'
 import reading from './reading'
+import speech from './speech'
 import subjectVerb from './subjectVerb'
 import tenses from './tenses'
 import type { Topic } from './types'
 import usage from './usage'
+import voice from './voice'
 import wordSwap from './wordSwap'
 import wordUsage from './wordUsage'
 
-export const GRAMMAR_TOPICS: Topic[] = [subjectVerb, prepositions, tenses, conditionals, nouns, conjunctions, inversion, adjectives, parallelism, articles, nonFinite, usage, pronouns, questionTags]
+export const GRAMMAR_TOPICS: Topic[] = [subjectVerb, prepositions, tenses, conditionals, nouns, conjunctions, inversion, adjectives, parallelism, voice, articles, confusingWords, nonFinite, usage, pronouns, speech, questionTags]
 export const EXAM_TOPICS: Topic[] = [reading, errorSpotting, paraJumble, cloze, fillers, wordUsage, wordSwap]
 export const TOPICS: Topic[] = [...GRAMMAR_TOPICS, ...EXAM_TOPICS]
 
