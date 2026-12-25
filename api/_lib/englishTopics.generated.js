@@ -703,96 +703,6 @@ export default {
    }
   ]
  },
- "confusing-words": {
-  "title": "Homophones & Confusing Words",
-  "group": "grammar",
-  "rules": [
-   {
-    "id": "noun-verb",
-    "title": "C for the noun, S for the verb",
-    "say": "In British spelling, which these exams use, the noun has **c** and the verb has **s**: advi**c**e / advi**s**e, devi**c**e / devi**s**e, practi**c**e / practi**s**e, licen**c**e / licen**s**e. Trick: **ice** is a noun, and adv**ice** and dev**ice** are nouns too.",
-    "pattern": "noun: advice, device, practice, licence;  verb: advise, devise, practise, license",
-    "trap": "Look at the word before it. \"Some, a, the, his\" needs a noun. \"To, will, must\" needs a verb."
-   },
-   {
-    "id": "affect-effect",
-    "title": "Affect or effect?",
-    "say": "**A**ffect is the **a**ction (verb). **E**ffect is the **e**nd result (noun). One rare use: \"**effect a change**\" means to make a change happen.",
-    "pattern": "X affects Y;  X has an effect on Y",
-    "trap": "After \"an, the, no, any, little\", you need the noun \"effect\"."
-   },
-   {
-    "id": "short-forms",
-    "title": "Its / it's, your / you're, whose / who's, their / there",
-    "say": "The mark in **it's, you're, who's, they're** means that a letter is missing: it is, you are, who is, they are. If the long form does not fit, use **its, your, whose, their**. T**here** has \"**here**\" in it, so it is a place.",
-    "pattern": "it's = it is / it has;  its = belonging to it",
-    "trap": "We add 's to show belonging (the dog's tail), so \"it's tail\" looks right. It is not."
-   },
-   {
-    "id": "same-sound",
-    "title": "Principal, stationery, council, cite",
-    "say": "**Principal** = head or main (he can be your **pal**); **principle** = a ru**le**. Station**e**ry = pap**e**r; station**a**ry = p**a**rked. **Council** = a group; **counsel** = advice, or to advise. **Cite** = quote, **site** = place, **sight** = seeing.",
-    "pattern": "principal / principle;  stationary / stationery;  council / counsel;  cite / site / sight",
-    "trap": "They sound the same, so reading the sentence in your head does not help. Check the meaning."
-   },
-   {
-    "id": "short-words",
-    "title": "Than / then, lose / loose, quiet / quite, passed / past",
-    "say": "**Than** compares; **then** is about time. You **lose** a key; a shirt is **loose**. **Quiet** = silent; **quite** = fairly. **Passed** is a verb; **past** is the time or the direction. **Weather** = rain and sun; **whether** = if.",
-    "pattern": "better than;  and then;  lose a game;  walked past;  passed the test",
-    "trap": "The words are so common that your eye jumps over them."
-   },
-   {
-    "id": "complement",
-    "title": "Complement or compliment?",
-    "say": "Compl**e**ment = something that makes a thing compl**e**te. Compl**i**ment = praise (\"**I** like compliments\"). **Complimentary** also means free.",
-    "pattern": "The scarf complements the dress;  She paid me a compliment",
-    "trap": "Both are nouns and verbs, so grammar does not help. Only the meaning decides."
-   },
-   {
-    "id": "first-letters",
-    "title": "Accept / except, access / excess, adapt / adopt",
-    "say": "**Accept** = receive or agree; **except** = leaving out (**ex** = out). **Access** = a way in; **excess** = too much. **Adapt** = change to fit; **adopt** = take as your own; **adept** = skilled.",
-    "pattern": "accept an offer;  all except him;  access to a room;  adapt to change",
-    "trap": "Only one or two letters differ, and both words fit the grammar."
-   },
-   {
-    "id": "ill-im-in",
-    "title": "Eminent / imminent, illicit / elicit, illusion / allusion",
-    "say": "**Eminent** = famous; **imminent** = about to happen (**imm**ediately). **Illicit** = **ill**egal; **elicit** = draw out an answer. **Illusion** = a false picture; **allusion** = an indirect mention.",
-    "pattern": "an eminent doctor;  imminent danger;  illicit trade;  elicit a reply",
-    "trap": "These are favourites in Mains, because both words look equally difficult."
-   },
-   {
-    "id": "endings",
-    "title": "Same root, different ending",
-    "say": "**Economic** = about the economy; **economical** = saving money. **Historic** = important in history; **historical** = about the past. **Industrial** = of factories; **industrious** = hard-working. **Considerable** = large; **considerate** = kind. **Sensible** = wise; **sensitive** = easily hurt.",
-    "pattern": "an economical car;  a historic win;  an industrious girl;  a considerate man",
-    "trap": "The two words belong to one family, so both seem to suit the sentence."
-   },
-   {
-    "id": "one-or-two",
-    "title": "One word or two?",
-    "say": "**Already** = before now; **all ready** = everyone is ready. **Everyday** = ordinary; **every day** = each day. **Maybe** = perhaps; **may be** = a verb. **Altogether** = completely; **all together** = in one group.",
-    "pattern": "everyday clothes, but I walk every day;  Maybe he is ill, but He may be ill",
-    "trap": "Both spellings exist. Try \"each day\" or \"perhaps\" in the place: if it fits, you know which one to use."
-   },
-   {
-    "id": "extra-letter",
-    "title": "Beside / besides, later / latter, moral / morale",
-    "say": "**Beside** = next to; **besides** = in addition to. **Later** = after some time; **latter** = the second of two. **Moral** = right and wrong, or a lesson; **morale** = the spirit of a team. **Personal** = private; **personnel** = staff.",
-    "pattern": "sit beside me;  besides English, she speaks French;  the latter of the two",
-    "trap": "One extra letter changes the word completely."
-   },
-   {
-    "id": "office-words",
-    "title": "Ensure / assure / insure, precede / proceed",
-    "say": "**Ensure** = make certain; **assure** = tell a person so that they stop worrying; **insure** = cover with insurance. **Precede** = come before (**pre** = before); **proceed** = go ahead. **Disburse** = pay out money; **disperse** = scatter.",
-    "pattern": "ensure that …;  assure a person;  insure a car;  proceed to the gate",
-    "trap": "These come up in banking and office sentences, where every option sounds formal."
-   }
-  ]
- },
  "gerund-infinitive": {
   "title": "Gerunds, Infinitives & Participles",
   "group": "grammar",
@@ -1380,6 +1290,96 @@ export default {
     "say": "Look for a half that can have only one partner (No sooner had …, The more …, Not only …). Fix it first and remove other combinations.",
     "pattern": "No sooner had … → than …; Had he … → would have …",
     "trap": "Two halves agree in meaning, but the grammar at the joint breaks."
+   }
+  ]
+ },
+ "confusing-words": {
+  "title": "Homophones & Confusing Words",
+  "group": "grammar",
+  "rules": [
+   {
+    "id": "noun-verb",
+    "title": "C for the noun, S for the verb",
+    "say": "In British spelling, which these exams use, the noun has **c** and the verb has **s**: advi**c**e / advi**s**e, devi**c**e / devi**s**e, practi**c**e / practi**s**e, licen**c**e / licen**s**e. Trick: **ice** is a noun, and adv**ice** and dev**ice** are nouns too.",
+    "pattern": "noun: advice, device, practice, licence;  verb: advise, devise, practise, license",
+    "trap": "Look at the word before it. \"Some, a, the, his\" needs a noun. \"To, will, must\" needs a verb."
+   },
+   {
+    "id": "affect-effect",
+    "title": "Affect or effect?",
+    "say": "**A**ffect is the **a**ction (verb). **E**ffect is the **e**nd result (noun). One rare use: \"**effect a change**\" means to make a change happen.",
+    "pattern": "X affects Y;  X has an effect on Y",
+    "trap": "After \"an, the, no, any, little\", you need the noun \"effect\"."
+   },
+   {
+    "id": "short-forms",
+    "title": "Its / it's, your / you're, whose / who's, their / there",
+    "say": "The mark in **it's, you're, who's, they're** means that a letter is missing: it is, you are, who is, they are. If the long form does not fit, use **its, your, whose, their**. T**here** has \"**here**\" in it, so it is a place.",
+    "pattern": "it's = it is / it has;  its = belonging to it",
+    "trap": "We add 's to show belonging (the dog's tail), so \"it's tail\" looks right. It is not."
+   },
+   {
+    "id": "same-sound",
+    "title": "Principal, stationery, council, cite",
+    "say": "**Principal** = head or main (he can be your **pal**); **principle** = a ru**le**. Station**e**ry = pap**e**r; station**a**ry = p**a**rked. **Council** = a group; **counsel** = advice, or to advise. **Cite** = quote, **site** = place, **sight** = seeing.",
+    "pattern": "principal / principle;  stationary / stationery;  council / counsel;  cite / site / sight",
+    "trap": "They sound the same, so reading the sentence in your head does not help. Check the meaning."
+   },
+   {
+    "id": "short-words",
+    "title": "Than / then, lose / loose, quiet / quite, passed / past",
+    "say": "**Than** compares; **then** is about time. You **lose** a key; a shirt is **loose**. **Quiet** = silent; **quite** = fairly. **Passed** is a verb; **past** is the time or the direction. **Weather** = rain and sun; **whether** = if.",
+    "pattern": "better than;  and then;  lose a game;  walked past;  passed the test",
+    "trap": "The words are so common that your eye jumps over them."
+   },
+   {
+    "id": "complement",
+    "title": "Complement or compliment?",
+    "say": "Compl**e**ment = something that makes a thing compl**e**te. Compl**i**ment = praise (\"**I** like compliments\"). **Complimentary** also means free.",
+    "pattern": "The scarf complements the dress;  She paid me a compliment",
+    "trap": "Both are nouns and verbs, so grammar does not help. Only the meaning decides."
+   },
+   {
+    "id": "first-letters",
+    "title": "Accept / except, access / excess, adapt / adopt",
+    "say": "**Accept** = receive or agree; **except** = leaving out (**ex** = out). **Access** = a way in; **excess** = too much. **Adapt** = change to fit; **adopt** = take as your own; **adept** = skilled.",
+    "pattern": "accept an offer;  all except him;  access to a room;  adapt to change",
+    "trap": "Only one or two letters differ, and both words fit the grammar."
+   },
+   {
+    "id": "ill-im-in",
+    "title": "Eminent / imminent, illicit / elicit, illusion / allusion",
+    "say": "**Eminent** = famous; **imminent** = about to happen (**imm**ediately). **Illicit** = **ill**egal; **elicit** = draw out an answer. **Illusion** = a false picture; **allusion** = an indirect mention.",
+    "pattern": "an eminent doctor;  imminent danger;  illicit trade;  elicit a reply",
+    "trap": "These are favourites in Mains, because both words look equally difficult."
+   },
+   {
+    "id": "endings",
+    "title": "Same root, different ending",
+    "say": "**Economic** = about the economy; **economical** = saving money. **Historic** = important in history; **historical** = about the past. **Industrial** = of factories; **industrious** = hard-working. **Considerable** = large; **considerate** = kind. **Sensible** = wise; **sensitive** = easily hurt.",
+    "pattern": "an economical car;  a historic win;  an industrious girl;  a considerate man",
+    "trap": "The two words belong to one family, so both seem to suit the sentence."
+   },
+   {
+    "id": "one-or-two",
+    "title": "One word or two?",
+    "say": "**Already** = before now; **all ready** = everyone is ready. **Everyday** = ordinary; **every day** = each day. **Maybe** = perhaps; **may be** = a verb. **Altogether** = completely; **all together** = in one group.",
+    "pattern": "everyday clothes, but I walk every day;  Maybe he is ill, but He may be ill",
+    "trap": "Both spellings exist. Try \"each day\" or \"perhaps\" in the place: if it fits, you know which one to use."
+   },
+   {
+    "id": "extra-letter",
+    "title": "Beside / besides, later / latter, moral / morale",
+    "say": "**Beside** = next to; **besides** = in addition to. **Later** = after some time; **latter** = the second of two. **Moral** = right and wrong, or a lesson; **morale** = the spirit of a team. **Personal** = private; **personnel** = staff.",
+    "pattern": "sit beside me;  besides English, she speaks French;  the latter of the two",
+    "trap": "One extra letter changes the word completely."
+   },
+   {
+    "id": "office-words",
+    "title": "Ensure / assure / insure, precede / proceed",
+    "say": "**Ensure** = make certain; **assure** = tell a person so that they stop worrying; **insure** = cover with insurance. **Precede** = come before (**pre** = before); **proceed** = go ahead. **Disburse** = pay out money; **disperse** = scatter.",
+    "pattern": "ensure that …;  assure a person;  insure a car;  proceed to the gate",
+    "trap": "These come up in banking and office sentences, where every option sounds formal."
    }
   ]
  }

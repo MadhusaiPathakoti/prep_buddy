@@ -9,6 +9,8 @@ import type { MCQQuestion } from '../generators'
 import { shuffle } from './session'
 
 export const CONFUSING_TOPIC = 'confusing-words'
+/** The section's home page. */
+export const CONFUSING_BASE = '/english/confusing-words'
 export const CONFUSING_BANK = 'confusing-words'
 const STATS_KEY = `prepbuddy:${CONFUSING_BANK}:stats`
 export const confusingStore = createLearnStore(CONFUSING_BANK)

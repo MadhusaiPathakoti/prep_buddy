@@ -1,17 +1,19 @@
 import { SpeakerButton } from '../../components/Pronounce'
 import type { ConfusingSet } from '../../data/confusingWords'
 import { formatFavoritedDate } from '../../lib/favorites'
-import { card, quiet } from './shared'
+import { card, quiet } from '../englishSubject/shared'
 
 interface Props {
   set: ConfusingSet
   isFavorite: boolean
   favoritedAt?: string | null
   onToggle: () => void
+  /** Adds a learnt button under the words. */
+  learnt?: { isLearnt: boolean; onToggle: () => void }
 }
 
 /** One set of confusing words: each word with its meaning and an example, and the trick to tell them apart. */
-export default function ConfusingCard({ set, isFavorite, favoritedAt, onToggle }: Props) {
+export default function ConfusingCard({ set, isFavorite, favoritedAt, onToggle, learnt }: Props) {
   return (
     <article className={card}>
       <div className="flex items-start justify-between gap-3">
@@ -51,6 +53,16 @@ export default function ConfusingCard({ set, isFavorite, favoritedAt, onToggle }
       <p className="mt-4 rounded-2xl bg-amber-50 px-4 py-3 text-sm text-amber-900 dark:bg-amber-500/10 dark:text-amber-200">
         <b>Trick:</b> {set.trick}
       </p>
+      {learnt && (
+        <button
+          type="button"
+          aria-pressed={learnt.isLearnt}
+          onClick={learnt.onToggle}
+          className={`mt-3 w-full rounded-xl px-4 py-2 text-sm font-semibold transition ${learnt.isLearnt ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300' : 'bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-200'}`}
+        >
+          {learnt.isLearnt ? '✓ Learned (tap to undo)' : 'Mark as learned'}
+        </button>
+      )}
       {isFavorite && favoritedAt && <p className={`mt-3 ${quiet}`}>Added to favourites {formatFavoritedDate(favoritedAt)}</p>}
     </article>
   )

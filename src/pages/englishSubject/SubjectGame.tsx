@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { topicById, TOPICS } from '../../data/englishSubject'
 import { buildFromPractised, buildFromTopics, type Mode, type Round } from '../../lib/englishSubject/game'
-import { GAME_ID, learntTopics, loadRecords, practised } from '../../lib/englishSubject/progress'
+import { GAME_ID, learntTopics, loadRecords, practised, type Practised } from '../../lib/englishSubject/progress'
 import { pillClass } from '../../lib/grammarUi'
 import GamePlay from './GamePlay'
 import { BASE, card, heading, primaryBtn, quiet } from './shared'
@@ -15,6 +15,9 @@ const MODES: { id: Mode; label: string; note: string }[] = [
   { id: 'exam', label: 'Exam questions', note: 'Error detection, improvement, fillers and passages only.' },
 ]
 
+/** Leaves out questions of lessons that have their own section. */
+const ofChapters = (list: Practised[]) => list.filter((p) => TOPICS.some((t) => t.id === p.topicId))
+
 export default function SubjectGame() {
   const [params] = useSearchParams()
   const [learntIds] = useState(() => {
@@ -22,7 +25,7 @@ export default function SubjectGame() {
     return TOPICS.filter((t) => learnt[t.id]).map((t) => t.id)
   })
   const [records, setRecords] = useState(loadRecords)
-  const done = practised(records)
+  const done = ofChapters(practised(records))
   const wanted = params.get('topic')
   const [source, setSource] = useState<Source>(learntIds.length ? 'learnt' : 'practised')
   const [chosen, setChosen] = useState<string[]>(() => (wanted && learntIds.includes(wanted) ? [wanted] : learntIds))
@@ -36,7 +39,7 @@ export default function SubjectGame() {
   function start() {
     const fresh = loadRecords()
     setRecords(fresh)
-    const next = source === 'learnt' ? buildFromTopics(chosen, mode, count, fresh) : buildFromPractised(practised(fresh), count)
+    const next = source === 'learnt' ? buildFromTopics(chosen, mode, count, fresh) : buildFromPractised(ofChapters(practised(fresh)), count)
     if (!next.length) {
       setMessage(source === 'learnt' && chosen.length ? 'Quick sentences need a grammar chapter. Choose one, or change the kind of rounds.' : 'Choose at least one chapter.')
       return

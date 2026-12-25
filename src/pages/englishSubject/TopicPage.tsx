@@ -5,14 +5,16 @@ import { EVIDENCE } from '../../data/englishSubject/research'
 import type { LessonRule, Pair, Topic } from '../../data/englishSubject/types'
 import { fetchExamples } from '../../lib/englishSubject/api'
 import { learntTopics, setTopicLearnt, statsByTopic } from '../../lib/englishSubject/progress'
-import { CONFUSING_TOPIC } from '../../lib/englishSubject/confusing'
 import { TAG_TOPIC } from '../../lib/englishSubject/tagGame'
+import { pathsOf } from '../../lib/englishSubject/paths'
 import { Rich } from '../../study/StudyBlocks'
 import NotFound from '../NotFound'
 import { BASE, card, greyBtn, heading, PairCard, primaryBtn, PriorityChip, quiet } from './shared'
 
-export default function TopicPage() {
-  const { topic: id = '' } = useParams()
+/** `topicId` is given by a lesson with its own section; otherwise the chapter comes from the address. */
+export default function TopicPage({ topicId }: { topicId?: string }) {
+  const { topic: param = '' } = useParams()
+  const id = topicId ?? param
   const topic = topicById(id)
   return topic ? <Chapter key={id} topic={topic} /> : <NotFound />
 }
@@ -20,15 +22,16 @@ export default function TopicPage() {
 function Chapter({ topic }: { topic: Topic }) {
   const [learnt, setLearnt] = useState(() => !!learntTopics()[topic.id])
   const [stats] = useState(() => statsByTopic()[topic.id])
-  const index = TOPICS.indexOf(topic)
+  const paths = pathsOf(topic.id)
+  const index = TOPICS.indexOf(topic) // -1 for a lesson with its own section
   const prev = TOPICS[index - 1]
-  const next = TOPICS[index + 1]
+  const next = index < 0 ? undefined : TOPICS[index + 1]
   const evidence = EVIDENCE[topic.id]
   const jump = (target: string) => document.getElementById(target)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
 
   const actions = (
     <div className="flex flex-wrap gap-2">
-      <Link to={`${BASE}/${topic.id}/practice`} className={primaryBtn}>
+      <Link to={paths.practice} className={primaryBtn}>
         ✏️ Practise questions
       </Link>
       {topic.id === TAG_TOPIC && (
@@ -36,20 +39,10 @@ function Chapter({ topic }: { topic: Topic }) {
           🎯 Tag game
         </Link>
       )}
-      {topic.id === CONFUSING_TOPIC && (
-        <>
-          <Link to={`${BASE}/${CONFUSING_TOPIC}/daily`} className={primaryBtn}>
-            📅 Today's 10 pairs
-          </Link>
-          <Link to={`${BASE}/${CONFUSING_TOPIC}/revise`} className={greyBtn}>
-            ⭐ Revise favourites
-          </Link>
-        </>
-      )}
       <button type="button" aria-pressed={learnt} onClick={() => setLearnt(!!setTopicLearnt(topic.id, !learnt)[topic.id])} className={learnt ? 'rounded-xl bg-emerald-100 px-4 py-2.5 text-sm font-semibold text-emerald-700 transition hover:bg-emerald-200 dark:bg-emerald-500/20 dark:text-emerald-300' : greyBtn}>
-        {learnt ? '✓ Chapter learnt' : 'Mark chapter as learnt'}
+        {index < 0 ? (learnt ? '✓ Rules learnt' : 'Mark rules as learnt') : learnt ? '✓ Chapter learnt' : 'Mark chapter as learnt'}
       </button>
-      {learnt && (
+      {learnt && index >= 0 && (
         <Link to={`${BASE}/game?topic=${topic.id}`} className={greyBtn}>
           🎮 Revise in the game
         </Link>
@@ -59,8 +52,8 @@ function Chapter({ topic }: { topic: Topic }) {
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
-      <Link to={BASE} className="text-sm text-slate-400 hover:text-slate-600 dark:text-slate-500">
-        ← All chapters
+      <Link to={paths.home} className="text-sm text-slate-400 hover:text-slate-600 dark:text-slate-500">
+        ← {paths.homeLabel}
       </Link>
       <h1 className="mt-2 text-3xl font-extrabold text-slate-900 dark:text-slate-100">
         <span aria-hidden="true">{topic.icon}</span> {topic.title}
@@ -167,7 +160,7 @@ function Chapter({ topic }: { topic: Topic }) {
       </section>
 
       <section className="mt-8">
-        <p className="mb-3 font-semibold text-slate-800 dark:text-slate-200">Read it all? Test yourself, then mark the chapter.</p>
+        <p className="mb-3 font-semibold text-slate-800 dark:text-slate-200">Read it all? Test yourself, then mark it as learnt.</p>
         {actions}
       </section>
 

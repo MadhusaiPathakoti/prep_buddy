@@ -1,6 +1,6 @@
 // Checks the Learn English chapters, the game logic and the server's question checks. No network. Run: npm run verify:english-subject
 import { readFileSync } from 'node:fs'
-import { TOPICS, topicById } from '../src/data/englishSubject'
+import { ALL_TOPICS, TOPICS, topicById } from '../src/data/englishSubject'
 import { EVIDENCE } from '../src/data/englishSubject/research'
 import { OUT, render } from './build-english-topics'
 import { collectionForKey, parseCollection } from '../src/lib/sync/collections'
@@ -24,7 +24,8 @@ function check(ok: boolean, message: string) {
 /* chapters */
 check(new Set(TOPICS.map((t) => t.id)).size === TOPICS.length, 'topic ids repeat')
 let questions = 0
-for (const t of TOPICS) {
+check(!TOPICS.some((t) => t.id === 'confusing-words') && !!topicById('confusing-words'), 'confusing words must be outside Learn English but keep its lesson')
+for (const t of ALL_TOPICS) {
   const rules = new Set(t.rules.map((r) => r.id))
   check(/^[a-z-]+$/.test(t.id) && t.id !== 'game', `${t.id}: bad id`)
   check(!!EVIDENCE[t.id], `${t.id}: no evidence line`)
@@ -169,7 +170,7 @@ check(verdict({ answer: 2 }) === 0 && verdict({ clear: false }) === 0, 'agreemen
 check(verdict({ fix: 'home' }) === 0 && verdict({ fix: undefined }) === 0, 'a question the checker repairs differently is kept')
 check(extractQuestions({ questions: [{ ...good, fix: undefined }, { ...good, fix: 'went home' }] }, 'tenses').length === 0, 'an error without a real correction is kept')
 check(cleanPairs({ pairs: [{ wrong: 'a b', right: 'a b', why: 'x' }, { wrong: 'a b', right: 'a c', why: 'x' }] }).length === 1, 'example check')
-for (const t of TOPICS) check(practicePrompt(t.id).length > 500 && !practicePrompt(t.id).includes('undefined'), `${t.id}: bad prompt`)
+for (const t of ALL_TOPICS) check(practicePrompt(t.id).length > 500 && !practicePrompt(t.id).includes('undefined'), `${t.id}: bad prompt`)
 const line = ['One first.', 'Two next.', 'Three then.', 'Four after.', 'Five last.']
 for (let i = 0; i < 200; i++) {
   const js = buildJumble({ sentences: line, links: ['a', 'b', 'c', 'd'] })

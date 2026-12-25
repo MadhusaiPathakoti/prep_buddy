@@ -73,6 +73,13 @@ export const ENGLISH_GAMES = [
     icon: '🧠',
   },
   {
+    id: 'confusing-words',
+    title: 'Homophones & Confusing Words',
+    description: 'Advice or advise, principal or principle? Learn 10 random pairs a day with a memory trick for each, star them, then revise the favourites of any dates.',
+    to: '/english/confusing-words',
+    icon: '👯',
+  },
+  {
     id: 'hindu-vocab',
     title: 'The Hindu Vocabulary',
     description: '1700+ power words from The Hindu editorials with Hindi meanings, synonyms, antonyms and two examples each — learn a few random ones daily, then play a practice game.',

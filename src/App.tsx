@@ -123,8 +123,10 @@ const SubjectHome = lazyPage(() => import('./pages/englishSubject/SubjectHome'))
 const SubjectTopic = lazyPage(() => import('./pages/englishSubject/TopicPage'))
 const SubjectPractice = lazyPage(() => import('./pages/englishSubject/TopicPractice'))
 const SubjectGame = lazyPage(() => import('./pages/englishSubject/SubjectGame'))
-const ConfusingDaily = lazyPage(() => import('./pages/englishSubject/ConfusingDaily'))
-const ConfusingRevise = lazyPage(() => import('./pages/englishSubject/ConfusingRevise'))
+const ConfusingHub = lazyPage(() => import('./pages/confusing/ConfusingHub'))
+const ConfusingLearn = lazyPage(() => import('./pages/confusing/ConfusingLearn'))
+const ConfusingLibrary = lazyPage(() => import('./pages/confusing/ConfusingLibrary'))
+const ConfusingRevise = lazyPage(() => import('./pages/confusing/ConfusingRevise'))
 const TagGame = lazyPage(() => import('./pages/englishSubject/TagGame'))
 const PerfectionHome = lazyPage(() => import('./pages/perfection/PerfectionHome'))
 const PerfectionDay = lazyPage(() => import('./pages/perfection/PerfectionDay'))
@@ -330,8 +332,14 @@ const routeTree = (
           <Route path="/english/subject" element={<SubjectHome />} />
           <Route path="/english/subject/game" element={<SubjectGame />} />
           <Route path="/english/subject/question-tags/game" element={<TagGame />} />
-          <Route path="/english/subject/confusing-words/daily" element={<ConfusingDaily />} />
-          <Route path="/english/subject/confusing-words/revise" element={<ConfusingRevise />} />
+          <Route path="/english/confusing-words" element={<ConfusingHub />} />
+          <Route path="/english/confusing-words/learn" element={<ConfusingLearn />} />
+          <Route path="/english/confusing-words/library" element={<ConfusingLibrary />} />
+          <Route path="/english/confusing-words/revise" element={<ConfusingRevise />} />
+          <Route path="/english/confusing-words/rules" element={<SubjectTopic topicId="confusing-words" />} />
+          <Route path="/english/confusing-words/practice" element={<SubjectPractice topicId="confusing-words" />} />
+          {/* it was a Learn English chapter at first */}
+          <Route path="/english/subject/confusing-words/*" element={<Navigate to="/english/confusing-words" replace />} />
           <Route path="/english/subject/:topic" element={<SubjectTopic />} />
           <Route path="/english/subject/:topic/practice" element={<SubjectPractice />} />
           <Route path="/english/vocabulary" element={<VocabularyHub />} />

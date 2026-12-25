@@ -3,12 +3,12 @@ import { Link } from 'react-router-dom'
 import MCQQuizRunner from '../../components/MCQQuizRunner'
 import { CONFUSING_SETS } from '../../data/confusingWords'
 import { localDateKey } from '../../lib/dailyLearn'
-import { buildConfusingQuiz, CONFUSING_BANK, CONFUSING_TOPIC, confusingStore, favouriteSets, lastDays, recordQuiz, type DateRange } from '../../lib/englishSubject/confusing'
+import { buildConfusingQuiz, CONFUSING_BANK, CONFUSING_BASE, confusingStore, favouriteSets, lastDays, recordQuiz, type DateRange } from '../../lib/englishSubject/confusing'
 import { getFavorites, toggleFavorite, type FavoriteMap } from '../../lib/favorites'
 import type { MCQQuestion } from '../../lib/generators'
 import { pillClass } from '../../lib/grammarUi'
 import ConfusingCard from './ConfusingCard'
-import { BASE, card, heading, primaryBtn, quiet } from './shared'
+import { card, heading, primaryBtn, quiet } from '../englishSubject/shared'
 
 const ANY: DateRange = { from: '', to: '' }
 const QUICK = [
@@ -58,7 +58,7 @@ export default function ConfusingRevise() {
   const setTo = (to: string) => setRange((r) => ({ to, from: r.from && to && to < r.from ? to : r.from }))
   return (
     <div className="mx-auto max-w-2xl px-4 py-10">
-      <Link to={`${BASE}/${CONFUSING_TOPIC}`} className="text-sm text-slate-400 hover:text-slate-600 dark:text-slate-500">
+      <Link to={CONFUSING_BASE} className="text-sm text-slate-400 hover:text-slate-600 dark:text-slate-500">
         ← Homophones & Confusing Words
       </Link>
       <h1 className="mt-2 text-3xl font-extrabold text-slate-900 dark:text-slate-100">Revise favourites</h1>
@@ -67,7 +67,7 @@ export default function ConfusingRevise() {
       {starred === 0 ? (
         <section className={`mt-6 text-center ${card}`}>
           <p className="text-slate-700 dark:text-slate-300">You have no favourites yet. Tap ☆ on a pair in today's set to add it here.</p>
-          <Link to={`${BASE}/${CONFUSING_TOPIC}/daily`} className={`mt-4 inline-block ${primaryBtn}`}>
+          <Link to={`${CONFUSING_BASE}/learn`} className={`mt-4 inline-block ${primaryBtn}`}>
             📅 Open today's 10 pairs
           </Link>
         </section>
@@ -100,7 +100,7 @@ export default function ConfusingRevise() {
             </div>
             <label className="flex items-center gap-2 text-sm text-slate-700 dark:text-slate-300">
               <input type="checkbox" checked={hideLearnt} onChange={(e) => setHideLearnt(e.target.checked)} className="h-4 w-4 accent-indigo-600" />
-              Leave out pairs I marked as learnt
+              Leave out pairs I marked as learned
             </label>
             <div>
               <h2 className={label}>Questions, at most</h2>
@@ -120,20 +120,17 @@ export default function ConfusingRevise() {
           <h2 className={`mt-8 ${heading}`}>
             {chosen.length} of {starred} {starred === 1 ? 'favourite' : 'favourites'}
           </h2>
-          {chosen.length === 0 && <p className={`mt-2 ${quiet}`}>Try a wider range of dates{hideLearnt && ', or include the learnt pairs'}.</p>}
+          {chosen.length === 0 && <p className={`mt-2 ${quiet}`}>Try a wider range of dates{hideLearnt && ', or include the learned pairs'}.</p>}
           <div className="mt-4 space-y-4">
             {chosen.map((s) => (
-              <div key={s.id}>
-                <ConfusingCard set={s} isFavorite favoritedAt={favourites.get(s.id)} onToggle={() => setFavourites(toggleFavorite(CONFUSING_BANK, s.id))} />
-                <button
-                  type="button"
-                  aria-pressed={!!learnt[s.id]}
-                  onClick={() => setLearnt((learnt[s.id] ? confusingStore.unmarkLearned(s.id) : confusingStore.markLearned(s.id)).learned)}
-                  className={`mt-2 w-full rounded-xl px-4 py-2 text-sm font-semibold transition ${learnt[s.id] ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300' : 'bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-200'}`}
-                >
-                  {learnt[s.id] ? '✓ Learnt (tap to undo)' : 'Mark as learnt'}
-                </button>
-              </div>
+              <ConfusingCard
+                key={s.id}
+                set={s}
+                isFavorite
+                favoritedAt={favourites.get(s.id)}
+                onToggle={() => setFavourites(toggleFavorite(CONFUSING_BANK, s.id))}
+                learnt={{ isLearnt: !!learnt[s.id], onToggle: () => setLearnt((learnt[s.id] ? confusingStore.unmarkLearned(s.id) : confusingStore.markLearned(s.id)).learned) }}
+              />
             ))}
           </div>
         </>

@@ -25,9 +25,13 @@ import voice from './voice'
 import wordSwap from './wordSwap'
 import wordUsage from './wordUsage'
 
-export const GRAMMAR_TOPICS: Topic[] = [subjectVerb, prepositions, tenses, conditionals, nouns, conjunctions, inversion, adjectives, parallelism, voice, articles, confusingWords, nonFinite, usage, pronouns, speech, questionTags]
+export const GRAMMAR_TOPICS: Topic[] = [subjectVerb, prepositions, tenses, conditionals, nouns, conjunctions, inversion, adjectives, parallelism, voice, articles, nonFinite, usage, pronouns, speech, questionTags]
 export const EXAM_TOPICS: Topic[] = [reading, errorSpotting, paraJumble, cloze, fillers, wordUsage, wordSwap]
 export const TOPICS: Topic[] = [...GRAMMAR_TOPICS, ...EXAM_TOPICS]
 
-const BY_ID = new Map(TOPICS.map((t) => [t.id, t]))
+/** Lessons with a section of their own (src/pages/confusing); they share the lesson and practice pages but are not Learn English chapters. */
+const OWN_SECTION: Topic[] = [confusingWords]
+export const ALL_TOPICS: Topic[] = [...TOPICS, ...OWN_SECTION]
+
+const BY_ID = new Map(ALL_TOPICS.map((t) => [t.id, t]))
 export const topicById = (id: string): Topic | undefined => BY_ID.get(id)

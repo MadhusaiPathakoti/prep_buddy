@@ -1,7 +1,7 @@
 // What a learner has done in Learn English, kept in the browser and synced by lib/sync (both key shapes are already known to it):
 //   prepbuddy:english-subject:learn     chapter id -> when it was marked as learnt
 //   prepbuddy:english-subject-q:stats   question id -> its record below; an AI question carries its own text in `q`
-import { topicById, TOPICS } from '../../data/englishSubject'
+import { ALL_TOPICS, topicById } from '../../data/englishSubject'
 import type { Question } from '../../data/englishSubject/types'
 import { createLearnStore } from '../dailyLearn'
 
@@ -95,7 +95,7 @@ export interface TopicStats {
 }
 
 export function statsByTopic(records: Records = loadRecords()): Record<string, TopicStats> {
-  const out: Record<string, TopicStats> = Object.fromEntries(TOPICS.map((t) => [t.id, { done: 0, right: 0, marked: 0 }]))
+  const out: Record<string, TopicStats> = Object.fromEntries(ALL_TOPICS.map((t) => [t.id, { done: 0, right: 0, marked: 0 }]))
   for (const { topicId, record } of practised(records)) {
     const s = out[topicId]
     if (record.n > 0) s.done++

@@ -5,13 +5,15 @@ import { topicById } from '../../data/englishSubject'
 import type { Question, Topic } from '../../data/englishSubject/types'
 import { fetchPractice } from '../../lib/englishSubject/api'
 import { GAME_ID, learntTopics, loadRecords, practised, recordAnswer, setQuestionLearnt, setTopicLearnt } from '../../lib/englishSubject/progress'
+import { pathsOf } from '../../lib/englishSubject/paths'
 import { prepare, type Prepared } from '../../lib/englishSubject/session'
 import { addSession } from '../../lib/storage'
 import NotFound from '../NotFound'
-import { BASE, card, greyBtn, heading, primaryBtn, QuestionView, quiet } from './shared'
+import { card, greyBtn, heading, primaryBtn, QuestionView, quiet } from './shared'
 
-export default function TopicPractice() {
-  const { topic: id = '' } = useParams()
+export default function TopicPractice({ topicId }: { topicId?: string }) {
+  const { topic: param = '' } = useParams()
+  const id = topicId ?? param
   const topic = topicById(id)
   return topic ? <Practice key={id} topic={topic} /> : <NotFound />
 }
@@ -64,7 +66,7 @@ function Practice({ topic }: { topic: Topic }) {
 
   return (
     <div className="mx-auto max-w-2xl px-4 py-10">
-      <Link to={`${BASE}/${topic.id}`} className="text-sm text-slate-400 hover:text-slate-600 dark:text-slate-500">
+      <Link to={pathsOf(topic.id).lesson} className="text-sm text-slate-400 hover:text-slate-600 dark:text-slate-500">
         ← {topic.title}
       </Link>
       <h1 className="mt-2 text-3xl font-extrabold text-slate-900 dark:text-slate-100">Practise: {topic.title}</h1>
@@ -156,7 +158,7 @@ function Runner({ topic, items, onLeave, onNew, loading, error }: { topic: Topic
             <button type="button" aria-pressed={learnt} onClick={() => setLearnt(!!setTopicLearnt(topic.id, !learnt)[topic.id])} className={good && !learnt ? primaryBtn : greyBtn}>
               {learnt ? '✓ Chapter learnt' : 'Mark chapter as learnt'}
             </button>
-            <Link to={`${BASE}/${topic.id}`} className={greyBtn}>
+            <Link to={pathsOf(topic.id).lesson} className={greyBtn}>
               Back to the lesson
             </Link>
             <button type="button" onClick={onLeave} className={greyBtn}>
