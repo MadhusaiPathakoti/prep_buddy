@@ -18,12 +18,15 @@ interface PhraseRearrangementRunnerProps {
   questions: PhraseRearrangementQuestion[]
   onExit: () => void
   onRestart: () => void
+  onAnswer: (question: PhraseRearrangementQuestion, correct: boolean, timedOut: boolean) => void
+  /** Plays the questions that were wrong or timed out in this session again. */
+  onReplay: (missed: PhraseRearrangementQuestion[]) => void
 }
 
 const TICK_MS = 100
 const OPTION_LABELS = ['a', 'b', 'c', 'd', 'e']
 
-export default function PhraseRearrangementRunner({ questions, onExit, onRestart }: PhraseRearrangementRunnerProps) {
+export default function PhraseRearrangementRunner({ questions, onExit, onRestart, onAnswer, onReplay }: PhraseRearrangementRunnerProps) {
   const [index, setIndex] = useState(0)
   const [remainingMs, setRemainingMs] = useState(() => questions[0].timeLimitSec * 1000)
   const [locked, setLocked] = useState(false)
@@ -94,6 +97,7 @@ export default function PhraseRearrangementRunner({ questions, onExit, onRestart
     const timeLimitMs = current.timeLimitSec * 1000
     const correct = option !== null && option === current.correctOption
     const timedOut = option === null
+    onAnswer(current, correct, timedOut)
     const points = correct ? 50 + Math.round(50 * (Math.max(0, remainingAtSubmit) / timeLimitMs)) : 0
 
     setResults((prev) => [
@@ -122,6 +126,7 @@ export default function PhraseRearrangementRunner({ questions, onExit, onRestart
     const avgMs = total > 0 ? elapsedMs / total : 0
 
     const toReview = results.filter((r) => !r.correct)
+    const missed = questions.filter((q) => toReview.some((r) => r.id === q.id))
     const toCelebrate = results.filter((r) => r.correct)
 
     return (
@@ -169,11 +174,23 @@ export default function PhraseRearrangementRunner({ questions, onExit, onRestart
           )}
 
           <div className="mt-8 flex flex-col gap-3">
+            {missed.length > 0 && (
+              <button
+                onClick={() => onReplay(missed)}
+                className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]"
+              >
+                Replay the {missed.length} you missed
+              </button>
+            )}
             <button
               onClick={onRestart}
-              className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]"
+              className={
+                missed.length > 0
+                  ? 'w-full rounded-xl bg-slate-100 dark:bg-slate-700 px-4 py-3 font-semibold text-slate-700 dark:text-slate-300 transition hover:bg-slate-200 active:scale-[0.99]'
+                  : 'w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]'
+              }
             >
-              Practice again
+              New questions
             </button>
             <button
               onClick={onExit}

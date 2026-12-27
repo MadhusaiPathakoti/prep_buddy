@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import PhraseRearrangementRunner from '../../components/PhraseRearrangementRunner'
+import { missedPhrases, recordPhraseAnswer, replayPhrases } from '../../lib/phraseMissed'
 import { buildPhraseRearrangementQuestions, type PhraseRearrangementQuestion } from '../../lib/phraseRearrangement'
 import { fetchPhraseSentences, type PhraseDifficulty, type PhraseGenre } from '../../lib/phraseRearrangementApi'
 
@@ -45,12 +46,17 @@ export default function PhraseRearrangement() {
         setErrorMessage("Couldn't generate any passages right now — please try again in a moment.")
         return
       }
-      setQuestions(buildPhraseRearrangementQuestions(seeds, timePerQuestion, difficulty))
-      setSessionKey((k) => k + 1)
+      play(buildPhraseRearrangementQuestions(seeds, timePerQuestion, difficulty))
     } catch {
       setStage('error')
       setErrorMessage('Something went wrong generating your passages. Please try again.')
     }
+  }
+
+  function play(next: PhraseRearrangementQuestion[]) {
+    setQuestions(next)
+    setSessionKey((k) => k + 1)
+    window.scrollTo(0, 0)
   }
 
   if (questions) {
@@ -58,6 +64,8 @@ export default function PhraseRearrangement() {
       <PhraseRearrangementRunner
         key={sessionKey}
         questions={questions}
+        onAnswer={recordPhraseAnswer}
+        onReplay={(missed) => play(replayPhrases(missed, timePerQuestion))}
         onExit={() => {
           setQuestions(null)
           setStage('setup')
@@ -69,6 +77,11 @@ export default function PhraseRearrangement() {
       />
     )
   }
+
+  // read on every render, so a finished session is counted when the player comes back to this screen
+  const missed = missedPhrases()
+  const timedOut = missed.filter((m) => m.timedOut).length
+  const replayCount = Math.min(count, missed.length)
 
   return (
     <div className="mx-auto max-w-2xl px-4 py-10">
@@ -159,6 +172,22 @@ export default function PhraseRearrangement() {
         >
           {stage === 'loading' ? 'Generating your passage…' : `Start · ${difficulty} · ${count} questions · ${timePerQuestion}s each`}
         </button>
+
+        {missed.length > 0 && (
+          <div className="mt-6 border-t border-slate-100 pt-5 dark:border-slate-700">
+            <h2 className="font-semibold text-slate-800 dark:text-slate-200">Missed questions ({missed.length})</h2>
+            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+              {missed.length - timedOut} wrong, {timedOut} timed out, from any genre and difficulty. A question leaves this list when you get it right.
+            </p>
+            <button
+              onClick={() => play(replayPhrases(missed.slice(0, count), timePerQuestion))}
+              disabled={stage === 'loading'}
+              className="mt-3 w-full rounded-xl bg-amber-100 px-4 py-3 font-semibold text-amber-900 transition hover:bg-amber-200 disabled:cursor-not-allowed disabled:opacity-60 dark:bg-amber-500/20 dark:text-amber-200 dark:hover:bg-amber-500/30"
+            >
+              Play {replayCount} missed {replayCount === 1 ? 'question' : 'questions'} · {timePerQuestion}s each
+            </button>
+          </div>
+        )}
       </div>
     </div>
   )

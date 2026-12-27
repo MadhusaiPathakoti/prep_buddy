@@ -19,6 +19,9 @@ export interface PhraseRearrangementQuestion {
   correctOption: string
   correctSentence: string
   timeLimitSec: number
+  /** The parts in their right order, and the level: enough to build the question again. */
+  parts: string[]
+  difficulty: PhraseDifficulty
 }
 
 function randomPermutationKey(): string {
@@ -106,6 +109,8 @@ function buildQuestion(seed: PhraseSentenceSeed, timeLimitSec: number, index: nu
     correctOption,
     correctSentence: parts.join(' '),
     timeLimitSec,
+    parts,
+    difficulty,
   }
 }
 
