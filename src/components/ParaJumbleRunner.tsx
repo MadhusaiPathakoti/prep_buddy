@@ -21,12 +21,16 @@ interface ParaJumbleRunnerProps {
   questions: ParaJumbleQuestion[]
   onExit: () => void
   onRestart: () => void
+  /** Called once for every question, as soon as it is answered or its time runs out. */
+  onAnswer: (question: ParaJumbleQuestion, correct: boolean, timedOut: boolean) => void
+  /** Starts a new session with the questions missed in this one. */
+  onReplay: (missed: ParaJumbleQuestion[]) => void
 }
 
 const TICK_MS = 100
 const OPTION_LABELS = ['a', 'b', 'c', 'd', 'e']
 
-export default function ParaJumbleRunner({ questions, onExit, onRestart }: ParaJumbleRunnerProps) {
+export default function ParaJumbleRunner({ questions, onExit, onRestart, onAnswer, onReplay }: ParaJumbleRunnerProps) {
   const [index, setIndex] = useState(0)
   const [remainingMs, setRemainingMs] = useState(() => questions[0].timeLimitSec * 1000)
   const [locked, setLocked] = useState(false)
@@ -99,6 +103,7 @@ export default function ParaJumbleRunner({ questions, onExit, onRestart }: ParaJ
     const timedOut = option === null
     const points = correct ? 50 + Math.round(50 * (Math.max(0, remainingAtSubmit) / timeLimitMs)) : 0
 
+    onAnswer(current, correct, timedOut)
     setResults((prev) => [
       ...prev,
       {
@@ -137,6 +142,7 @@ export default function ParaJumbleRunner({ questions, onExit, onRestart }: ParaJ
 
     const toReview = results.filter((r) => !r.correct)
     const toCelebrate = results.filter((r) => r.correct)
+    const missed = questions.filter((q) => toReview.some((r) => r.id === q.id))
 
     return (
       <div className="mx-auto max-w-lg px-4 py-10">
@@ -186,7 +192,7 @@ export default function ParaJumbleRunner({ questions, onExit, onRestart }: ParaJ
                         )}
                       </>
                     )}
-                    <p className="mt-2 rounded-lg bg-indigo-50 dark:bg-indigo-500/10 px-3 py-2 text-xs leading-relaxed text-indigo-800 dark:text-indigo-200">{r.explanation}</p>
+                    {r.explanation && <p className="mt-2 rounded-lg bg-indigo-50 dark:bg-indigo-500/10 px-3 py-2 text-xs leading-relaxed text-indigo-800 dark:text-indigo-200">{r.explanation}</p>}
                   </div>
                 ))}
               </div>
@@ -194,11 +200,23 @@ export default function ParaJumbleRunner({ questions, onExit, onRestart }: ParaJ
           )}
 
           <div className="mt-8 flex flex-col gap-3">
+            {missed.length > 0 && (
+              <button
+                onClick={() => onReplay(missed)}
+                className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]"
+              >
+                Replay the {missed.length} you missed
+              </button>
+            )}
             <button
               onClick={onRestart}
-              className="w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]"
+              className={
+                missed.length > 0
+                  ? 'w-full rounded-xl bg-slate-100 dark:bg-slate-700 px-4 py-3 font-semibold text-slate-700 dark:text-slate-300 transition hover:bg-slate-200 active:scale-[0.99]'
+                  : 'w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99]'
+              }
             >
-              Practice again
+              New questions
             </button>
             <button
               onClick={onExit}

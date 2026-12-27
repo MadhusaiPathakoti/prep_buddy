@@ -16,6 +16,8 @@ export interface ParaJumbleQuestion {
   /** 5 label orders, e.g. "BDACE"; exactly one restores the paragraph. */
   options: string[]
   correctOption: string
+  /** The sentences in the right order. */
+  ordered: string[]
   correctParagraph: string
   explanation: string
   timeLimitSec: number
@@ -78,6 +80,7 @@ function buildQuestion(raw: ParaJumbleRawParagraph, timeLimitSec: number, index:
     sentences,
     options: shuffle([correctOption, ...wrong]),
     correctOption,
+    ordered: raw.sentences,
     correctParagraph: raw.sentences.join(' '),
     explanation: raw.explanation,
     timeLimitSec,

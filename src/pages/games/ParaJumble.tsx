@@ -1,8 +1,10 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import MissedQuestions from '../../components/MissedQuestions'
 import ParaJumbleRunner from '../../components/ParaJumbleRunner'
 import { buildParaJumbleQuestions, type ParaJumbleQuestion } from '../../lib/paraJumble'
 import { fetchParaJumbleParagraphs, type ParaJumbleDifficulty, type ParaJumbleGenre } from '../../lib/paraJumbleApi'
+import { missedParagraphs, recordParagraphAnswer, replayParagraphs } from '../../lib/paraJumbleMissed'
 
 const GENRES: { id: ParaJumbleGenre; label: string; icon: string }[] = [
   { id: 'mixed', label: 'Mixed', icon: '🎲' },
@@ -46,12 +48,17 @@ export default function ParaJumble() {
         setErrorMessage("Couldn't generate any paragraphs right now — please try again in a moment.")
         return
       }
-      setQuestions(buildParaJumbleQuestions(raws, timePerQuestion))
-      setSessionKey((k) => k + 1)
+      play(buildParaJumbleQuestions(raws, timePerQuestion))
     } catch {
       setStage('error')
       setErrorMessage('Something went wrong generating your paragraphs. Please try again.')
     }
+  }
+
+  function play(next: ParaJumbleQuestion[]) {
+    setQuestions(next)
+    setSessionKey((k) => k + 1)
+    window.scrollTo(0, 0)
   }
 
   if (questions) {
@@ -59,6 +66,8 @@ export default function ParaJumble() {
       <ParaJumbleRunner
         key={sessionKey}
         questions={questions}
+        onAnswer={recordParagraphAnswer}
+        onReplay={(missed) => play(replayParagraphs(missed.map((q) => ({ topic: q.topic, sentences: q.ordered, explanation: q.explanation })), timePerQuestion))}
         onExit={() => {
           setQuestions(null)
           setStage('setup')
@@ -70,6 +79,9 @@ export default function ParaJumble() {
       />
     )
   }
+
+  // read on every render, so a finished session is counted when the player comes back to this screen
+  const missed = missedParagraphs()
 
   const pill = (active: boolean) =>
     [
@@ -141,6 +153,8 @@ export default function ParaJumble() {
         >
           {stage === 'loading' ? 'Generating your paragraphs…' : `Start · ${difficulty} · ${count} questions · ${timePerQuestion}s each`}
         </button>
+
+        <MissedQuestions missed={missed} count={count} secondsEach={timePerQuestion} disabled={stage === 'loading'} onPlay={() => play(replayParagraphs(missed.slice(0, count), timePerQuestion))} />
       </div>
     </div>
   )
