@@ -870,5 +870,101 @@
     "answer": 0,
     "explain": "EXIM Bank: 1 January 1982. NABARD: 12 July 1982. SIDBI: 2 April 1990. NHB: 9 July 1988.",
     "section": "exim"
+  },
+  {
+    "id": "financial-organisations-71",
+    "q": "Development Financial Institutions are also known as:",
+    "options": ["Term-Lending Institutions", "Payments banks", "Merchant banks", "Clearing houses"],
+    "answer": 0,
+    "explain": "They are called TLIs because they mainly give medium and long-term loans.",
+    "section": "fi-classification"
+  },
+  {
+    "id": "financial-organisations-72",
+    "q": "Under which section of the NaBFID Act, 2021 can the RBI license a development financial institution?",
+    "options": ["Section 22", "Section 29", "Section 45", "Section 58"],
+    "answer": 1,
+    "explain": "Section 29 of the NaBFID Act, 2021 deals with licensing of other DFIs.",
+    "section": "fi-classification"
+  },
+  {
+    "id": "financial-organisations-73",
+    "q": "Why do commercial banks find it difficult to give very long-term project loans?",
+    "options": ["The law does not allow it", "They have no branches", "Their deposits are short-term, which creates an asset-liability mismatch", "They cannot charge interest on them"],
+    "answer": 2,
+    "explain": "Short-term deposits do not match loans that run for many years. AIFIs fill this gap.",
+    "section": "aifi-today"
+  },
+  {
+    "id": "financial-organisations-74",
+    "q": "In non-recourse project finance, the lender is repaid from:",
+    "options": ["The owner's personal property", "A government grant", "The RBI", "The project's own income and assets"],
+    "answer": 3,
+    "explain": "The lender has no claim on the owner's other assets. NaBFID supports this kind of finance.",
+    "section": "aifi-today"
+  },
+  {
+    "id": "financial-organisations-75",
+    "q": "In 1964, IDBI was set up as a wholly owned subsidiary of which institution?",
+    "options": ["Reserve Bank of India", "State Bank of India", "LIC", "World Bank"],
+    "answer": 0,
+    "explain": "IDBI began under the RBI and moved to the Government of India in 1976.",
+    "section": "idbi"
+  },
+  {
+    "id": "financial-organisations-76",
+    "q": "ICICI was formed in 1955 on the initiative of the Government, Indian industrialists and which world body?",
+    "options": ["IMF", "World Bank", "Asian Development Bank", "WTO"],
+    "answer": 1,
+    "explain": "The World Bank helped start ICICI to finance private industry. ADB did not exist until 1966.",
+    "section": "icici"
+  },
+  {
+    "id": "financial-organisations-77",
+    "q": "EXIM Bank took over the international finance work of which institution in 1982?",
+    "options": ["SIDBI", "NABARD", "IDBI", "IFCI"],
+    "answer": 2,
+    "explain": "The international finance wing of IDBI became part of EXIM Bank.",
+    "section": "exim"
+  },
+  {
+    "id": "financial-organisations-78",
+    "q": "Which institution runs the Rural Infrastructure Development Fund (RIDF)?",
+    "options": ["SIDBI", "NHB", "NaBFID", "NABARD"],
+    "answer": 3,
+    "explain": "NABARD runs RIDF. Banks that miss priority sector targets put money in it.",
+    "section": "nabard-roles-csr"
+  },
+  {
+    "id": "financial-organisations-79",
+    "q": "In which two years did the RBI sell its share in NABARD?",
+    "options": ["2010 and 2019", "1982 and 1991", "2005 and 2015", "2014 and 2021"],
+    "answer": 0,
+    "explain": "After the second sale in 2019, the Centre owns 100% of NABARD.",
+    "section": "nabard-roles-csr"
+  },
+  {
+    "id": "financial-organisations-80",
+    "q": "The High Level Group that recommended setting up the National Housing Bank was headed by:",
+    "options": ["M. Narasimham", "C. Rangarajan", "B. Shivaraman", "R. H. Khan"],
+    "answer": 1,
+    "explain": "Dr. C. Rangarajan headed it as RBI Deputy Governor. The Shivaraman Committee is linked with NABARD.",
+    "section": "nhb"
+  },
+  {
+    "id": "financial-organisations-81",
+    "q": "Which company was set up mainly to finance the electrification of villages?",
+    "options": ["TCIL", "IIFCL", "REC", "NHB"],
+    "answer": 2,
+    "explain": "REC was the Rural Electrification Corporation. It is now called REC Limited.",
+    "section": "infra-finance"
+  },
+  {
+    "id": "financial-organisations-82",
+    "q": "REC Limited is to be merged with which company, as approved by both boards in 2026?",
+    "options": ["NTPC", "IIFCL", "NaBFID", "Power Finance Corporation"],
+    "answer": 3,
+    "explain": "PFC has been the main owner of REC since 2019. The merger was not complete as of December 2026.",
+    "section": "infra-finance"
   }
 ]

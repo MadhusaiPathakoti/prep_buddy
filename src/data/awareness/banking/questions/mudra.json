@@ -248,5 +248,13 @@
     "answer": 0,
     "explain": "It covers loans above ₹10 lakh and up to ₹20 lakh.",
     "section": "loan-categories"
+  },
+  {
+    "id": "mudra-26",
+    "q": "Which of these activities can get a loan under PM MUDRA Yojana?",
+    "options": ["Growing wheat", "Poultry farming", "Buying farm land", "Buying shares"],
+    "answer": 1,
+    "explain": "Activities allied to agriculture, such as dairy, poultry and bee-keeping, are covered. Crop farming is not.",
+    "section": "loan-categories"
   }
 ]

@@ -188,6 +188,15 @@
           "kind": "remember",
           "title": "Tarun Plus",
           "text": "The limit was raised to **₹20 lakh** in the July 2024 Budget. Tarun Plus is only for those who took a **Tarun loan and repaid it** well."
+        },
+        {
+          "type": "bullets",
+          "title": "What can a MUDRA loan be used for?",
+          "items": [
+            "**Non-farm** work: manufacturing, trading and services",
+            "Work **allied to agriculture**: dairy, poultry, bee-keeping and similar activities",
+            "**Not** for crop farming itself"
+          ]
         }
       ]
     },

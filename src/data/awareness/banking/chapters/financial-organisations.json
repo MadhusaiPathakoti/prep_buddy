@@ -112,6 +112,43 @@
             ["M", "Microfinance institutions"],
             ["P", "Pension funds"]
           ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Development banks: the basics",
+          "rows": [
+            ["Other names", "**Development Financial Institutions (DFIs)** or **Term-Lending Institutions (TLIs)**"],
+            ["Why they exist", "To fund work that is **risky** or takes **many years** to earn money, which commercial banks avoid"],
+            ["Loan period", "Medium term: 1 to 5 years. Long term: more than 5 years."],
+            ["Where their money comes from", "Share capital, bonds and debentures, and support from the RBI, NABARD, other banks and governments"],
+            ["How they are set up", "By an **Act of Parliament**, by the **Government of India**, or with a **licence from the RBI** under **Section 29 of the NaBFID Act, 2021**"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Commercial bank or development bank?",
+          "headers": ["Point", "Commercial bank", "Development bank"],
+          "rows": [
+            ["Main aim", "Profit", "Economic and social development"],
+            ["Loan period", "Short to medium", "Long"],
+            ["Risk taken", "Low to moderate", "High"],
+            ["Projects", "Already working and profitable", "Infrastructure, industry and priority sectors"],
+            ["Public deposits", "Main source of funds", "Not the main source"],
+            ["Example", "SBI, HDFC Bank", "NABARD, SIDBI, NaBFID"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Older RBI chart of financial institutions",
+          "headers": ["Group", "Examples"],
+          "rows": [
+            ["All India development banks", "IFCI, IDBI, SIDBI, IIBI, IDFC"],
+            ["Specialised institutions", "EXIM Bank, TFCI (Tourism Finance Corporation of India), venture funds"],
+            ["Investment institutions", "LIC, UTI, GIC"],
+            ["Refinance institutions", "NABARD, NHB"],
+            ["State-level institutions", "SFCs (State Financial Corporations) and SIDCs (State Industrial Development Corporations)"],
+            ["Others", "ECGC (1957), DICGC (1962)"]
+          ]
         }
       ]
     },
@@ -195,6 +232,25 @@
             ["C", "Coordinate field-level rural financing and keep liaison with RBI and governments"],
             ["M", "Monitor and evaluate refinanced projects"]
           ]
+        },
+        {
+          "type": "bullets",
+          "title": "Who gets refinance from NABARD?",
+          "items": [
+            "State Cooperative Agriculture and Rural Development Banks (**SCARDBs**)",
+            "State Cooperative Banks",
+            "Regional Rural Banks",
+            "Commercial banks",
+            "Other institutions approved by the RBI"
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "RIDF and ownership",
+          "rows": [
+            ["RIDF", "**Rural Infrastructure Development Fund**, started in **1995-96** and run by NABARD. Banks that miss their priority sector targets put money in it; states borrow it for rural roads, irrigation and bridges."],
+            ["RBI’s exit", "The RBI sold its share in **two phases, 2010 and 2019**. The Centre now owns 100%."]
+          ]
         }
       ]
     },
@@ -229,6 +285,21 @@
             ["No", "Partnership firms"]
           ],
           "note": "Exam link: IFCI lends to joint stock companies and cooperatives engaged in manufacturing and processing of goods."
+        },
+        {
+          "type": "keyvalue",
+          "title": "IFCI: who owns it",
+          "rows": [
+            ["1948", "Started as a statutory corporation"],
+            ["2015", "Became a government company when the Centre’s share crossed **51%**"],
+            ["2026", "The Government of India holds **72.57%** (June 2026)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Not 100% government-owned",
+          "text": "Some notes say IFCI has been fully government-owned since 2015. The government is the **majority** owner. IFCI shares are still traded on the stock exchange."
         }
       ]
     },
@@ -266,6 +337,16 @@
           "kind": "trap",
           "title": "Do not confuse",
           "text": "IDBI (1964, industry) is not SIDBI (1990, small industries). SIDBI began as a wholly owned subsidiary of IDBI but is a separate institution today."
+        },
+        {
+          "type": "keyvalue",
+          "title": "From RBI arm to private hands",
+          "rows": [
+            ["1964", "Set up as a wholly owned **subsidiary of the RBI**"],
+            ["1976", "Ownership moved to the Government of India"],
+            ["2019", "**LIC** took a 51% stake; the RBI now classes it as a **private sector bank**"],
+            ["October 2026", "The Cabinet approved the sale of **60.72%** to a company of **Fairfax** (Canada). As of late December 2026 the sale was **not complete**; approvals were pending."]
+          ]
         }
       ]
     },
@@ -452,6 +533,12 @@
           "kind": "fact",
           "title": "Start date",
           "text": "EXIM Bank was established on **1 January 1982**, about six months before NABARD (**12 July 1982**). It also gives **guarantees** for export projects and advises the government on trade."
+        },
+        {
+          "type": "callout",
+          "kind": "remember",
+          "title": "Where did it come from?",
+          "text": "EXIM Bank took over the **international finance wing of IDBI** in 1982."
         }
       ]
     },
@@ -497,6 +584,12 @@
           "kind": "fact",
           "title": "D-SIBs",
           "text": "When the RBI first named Domestic Systemically Important Banks (D-SIBs) in 2015, the two banks were **SBI and ICICI Bank**. HDFC Bank was added later."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Who helped create ICICI?",
+          "text": "ICICI was formed in **1955** on the initiative of the **World Bank**, the Government of India and Indian industrialists, to finance private industry."
         }
       ]
     },
@@ -536,6 +629,15 @@
           "title": "NHB 1988 trail",
           "phrase": "Policy 1988, Bank on 9 July 1988, Act of 1987, Delhi desk.",
           "note": "Policy and set-up share 1988; the Act is a year earlier (1987); capital came wholly from the RBI at the start."
+        },
+        {
+          "type": "keyvalue",
+          "title": "How NHB came about",
+          "rows": [
+            ["Recommended by", "High Level Group headed by **Dr. C. Rangarajan**, then RBI Deputy Governor (appointed 1986)"],
+            ["Type of finance", "Both **refinance** and **direct finance** for housing"],
+            ["Regulation", "Housing finance companies have been regulated by the **RBI** since 2019; NHB supervises them"]
+          ]
         }
       ]
     },
@@ -566,6 +668,22 @@
             ["2008", "IWRFC formed (29 March)"],
             ["2016", "IWRFC merged into IIFCL"]
           ]
+        },
+        {
+          "type": "table",
+          "title": "Power and telecom financiers",
+          "headers": ["Company", "Work", "Note"],
+          "rows": [
+            ["PFC (Power Finance Corporation)", "Loans for power projects", "Set up 1986; under the Ministry of Power"],
+            ["REC (Rural Electrification Corporation, now REC Limited)", "Rural electrification and power projects", "Set up 1969; PFC has been its main owner since 2019"],
+            ["TCIL (Telecommunications Consultants India Limited)", "Telecom consultancy and projects", "Mainly a **consultancy**, not a bank"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "PFC and REC are merging",
+          "text": "Both boards approved the merger of **REC into PFC** in June 2026, and the RBI gave its no-objection in October 2026. The target date is **1 April 2027**. As of December 2026 it was **not complete**."
         }
       ]
     },
@@ -718,6 +836,23 @@
           "type": "mnemonic",
           "title": "SEN-NN",
           "phrase": "SIDBI, EXIM, NABARD, NHB, NaBFID: the five AIFIs."
+        },
+        {
+          "type": "bullets",
+          "title": "How AIFIs help banks",
+          "items": [
+            "They are **partners of banks, not rivals**.",
+            "They give **long-term project loans**. Banks find this hard because their deposits are short-term (**asset-liability mismatch**).",
+            "They give **refinance**, so banks can lend more to priority sectors."
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "NaBFID’s special job",
+          "rows": [
+            ["Non-recourse finance", "The lender is repaid **only from the project’s own income and assets**, not from the owner’s other wealth"],
+            ["Market building", "Helps grow the **bond and derivatives markets** for infrastructure"]
+          ]
         }
       ]
     },
@@ -800,7 +935,9 @@
     "BFS (1994) supervises banks, financial institutions and NBFCs; mutual funds are regulated by SEBI.",
     "Financial institutions = banking (commercial, cooperative, RRB) + non-banking (development banks, insurers, mutual funds, MFIs, pension funds).",
     "RBI: banks and NBFCs; SEBI: capital market and mutual funds; IRDAI: insurance; PFRDA: NPS and APY.",
-    "PFRDA: set up August 2003, statutory from February 2014, HQ New Delhi. EPF (1952) is under EPFO and the Labour Ministry."
+    "PFRDA: set up August 2003, statutory from February 2014, HQ New Delhi. EPF (1952) is under EPFO and the Labour Ministry.",
+    "Development banks (DFIs or TLIs) give long-term, high-risk loans; the RBI can license DFIs under Section 29 of the NaBFID Act, 2021.",
+    "PFC: power projects; REC: rural electrification (merger into PFC in progress, December 2026). RIDF: run by NABARD since 1995-96."
   ],
   "mindmap": {
     "center": "Financial organisations of India",
@@ -827,7 +964,7 @@
       },
       {
         "label": "Infrastructure bodies",
-        "children": ["IIFCL 2006", "IWRFC 2008", "Merged 2016", "Eligible infra sectors"]
+        "children": ["PFC: power, REC: rural power", "IIFCL 2006", "IWRFC 2008", "Merged 2016", "Eligible infra sectors"]
       },
       {
         "label": "UTI",
