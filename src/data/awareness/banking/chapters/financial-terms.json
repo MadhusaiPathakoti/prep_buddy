@@ -481,6 +481,379 @@
       ]
     },
     {
+      "id": "institution-full-forms",
+      "title": "Regulators, Institutions & Banks: Full Forms",
+      "icon": "🏢",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Regulators and official bodies",
+          "headers": ["Short form", "Full form", "Note"],
+          "rows": [
+            ["RBI", "Reserve Bank of India", "Central bank"],
+            ["SEBI", "Securities and Exchange Board of India", "Capital market"],
+            ["IRDAI", "Insurance Regulatory and Development Authority of India", "Insurance"],
+            ["PFRDA", "Pension Fund Regulatory and Development Authority", "Pension"],
+            ["IBBI", "Insolvency and Bankruptcy Board of India", "Insolvency"],
+            ["IFSCA", "International Financial Services Centres Authority", "GIFT City"],
+            ["FSDC", "Financial Stability and Development Council", "Headed by the Finance Minister"],
+            ["FSIB", "Financial Services Institutions Bureau", "Replaced the Banks Board Bureau in 2022"],
+            ["FIU-IND", "Financial Intelligence Unit - India", "Money-laundering reports"],
+            ["UIDAI", "Unique Identification Authority of India", "Issues Aadhaar"],
+            ["DICGC", "Deposit Insurance and Credit Guarantee Corporation", "Deposit cover of ₹5 lakh"],
+            ["NPCI", "National Payments Corporation of India", "Retail payments"],
+            ["RBIH", "Reserve Bank Innovation Hub", "RBI subsidiary, Bengaluru"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Development and other institutions",
+          "headers": ["Short form", "Full form", "Note"],
+          "rows": [
+            ["NABARD", "National Bank for Agriculture and Rural Development", "Farm and rural credit"],
+            ["SIDBI", "Small Industries Development Bank of India", "MSMEs"],
+            ["NHB", "National Housing Bank", "Housing; the RBI has regulated HFCs since 2019"],
+            ["EXIM Bank", "Export-Import Bank of India", "Foreign trade"],
+            ["IDBI", "Industrial Development Bank of India", "Now a commercial bank"],
+            ["IFCI", "Industrial Finance Corporation of India", "First DFI, 1948"],
+            ["ECGC", "Export Credit Guarantee Corporation", "Export credit insurance"],
+            ["IBA", "Indian Banks' Association", "Body of banks, Mumbai"],
+            ["CIBIL", "Credit Information Bureau (India) Limited", "Now TransUnion CIBIL"],
+            ["CIC", "Credit Information Company", "Keeps credit records"],
+            ["CDSL", "Central Depository Services (India) Limited", "Depository, with NSDL"],
+            ["SLBC", "State Level Bankers' Committee", "Banks and state government"],
+            ["LDM", "Lead District Manager", "Runs the Lead Bank Scheme in a district"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Kinds of banks and lenders",
+          "headers": ["Short form", "Full form", "Note"],
+          "rows": [
+            ["PSB", "Public Sector Bank", "Government owns more than half"],
+            ["RRB", "Regional Rural Bank", "Centre, state and sponsor bank"],
+            ["SFB", "Small Finance Bank", "Small loans and deposits"],
+            ["UCB", "Urban Cooperative Bank", "Towns and cities"],
+            ["PACS", "Primary Agricultural Credit Society", "Village level"],
+            ["DCCB", "District Central Cooperative Bank", "District level"],
+            ["StCB", "State Cooperative Bank", "State level"],
+            ["HFC", "Housing Finance Company", "Home loans"],
+            ["MFI", "Microfinance Institution", "Small loans to low-income borrowers"],
+            ["NARCL", "National Asset Reconstruction Company Limited", "The 'bad bank'"],
+            ["SHG", "Self Help Group", "Small savings group"],
+            ["JLG", "Joint Liability Group", "Members guarantee each other"],
+            ["BC", "Business Correspondent", "Bank's agent"],
+            ["D-SIB", "Domestic Systemically Important Bank", "Too big to fail in India"],
+            ["G-SIB", "Global Systemically Important Bank", "Too big to fail in the world"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Public sector banks",
+          "headers": ["Short form", "Full form"],
+          "rows": [
+            ["SBI", "State Bank of India"],
+            ["PNB", "Punjab National Bank"],
+            ["BoB", "Bank of Baroda"],
+            ["BoI", "Bank of India"],
+            ["BoM", "Bank of Maharashtra"],
+            ["CBI", "Central Bank of India"],
+            ["IOB", "Indian Overseas Bank"],
+            ["UCO", "United Commercial Bank (the old name of UCO Bank)"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "Cooperative credit, bottom to top",
+          "phrase": "Village PACS, District DCCB, State StCB",
+          "letters": [
+            ["PACS", "Village"],
+            ["DCCB", "District"],
+            ["StCB", "State"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loan-law-full-forms",
+      "title": "Policy, Loans, NPA, Laws & KYC: Full Forms",
+      "icon": "📜",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Policy and ratios",
+          "headers": ["Short form", "Full form"],
+          "rows": [
+            ["CRR", "Cash Reserve Ratio"],
+            ["MSF", "Marginal Standing Facility"],
+            ["SDF", "Standing Deposit Facility"],
+            ["OMO", "Open Market Operations"],
+            ["MSS", "Market Stabilisation Scheme"],
+            ["NDTL", "Net Demand and Time Liabilities"],
+            ["ANBC", "Adjusted Net Bank Credit"],
+            ["PSL", "Priority Sector Lending"],
+            ["LCR", "Liquidity Coverage Ratio"],
+            ["NSFR", "Net Stable Funding Ratio"],
+            ["PCA", "Prompt Corrective Action"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Loans",
+          "headers": ["Short form", "Full form", "Note"],
+          "rows": [
+            ["EBLR", "External Benchmark Lending Rate", "Outside benchmark"],
+            ["RLLR", "Repo Linked Lending Rate", "Linked to the repo rate"],
+            ["PLR", "Prime Lending Rate", "Old benchmark"],
+            ["OD", "Overdraft", "Draw more than the balance"],
+            ["CC", "Cash Credit", "Limit against stock"],
+            ["LC", "Letter of Credit", "Bank pays the seller"],
+            ["BG", "Bank Guarantee", "Bank pays if the customer fails"],
+            ["KCC", "Kisan Credit Card", "Farmers"],
+            ["BNPL", "Buy Now Pay Later", "Shopping credit"],
+            ["OTS", "One Time Settlement", "Closes a bad loan"],
+            ["SDR", "Strategic Debt Restructuring", "Withdrawn by the RBI in 2018"],
+            ["JLF", "Joint Lenders' Forum", "Withdrawn by the RBI in 2018"],
+            ["CGTMSE", "Credit Guarantee Fund Trust for Micro and Small Enterprises", "Loans without collateral"],
+            ["MSME", "Micro, Small and Medium Enterprises", "Small business"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Bad loans and tribunals",
+          "headers": ["Short form", "Full form", "Note"],
+          "rows": [
+            ["NPA", "Non-Performing Asset", "Overdue for more than 90 days"],
+            ["GNPA / NNPA", "Gross / Net Non-Performing Assets", "Net = after provisions"],
+            ["SMA", "Special Mention Account", "Warning stage"],
+            ["PCR", "Provision Coverage Ratio", "Provisions against bad loans"],
+            ["CIRP", "Corporate Insolvency Resolution Process", "Under the IBC"],
+            ["NCLT", "National Company Law Tribunal", "Company insolvency"],
+            ["NCLAT", "National Company Law Appellate Tribunal", "Hears appeals from the NCLT"],
+            ["DRT", "Debt Recovery Tribunal", "Bank dues of ₹20 lakh and above"],
+            ["DRAT", "Debt Recovery Appellate Tribunal", "Hears appeals from the DRT"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Laws",
+          "headers": ["Short form", "Full form", "Note"],
+          "rows": [
+            ["SARFAESI", "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest", "Act of 2002"],
+            ["IBC", "Insolvency and Bankruptcy Code", "2016"],
+            ["BR Act", "Banking Regulation Act", "1949"],
+            ["NI Act", "Negotiable Instruments Act", "1881"],
+            ["PMLA", "Prevention of Money Laundering Act", "2002"],
+            ["FEMA", "Foreign Exchange Management Act", "1999"],
+            ["FERA", "Foreign Exchange Regulation Act", "1973; replaced by FEMA"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "KYC, identity and cards",
+          "headers": ["Short form", "Full form"],
+          "rows": [
+            ["KYC", "Know Your Customer"],
+            ["CKYCR", "Central KYC Records Registry"],
+            ["AML", "Anti-Money Laundering"],
+            ["CFT", "Countering the Financing of Terrorism"],
+            ["CTR", "Cash Transaction Report"],
+            ["STR", "Suspicious Transaction Report"],
+            ["PAN", "Permanent Account Number"],
+            ["TAN", "Tax Deduction and Collection Account Number"],
+            ["OTP", "One Time Password"],
+            ["PIN", "Personal Identification Number"],
+            ["CVV", "Card Verification Value"],
+            ["ATM", "Automated Teller Machine"],
+            ["CBS", "Core Banking Solution"],
+            ["MICR", "Magnetic Ink Character Recognition"],
+            ["DD", "Demand Draft"],
+            ["PO", "Pay Order"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Payments",
+          "headers": ["Short form", "Full form"],
+          "rows": [
+            ["UPI", "Unified Payments Interface"],
+            ["IMPS", "Immediate Payment Service"],
+            ["NEFT", "National Electronic Funds Transfer"],
+            ["NACH", "National Automated Clearing House"],
+            ["ECS", "Electronic Clearing Service"],
+            ["BBPS", "Bharat Bill Payment System"],
+            ["AePS", "Aadhaar Enabled Payment System"],
+            ["APBS", "Aadhaar Payment Bridge System"],
+            ["NETC", "National Electronic Toll Collection"],
+            ["PPI", "Prepaid Payment Instrument"],
+            ["CBDC", "Central Bank Digital Currency"],
+            ["USSD", "Unstructured Supplementary Service Data"],
+            ["POS", "Point of Sale"],
+            ["WLA", "White Label ATM"],
+            ["BHIM", "Bharat Interface for Money"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "SDR has two meanings",
+          "text": "In world finance **SDR** is the IMF's **Special Drawing Rights**. In old loan recovery rules it was **Strategic Debt Restructuring**."
+        }
+      ]
+    },
+    {
+      "id": "savings-market-full-forms",
+      "title": "Savings, Markets & Forex: Full Forms",
+      "icon": "💹",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Savings and investments",
+          "headers": ["Short form", "Full form"],
+          "rows": [
+            ["FD", "Fixed Deposit"],
+            ["RD", "Recurring Deposit"],
+            ["CASA", "Current Account Savings Account"],
+            ["PPF", "Public Provident Fund"],
+            ["EPF", "Employees' Provident Fund"],
+            ["EPFO", "Employees' Provident Fund Organisation"],
+            ["NPS", "National Pension System"],
+            ["SSY", "Sukanya Samriddhi Yojana"],
+            ["NSC", "National Savings Certificate"],
+            ["KVP", "Kisan Vikas Patra"],
+            ["SCSS", "Senior Citizens Savings Scheme"],
+            ["SGB", "Sovereign Gold Bond"],
+            ["GMS", "Gold Monetisation Scheme"],
+            ["ELSS", "Equity Linked Savings Scheme"],
+            ["ULIP", "Unit Linked Insurance Plan"],
+            ["SIP", "Systematic Investment Plan"],
+            ["SWP", "Systematic Withdrawal Plan"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Markets",
+          "headers": ["Short form", "Full form", "Note"],
+          "rows": [
+            ["NFO", "New Fund Offer", "First sale of a new mutual fund scheme"],
+            ["REIT", "Real Estate Investment Trust", "Earns rent from offices and malls"],
+            ["InvIT", "Infrastructure Investment Trust", "Earns from roads, power lines and similar assets"],
+            ["ASBA", "Application Supported by Blocked Amount", "IPO money stays blocked in your own account"],
+            ["G-Sec", "Government Securities", "Centre or states"],
+            ["T-Bill", "Treasury Bill", "91, 182 and 364 days"],
+            ["SDL", "State Development Loan", "Bond of a state government"],
+            ["CP", "Commercial Paper", "Short-term paper of companies"],
+            ["TREPS", "Tri-Party Repo", "Replaced CBLO in 2018"],
+            ["MIBOR", "Mumbai Interbank Offer Rate", "Rate between banks"],
+            ["FPO", "Follow-on Public Offer", "After the IPO"],
+            ["OFS", "Offer for Sale", "Existing owners sell their shares"],
+            ["ADR / GDR", "American / Global Depository Receipt", "Indian shares traded abroad"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Forex and NRI accounts",
+          "headers": ["Short form", "Full form", "Note"],
+          "rows": [
+            ["FDI", "Foreign Direct Investment", "Long-term, with a say in the business"],
+            ["FPI", "Foreign Portfolio Investment", "Shares and bonds only"],
+            ["FII", "Foreign Institutional Investor", "Old term; now part of FPI"],
+            ["NRI", "Non-Resident Indian", "Indian living abroad"],
+            ["NRE", "Non-Resident External", "Foreign earnings, kept in rupees"],
+            ["NRO", "Non-Resident Ordinary", "Income earned in India"],
+            ["FCNR(B)", "Foreign Currency Non-Resident (Bank)", "Deposit in foreign currency"],
+            ["RFC", "Resident Foreign Currency", "For NRIs who have returned to India"],
+            ["EEFC", "Exchange Earners' Foreign Currency", "For exporters and others who earn forex"],
+            ["LRS", "Liberalised Remittance Scheme", "US$ 2,50,000 a year"],
+            ["AD", "Authorised Dealer", "Allowed to deal in forex"],
+            ["CAD", "Current Account Deficit", "Imports and payments exceed receipts"],
+            ["SDR", "Special Drawing Rights", "IMF reserve asset"]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "NRE or NRO?",
+          "phrase": "E for Earned abroad (External). O for income Originating in India (Ordinary).",
+          "letters": [
+            ["NRE", "Money from abroad; can be freely sent back"],
+            ["NRO", "Rent, pension or dividend from India"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy-scheme-full-forms",
+      "title": "Economy, World Bodies & Schemes: Full Forms",
+      "icon": "🌏",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Economy and tax",
+          "headers": ["Short form", "Full form", "Note"],
+          "rows": [
+            ["NNP", "Net National Product", "GNP minus depreciation"],
+            ["GVA", "Gross Value Added", "GDP minus net product taxes"],
+            ["CPI", "Consumer Price Index", "Retail inflation"],
+            ["IIP", "Index of Industrial Production", "Mining, manufacturing and electricity output"],
+            ["PPP", "Purchasing Power Parity", "Compares prices between countries"],
+            ["TDS", "Tax Deducted at Source", "Payer cuts the tax"],
+            ["TCS", "Tax Collected at Source", "Seller collects the tax"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "World bodies",
+          "headers": ["Short form", "Full form", "Note"],
+          "rows": [
+            ["IMF", "International Monetary Fund", "Washington, D.C."],
+            ["IBRD", "International Bank for Reconstruction and Development", "World Bank Group"],
+            ["IDA", "International Development Association", "Soft loans"],
+            ["IFC", "International Finance Corporation", "Private sector"],
+            ["MIGA", "Multilateral Investment Guarantee Agency", "Guarantees"],
+            ["ADB", "Asian Development Bank", "Manila"],
+            ["AIIB", "Asian Infrastructure Investment Bank", "Beijing"],
+            ["NDB", "New Development Bank", "BRICS bank, Shanghai"],
+            ["WTO", "World Trade Organization", "Geneva"],
+            ["OECD", "Organisation for Economic Co-operation and Development", "Paris"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Government schemes",
+          "headers": ["Short form", "Full form", "Note"],
+          "rows": [
+            ["PMJDY", "Pradhan Mantri Jan Dhan Yojana", "Bank account for all, 2014"],
+            ["PMJJBY", "Pradhan Mantri Jeevan Jyoti Bima Yojana", "Life cover of ₹2 lakh"],
+            ["PMSBY", "Pradhan Mantri Suraksha Bima Yojana", "Accident cover of ₹2 lakh"],
+            ["APY", "Atal Pension Yojana", "Unorganised workers"],
+            ["PMMY", "Pradhan Mantri MUDRA Yojana", "Small business loans"],
+            ["PMEGP", "Prime Minister's Employment Generation Programme", "Runs through KVIC"],
+            ["PMAY", "Pradhan Mantri Awas Yojana", "Housing"],
+            ["PM-KISAN", "Pradhan Mantri Kisan Samman Nidhi", "₹6,000 a year to farmer families"],
+            ["PM SVANidhi", "PM Street Vendor's AtmaNirbhar Nidhi", "Street vendors"],
+            ["DBT", "Direct Benefit Transfer", "Benefits paid into the bank account"],
+            ["RIDF", "Rural Infrastructure Development Fund", "Kept with NABARD"],
+            ["DEA Fund", "Depositor Education and Awareness Fund", "Unclaimed deposits, with the RBI"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "FD has two meanings",
+          "text": "In a bank **FD** is a **Fixed Deposit**. In a Budget question it can be the **Fiscal Deficit**."
+        },
+        {
+          "type": "mnemonic",
+          "title": "TDS or TCS?",
+          "phrase": "D: the payer Deducts. C: the seller Collects.",
+          "letters": [
+            ["TDS", "Cut from salary, interest or fees by the payer"],
+            ["TCS", "Added to the bill by the seller"]
+          ]
+        }
+      ]
+    },
+    {
       "id": "facts-and-dates",
       "title": "Schemes, Dates & Numbers to Know",
       "icon": "🗓️",
@@ -559,7 +932,11 @@
     "SEBI was set up in 1992 and the first ETF in India came in 2002.",
     "SDR value is based on a basket of 5 currencies: Dollar, Euro, Yen, Pound and Yuan.",
     "LEI is a 20-character identifier; D-SIIs named are LIC, GIC and New India Assurance.",
-    "DBT began on 1 January 2013; BSBDA is a zero-balance account."
+    "DBT began on 1 January 2013; BSBDA is a zero-balance account.",
+    "Cooperative credit: PACS (village), DCCB (district), StCB (state). SLBC works at state level, LDM at district level.",
+    "NRE: foreign earnings; NRO: income from India; RFC: returning NRIs; EEFC: residents who earn forex.",
+    "REIT = real estate trust, InvIT = infrastructure trust, NFO = new mutual fund scheme, OFS = existing owners sell shares.",
+    "SDR: Special Drawing Rights (IMF) or the old Strategic Debt Restructuring. FD: Fixed Deposit or Fiscal Deficit."
   ],
   "mindmap": {
     "center": "Financial Terms & Abbreviations",

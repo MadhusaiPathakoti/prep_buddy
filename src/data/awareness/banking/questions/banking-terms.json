@@ -967,5 +967,117 @@
   "answer": 1,
   "explain": "A lower CRR leaves banks with more lendable funds, so credit creation rises.",
   "section": "regulation-compliance"
+ },
+ {
+  "id": "banking-terms-75",
+  "q": "In which arrangement does the borrower keep the asset while the lender has a charge on it, as in a vehicle loan?",
+  "options": ["Hypothecation", "Pledge", "Lien", "Escrow"],
+  "answer": 0,
+  "explain": "In hypothecation the borrower keeps and uses the asset. In a pledge the lender holds it.",
+  "section": "security-recovery"
+ },
+ {
+  "id": "banking-terms-76",
+  "q": "A gold loan, where the bank holds the ornaments, is an example of:",
+  "options": ["Hypothecation", "Pledge", "Mortgage", "Bridge loan"],
+  "answer": 1,
+  "explain": "In a pledge the lender keeps the asset until the loan is repaid.",
+  "section": "security-recovery"
+ },
+ {
+  "id": "banking-terms-77",
+  "q": "A short-term loan taken to fill the gap until long-term finance arrives is called a:",
+  "options": ["Term loan", "Demand loan", "Bridge loan", "Soft loan"],
+  "answer": 2,
+  "explain": "A bridge loan covers the gap for a short time.",
+  "section": "security-recovery"
+ },
+ {
+  "id": "banking-terms-78",
+  "q": "In loan recovery, what does a 'haircut' mean?",
+  "options": ["A cut in the repo rate", "A fee for early repayment", "A lower credit score", "The loss a lender accepts by settling for less than the full amount"],
+  "answer": 3,
+  "explain": "If ₹100 is due and the lender settles for ₹60, the haircut is 40%.",
+  "section": "security-recovery"
+ },
+ {
+  "id": "banking-terms-79",
+  "q": "Which statement about writing off a loan is correct?",
+  "options": ["The loan leaves the books, but recovery can continue", "The borrower no longer owes the money", "The loan becomes a standard asset", "The RBI pays the bank"],
+  "answer": 0,
+  "explain": "A write-off is an accounting step. The borrower still owes the money. A waiver is different.",
+  "section": "security-recovery"
+ },
+ {
+  "id": "banking-terms-80",
+  "q": "A borrower who has the ability to repay but deliberately does not is called a:",
+  "options": ["Sub-prime borrower", "Wilful defaulter", "Guarantor", "Mortgagor"],
+  "answer": 1,
+  "explain": "Wilful means the default is on purpose.",
+  "section": "security-recovery"
+ },
+ {
+  "id": "banking-terms-81",
+  "q": "From 1 October 2019, new floating-rate retail loans must be linked to which kind of benchmark?",
+  "options": ["Base Rate", "MCLR", "An external benchmark such as the repo rate", "PLR"],
+  "answer": 2,
+  "explain": "The RBI made external benchmarks compulsory for new floating-rate retail loans and loans to micro and small enterprises.",
+  "section": "lending-benchmarks"
+ },
+ {
+  "id": "banking-terms-82",
+  "q": "What is the correct order in which these lending benchmarks were introduced?",
+  "options": ["MCLR, Base Rate, EBLR", "EBLR, MCLR, Base Rate", "Base Rate, EBLR, MCLR", "Base Rate, MCLR, EBLR"],
+  "answer": 3,
+  "explain": "Base Rate came in July 2010, MCLR in April 2016 and EBLR in October 2019.",
+  "section": "lending-benchmarks"
+ },
+ {
+  "id": "banking-terms-83",
+  "q": "What does NIM stand for in banking?",
+  "options": ["Net Interest Margin", "National Interest Measure", "Net Income Margin", "Nominal Interest Measure"],
+  "answer": 0,
+  "explain": "NIM is net interest income as a percentage of interest-earning assets.",
+  "section": "bank-health-ratios"
+ },
+ {
+  "id": "banking-terms-84",
+  "q": "Net Interest Income (NII) of a bank is:",
+  "options": ["Total deposits minus total loans", "Interest earned minus interest paid", "Gross NPA minus provisions", "Profit divided by assets"],
+  "answer": 1,
+  "explain": "NII is the difference between interest earned on loans and investments and interest paid on deposits and borrowings.",
+  "section": "bank-health-ratios"
+ },
+ {
+  "id": "banking-terms-85",
+  "q": "Inflation falls from 6% to 4%, but prices are still rising. This is called:",
+  "options": ["Deflation", "Stagflation", "Disinflation", "Devaluation"],
+  "answer": 2,
+  "explain": "Disinflation is a slowdown in the rate of inflation. Deflation means prices actually fall.",
+  "section": "inflation-terms"
+ },
+ {
+  "id": "banking-terms-86",
+  "q": "When the government or central bank officially lowers the value of its currency, it is called:",
+  "options": ["Depreciation", "Disinflation", "Appreciation", "Devaluation"],
+  "answer": 3,
+  "explain": "Devaluation is an official decision. Depreciation happens through the market.",
+  "section": "inflation-terms"
+ },
+ {
+  "id": "banking-terms-87",
+  "q": "To which body do banks in India send Cash Transaction Reports and Suspicious Transaction Reports?",
+  "options": ["FIU-IND", "SEBI", "NPCI", "DICGC"],
+  "answer": 0,
+  "explain": "The Financial Intelligence Unit - India receives CTRs and STRs under the PMLA.",
+  "section": "regulation-compliance"
+ },
+ {
+  "id": "banking-terms-88",
+  "q": "A higher CASA ratio usually means that a bank has:",
+  "options": ["More bad loans", "Cheaper funds", "Lower capital", "More fixed deposits"],
+  "answer": 1,
+  "explain": "Current accounts pay no interest and savings accounts pay little, so these deposits cost the bank less.",
+  "section": "accounts-deposits"
  }
 ]

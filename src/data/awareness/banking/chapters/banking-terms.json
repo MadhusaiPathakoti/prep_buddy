@@ -43,6 +43,19 @@
             ["Time", "Locked until the fixed term ends"],
             ["Zero-balance", "No minimum balance needed"]
           ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "More account words",
+          "rows": [
+            ["Joint account", "One account held by two or more people"],
+            ["Nominee", "The person who receives the money if the account holder dies"],
+            ["Passbook", "A book that records the transactions of an account"],
+            ["Inoperative (dormant) account", "No transaction by the customer for **2 years**"],
+            ["Unclaimed deposit", "Not operated for **10 years**; the money moves to the RBI's **DEA Fund** (Depositor Education and Awareness Fund)"],
+            ["Premature withdrawal", "Closing a fixed deposit before its end date, usually with a penalty"],
+            ["CASA ratio", "Current and savings deposits as a share of total deposits. A **higher** ratio means **cheaper** funds for the bank."]
+          ]
         }
       ]
     },
@@ -114,6 +127,14 @@
             ["Outstanding", "Written but not yet presented or paid"],
             ["Stale", "Presented 180 days or more after issue (as per the book)"]
           ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Instruments issued by the bank",
+          "rows": [
+            ["Demand draft (DD)", "The bank promises payment through another branch or bank. The customer pays first, so it does not bounce for lack of funds."],
+            ["Banker's cheque / pay order", "A cheque issued by the bank itself, normally paid within the same city"]
+          ]
         }
       ]
     },
@@ -160,6 +181,68 @@
             ["800", "High end of the score range"]
           ],
           "note": "As per the book the range is roughly 300 to 800; the CIBIL scale used in India runs from 300 to 900."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "CIBIL score in India",
+          "text": "A CIBIL score runs from **300 to 900**. The 300 to 800 range above is the book's general figure, so choose 900 for India."
+        }
+      ]
+    },
+    {
+      "id": "security-recovery",
+      "title": "Security, Stress and Recovery Words",
+      "icon": "🔐",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Four ways to take security",
+          "headers": ["Term", "Who keeps the asset?", "Example"],
+          "rows": [
+            ["Pledge", "The **lender**", "Gold loan"],
+            ["Hypothecation", "The **borrower**; the lender has a charge on it", "Vehicle loan, stock in a shop"],
+            ["Mortgage", "Usually the borrower; charge on **immovable** property", "Home loan"],
+            ["Lien", "The lender may **hold on to** property already with it until the dues are paid", "Bank marks a lien on a fixed deposit"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Loan words",
+          "rows": [
+            ["Cash credit (CC)", "A running loan limit against stock or money due from customers"],
+            ["Bridge loan", "A **short-term** loan that fills the gap until long-term money arrives"],
+            ["Margin money", "The part of the asset's cost that the **borrower** pays"],
+            ["Moratorium", "A period when repayment is **paused**; interest usually still adds up"],
+            ["Buy Now Pay Later (BNPL)", "Short-term credit at the time of shopping, repaid later in one go or in parts"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "When a loan goes bad",
+          "rows": [
+            ["Restructuring", "Changing the time or rate of a loan to help a stressed borrower"],
+            ["Haircut", "The loss a lender accepts when it settles for **less than the full amount**"],
+            ["One Time Settlement (OTS)", "The borrower pays an agreed lump sum and the account is closed"],
+            ["Write-off", "The bad loan is removed from the books, but **recovery continues**"],
+            ["Wilful defaulter", "A borrower who **can** repay but deliberately does not"],
+            ["Securitisation", "Pooling many loans and selling them to investors as securities"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Write-off is not a waiver",
+          "text": "In a **write-off** the borrower still owes the money. In a **waiver** the borrower is freed from paying."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Pledge or hypothecation?",
+          "phrase": "PLedge = with the Lender. HypOthecation = with the Owner.",
+          "letters": [
+            ["PL", "Pledge: Lender holds it (gold)"],
+            ["HO", "Hypothecation: Owner keeps it (car)"]
+          ]
         }
       ]
     },
@@ -255,6 +338,54 @@
           "kind": "remember",
           "title": "Base Rate exceptions",
           "text": "A bank cannot lend below its Base Rate except for DRI advances, loans to its own employees and loans to its depositors against their own deposits. BPLR was the earlier benchmark, replaced by the Base Rate in July 2010."
+        }
+      ]
+    },
+    {
+      "id": "lending-benchmarks",
+      "title": "Lending Rates: from PLR to EBLR",
+      "icon": "📐",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "A **benchmark** is the base on which a bank fixes its floating loan rate. India has moved from benchmarks set **inside** the bank to ones set **outside** it, so that a change in the repo rate reaches borrowers faster."
+        },
+        {
+          "type": "table",
+          "title": "Benchmarks in order",
+          "headers": ["Benchmark", "Used for loans from", "Main idea"],
+          "rows": [
+            ["PLR / BPLR", "Before July 2010", "Rate for the bank's best customers"],
+            ["Base Rate", "1 July 2010", "Minimum lending rate of the bank"],
+            ["MCLR", "1 April 2016", "**Internal** benchmark, based on the marginal cost of funds"],
+            ["EBLR", "1 October 2019", "**External** benchmark, such as the repo rate or T-bill yield"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "EBLR in detail",
+          "rows": [
+            ["Full form", "External Benchmark Lending Rate"],
+            ["Compulsory for", "New **floating-rate** retail loans (home, vehicle, personal) and loans to **micro and small enterprises**; later extended to medium enterprises"],
+            ["RLLR", "Repo Linked Lending Rate: an EBLR that uses the **repo rate**"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "MCLR or EBLR?",
+          "text": "**MCLR** is worked out inside the bank. **EBLR** comes from a published outside rate. Older loans may still run on MCLR or the Base Rate."
+        },
+        {
+          "type": "mnemonic",
+          "title": "Order of benchmarks",
+          "phrase": "Pay Back My EMI",
+          "letters": [
+            ["P", "PLR"],
+            ["B", "Base Rate (2010)"],
+            ["M", "MCLR (2016)"],
+            ["E", "EBLR (2019)"]
+          ]
         }
       ]
     },
@@ -405,6 +536,65 @@
           "kind": "remember",
           "title": "Wholesale vs retail",
           "text": "**Wholesale banking** deals with corporates, large institutions and other financial institutions. **Merchant banking** covers underwriting, issue management, mergers and advisory work."
+        },
+        {
+          "type": "keyvalue",
+          "title": "New-age banking words",
+          "rows": [
+            ["Fintech", "A company that uses technology to offer financial services"],
+            ["Neobank", "A bank-like service that is **only digital**, with no branches. In India it works through a licensed partner bank."],
+            ["Open banking", "Sharing a customer's data safely through **APIs**, with consent"],
+            ["Bancassurance", "A bank sells insurance products"],
+            ["Treasury", "The department that manages a bank's investments and liquidity"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bank-health-ratios",
+      "title": "Ratios that Show a Bank's Health",
+      "icon": "🩺",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Earnings",
+          "headers": ["Short form", "Full form", "What it tells"],
+          "rows": [
+            ["NII", "Net Interest Income", "Interest earned − interest paid"],
+            ["NIM", "Net Interest Margin", "NII as a share of interest-earning assets"],
+            ["ROA", "Return on Assets", "Profit from every ₹100 of assets"],
+            ["ROE", "Return on Equity", "Profit from every ₹100 of shareholders' money"]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Safety and lending",
+          "headers": ["Short form", "Full form", "What it tells"],
+          "rows": [
+            ["CD ratio", "Credit-Deposit Ratio", "How much of its deposits the bank has lent"],
+            ["PCR", "Provision Coverage Ratio", "How much of the gross NPAs is covered by provisions"],
+            ["CRAR / CAR", "Capital to Risk-weighted Assets Ratio / Capital Adequacy Ratio", "Capital against risky assets; at least **9%**, plus a **2.5%** buffer"],
+            ["CET1", "Common Equity Tier 1", "The strongest capital: shares and reserves"],
+            ["AT1", "Additional Tier 1", "Perpetual bonds that can absorb losses"],
+            ["RWA", "Risk-Weighted Assets", "Assets counted by how risky they are"],
+            ["DSCR", "Debt Service Coverage Ratio", "Whether a borrower's income can cover the loan payments"],
+            ["LTV", "Loan to Value", "Loan as a share of the asset's value"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Two CDs",
+          "text": "**CD ratio** is Credit-Deposit. **CD** alone is a Certificate of Deposit."
+        },
+        {
+          "type": "mnemonic",
+          "title": "NII and NIM",
+          "phrase": "I for Income in rupees, M for Margin in per cent.",
+          "letters": [
+            ["NII", "Net Interest Income: an amount"],
+            ["NIM", "Net Interest Margin: a percentage"]
+          ]
         }
       ]
     },
@@ -461,6 +651,20 @@
           "kind": "remember",
           "title": "Years to remember",
           "text": "KYC guidelines: **2002**. Compliance deadline: **31 December 2005**. PFRDA: **23 August 2003**, headquartered in New Delhi."
+        },
+        {
+          "type": "table",
+          "title": "Fighting dirty money: short forms",
+          "headers": ["Short form", "Full form", "Note"],
+          "rows": [
+            ["AML", "Anti-Money Laundering", "Steps to stop money laundering"],
+            ["CFT", "Countering the Financing of Terrorism", "Works along with AML"],
+            ["PMLA", "Prevention of Money Laundering Act, 2002", "The main law"],
+            ["CTR", "Cash Transaction Report", "Cash dealings above **₹10 lakh** in a month"],
+            ["STR", "Suspicious Transaction Report", "Any doubtful transaction, **whatever the amount**"],
+            ["FIU-IND", "Financial Intelligence Unit - India", "Receives CTRs and STRs; under the Ministry of Finance"],
+            ["FATF", "Financial Action Task Force", "World body against money laundering"]
+          ]
         }
       ]
     },
@@ -528,6 +732,32 @@
           "kind": "trap",
           "title": "Authorised vs paid-up capital",
           "text": "**Authorised (registered/nominal) capital** is the ceiling a company may raise in its life. **Paid-up capital** is only what shareholders have actually paid. Do not treat them as the same."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Words on prices",
+          "rows": [
+            ["Deflation", "A sustained **fall** in the general price level"],
+            ["Disinflation", "Prices still rise, but **more slowly** than before"],
+            ["Stagflation", "**High inflation + low growth + high unemployment**"],
+            ["CPI", "Consumer Price Index: **retail** prices; the RBI's target of 4% (±2%) uses it"],
+            ["WPI", "Wholesale Price Index: **wholesale** prices"]
+          ]
+        },
+        {
+          "type": "keyvalue",
+          "title": "Words on currency",
+          "rows": [
+            ["Depreciation", "The **market** pulls the currency's value down"],
+            ["Devaluation", "The **government or central bank** lowers the value officially"],
+            ["Forex reserves", "Foreign assets held by the RBI: foreign currency, gold, SDRs and the reserve position in the IMF"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "Deflation or disinflation?",
+          "text": "If inflation falls from 6% to 4%, it is **disinflation**: prices are still rising. **Deflation** means inflation is **below zero**."
         }
       ]
     }
@@ -547,7 +777,12 @@
     "KYC began in 2002; compliance deadline 31 December 2005; four elements are acceptance, identification, monitoring and risk management.",
     "PFRDA was established on 23 August 2003, is based in New Delhi, regulates NPS and administers APY.",
     "GAAR is General Anti-Avoidance Rules, meant to check tax avoidance.",
-    "Seven types of inflation include wage, price power, cost-push, sectoral, stagflation, mild and hyper."
+    "Seven types of inflation include wage, price power, cost-push, sectoral, stagflation, mild and hyper.",
+    "Pledge: lender holds the asset (gold loan). Hypothecation: borrower keeps it (vehicle loan). Mortgage: immovable property.",
+    "Benchmarks: PLR, then Base Rate (2010), MCLR (2016, internal), EBLR (October 2019, external).",
+    "Disinflation = inflation slows down. Deflation = prices fall. Depreciation = by the market. Devaluation = by the authorities.",
+    "NII is in rupees, NIM is a percentage; CD ratio = credit-deposit; PCR = share of gross NPAs covered by provisions.",
+    "CTR: cash above ₹10 lakh in a month. STR: any suspicious transaction. Both go to FIU-IND."
   ],
   "mindmap": {
     "center": "Miscellaneous Banking Terms",
