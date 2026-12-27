@@ -80,7 +80,7 @@ export default function ErrorDetection() {
         Each sentence is split into 4 parts, (a) through (d) — at most one has a grammatical error. Spot it, or pick
         "No error" if the sentence is correct as it stands. Every question comes with a grammar explanation in the
         review afterward, so you learn from every mistake. A fresh set is generated for every session, in the genre
-        you pick.
+        you pick, and a second AI solves each question first, so doubtful ones are left out. This can take up to a minute.
       </p>
 
       <div className="mt-8 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
@@ -158,7 +158,7 @@ export default function ErrorDetection() {
           disabled={stage === 'loading'}
           className="mt-8 w-full rounded-xl bg-indigo-600 px-4 py-3 font-semibold text-white shadow-sm transition hover:bg-indigo-500 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60"
         >
-          {stage === 'loading' ? 'Generating your questions…' : `Start · ${difficulty} · ${count} questions · ${timePerQuestion}s each`}
+          {stage === 'loading' ? 'Writing and checking your questions…' : `Start · ${difficulty} · ${count} questions · ${timePerQuestion}s each`}
         </button>
       </div>
     </div>

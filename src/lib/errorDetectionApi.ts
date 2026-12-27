@@ -21,8 +21,9 @@ const CONCRETE_GENRES: Exclude<ErrorDetectionGenre, 'mixed'>[] = [
 // Mirrors src/lib/phraseRearrangementApi.ts and src/lib/fillersApi.ts: small batches (so each
 // Gemini call stays fast) fired at a capped concurrency (so a big session doesn't trip Gemini's
 // rate limit), with one retry per batch to recover from a transient failure.
-const BATCH_SIZE: Record<ErrorDetectionDifficulty, number> = { medium: 6, hard: 4 }
-const BATCH_TIMEOUT_MS = 10000
+const BATCH_SIZE: Record<ErrorDetectionDifficulty, number> = { medium: 5, hard: 5 }
+// each batch is written by one AI and then solved by another, which takes about 5-15 seconds
+const BATCH_TIMEOUT_MS = 50000
 const MAX_CONCURRENT_BATCHES = 3
 const RETRY_DELAY_MS = 800
 
