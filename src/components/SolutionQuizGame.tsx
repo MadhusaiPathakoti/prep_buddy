@@ -25,9 +25,11 @@ interface SolutionQuizGameProps<T extends { id: string }, Q extends SolutionQues
   stats: StatsStore
   renderQuestion: (question: Q) => ReactNode
   renderSolution: (question: Q, answer: string, inReview: boolean) => ReactNode
+  /** A way to get new questions. What `load` returns must also be in `bank` from then on; it is played at once. */
+  more?: { label: string; loadingLabel: string; note: string; load: () => Promise<readonly T[]> }
 }
 
-/** A whole English game over a fixed bank: setup screen, then the quiz with full solutions. Unplayed questions come first. */
+/** A whole English game over a bank of questions: setup screen, then the quiz with full solutions. Unplayed questions come first. */
 export default function SolutionQuizGame<T extends { id: string }, Q extends SolutionQuestion>({
   gameId,
   title,
@@ -38,11 +40,14 @@ export default function SolutionQuizGame<T extends { id: string }, Q extends Sol
   stats,
   renderQuestion,
   renderSolution,
+  more,
 }: SolutionQuizGameProps<T, Q>) {
   const [level, setLevel] = useState<number | null>(null)
   const [source, setSource] = useState<PlaySource>('all')
   const [count, setCount] = useState(10)
   const [timeLimit, setTimeLimit] = useState(0)
+  const [loading, setLoading] = useState(false)
+  const [error, setError] = useState('')
   const [session, setSession] = useState<{ questions: Q[]; key: number } | null>(null)
 
   const bank = level === null ? fullBank : fullBank.filter(levels[level].includes)
@@ -55,6 +60,20 @@ export default function SolutionQuizGame<T extends { id: string }, Q extends Sol
     if (items.length === 0) return setSession(null)
     setSession((s) => ({ questions: items.map(buildQuestion), key: (s?.key ?? 0) + 1 }))
     window.scrollTo(0, 0)
+  }
+  async function loadMore() {
+    if (!more || loading) return
+    setLoading(true)
+    setError('')
+    try {
+      const items = await more.load()
+      // a game started while waiting goes on; the new questions are then in the bank for the next one
+      setSession((s) => s ?? { questions: items.map(buildQuestion), key: 0 })
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not get new questions.')
+    } finally {
+      setLoading(false)
+    }
   }
   const start = () => begin(pickLeastPlayed(bank, source, stats.getStats(), count))
 
@@ -139,6 +158,20 @@ export default function SolutionQuizGame<T extends { id: string }, Q extends Sol
         >
           {available === 0 ? 'No missed questions' : `Start · ${asked} ${asked === 1 ? 'question' : 'questions'}`}
         </button>
+
+        {more && (
+          <div className="mt-6 border-t border-slate-100 pt-5 dark:border-slate-700" aria-live="polite">
+            <button
+              onClick={loadMore}
+              disabled={loading}
+              className="w-full rounded-xl bg-violet-100 px-4 py-3 font-semibold text-violet-800 transition hover:bg-violet-200 disabled:cursor-wait disabled:opacity-70 dark:bg-violet-500/20 dark:text-violet-200 dark:hover:bg-violet-500/30"
+            >
+              {loading ? more.loadingLabel : more.label}
+            </button>
+            {error && <p className="mt-2 text-sm text-rose-600 dark:text-rose-400">{error}</p>}
+            <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">{more.note}</p>
+          </div>
+        )}
       </div>
     </div>
   )

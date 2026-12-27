@@ -1,16 +1,29 @@
+import { useState } from 'react'
 import SolutionQuizGame from '../../components/SolutionQuizGame'
 import { COLUMN_SETS } from '../../data/columnMatch'
+import { fetchAiSets, savedAiSets } from '../../lib/columnMatchAi'
 import { buildColumnQuestion, COLUMN_KEY, columnStats, comboText, FIRST_LABELS, NONE, SECOND_LABELS, type ColumnQuestion } from '../../lib/columnMatch'
 
 export default function ColumnMatch() {
+  const [aiSets, setAiSets] = useState(savedAiSets)
   return (
     <SolutionQuizGame
       gameId={COLUMN_KEY}
       title="Match the Columns"
       intro="Join the first parts in Column I to the second parts in Column II so that each makes a correct sentence, then choose the best combination. Sometimes all three match, sometimes only one or two do."
-      bank={COLUMN_SETS}
+      bank={[...COLUMN_SETS, ...aiSets]}
       buildQuestion={(set) => buildColumnQuestion(set)}
       stats={columnStats}
+      more={{
+        label: '✨ New AI questions',
+        loadingLabel: 'Writing and checking new questions…',
+        note: `${aiSets.length ? `${aiSets.length} AI ${aiSets.length === 1 ? 'question is' : 'questions are'} saved in “All questions”. ` : ''}The AI writes new ones and other AI checks look for mistakes, but one can still slip through. It may take up to a minute.`,
+        load: async () => {
+          const fresh = await fetchAiSets()
+          setAiSets(savedAiSets())
+          return fresh
+        },
+      }}
       renderQuestion={(q) => (
         <>
           <p className="mb-4 text-sm text-slate-500 dark:text-slate-400">Which combination makes grammatically correct and meaningful sentences?</p>

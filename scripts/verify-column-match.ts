@@ -59,3 +59,57 @@ if (process.argv.includes('--cross')) {
     set.rows.forEach((a, i) => set.rows.forEach((b, j) => (i !== j || !a.matches) && console.log(`  ${a.first} ${b.second}`)))
   }
 }
+
+/* AI-written sets: the server's checks (no network) and the browser's store */
+{
+  // @ts-expect-error plain JS module without types
+  const ai = await import('../api/_lib/columnMatch.js')
+  const raw = { rows: COLUMN_SETS[0].rows }
+  const change = (row: object) => ({ rows: [{ ...raw.rows[0], ...row }, raw.rows[1], raw.rows[2]] })
+  assert(ai.cleanSets({ sets: COLUMN_SETS.slice(0, 24) }).length >= 22, 'nearly all built-in sets pass the format check (a few explain "Column II", which AI sets may not)')
+  assert.equal(ai.cleanSets({ sets: COLUMN_SETS.slice(32) }).length, 0, 'a row that fits nothing needs its corrected sentence')
+  const faulty = { first: 'Each of the essays', second: 'were checked twice before noon.', rightFirst: 'Each of the essays', rightSecond: 'was checked twice before noon.', matches: false, why: 'Each of takes a singular verb.' }
+  assert.equal(ai.cleanSets({ sets: [change(faulty)] }).length, 0, 'both halves must differ from the corrected ones')
+  const withFix = ai.cleanSets({ sets: [change({ ...faulty, first: 'Each of the essay' })] })
+  assert.equal(withFix.length, 1)
+  const proof = ai.joinedSentences(withFix)
+  assert.equal(proof.length, 12)
+  assert.equal(proof.filter((s: { right: boolean }) => s.right).map((s: { text: string }) => s.text).includes('Each of the essays was checked twice before noon.'), true)
+  assert.equal(ai.finish(withFix[0])[0].why, 'Each of takes a singular verb. Correct: "Each of the essays was checked twice before noon."')
+  assert(!('fix' in ai.finish(withFix[0])[0]))
+  assert.equal(ai.cleanSets({ sets: [raw, raw] }).length, 1, 'a repeated set is dropped')
+  assert.equal(ai.cleanSets({ sets: [change({ first: 'The end...' })] })[0][0].first, 'The end')
+  for (const bad of [{ first: '' }, { second: 'Starts big.' }, { matches: 'yes' }, { why: 'See column two here.' }, { first: raw.rows[1].first }, { second: '<b>x</b> y.' }]) assert.equal(ai.cleanSets({ sets: [change(bad)] }).length, 0, JSON.stringify(bad))
+  assert.equal(ai.cleanSets(null).length, 0)
+
+  const sets = COLUMN_SETS.slice(20, 26).map((s) => s.rows)
+  const sentences: { set: number; text: string; right: boolean }[] = ai.joinedSentences(sets)
+  const numbers = (test: (s: (typeof sentences)[number]) => boolean) => sentences.flatMap((s, i) => (test(s) ? [i + 1] : []))
+  assert.equal(sentences.length, 54)
+  assert.equal(sentences.filter((s) => s.right).length, sets.flat().filter((r) => r.matches).length)
+  const intended = numbers((s) => s.right)
+  assert.deepEqual(ai.agreedSets(6, sentences, { good: intended, doubtful: [] }), [0, 1, 2, 3, 4, 5])
+  const extra = sentences.findIndex((s) => !s.right && s.set === 2) + 1
+  assert.deepEqual(ai.agreedSets(6, sentences, { good: [...intended, extra] }), [0, 1, 3, 4, 5], 'a second right pair spoils a set')
+  assert.deepEqual(ai.agreedSets(6, sentences, { good: intended, doubtful: [extra] }), [0, 1, 3, 4, 5], 'so does a doubtful one')
+  const missed = intended.find((n) => sentences[n - 1].set === 4)
+  assert.deepEqual(ai.agreedSets(6, sentences, { good: intended.filter((n) => n !== missed) }), [0, 1, 2, 3, 5], 'and a refused key')
+  assert(!ai.judgePrompt(sentences).includes('matches') && !/undefined/.test(ai.writePrompt()), 'prompts')
+
+  const memory = new Map<string, string>()
+  Object.assign(globalThis, { localStorage: { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => void memory.set(k, v) } })
+  const store = await import('../src/lib/columnMatchAi')
+  const { collectionForKey, parseCollection } = await import('../src/lib/sync/collections')
+  const make = (n: number) => ({ id: `ai-${n.toString(16).padStart(12, '0')}`, rows: COLUMN_SETS[n % 36].rows })
+  memory.set('prepbuddy:column-match:stats', JSON.stringify({ '3': { at: 'x' }, [make(0).id]: { at: 'x' } }))
+  for (let i = 0; i <= store.MAX_SAVED; i++) store.saveAiSets([make(i)], new Date(2026, 0, 1, 0, i).toISOString())
+  assert.equal(store.savedAiSets().length, store.MAX_SAVED)
+  assert.equal(store.savedAiSets()[0].id, make(store.MAX_SAVED).id, 'newest first')
+  assert.deepEqual(Object.keys(JSON.parse(memory.get('prepbuddy:column-match:stats')!)), ['3'], 'results of dropped sets are removed')
+  const key = 'prepbuddy:column-match-ai:stats'
+  const entries = parseCollection(collectionForKey(key)!, memory.get(key)!)!
+  assert.equal(entries.size, store.MAX_SAVED, 'the sets are synced')
+  assert([...entries.values()].every((e) => JSON.stringify(e.value).length <= 1500), 'a set is too big for the sync')
+  buildColumnQuestion(store.savedAiSets()[0])
+  console.log('OK: AI sets')
+}
