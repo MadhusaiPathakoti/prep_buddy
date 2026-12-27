@@ -20,12 +20,14 @@ interface PlayProps {
   gameId: string
   /** The result list: one line per chapter, or per rule for a game about one chapter. */
   groupBy?: 'topic' | 'rule'
+  /** Called once when the game ends, with the rounds played and whether each was right. */
+  onFinish?: (rounds: Round[], right: boolean[]) => void
   onAgain: () => void
   onExit: () => void
 }
 
-/** The playing screen shared by the revision game and the question tag game: lives, timer, points, then the result. */
-export default function GamePlay({ rounds, timed, gameId, groupBy = 'topic', onAgain, onExit }: PlayProps) {
+/** The playing screen shared by the revision game, the question tag game and the verb forms game: lives, timer, points, then the result. */
+export default function GamePlay({ rounds, timed, gameId, groupBy = 'topic', onFinish, onAgain, onExit }: PlayProps) {
   const [index, setIndex] = useState(0)
   const [answers, setAnswers] = useState<Answer[]>([])
   const [over, setOver] = useState(false)
@@ -59,6 +61,10 @@ export default function GamePlay({ rounds, timed, gameId, groupBy = 'topic', onA
     if (lost >= LIVES || index === rounds.length - 1) {
       const correct = answers.filter((a) => a.ok).length
       addSession(gameId, { date: new Date().toISOString(), correct, wrongAttempts: lost, skipped: 0, total: answers.length, timeMs: Date.now() - startedAt })
+      onFinish?.(
+        rounds.slice(0, answers.length),
+        answers.map((a) => a.ok),
+      )
       setOver(true)
     } else {
       setLeft(secondsFor(rounds[index + 1]))

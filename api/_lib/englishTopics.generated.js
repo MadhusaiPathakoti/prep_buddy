@@ -214,6 +214,61 @@ export default {
    }
   ]
  },
+ "verb-forms": {
+  "title": "Verb Forms",
+  "group": "grammar",
+  "rules": [
+   {
+    "id": "look-alike",
+    "title": "Look-alike verbs",
+    "say": "Some verbs look or sound alike but are different words with different forms. Decide the **meaning** first. Water flows, birds fly, and people flee.",
+    "pattern": "fly, flew, flown;  flow, flowed, flowed;  flee, fled, fled",
+    "trap": "\"Overflown\" is used for water. Overflow comes from flow, so it is \"overflowed\"."
+   },
+   {
+    "id": "two-meanings",
+    "title": "One word, two meanings",
+    "say": "The same spelling can be two verbs, and each has its own forms. A prisoner is **hanged**, but a picture is **hung**. A lost key is **found**, but a school is **founded**.",
+    "pattern": "find, found, found;  found (establish), founded, founded",
+    "trap": "The form is a real word, so it looks right. Only the meaning shows the mistake."
+   },
+   {
+    "id": "no-change",
+    "title": "All three forms the same",
+    "say": "Some short verbs, mostly ending in -t or -d, **never change**: cut, put, hit, hurt, cost, cast, burst, shut, let, set, spread, split, read.",
+    "pattern": "cut, cut, cut;  cost, cost, cost;  burst, burst, burst",
+    "trap": "An -ed is added: costed, bursted, casted, hurted."
+   },
+   {
+    "id": "same-past",
+    "title": "Past and third form the same",
+    "say": "In this big group the second and third forms are **the same word**: bring, brought, brought. Learn them in families: -ought and -aught, -ept, -ent, -old.",
+    "pattern": "catch, caught, caught;  keep, kept, kept;  send, sent, sent;  sell, sold, sold",
+    "trap": "An -ed is added to the plain form: catched, teached, seeked, payed."
+   },
+   {
+    "id": "back-to-first",
+    "title": "Third form goes back to the first",
+    "say": "In **come, become, overcome** and **run**, only the past changes. The third form is the plain form again.",
+    "pattern": "come, came, come;  run, ran, run",
+    "trap": "The past form is used after has or have: \"has came\", \"has ran\"."
+   },
+   {
+    "id": "i-a-u",
+    "title": "The i, a, u family",
+    "say": "These verbs change their vowel in the order **i, a, u**: begin, began, begun. The u form always needs a helper.",
+    "pattern": "drink, drank, drunk;  ring, rang, rung;  swim, swam, swum",
+    "trap": "The a and u forms are exchanged: \"has began\", or \"he begun\"."
+   },
+   {
+    "id": "all-different",
+    "title": "Three different forms",
+    "say": "Many common verbs have three different forms, and the third often ends in **-n** or **-en**: break, broke, broken. Never use the third form alone or the past form after a helper.",
+    "pattern": "go, went, gone;  write, wrote, written;  take, took, taken",
+    "trap": "\"Has went\", \"has wrote\", \"I seen\", \"he done\"."
+   }
+  ]
+ },
  "conditionals": {
   "title": "Conditionals & Subjunctive",
   "group": "grammar",

@@ -21,11 +21,12 @@ import subjectVerb from './subjectVerb'
 import tenses from './tenses'
 import type { Topic } from './types'
 import usage from './usage'
+import verbForms from './verbForms'
 import voice from './voice'
 import wordSwap from './wordSwap'
 import wordUsage from './wordUsage'
 
-export const GRAMMAR_TOPICS: Topic[] = [subjectVerb, prepositions, tenses, conditionals, nouns, conjunctions, inversion, adjectives, parallelism, voice, articles, nonFinite, usage, pronouns, speech, questionTags]
+export const GRAMMAR_TOPICS: Topic[] = [subjectVerb, prepositions, tenses, verbForms, conditionals, nouns, conjunctions, inversion, adjectives, parallelism, voice, articles, nonFinite, usage, pronouns, speech, questionTags]
 export const EXAM_TOPICS: Topic[] = [reading, errorSpotting, paraJumble, cloze, fillers, wordUsage, wordSwap]
 export const TOPICS: Topic[] = [...GRAMMAR_TOPICS, ...EXAM_TOPICS]
 

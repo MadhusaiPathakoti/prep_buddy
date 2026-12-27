@@ -5,6 +5,7 @@ import { ERRORS_STUDIED, EVIDENCE, EXAMS_COVERED, PAPERS_STUDIED, SHIFTS_STUDIED
 import type { Topic } from '../../data/englishSubject/types'
 import { learntTopics, statsByTopic, type TopicStats } from '../../lib/englishSubject/progress'
 import { TAG_TOPIC } from '../../lib/englishSubject/tagGame'
+import { VERB_TOPIC } from '../../lib/englishSubject/verbGame'
 import { BASE, card, greyBtn, heading, PriorityChip, primaryBtn, quiet } from './shared'
 
 export default function SubjectHome() {
@@ -43,6 +44,9 @@ export default function SubjectHome() {
             )}
             <Link to={`${BASE}/${TAG_TOPIC}/game`} className={greyBtn}>
               🎯 Question tag game
+            </Link>
+            <Link to={`${BASE}/${VERB_TOPIC}/game`} className={greyBtn}>
+              🎯 Verb forms game
             </Link>
           </div>
         </div>

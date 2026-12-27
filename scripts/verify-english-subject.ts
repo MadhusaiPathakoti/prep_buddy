@@ -125,6 +125,42 @@ for (const rule of tags.TAG_RULES) {
 const mixedTags = tags.buildTagGame(tags.TAG_RULES, 'mixed', 20)
 check(mixedTags.filter((r) => r.kind === 'judge').length === 10 && new Set(mixedTags.map((r) => r.ruleId)).size === 10, 'a mixed tag game does not cover both kinds and every rule')
 
+/* verb forms: list and game */
+const { VERB_FORMS } = await import('../src/data/verbForms')
+const vg = await import('../src/lib/englishSubject/verbGame')
+const verbTopic = topicById(vg.VERB_TOPIC)!
+check(new Set(VERB_FORMS.map((v) => v.id)).size === VERB_FORMS.length, 'verb ids repeat')
+check(verbTopic.rules.every((r) => VERB_FORMS.some((v) => v.group === r.id)) && VERB_FORMS.every((v) => verbTopic.rules.some((r) => r.id === v.group)), 'verb groups differ from the chapter rules')
+const PAST_CLUE = /yesterday|\blast\b|\bago\b|\bIn? \d{4}|this morning|in those days|before (she|he|the)/i
+for (const v of VERB_FORMS) {
+  check(!!v.base && !!v.past && !!v.third && !!v.meaning, `${v.id}: a form is missing`)
+  for (const [text, form] of [[v.pastExample, v.past], [v.thirdExample, v.third]]) check(text.split('[').length === 2 && text.includes(`[${form}]`) && /^[A-Z].*\.$/.test(text), `${v.id}: bad example "${text}"`)
+  check(PAST_CLUE.test(v.pastExample), `${v.id}: no past-time clue in "${v.pastExample}"`)
+  check(/\b(has|have|had)\b.*\[/.test(v.thirdExample), `${v.id}: no helper in "${v.thirdExample}"`)
+  if (v.group === 'no-change') check(v.base === v.past && v.past === v.third, `${v.id}: wrong group`)
+  if (v.group === 'same-past') check(v.past === v.third && v.base !== v.past, `${v.id}: wrong group`)
+  if (v.group === 'back-to-first') check(v.base === v.third && v.base !== v.past, `${v.id}: wrong group`)
+}
+check(vg.PLAYABLE.length >= VERB_FORMS.length - 5, 'too many verbs cannot be asked')
+for (const mode of ['judge', 'fill', 'forms', 'mixed'] as const) {
+  for (let i = 0; i < 30; i++) {
+    const rounds = vg.buildVerbGame(VERB_FORMS, mode, vg.PLAYABLE.length, {})
+    check(rounds.length === vg.PLAYABLE.length && new Set(rounds.map((r) => r.id)).size === rounds.length, `verb game ${mode}: ${rounds.length} rounds`)
+    for (const r of rounds) {
+      if (r.kind === 'judge') check(r.pair[0] !== r.pair[1] && r.sentence === r.pair[r.isRight ? 1 : 0] && !/[[\]]|undefined/.test(r.pair.join()), `bad verb round ${r.id}`)
+      if (r.kind === 'exam') check(r.item.options.length >= 3 && new Set(r.item.options).size === r.item.options.length && r.item.answer >= 0 && !/undefined/.test(r.item.options.join()), `bad verb options ${r.id}: ${r.item.options}`)
+    }
+  }
+}
+const flow = VERB_FORMS.find((v) => v.id === 'overflow')!
+check(vg.temptingForms(flow, 'past').includes('overflown') && !vg.temptingForms(flow, 'past').includes('overflowed'), 'overflown must be wrong')
+const few = vg.buildVerbGame(VERB_FORMS.slice(0, 3), 'judge', 10, {})
+check(few.length === 6, 'three verbs give six sentences')
+vg.recordVerbGame(few, few.map((r) => !r.id.startsWith('flow|')))
+check(vg.buildVerbGame(VERB_FORMS.slice(0, 3), 'judge', 1)[0].id.startsWith('flow|'), 'missed verbs do not come first')
+vg.verbStore.markLearned('fly')
+for (const key of ['prepbuddy:verb-forms:learn', 'prepbuddy:verb-forms:stats']) check((parseCollection(collectionForKey(key)!, memory.get(key) ?? null)?.size ?? 0) > 0, `${key} is not synced`)
+
 /* confusing words: bank, daily 10, favourites by date, quiz */
 const { CONFUSING_SETS: sets } = await import('../src/data/confusingWords')
 const conf = await import('../src/lib/englishSubject/confusing')

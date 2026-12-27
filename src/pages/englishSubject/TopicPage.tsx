@@ -6,6 +6,7 @@ import type { LessonRule, Pair, Topic } from '../../data/englishSubject/types'
 import { fetchExamples } from '../../lib/englishSubject/api'
 import { learntTopics, setTopicLearnt, statsByTopic } from '../../lib/englishSubject/progress'
 import { TAG_TOPIC } from '../../lib/englishSubject/tagGame'
+import { VERB_TOPIC } from '../../lib/englishSubject/verbGame'
 import { pathsOf } from '../../lib/englishSubject/paths'
 import { Rich } from '../../study/StudyBlocks'
 import NotFound from '../NotFound'
@@ -38,6 +39,16 @@ function Chapter({ topic }: { topic: Topic }) {
         <Link to={`${BASE}/${TAG_TOPIC}/game`} className={primaryBtn}>
           🎯 Tag game
         </Link>
+      )}
+      {topic.id === VERB_TOPIC && (
+        <>
+          <Link to={`${BASE}/${VERB_TOPIC}/list`} className={primaryBtn}>
+            📋 List of verbs
+          </Link>
+          <Link to={`${BASE}/${VERB_TOPIC}/game`} className={primaryBtn}>
+            🎯 Verb forms game
+          </Link>
+        </>
       )}
       <button type="button" aria-pressed={learnt} onClick={() => setLearnt(!!setTopicLearnt(topic.id, !learnt)[topic.id])} className={learnt ? 'rounded-xl bg-emerald-100 px-4 py-2.5 text-sm font-semibold text-emerald-700 transition hover:bg-emerald-200 dark:bg-emerald-500/20 dark:text-emerald-300' : greyBtn}>
         {index < 0 ? (learnt ? '✓ Rules learnt' : 'Mark rules as learnt') : learnt ? '✓ Chapter learnt' : 'Mark chapter as learnt'}

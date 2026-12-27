@@ -20,6 +20,7 @@ export const EVIDENCE: Record<string, Evidence> = {
   'subject-verb': { priority: 'Very high', seen: '27 of 82 grammar errors' },
   prepositions: { priority: 'High', seen: '9 of 82 grammar errors' },
   tenses: { priority: 'High', seen: '9 of 82 grammar errors, with voice' },
+  'verb-forms': { priority: 'High', seen: 'Counted together with tenses: 9 of 82 grammar errors' },
   conditionals: { priority: 'High', seen: '7 of 82 grammar errors' },
   nouns: { priority: 'High', seen: '6 of 82 grammar errors' },
   conjunctions: { priority: 'Medium', seen: '5 of 82 grammar errors' },
