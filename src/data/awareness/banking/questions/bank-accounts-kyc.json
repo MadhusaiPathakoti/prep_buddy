@@ -297,5 +297,69 @@
     "answer": 3,
     "explain": "It runs for 12 months and can be extended if the customer shows proof of having applied for an OVD.",
     "section": "kyc-process"
+  },
+  {
+    "id": "bank-accounts-kyc-24",
+    "q": "Which was the first depository set up in India?",
+    "options": ["NSDL", "CDSL", "SEBI", "NSCCL"],
+    "answer": 0,
+    "explain": "NSDL started in November 1996. CDSL followed in 1999.",
+    "section": "demat-depositories"
+  },
+  {
+    "id": "bank-accounts-kyc-25",
+    "q": "Through whom does an investor open a demat account?",
+    "options": ["The RBI", "A Depository Participant", "SEBI", "The stock exchange directly"],
+    "answer": 1,
+    "explain": "A Depository Participant (DP), such as a bank or broker, opens the account with NSDL or CDSL.",
+    "section": "demat-depositories"
+  },
+  {
+    "id": "bank-accounts-kyc-26",
+    "q": "Which account is used to place buy and sell orders for shares?",
+    "options": ["Demat account", "Escrow account", "Trading account", "EEFC account"],
+    "answer": 2,
+    "explain": "A trading account sends the orders. The demat account holds the shares.",
+    "section": "demat-depositories"
+  },
+  {
+    "id": "bank-accounts-kyc-27",
+    "q": "ICICI Bank has a dollar account with Citibank, New York. For Citibank, this account is a:",
+    "options": ["Nostro account", "Loro account", "Escrow account", "Vostro account"],
+    "answer": 3,
+    "explain": "It is Nostro (ours) for ICICI Bank and Vostro (yours) for Citibank.",
+    "section": "nostro-in-action"
+  },
+  {
+    "id": "bank-accounts-kyc-28",
+    "q": "When Bank of India refers to Bank of Japan's account with Bank of America, it calls it a:",
+    "options": ["Loro account", "Nostro account", "Vostro account", "Current account"],
+    "answer": 0,
+    "explain": "Loro means 'theirs': an account that a third bank holds.",
+    "section": "nostro-in-action"
+  },
+  {
+    "id": "bank-accounts-kyc-29",
+    "q": "How much can an NRI normally send abroad from an NRO account in a financial year, after tax?",
+    "options": ["US$ 2,50,000", "US$ 1 million", "US$ 5 million", "No limit"],
+    "answer": 1,
+    "explain": "The limit is US$ 1 million a year. US$ 2,50,000 is the LRS limit for residents.",
+    "section": "nri-accounts"
+  },
+  {
+    "id": "bank-accounts-kyc-30",
+    "q": "What is the maximum overdraft for an eligible Jan Dhan account holder?",
+    "options": ["₹2,000", "₹5,000", "₹10,000", "₹20,000"],
+    "answer": 2,
+    "explain": "The limit was raised from ₹5,000 to ₹10,000 in 2018.",
+    "section": "nomination-bsbd"
+  },
+  {
+    "id": "bank-accounts-kyc-31",
+    "q": "From which date did the revised BSBD account rules have to be followed by all banks?",
+    "options": ["1 November 2025", "4 December 2025", "1 January 2026", "1 April 2026"],
+    "answer": 3,
+    "explain": "The RBI issued the rules in December 2025. They took effect on 1 April 2026, or earlier if a bank adopted them.",
+    "section": "nomination-bsbd"
   }
 ]

@@ -250,18 +250,18 @@
   },
   {
     "id": "financial-inclusion-24",
-    "q": "According to the book, what accidental insurance cover comes with a PMJDY account?",
-    "options": ["₹25,000", "₹50,000", "₹3 lakh", "₹1 lakh"],
+    "q": "What accidental insurance cover comes with the RuPay card for PMJDY accounts opened after 28 August 2018?",
+    "options": ["₹50,000", "₹1 lakh", "₹3 lakh", "₹2 lakh"],
     "answer": 3,
-    "explain": "The book gives ₹1 lakh as the accidental insurance cover under PMJDY. ₹3 lakh is not a feature of the scheme as described.",
+    "explain": "The cover was raised from ₹1 lakh to ₹2 lakh for accounts opened after 28 August 2018.",
     "section": "pmjdy"
   },
   {
     "id": "financial-inclusion-25",
-    "q": "After how many months of opening a PMJDY account does the holder become eligible for an overdraft of ₹5,000?",
+    "q": "After how many months of opening a PMJDY account does the holder become eligible for an overdraft?",
     "options": ["Six months", "Three months", "One year", "Two years"],
     "answer": 0,
-    "explain": "PMJDY account holders become eligible for a ₹5,000 overdraft after six months of opening the account.",
+    "explain": "Eligible holders can get an overdraft of up to ₹10,000 after six months of good operation. The limit was ₹5,000 until 2018.",
     "section": "pmjdy"
   },
   {
@@ -308,15 +308,15 @@
       "It allows unlimited withdrawals every month"
     ],
     "answer": 1,
-    "explain": "BSBDA has a zero minimum balance, limits withdrawals to four a month, and replaced all existing no-frills accounts under the 2012 RBI guidelines.",
+    "explain": "BSBDA has a zero minimum balance, allows at least four free withdrawals a month, and replaced all existing no-frills accounts under the 2012 RBI guidelines.",
     "section": "bsbda"
   },
   {
     "id": "financial-inclusion-30",
-    "q": "What is the maximum number of withdrawals (including ATM withdrawals) allowed in a month in a BSBDA?",
+    "q": "At least how many free withdrawals a month (including ATM withdrawals) must a bank allow in a BSBDA?",
     "options": ["Two", "Three", "Four", "Six"],
     "answer": 2,
-    "explain": "BSBDA holders are allowed a maximum of four withdrawals a month; deposits have no limit.",
+    "explain": "Banks must give at least four free withdrawals a month. UPI, IMPS, NEFT and RTGS are not counted, and deposits have no limit.",
     "section": "bsbda"
   },
   {
@@ -324,7 +324,7 @@
     "q": "In a Basic Savings Bank Deposit Account, the number of deposits that can be made in a month is",
     "options": ["Unlimited", "Four", "Eight", "Twelve"],
     "answer": 0,
-    "explain": "There is no limit on the number of deposits, but withdrawals are restricted to four a month.",
+    "explain": "There is no limit on the number of deposits. At least four withdrawals a month are free.",
     "section": "bsbda"
   },
   {

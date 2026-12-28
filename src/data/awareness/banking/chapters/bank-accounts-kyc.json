@@ -112,6 +112,20 @@
           "kind": "tip",
           "title": "Sweep in one line",
           "text": "Sweep = savings liquidity with fixed-deposit returns."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Two more account types",
+          "rows": [
+            [
+              "Salary account",
+              "A savings account into which an **employer pays salary**. It usually needs no minimum balance. If no salary comes for some months, the bank may turn it into a normal savings account."
+            ],
+            [
+              "Who uses which?",
+              "Savings: salaried people and families. Current: traders, firms, companies and trusts, who make many payments a day."
+            ]
+          ]
         }
       ]
     },
@@ -165,6 +179,18 @@
           "type": "mnemonic",
           "title": "BSBD numbers: 4 and 25",
           "phrase": "Four free withdrawals a month, twenty-five cheque leaves a year. Digital payments do not eat into the four."
+        },
+        {
+          "type": "callout",
+          "kind": "trap",
+          "title": "BSBD account or Jan Dhan?",
+          "text": "**BSBD** is the type of account; it was named in the RBI's **2012** rules. **PMJDY** is the government scheme of **2014** that opens such accounts and adds a RuPay card, **₹2 lakh** accident cover and an overdraft of up to **₹10,000**."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "Start date of the revised BSBD rules",
+          "text": "The RBI issued them in **December 2025**. They apply from **1 April 2026**, or earlier if a bank adopted them. Old BSBD customers get the new facilities **on request**."
         }
       ]
     },
@@ -226,6 +252,12 @@
           "kind": "remember",
           "title": "Maturity notice",
           "text": "NBFCs must tell the depositor about maturity at least **14 days** in advance. These rules apply from 1 January 2025."
+        },
+        {
+          "type": "callout",
+          "kind": "fact",
+          "title": "What counts as an emergency?",
+          "text": "For an NBFC deposit, an emergency means a **medical emergency** or a **natural disaster** notified by the government. The rules cover NBFCs and housing finance companies. **No interest** is paid on money taken out in the first three months."
         }
       ]
     },
@@ -292,6 +324,182 @@
           "type": "mnemonic",
           "title": "N-V-L",
           "phrase": "Nostro = Ours, Vostro = Yours, Loro = Theirs. Say it as ours, yours, theirs."
+        }
+      ]
+    },
+    {
+      "id": "demat-depositories",
+      "title": "Demat Accounts and Depositories",
+      "icon": "📁",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "**Demat** is short for **dematerialised**. Paper share certificates are turned into electronic records, so there is less paperwork, no risk of losing a certificate, and faster transfer."
+        },
+        {
+          "type": "steps",
+          "title": "How to open a demat account",
+          "items": [
+            "Choose a **Depository Participant (DP)**, such as a bank or a broker.",
+            "Fill in the account opening form.",
+            "Give the documents: PAN, address proof, bank proof and the KYC form.",
+            "The DP verifies the details.",
+            "The account is opened."
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Demat account or trading account?",
+          "headers": [
+            "Point",
+            "Demat account",
+            "Trading account"
+          ],
+          "rows": [
+            [
+              "Job",
+              "**Holds** shares and other securities",
+              "**Buys and sells** them"
+            ],
+            [
+              "Like a",
+              "Locker",
+              "Shop counter"
+            ],
+            [
+              "Shows",
+              "What you own on a date",
+              "The deals you made"
+            ],
+            [
+              "Link",
+              "Receives the shares you bought",
+              "Sends your orders to the stock exchange"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "title": "India's two depositories",
+          "headers": [
+            "Point",
+            "NSDL",
+            "CDSL"
+          ],
+          "rows": [
+            [
+              "Full form",
+              "National Securities Depository Limited",
+              "Central Depository Services (India) Limited"
+            ],
+            [
+              "Started",
+              "**November 1996**; the **first** depository",
+              "**1999**; the second"
+            ],
+            [
+              "Headquarters",
+              "Mumbai",
+              "Mumbai"
+            ],
+            [
+              "Linked with",
+              "National Stock Exchange (NSE)",
+              "Bombay Stock Exchange (BSE)"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "title": "NSDL and CDSL",
+          "phrase": "N comes first: NSDL with NSE in 96. C follows: CDSL with BSE in 99.",
+          "letters": [
+            [
+              "N",
+              "NSDL: 1996, NSE"
+            ],
+            [
+              "C",
+              "CDSL: 1999, BSE"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nostro-in-action",
+      "title": "Escrow, Nostro and Rupee Trade: How They Work",
+      "icon": "🔄",
+      "blocks": [
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Escrow account",
+          "items": [
+            [
+              "Buyer",
+              "Pays into the escrow account"
+            ],
+            [
+              "Third party",
+              "Keeps the money safe"
+            ],
+            [
+              "Conditions met",
+              "Goods or papers are delivered"
+            ],
+            [
+              "Seller",
+              "Gets the money"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "**One account, two names.** ICICI Bank keeps a dollar account with Citibank, New York. ICICI calls it **Nostro** (ours). Citibank calls the same account **Vostro** (yours). A bank uses a Nostro account in a country where it has no branch."
+        },
+        {
+          "type": "keyvalue",
+          "title": "Loro: a third bank's view",
+          "rows": [
+            [
+              "The set-up",
+              "Bank of India and Bank of Japan both have dollar accounts with Bank of America"
+            ],
+            [
+              "Loro",
+              "When Bank of India talks about **Bank of Japan's** account with Bank of America, it is a **Loro** (theirs) account"
+            ]
+          ]
+        },
+        {
+          "type": "figure",
+          "kind": "flow",
+          "title": "Rupee trade through a Vostro account",
+          "items": [
+            [
+              "Indian importer",
+              "Pays in rupees"
+            ],
+            [
+              "Vostro account",
+              "Foreign bank's rupee account in India"
+            ],
+            [
+              "Rupees stay there",
+              "Until an Indian exporter is to be paid"
+            ],
+            [
+              "Indian exporter",
+              "Is paid in rupees"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "title": "Why is it useful?",
+          "text": "India can trade with a partner country without using **US dollars**. Money received for India's imports pays for India's exports."
         }
       ]
     },
@@ -364,6 +572,28 @@
           "type": "mnemonic",
           "title": "O-E-F",
           "phrase": "Ordinary = Own-country income, External = Earned abroad, Foreign currency = Fixed deposit."
+        },
+        {
+          "type": "keyvalue",
+          "title": "More about NRI accounts",
+          "rows": [
+            [
+              "Who can open them",
+              "Non-Resident Indians (NRIs) and Persons of Indian Origin (PIOs)"
+            ],
+            [
+              "Taking money out of NRO",
+              "Up to **US$ 1 million** in a financial year, after paying tax"
+            ],
+            [
+              "Foreign money put in NRO or NRE",
+              "Is changed into **rupees** at the day's rate"
+            ],
+            [
+              "FCNR",
+              "Stays in foreign currency, so a fall in the rupee does not hurt the depositor"
+            ]
+          ]
         }
       ]
     },
@@ -493,7 +723,10 @@
     "Re-KYC: high risk 2 years, medium 8 years, low 10 years.",
     "V-CIP is treated at par with face-to-face KYC; the KYC Identifier comes from CKYCR.",
     "Small account: opened without an OVD, valid for 12 months.",
-    "An account with no customer transaction for over two years becomes inoperative."
+    "An account with no customer transaction for over two years becomes inoperative.",
+    "Demat holds shares; a trading account buys and sells them. NSDL (1996, NSE) was first; CDSL (1999, BSE) was second.",
+    "ICICI's Nostro with Citibank is Citibank's Vostro. A third bank's account is Loro.",
+    "NRO: up to US$ 1 million a year can be sent abroad after tax. NRE and FCNR are fully repatriable."
   ],
   "mindmap": {
     "center": "Accounts & KYC",

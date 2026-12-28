@@ -206,8 +206,8 @@
           "items": [
             "Bank account with no minimum balance.",
             "RuPay debit card.",
-            "Accidental insurance cover of ₹1 lakh (as per the book).",
-            "Overdraft of ₹5,000 after six months of opening the account.",
+            "Accidental insurance cover of **₹2 lakh** with the RuPay card, for accounts opened after 28 August 2018 (₹1 lakh for older accounts).",
+            "Overdraft of up to **₹10,000** after six months of good operation, for eligible holders aged 18 to 65.",
             "Funds transfer and balance check through a normal phone (not just smartphones), using technology introduced with NPCI.",
             "Mobile banking for the poor through the National Unified USSD Platform (NUUP), on which all banks and mobile companies came together."
           ]
@@ -226,17 +226,17 @@
           "type": "callout",
           "kind": "trap",
           "title": "Do not mix the numbers",
-          "text": "In the book, PMJDY accident cover is ₹1 lakh and the overdraft is ₹5,000 after six months. The ₹3 lakh figure seen in some option lists is wrong for this scheme."
+          "text": "The accident cover rose from ₹1 lakh to **₹2 lakh** and the overdraft from ₹5,000 to **₹10,000** in 2018. Older books still print the old figures. ₹3 lakh is wrong for this scheme."
         },
         {
           "type": "mnemonic",
           "title": "PMJDY package: ZRAO",
-          "phrase": "Zero balance, RuPay card, Accident cover ₹1 lakh, Overdraft ₹5,000 after 6 months.",
+          "phrase": "Zero balance, RuPay card, Accident cover ₹2 lakh, Overdraft ₹10,000 after 6 months.",
           "letters": [
             ["Z", "Zero minimum balance account"],
             ["R", "RuPay debit card"],
-            ["A", "Accidental insurance ₹1 lakh"],
-            ["O", "Overdraft ₹5,000 after 6 months"]
+            ["A", "Accidental insurance ₹2 lakh"],
+            ["O", "Overdraft up to ₹10,000 after 6 months"]
           ]
         }
       ]
@@ -256,7 +256,7 @@
           "rows": [
             ["Services", "Deposit and withdrawal of cash at the branch, free ATM-cum-debit card, receipt of money through electronic channels, and deposit or collection of cheques drawn by Central and State Government agencies."],
             ["Deposits", "No limit on the number of deposits in a month."],
-            ["Withdrawals", "Maximum four in a month, including ATM withdrawals."],
+            ["Withdrawals", "**At least four free** in a month, including ATM withdrawals. UPI, IMPS, NEFT and RTGS are not counted (rules in force from 1 April 2026; earlier the limit was a maximum of four)."],
             ["Inoperative account", "No charge is levied for non-operation or activation of an inoperative account."],
             ["One per bank", "The holder cannot open any other savings account in that bank; an existing one must be closed within 30 days of opening a BSBDA."],
             ["Other deposits", "The holder may still have term (fixed) deposits, recurring deposits etc. in the same bank."]
@@ -266,15 +266,15 @@
           "type": "callout",
           "kind": "remember",
           "title": "BSBDA numbers",
-          "text": "Zero minimum balance | 4 withdrawals a month | unlimited deposits | one BSBDA per person per bank | close other savings account within 30 days | 2012 RBI guidelines."
+          "text": "Zero minimum balance | at least 4 free withdrawals a month | unlimited deposits | one BSBDA per person per bank | close other savings account within 30 days | 2012 RBI guidelines."
         },
         {
           "type": "mnemonic",
           "title": "BSBDA numbers: 0-4-1-30",
-          "phrase": "Zero balance, Four withdrawals, One account, Thirty days to close the rest.",
+          "phrase": "Zero balance, Four free withdrawals, One account, Thirty days to close the rest.",
           "letters": [
             ["0", "Zero minimum balance"],
-            ["4", "Maximum withdrawals per month (ATM included)"],
+            ["4", "Minimum free withdrawals per month (ATM included)"],
             ["1", "Only one BSBDA per bank; no other savings account there"],
             ["30", "Days to close an existing savings account"]
           ]
@@ -545,8 +545,8 @@
     "Swabhiman covers habitations above 2,000 population in plains and above 1,000 in north-eastern and hilly states.",
     "KCC was introduced by NABARD in 1998-99; Lead Bank Scheme 1969; Lead Bank Officer 1979; Local Area Banks 1996.",
     "Interest subvention example: textile 10 % minus 2 % = 8 %; agriculture 10 % minus 4 % = 6 %.",
-    "PMJDY (Dept of Financial Services): zero balance, RuPay card, ₹1 lakh accident cover, ₹5,000 overdraft after 6 months.",
-    "BSBDA: zero minimum balance, max 4 withdrawals a month, one per bank, close other savings account within 30 days.",
+    "PMJDY (Dept of Financial Services): zero balance, RuPay card, ₹2 lakh accident cover, overdraft up to ₹10,000 after 6 months.",
+    "BSBDA: zero minimum balance, at least 4 free withdrawals a month, one per bank, close other savings account within 30 days.",
     "Payments banks accept deposits but do not lend; small finance banks do both; both stem from the Nachiket Mor Committee.",
     "Khan Commission 2004 (RBI); Rangarajan Committee 2006 (Government); Nachiket Mor Sept 2013 (RBI); Deepak Mohanty 15 July 2015 (RBI).",
     "Four causes of exclusion: collateral, poor credit absorption, inadequate reach of institutions, weak community network.",
@@ -573,11 +573,11 @@
       },
       {
         "label": "PMJDY",
-        "children": ["Zero balance", "RuPay card", "Accident cover ₹1 lakh", "Overdraft ₹5,000", "NUUP mobile banking"]
+        "children": ["Zero balance", "RuPay card", "Accident cover ₹2 lakh", "Overdraft up to ₹10,000", "NUUP mobile banking"]
       },
       {
         "label": "BSBDA",
-        "children": ["Zero minimum balance", "Four withdrawals a month", "One account per bank", "Replaced no-frills accounts"]
+        "children": ["Zero minimum balance", "4 free withdrawals a month", "One account per bank", "Replaced no-frills accounts"]
       },
       {
         "label": "Special banks",
