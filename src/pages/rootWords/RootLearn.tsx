@@ -1,13 +1,14 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { getRootProgress, getTodayRoots, newTodayRoots, ROOT_DAILY_SIZES, setRootDailySize, type Root } from '../../lib/rootWords'
+import { getRootProgress, getTodayRoots, newTodayRoots, ROOT_DAILY_SIZES, type Root } from '../../lib/rootWords'
+import { onUserDataApplied } from '../../lib/sync/userDataSync'
 import { Loading, Page, RootFamily, RootHeader } from './RootCard'
 import { card, chip, primaryBtn, secondaryBtn } from './ui'
 import { useRoots } from './useRoots'
 
 /**
  * Learn today: a few new roots (1 to 5) a day, one at a time, each with its whole family of words. The player marks a root
- * completed when they know it, or stars it to revise; today's set stays the same all day.
+ * completed when they know it, or stars it to revise; today's set stays the same all day, on every device of the account.
  */
 export default function RootLearn() {
   const { roots, error, favorites, progress, setProgress, toggleStar, toggleCompleted } = useRoots()
@@ -17,6 +18,20 @@ export default function RootLearn() {
   const [index, setIndex] = useState(0)
   // null until the player moves: then a set already fully marked opens on its summary
   const [finishedState, setFinished] = useState<boolean | null>(null)
+
+  // another device's changes arrived while this page is open: show the same set
+  const shown = ids?.join(',')
+  useEffect(
+    () =>
+      onUserDataApplied(({ changed }) => {
+        const set = roots && changed > 0 ? getTodayRoots(roots) : null
+        if (!set || set.join(',') === shown) return
+        setIds(set)
+        setIndex(0)
+        setFinished(null)
+      }),
+    [roots, shown],
+  )
 
   if (!roots || !ids) {
     return (
@@ -33,8 +48,8 @@ export default function RootLearn() {
   const left = roots.filter((r) => !progress.learned[r.id] && !favorites.has(r.id)).length
 
   function changeSize(size: number) {
-    setProgress(setRootDailySize(size))
-    setIds(newTodayRoots(roots!, size, getRootProgress()))
+    setIds(newTodayRoots(roots!, size))
+    setProgress(getRootProgress())
     setIndex(0)
     setFinished(false)
   }

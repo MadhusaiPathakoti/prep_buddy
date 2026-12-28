@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { getFavorites, toggleFavorite, type FavoriteMap } from '../../lib/favorites'
 import { getRootProgress, loadRoots, ROOT_FAV_KEY, setRootCompleted, type Root, type RootProgress } from '../../lib/rootWords'
+import { onUserDataApplied } from '../../lib/sync/userDataSync'
 
 /** The roots (once loaded), the player's favourite and completed roots, and the two toggles. */
 export function useRoots() {
@@ -19,6 +20,17 @@ export function useRoots() {
       cancelled = true
     }
   }, [])
+
+  // stars and completed roots that arrive from another device
+  useEffect(
+    () =>
+      onUserDataApplied(({ changed }) => {
+        if (changed === 0) return
+        setFavorites(getFavorites(ROOT_FAV_KEY))
+        setProgress(getRootProgress())
+      }),
+    [],
+  )
 
   return {
     roots,

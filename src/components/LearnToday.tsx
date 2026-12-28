@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { getFavorites, toggleFavorite, type FavoriteMap } from '../lib/favorites'
+import { onUserDataApplied } from '../lib/sync/userDataSync'
 import { DAILY_SIZES, isNewWord, type LearnKey, type LearnProgress, type LearnStore } from '../lib/dailyLearn'
 
 export interface LearnItem {
@@ -18,7 +19,7 @@ export interface FavoriteControl {
 }
 
 interface LearnTodayProps<T extends LearnItem> {
-  /** The whole bank (alphabetical); today's words are picked from it at random. */
+  /** The whole bank (alphabetical); today's words are picked from all over it. */
   items: T[]
   store: LearnStore
   /** Key the bank's favourites are saved under. */
@@ -35,7 +36,7 @@ interface LearnTodayProps<T extends LearnItem> {
   noun?: string
   nounPlural?: string
   title?: string
-  /** The day's set never changes: always 10, no other sizes and no extra sets, and coming back shows the whole set again. */
+  /** The day's set never changes: always 10, no other sizes and no extra sets. */
   fixed?: boolean
 }
 
@@ -103,13 +104,14 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
     const favorites = getFavorites(favoritesKey)
     const starred = starredByKey(favorites)
     const set = store.getTodaySet(allIds, progress, starred)
-    // Coming back to a half-done set: only the words still new are dealt again. A set with none left opens on its summary.
+    // Coming back to a half-done set (maybe on another device): the same words, open at the first one still new. A set with none
+    // left opens on its summary.
     const left = set.filter((n) => isNewWord(n, progress.learned, starred))
     return {
       progress,
       favorites,
-      ids: left.length > 0 && !fixed ? left : set,
-      index: fixed ? Math.max(0, set.indexOf(left[0])) : 0,
+      ids: set,
+      index: Math.max(0, set.indexOf(left[0])),
       done: set.length > 0 && left.length === 0,
     }
   })
@@ -140,19 +142,35 @@ export default function LearnToday<T extends LearnItem>({ items, store, favorite
   }
 
   function startNewSet(size: number) {
-    const fresh = store.getProgress()
     const favs = getFavorites(favoritesKey)
-    setIds(store.buildTodaySet(allIds, fresh, size, starredByKey(favs)))
-    setProgress(fresh)
+    setIds(store.buildTodaySet(allIds, store.getProgress(), size, starredByKey(favs)))
+    setProgress(store.getProgress()) // read again: the size may be new
     setFavorites(favs)
     setIndex(0)
     setFinished(false)
   }
 
   function changeSize(size: number) {
-    setProgress(store.setDailySize(size))
     startNewSet(size)
   }
+
+  // Another device's changes arrived while this page is open: show the same set, and what was marked there.
+  useEffect(
+    () =>
+      onUserDataApplied(({ changed }) => {
+        if (changed === 0) return
+        const fresh = store.getProgress()
+        const favs = getFavorites(favoritesKey)
+        const set = store.getTodaySet(allIds, fresh, starredByKey(favs))
+        setProgress(fresh)
+        setFavorites(favs)
+        if (set.join(',') === setKey) return
+        setIds(set)
+        setIndex(0)
+        setFinished(false)
+      }),
+    [allIds, setKey], // eslint-disable-line react-hooks/exhaustive-deps -- the rest follows from these
+  )
 
   // Arrow keys move through the cards (unless the player is typing somewhere).
   useEffect(() => {

@@ -3,19 +3,18 @@
 // real etymology) into src/data/rootWords.json, which is loaded on demand so it stays out of the app's first download.
 //
 // What the player does is saved per root, in the same shapes as the other banks so it syncs to their account:
-//   prepbuddy:root-words:learn         {size, learned: {rootId: ISO time marked completed}}
+//   prepbuddy:root-words:learn         {learned: {rootId: ISO time marked completed}}
 //   prepbuddy:favorites:root-words     {rootId: ISO time starred}
-//   prepbuddy:root-words:learn-today   {date, ids}  today's roots (this browser only)
+//   prepbuddy:root-words-today:stats   the player's choices behind today's roots (see createDailyPlan in lib/dailyLearn)
 
 import { getFavorites } from './favorites'
-import { localDateKey } from './dailyLearn'
+import { createDailyPlan, localDateKey } from './dailyLearn'
 
 export const ROOT_FAV_KEY = 'root-words'
 const LEARN_KEY = 'prepbuddy:root-words:learn'
-const TODAY_KEY = 'prepbuddy:root-words:learn-today'
 
 export const ROOT_DAILY_SIZES = [1, 2, 3, 4, 5]
-const DEFAULT_SIZE = 3
+const plan = createDailyPlan(ROOT_FAV_KEY, ROOT_DAILY_SIZES, 3)
 
 export type SourceId = 'mnemonic' | 'hindu' | 'vocabulary' | 'wordbank' | 'usage'
 export const SOURCE_LABEL: Record<SourceId, string> = {
@@ -107,14 +106,13 @@ function writeJson(key: string, value: unknown) {
 
 export function getRootProgress(): RootProgress {
   const raw = readJson<Partial<RootProgress>>(LEARN_KEY, {})
-  const size = ROOT_DAILY_SIZES.includes(Number(raw.size)) ? Number(raw.size) : DEFAULT_SIZE
   const learned = raw.learned && typeof raw.learned === 'object' ? raw.learned : {}
-  return { size, learned }
+  return { size: plan.size(), learned }
 }
 
 function saveProgress(p: RootProgress): RootProgress {
   // keep anything else the record holds (the account sync stores the whole object)
-  writeJson(LEARN_KEY, { ...readJson<object>(LEARN_KEY, {}), ...p })
+  writeJson(LEARN_KEY, { ...readJson<object>(LEARN_KEY, {}), learned: p.learned })
   return p
 }
 
@@ -127,54 +125,27 @@ export function setRootCompleted(id: string, done: boolean): RootProgress {
   return saveProgress({ ...p, learned })
 }
 
-export const setRootDailySize = (size: number) => saveProgress({ ...getRootProgress(), size })
-
 // ─── today's roots ────────────────────────────────────────────────────────────
 
-const isToday = (iso: string | null | undefined) => !!iso && localDateKey(new Date(iso)) === localDateKey()
-
-function shuffle<T>(items: readonly T[]): T[] {
-  const a = [...items]
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[a[i], a[j]] = [a[j], a[i]]
-  }
-  return a
-}
-
-/** Roots neither completed nor starred (before today), in random order. */
-function freshRoots(roots: readonly Root[], progress: RootProgress, exclude: ReadonlySet<string> = new Set()): string[] {
-  const favs = getFavorites(ROOT_FAV_KEY)
-  return shuffle(roots.filter((r) => !exclude.has(r.id) && !progress.learned[r.id] && !favs.has(r.id)).map((r) => r.id))
-}
-
 /**
- * Today's roots: the same set all day, a new random set (of roots not yet completed or starred) each day. A root of the set
- * completed or starred before today is swapped for a new one; those marked today are the day's own work and stay.
+ * Today's roots: the same set all day and on every device of the account, another one each day. It holds no root completed or
+ * starred before today; those marked today are the day's own work and stay.
  */
 export function getTodayRoots(roots: readonly Root[], progress = getRootProgress()): string[] {
-  const valid = new Set(roots.map((r) => r.id))
-  const stored = readJson<{ date?: string; ids?: string[] } | null>(TODAY_KEY, null)
-  if (stored && stored.date === localDateKey() && Array.isArray(stored.ids) && stored.ids.length > 0) {
-    const favs = getFavorites(ROOT_FAV_KEY)
-    const known = (id: string) => (!!progress.learned[id] && !isToday(progress.learned[id])) || (favs.has(id) && !isToday(favs.get(id)))
-    const ids = stored.ids.filter((id) => valid.has(id))
-    const keep = ids.filter((id) => !known(id))
-    if (keep.length === ids.length && ids.length > 0) return ids
-    const fill = freshRoots(roots, progress, new Set(ids)).slice(0, ids.length - keep.length)
-    return saveToday([...keep, ...fill])
-  }
-  return newTodayRoots(roots, progress.size, progress)
+  const favs = getFavorites(ROOT_FAV_KEY)
+  return plan.today(
+    roots.map((r) => r.id),
+    (id) => {
+      const times = [progress.learned[id], favs.has(id) ? (favs.get(id) ?? '') : undefined].filter((t) => t !== undefined)
+      return times.length ? times.sort()[0] : null // the earlier of the two
+    },
+  )
 }
 
-/** Replaces today's set with `size` new random roots. */
-export function newTodayRoots(roots: readonly Root[], size: number, progress = getRootProgress()): string[] {
-  return saveToday(freshRoots(roots, progress).slice(0, size))
-}
-
-function saveToday(ids: string[]): string[] {
-  writeJson(TODAY_KEY, { date: localDateKey(), ids })
-  return ids
+/** Replaces today's set with `size` new roots, and keeps that size for the days to come. */
+export function newTodayRoots(roots: readonly Root[], size: number): string[] {
+  plan.choose(size)
+  return getTodayRoots(roots)
 }
 
 export const completedOn = (progress: RootProgress, day = localDateKey()) => Object.values(progress.learned).filter((iso) => localDateKey(new Date(iso)) === day).length

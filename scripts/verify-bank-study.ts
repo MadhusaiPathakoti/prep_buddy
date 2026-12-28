@@ -12,7 +12,7 @@ import { PHRASAL_VERBS_BANK } from '../src/data/phrasalVerbs'
 import { VOCAB_BANK } from '../src/data/vocabulary'
 import { WORD_BANK } from '../src/data/wordBank'
 import { buildReviseQuestions, createBankStudy, createStatsStore, examplesOf, pickRevisionEntries, tooSimilar } from '../src/lib/bankStudy'
-import { pickRandomUnlearned } from '../src/lib/dailyLearn'
+import { isNewWord } from '../src/lib/dailyLearn'
 import type { BankEntry } from '../src/lib/types'
 
 const mem = new Map<string, string>()
@@ -142,7 +142,7 @@ console.log('== Learn today with entry ids')
   study.learn.markLearned(set1[0])
   const p = study.learn.getProgress()
   check('learned entries are filed under their id', Object.keys(p.learned).join() === set1[0])
-  check('a learned entry is never picked again', pickRandomUnlearned(ids, p.learned, ids.length).every((id) => id !== set1[0]))
+  check('a learned entry does not count as new', ids.filter((id) => isNewWord(id, p.learned)).length === ids.length - 1 && !isNewWord(set1[0], p.learned))
   check('they are saved under prepbuddy:<bank>:learn (the key the account sync maps)', mem.has('prepbuddy:verify-bank:learn'))
   study.learn.unmarkLearned(set1[0])
   check('un-marking removes it', Object.keys(study.learn.getProgress().learned).length === 0)

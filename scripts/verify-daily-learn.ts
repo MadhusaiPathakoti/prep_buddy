@@ -3,7 +3,12 @@
 // until tomorrow, and separate banks keep separate progress.
 // Run: npx tsx scripts/verify-daily-learn.ts
 
-import { createLearnStore, localDateKey, pickRandomUnlearned } from '../src/lib/dailyLearn'
+import { createLearnStore, localDateKey, pickForSeed, type LearnKey, type StarredMap } from '../src/lib/dailyLearn'
+import { getFavorites } from '../src/lib/favorites'
+import { getTodayRoots, newTodayRoots, type Root } from '../src/lib/rootWords'
+import { createUserDataSync, type SyncStorage } from '../src/lib/sync/userDataSync'
+// @ts-expect-error plain JS module without types
+import { parseUserSyncBody, syncUserData } from '../api/_lib/userSync.js'
 
 // minimal in-memory localStorage
 const mem = new Map<string, string>()
@@ -12,6 +17,10 @@ const mem = new Map<string, string>()
   setItem: (k: string, v: string) => void mem.set(k, String(v)),
   removeItem: (k: string) => void mem.delete(k),
 }
+
+// a different seed for every draw, standing for different days
+let draw = 0
+const pickRandomUnlearned = (from: number[], learned: Record<string, string>, count: number, starred: StarredMap = new Map()) => pickForSeed(from, `draw-${draw++}`, count, (n) => !!learned[n] || starred.has(n))
 
 let failures = 0
 const fail = (msg: string) => {
@@ -64,10 +73,8 @@ console.log('== store')
   const p0 = store.getProgress()
   check('defaults: 10 words a day, nothing learned', p0.size === 10 && Object.keys(p0.learned).length === 0)
   check('setDailySize is saved', store.setDailySize(5).size === 5 && store.getProgress().size === 5)
-  check('an invalid saved size falls back to the default', (() => {
-    mem.set('prepbuddy:verify-a:learn', JSON.stringify({ size: 7, learned: {} }))
-    return store.getProgress().size === 10
-  })())
+  mem.set('prepbuddy:verify-a-today:stats', JSON.stringify({ plan: { at: new Date().toISOString(), date: localDateKey(), size: 7 } }))
+  check('an invalid saved size falls back to the default', store.getProgress().size === 10)
   store.setDailySize(10)
 
   const set1 = store.getTodaySet(ids)
@@ -92,15 +99,13 @@ console.log('== store')
   check('a fresh set excludes learned words', set2.every((n) => !set1.slice(0, 5).includes(n)))
   check('the fresh set is remembered for the day', store.getTodaySet(ids).join() === set2.join())
 
-  // a set from a previous day is replaced
-  mem.set('prepbuddy:verify-a:learn-today', JSON.stringify({ date: '2000-01-01', ids: [1, 2, 3] }))
+  // the choice of an earlier day only sets the size
+  const setPlan = (bank: string, plan: object) => mem.set(`prepbuddy:${bank}-today:stats`, JSON.stringify({ plan }))
+  setPlan('verify-a', { at: '2000-01-01T10:00:00.000Z', date: '2000-01-01', size: 5 })
   const fresh = store.getTodaySet(ids)
-  check('a new day builds a new random set', fresh.length === 10 && fresh.join() !== '1,2,3')
-  check("the new day's set is stored with today's date", JSON.parse(mem.get('prepbuddy:verify-a:learn-today') as string).date === localDateKey())
-
-  // ids that no longer exist in the bank are dropped from a stored set
-  mem.set('prepbuddy:verify-a:learn-today', JSON.stringify({ date: localDateKey(), ids: [1, 2, 9999] }))
-  check('unknown ids are dropped from a stored set', store.getTodaySet(ids).join() === '1,2')
+  check('a new day has a new set of the chosen size', fresh.length === 5 && !fresh.every((n) => set2.includes(n)))
+  store.setDailySize(10)
+  check('ids that left the bank are not dealt', store.getTodaySet(ids.slice(0, 50)).every((n) => n <= 50))
 
   // favourites are never given as new words
   const DAY = 24 * 60 * 60 * 1000
@@ -112,28 +117,107 @@ console.log('== store')
   check('never picks a favourite or a learned word', !leaked)
   mem.set('prepbuddy:verify-f:learn', JSON.stringify({ size: 10, learned: { 151: old, 152: now } }))
   const fav = createLearnStore('verify-f')
-  check('a new day has no favourites', fav.getTodaySet(ids, undefined, starred).every((n) => n > 152))
-  // a stored set holding favourites / words learned earlier gets them swapped, keeps the rest, and stays put afterwards
-  mem.set('prepbuddy:verify-f:learn-today', JSON.stringify({ date: localDateKey(), ids: [1, 2, 151, 152, 160, 161] }))
-  starred.set(161, now)
-  const swapped = fav.getTodaySet(ids, undefined, starred)
-  check('old favourites / learned words in a stored set are replaced', swapped.length === 6 && new Set(swapped).size === 6 && ![1, 2, 151].some((n) => swapped.includes(n)))
-  check('words marked or starred today, and new ones, stay in the set', swapped.slice(0, 3).join() === '152,160,161' && swapped.slice(3).every((n) => n > 152))
-  check('the repaired set is stable', fav.getTodaySet(ids, undefined, starred).join() === swapped.join())
-  mem.set('prepbuddy:verify-f:learn-today', JSON.stringify({ date: localDateKey(), ids: [1, 2, 3] }))
-  check('a stored set of only old favourites is rebuilt', fav.getTodaySet(ids, undefined, starred).every((n) => n > 152))
+  check('a new day has no favourites and no word learned before it', fav.getTodaySet(ids, undefined, starred).every((n) => n > 151)) // 152 was learned today
+  // words marked today are the day's own work: they stay; older marks never show up
+  const today = fav.getTodaySet(ids, undefined, starred)
+  const later = new Map(starred).set(today[1], now)
+  fav.markLearned(today[0])
+  check('marking or starring a word of the set does not change the set', fav.getTodaySet(ids, undefined, later).join() === today.join())
+  const swapped = fav.getTodaySet(ids, undefined, new Map(starred).set(today[2], old))
+  check('a mark from an earlier day (synced late) swaps only that word', !swapped.includes(today[2]) && today.filter((n) => swapped.includes(n)).length === 9)
   check('all starred -> nothing to learn', fav.buildTodaySet(ids, fav.getProgress(), 10, new Map(ids.map((n) => [n, null]))).length === 0)
 
   // learning the whole bank leaves nothing to pick
-  const all = Object.fromEntries(ids.map((n) => [n, new Date().toISOString()]))
-  mem.set('prepbuddy:verify-a:learn', JSON.stringify({ size: 10, learned: all }))
-  mem.delete('prepbuddy:verify-a:learn-today')
+  mem.set('prepbuddy:verify-a:learn', JSON.stringify({ learned: Object.fromEntries(ids.map((n) => [n, old])) }))
   check('everything learned -> an empty set', store.getTodaySet(ids).length === 0)
 
   // banks are independent
   const other = createLearnStore('verify-b')
   other.markLearned(42)
   check('each bank keeps its own progress', !!other.getProgress().learned[42] && Object.keys(createLearnStore('verify-c').getProgress().learned).length === 0)
+}
+
+// Two devices of one account, with the real sync engine and the real server code around an in-memory database
+console.log('== two devices')
+{
+  const server = new Map<string, string>()
+  const db = {
+    read: async (_: string, fields: string[]) => new Map(fields.filter((f) => server.has(f)).map((f) => [f, server.get(f)])),
+    commit: async (_: string, pairs: [string, string][], all: boolean) => {
+      for (const [f, v] of pairs) server.set(f, v)
+      return { all: all ? new Map(server) : null, size: server.size }
+    },
+    remove: async (_: string, fields: string[]) => fields.forEach((f) => server.delete(f)),
+  }
+  const device = () => {
+    const data = new Map<string, string>()
+    const storage: SyncStorage = {
+      get length() {
+        return data.size
+      },
+      key: (i) => [...data.keys()][i] ?? null,
+      getItem: (k) => data.get(k) ?? null,
+      setItem: (k, v) => void data.set(k, String(v)),
+      removeItem: (k) => void data.delete(k),
+    }
+    const sync = createUserDataSync({
+      storage,
+      timers: false,
+      getToken: async () => 'token',
+      fetch: (async (_: string, init: RequestInit) => new Response(JSON.stringify(await syncUserData('u', parseUserSyncBody(JSON.parse(String(init.body))), db)))) as typeof fetch,
+    })
+    return { sync, storage }
+  }
+  const on = <T>(d: { storage: SyncStorage }, run: () => T): T => {
+    const g = globalThis as { localStorage?: unknown }
+    const before = g.localStorage
+    g.localStorage = d.storage
+    try {
+      return run()
+    } finally {
+      g.localStorage = before
+    }
+  }
+  const words: LearnKey[] = Array.from({ length: 60 }, (_, i) => `idiom-${i}`)
+  const roots = Array.from({ length: 40 }, (_, i) => ({ id: `r${i}` })) as Root[]
+  const show = (bank: string) => {
+    const store = createLearnStore(bank)
+    return store.getTodaySet(words, store.getProgress(), getFavorites(bank)).join()
+  }
+  const yesterday = new Date(Date.now() - 26 * 60 * 60 * 1000).toISOString()
+  const [laptop, phone] = [device(), device()]
+  // what each had saved before they ever met: different learned words and stars, and the old per-device settings
+  on(laptop, () => {
+    localStorage.setItem('prepbuddy:idioms:learn', JSON.stringify({ size: 5, learned: Object.fromEntries(words.slice(0, 20).map((w) => [w, yesterday])) }))
+    localStorage.setItem('prepbuddy:idioms:learn-today', JSON.stringify({ date: localDateKey(), ids: words.slice(20, 25) }))
+  })
+  on(phone, () => localStorage.setItem('prepbuddy:favorites:idioms', JSON.stringify({ [words[30]]: yesterday, [words[31]]: null })))
+  const bothSync = async () => {
+    for (const d of [laptop, phone, laptop]) await d.sync.syncNow(true)
+  }
+  await laptop.sync.setUser('u')
+  await phone.sync.setUser('u')
+  await bothSync()
+  const same = (bank: string) => on(laptop, () => show(bank)) === on(phone, () => show(bank))
+  for (const bank of ['idioms', 'mnemonic', 'one-word-sub', 'hindu', 'confusing-words']) check(`${bank}: the same 10 words in the same order`, same(bank) && on(phone, () => show(bank)).split(',').length === 10)
+  check('banks do not share one order', on(phone, () => show('mnemonic')) !== on(phone, () => show('hindu')))
+
+  const first = on(phone, () => show('idioms'))
+  on(phone, () => createLearnStore('idioms').markLearned(first.split(',')[0]))
+  check('marking a word on the phone changes neither set, even before a sync', same('idioms'))
+  await bothSync()
+  check('... nor after it, and the laptop has the mark', same('idioms') && on(laptop, () => show('idioms')) === first && on(laptop, () => !!createLearnStore('idioms').getProgress().learned[first.split(',')[0]]))
+
+  on(laptop, () => createLearnStore('idioms').buildTodaySet(words, createLearnStore('idioms').getProgress(), 15))
+  await bothSync()
+  check('"15 more" on the laptop is dealt on the phone too', same('idioms') && on(phone, () => show('idioms')) !== first && on(phone, () => show('idioms')).split(',').length === 15)
+  check('... without the word already learned', !on(phone, () => show('idioms')).split(',').includes(first.split(',')[0]))
+
+  const rootsShown = (d: { storage: SyncStorage }) => on(d, () => getTodayRoots(roots).join())
+  check('Root Words: the same roots', rootsShown(laptop) === rootsShown(phone) && rootsShown(phone).split(',').length === 3)
+  on(phone, () => newTodayRoots(roots, 5))
+  await bothSync()
+  check('Root Words: a new choice reaches the other device', rootsShown(laptop) === rootsShown(phone) && rootsShown(laptop).split(',').length === 5)
 }
 
 console.log(failures === 0 ? '\nAll Learn today checks passed.' : `\n${failures} check(s) FAILED.`)
