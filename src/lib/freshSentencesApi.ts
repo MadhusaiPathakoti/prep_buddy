@@ -1,4 +1,4 @@
-import { buildRuleCheck, normalizeSentence, pickOptionsPreferStarted, rankStartedRules, shuffle, type CheckQuestion, type GrammarRule, type SpotQuestion, type SpotScope } from './grammarRules'
+import { buildRuleCheck, normalizeSentence, pickOptionsPreferStarted, rankStartedRules, shuffle, type CheckQuestion, type GrammarRule, type RulePart, type SpotQuestion, type SpotScope } from './grammarRules'
 import { pickMany, randomSeed } from './freshSentenceSeeds'
 
 /**
@@ -13,6 +13,8 @@ export type Difficulty = 'easy' | 'medium' | 'hard'
 export interface FreshSlot {
   rule: GrammarRule
   kind: 'broken' | 'illustrates'
+  /** The one topic to practise, for a rule with several (filled in by withParts). */
+  part?: RulePart
   /** Asks the AI for an easier or harder sentence (Mistake or Not?). */
   difficulty?: Difficulty
 }
@@ -81,19 +83,34 @@ export function buildFreshSlots(scope: SpotScope, count: number): FreshSlot[] {
   return shuffle(slots)
 }
 
+/** Gives each question on a rule with several topics one of them, in turn, so the sentence and the explanation are about the same thing. */
+export function withParts(slots: FreshSlot[]): FreshSlot[] {
+  const turn = new Map<string, number>()
+  return slots.map((slot) => {
+    // a topic without a wrong example is only shown used correctly, like a rule without one
+    const parts = slot.rule.parts?.filter((p) => slot.kind !== 'broken' || p.pairs.length > 0) ?? []
+    if (slot.part || parts.length === 0) return slot
+    const key = `${slot.rule.id}-${slot.kind}`
+    const n = turn.get(key) ?? Math.floor(Math.random() * parts.length)
+    turn.set(key, n + 1)
+    return { ...slot, part: parts[n % parts.length] }
+  })
+}
+
 // ─── Requests ────────────────────────────────────────────────────────────────
 
 function toItem(slot: FreshSlot, history: History) {
   const r = slot.rule
+  const topic = slot.part ? { ...slot.part, explanation: slot.part.summary } : r
   const examples = [
-    ...pickMany(r.pairs, 3).map((p) => `✗ ${p.wrong} → ✓ ${p.right}`),
-    ...pickMany(r.correct, 2).map((c) => `✓ ${c}`),
+    ...pickMany(topic.pairs, 3).map((p) => `✗ ${p.wrong} → ✓ ${p.right}`),
+    ...pickMany(topic.correct, 2).map((c) => `✓ ${c}`),
   ]
   return {
     kind: slot.kind === 'broken' ? 'broken' : 'correct',
-    title: r.title,
-    summary: r.summary,
-    explanation: r.explanation.slice(0, 1200),
+    title: topic.title,
+    summary: topic.summary,
+    explanation: topic.explanation.slice(0, 1200),
     examples,
     ...randomSeed(),
     ...(slot.difficulty ? { difficulty: slot.difficulty, length: LENGTH_FOR[slot.difficulty] } : {}),
@@ -149,10 +166,11 @@ function accept(slot: FreshSlot, r: ApiResult, history: History, used: Set<strin
  * for any slot that failed. The server already falls back from model to model, so a failed batch is not retried as is. May return fewer questions than slots; returns [] when the AI is unreachable.
  */
 export async function generateFreshQuestions(
-  slots: FreshSlot[],
+  wanted: FreshSlot[],
   onProgress?: (done: number, total: number) => void,
   concurrency = MAX_CONCURRENT,
 ): Promise<SpotQuestion[]> {
+  const slots = withParts(wanted)
   const history = loadHistory()
   const used = new Set<string>()
   const out = new Map<number, SpotQuestion>() // slot index -> question
@@ -175,6 +193,7 @@ export async function generateFreshQuestions(
         sentence: r.sentence,
         fix: slot.kind === 'broken' ? r.fix : undefined,
         note: r.note,
+        part: slot.part,
         options: pickOptionsPreferStarted(slot.rule),
       })
     }
@@ -231,6 +250,7 @@ export async function generateRuleCheck(rule: GrammarRule, count = RULE_CHECK_SI
     isCorrect: q.kind !== 'broken',
     fix: q.fix,
     note: q.note,
+    part: q.part,
   }))
   const fill = buildRuleCheck(rule, count).slice(0, Math.max(0, count - fresh.length))
   return { questions: shuffle([...fresh, ...fill]), fromLesson: fill.length }
@@ -247,6 +267,7 @@ export interface MistakeQuestion {
   fix?: string
   /** Why it is right or wrong (AI sentences only; book sentences fall back to the rule's summary). */
   note?: string
+  part?: RulePart
   fromBook: boolean
 }
 
@@ -299,7 +320,7 @@ export async function generateMistakeQuestions(
   })
   const written = await generateFreshQuestions(shuffle(slots), (done) => onProgress?.(Math.min(done, count), count), MISTAKE_CONCURRENCY)
 
-  const toQ = (q: SpotQuestion): MistakeQuestion => ({ id: q.id, ruleId: q.ruleId, sentence: q.sentence, hasMistake: q.kind === 'broken', fix: q.fix, note: q.note, fromBook: false })
+  const toQ = (q: SpotQuestion): MistakeQuestion => ({ id: q.id, ruleId: q.ruleId, sentence: q.sentence, hasMistake: q.kind === 'broken', fix: q.fix, note: q.note, part: q.part, fromBook: false })
   const wrong = written.filter((q) => q.kind === 'broken').map(toQ)
   const right = written.filter((q) => q.kind !== 'broken').map(toQ)
   const keepWrong = Math.min(wrong.length, Math.max(wantBroken, count - right.length))

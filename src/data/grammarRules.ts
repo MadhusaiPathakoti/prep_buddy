@@ -56,7 +56,7 @@ export const GRAMMAR_RULES: GrammarRule[] = [
     "title": "Who, Whom, Which and That",
     "category": "Pronouns",
     "summary": "Use who/whom for people, which for animals and things, and that for anything; 'that' is mandatory after words like same, only, all, any.",
-    "explanation": "'Who' and 'whom' refer to people and to named or domesticated animals; 'which' refers to animals in general and to non-living things; 'that' has no restriction. After all, any, only, the same, none, much, no, little, few, something, anything, nothing and superlative degrees, only 'that' can be used, never 'who' or 'which'. 'Whoever' is a subject (He wins) and 'whomever' is an object (You choose him); 'whoever' also works as a subject complement after linking verbs like is, are, will be.",
+    "explanation": "'Who' and 'whom' refer to people and to named or domesticated animals; 'which' refers to animals in general and to non-living things; 'that' has no restriction. After all, any, only, the same, none, much, no, little, few, something, anything, nothing and superlative degrees, only 'that' can be used, never 'who' or 'which'.",
     "pairs": [
       {
         "wrong": "This is the same book which you were reading.",
@@ -74,10 +74,15 @@ export const GRAMMAR_RULES: GrammarRule[] = [
       "Vinita visited the park with a dog, which likes to chase squirrels.",
       "The bomb, which killed 15 people, was the worst of a series of terrorist outrages.",
       "The car that Jasprit bought runs on electricity and gas.",
-      "This is the best that I can do for you.",
-      "Whoever is hungry can have the leftover pizza.",
-      "Please invite whomever you choose."
-    ]
+      "This is the best that I can do for you."
+    ],
+    "also": {
+      "text": "'Whoever' is a subject (He wins) and 'whomever' is an object (You choose him); 'whoever' also works as a subject complement after linking verbs like is, are, will be. Rule 68 practises these.",
+      "examples": [
+        "Whoever is hungry can have the leftover pizza.",
+        "Please invite whomever you choose."
+      ]
+    }
   },
   {
     "id": 4,
@@ -442,12 +447,16 @@ export const GRAMMAR_RULES: GrammarRule[] = [
     "id": 22,
     "title": "Each other vs One another (and Other vs Another)",
     "category": "Pronouns",
-    "summary": "Use 'each other' for two people and 'one another' for more than two.",
+    "summary": "Use 'each other' for two people and 'one another' for more than two; 'another' (one word) means one more or a different one.",
     "explanation": "Both phrases show that every member of a group does something to the others; 'each other' is generally for two people and 'one another' for more than two. NOTE: 'other' is an adjective meaning different or the second of two, and can also be a pronoun (others). 'An' plus 'other' is written as one word, another, meaning one more or an alternative, and it may precede a plural noun after a number or words like a couple of, few.",
     "pairs": [
       {
         "wrong": "All citizens should love each other.",
         "right": "All citizens should love one another."
+      },
+      {
+        "wrong": "Could I have other slice of cake, please?",
+        "right": "Could I have another slice of cake, please?"
       }
     ],
     "correct": [
@@ -459,6 +468,42 @@ export const GRAMMAR_RULES: GrammarRule[] = [
       "This cake is delicious. Could I have another slice please?",
       "The investigation will take another two weeks.",
       "This place isn't great. Is there another place we could go to?"
+    ],
+    "parts": [
+      {
+        "title": "Each other vs One another",
+        "summary": "Use 'each other' for two people or things and 'one another' for more than two.",
+        "trick": "EACH OTHER for a pair, ONE ANOTHER for a crowd.",
+        "pairs": [
+          {
+            "wrong": "All citizens should love each other.",
+            "right": "All citizens should love one another."
+          }
+        ],
+        "correct": [
+          "Peter and Mary helped each other.",
+          "We sent one another Christmas cards."
+        ]
+      },
+      {
+        "title": "Other vs Another",
+        "summary": "'Another' means one more or a different one: it goes before a singular noun, or before a number and a plural noun. 'Other' goes before plural nouns or after 'the'.",
+        "trick": "AN + OTHER is one word: another.",
+        "pairs": [
+          {
+            "wrong": "Could I have other slice of cake, please?",
+            "right": "Could I have another slice of cake, please?"
+          }
+        ],
+        "correct": [
+          "Some children learn quickly but other children need more time.",
+          "Have you got any other questions?",
+          "Only half of the guests have arrived. Where are the others?",
+          "This cake is delicious. Could I have another slice please?",
+          "The investigation will take another two weeks.",
+          "This place isn't great. Is there another place we could go to?"
+        ]
+      }
     ]
   },
   {
@@ -489,8 +534,8 @@ export const GRAMMAR_RULES: GrammarRule[] = [
     "id": 24,
     "title": "Very vs Much with Superlatives",
     "category": "Adjectives & Adverbs",
-    "summary": "Use 'the very' before a superlative and 'much the' with a superlative; 'much' goes with comparatives and past participles.",
-    "explanation": "With the superlative degree, 'very' is placed after 'the' (the very best). When 'much' is used with a superlative the article comes first as 'much the best'. 'Very' modifies present participles used as adjectives and adjectives or adverbs in the positive degree, while 'much' goes with comparatives and past participles.",
+    "summary": "Use 'the very' before a superlative, but 'much the' with a superlative.",
+    "explanation": "With the superlative degree, 'very' is placed after 'the' (the very best). When 'much' is used with a superlative the article comes first as 'much the best'.",
     "pairs": [
       {
         "wrong": "He is the much best student of my class.",
@@ -502,12 +547,17 @@ export const GRAMMAR_RULES: GrammarRule[] = [
       }
     ],
     "correct": [
-      "It is a very interesting novel.",
-      "He is much the best student of my class.",
-      "He is much interested.",
-      "He is much smarter.",
-      "I was very exhausted after the match."
-    ]
+      "He is much the best student of my class."
+    ],
+    "also": {
+      "text": "'Very' modifies present participles used as adjectives and adjectives or adverbs in the positive degree, while 'much' goes with comparatives and past participles. Rule 106 practises these.",
+      "examples": [
+        "It is a very interesting novel.",
+        "He is much interested.",
+        "He is much smarter.",
+        "I was very exhausted after the match."
+      ]
+    }
   },
   {
     "id": 25,
@@ -634,7 +684,7 @@ export const GRAMMAR_RULES: GrammarRule[] = [
     "id": 30,
     "title": "Collective Nouns and Verb Agreement",
     "category": "Subject-Verb Agreement",
-    "summary": "A collective noun takes a singular verb when the group acts as one unit, and a plural verb when members act separately.",
+    "summary": "A collective noun takes a singular verb when the group acts as one unit, and a plural verb when members act separately. Police, cattle, people and similar words always take a plural verb.",
     "explanation": "When the whole group does the same thing together, the collective noun (audience, army, jury) takes a singular verb. When the members are doing different things, use a plural verb. NOTE: words such as police, vermin, cattle, clergy, gentry, poultry, people, folk, peasantry, infantry and cavalry are plural nouns, not collective nouns, so they always take plural verbs. 'People' meaning a nation takes a singular verb, and 'peoples' means different nationalities.",
     "pairs": [],
     "correct": [
@@ -847,7 +897,7 @@ export const GRAMMAR_RULES: GrammarRule[] = [
   },
   {
     "id": 41,
-    "title": "Objective case after prepositions",
+    "title": "Objective case after prepositions and 'let'",
     "category": "Pronouns",
     "summary": "A pronoun after a preposition (including 'but' and 'except' used as prepositions) or a verb must be in the objective case.",
     "explanation": "Subjective pronouns (I, we, you, they, he, she, it) become objective (me, us, you, them, him, her, it) after a preposition. 'But' and 'except' act as prepositions meaning 'other than', so they take the objective case. A verb such as 'let' is also followed by an objective pronoun. 'As well as' is not a preposition, so the subjective case is correct there, whereas 'between' takes the objective case.",
@@ -1016,7 +1066,7 @@ export const GRAMMAR_RULES: GrammarRule[] = [
     "title": "'Quite' and 'all' not together",
     "category": "Redundancy & Word Usage",
     "summary": "The words 'quite' and 'all' are never used together in a sentence.",
-    "explanation": "'Quite' already means completely, so adding 'all' is redundant; use one or the other. NOTE: do not confuse 'quite' with 'quiet'. 'Quiet' is a noun meaning a state of being silent, while 'quite' is an adverb meaning completely.",
+    "explanation": "'Quite' already means completely, so adding 'all' is redundant; use one or the other.",
     "pairs": [
       {
         "wrong": "He is quite all well.",
@@ -1027,7 +1077,11 @@ export const GRAMMAR_RULES: GrammarRule[] = [
         "right": "He has done all the work."
       }
     ],
-    "correct": []
+    "correct": [],
+    "also": {
+      "text": "Do not confuse 'quite' (completely) with 'quiet' (silent).",
+      "examples": []
+    }
   },
   {
     "id": 48,
@@ -1178,20 +1232,25 @@ export const GRAMMAR_RULES: GrammarRule[] = [
     "title": "In, inside and into",
     "category": "Prepositions",
     "summary": "'Inside' implies movement from outside to in, 'in' implies a static position, and 'into' implies moving toward or a change of state.",
-    "explanation": "Use 'inside' when moving from outside to inside. Use 'in' when something is already inside (static). Use 'into' for coming toward or entering something, and for a change in state. NOTE: 'inside out' means that the inner part is outside and the outer part is inside, and it can also mean 'completely'.",
+    "explanation": "Use 'inside' when moving from outside to inside. Use 'in' when something is already inside (static). Use 'into' for coming toward or entering something, and for a change in state.",
     "pairs": [],
     "correct": [
       "I came inside the class.",
       "He tried to get inside her mind.",
-      "I know my husband inside out.",
-      "She had her sweater inside out.",
       "I am in the class.",
       "The chlorine in the pool makes my eyes sore.",
       "Come into the house.",
       "He threw the letter into the fire.",
       "Can you translate this passage into German?",
       "The fruit can be made into jam."
-    ]
+    ],
+    "also": {
+      "text": "'Inside out' means that the inner part is outside and the outer part is inside, and it can also mean 'completely'.",
+      "examples": [
+        "I know my husband inside out.",
+        "She had her sweater inside out."
+      ]
+    }
   },
   {
     "id": 58,
@@ -1518,8 +1577,8 @@ export const GRAMMAR_RULES: GrammarRule[] = [
     "id": 77,
     "title": "Both... and (not as well as)",
     "category": "Conjunctions",
-    "summary": "'Both' must be paired with 'and', never with 'as well as'; the word 'good' is followed by 'at'.",
-    "explanation": "The conjunction 'both' always works with 'and' to join two items. Using 'as well as' after 'both' is wrong. Separately, the adjective 'good' takes the preposition 'at' when speaking of a skill.",
+    "summary": "'Both' must be paired with 'and', never with 'as well as'.",
+    "explanation": "The conjunction 'both' always works with 'and' to join two items. Using 'as well as' after 'both' is wrong.",
     "pairs": [
       {
         "wrong": "Both Ram as well as Shyam are good at English.",
@@ -1534,10 +1593,14 @@ export const GRAMMAR_RULES: GrammarRule[] = [
         "right": "I felt both happy and sad at the same time."
       }
     ],
-    "correct": [
-      "She is very good at geography.",
-      "Rohan is good at football."
-    ]
+    "correct": [],
+    "also": {
+      "text": "The adjective 'good' takes the preposition 'at' when speaking of a skill.",
+      "examples": [
+        "She is very good at geography.",
+        "Rohan is good at football."
+      ]
+    }
   },
   {
     "id": 78,
@@ -1661,17 +1724,22 @@ export const GRAMMAR_RULES: GrammarRule[] = [
     "id": 83,
     "title": "Possessive Case Followed by a Noun",
     "category": "Nouns & Articles",
-    "summary": "A possessive word must be followed by a noun, including nouns that exist only in plural form.",
-    "explanation": "After a possessive like 'his' or 'her', a noun must follow. Some verbs become nouns by adding 's' (belong - belongings, earn - earnings, surround - surroundings). Several nouns are always plural, such as riches, premises, spectacles, valuables, proceeds, wages, trousers, scissors, goods and tongs.",
+    "summary": "A possessive word must be followed by a noun, such as belongings, earnings or surroundings.",
+    "explanation": "After a possessive like 'his' or 'her', a noun must follow. Some verbs become nouns by adding 's' (belong - belongings, earn - earnings, surround - surroundings).",
     "pairs": [],
     "correct": [
       "His belongings were lost.",
       "His earnings are not enough.",
       "His surroundings are not clean.",
-      "All his goods were sold at throw away prices.",
-      "Spectacles have been broken.",
-      "Kindly give me a pair of scissors."
-    ]
+      "All his goods were sold at throw away prices."
+    ],
+    "also": {
+      "text": "Several nouns are always plural, such as riches, premises, spectacles, valuables, proceeds, wages, trousers, scissors, goods and tongs. Rule 92 practises these.",
+      "examples": [
+        "Spectacles have been broken.",
+        "Kindly give me a pair of scissors."
+      ]
+    }
   },
   {
     "id": 84,
@@ -1690,7 +1758,7 @@ export const GRAMMAR_RULES: GrammarRule[] = [
   },
   {
     "id": 85,
-    "title": "Mathematics and Statistics",
+    "title": "Mathematics, Statistics, Data and Summons",
     "category": "Subject-Verb Agreement",
     "summary": "Mathematics and statistics take a singular verb as subjects, but plural as 'calculations' or 'data'; 'data' is plural and 'summons' becomes 'summonses'.",
     "explanation": "As fields of study, mathematics and statistics are uncountable and use a singular verb. When they mean calculations or data respectively, the book treats them as plural. Data is plural (singular datum), so it takes a plural verb. The word summons is singular; its plural is summonses.",
@@ -2116,7 +2184,7 @@ export const GRAMMAR_RULES: GrammarRule[] = [
     "title": "Uncountable Nouns with a Different Plural Meaning",
     "category": "Nouns & Articles",
     "summary": "Some nouns, especially uncountable ones, take a different meaning when s or es is added.",
-    "explanation": "Generally uncountable nouns cannot be pluralised, but some change meaning in the plural: advice (suggestion) vs advices (information), air (atmosphere) vs airs (arrogance), wood (timber) vs woods (forest), iron (metal) vs irons (fetters). Other pairs: abuse/abuses, force (strength)/forces (troops), issue (result)/issues (results), light (lamp or brilliance)/lights (lamps), gain/gains (profits), people (persons)/peoples (nations), arm (limb)/arms (weapons), pain (ache)/pains (troubles or care), manner (method)/manners (behaviour), custom (habit)/customs (duties on goods), letter/letters (learning), spectacle (sight)/spectacles (eye-glasses), colour/colours (flags), minute/minutes (proceedings of a meeting), moral (lesson)/morals (conduct). The book also lists work (job)/works (factories or compositions), good (nice)/goods (property), content/contents, authority/authorities, respect/respects (compliments), brother/brothers vs brethren, cloth/cloths vs clothes, die/dies vs dice, genius/geniuses, index/indexes vs indices, fish/fishes, penny/pennies vs pence. Word pairs such as habit/custom, house/home, cause/reason, air/wind, cost/price, customer/client, shade/shadow and ground/floor are also contrasted.",
+    "explanation": "Generally uncountable nouns cannot be pluralised, but some change meaning in the plural: advice (suggestion) vs advices (information), air (atmosphere) vs airs (arrogance), wood (timber) vs woods (forest), iron (metal) vs irons (fetters). Other pairs: abuse/abuses, force (strength)/forces (troops), issue (result)/issues (results), light (lamp or brilliance)/lights (lamps), gain/gains (profits), people (persons)/peoples (nations), arm (limb)/arms (weapons), pain (ache)/pains (troubles or care), manner (method)/manners (behaviour), custom (habit)/customs (duties on goods), letter/letters (learning), spectacle (sight)/spectacles (eye-glasses), colour/colours (flags), minute/minutes (proceedings of a meeting), moral (lesson)/morals (conduct). The book also lists work (job)/works (factories or compositions), good (nice)/goods (property), content/contents, authority/authorities, respect/respects (compliments), brother/brothers vs brethren, cloth/cloths vs clothes, die/dies vs dice, genius/geniuses, index/indexes vs indices, fish/fishes, penny/pennies vs pence.",
     "pairs": [],
     "correct": [
       "Wood is used in almost all wooden houses.",
@@ -2127,14 +2195,18 @@ export const GRAMMAR_RULES: GrammarRule[] = [
       "The Indian Forces are known for their bravery and loyalty.",
       "He caught the old man by the arm.",
       "Pakistan is buying arms from the USA."
-    ]
+    ],
+    "also": {
+      "text": "The book also contrasts word pairs such as habit/custom, house/home, cause/reason, air/wind, cost/price, customer/client, shade/shadow and ground/floor.",
+      "examples": []
+    }
   },
   {
     "id": 109,
     "title": "Errors with Noun Modifiers (English teacher, etc.)",
     "category": "Redundancy & Word Usage",
     "summary": "Use 'teacher of English' rather than 'English teacher', since a noun used as a modifier can change the meaning.",
-    "explanation": "Phrases like 'English teacher' mean a teacher from England, 'Mathematics teacher' would mean a teacher made of mathematics, and 'family members' would mean members made up of family, so they are not meaningful here. Rewrite them with 'of'. The book adds that 'pick-pocketer', 'cousin brother' and 'cousin sister' do not exist, and lists several usage points such as meals, alphabet, innings, agenda and mankind.",
+    "explanation": "Phrases like 'English teacher' mean a teacher from England, 'Mathematics teacher' would mean a teacher made of mathematics, and 'family members' would mean members made up of family, so they are not meaningful here. Rewrite them with 'of'.",
     "pairs": [
       {
         "wrong": "I am an English teacher.",
@@ -2149,10 +2221,14 @@ export const GRAMMAR_RULES: GrammarRule[] = [
         "right": "All the members of his family were going to the temple."
       }
     ],
-    "correct": [
-      "Food taken once is a meal and not meals.",
-      "Agenda is treated as singular in English."
-    ]
+    "correct": [],
+    "also": {
+      "text": "The book adds that 'pick-pocketer', 'cousin brother' and 'cousin sister' do not exist, and lists several usage points such as meals, alphabet, innings, agenda and mankind.",
+      "examples": [
+        "Food taken once is a meal and not meals.",
+        "Agenda is treated as singular in English."
+      ]
+    }
   },
   {
     "id": 110,
@@ -2197,15 +2273,27 @@ export const GRAMMAR_RULES: GrammarRule[] = [
     "title": "Elder vs Older and Other Confusing Pairs",
     "category": "Redundancy & Word Usage",
     "summary": "Elder is for family members, older for others; later/latter, farther/further, nearest/next, latest/last and less/lesser also differ.",
-    "explanation": "'Elder' is used for someone in our family and 'older' for someone not in the family. 'Later' refers to time while 'latter' is the second of two things mentioned. 'Farther' is for physical distance and 'further' for metaphorical distance or degree. 'Nearest' is for space or distance and 'next' for order or position. 'Latest' means most recent, while 'last' is opposite of first. 'Less' goes with uncountable nouns and 'fewer' with countable; 'less' also means smaller in size or amount, and 'lesser' means not so great as the other.",
+    "explanation": "'Elder' is used for someone in our family and 'older' for someone not in the family. 'Later' refers to time while 'latter' is the second of two things mentioned. 'Farther' is for physical distance and 'further' for metaphorical distance or degree. 'Nearest' is for space or distance and 'next' for order or position. 'Latest' means most recent, while 'last' is opposite of first. 'Less' means smaller in amount, while 'lesser' means not so great or important as the other.",
     "pairs": [
       {
         "wrong": "A friend of mine in my company is elder than me.",
         "right": "A friend of mine in my company is older than me."
       },
       {
-        "wrong": "He has fewer money than I.",
-        "right": "He has less money than I."
+        "wrong": "Between tea and coffee, I prefer the later.",
+        "right": "Between tea and coffee, I prefer the latter."
+      },
+      {
+        "wrong": "For farther information, please contact the office.",
+        "right": "For further information, please contact the office."
+      },
+      {
+        "wrong": "Z is the latest letter of the English alphabet.",
+        "right": "Z is the last letter of the English alphabet."
+      },
+      {
+        "wrong": "Given two bad choices, she took the less evil of the two.",
+        "right": "Given two bad choices, she took the lesser evil of the two."
       }
     ],
     "correct": [
@@ -2216,7 +2304,96 @@ export const GRAMMAR_RULES: GrammarRule[] = [
       "Delhi railway station is nearest to my house.",
       "Mr. Gupta lives in the next house.",
       "She is the last girl to stay in the office.",
-      "What is the latest news today?"
+      "What is the latest news today?",
+      "He chose the lesser of the two evils."
+    ],
+    "also": {
+      "text": "For 'less' and 'fewer' (less water, fewer coins), see Rule 111.",
+      "examples": []
+    },
+    "parts": [
+      {
+        "title": "Elder vs Older",
+        "summary": "'Elder' is for a member of one's own family and is never followed by 'than'; 'older' is for anyone or anything else, and always with 'than'.",
+        "trick": "Elder in the family, older outside.",
+        "pairs": [
+          {
+            "wrong": "A friend of mine in my company is elder than me.",
+            "right": "A friend of mine in my company is older than me."
+          }
+        ],
+        "correct": [
+          "The elder son of King John, Henry was nine when his father died."
+        ]
+      },
+      {
+        "title": "Later vs Latter",
+        "summary": "'Later' is about time; 'latter' is the second of two things just mentioned.",
+        "trick": "laTer has one T, like Time; laTTer has two, for the second of two.",
+        "pairs": [
+          {
+            "wrong": "Between tea and coffee, I prefer the later.",
+            "right": "Between tea and coffee, I prefer the latter."
+          }
+        ],
+        "correct": [
+          "Bran said that he would call me later."
+        ]
+      },
+      {
+        "title": "Farther vs Further",
+        "summary": "'Farther' is for physical distance; 'further' is for degree, or for something additional.",
+        "trick": "Farther in miles, further in ideas.",
+        "pairs": [
+          {
+            "wrong": "For farther information, please contact the office.",
+            "right": "For further information, please contact the office."
+          }
+        ],
+        "correct": [
+          "Villagers saw a temple on the farther side of the river.",
+          "Suman has appealed in the high court for further judgement."
+        ]
+      },
+      {
+        "title": "Nearest vs Next",
+        "summary": "'Nearest' is about distance; 'next' is about order or position.",
+        "trick": "Nearest on the map, next in the queue.",
+        "pairs": [],
+        "correct": [
+          "Delhi railway station is nearest to my house.",
+          "Mr. Gupta lives in the next house."
+        ]
+      },
+      {
+        "title": "Latest vs Last",
+        "summary": "'Latest' means the most recent (more may follow); 'last' means the final one.",
+        "trick": "Latest news, last page.",
+        "pairs": [
+          {
+            "wrong": "Z is the latest letter of the English alphabet.",
+            "right": "Z is the last letter of the English alphabet."
+          }
+        ],
+        "correct": [
+          "She is the last girl to stay in the office.",
+          "What is the latest news today?"
+        ]
+      },
+      {
+        "title": "Less vs Lesser",
+        "summary": "'Lesser' means not so great or important as the other and goes before a noun or in 'the lesser of two'; 'less' is about amount or degree.",
+        "trick": "Less in amount, lesser in importance.",
+        "pairs": [
+          {
+            "wrong": "Given two bad choices, she took the less evil of the two.",
+            "right": "Given two bad choices, she took the lesser evil of the two."
+          }
+        ],
+        "correct": [
+          "He chose the lesser of the two evils."
+        ]
+      }
     ]
   },
   {
@@ -2261,9 +2438,9 @@ export const GRAMMAR_RULES: GrammarRule[] = [
   },
   {
     "id": 115,
-    "title": "But, Except, Between Take the Objective Case",
+    "title": "But, Except, Between and Let Take the Objective Case",
     "category": "Pronouns",
-    "summary": "After 'but', 'except' and 'between' used as prepositions, use the objective pronoun (me, him, them).",
+    "summary": "After 'but', 'except' and 'between' used as prepositions, and after 'let', use the objective pronoun (me, him, them).",
     "explanation": "When 'but', 'except' or 'between' act as prepositions they must be followed by the objective case of a pronoun, not the subjective one. Also, 'let' is followed by the objective case.",
     "pairs": [
       {
@@ -2303,9 +2480,13 @@ export const GRAMMAR_RULES: GrammarRule[] = [
         "right": "It is I who am guilty."
       }
     ],
-    "correct": [
-      "It is a lovely day."
-    ]
+    "correct": [],
+    "also": {
+      "text": "In a sentence like this one, 'it' is only an introductory subject and the real subject comes later.",
+      "examples": [
+        "It is a lovely day."
+      ]
+    }
   },
   {
     "id": 117,
@@ -2378,8 +2559,13 @@ export const GRAMMAR_RULES: GrammarRule[] = [
       "The army is said to be ready for action.",
       "I am glad to know the parcel arrived safely.",
       "He likes being alone in the house.",
-      "Your painting has come out really well.",
-      "He has proved his worth to the team."
-    ]
+      "Your painting has come out really well."
+    ],
+    "also": {
+      "text": "'Worth' can also be a noun, and then this rule does not apply to it.",
+      "examples": [
+        "He has proved his worth to the team."
+      ]
+    }
   }
 ]

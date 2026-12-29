@@ -128,6 +128,7 @@ For EACH item write exactly one new sentence. Requirements for every sentence:
 - It must be brand new: different subject matter, vocabulary and sentence pattern from the textbook examples, and a completely different sentence from the ones listed as already used.
 - It must be a single complete sentence in natural, standard English (no fragments, no blanks, no brackets, no quotation marks around it), set in the given theme and register, and about the given length.
 - The rule comes first: every sentence must actually use the word or structure its rule is about. Theme, register and suggested words come second; drop them if they do not fit the rule.
+- Test the point that the rule's title and summary name, never a side point that only its explanation or an example mentions.
 - Test ONLY the given rule. Everything else in the sentence must be perfectly correct, and in a "broken" sentence the one mistake must be unmistakably a violation of the rule as explained, not a matter of style or opinion.
 - Keep content clean and neutral: no violence, sexual content, politics or religion-based claims.
 - Avoid the most predictable choice. Surprise the learner with an unusual context, subject or sentence structure.
@@ -203,6 +204,8 @@ For each check, decide on your own, applying the rule exactly as its explanation
 - "not_relevant": the sentence is fully grammatical, but the rule has nothing to act on in it, so it could not teach or test this rule (for example, a rule on "until" and "unless" and a sentence with neither).
 - "breaks_rule": the sentence contains a mistake that violates THIS rule.
 - "other_error": the sentence is wrong, but not because of this rule (another grammar mistake, or it is not a natural, complete sentence).
+
+What a rule is about is what its title and summary name. A side point that only the explanation mentions does not count: a correct sentence that shows only a side point is "not_relevant", and a mistake about a side point or about a different rule is "other_error". For example, for "Elder vs Older", a sentence that mixes up "less" and "fewer" is "other_error".
 
 Work it out carefully before answering: find the words the rule is about (for example the subject nearest the verb, the tense used, the preposition after the word) and check them one by one. If there are no such words, the answer is "not_relevant", never "correct". Some rules forbid an extra or wrong word; for those, a sentence that uses the phrase or pattern in which learners make that mistake, and gets it right, is "correct" and relevant (for "do not say return back", the sentence "She returned the book" is relevant). Do not assume a sentence is wrong just because it is being checked; many are correct.
 

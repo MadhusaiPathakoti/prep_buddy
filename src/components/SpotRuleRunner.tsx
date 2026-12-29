@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { addSession } from '../lib/storage'
 import { formatTime } from '../lib/format'
 import { FRESH_GAME_ID, GRAMMAR_GAME_ID, getRule, recordAnswer, type SpotQuestion } from '../lib/grammarRules'
-import RuleMemoryAid from './RuleMemoryAid'
+import RuleReminder from './RuleReminder'
 import Stat from './Stat'
 
 interface Result {
@@ -214,8 +214,7 @@ export default function SpotRuleRunner({ questions, onExit, onRestart, fresh = f
                 <span className="font-semibold">Why:</span> {current.note}
               </p>
             )}
-            <p className="mt-1">{rule.summary}</p>
-            <RuleMemoryAid ruleId={rule.id} compact />
+            <RuleReminder rule={rule} sentence={current.sentence} part={current.part} />
             <div className="mt-3 flex flex-wrap items-center gap-4">
               <button onClick={next} className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-indigo-500">
                 {index + 1 >= total ? 'See results' : 'Next'}

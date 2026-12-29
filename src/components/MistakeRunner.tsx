@@ -3,7 +3,7 @@ import { addSession } from '../lib/storage'
 import { formatTime } from '../lib/format'
 import { GRAMMAR_GAME_ID, getRule, recordAnswer } from '../lib/grammarRules'
 import type { Difficulty, MistakeQuestion } from '../lib/freshSentencesApi'
-import RuleMemoryAid from './RuleMemoryAid'
+import RuleReminder from './RuleReminder'
 import Stat from './Stat'
 
 interface Answer {
@@ -80,8 +80,7 @@ function Explanation({ q }: { q: MistakeQuestion }) {
           <p className="mt-0.5 font-semibold text-indigo-950 dark:text-indigo-100">
             Rule {rule.id}: {rule.title}
           </p>
-          <p className="mt-1 leading-relaxed text-indigo-900/80 dark:text-indigo-200/80">{rule.summary}</p>
-          <RuleMemoryAid ruleId={rule.id} compact />
+          <RuleReminder rule={rule} sentence={q.sentence} part={q.part} className="mt-1 leading-relaxed text-indigo-900/80 dark:text-indigo-200/80" />
           <a href={`#/english/grammar-rules/lab/${rule.id}`} target="_blank" rel="noreferrer" className="mt-2 inline-block text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
             Read the full rule ↗
           </a>

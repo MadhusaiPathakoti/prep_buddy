@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import RuleMemoryAid from '../../components/RuleMemoryAid'
+import RuleReminder from '../../components/RuleReminder'
 import { generateRuleCheck, RULE_CHECK_SIZE } from '../../lib/freshSentencesApi'
 import {
   RULES,
@@ -148,6 +149,20 @@ function RuleView({ rule }: { rule: GrammarRule }) {
               </div>
             )}
 
+            {rule.also && (
+              <div className="mt-5 rounded-xl bg-slate-50 dark:bg-slate-900/40 px-4 py-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                <p>
+                  <span className="font-semibold text-slate-800 dark:text-slate-200">Also:</span> {rule.also.text}
+                </p>
+                {rule.also.examples.map((e) => (
+                  <p key={e} className="mt-1">
+                    <span className="mr-1.5 font-bold text-emerald-600 dark:text-emerald-400">✓</span>
+                    {e}
+                  </p>
+                ))}
+              </div>
+            )}
+
             {rule.uncertain && (
               <p className="mt-4 text-xs italic text-amber-600 dark:text-amber-400">Parts of this rule were hard to read in the scanned book — double-check against the PDF.</p>
             )}
@@ -231,8 +246,7 @@ function RuleView({ rule }: { rule: GrammarRule }) {
                     <span className="font-semibold">Why:</span> {questions[index].note}
                   </p>
                 )}
-                <p className="mt-1 text-xs opacity-80">{rule.summary}</p>
-                <RuleMemoryAid ruleId={rule.id} compact />
+                <RuleReminder rule={rule} sentence={questions[index].sentence} part={questions[index].part} className="mt-1 text-xs opacity-80" />
                 <button
                   onClick={advance}
                   className="mt-3 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-indigo-500"

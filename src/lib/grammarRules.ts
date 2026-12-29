@@ -20,6 +20,16 @@ export const GRAMMAR_CATEGORIES = [
 
 export type GrammarCategory = (typeof GRAMMAR_CATEGORIES)[number]
 
+/** One topic of a rule that covers several (Rule 112: elder/older, later/latter, ...). Each AI question practises one of them. */
+export interface RulePart {
+  title: string
+  summary: string
+  /** Its memory trick, shown instead of the whole rule's. */
+  trick: string
+  pairs: { wrong: string; right: string }[]
+  correct: string[]
+}
+
 export interface GrammarRule {
   id: number
   title: string
@@ -31,6 +41,10 @@ export interface GrammarRule {
   pairs: { wrong: string; right: string }[]
   /** Further correct example sentences. */
   correct: string[]
+  /** The rule's topics when it has several: together they hold every sentence of `pairs` and `correct`. */
+  parts?: RulePart[]
+  /** A side point the book makes under this rule. Shown in the lesson only, never practised, as it is not what the title says. */
+  also?: { text: string; examples: string[] }
   uncertain?: boolean
 }
 
@@ -208,6 +222,8 @@ export interface SpotQuestion {
   fix?: string
   /** AI-written questions: a one-line explanation of why the sentence is right/wrong. */
   note?: string
+  /** AI-written questions on a rule with several topics: the topic practised. */
+  part?: RulePart
   options: { ruleId: number; title: string }[]
 }
 
@@ -329,7 +345,12 @@ export interface CheckQuestion {
   fix?: string
   /** Why it is right or wrong (AI-written questions). */
   note?: string
+  part?: RulePart
 }
+
+/** The topic a lesson sentence belongs to, for a rule with several. */
+export const partOf = (rule: GrammarRule, sentence: string): RulePart | undefined =>
+  rule.parts?.find((p) => p.correct.includes(sentence) || p.pairs.some((x) => x.wrong === sentence || x.right === sentence))
 
 /** The quick "is this sentence correct?" check that gates a rule as learned in Rule Lab. */
 export function buildRuleCheck(rule: GrammarRule, size = 3): CheckQuestion[] {

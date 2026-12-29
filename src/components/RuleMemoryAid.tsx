@@ -4,17 +4,19 @@ interface RuleMemoryAidProps {
   ruleId: number
   /** Only the one-line trick, for answer feedback in the games. */
   compact?: boolean
+  /** With `compact`: a trick to show instead of the rule's own. */
+  hook?: string
 }
 
 /** A rule's memory trick and, when it has one, its mind map of words to remember. */
-export default function RuleMemoryAid({ ruleId, compact = false }: RuleMemoryAidProps) {
+export default function RuleMemoryAid({ ruleId, compact = false, hook }: RuleMemoryAidProps) {
   const memory = getMemory(ruleId)
   if (!memory) return null
 
   if (compact)
     return (
       <p className="mt-2 rounded-lg bg-amber-50 dark:bg-amber-500/10 px-3 py-2 text-xs leading-relaxed text-amber-900 dark:text-amber-200">
-        <span className="font-semibold">🧠 Memory trick:</span> {memory.hook}
+        <span className="font-semibold">🧠 Memory trick:</span> {hook ?? memory.hook}
       </p>
     )
 
