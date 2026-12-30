@@ -31,7 +31,8 @@ const CONCRETE_GENRES: Exclude<ClozeGenre, 'mixed'>[] = [
 // games' independent sentences — mirrors their concurrency-cap + retry reliability pattern, but
 // "batch size" here is just "one passage per call" since blanks within a passage can't be split.
 const BLANK_COUNT_BY_DIFFICULTY: Record<ClozeDifficulty, number> = { medium: 6, hard: 7 }
-const FETCH_TIMEOUT_MS = 10000
+// each passage is written by one AI and then checked by another, which takes about 5-20 seconds
+const FETCH_TIMEOUT_MS = 55000
 const MAX_CONCURRENT_REQUESTS = 3
 const RETRY_DELAY_MS = 800
 

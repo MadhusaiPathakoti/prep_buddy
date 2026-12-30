@@ -90,6 +90,7 @@ export default function SentenceImprovement() {
         One part of each sentence is underlined and may be wrong. Pick the replacement that makes the sentence
         correct — or "No correction required" if it already is. Every question comes with a grammar explanation in
         the review afterward. A fresh set is generated for every session, in the genre you pick.
+        A second AI checks every question first, so doubtful ones are left out. This can take up to a minute.
       </p>
 
       <div className="mt-8 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">

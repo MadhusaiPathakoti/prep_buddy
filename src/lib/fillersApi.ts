@@ -23,7 +23,8 @@ const CONCRETE_GENRES: Exclude<FillersGenre, 'mixed'>[] = [
 // fired at a capped concurrency (so a big session doesn't trip Gemini's rate limit), with one
 // retry per batch to recover from a transient failure.
 const BATCH_SIZE: Record<FillersDifficulty, number> = { medium: 6, hard: 4 }
-const BATCH_TIMEOUT_MS = 10000
+// each batch is written by one AI and then checked by another, which takes about 5-20 seconds
+const BATCH_TIMEOUT_MS = 50000
 const MAX_CONCURRENT_BATCHES = 3
 const RETRY_DELAY_MS = 800
 

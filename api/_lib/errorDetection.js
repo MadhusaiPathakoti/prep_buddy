@@ -9,7 +9,7 @@
 import { keepAgreed, solvePrompt } from './englishLearn.js'
 import { firstValid } from './llm.js'
 
-const GENRE_INSTRUCTIONS = {
+export const GENRE_INSTRUCTIONS = {
   editorial:
     'a formal editorial/opinion-style sentence on education, personal growth, technology, the environment, or public policy (avoid politically divisive or controversial claims)',
   news: 'a news or current-affairs style sentence about a government scheme, policy update, institution, or public announcement (illustrative and plausible, not claimed as a real-time-verified fact)',
@@ -22,9 +22,9 @@ const GENRE_INSTRUCTIONS = {
 
 export const GENRES = Object.keys(GENRE_INSTRUCTIONS)
 
-const WRITERS = ['gemini/gemini-3.5-flash-lite', 'gemini/gemini-3.1-flash-lite', 'groq/openai/gpt-oss-120b', 'gemini/gemini-3-flash-preview']
-const CHECKERS = ['gemini/gemini-3.1-flash-lite', 'gemini/gemini-3.5-flash-lite', 'groq/openai/gpt-oss-120b', 'gemini/gemini-3-flash-preview']
-const SYSTEM = 'You are a careful English teacher who writes questions for Indian bank exams (SBI and IBPS). Reply with one JSON object and nothing else.'
+export const WRITERS = ['gemini/gemini-3.5-flash-lite', 'gemini/gemini-3.1-flash-lite', 'groq/openai/gpt-oss-120b', 'gemini/gemini-3-flash-preview']
+export const CHECKERS = ['gemini/gemini-3.1-flash-lite', 'gemini/gemini-3.5-flash-lite', 'groq/openai/gpt-oss-120b', 'gemini/gemini-3-flash-preview']
+export const SYSTEM = 'You are a careful English teacher who writes questions for Indian bank exams (SBI and IBPS). Reply with one JSON object and nothing else.'
 const ERROR_TYPES = [
   'subject-verb agreement with words between the subject and its verb',
   'subject-verb agreement after "each of", "one of the" or "neither ... nor"',
@@ -40,7 +40,7 @@ const ERROR_TYPES = [
   'a pronoun that clearly does not agree with its noun ("its" for a plural noun, or "their" for one single thing)',
 ]
 
-const shuffled = (list) => {
+export const shuffled = (list) => {
   const a = [...list]
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1))
@@ -74,14 +74,14 @@ Reply with ONLY: {"questions":[{"topic":"subject in 2-4 words","parts":["...",".
 "answer" is the index 0-3 of the wrong part, or 4 for no error.`
 }
 
-const str = (v, max) => {
+export const str = (v, max) => {
   const s = typeof v === 'string' ? v.replace(/\s+/g, ' ').trim() : ''
   return s.length <= max && !/\*\*|```|<[a-z/]/i.test(s) ? s : ''
 }
 /** A model that talks to itself in the explanation was not sure of its own question. */
-const THINKING_ALOUD = /\b(?:wait|hmm|actually|oops|let'?s|let us|let me|looking closer|on second thoughts?|correction:|re-?check|i (?:will|should|need|meant)|the (?:standard|intended) error|to fit)\b/i
+export const THINKING_ALOUD = /\b(?:wait|hmm|actually|oops|let'?s|let us|let me|looking closer|on second thoughts?|correction:|re-?check|i (?:will|should|need|meant)|the (?:standard|intended) error|to fit)\b/i
 /** A topic is shown above the question, so one that names the grammar point would give the answer away. */
-const GRAMMAR_TOPIC = /\b(?:grammar|errors?|mistakes?|prepositions?|verbs?|adverbs?|adjectives?|nouns?|pronouns?|articles?|tenses?|agreement|comparatives?|superlatives?|infinitives?|gerunds?|participles?|parallelism|conjunctions?|plurals?|singular|usage|correlatives?)\b/i
+export const GRAMMAR_TOPIC = /\b(?:grammar|errors?|mistakes?|prepositions?|verbs?|adverbs?|adjectives?|nouns?|pronouns?|articles?|tenses?|agreement|comparatives?|superlatives?|infinitives?|gerunds?|participles?|parallelism|conjunctions?|plurals?|singular|usage|correlatives?)\b/i
 const same = (a, b) => a.toLowerCase().replace(/[^a-z0-9' ]/g, '') === b.toLowerCase().replace(/[^a-z0-9' ]/g, '')
 
 /** The usable questions of a reply, in the shape that solvePrompt and keepAgreed read. */

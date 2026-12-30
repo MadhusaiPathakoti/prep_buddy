@@ -86,7 +86,7 @@ export default function Fillers() {
       <p className="mt-2 text-slate-500 dark:text-slate-400">
         Each sentence has one blank (single filler) or two blanks (double filler, where each candidate is a pair of words), with 3 candidates (a) through (c). Judge which of them actually fit —
         grammatically and contextually — then pick the matching answer. A fresh set is generated for every session,
-        in the genre you pick.
+        in the genre you pick. A second AI checks every question first, so doubtful ones are left out. This can take up to a minute.
       </p>
 
       <div className="mt-8 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">

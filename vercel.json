@@ -1,7 +1,10 @@
 {
   "functions": {
     "api/qb.js": { "maxDuration": 300, "includeFiles": "api/_lib/seed*.json" },
-    "api/errorDetection.js": { "maxDuration": 60 }
+    "api/errorDetection.js": { "maxDuration": 60 },
+    "api/sentenceImprovement.js": { "maxDuration": 60 },
+    "api/fillers.js": { "maxDuration": 60 },
+    "api/clozeTest.js": { "maxDuration": 60 }
   },
   "headers": [
     {

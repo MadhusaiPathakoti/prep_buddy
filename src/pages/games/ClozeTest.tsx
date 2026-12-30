@@ -102,7 +102,7 @@ export default function ClozeTest() {
       <p className="mt-2 text-slate-500 dark:text-slate-400">
         {statements
           ? `Each blank comes with three words, I, II and III. Decide which of them fit: one, two, all or none. After every answer you get the full solution: the grammar rule for the blank, and what each word means and why it fits or not. There are ${CLOZE_STATEMENT_PASSAGE_COUNT} passages, and the ones you have not played come first.`
-          : 'A paragraph has a few blanks. For each one, 5 candidate words are given — pick the one that keeps the passage coherent. Every blank comes with an explanation in the review afterward. A fresh passage is generated for every session, in the genre you pick.'}
+          : 'A paragraph has a few blanks. For each one, 5 candidate words are given — pick the one that keeps the passage coherent. Every blank comes with an explanation in the review afterward. A fresh passage is generated for every session, in the genre you pick. A second AI checks every blank first, so doubtful ones are left out. This can take up to a minute.'}
       </p>
 
       <div className="mt-8 rounded-3xl bg-white dark:bg-slate-800 p-6 shadow-sm ring-1 ring-slate-200 dark:ring-slate-700">
