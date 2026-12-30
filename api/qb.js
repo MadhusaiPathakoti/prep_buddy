@@ -10,7 +10,7 @@
 //   POST /api/qb?action=editorial  a signed-in user's Daily Editorial Analysis days and pictures          (_lib/editorial.js)
 //   POST /api/qb?action=perfection a signed-in user's Perfection Vocab word lists                       (_lib/perfection.js)
 //   POST /api/qb?action=english-learn  new AI questions and examples for the Learn English chapters      (_lib/englishLearn.js)
-//   POST /api/qb?action=dictionary a word's meaning, sounds, synonyms and examples from the AI; GET with ?picture= draws it  (_lib/dictionary.js)
+//   POST /api/qb?action=dictionary a word's meaning, sounds, synonyms and examples from the AI, and the shared favourites  (_lib/dictionary.js)
 //   POST /api/qb?action=column-match  new AI-written sets for the Match the Columns game                 (_lib/columnMatch.js)
 //   POST /api/qb?action=add        add a question: duplicate checks, AI solve + verify, publish   (_lib/qbAdd.js)
 //   POST /api/qb?action=addquad    add a quadratic-equations question from its two equations: exact solver, no AI  (_lib/qbAddQuadratic.js)

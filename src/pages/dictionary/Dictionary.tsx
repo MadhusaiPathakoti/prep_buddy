@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { DICT_BANK, DICT_BASE, lookUp, recentWords, rememberWord, toggleWord, wordId, type LookupResult } from '../../lib/dictionary'
-import { getFavorites, type FavoriteMap } from '../../lib/favorites'
+import { DICT_BASE, lookUp, recentWords, rememberWord, wordId, type LookupResult } from '../../lib/dictionary'
+import { toggleFavourite, useDictionaryFavourites } from '../../lib/dictionaryShared'
+import type { FavoriteMap } from '../../lib/favorites'
 import { card, greyBtn, primaryBtn, quiet } from '../englishSubject/shared'
 import EntryCard from './EntryCard'
 
 const wordLink = (w: string) => `${DICT_BASE}?w=${encodeURIComponent(w)}`
 
-function Result({ word, favourites, onToggle, onFound }: { word: string; favourites: FavoriteMap; onToggle: (f: FavoriteMap) => void; onFound: (recent: string[]) => void }) {
+function Result({ word, favourites, onFound }: { word: string; favourites: FavoriteMap; onFound: (recent: string[]) => void }) {
   const [attempt, setAttempt] = useState(0)
   const [state, setState] = useState<{ result?: LookupResult; error?: string }>({})
   useEffect(() => {
@@ -65,8 +66,8 @@ function Result({ word, favourites, onToggle, onFound }: { word: string; favouri
   const id = wordId(entry.word)
   return (
     <>
-      <EntryCard entry={entry} isFavorite={favourites.has(id)} favoritedAt={favourites.get(id)} onToggle={() => onToggle(toggleWord(entry))} />
-      <p className={`mt-3 text-center ${quiet}`}>Written and drawn by AI, so check anything that looks odd.</p>
+      <EntryCard entry={entry} isFavorite={favourites.has(id)} favoritedAt={favourites.get(id)} onToggle={() => toggleFavourite(entry)} />
+      <p className={`mt-3 text-center ${quiet}`}>Written by AI, so check anything that looks odd.</p>
     </>
   )
 }
@@ -74,7 +75,7 @@ function Result({ word, favourites, onToggle, onFound }: { word: string; favouri
 export default function Dictionary() {
   const [params, setParams] = useSearchParams()
   const word = (params.get('w') ?? '').trim()
-  const [favourites, setFavourites] = useState<FavoriteMap>(() => getFavorites(DICT_BANK))
+  const favourites = useDictionaryFavourites()
   const [recent, setRecent] = useState(recentWords)
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
@@ -114,9 +115,9 @@ export default function Dictionary() {
 
       <div className="mt-6">
         {word ? (
-          <Result key={word} word={word} favourites={favourites} onToggle={setFavourites} onFound={setRecent} />
+          <Result key={word} word={word} favourites={favourites} onFound={setRecent} />
         ) : (
-          <p className={quiet}>You get the meaning, part of speech, pronunciation, synonyms, antonyms, two example sentences and a picture to remember it by.</p>
+          <p className={quiet}>You get the meaning, part of speech, pronunciation, synonyms, antonyms and two example sentences.</p>
         )}
       </div>
       {recent.length > 0 && (

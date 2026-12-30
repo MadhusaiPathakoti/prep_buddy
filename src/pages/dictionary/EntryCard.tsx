@@ -1,48 +1,10 @@
-import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { SpeakerButton } from '../../components/Pronounce'
-import { DICT_BASE, pictureUrl, type DictEntry } from '../../lib/dictionary'
+import { DICT_BASE, type DictEntry } from '../../lib/dictionary'
 import { formatFavoritedDate } from '../../lib/favorites'
 import { card, greyBtn, quiet } from '../englishSubject/shared'
 
 const label = 'text-xs font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400'
-
-/** The memory picture: drawn on first use, which can take half a minute, and kept after that. */
-function Picture({ entry }: { entry: DictEntry }) {
-  const [state, setState] = useState<'loading' | 'ready' | 'failed'>('loading')
-  const [attempt, setAttempt] = useState(0)
-  return (
-    <div className="relative mx-auto flex aspect-square w-full max-w-64 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-slate-100 text-center dark:bg-slate-900/50 sm:w-56">
-      {state !== 'failed' && (
-        <img
-          key={attempt}
-          src={pictureUrl(entry.word) + (attempt ? `&try=${attempt}` : '')}
-          alt={`Cartoon to remember “${entry.word}”`}
-          loading="lazy"
-          onLoad={() => setState('ready')}
-          onError={() => setState('failed')}
-          className={`h-full w-full object-cover ${state === 'ready' ? '' : 'opacity-0'}`}
-        />
-      )}
-      {state === 'loading' && <p className={`absolute animate-pulse px-4 ${quiet}`}>🎨 Drawing a picture…</p>}
-      {state === 'failed' && (
-        <div className="px-4">
-          <p className={quiet}>The picture could not be drawn.</p>
-          <button
-            type="button"
-            onClick={() => {
-              setAttempt(attempt + 1)
-              setState('loading')
-            }}
-            className={`mt-2 ${greyBtn}`}
-          >
-            Try again
-          </button>
-        </div>
-      )}
-    </div>
-  )
-}
 
 function Chips({ title, words, tone }: { title: string; words: string[]; tone: string }) {
   return (
@@ -100,17 +62,14 @@ export default function EntryCard({ entry, isFavorite, favoritedAt, onToggle }: 
         </button>
       </div>
 
-      <div className="mt-4 flex flex-col gap-5 sm:flex-row">
-        <ol className="min-w-0 flex-1 space-y-3">
-          {entry.senses.map((s, i) => (
-            <li key={i}>
-              <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-semibold text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300">{s.pos}</span>
-              <p className="mt-1 text-slate-800 dark:text-slate-200">{s.meaning}</p>
-            </li>
-          ))}
-        </ol>
-        <Picture entry={entry} />
-      </div>
+      <ol className="mt-4 space-y-3">
+        {entry.senses.map((s, i) => (
+          <li key={i}>
+            <span className="rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-semibold text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300">{s.pos}</span>
+            <p className="mt-1 text-slate-800 dark:text-slate-200">{s.meaning}</p>
+          </li>
+        ))}
+      </ol>
       {entry.trick && <p className="mt-4 rounded-2xl bg-amber-50 p-4 text-sm text-amber-900 dark:bg-amber-500/10 dark:text-amber-200">💡 {entry.trick}</p>}
 
       <div className="mt-5 grid gap-5 sm:grid-cols-2">
@@ -129,7 +88,12 @@ export default function EntryCard({ entry, isFavorite, favoritedAt, onToggle }: 
           </li>
         ))}
       </ul>
-      {isFavorite && favoritedAt && <p className={`mt-4 ${quiet}`}>★ Added {formatFavoritedDate(favoritedAt)}</p>}
+      <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+        <p className={quiet}>{isFavorite && favoritedAt && `★ Added ${formatFavoritedDate(favoritedAt)}`}</p>
+        <button type="button" onClick={onToggle} className={greyBtn}>
+          {isFavorite ? 'Remove from favourites' : '☆ Add to favourites'}
+        </button>
+      </div>
     </article>
   )
 }

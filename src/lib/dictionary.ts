@@ -2,6 +2,7 @@
 //   prepbuddy:favorites:dictionary    word id -> when it was starred          (synced)
 //   prepbuddy:dictionary:stats        word id -> { at, entry }, the starred entries themselves, so they work offline (synced)
 //   prepbuddy:dictionary-quiz:stats   word id -> how the last game went       (synced)
+//   (the words every uploaded editorial adds to the favourites are in dictionaryShared.ts)
 //   prepbuddy:dictionary:recent       the last entries looked up              (this device only)
 import { shuffle } from './englishSubject/session'
 import { toggleFavorite, type FavoriteMap } from './favorites'
@@ -32,7 +33,6 @@ export type LookupResult = { entry: DictEntry } | { entry: null; suggestions: st
 
 /** The key of a word in favourites and on the server (same as `wordId` in api/_lib/dictionary.js). */
 export const wordId = (word: string) => word.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
-export const pictureUrl = (word: string) => `/api/qb?action=dictionary&picture=${wordId(word)}`
 
 function read<T>(key: string, fallback: T): T {
   try {
@@ -85,7 +85,7 @@ export function rememberWord(word: string): string[] {
 }
 
 type Saved = Record<string, { at: string; entry: DictEntry }>
-const usable = (e: DictEntry | undefined): e is DictEntry => !!e?.word && Array.isArray(e.senses) && !!e.senses[0]?.meaning && Array.isArray(e.examples) && Array.isArray(e.synonyms) && Array.isArray(e.antonyms)
+export const usable = (e: DictEntry | undefined): e is DictEntry => !!e?.word && Array.isArray(e.senses) && !!e.senses[0]?.meaning && Array.isArray(e.examples) && Array.isArray(e.synonyms) && Array.isArray(e.antonyms)
 
 /** Stars or un-stars a word, keeping its entry with it. */
 export function toggleWord(entry: DictEntry): FavoriteMap {
@@ -162,11 +162,20 @@ function questionsOf(entry: DictEntry, types: GameType[], others: Filler[], fill
   const gap = example.replace(/\[[^\]]+\]/, '______')
   const out: MCQQuestion[] = []
   if (types.includes('meaning')) out.push(make('meaning', 'What does this word mean?', capital(entry.word), meaning, plain, (f) => f.meaning))
-  if (types.includes('word')) out.push(make('word', 'Which word has this meaning?', capital(meaning), entry.word, gap, word, { ...sentence, image: pictureUrl(entry.word) }))
+  if (types.includes('word')) out.push(make('word', 'Which word has this meaning?', capital(meaning), entry.word, gap, word, sentence))
   if (types.includes('synonym') && entry.synonyms.length) out.push(make('synonym', 'Pick the synonym', capital(entry.word), shuffle(entry.synonyms)[0], plain, word))
   if (types.includes('antonym') && entry.antonyms.length) out.push(make('antonym', 'Pick the antonym', capital(entry.word), shuffle(entry.antonyms)[0], plain, word))
   if (types.includes('gap')) out.push(make('gap', 'Which word completes the sentence? Its form may change.', gap, entry.word, `It means: ${meaning}.`, word, sentence))
   return out
+}
+
+/** Which of these words a game should use: missed last time first, then never asked. */
+export function pickForGame(ids: string[], count: number): string[] {
+  const stats = read<Stats>(QUIZ_KEY, {})
+  const rank = (id: string) => (!stats[id] ? 1 : stats[id].ok ? 2 : 0)
+  return shuffle(ids)
+    .sort((a, b) => rank(a) - rank(b))
+    .slice(0, count)
 }
 
 /** A game over these words: each word comes up once before any comes up twice; missed ones first, then never asked. */

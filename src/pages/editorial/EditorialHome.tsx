@@ -4,6 +4,7 @@ import LearntButton from '../../components/awareness/LearntButton'
 import { dayKey, formatDay } from '../../lib/checklist/dates'
 import { deleteEditorial, listEditorials } from '../../lib/editorial/api'
 import { forgetEdDay, getEdLearnt, getEdResults, setEdLearnt, type DayResult } from '../../lib/editorial/results'
+import { resumeEditorialWords } from '../../lib/editorial/toDictionary'
 import { GAMES } from '../../lib/editorial/games'
 import type { EditorialSummary } from '../../lib/editorial/types'
 import { onUserDataApplied } from '../../lib/sync/userDataSync'
@@ -45,6 +46,8 @@ function Days({ uid }: { uid: string }) {
       cancelled = true
     }
   }, [attempt])
+
+  useEffect(() => resumeEditorialWords(uid), [uid])
 
   // scores and learnt marks arrive from the account sync a moment after the page opens on a new device
   useEffect(

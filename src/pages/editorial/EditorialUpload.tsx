@@ -1,7 +1,8 @@
-import { useRef, useState } from 'react'
+import { useRef, useState, useSyncExternalStore } from 'react'
 import { Link } from 'react-router-dom'
 import { dayKey, formatDay } from '../../lib/checklist/dates'
 import { saveEditorial } from '../../lib/editorial/api'
+import { addEditorialToDictionary, getWordProgress, onWordProgress, type WordProgress } from '../../lib/editorial/toDictionary'
 import { countEditorial, ED_KINDS, ED_LABEL, type EditorialContent, type EditorialSummary, type EdImages } from '../../lib/editorial/types'
 
 interface Result {
@@ -26,11 +27,19 @@ interface Props {
 
 let nextId = 1
 
+const wordsLine = (p: WordProgress) =>
+  !p.total
+    ? p.state === 'done' ? '' : p.state === 'working' ? 'Adding its synonyms and antonyms to the dictionary…' : 'Its synonyms and antonyms could not be added to the dictionary now. This is tried again when you next open this page.'
+    : p.state === 'done'
+      ? `📕 Its ${p.total} synonyms and antonyms are in the dictionary and its favourites.`
+      : `📕 ${p.total - p.left} of ${p.total} synonyms and antonyms are in the dictionary${p.state === 'working' ? '…' : p.limited ? '. The rest can be added tomorrow: open this page then.' : '. The rest is added when you next open this page.'}`
+
 /** Pick or drop a day's editorial PDF. It is read in the browser and saved at once; a day that was saved before is replaced. */
 export default function EditorialUpload({ uid, days, onSaved }: Props) {
   const input = useRef<HTMLInputElement>(null)
   const [results, setResults] = useState<Result[]>([])
   const [dragging, setDragging] = useState(false)
+  const words = useSyncExternalStore(onWordProgress, getWordProgress)
   const busy = results.some((r) => r.state === 'reading' || r.state === 'saving')
 
   const update = (id: number, patch: Partial<Result>) => setResults((all) => all.map((r) => (r.id === id ? { ...r, ...patch } : r)))
@@ -41,6 +50,7 @@ export default function EditorialUpload({ uid, days, onSaved }: Props) {
       const { day, replaced, imagesSaved } = await saveEditorial(uid, date, content, pictures, file)
       update(id, { state: 'saved', replaced, imagesSaved })
       onSaved(day)
+      if (content.vocab.length) addEditorialToDictionary(uid, date)
     } catch (err) {
       // what was read is kept, so saving can be tried again without reading the file once more
       update(id, { state: 'ask-date', error: err instanceof Error ? err.message : 'Could not save.' })
@@ -155,6 +165,7 @@ export default function EditorialUpload({ uid, days, onSaved }: Props) {
                     {r.imagesSaved ? `, with ${Object.keys(r.pictures).length} pictures.` : '.'}
                   </p>
                   {!r.imagesSaved && Object.keys(r.pictures).length > 0 && <p className="mt-1 text-amber-700 dark:text-amber-300">The pictures could not be saved this time. Upload the PDF again later to add them.</p>}
+                  {words.has(r.date) && <p className="mt-1 text-slate-500 dark:text-slate-400">{wordsLine(words.get(r.date)!)}</p>}
                   <div className="mt-2 flex gap-4 font-semibold text-indigo-600 dark:text-indigo-400">
                     <Link to={`/english/daily-editorial/${r.date}`} className="hover:underline">
                       Learn it →
