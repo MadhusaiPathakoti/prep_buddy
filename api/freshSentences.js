@@ -130,6 +130,8 @@ For EACH item write exactly one new sentence. Requirements for every sentence:
 - The rule comes first: every sentence must actually use the word or structure its rule is about. Theme, register and suggested words come second; drop them if they do not fit the rule.
 - Test the point that the rule's title and summary name, never a side point that only its explanation or an example mentions.
 - Test ONLY the given rule. Everything else in the sentence must be perfectly correct, and in a "broken" sentence the one mistake must be unmistakably a violation of the rule as explained, not a matter of style or opinion.
+- The sentence must make sense: something that could really happen or be said.
+- Never add 's or a bare apostrophe to a singular noun or name ending in s, x or z ("mess's", "boss's", "James's"): grammar books disagree on it.
 - Keep content clean and neutral: no violence, sexual content, politics or religion-based claims.
 - Avoid the most predictable choice. Surprise the learner with an unusual context, subject or sentence structure.
 
@@ -139,6 +141,20 @@ ${blocks}
 
 Respond with ONLY a JSON object (no markdown fences, no commentary) in exactly this shape, with one entry per item and "n" matching the item number:
 {"items": [{"n": 1, "sentence": "...", "fix": "... (broken items only)", "note": "..."}]}`
+}
+
+/**
+ * Whether the text has a possessive that grammar books disagree on: a singular noun or name ending in s, x or z
+ * ("mess's" or "mess'", "James's"). It cannot be used in any question, as either answer could be called wrong.
+ * "girls's" is not one: a plural with an extra 's is simply a mistake.
+ */
+export function hasDisputedPossessive(text) {
+  for (const m of String(text).matchAll(/([A-Za-z]+)['’](s\b)?/g)) {
+    const [, word, s] = m
+    if (/(ss|us|is|x|z)$/i.test(word) && (s || /ss$/i.test(word))) return true
+    if (s && m.index > 0 && /^[A-Z].*s$/.test(word)) return true
+  }
+  return false
 }
 
 /** Keeps only well-formed entries that are genuinely new and (for broken ones) really differ from their fix. */
@@ -153,12 +169,12 @@ function makeExtractor(items) {
       if (!it || seen.has(n) || typeof r.sentence !== 'string' || typeof r.note !== 'string') continue
       const sentence = clean(r.sentence, 300)
       const note = clean(r.note, 220)
-      if (sentence.length < 12 || /_{2,}/.test(sentence) || !note) continue
+      if (sentence.length < 12 || /_{2,}/.test(sentence) || !note || hasDisputedPossessive(sentence)) continue
       const known = new Set([...it.avoid, ...it.examples.flatMap((e) => e.split(/→|->/))].map(normalize))
       if (known.has(normalize(sentence))) continue
       if (it.kind === 'broken') {
         const fix = typeof r.fix === 'string' ? clean(r.fix, 300) : ''
-        if (!fix || normalize(fix) === normalize(sentence)) continue
+        if (!fix || normalize(fix) === normalize(sentence) || hasDisputedPossessive(fix)) continue
         seen.add(n)
         out.push({ n, sentence, fix, note })
       } else {
@@ -203,7 +219,7 @@ For each check, decide on your own, applying the rule exactly as its explanation
 - "correct": the sentence is fully grammatical, it really uses the word or structure the rule is about, and it uses it correctly.
 - "not_relevant": the sentence is fully grammatical, but the rule has nothing to act on in it, so it could not teach or test this rule (for example, a rule on "until" and "unless" and a sentence with neither).
 - "breaks_rule": the sentence contains a mistake that violates THIS rule.
-- "other_error": the sentence is wrong, but not because of this rule (another grammar mistake, or it is not a natural, complete sentence).
+- "other_error": the sentence is wrong, but not because of this rule (another grammar mistake, or it is not a natural, complete sentence, or what it says makes no sense).
 
 What a rule is about is what its title and summary name. A side point that only the explanation mentions does not count: a correct sentence that shows only a side point is "not_relevant", and a mistake about a side point or about a different rule is "other_error". For example, for "Elder vs Older", a sentence that mixes up "less" and "fewer" is "other_error".
 
@@ -338,11 +354,11 @@ function makeUsageExtractor(items) {
       if (!it || seen.has(n) || typeof r.sentence !== 'string' || typeof r.note !== 'string') continue
       const sentence = clean(r.sentence, 300)
       const note = clean(r.note, 220)
-      if (sentence.length < 12 || /_{2,}/.test(sentence) || !note) continue
+      if (sentence.length < 12 || /_{2,}/.test(sentence) || !note || hasDisputedPossessive(sentence)) continue
       if (new Set(it.examples.map(normalize)).has(normalize(sentence))) continue
       if (it.kind === 'misused') {
         const fix = typeof r.fix === 'string' ? clean(r.fix, 300) : ''
-        if (!fix || normalize(fix) === normalize(sentence)) continue
+        if (!fix || normalize(fix) === normalize(sentence) || hasDisputedPossessive(fix)) continue
         seen.add(n)
         out.push({ n, sentence, fix, note })
       } else {

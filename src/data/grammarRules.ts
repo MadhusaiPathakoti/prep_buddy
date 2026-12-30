@@ -2511,7 +2511,7 @@ export const GRAMMAR_RULES: GrammarRule[] = [
     "title": "Possession with Plural Nouns and Hissing Sounds",
     "category": "Nouns & Articles",
     "summary": "Avoid adding 's after a plural noun that ends in s; write only the apostrophe.",
-    "explanation": "Do not add 's where it would create a hissing sound, as in girls's, so the apostrophe alone is used (girls'). The exception is 'else's', which is correct in spite of the hissing sound.",
+    "explanation": "Do not add 's where it would create a hissing sound, as in girls's, so the apostrophe alone is used (girls'). The exception is 'else's', which is correct in spite of the hissing sound. For a singular noun such as 'mess' or 'boss', books disagree on whether to write 'mess's', so it is safer to use 'of': the menu of the mess.",
     "pairs": [
       {
         "wrong": "Government girls's school.",
