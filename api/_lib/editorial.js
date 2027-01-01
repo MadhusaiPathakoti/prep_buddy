@@ -20,7 +20,9 @@
 //   { op: 'pictures', want: { date: [id] } }    -> { days: { date: { savedAt, images } } }  only those pictures (a game's); a day that could not be read is left out
 //   { op: 'save', date, file, content, images } -> { day, replaced, imagesSaved }
 //   { op: 'delete', date }                      -> { ok }
+//   { op: 'story', date, again? }               -> { story }   a fairy tale with all of the day's words (editorialStory.js)
 
+import { runStory } from './editorialStory.js'
 import { AuthError, authenticate } from './firebaseAuth.js'
 import { deleteDoc, firestoreConfigured, getDoc, setDoc } from './firestoreAdmin.js'
 import { rateLimit } from './guard.js'
@@ -117,6 +119,7 @@ export function parseEditorialBody(body) {
   }
   if (!validDate(body.date)) throw new BadRequest('Invalid date.')
   if (body.op === 'images') return { op: 'images', date: body.date, have: Number.isSafeInteger(body.have) && body.have > 0 ? body.have : 0 }
+  if (body.op === 'story') return { op: 'story', date: body.date, again: body.again === true }
   if (body.op === 'delete') return { op: 'delete', date: body.date }
   if (body.op !== 'save') throw new BadRequest('Invalid request.')
   const content = cleanContent(body.content)
@@ -214,7 +217,7 @@ export async function runEditorial(uid, request, run = redisPipeline, pictures =
   }
 
   if (request.op === 'delete') {
-    await run([['HDEL', index, request.date], ['HDEL', content, request.date]])
+    await run([['HDEL', index, request.date], ['HDEL', content, request.date], ['HDEL', `edstory:${uid}`, request.date]])
     if (pictures.configured()) await pictures.remove(uid, request.date).catch(() => {})
     return { status: 200, body: { ok: true } }
   }
@@ -263,8 +266,10 @@ export default async function handleEditorial(req, res) {
   }
   if (!(await rateLimit(req, res, { name: `editorial-${user.uid}`, limit: 60 }))) return
   try {
-    const { status, body } = await runEditorial(user.uid, parseEditorialBody(req.body))
-    res.status(status).json(body)
+    const request = parseEditorialBody(req.body)
+    const mayWrite = () => rateLimit(req, res, { name: `editorialStory-${user.uid}`, limit: 5 })
+    const out = request.op === 'story' ? await runStory(user.uid, request, redisPipeline, mayWrite) : await runEditorial(user.uid, request)
+    if (out) res.status(out.status).json(out.body)
   } catch (err) {
     if (err instanceof BadRequest) res.status(400).json({ error: err.message })
     else res.status(502).json({ error: 'Your editorial days are temporarily unavailable. Please try again in a minute.' })

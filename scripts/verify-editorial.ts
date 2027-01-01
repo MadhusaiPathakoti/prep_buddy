@@ -4,6 +4,8 @@
 
 import fs from 'node:fs'
 import { BadRequest, parseEditorialBody, runEditorial } from '../api/_lib/editorial.js'
+import { cardsOf as storyWords, isFormOf, readChapter, readPlan, runStory } from '../api/_lib/editorialStory.js'
+import { storyCards, storyParts } from '../src/lib/editorial/story'
 import { readPageData, type PdfOps } from '../src/lib/editorial/pageData'
 import { findDate, parseEditorial, usageFor } from '../src/lib/editorial/parse'
 import { wantedBatches } from '../src/lib/editorial/api'
@@ -64,6 +66,29 @@ check('mixed game', all.length === 40 && new Set(all.map((q) => q.id)).size === 
 const syn = buildGame([day], {}, { topic: 'synonyms', count: 40 })
 const synOf = (key: string) => cards.find((c) => c.key === key)!.synonyms
 check('synonym questions never offer a second synonym', syn.length === 10 && syn.every((q) => q.options.filter((o) => synOf(q.itemKey).includes(o)).length === 1))
+
+// ---- story ----
+check('story: both sides number the words alike', JSON.stringify(storyCards(day).map((c) => c.term)) === JSON.stringify(storyWords(day).map((c) => c.term)))
+for (const [term, form, want] of [['Run into', 'ran into', true], ['Bifurcate', 'bifurcating', true], ['Eulogise', 'eulogised', true], ['Break a leg', 'break a leg', true], ["Burn one's boats", 'burnt her boats', true], ['Mitigate', 'rain', false], ['Erratic', 'strange', false]] as const)
+  check(`story: ${term} / ${form}`, isFormOf(term, form) === want)
+const words = storyWords(day)
+const chapter = readChapter({ paragraphs: ['A [1|virtuosity] and [2|strange] thing [x].', 'They [7|ran into] it and [7|ran into] it, [9|no].'] }, words, [1, 2, 7])
+check('story: only true marks count', chapter.paragraphs.join(' ') === 'A [1|virtuosity] and strange thing x. They [7|ran into] it and ran into it, no.' && chapter.missing.join() === '2', JSON.stringify(chapter))
+const plan = readPlan({ title: 'T', chapters: [{ event: 'a', words: [1, 2, 2, 99] }, { event: 'b', words: [2, 3] }, { event: 'c', words: [] }] }, 8)
+check('story: the plan holds every word once', plan?.chapters.flatMap((c) => c.words).sort().join() === '1,2,3,4,5,6,7,8')
+check('story: parts', JSON.stringify(storyParts('She [7|ran into] him.')) === '[{"text":"She "},{"text":"ran into","n":7},{"text":" him."}]')
+{
+  const kept: Record<string, string> = {}
+  let content = day
+  let written = 0
+  const run = async (commands: string[][]) => commands.map(([op, key, , value]) => (op === 'HSET' ? ((kept.s = value), 1) : key.startsWith('ed:') ? JSON.stringify(content) : (kept.s ?? null)))
+  const write = async () => ({ title: `T${++written}`, paragraphs: ['p'], moral: '', missing: [] })
+  const ask = async (again = false) => ((await runStory('u', { date: '2026-12-19', again }, run, undefined, write)) as { body: { story: { title: string } } }).body.story.title
+  const titles = [await ask(), await ask(), await ask(true)]
+  content = { ...day, idiom: [] }
+  titles.push(await ask(), await ask())
+  check('story: kept until asked again or the words change', titles.join() === 'T1,T1,T2,T3,T3', titles.join())
+}
 
 // ---- server ----
 check('rejects bad date', throws(() => parseEditorialBody({ op: 'save', date: '2026-02-31', content: {} })))

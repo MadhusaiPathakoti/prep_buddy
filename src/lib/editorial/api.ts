@@ -1,5 +1,6 @@
 import { postJson } from '../qbank/addApi'
 import { addSomeCachedPictures, deleteCachedPictures, getCachedPictures, getSomeCachedPictures, putCachedPictures } from './pictureCache'
+import type { Story } from './story'
 import type { EditorialContent, EditorialDay, EditorialSummary, EdImages } from './types'
 
 /**
@@ -14,6 +15,7 @@ const MAX_DATES_PER_GET = 31
 let owner = ''
 let days = new Map<string, EditorialDay>()
 let pictures = new Map<string, Promise<EdImages>>()
+let stories = new Map<string, Promise<Story>>()
 /** When each day was last saved, from the latest list: tells whether a copy on this device is still right. Null until listed. */
 let versions: Map<string, number> | null = null
 
@@ -22,12 +24,13 @@ function forUser(uid: string) {
     owner = uid
     days = new Map()
     pictures = new Map()
+    stories = new Map()
     versions = null
   }
 }
 
-async function call(body: object): Promise<Record<string, unknown>> {
-  const { status, data } = await postJson('editorial', body, TIMEOUT_MS)
+async function call(body: object, timeoutMs = TIMEOUT_MS): Promise<Record<string, unknown>> {
+  const { status, data } = await postJson('editorial', body, timeoutMs)
   if (status === 200 && data) return data
   if (status === 0) throw new Error('Could not reach the server. Check your connection and try again.')
   if (status === 401) throw new Error('Please sign in again to use your editorial days.')
@@ -52,6 +55,24 @@ export async function loadEditorials(uid: string, dates: string[]): Promise<Edit
     for (const d of (got as EditorialDay[] | undefined) ?? []) days.set(d.date, d)
   }
   return dates.map((d) => days.get(d)).filter((d): d is EditorialDay => !!d)
+}
+
+/** The day's fairy tale. The first time, or with `again`, the AI writes it, which takes about a minute. */
+export function loadStory(uid: string, date: string, again = false): Promise<Story> {
+  forUser(uid)
+  let p = again ? undefined : stories.get(date)
+  if (!p) {
+    const before = stories.get(date)
+    p = call({ op: 'story', date, ...(again ? { again } : {}) }, 200_000).then((out) => out.story as Story)
+    stories.set(date, p)
+    // a failed try is not remembered, and an earlier story stays
+    p.catch(() => {
+      if (owner !== uid || stories.get(date) !== p) return
+      if (before) stories.set(date, before)
+      else stories.delete(date)
+    })
+  }
+  return p
 }
 
 type PicturesListener = (date: string, images: EdImages) => void
@@ -170,6 +191,7 @@ export async function saveEditorial(uid: string, date: string, content: Editoria
   const out = await call({ op: 'save', date, file, content, images })
   forUser(uid)
   days.set(date, { date, ...content })
+  stories.delete(date)
   pictures.set(date, Promise.resolve(out.imagesSaved === true ? images : {}))
   const savedAt = (out.day as EditorialSummary | undefined)?.savedAt
   if (typeof savedAt === 'number') versions?.set(date, savedAt)
@@ -182,6 +204,7 @@ export async function deleteEditorial(uid: string, date: string): Promise<void> 
   await call({ op: 'delete', date })
   forUser(uid)
   days.delete(date)
+  stories.delete(date)
   pictures.delete(date)
   versions?.delete(date)
   void deleteCachedPictures(uid, date)

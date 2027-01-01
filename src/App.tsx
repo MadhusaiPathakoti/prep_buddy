@@ -115,6 +115,7 @@ const ChecklistBanks = lazyPage(() => import('./pages/checklist/ChecklistBanks')
 const ChecklistPlay = lazyPage(() => import('./pages/checklist/ChecklistPlay'))
 const EditorialHome = lazyPage(() => import('./pages/editorial/EditorialHome'))
 const EditorialDay = lazyPage(() => import('./pages/editorial/EditorialDay'))
+const EditorialStory = lazyPage(() => import('./pages/editorial/EditorialStory'))
 const EditorialPlay = lazyPage(() => import('./pages/editorial/EditorialPlay'))
 const EditorialBanks = lazyPage(() => import('./pages/editorial/EditorialBanks'))
 const EditorialRevise = lazyPage(() => import('./pages/editorial/EditorialRevise'))
@@ -369,6 +370,7 @@ const routeTree = (
           <Route path="/english/daily-editorial/banks" element={<EditorialBanks />} />
           <Route path="/english/daily-editorial/banks/:bank" element={<EditorialBanks />} />
           <Route path="/english/daily-editorial/:date" element={<EditorialDay />} />
+          <Route path="/english/daily-editorial/:date/story" element={<EditorialStory />} />
           <Route path="/english/perfection-vocab" element={<PerfectionHome />} />
           <Route path="/english/perfection-vocab/play" element={<PerfectionPlay />} />
           <Route path="/english/perfection-vocab/revise" element={<PerfectionRevise />} />
