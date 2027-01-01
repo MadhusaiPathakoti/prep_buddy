@@ -74,6 +74,8 @@ for (const [term, form, want] of [['Run into', 'ran into', true], ['Bifurcate', 
 const words = storyWords(day)
 const chapter = readChapter({ paragraphs: ['A [1|virtuosity] and [2|strange] thing [x].', 'They [7|ran into] it and [7|ran into] it, [9|no].'] }, words, [1, 2, 7])
 check('story: only true marks count', chapter.paragraphs.join(' ') === 'A [1|virtuosity] and strange thing x. They [7|ran into] it and ran into it, no.' && chapter.missing.join() === '2', JSON.stringify(chapter))
+const doubled = readChapter({ paragraphs: ['The erratic [2|erratic] clock ran into [7|ran into] a big erratic cat.'] }, words, [2, 7]).paragraphs[0]
+check('story: a word written again before its mark is dropped', doubled === 'The [2|erratic] clock [7|ran into] a big erratic cat.', doubled)
 const plan = readPlan({ title: 'T', chapters: [{ event: 'a', words: [1, 2, 2, 99] }, { event: 'b', words: [2, 3] }, { event: 'c', words: [] }] }, 8)
 check('story: the plan holds every word once', plan?.chapters.flatMap((c) => c.words).sort().join() === '1,2,3,4,5,6,7,8')
 check('story: parts', JSON.stringify(storyParts('She [7|ran into] him.')) === '[{"text":"She "},{"text":"ran into","n":7},{"text":" him."}]')
